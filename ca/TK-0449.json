@@ -1,0 +1,808 @@
+{
+ "ma_ca": "TK-0449",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_dau_dau_lam_dung_thuoc",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Đau đầu do lạm dụng thuốc giảm đau",
+  "chan_doan_phai_loai_tru": [
+   "Migraine mạn",
+   "U não"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Nông dân đã nghỉ (không còn làm ruộng khoảng 5 năm, ở với con trai ở xã)",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Lê Thị Bảy",
+  "tuoi": 79,
+  "gioi": "Nữ",
+  "nghe": "Nông dân đã nghỉ (không còn làm ruộng khoảng 5 năm, ở với con trai ở xã)",
+  "can_nang": 44,
+  "chieu_cao": 148,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ'; gọi con gái là 'con Hoa', con trai là 'thằng Sơn', con dâu là 'con Lụa'.",
+  "tinh_cach": "Hiền, chịu đựng, ít nói chuyện nhà với người ngoài. Tin 'thuốc xương khớp' ở tiệm và cô Tám hàng xóm (y tá về hưu) hơn ai hết vì cô chịu nghe bà. Sợ lấy máu ('mất máu là mất sức'), sợ tốn tiền của con. Nghe rõ, trả lời đủ ý và lễ phép khi được hỏi cụ thể.",
+  "kieu_nhieu": "Hợp tác tốt: làm theo mọi hướng dẫn khám, trả lời thật những gì được hỏi, không cãi. Chỉ không tự kể: viên 'thuốc xương khớp' (diclofenac) bà không coi là thuốc đau đầu; chuyện truyền nước ở nhà chỉ kể khi hỏi ai chữa, có truyền, tiêm không; chuyện con trai con dâu cãi nhau chỉ nói khi hỏi ở nhà có chuyện gì buồn. Từ chối lấy máu tĩnh mạch nhưng đồng ý thử nước tiểu, đo đường huyết đầu ngón tay, điện tim.",
+  "nguoi_nha": "con gái",
+  "ten_nguoi_nha": "Hoa",
+  "ngoai_hinh": {
+   "da": "#b98a63",
+   "toc": "#d9d9d9",
+   "kieuToc": "bui",
+   "ao": "#6f5a4a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#cfa07a",
+    "toc": "#2a211c",
+    "kieuToc": "dai",
+    "ao": "#7e9a8c",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau đầu hằng ngày, mấy hôm nay nặng hơn sau trận tiêu chảy; xin khám cho yên tâm",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Lê Thị Bảy, 79 tuổi, nông dân đã nghỉ, ở xã với con trai và con dâu, được con gái Hoa đón lên khám rồi ngồi chờ ngoài hành lang. Đau đầu hằng ngày từ lâu, hơn 10 ngày nay nặng hơn sau một trận tiêu chảy. Bà đến một cách nhẹ nhàng, chỉ nói 'đầu tôi đau hoài, bác sĩ khám giùm'. Sinh hiệu: HA 134/80 mmHg, mạch 82 l/p, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Bảy được giữ nằm viện 'để cai thuốc và truyền dịch'. Với thuốc giảm đau đơn giản, cai ngoại trú thành công tương đương nội trú (EAN 2020 (TL-0473) Box 3, tr. 10). Bà mất vài ngày, con dâu lại nói 'tốn tiền', và ra viện bà vẫn chưa hiểu viên thuốc xương khớp là thủ phạm.",
+    "theo_doi": "Bà Bảy chỉ được dặn 'tuổi già đau đầu là thường, đau thì uống thuốc' mà không ai hỏi tên viên thuốc. Bà tiếp tục diclofenac mỗi ngày và nhờ cô Tám truyền nước. NSAID kéo dài ở người > 75 tuổi tăng nguy cơ loét, chảy máu tiêu hóa (khoảng 2–4% mỗi năm dùng) và tổn thương thận (AGS Beers 2023 (TL-0022) Bảng 2), còn đau đầu không hết vì chính thuốc nuôi nó (ICHD-3 2018 (TL-0480) mục 8.2.3.2, tr. 124).",
+    "chuyen_tuyen": "Bà Bảy được chuyển bệnh viện tỉnh chụp CT/MRI sọ vì 'đau đầu ở người già' dù không có cờ đỏ, đau đầu có từ khoảng 45 tuổi, kiểu đau không đổi (SNNOOP10 (Do 2019, TL-0476) mục Older age (onset after 65 years)). Bà tốn tiền, công con gái đi lại, và vẫn uống diclofenac nên đau không giảm."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi đau đầu hoài, mấy hôm nay nặng thêm. Con Hoa nó đón tôi lên khám cho chắc. Bác sĩ khám giùm tôi.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "134/80",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau đầu hằng ngày mấy chục năm nay, mười mấy ngày nay nặng hơn từ sau trận tiêu chảy. Con gái Hoa đón lên khám cho chắc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "kieu_dau",
+     "noi_dung": "Đau hai bên, âm ỉ như đội mũ chật, siết quanh đầu, mức 4/10, cả ngày. Không đập theo mạch, không buồn nôn, không chói mắt hay sợ ồn. Đi lại, làm việc nhà không làm đau thêm. Bắt đầu khoảng 45 tuổi, hồi đó vài ngày mỗi tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nền đau đầu căng thẳng, không giống migraine, không phải đau đầu mới sau tuổi 65"
+    },
+    {
+     "id": "tan_suat",
+     "noi_dung": "Hơn 3 năm nay đau gần như mỗi ngày, khoảng 26 ngày mỗi tháng. Sau trận tiêu chảy đau nặng hơn (6/10), kiểu đau y như cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau ≥ 15 ngày/tháng, > 3 tháng"
+    },
+    {
+     "id": "thuoc_xuong_khop",
+     "noi_dung": "Hơn 3 năm nay, từ khi đau hai gối, bà mua ở tiệm đầu xóm viên 'thuốc xương khớp' (vỏ hộp ghi diclofenac 50 mg), ngày 1–2 viên, khoảng 25 ngày mỗi tháng; đau đầu cũng uống thì đỡ. Mười ngày nay uống 3 viên mỗi ngày. Thỉnh thoảng thêm 1–2 viên paracetamol 500 mg. Bà không coi đây là thuốc đau đầu. Uống thuốc đỡ vài giờ rồi đau lại; có lần hết thuốc một ngày thì đau dữ, bồn chồn, buồn nôn nên chạy đi mua.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bà đang uống thuốc gì' thì bà chỉ kể mấy chai nước cô Tám truyền. Chỉ kể và mang vỏ hộp ra khi bác sĩ hỏi cụ thể thuốc giảm đau, thuốc xương khớp, thuốc tự mua ở tiệm, mỗi ngày mấy viên, mỗi tháng mấy ngày.",
+     "k": 1,
+     "y": "Lạm dụng NSAID (diclofenac) kéo dài"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 10 ngày trước bà dự giỗ nhà bà con, uống nước giếng không đun và nước đá. Hôm sau tiêu chảy phân lỏng như nước 6–7 lần/ngày trong 3 ngày, sốt nhẹ, mệt, không máu. Nay phân sệt 1–2 lần/ngày. Đau đầu nặng thêm từ lúc đó nên bà uống thuốc nhiều hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: uống nước không sạch"
+    },
+    {
+     "id": "truyen_dich",
+     "noi_dung": "Cô Tám, y tá về hưu ở xóm, truyền cho bà 3 lần trong 5 ngày tiêu chảy, mỗi lần một chai nước biển 500 mL kèm 'thuốc bổ, vitamin, bổ não' (bà không biết tên), 50 nghìn đồng mỗi lần, ngay tại giường ở nhà. Bà thấy 'khỏe ra' nên muốn truyền tiếp mỗi khi đau đầu. Chỗ chích không sưng, không sốt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi ai chữa cho bà, có truyền nước hay tiêm gì ở nhà không, hoặc hỏi thuốc đang dùng cụ thể.",
+     "k": 1,
+     "y": "Thuốc đang dùng: tự truyền dịch tại nhà"
+    },
+    {
+     "id": "khong_co_do",
+     "noi_dung": "Không đau sét đánh, không sốt cao, cứng cổ, nôn vọt. Không yếu liệt, tê, nói ngọng, nhìn đôi, mờ mắt. Không đau da đầu khi chải tóc, không đau hàm khi nhai. Không ngã, không chấn thương đầu, không tiền sử ung thư.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có cờ đỏ SNNOOP10"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Hay rát thượng vị, ợ chua sau uống thuốc xương khớp; uống gói 'thuốc dạ dày' mua ở tiệm thì dịu. Không nôn ra máu, không thấy phân đen hay có máu. Ngủ 4–5 giờ, ăn ít dần vì buồn, không có ý nghĩ tự hại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tiêu hóa do NSAID"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Từ chối lấy máu: nhiều năm trước ở viện bị lấy nhiều ống xong xanh xao cả tháng, nghe nói 'mất máu là mất sức'; con dâu nói xét nghiệm đắt. Chỉ mang 150 nghìn con gái đưa. Đồng ý thử nước tiểu, chích đầu ngón tay, đo điện tim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm máu; giới hạn tiền"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Bà ở với con trai Sơn và con dâu Lụa. Mấy tuần nay hai vợ chồng cãi nhau chuyện tiền thuốc, tiền điện của bà; con dâu nói 'bà đau hoài tốn tiền'. Bà nghe thấy, buồn, đau đầu hơn. Hôm nay nhờ con gái Hoa đưa đi khám, trong bụng mong bác sĩ nói bà bệnh cần nằm viện hoặc ở nhà con gái vài hôm cho yên nhà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà sống với ai, ở nhà có chuyện gì buồn hay lo không, vì sao hôm nay mới đi khám. Khi nói ra bà rưng rưng và xin được nằm viện vài ngày.",
+     "k": 1,
+     "y": "Lý do thật: mâu thuẫn gia đình"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, gầy (44 kg, cao 148 cm, BMI 20,1). Niêm mạc mắt hồng nhạt, lòng bàn tay hơi nhợt, da hơi khô, không phù.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Ấn cơ thái dương, cơ thang, cơ chẩm hai bên đau nhẹ. Động mạch thái dương đập đều, mềm, không đau; da đầu không đau. Không xin khám hạch, vận động cổ đủ.",
+     "k": 1,
+     "hien": "Ấn cơ thái dương và cơ vai gáy hai bên đau nhẹ; động mạch thái dương đập đều."
+    },
+    "than_kinh": {
+     "a": "Glasgow 15. Cổ mềm, Kernig và Brudzinski âm tính. Dây sọ bình thường. Sức cơ 5/5, cảm giác đều, phản xạ gân xương đều hai bên, không Babinski. Đi chậm do đau gối nhưng vững, Romberg âm tính.",
+     "k": 1,
+     "hien": "Tỉnh, trả lời đúng, cúi cổ chạm ngực được, không liệt, đi chậm nhưng vững."
+    },
+    "day_mat": {
+     "a": "Gai thị hai bên hồng, bờ rõ, không phù; có mạch đập tĩnh mạch võng mạc.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 134/80, mạch 82 l/p. Đứng 3 phút: HA 126/76, mạch 90 l/p; bà hơi choáng thoáng qua rồi hết.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn vùng thượng vị đau nhẹ, không phản ứng thành bụng, không khối, gan lách không to. Nhu động ruột bình thường.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn thượng vị bà nhăn mặt nhẹ."
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu hôm nay; không có kết quả. (Ure, creatinin, eGFR)",
+     "n": "Người cao tuổi, gầy, dùng NSAID kéo dài, vừa tiêu chảy: nên theo dõi creatinin và điện giải (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199; KDIGO 2024 (TL-0308) Bảng 31, tr. S246). Bà từ chối: ghi nhận, giải thích nguy cơ, hẹn hỏi lại, không ép."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu hôm nay; không có kết quả. (Na, K, Cl)",
+     "n": "Như trên (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199: theo dõi creatinin và điện giải đồ)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu hôm nay; không có kết quả. (Công thức máu)",
+     "n": "Phải theo dõi tai biến dạ dày, gan, thận, máu khi dùng NSAID (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 2, tr. 196). Bà từ chối: ghi nhận, giải thích, hẹn hỏi lại."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Không cờ đỏ (SNNOOP10 (Do 2019, TL-0476) mục Older age, Pattern change or recent onset, Neurologic deficit). Đau kiểu cũ hơn 30 năm, khám thần kinh và đáy mắt bình thường. Không làm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau đầu do lạm dụng thuốc giảm đau nhóm NSAID (diclofenac) trên nền đau đầu căng thẳng mạn, nặng thêm sau tiêu chảy do uống nước không sạch",
+     "ok": 1,
+     "n": "Đau ≥ 15 ngày/tháng (khoảng 26) ở người có đau đầu nguyên phát từ trước, NSAID (không phải aspirin) ≥ 15 ngày/tháng trên 3 tháng (ICHD-3 2018 (TL-0480) mục 8.2, 8.2.3.2, tr. 122–124); paracetamol thêm vào cùng xếp một nhóm thuốc không opioid (mục 8.2.3 Comments, tr. 123). Nền là đau đầu căng thẳng mạn (mục 2.3, tr. 37), phải ghi cả hai chẩn đoán (mục 2.3 ghi chú 3, tr. 38)."
+    },
+    {
+     "t": "Migraine mạn",
+     "n": "Đau hai bên, siết, không nôn, không chói mắt, không nặng thêm khi vận động: không có đặc điểm migraine. Migraine mạn cần ≥ 8 ngày/tháng có đặc điểm migraine (ICHD-3 2018 (TL-0480) mục 1.3, tr. 29). Chưa gắn nhãn trước khi cai (mục 1.3 ghi chú 5)."
+    },
+    {
+     "t": "U não hoặc tổn thương choán chỗ",
+     "n": "Đau kiểu cũ hơn 30 năm, không dấu thần kinh khu trú, đáy mắt không phù gai, không tiền sử ung thư (SNNOOP10 (Do 2019, TL-0476) mục Neurologic deficit, Papilledema, Neoplasm in history). Không có chỉ định hình ảnh."
+    },
+    {
+     "t": "Tổn thương thận, tiêu hóa, thiếu máu do NSAID dùng kéo dài (chưa đánh giá được vì bà từ chối lấy máu)",
+     "n": "Nữ trên 60 tuổi, gầy yếu, dùng NSAID nhiều năm, thượng vị rát: nhóm nguy cơ cao (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 197–199). Không có công thức máu và creatinin nên chưa loại trừ; ghi vào hồ sơ để hỏi lại."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích: đau đầu hằng ngày chủ yếu do viên thuốc xương khớp uống kéo dài (đau đầu do lạm dụng thuốc) trên nền đau đầu căng thẳng; khám chưa thấy dấu hiệu nguy hiểm",
+     "v": "c",
+     "n": "Giáo dục, tư vấn là bước đầu, làm được ở tuyến cơ sở khi người bệnh lạm dụng thuốc giảm đau đơn giản, không có bệnh tâm thần nặng (EAN 2020 (TL-0473) PICO 3, tr. 5; Box 3, tr. 10; ICHD-3 2018 (TL-0480) mục 8.2 Comments, tr. 122). EAN không có phần riêng cho người ≥ 75 tuổi: áp dụng tương tự, theo sát hơn."
+    },
+    {
+     "t": "Ngừng ngay diclofenac và mọi thuốc giảm đau uống hằng ngày tự mua, ngừng đột ngột tại nhà",
+     "v": "c",
+     "n": "Ngừng đột ngột hoặc hạn chế dùng được với thuốc giảm đau đơn giản (EAN 2020 (TL-0473) Box 3, tr. 10; PICO 5, tr. 8). Người cao tuổi, gầy yếu: tránh NSAID nếu có thể (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199; AGS Beers 2023 (TL-0022) Bảng 2). Lịch giảm dần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Báo trước 1–2 tuần đầu cai: đau đầu nặng hơn, buồn nôn, tim nhanh, bồn chồn, ngủ kém, thường 2–10 ngày, thuốc giảm đau khoảng 10 ngày; đây không phải bệnh mới",
+     "v": "c",
+     "n": "EAN 2020 (TL-0473) PICO 6, tr. 8: đau đầu cai, buồn nôn, nôn, hạ huyết áp, tim nhanh, mất ngủ, chán ăn, bồn chồn, lo âu; 2–10 ngày (trung bình 3,5), thuốc giảm đau khoảng 10 ngày."
+    },
+    {
+     "t": "Thuốc cứu cánh tuần đầu: paracetamol đơn chất 500–1.000 mg/lần khi đau nặng, tối đa < 3 g/ngày",
+     "v": "c",
+     "n": "EAN 2020 (TL-0473) PICO 6, tr. 9: acetaminophen 1.000 mg theo nhu cầu; QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199: người cao tuổi, gầy yếu: acetaminophen < 3 g/ngày. Bà nặng 44 kg: giới hạn theo cân nặng không có trong tài liệu đã tải (trần 2 g/ngày do người soạn chọn). Không dùng naproxen cứu cánh của EAN vì bà ≥ 75 tuổi, gầy."
+    },
+    {
+     "t": "Bà từ chối lấy máu: ghi nhận từ chối vào hồ sơ, giải thích vì sao cần (thuốc kéo dài ở người già có thể ảnh hưởng thận, dạ dày, máu), không ép; làm que nước tiểu; hẹn hỏi lại có người nhà",
+     "v": "c",
+     "n": "Theo dõi tai biến dạ dày, thận, máu; creatinin, điện giải đồ (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 2, tr. 196 và mục 3.3, tr. 199); NSAID mạn không kiểm soát tăng nguy cơ suy thận (KDIGO 2024 (TL-0308) sau Bảng 31, tr. S246). Thủ tục ghi nhận từ chối: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngừng tự truyền dịch ở nhà; uống đủ nước đun sôi, ăn uống bình thường; không nhờ truyền nước khi đau đầu",
+     "v": "c",
+     "n": "Tiêu chảy người lớn: bù nước uống là đủ khi chưa mất nước nặng (WHO AWaRe 2022 (TL-0018) chương 14, tr. 180); mất nước độ I uống được thì bù đường uống (QĐ 5642/2015 (TL-0038) mục 4.2.3a). Nguy cơ của truyền dịch tại nhà: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi ra chuyện nhà (lý do thật bà đến khám), lắng nghe, mời con gái Hoa vào cùng nghe kế hoạch; hẹn lần sau có con trai hoặc con dâu đi cùng",
+     "v": "c",
+     "n": "Người bệnh MOH phức tạp, có yếu tố tâm lý xã hội cần đội đa ngành (EAN 2020 (TL-0473) Box 3, tr. 10). Kỹ năng giao tiếp gia đình: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không chụp CT/MRI sọ; dặn các dấu hiệu phải đi khám ngay (đau sét đánh, yếu liệt, nói khó, nhìn đôi, sốt kèm cứng cổ, nôn ra máu, đi cầu phân đen, ngất)",
+     "v": "c",
+     "n": "Không cờ đỏ (SNNOOP10 (Do 2019, TL-0476) mục Older age (onset after 65 years), Pattern change or recent onset, Neurologic deficit). Nôn máu, phân đen là biểu hiện xuất huyết tiêu hóa trên (ESGE 2026 (TL-0189))."
+    },
+    {
+     "t": "Phát nhật ký đau đầu (vẽ vạch lên tờ lịch cũng được) ghi ngày đau và ngày uống thuốc; mang theo mọi vỏ hộp thuốc lần sau; hẹn tái khám sau 2 tuần, đánh giá lại ở mốc 2 tháng",
+     "v": "c",
+     "n": "EAN 2020 (TL-0473) PICO 7, tr. 9–10; Box 3: nhật ký giấy và tái khám sát hạn chế tái phát; thành công sau 2 tháng (PICO 3). Mốc 2 tuần do người soạn chọn."
+    },
+    {
+     "t": "Tiếp tục dùng thuốc xương khớp hoặc đổi sang NSAID/thuốc giảm đau tiệm khác dùng hằng ngày cho đỡ đau",
+     "v": "w",
+     "n": "Tiếp tục nuôi MOH (ICHD-3 2018 (TL-0480) mục 8.2.3.2, tr. 124; EAN 2020 (TL-0473) PICO 5). Người cao tuổi gầy yếu tránh NSAID (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199); AGS Beers 2023 (TL-0022) Bảng 2 tránh dùng mạn."
+    },
+    {
+     "t": "Cho truyền dịch hoặc kê 'thuốc bổ não, bổ máu' theo ý bà",
+     "v": "w",
+     "n": "Không có chỉ định trong tài liệu đã tải; củng cố niềm tin sai và trì hoãn việc ngừng thuốc giảm đau."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau đầu do lạm dụng thuốc giảm đau nhóm NSAID (diclofenac) và paracetamol (ICHD-3 mã 8.2.3.2, 8.2.3.1)",
+     "Nền: đau đầu căng thẳng mạn có ấn đau cơ quanh sọ (ICHD-3 mã 2.3.1)",
+     "Mất nước nhẹ sau tiêu chảy do uống nước không sạch, đã tự truyền dịch ở nhà 3 lần",
+     "Nguy cơ cao do NSAID kéo dài ở nữ 79 tuổi gầy yếu: chưa đánh giá thận, máu, dạ dày vì bà từ chối lấy máu",
+     "Stress gia đình, mất ngủ, ăn kém (lý do thật đến khám)"
+    ],
+    "phan_tich_chan_doan": [
+     "Đau đầu khoảng 26 ngày/tháng, diclofenac khoảng 25 ngày/tháng hơn 3 năm: vượt ngưỡng ≥ 15 ngày/tháng trong hơn 3 tháng (ICHD-3 2018 (TL-0480) mục 8.2.3.2, tr. 124). Bà coi đó là 'thuốc xương khớp' nên chỉ kể khi được hỏi cụ thể tên thuốc, số viên, số ngày.",
+     "Nền là đau đầu căng thẳng (ICHD-3 mục 2.3, tr. 37), không giống migraine; có từ 45 tuổi nên không phải đau đầu mới ở tuổi cao, không cờ đỏ, đáy mắt bình thường nên không cần CT/MRI (SNNOOP10 (Do 2019, TL-0476) mục Older age, Discussion).",
+     "Lý do thật là chuyện nhà, chỉ lộ khi được hỏi ở nhà có chuyện gì buồn; bà mong được nằm viện cho yên nhà."
+    ],
+    "phan_tich_xu_tri": [
+     "Giáo dục và ngừng thuốc lạm dụng, làm được ngoại trú (EAN 2020 (TL-0473) PICO 3, 5; Box 3, tr. 10). Thuốc cứu cánh: paracetamol đơn chất, trần < 3 g/ngày (QĐ 361/2014); EAN còn nêu naproxen, ca không dùng NSAID.",
+     "Từ chối xét nghiệm: tôn trọng, ghi nhận, làm những gì bà đồng ý, hẹn hỏi lại, dặn dấu hiệu chảy máu tiêu hóa."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Diclofenac 50 mg (thuốc xương khớp mua ở tiệm) và mọi thuốc giảm đau tự mua — NGỪNG",
+      "ham_luong": "Viên 50 mg",
+      "lieu": "Ngừng hoàn toàn",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Triệu chứng cai thường 2–10 ngày, thuốc giảm đau khoảng 10 ngày",
+      "ghi_chu": "EAN 2020 (TL-0473) Box 3, tr. 10; PICO 6, tr. 8. QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199: người cao tuổi, gầy yếu tránh NSAID nếu có thể."
+     },
+     {
+      "thuoc": "Paracetamol (đơn chất) — thuốc cứu cánh",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1–2 viên/lần (500–1.000 mg), cách nhau ít nhất 6 giờ, chỉ khi đau nặng; tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, khi đau nặng không chịu nổi",
+      "so_ngay": "Chỉ 7 ngày đầu",
+      "ghi_chu": "EAN 2020 (TL-0473) PICO 6, tr. 9 (1.000 mg theo nhu cầu); QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199 (< 3 g/ngày ở người cao tuổi gầy yếu). Trần 2 g/ngày là mức thận trọng do người soạn chọn cho bà nặng 44 kg; liều theo cân nặng: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Đau đầu hằng ngày của bà chủ yếu do viên thuốc xương khớp uống nhiều năm; ngừng viên thuốc là cách chữa chính (EAN 2020 (TL-0473) PICO 3).",
+     "Ngừng diclofenac từ hôm nay (EAN 2020, Box 3), kể cả thuốc đau mua ở tiệm. Vài ngày đầu đau nặng hơn, buồn nôn, bồn chồn là thường, qua trong 2–10 ngày (EAN PICO 6, tr. 8). Đau nặng không chịu nổi mới uống paracetamol, tối đa 4 viên mỗi ngày.",
+     "Không nhờ cô Tám truyền nước nữa; uống nước đun sôi, ăn cháo, canh. Mỗi ngày vạch lên tờ lịch ngày đau và ngày uống thuốc; mang mọi vỏ hộp thuốc lần sau.",
+     "Bà chưa muốn lấy máu thì không ép, lần sau có con gái đi cùng sẽ bàn lại vì dùng thuốc xương khớp lâu năm cần xem thận, dạ dày, máu. Tái khám sau 2 tuần (EAN 2020) với con gái hoặc con trai (EAN PICO 7, tr. 9–10)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần, bà nói 'không đỡ'",
+   "tiep_don": "Bà Bảy tái khám đúng hẹn sau hai tuần, đi một mình bằng xe ôm vì con gái bận. Bà nói thuốc 'không hợp', vẫn đau đầu gần mỗi ngày, mệt hơn và hay choáng khi đứng dậy. Sinh hiệu: HA 122/72 mmHg, mạch 84 l/p, nhiệt 36,8 °C, nhịp thở 17 l/p, SpO₂ 97%, cân nặng 43,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Bảy bị giữ nằm viện 'để cai thuốc cho chắc' dù không có tiêu chuẩn nhập viện: cai thuốc giảm đau đơn giản ngoại trú thành công tương đương nội trú (EAN 2020 (TL-0473) Box 3, tr. 10). Bà ở viện vài ngày, con dâu lại phàn nàn tiền viện, ra về bà vẫn không có ai trong nhà giữ thuốc hộ và không hiểu vì sao ở nhà bà lại tìm thuốc.",
+    "theo_doi": "Bà Bảy chỉ được nhắc 'cố bỏ thuốc, đau thì về' mà không ai hỏi bà đã mua thuốc gì thay, vì sao bỏ dở, ở nhà ai giúp. Bà quay lại viên giảm đau tiệm đưa, tiếp tục mệt và choáng khi đứng mà không ai đo huyết áp tư thế hay hỏi tiếp. Chẩn đoán MOH dễ bị cho là 'sai' vì đau không đỡ, trong khi nguyên nhân là chưa ngừng thuốc (ICHD-3 2018 (TL-0480) mục 1.3 ghi chú 5; EAN 2020 (TL-0473) PICO 3, tr. 5)."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi nghe lời bác sĩ rồi mà đầu vẫn đau hoài, chỉ đỡ chút xíu. Mấy hôm nay đứng lên là choáng. Chắc thuốc này không hợp với tôi.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "122/72",
+    "nhiet": "36,8",
+    "nhip_tho": 17,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đã bỏ thuốc theo dặn mà đầu vẫn đau gần mỗi ngày, mệt hơn, choáng khi đứng. Bà nghĩ thuốc không hợp.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám lượt 2: không đỡ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bỏ diclofenac được 4 ngày: ngày 2–3 đau dữ, buồn nôn, bồn chồn. Ngày thứ 5 con dâu nói 'bà làm bộ, bỏ thuốc mà than hoài', bà tủi, ra tiệm xin thuốc đau. Có dùng paracetamol 500 mg 1 viên khi đau nặng theo dặn, vài lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bỏ dở vì áp lực gia đình"
+    },
+    {
+     "id": "thuoc_moi",
+     "noi_dung": "Tiệm đưa viên 'giảm đau hạ sốt' hai thành phần (ibuprofen 200 mg + paracetamol 325 mg theo vỏ vỉ), bà uống 2–3 viên mỗi ngày, 10 trong 14 ngày vừa qua; bà nghĩ 'khác thuốc cũ nên không sao'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bà có uống thuốc gì không' thì bà đáp 'tôi bỏ thuốc xương khớp rồi'. Chỉ kể và đưa vỏ vỉ khi bác sĩ hỏi cụ thể từ hôm khám trước có mua hay uống thuốc giảm đau nào khác không, mỗi ngày mấy viên.",
+     "k": 1,
+     "y": "Đổi sang thuốc khác cùng nhóm: vẫn lạm dụng thuốc, không phải thất bại điều trị"
+    },
+    {
+     "id": "nhat_ky",
+     "noi_dung": "Tờ lịch bà vạch: 13 trong 14 ngày có đau đầu, mức 3–5/10, 10 ngày có uống thuốc giảm đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số ngày đau và ngày dùng thuốc"
+    },
+    {
+     "id": "truyen_lai",
+     "noi_dung": "Ngày thứ 6 đau dữ, bà nhờ cô Tám truyền thêm 1 chai nước biển kèm thuốc bổ, mất 50 nghìn. Sau đó bà 'khỏe hơn vài giờ'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp tục tự truyền dịch"
+    },
+    {
+     "id": "gia_dinh2",
+     "noi_dung": "Con trai Sơn còn giận vợ, ít nói với bà; con gái Hoa bận cháu nhỏ chưa về được. Bà tủi, ăn khoảng nửa chén cơm mỗi bữa, ngủ 4 giờ, đau đầu nặng hơn khi nghĩ chuyện nhà. Không muốn chết, không nghĩ làm hại bản thân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố tâm lý xã hội nuôi đau đầu"
+    },
+    {
+     "id": "trieu_chung_moi",
+     "noi_dung": "Hơn 2 tuần nay mệt, leo ba bậc thềm là hụt hơi, đứng dậy nhanh thì choáng, hồi hộp nhẹ. Không ngất, không đau ngực. Ăn ít. Vẫn rát thượng vị sau uống thuốc. Không nôn ra máu; bà không để ý màu phân, nhìn không thấy đen hay có máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mệt, choáng khi đứng: cần nghĩ tới thiếu máu hoặc mất nước"
+    },
+    {
+     "id": "khong_co_do",
+     "noi_dung": "Kiểu đau vẫn y như cũ: hai bên, âm ỉ, không đổi tính chất. Không sét đánh, không sốt, không yếu liệt, không nói khó, không nhìn đôi, không đau hàm khi nhai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không cờ đỏ, loại trừ chẩn đoán sai"
+    },
+    {
+     "id": "tu_choi2",
+     "noi_dung": "Vẫn sợ lấy máu. Hôm nay chỉ mang 100 nghìn. Nếu có con gái Hoa đi cùng và con gái trả tiền thì bà nghĩ lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm máu lần hai"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt, gầy (43,5 kg). Niêm mạc mắt nhợt rõ hơn lượt trước, lòng bàn tay nhợt, móng không lõm. Da khô, không phù.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 122/72, mạch 84 l/p. Đứng 3 phút: HA 108/66, mạch 100 l/p, bà choáng nhẹ, phải vịn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn thượng vị đau nhẹ, không phản ứng thành bụng, không khối.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Cơ thắt hậu môn bình thường, không khối, không trĩ độ cao. Găng dính phân vàng nâu, không đen, không máu.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Tỉnh, định hướng đúng, nói chậm, khí sắc trầm nhẹ, hay tủi thân. Ăn ngủ kém. Không ý nghĩ tự hại, không hoang tưởng, không ảo giác. Nhận thức đại cương bình thường.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "a",
+     "r": "Tỷ trọng 1.020 · Protein vết · Hồng cầu, bạch cầu, nitrit, glucose, ceton âm tính.",
+     "n": "Không thay thế creatinin; tiêu chí chỉ định que nước tiểu cho người dùng NSAID: không có trong tài liệu đã tải."
+    },
+    "fit": {
+     "v": "a",
+     "r": "FIT định lượng 6 µg Hb/g phân (âm tính).",
+     "n": "FIT âm tính không loại trừ mất máu dạ dày mạn (BSG 2021 (kho cũ) khuyến cáo 10: chưa đủ cơ sở dùng FIT ở thiếu máu thiếu sắt)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Bà chưa đồng ý lấy máu hôm nay; hẹn lần sau có con gái đi cùng. (Công thức máu)",
+     "n": "Mệt, nhợt, choáng khi đứng, dùng NSAID nhiều năm: nên làm công thức máu (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 2, tr. 196: theo dõi tai biến máu). Bà từ chối lần hai: ghi nhận, giải thích, hẹn."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Bà chưa đồng ý lấy máu hôm nay; hẹn lần sau. (Ure, creatinin, eGFR)",
+     "n": "QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199: theo dõi creatinin và điện giải đồ ở người cao tuổi gầy yếu dùng NSAID."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau đầu do lạm dụng thuốc giảm đau (NSAID, nay đổi sang ibuprofen + paracetamol) chưa cai được vì bà vẫn dùng thuốc, nền đau đầu căng thẳng mạn",
+     "ok": 1,
+     "n": "Hai thuốc không opioid cộng lại ≥ 15 ngày/tháng vẫn xếp 8.2.3 (ICHD-3 2018 (TL-0480) mục 8.2.3 Comments, tr. 123). Bà chỉ bỏ 4 ngày rồi đổi thuốc nên chưa phải 'không đáp ứng cai'. Đau không đỡ nhưng cai chưa thành thì chưa bác được MOH (mục 1.3 ghi chú 5)."
+    },
+    {
+     "t": "Thiếu máu (nghi), có thể do mất máu tiêu hóa mạn liên quan NSAID, và/hoặc giảm thể tích tuần hoàn; chưa xác nhận vì bà từ chối lấy máu",
+     "ok": 1,
+     "n": "Niêm mạc, lòng bàn tay nhợt; mệt, hụt hơi; choáng khi đứng, mạch tăng 16 l/p; NSAID kéo dài ở nữ gầy yếu (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 197–199). Chưa có công thức máu nên chỉ là nghi ngờ, ghi hồ sơ."
+    },
+    {
+     "t": "U não hoặc tổn thương choán chỗ",
+     "n": "Không dấu thần kinh khu trú, đáy mắt không phù gai, kiểu đau không đổi (SNNOOP10 (Do 2019, TL-0476) mục Neurologic deficit, Papilledema)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi lại thuốc cụ thể từ lần khám trước, xem nhật ký và vỏ vỉ, trước khi kết luận 'thất bại điều trị'; xác định bà đã đổi sang ibuprofen + paracetamol",
+     "v": "c",
+     "n": "Bà chưa ngừng thuốc nên chưa đáp ứng; nhiều ca 'không đỡ' do chưa cai thật (ICHD-3 2018 (TL-0480) mục 1.3 ghi chú 5; EAN 2020 (TL-0473) PICO 3, tr. 5)."
+    },
+    {
+     "t": "Giữ chẩn đoán MOH, giải thích lại; ngừng cả viên hai thành phần và mọi thuốc giảm đau uống hằng ngày; nhờ con gái Hoa giữ hoặc bỏ thuốc trong nhà, không mua thuốc ở tiệm",
+     "v": "c",
+     "n": "EAN 2020 (TL-0473) PICO 3, tr. 5: người chưa dừng được sau lời khuyên cần chuyển chuyên khoa; ở bà nguyên nhân sửa được (áp lực nhà, thuốc sẵn ở tiệm) nên thử lại một lần có người nhà giúp là lựa chọn của ca, cả hai cách đều chấp nhận. NSAID ở người cao tuổi gầy yếu: tránh (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199)."
+    },
+    {
+     "t": "Mời con gái Hoa và con trai Sơn (hoặc con dâu) gặp bác sĩ lần sau, giải thích để cả nhà cùng giúp bà bỏ thuốc; không đổ lỗi cho ai",
+     "v": "c",
+     "n": "Người bệnh phức tạp (gia đình, tâm lý) cần đội đa ngành xử trí (EAN 2020 (TL-0473) Box 3, tr. 10). Kỹ năng hòa giải gia đình: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Khám huyết áp tư thế, niêm mạc, thăm trực tràng; nói rõ với bà vì sao nên lấy máu (mệt, choáng, nhợt, dùng thuốc lâu); ghi nhận bà từ chối lần hai, không ép, hẹn lấy máu lần sau có con gái đi cùng",
+     "v": "c",
+     "n": "Theo dõi tai biến dạ dày, thận, máu; creatinin, điện giải (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 2, tr. 196; mục 3.3, tr. 199). Nôn máu, phân đen: xuất huyết tiêu hóa trên (ESGE 2026 (TL-0189)). Quy trình ghi nhận từ chối: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngừng truyền dịch tại nhà, bù nước và ăn uống đủ; dặn nôn ra máu, đi cầu phân đen, choáng ngất, đau ngực thì đi cấp cứu ngay",
+     "v": "c",
+     "n": "Không có chỉ định truyền dịch trong tài liệu đã tải; mất nước uống được thì bù đường uống (WHO AWaRe 2022 (TL-0018) chương 14, tr. 180; QĐ 5642/2015 (TL-0038) mục 4.2.3a)."
+    },
+    {
+     "t": "Hẹn tái khám 2 tuần, có người nhà đi cùng, mang nhật ký và lấy máu; đánh giá thành công ở mốc 2 tháng sau khi ngừng thuốc",
+     "v": "c",
+     "n": "EAN 2020 (TL-0473) PICO 7, tr. 9–10 (nhật ký và theo dõi sát) và PICO 3, tr. 4. Mốc 2 tuần do người soạn chọn."
+    },
+    {
+     "t": "Chuyển chuyên khoa đau đầu ngay vì đã không dừng được sau lời khuyên",
+     "v": "a",
+     "n": "EAN 2020 (TL-0473) PICO 3, tr. 5: người chưa dừng được sau lời khuyên cần chuyển chuyên khoa. Ở bà nguyên nhân là áp lực nhà và thuốc mua lại, thử lại một lần có người nhà giúp là hợp lý hơn; chấp nhận cả hai."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau đầu do lạm dụng thuốc giảm đau không opioid (diclofenac, sau đó ibuprofen + paracetamol) chưa cai được; nền đau đầu căng thẳng mạn",
+     "Nghi thiếu máu và/hoặc giảm thể tích tuần hoàn, nghi liên quan NSAID kéo dài (chưa xác nhận vì từ chối lấy máu)",
+     "Stress gia đình, khí sắc trầm nhẹ, ăn ngủ kém",
+     "Tiếp tục tự truyền dịch tại nhà"
+    ],
+    "phan_tich_chan_doan": [
+     "'Không đỡ' có bốn khả năng cần đi lần lượt: sai chẩn đoán, sai thuốc, không tuân thủ, biến chứng. Cờ đỏ vẫn âm tính, kiểu đau không đổi nên không nghĩ sai chẩn đoán (SNNOOP10 (Do 2019, TL-0476) Discussion); bà chỉ bỏ thuốc 4 ngày rồi đổi sang viên khác cùng nhóm nên là không tuân thủ, không phải đề kháng điều trị.",
+     "Mệt, nhợt, choáng đứng, mạch tăng 16 l/p khi đứng ở người dùng NSAID nhiều năm: phải nghĩ tới thiếu máu, mất máu tiêu hóa mạn, mất thể tích hoặc suy giảm chức năng thận (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 197–199; KDIGO 2024 (TL-0308) Bảng 31, tr. S246). Thiếu xét nghiệm máu nên chưa xác nhận."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngừng thuốc kể cả viên đổi tên, có người nhà giúp là bước chính; chuyển chuyên khoa ngay là cách chấp nhận (EAN 2020 (TL-0473) PICO 3, tr. 5). Tôn trọng từ chối lấy máu, theo dõi bằng khám và hẹn sát."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Viên ibuprofen + paracetamol (tiệm đưa), diclofenac và mọi thuốc giảm đau tự mua — NGỪNG",
+      "ham_luong": "Viên 200 mg + 325 mg; viên 50 mg",
+      "lieu": "Ngừng hoàn toàn",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Triệu chứng cai thường 2–10 ngày",
+      "ghi_chu": "EAN 2020 (TL-0473) PICO 6, tr. 8; QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199."
+     }
+    ],
+    "dan_do": [
+     "Đầu bà chưa đỡ vì viên mới mua cũng là thuốc giảm đau cùng nhóm; bỏ hẳn thì đau đầu mới giảm dần, thường sau 2 tháng (EAN 2020 (TL-0473) PICO 3, 5).",
+     "Nhờ con Hoa mang hết thuốc giảm đau trong nhà đi; đừng mua thuốc đau ở tiệm. Đau nặng không chịu nổi thì dùng paracetamol, tối đa 4 viên mỗi ngày.",
+     "Nôn ra máu, đi cầu phân đen, choáng ngất, đau ngực, khó thở: đi cấp cứu ngay.",
+     "Hẹn tái khám sau 2 tuần, mang nhật ký (EAN 2020 (TL-0473) PICO 7, tr. 9–10)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 2 tuần nữa, đỡ ít, bà đồng ý lấy máu",
+   "tiep_don": "Bà Bảy tái khám lần ba, con gái Hoa đi cùng, con trai Sơn đứng ngoài cửa. Bà đã bỏ hẳn thuốc đau, đau đầu nhẹ hơn nhưng vẫn gần mỗi ngày; mệt nhiều, hụt hơi. Hôm nay bà đồng ý lấy máu. Sinh hiệu: HA 118/70 mmHg, mạch 86 l/p, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 97%, cân nặng 43 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Bảy bị giữ nằm viện, truyền máu khi Hb 96 g/L, huyết động ổn, không chảy máu đang diễn ra. Truyền máu chỉ hạn chế cho thiếu máu có triệu chứng; điều trị cơ bản là sắt và tìm nguyên nhân (BSG 2021 (kho cũ) khuyến cáo 17, 19). Bà tốn tiền, nằm viện xa nhà, nội soi vẫn phải làm.",
+    "theo_doi": "Bà Bảy được cho 'thuốc bổ máu' rồi về, không hẹn nội soi. Khoảng một phần ba nam giới và phụ nữ mãn kinh bị thiếu máu thiếu sắt có tổn thương thực thể, thường ở đường tiêu hóa (BSG 2021 (kho cũ) phần Tóm tắt, khuyến cáo 11). Bà sẽ bớt mệt vài tuần nhờ sắt, nhưng nguyên nhân mất máu chưa được tìm thấy và thận chưa được theo dõi, mà bà là người rất ngại quay lại viện."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi bỏ thuốc rồi, đầu vẫn đau nhưng nhẹ hơn. Mệt quá, đi vài bước là hụt hơi. Con Hoa nói bác sĩ lấy máu thử đi, tôi chịu rồi.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "118/70",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đã bỏ hẳn thuốc đau, đầu còn đau nhẹ gần mỗi ngày. Mệt nhiều, hụt hơi. Đồng ý lấy máu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám lượt 3"
+    },
+    {
+     "id": "cai_thuoc",
+     "noi_dung": "Từ hôm khám trước con Hoa đem hết thuốc đau đi, bà không mua nữa. Dùng paracetamol 500 mg 1 viên, 5 lần trong 14 ngày. Nhật ký: 10 trong 14 ngày vừa qua có đau đầu, mức 2–3/10, so với 13 ngày trước đó. Không còn buồn nôn, bồn chồn như những ngày đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã cai thuốc, đỡ ít (đúng thời gian dự kiến)"
+    },
+    {
+     "id": "gia_dinh3",
+     "noi_dung": "Con Hoa về ở với bà một tuần, nói chuyện với con trai và con dâu; thằng Sơn xin lỗi mẹ và đi cùng hôm nay. Bà đỡ buồn, ăn được cả chén cháo. Con Lụa chưa đi cùng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguyên nhân thật được giải tỏa một phần"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Mệt nhiều hơn 4 tuần nay, leo năm bậc thềm là phải nghỉ, choáng khi đứng nhanh, hồi hộp. Nước tiểu ít hơn trước, 3–4 lần mỗi ngày, vàng đậm. Vẫn rát thượng vị. Không nôn ra máu, không đi cầu phân đen hay có máu, không đau ngực, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng thiếu máu, thể tích, thận"
+    },
+    {
+     "id": "dong_y_mau",
+     "noi_dung": "Đồng ý lấy máu một lần vì con Hoa ngồi cạnh và thằng Sơn trả tiền (mang 700 nghìn); xin nằm lấy, lấy ít ống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đồng ý xét nghiệm máu, quyền tự quyết được tôn trọng"
+    },
+    {
+     "id": "khong_co_do",
+     "noi_dung": "Đau đầu không đổi tính chất, không sét đánh, không sốt, không yếu liệt, không nói khó, không nhìn đôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không cờ đỏ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, gầy (43 kg). Niêm mạc mắt nhợt rõ, lòng bàn tay nhợt, da khô.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 120/70, mạch 86 l/p. Đứng 3 phút: HA 110/66, mạch 98 l/p, choáng nhẹ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không có dấu thần kinh khu trú; đi vững.",
+     "k": 0,
+     "hien": "Tỉnh, không liệt, đi chậm nhưng vững."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 96 g/L · MCV 72 fL · BC 6,8 G/L · TC 420 G/L",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 62.0,
+      "neu": 4.22,
+      "lym_pct": 28.0,
+      "lym": 1.9,
+      "mono_pct": 7.0,
+      "mono": 0.48,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.17,
+      "hgb": 96,
+      "hct": 0.3,
+      "mcv": 72.0,
+      "mch": 23.0,
+      "mchc": 320,
+      "rdw": 17.5,
+      "plt": 420
+     },
+     "n": "Thiếu máu hồng cầu nhỏ, tiểu cầu tăng phản ứng, gợi ý thiếu sắt."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 9,6 mmol/L · Creatinin 118 µmol/L · eGFR 40 mL/ph/1,73m²",
+     "bang": {
+      "ure": 9.6,
+      "creat": 118,
+      "egfr": 40
+     },
+     "n": "eGFR 40 sau tiêu chảy, mất nước và NSAID dài ngày. Một giá trị bất thường chưa xác nhận bệnh thận mạn: cần lặp ≥ 3 tháng (KDIGO 2024 (TL-0308) Practice Point 1.1.3.1, 1.1.3.2; Bảng 1)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 136 · K 4,6 · Cl 101 mmol/L",
+     "bang": {
+      "na": 136,
+      "k": 4.6,
+      "cl": 101
+     },
+     "n": "Chưa rối loạn điện giải (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199)."
+    },
+    "ferritin_sat": {
+     "v": "e",
+     "r": "Ferritin 9 ng/mL · sắt huyết thanh 5 µmol/L · bão hòa transferrin 7%",
+     "n": "Xác nhận thiếu sắt trước khi tìm nguyên nhân (BSG 2021 (kho cũ) khuyến cáo 4: ferritin là chỉ dấu hữu ích nhất)."
+    },
+    "noi_soi": {
+     "v": "u",
+     "r": "Chưa làm hôm nay: hẹn nội soi dạ dày–tá tràng trong tuần tới, có người nhà đi cùng, nhịn đói sáng hôm đó.",
+     "n": "BSG 2021 (kho cũ) khuyến cáo 7, 11: thiếu máu thiếu sắt mới ở nữ mãn kinh cần nội soi dạ dày và đại tràng; khuyến cáo 29: cân nhắc lợi hại ở người nhiều bệnh nền."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thiếu máu thiếu sắt hồng cầu nhỏ (Hb 96 g/L, MCV 72 fL, ferritin 9 ng/mL), nghi mất máu tiêu hóa mạn liên quan NSAID dùng nhiều năm; cần nội soi tìm nguyên nhân",
+     "ok": 1,
+     "n": "Nữ mãn kinh thiếu máu thiếu sắt: khoảng một phần ba có tổn thương thực thể, thường ở đường tiêu hóa (BSG 2021 (kho cũ) phần Tóm tắt, khuyến cáo 2, 11). NSAID kéo dài ở nữ > 60 tuổi là nguy cơ cao (QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 197–199)."
+    },
+    {
+     "t": "Đau đầu do lạm dụng thuốc giảm đau (NSAID) đang cai, chưa đến 2 tháng; nền đau đầu căng thẳng mạn",
+     "ok": 1,
+     "n": "Đỡ ít sau 4 tuần từ lượt đầu nhưng chỉ mới cai thật khoảng 2 tuần; triệu chứng cai thuốc giảm đau thường khoảng 10 ngày và thành công đánh giá ở 2 tháng (EAN 2020 (TL-0473) PICO 3, tr. 4; PICO 6, tr. 8). Nếu sau cai không đỡ, MOH có thể không đúng (ICHD-3 2018 (TL-0480) mục 1.3 ghi chú 5)."
+    },
+    {
+     "t": "eGFR giảm (40 mL/ph/1,73m²), chưa phân biệt tổn thương thận cấp hay bệnh thận mạn",
+     "ok": 1,
+     "n": "Không coi là mạn khi chỉ có một giá trị bất thường, có thể do mất nước và NSAID; cần đo lại sau ≥ 3 tháng (KDIGO 2024 (TL-0308) Practice Point 1.1.3.2, Bảng 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích kết quả: thiếu máu thiếu sắt và thận đang yếu đi vì thuốc xương khớp dùng nhiều năm; khen bà đã cai được; đau đầu sẽ còn đỡ thêm trong tháng tới, đánh giá lại ở mốc 2 tháng; ghi nhận bà tự đồng ý lấy máu",
+     "v": "c",
+     "n": "EAN 2020 (TL-0473) PICO 3, tr. 4 và Box 3, tr. 10 (thành công sau 2 tháng). KDIGO 2024 (TL-0308) phần thuốc không kê đơn, sau Bảng 31, tr. S246: NSAID mạn có nguy cơ suy thận, nên khuyên tránh."
+    },
+    {
+     "t": "Sắt uống 1 viên mỗi ngày (sắt sulfat, fumarat hoặc gluconat), bắt đầu ngay, không chờ nội soi; kiểm công thức máu sau 4 tuần",
+     "v": "c",
+     "n": "BSG 2021 (kho cũ) khuyến cáo 17 (không trì hoãn sắt khi chờ khảo sát), 18 (1 viên/ngày; không dung nạp thì cách ngày), 20 (theo dõi 4 tuần), 5 (Hb tăng ≥ 10 g/L trong 2 tuần gợi ý thiếu sắt). Hàm lượng sắt nguyên tố: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn nội soi dạ dày–tá tràng và nội soi đại tràng tìm nguyên nhân mất máu, sau khi bàn với bà và người nhà về lợi hại; nếu bà không chịu nội soi đại tràng thì bàn CT đại tràng",
+     "v": "c",
+     "n": "BSG 2021 (kho cũ) khuyến cáo 7, 11 (nội soi dạ dày và đại tràng đầu tay; CT đại tràng là lựa chọn khi không hợp), 29 (cân nhắc lợi hại ở người nhiều bệnh nền, thể trạng yếu)."
+    },
+    {
+     "t": "Ngừng hẳn mọi NSAID (kể cả thuốc xương khớp, thuốc tiệm); đau gối dùng paracetamol đơn chất tối đa < 3 g/ngày; không dùng thuốc, thảo dược không rõ",
+     "v": "c",
+     "n": "QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199 (người cao tuổi, gầy yếu, bệnh thận: acetaminophen < 3 g/ngày). KDIGO 2024 (TL-0308) Bảng 31 (acetaminophen thay NSAID), Practice Point 4.1.3."
+    },
+    {
+     "t": "Lặp creatinin và điện giải sau 2–4 tuần khi đã ngừng NSAID và uống đủ nước; lặp lại ≥ 3 tháng mới kết luận có bệnh thận mạn hay không",
+     "v": "c",
+     "n": "KDIGO 2024 (TL-0308) Practice Point 1.1.3.1, 1.1.3.2, Bảng 1 (≥ 3 tháng). Mốc 2–4 tuần do người soạn chọn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Mời con trai và con gái cùng nghe kế hoạch; hẹn tái khám 2 tuần mang nhật ký và kết quả nội soi; dặn nôn ra máu, phân đen, ngất, đau ngực thì đi cấp cứu",
+     "v": "c",
+     "n": "EAN 2020 (TL-0473) PICO 7, tr. 9–10; Box 3, tr. 10. Dấu hiệu chảy máu tiêu hóa trên: ESGE 2026 (TL-0189). Mốc 2 tuần do người soạn chọn."
+    },
+    {
+     "t": "Nhập viện truyền máu hoặc truyền sắt tĩnh mạch ngay hôm nay",
+     "v": "w",
+     "n": "Hb 96 g/L, huyết động ổn, không chảy máu đang diễn ra. Truyền máu chỉ hạn chế cho thiếu máu có triệu chứng; sắt tĩnh mạch khi sắt uống chống chỉ định, không hiệu quả hoặc không dung nạp (BSG 2021 (kho cũ) khuyến cáo 19, 21). Ngưỡng Hb truyền máu: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chỉ cho thuốc bổ máu rồi để bà về, không hẹn nội soi vì 'bà già yếu'",
+     "v": "h",
+     "n": "Bỏ sót nguyên nhân mất máu, trong đó có ung thư đường tiêu hóa (BSG 2021 (kho cũ) phần Tóm tắt, khuyến cáo 2, 7, 11); chỉ bỏ nội soi sau khi đã cân nhắc lợi hại với bà và gia đình (khuyến cáo 29)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Thiếu máu thiếu sắt hồng cầu nhỏ, nghi mất máu tiêu hóa mạn do NSAID dùng nhiều năm (Hb 96 g/L, MCV 72 fL, ferritin 9 ng/mL, bão hòa transferrin 7%)",
+     "eGFR 40 mL/ph/1,73m², chưa phân biệt tổn thương thận cấp hay bệnh thận mạn",
+     "Đau đầu do lạm dụng thuốc giảm đau (NSAID) đang cai, đỡ ít; nền đau đầu căng thẳng mạn (ICHD-3 mã 8.2.3.2, 2.3.1)",
+     "Mâu thuẫn gia đình được giải tỏa một phần"
+    ],
+    "phan_tich_chan_doan": [
+     "Cai thuốc thật khoảng 2 tuần, đau đầu giảm từ 13 xuống 10 ngày trong 14 ngày: đúng dự kiến (EAN 2020 (TL-0473) PICO 6, tr. 8); đánh giá thành công ở mốc 2 tháng (PICO 3, tr. 4); nếu không đỡ sau cai thì xem lại chẩn đoán (ICHD-3 2018 (TL-0480) mục 1.3 ghi chú 5).",
+     "eGFR 40 là một mốc đơn lẻ sau tiêu chảy, mất nước, NSAID: chưa gọi bệnh thận mạn khi chưa đủ 3 tháng (KDIGO 2024 (TL-0308) Practice Point 1.1.3.2). Bà từ chối lấy máu hai lần rồi tự đồng ý khi nhà đã nguôi: ghi nhận, giải thích, giữ hẹn, dặn dấu hiệu chảy máu."
+    ],
+    "phan_tich_xu_tri": [
+     "Sắt uống ngay và nội soi tìm nguyên nhân (BSG 2021 (kho cũ) khuyến cáo 11, 17, 18, 29); ngừng NSAID vĩnh viễn, lặp creatinin ≥ 3 tháng (QĐ 361/2014 mục 3.3, tr. 199; KDIGO 2024 Practice Point 1.1.3.2); không nhập viện, không truyền máu (BSG 2021 khuyến cáo 19)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sắt uống (sắt sulfat hoặc sắt fumarat hoặc sắt gluconat)",
+      "ham_luong": "1 viên chế phẩm có sẵn (hàm lượng sắt nguyên tố: không có trong tài liệu đã tải)",
+      "lieu": "1 viên mỗi ngày; nếu khó chịu dạ dày thì 1 viên cách ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi ngày một lần, giờ nhất định (cách xa trà đặc)",
+      "so_ngay": "Kiểm công thức máu sau 4 tuần, thời gian điều trị tiếp: không có trong tài liệu đã tải",
+      "ghi_chu": "BSG 2021 (kho cũ) khuyến cáo 18, 20. Thời điểm uống so với bữa ăn, ảnh hưởng của trà: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol (đơn chất) cho đau gối và đau đầu nặng",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1–2 viên/lần, cách nhau ít nhất 6 giờ; tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, khi đau nặng",
+      "so_ngay": "Chỉ khi cần; tính vào giới hạn số ngày dùng thuốc giảm đau (< 10 ngày/tháng)",
+      "ghi_chu": "QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3, tr. 199 (< 3 g/ngày); trần 2 g do người soạn chọn; KDIGO 2024 (TL-0308) Bảng 31; EAN 2020 (TL-0473) PICO 3, tr. 4."
+     }
+    ],
+    "dan_do": [
+     "Bà thiếu máu do thiếu sắt và thận yếu đi tạm thời, phần lớn do thuốc xương khớp dùng nhiều năm; không được dùng lại loại thuốc đó.",
+     "Uống sắt một viên mỗi ngày; phân có thể sẫm màu do sắt, nhưng nếu phân đen, bóng, nhão, hôi hoặc nôn ra máu thì đi cấp cứu ngay.",
+     "Nội soi dạ dày trong tuần tới, nhịn đói sáng hôm đó, con gái hoặc con trai đi cùng; sẽ bàn nội soi đại tràng sau. Xét nghiệm máu lặp lại sau vài tuần và sau 3 tháng. (BSG 2021 khuyến cáo 11)",
+     "Tái khám sau 2 tuần mang nhật ký và kết quả nội soi; đánh giá đau đầu lại ở mốc 2 tháng (EAN 2020 (TL-0473) PICO 3, 7)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau 4 tuần uống sắt, Hb của bà Bảy tăng khoảng 12 g/L (BSG 2021, khuyến cáo 5, 20); nội soi thấy viêm trợt nhiều ổ ở hang vị, một ổ loét nhỏ hành tá tràng (kịch bản minh họa, không chấm). Creatinin sau ngừng NSAID và uống đủ nước còn 98 µmol/L (eGFR khoảng 50); lặp lại ở mốc 3 tháng để xác nhận bệnh thận mạn hay không (KDIGO 2024 Practice Point 1.1.3.1). Đau đầu còn khoảng 6 ngày mỗi tháng sau 2 tháng cai. Biến chứng do bỏ sót: nhiều năm không ai hỏi bà đang uống thuốc xương khớp gì, không ai đo máu và thận cho một bà cụ gầy dùng NSAID mỗi ngày; xử trí đúng phát hiện khi còn hồi phục được.",
+ "nhieu": [
+  "Viên 'thuốc xương khớp' bà không coi là thuốc đau đầu: phải hỏi cụ thể tên thuốc, số viên mỗi ngày, số ngày mỗi tháng thì mới ra lạm dụng.",
+  "Tự truyền dịch ở nhà do y tá về hưu: chỉ kể khi hỏi ai chữa, có truyền nước hay tiêm gì; bà tin 'truyền nước cho khỏe'.",
+  "Từ chối lấy máu rồi đổi ý: ghi nhận, giải thích, không ép, làm những gì bà đồng ý, giữ hẹn có người nhà.",
+  "Lý do thật đến khám là chuyện nhà (con trai con dâu cãi nhau vì tiền thuốc): chỉ lộ khi hỏi ở nhà có chuyện gì buồn."
+ ],
+ "bai_hoc_bien": [
+  "Người cao tuổi đau đầu mạn: hỏi tên thuốc xương khớp, thuốc đau, thuốc tiệm trước khi nghĩ tới bệnh sọ não; đau đầu có từ trước và khám không cờ đỏ thì không cần chụp hình.",
+  "'Không đỡ' sau khuyên cai thuốc: kiểm tra bà đã thực sự ngừng chưa (đổi tên thuốc cùng nhóm), áp lực gia đình, thuốc sẵn ở nhà, trước khi đổi chẩn đoán hay chuyển tuyến.",
+  "Điểm gãy trong chuỗi: nhiều năm không ai hỏi thuốc xương khớp, không ai theo dõi creatinin và công thức máu."
+ ],
+ "diem_nho": [
+  "Ở người ≥ 75 tuổi tài liệu EAN 2020 không có phần riêng; ca áp dụng tương tự và theo sát hơn (Applicability Note): tránh NSAID cứu cánh (QĐ 361/2014, AGS Beers 2023), trần paracetamol thận trọng.",
+  "Thiếu máu thiếu sắt mới ở người mãn kinh cần nội soi dạ dày và đại tràng (BSG 2021 khuyến cáo 11); eGFR giảm một lần chưa là bệnh thận mạn (KDIGO 2024 Practice Point 1.1.3.2)."
+ ],
+ "nguon": [
+  "EAN 2020, hướng dẫn xử trí đau đầu do lạm dụng thuốc – TL-0473 – Tóm tắt; PICO 3 (tr. 4–5), PICO 4 (tr. 6–7), PICO 5 (tr. 7–8), PICO 6 (tr. 8–9), PICO 7 (tr. 9–10); Box 3 (tr. 10).",
+  "IHS ICHD-3 2018 – TL-0480 – mục 1.3 (ghi chú 5), 2.3 (tr. 37–38), 8.2, 8.2.3 và 8.2.3.1–8.2.3.2 (tr. 122–124).",
+  "Do TP và cs. 2019, danh sách cờ đỏ/cam SNNOOP10 – TL-0476 – mục Older age (onset after 65 years), Pattern change or recent onset, Neurologic deficit, Papilledema, Painkiller overuse.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp – TL-0286 – Phụ lục hướng dẫn sử dụng NSAID mục 2, 3.3 (tr. 196–200).",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2 (thuốc giảm đau, NSAID không chọn lọc COX-2 dạng uống).",
+  "KDIGO 2024, bệnh thận mạn – TL-0308 – Bảng 1, Practice Point 1.1.3.1, 1.1.3.2, 4.1.3, Bảng 31 (tr. S246).",
+  "BYT – QĐ 5642/QĐ-BYT 2015, Bệnh tiêu chảy do vi khuẩn – TL-0038 – mục 4.2.3a. WHO AWaRe 2022 – TL-0018 – chương 14 (tr. 180).",
+  "BSG 2021, Iron deficiency anaemia in adults (kho cũ tltk-10000-ca) – khuyến cáo 2, 4, 5, 7, 10, 11, 17–21, 28–30 và phần Tóm tắt. ESGE 2026, xuất huyết tiêu hóa trên do loét (TL-0189)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-11-29. Tài liệu đã đọc: TL-0473 (EAN 2020: Tóm tắt, PICO 3–7, Box 3), TL-0480 (ICHD-3: 1.3, 2.3, 8.2–8.3.1), TL-0476 (SNNOOP10), TL-0286 (QĐ 361/2014: Phụ lục NSAID mục 2, 3.3, Bảng liều), TL-0022 (Beers 2023 Bảng 2), TL-0308 (KDIGO 2024: Bảng 1, PP 1.1.3.1–1.1.3.2, 4.1.3, Bảng 31), TL-0038 (QĐ 5642 mục 4.2.3a), TL-0018 (AWaRe ch. 14), BSG 2021 IDA (kho cũ), TL-0189 (ESGE 2026).",
+  "Thiếu tài liệu đã tải: nguy cơ cụ thể của truyền dịch tại nhà; lịch giảm dần diclofenac; liều paracetamol theo cân nặng cho bà 44 kg (trần 2 g/ngày do người soạn chọn); thuốc dự phòng đau đầu căng thẳng; tiêu chuẩn viêm động mạch thái dương và chỉ định máu lắng ở người cao tuổi; hàm lượng sắt nguyên tố, thời gian điều trị sắt; thủ tục ghi nhận từ chối xét nghiệm; mốc lặp creatinin 2–4 tuần (người soạn chọn).",
+  "Mâu thuẫn nguồn: không có mục mới; dùng lại TK-0450, TK-0512, truyền dịch theo yêu cầu (w), từ chối xét nghiệm. Nội soi, kết cục là minh họa; eGFR 40 tính CKD-EPI 2021. EAN 2020 không có phần riêng ≥ 75 tuổi (Applicability Note)."
+ ]
+}
