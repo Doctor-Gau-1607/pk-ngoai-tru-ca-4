@@ -1,0 +1,639 @@
+{
+ "ma_ca": "TN-0285",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-11-29)",
+ "benh": "TN_viem_nieu_dao_STI",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Viêm niệu đạo / bệnh lây qua đường TD",
+  "chan_doan_phai_loai_tru": [
+   "Nhiễm khuẩn tiết niệu",
+   "Viêm TLT"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Công nhân may mặc",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh"
+ },
+ "benh_nhan": {
+  "ten": "Lương Minh Khoa",
+  "tuoi": 23,
+  "gioi": "Nam",
+  "nghe": "Công nhân may mặc (tổ cắt, hay khiêng cuộn vải, làm tăng ca)",
+  "can_nang": 58,
+  "chieu_cao": 167,
+  "xung_ho": "Bác sĩ gọi anh là 'anh Khoa'. Anh tự xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, hay lo xa, hay đọc mạng rồi tự chẩn đoán. Nói nhỏ và tránh nhìn thẳng khi đụng chuyện kín; chỉ kể khi được hỏi riêng, nhẹ nhàng, không phán xét. Bị hen từ nhỏ nên rất sợ 'bệnh nặng thêm'.",
+  "kieu_nhieu": "Sợ hãi quá mức: tay run, hỏi dồn 'có phải ung thư, HIV, vô sinh không bác sĩ', xin làm đủ thứ (siêu âm, chụp, xét nghiệm máu) cho yên tâm và xin 'kháng sinh uống cho chắc' nhưng không muốn nói vì sao. Trấn an chung chung ('không sao đâu') chỉ làm anh lo hơn; anh chỉ bình tĩnh khi bác sĩ nói rõ bệnh của anh là gì, chữa được ra sao, xét nghiệm nào thật sự cần, xét nghiệm nào không cần và vì sao.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c9946b",
+   "toc": "#15110d",
+   "kieuToc": "ngan",
+   "ao": "#4f6f8f",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "so"
+  }
+ },
+ "ly_do_kham": "Tức vùng háng trái 3 ngày, tiểu hơi rát",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (21 giờ tối thứ Sáu), kỹ thuật viên đã về: phòng khám không làm được xét nghiệm bằng máy (công thức máu, CRP, tổng phân tích nước tiểu, nhuộm Gram) và siêu âm; kéo theo không có X-quang, CT, nội soi. Mẫu máu, nước tiểu lấy tối nay gửi phòng xét nghiệm đối tác, kết quả chỉ có từ thứ Hai. Còn dùng được: khám lâm sàng, que thử nước tiểu do điều dưỡng Linh làm tại giường, bộ lấy mẫu gửi đi, tủ thuốc trực (ceftriaxon, lidocain 1%, doxycyclin, azithromycin, thuốc giảm đau). Bệnh viện huyện cách 15 km chỉ làm xét nghiệm và siêu âm giờ hành chính."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối thứ Sáu, sau ca tăng ca",
+   "tiep_don": "Nam 23 tuổi, công nhân may, đến phòng khám lúc 21 giờ tối thứ Sáu sau ca tăng ca, đi một mình vì tức vùng háng trái 3 ngày và tiểu hơi rát. Anh ngồi sát mép ghế, tay hơi run, hỏi nhỏ giọng. Sinh hiệu lúc tiếp đón: mạch 88 l/p, HA 122/76 mmHg, nhiệt độ 36,8 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Anh Khoa được chẩn đoán 'sái cơ do khiêng nặng', cho thuốc giảm đau, dặn nghỉ khiêng vật nặng; không hỏi chuyện tình dục, không kháng sinh. Anh đã có dịch niệu đạo khi vắt, bạch cầu esterase dương và phơi nhiễm không bao cao su, tình huống mà EAU 2026 mục 3.10.5 và WHO 2021 mục 7.4 khuyên điều trị ngay. Bệnh không được chữa tiếp tục lây cho bạn gái và có thể thành viêm mào tinh, hẹp niệu đạo, vô sinh (QĐ 5165/2021 mục 2.2.2; QĐ 5169/2021 mục 2.1.2), còn anh vẫn mất ngủ vì lo.",
+    "nhap_vien": "Anh Khoa bị giữ lại truyền kháng sinh theo dõi qua đêm vì 'nghi nhiễm trùng', dù không sốt và chưa biến chứng. BYT chỉ điều trị nội trú khi có biến chứng, chủ yếu ngoại trú (QĐ 5165/2021 mục 3.1); phác đồ chỉ là một mũi tiêm và thuốc uống. Anh càng tin mình bệnh nặng, mất ca sáng mai, tốn tiền, còn việc cần làm thật (báo bạn tình, HIV, giang mai) bị bỏ qua.",
+    "chuyen_tuyen": "Anh Khoa được chuyển bệnh viện huyện đêm nay 'để làm đủ xét nghiệm'. Bệnh viện huyện chỉ làm xét nghiệm giờ hành chính nên đến nơi vẫn không có kết quả ngay; WHO 2021 mục 7.4 khuyên điều trị theo hội chứng ngay trong ngày khám khi không có xét nghiệm phân tử cùng ngày. Anh mất cả đêm, tốn tiền, điều trị bị trễ, bệnh vẫn lây trong lúc chờ."
+   },
+   "loi_mo": "Bác sĩ ơi, mấy hôm nay em bị tức ở háng bên trái, chắc do em khiêng cuộn vải nặng quá bị sái hay thoát vị gì đó. Em còn đi tiểu hơi rát nữa. Bác sĩ cho em ít thuốc kháng sinh uống cho chắc đi, em lo lắm, mấy đêm rồi em không ngủ được.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "122/76",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Háng trái tức, ê, 3 ngày nay, từ sau tuần tăng ca khiêng cuộn vải 30–40 kg. Còn 5 ngày nay đi tiểu hơi rát cuối bãi và ngứa ngứa trong lỗ tiểu, nhất là buổi sáng. Em không thấy dịch chảy ra, không ố quần. Không tiểu nhiều lần, không tiểu gấp, không tiểu máu, không sốt, không đau bìu, không đau hông lưng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng niệu đạo nhẹ, không dịch tự chảy (không điển hình); tức háng một bên dễ bị gán cho khiêng nặng"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Cả tuần nay em tăng ca, ngày nào cũng bốc cuộn vải nặng lên kệ. Em nghĩ đau háng là do khiêng nặng, bị sái hay thoát vị.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Yếu tố khởi phát gây nhiễu: khiêng vật nặng chỉ là mốc thời gian anh gán cho"
+    },
+    {
+     "id": "di_ung_thuoc",
+     "noi_dung": "Em bị hen từ nhỏ, hay xịt Ventolin khi khó thở, chừng 2 lần một tuần, hết cơn là thôi, không dùng thuốc hen nào khác. Em không dị ứng thuốc nào, kể cả kháng sinh và thuốc tiêm. Em chưa uống hay mua kháng sinh nào cho lần này, chưa đi khám ở đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng (xịt hen), không dị ứng thuốc, chưa dùng kháng sinh trước"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Khoảng 16 ngày trước em có quan hệ một lần với một cô quen qua mạng tên Vy, không dùng bao cao su, chỉ đường âm đạo. Sau đó em về quê quan hệ với bạn gái em tên Thảo (quen 1 năm) 3 lần trong hai tuần, cũng không dùng bao. Thảo không thấy gì bất thường. Em không quan hệ đồng giới, không quan hệ hậu môn hay miệng. Em vẫn nhắn Zalo được cho Vy nhưng không dám nói gì.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Phơi nhiễm đường tình dục với hai bạn tình trong 60 ngày, không bao cao su",
+     "dieu_kien_lo": "Anh xấu hổ. Chỉ kể khi bác sĩ hỏi riêng, nhẹ nhàng, về quan hệ tình dục, bạn tình, bao cao su (có hứa giữ kín). Hỏi chung 'có gì khác không' thì anh nói không."
+    },
+    {
+     "id": "ly_that",
+     "noi_dung": "Thật ra em sợ mình bị bệnh xã hội. Bạn cùng phòng nói triệu chứng này giống bệnh lậu, 'uống kháng sinh là hết'. Em đọc mạng thấy còn có HIV, vô sinh, em sợ lắm. Em xin kháng sinh uống để khỏi phải xét nghiệm, khỏi nói với ai. Em còn sợ tiêm.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật đến khám: muốn kháng sinh, sợ bệnh lây qua đường tình dục, sợ tiêm",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng vì sao anh nghĩ cần kháng sinh hay anh đang lo điều gì nhất, và tỏ ra không phán xét."
+    },
+    {
+     "id": "trieu_chung_khac",
+     "noi_dung": "Mắt em không đỏ, khớp không đau, họng không đau, da không nổi ban, không có vết loét hay mụn nước nào ở dương vật hay miệng. Em chưa từng bị bệnh xã hội, chưa từng xét nghiệm HIV.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng ngoài niệu đạo, không loét, chưa từng xét nghiệm HIV"
+    },
+    {
+     "id": "thao",
+     "noi_dung": "Thảo ở quê cách đây 200 km, hai tuần em mới gặp một lần. Em sợ nói ra Thảo bỏ em. Nếu bác sĩ bảo cần thì em sẽ nói.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bạn tình chính ở xa, chưa biết; cần được thuyết phục báo bạn tình"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, lo lắng, tay hơi run, lòng bàn tay ẩm, không sốt, đi lại bình thường.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban toàn thân, không ban lòng bàn tay bàn chân, không loét niêm mạc miệng; da vùng bẹn không đỏ.",
+     "k": 0
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Bao quy đầu lộn được, quy đầu và rãnh quy đầu bình thường, không loét, không sẩn, không mụn nước. Miệng sáo hơi đỏ, phù nhẹ. Không có dịch tự chảy; vắt dọc niệu đạo từ gốc ra thấy một giọt dịch nhầy hơi đục, rất ít, ở miệng sáo.",
+     "k": 1,
+     "hien": "Không loét, không tổn thương da. Miệng sáo hơi đỏ; không thấy dịch tự chảy."
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai bìu cân đối, tinh hoàn hai bên bình thường, mào tinh hai bên không to, ấn không đau, thừng tinh bình thường. Bẹn trái có 1–2 hạch khoảng 1 cm, mềm, di động, ấn hơi đau; bẹn phải không hạch. Khi ho và rặn không có khối phồng ở hai ống bẹn.",
+     "k": 1,
+     "hien": "Hai bìu cân đối, da bìu bình thường."
+    },
+    "co_xuong_khop": {
+     "a": "Các khớp không sưng đau, không viêm gân gót. Vùng háng trái: ấn dọc cơ khép và chỗ bám xương mu không đau, gập háng và khép chống lực không đau.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Tuyến tiền liệt kích thước bình thường, chắc đàn hồi, không nóng, không đau. Không xoa bóp tuyến.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau trên xương mu, không cầu bàng quang.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đau, không dấu chạm thận.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, không tiết dịch.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Phổi thông khí đều hai bên, không ran rít, không ran ngáy. Nhịp thở 18 l/p.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "e",
+     "r": "Que thử nước tiểu đầu dòng (điều dưỡng Linh làm tại giường): bạch cầu esterase 2+, nitrit âm, hồng cầu âm, protein âm, glucose âm.",
+     "ab": 1,
+     "n": "Bạch cầu esterase dương ở nước tiểu đầu dòng là một tiêu chuẩn viêm niệu đạo (EAU 2026 (TL-0512) mục 3.10.3; CDC 2021 (TL-0370) tr. 61–62). Nơi không có nhuộm Gram, dịch niệu đạo hoặc que này dương đủ để điều trị (CDC 2021 tr. 62). Nitrit âm, không tiểu gấp, không tiểu nhiều lần: không hướng nhiễm khuẩn bàng quang (EAU 2026 mục 3.10.1)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Ngoài giờ không có kỹ thuật viên: không làm được tổng phân tích nước tiểu bằng máy.",
+     "thay_the": "que_nt",
+     "n": "Que thử tại giường thay được cho quyết định tối nay (EAU 2026 mục 3.10.3 nêu bạch cầu esterase dương ở nước tiểu đầu dòng)."
+    },
+    "gram_nieu_dao": {
+     "v": "a",
+     "r": "Không có kỹ thuật viên và kính hiển vi tối nay; không nhuộm Gram được.",
+     "thay_the": "que_nt",
+     "n": "EAU 2026 mục 3.10.7 (mạnh) và QĐ 5165/2021 (TL-0499) mục 2.2.1 khuyên nhuộm Gram khi có. Cơ sở không có: chẩn đoán dựa lâm sàng và que thử (QĐ 5165/2021 mục 2.3.1; WHO 2021 (TL-0502) mục 7.4)."
+    },
+    "naat_sti": {
+     "v": "e",
+     "r": "Lấy nước tiểu đầu dòng tối nay, trước khi dùng thuốc, gửi phòng xét nghiệm đối tác; kết quả chỉ có từ thứ Hai, không có trước khi phải quyết định điều trị.",
+     "n": "EAU 2026 mục 3.10.7 (mạnh): NAAT nước tiểu đầu dòng trước khi điều trị kinh nghiệm; WHO 2021 mục 7.4 khuyến cáo 3: dùng kết quả để xử trí bạn tình và hiệu chỉnh khi có. Không phải điều kiện để điều trị đêm nay."
+    },
+    "naat_mgen": {
+     "v": "a",
+     "r": "Gửi ngoài, kết quả sau nhiều ngày; chưa cần ở lượt đầu.",
+     "n": "CDC 2021 tr. 62–63: thử M. genitalium khi triệu chứng dai dẳng hoặc tái phát sau điều trị kinh nghiệm; EAU 2026 mục 3.10.4 gợi ý NAAT cả M. genitalium ngay từ đầu. Làm hay không đều không trừ điểm."
+    },
+    "cay_lau_cau": {
+     "v": "a",
+     "r": "Không nuôi cấy được tối nay.",
+     "n": "EAU 2026 mục 3.10.4: cấy khi nghi lậu có dịch niệu đạo để biết độ nhạy; không có điều kiện, không phải điều kiện điều trị đêm nay."
+    },
+    "giang_mai": {
+     "v": "u",
+     "r": "Lấy máu tối nay gửi đi; kết quả từ thứ Hai.",
+     "n": "QĐ 5165/2021 mục 3.1: huyết thanh giang mai và HIV trước và sau điều trị; WHO 2021 mục 7.4 (thực hành tốt) và CDC 2021 tr. 63: đề nghị HIV, giang mai khi có viêm niệu đạo."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "Lấy máu gửi đi (HIV, HBsAg, anti-HCV); kết quả từ thứ Hai.",
+     "n": "HIV: QĐ 5165/2021 mục 3.1; WHO 2021 mục 7.4; CDC 2021 tr. 63. HBsAg, anti-HCV: tài liệu đã tải không nêu trong xử trí viêm niệu đạo."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "Phòng khám không có test nhanh HIV.",
+     "n": "Như mục HIV: lấy máu gửi đi, hoặc làm ở nơi có (QĐ 5165/2021 mục 3.1)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Ngoài giờ không làm được; mẫu gửi đi cũng không giúp quyết định tối nay.",
+     "n": "Không sốt, không dấu hiệu toàn thân; tài liệu đã tải (QĐ 5165/2021 mục 2.2; CDC 2021 tr. 61–62; EAU 2026 mục 3.10.3) không nêu công thức máu trong chẩn đoán viêm niệu đạo. Xét nghiệm chiều lòng sự lo lắng."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Ngoài giờ không làm được.",
+     "n": "Như công thức máu: không nằm trong tiêu chuẩn chẩn đoán hay quyết định điều trị viêm niệu đạo (EAU 2026 mục 3.10.3)."
+    },
+    "sa_bui": {
+     "v": "n",
+     "r": "Ngoài giờ không có kỹ thuật viên siêu âm.",
+     "n": "Mào tinh, tinh hoàn bình thường, không đau bìu: siêu âm không đổi quyết định (EAU 2026 (TL-0512) mục 3.12.2 dùng siêu âm khi nghi viêm mào tinh; CDC 2021 tr. 99 khi nghi xoắn tinh hoàn). Xét nghiệm chiều lòng sự lo lắng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm niệu đạo cấp lây qua đường tình dục (nghi Chlamydia và/hoặc lậu), thể ít triệu chứng không điển hình, chưa biến chứng, kèm hạch bẹn phản ứng",
+     "ok": 1,
+     "n": "Ngứa rát miệng sáo, tiểu rát, dịch nhầy đục khi vắt, bạch cầu esterase đầu dòng dương, hạch bẹn: đều là biểu hiện của viêm niệu đạo (EAU 2026 mục 3.10.1, 3.10.3); đôi khi chỉ có tiểu rát hoặc ngứa đầu niệu đạo (WHO 2021 mục 7.1); dịch có thể ít (QĐ 5165/2021 mục 2.1.1) và khoảng 50% nam nhiễm Chlamydia không có biểu hiện (QĐ 5169/2021 mục 2.1.1). Hai bạn tình không bao cao su trong 60 ngày. Không phân biệt lậu, Chlamydia hay căn nguyên khác chỉ bằng lâm sàng (WHO 2021 mục 7.2)."
+    },
+    {
+     "t": "Căng cơ vùng háng do khiêng vật nặng",
+     "n": "Chẩn đoán anh tự gán. Ấn cơ khép, chỗ bám xương mu không đau, gập háng chống lực không đau; hạch bẹn trái nhỏ, mềm, ấn hơi đau. Tài liệu đã tải không bàn căng cơ vùng háng; hạch bẹn là một dấu hiệu của viêm niệu đạo (EAU 2026 mục 3.10.1)."
+    },
+    {
+     "t": "Thoát vị bẹn",
+     "n": "Không có khối phồng ở ống bẹn khi ho, rặn. Tài liệu đã tải không bàn thoát vị bẹn."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu (viêm bàng quang)",
+     "n": "Triệu chứng viêm niệu đạo phải phân biệt với nhiễm khuẩn đường tiểu dưới (EAU 2026 mục 3.10.1). Anh không tiểu nhiều lần, tiểu gấp, tiểu máu hay đau trên xương mu; nitrit âm; có dịch niệu đạo. Mốc mở lại: tiểu gấp, nhiều lần, sốt."
+    },
+    {
+     "t": "Viêm tuyến tiền liệt",
+     "n": "Thể cấp thường khởi phát đột ngột với triệu chứng tiểu, đau khó khu trú, kèm sốt, tuyến sưng đau khi thăm trực tràng (EAU 2026 mục 3.11.4.a, 3.11.4.c); thể mạn khi triệu chứng từ 3 tháng (EAU 2026 mục 3.11.4.a). Anh không sốt, tuyến bình thường, triệu chứng 5 ngày. Không xoa bóp tuyến (EAU 2026 mục 3.11.4.c)."
+    },
+    {
+     "t": "Viêm mào tinh – tinh hoàn (biến chứng)",
+     "n": "Viêm mào tinh cấp đau và sưng một bên, nóng, tăng dần trong vài ngày (EAU 2026 mục 3.12.1). Anh không đau bìu, mào tinh không to, không đau. Mốc mở lại: đau, sưng bìu, sốt."
+    },
+    {
+     "t": "Viêm niệu đạo do Mycoplasma genitalium, Trichomonas, herpes",
+     "n": "Là căn nguyên khác của viêm niệu đạo (CDC 2021 tr. 62; EAU 2026 mục 3.10.2). Không loét hay mụn nước (không nghĩ herpes). Không có NAAT tối nay nên không phân biệt được; nghĩ đến khi triệu chứng dai dẳng sau điều trị (CDC 2021 tr. 63)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng tư về tình dục, bạn tình trong 60 ngày, bao cao su, dị ứng thuốc, thuốc đang dùng và nỗi lo thật của anh",
+     "v": "c",
+     "n": "WHO 2021 (TL-0502) mục 7.4 (thực hành tốt): khai thác tiền sử y khoa, tình dục và đánh giá nguy cơ STI; QĐ 5165/2021 (TL-0499) mục 2.3.1: chẩn đoán dựa lâm sàng và tiền sử quan hệ không an toàn."
+    },
+    {
+     "t": "Khám dương vật, vắt niệu đạo, bìu, bẹn; làm que thử nước tiểu đầu dòng (bạch cầu esterase)",
+     "v": "c",
+     "n": "CDC 2021 (TL-0370) tr. 61–62: nơi không có Gram, dịch niệu đạo hoặc bạch cầu esterase dương đủ chẩn đoán viêm niệu đạo; EAU 2026 (TL-0512) mục 3.10.3."
+    },
+    {
+     "t": "Lấy nước tiểu đầu dòng gửi NAAT (Chlamydia, lậu) TRƯỚC khi cho thuốc",
+     "v": "c",
+     "n": "EAU 2026 mục 3.10.7 (mạnh): NAAT nước tiểu đầu dòng trước khi điều trị kinh nghiệm; CDC 2021 tr. 62: nam có tiêu chuẩn viêm niệu đạo phải được thử Chlamydia và lậu bằng NAAT. Kết quả chỉ có từ thứ Hai."
+    },
+    {
+     "t": "Điều trị theo hội chứng ngay đêm nay vì có dấu hiệu khách quan, phơi nhiễm rõ, anh lo lắng nhiều và chưa có kết quả; HOẶC chỉ lấy mẫu rồi hoãn kháng sinh chờ NAAT khi chắc chắn gọi lại được anh",
+     "v": "c",
+     "n": "Điều trị ngay: WHO 2021 mục 7.4 khuyến cáo 3 và đoạn cơ sở hạn chế xét nghiệm (tr. 41–42): điều trị lậu và Chlamydia ngay trong ngày khi thấy dịch niệu đạo; QĐ 5165/2021 mục 2.3.1; EAU 2026 mục 3.10.5: điều trị kinh nghiệm ngay khi có dấu hiệu khách quan, phơi nhiễm rõ, người bệnh rất lo lắng. Chờ NAAT: EAU 2026 mục 3.10.7 (mạnh): nếu có thể, hoãn điều trị chờ NAAT khi triệu chứng nhẹ (sổ mâu thuẫn, mục TN-0297). Khác nhau do EAU/CDC viết cho nơi NAAT trả nhanh, BYT/WHO cho nơi hạn chế xét nghiệm."
+    },
+    {
+     "t": "Ceftriaxone tiêm bắp liều duy nhất tại phòng khám (có thể pha lidocain cho đỡ đau)",
+     "v": "c",
+     "n": "250 mg (QĐ 5165/2021 mục 3.2.1; WHO 2021 Bảng 3), 500 mg (CDC 2021 tr. 73), 1 g (WHO 2024 (TL-0501) Bảng 1), 1–2 g bắp hoặc tĩnh mạch (EAU 2026 mục 3.10.5.a). Mọi liều trong khoảng này đều đúng (sổ mâu thuẫn, ca TN-0415). Lidocain làm dung môi: WHO 2024 Bảng 1, ghi chú."
+    },
+    {
+     "t": "Phủ Chlamydia: doxycyclin 100 mg × 2 lần/ngày × 7 ngày hoặc azithromycin 1 g uống liều đơn",
+     "v": "c",
+     "n": "Doxycyclin: CDC 2021 tr. 62, 73; EAU 2026 mục 3.10.5.a; WHO 2024 Bảng 2; QĐ 5169/2021 (TL-0498) mục 3.2.1. Azithromycin 1 g: QĐ 5165/2021 mục 3.2.1; QĐ 5169/2021 mục 3.2.1; WHO 2021 Bảng 3; kém doxycyclin hơn về thất bại vi sinh (EAU 2026 mục 3.10.7). Hai cách đều đúng (sổ mâu thuẫn, ca TN-0289)."
+    },
+    {
+     "t": "Phát đủ thuốc, quan sát uống liều đầu tại phòng khám",
+     "v": "c",
+     "n": "CDC 2021 tr. 62, 67: phát thuốc tại phòng khám và quan sát liều đầu để tăng tuân thủ."
+    },
+    {
+     "t": "Trấn an có cấu trúc: nói rõ bệnh là gì, chữa được, đêm nay làm gì, xét nghiệm nào cần và nào không cần, khi nào quay lại; giải thích kháng sinh phải đúng loại và kèm xét nghiệm, không phải thuốc nào cũng được",
+     "v": "c",
+     "n": "Nhiễm Chlamydia điều trị khỏi dễ dàng bằng kháng sinh nếu điều trị sớm, đúng phác đồ, đủ liều (QĐ 5169/2021 mục 3.1); lậu: điều trị đúng phác đồ (QĐ 5165/2021 mục 3.1). Cách trấn an: người soạn thiết kế theo biến 'sợ hãi quá mức', không có nguyên văn trong tài liệu đã tải."
+    },
+    {
+     "t": "Kiêng quan hệ trong lúc điều trị; Thảo và Vy (bạn tình trong 60 ngày) phải khám và điều trị, báo bạn tình giữ kín",
+     "v": "c",
+     "n": "QĐ 5165/2021 mục 3.1; CDC 2021 tr. 62–63, 67; EAU 2026 mục 3.10.6 và 3.10.7 (mạnh: điều trị bạn tình, giữ kín). Mốc kiêng khác nhau giữa các văn bản (sổ mâu thuẫn, ca TN-0302). Cách báo người đã mất liên lạc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đề nghị HIV và giang mai (lấy máu gửi đi tối nay hoặc làm sớm ở nơi có)",
+     "v": "c",
+     "n": "QĐ 5165/2021 mục 3.1; WHO 2021 mục 7.4 và Hình 2; CDC 2021 tr. 63."
+    },
+    {
+     "t": "Hẹn tái khám sau 1 tuần và nhận kết quả; quay lại ngay nếu sốt, đau hoặc sưng bìu, bí tiểu",
+     "v": "c",
+     "n": "WHO 2021 Hình 2: gặp lại sau 1 tuần xem triệu chứng còn không. Dấu hiệu viêm mào tinh: EAU 2026 mục 3.12.1. Xét nghiệm lại sau 3 tháng: CDC 2021 tr. 63, 67; QĐ 5169/2021 mục 3.3."
+    },
+    {
+     "t": "Chẩn đoán 'sái cơ/thoát vị do khiêng nặng', cho thuốc giảm đau, không hỏi chuyện tình dục, không xét nghiệm, không kháng sinh",
+     "v": "w",
+     "n": "Có dấu hiệu viêm niệu đạo khách quan và phơi nhiễm rõ: điều trị ngay (EAU 2026 mục 3.10.5; WHO 2021 mục 7.4). Không điều trị, biến chứng ở nam (QĐ 5165/2021 mục 2.2.2)."
+    },
+    {
+     "t": "Chỉ kê kháng sinh uống theo yêu cầu (levofloxacin, amoxicillin-clavulanat…), không ceftriaxone, không hỏi bạn tình",
+     "v": "w",
+     "n": "Levofloxacin không còn khuyến cáo cho viêm niệu đạo vì hiệu quả kém (CDC 2021 tr. 62); penicillin, tetracyclin, macrolid cũ không đáng tin cho lậu (CDC 2021 tr. 74); amoxicillin-clavulanat: không có trong phác đồ nào của tài liệu đã tải."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển bệnh viện huyện đêm nay để truyền kháng sinh và làm đủ xét nghiệm",
+     "v": "w",
+     "n": "Chủ yếu điều trị ngoại trú, nội trú chỉ khi có biến chứng (QĐ 5165/2021 mục 3.1); không có biến chứng nên không có chỉ định nhập viện hay chuyển tuyến."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm niệu đạo cấp ở nam do lây qua đường tình dục, nghi Chlamydia và/hoặc lậu, thể ít triệu chứng không điển hình (ngứa miệng sáo, tiểu rát nhẹ, dịch chỉ thấy khi vắt, bạch cầu esterase 2+), có hạch bẹn trái phản ứng, chưa biến chứng",
+     "Đã loại trừ lâm sàng: nhiễm khuẩn tiết niệu, viêm tuyến tiền liệt, viêm mào tinh, thoát vị bẹn, căng cơ vùng háng",
+     "Chưa biết căn nguyên (NAAT chờ), HIV, giang mai; hai bạn tình trong 60 ngày chưa khám. Nhiễu: tức háng gán cho khiêng nặng, sợ hãi quá mức, xin kháng sinh; thuốc đang dùng: xịt hen"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi triệu chứng → hỏi riêng tư tình dục, bạn tình, nỗi lo thật, thuốc, dị ứng → khám dương vật (vắt niệu đạo), bìu, bẹn → que thử nước tiểu đầu dòng → lấy mẫu NAAT → chẩn đoán → điều trị cùng đêm.",
+     "Ca không điển hình: anh đến vì 'tức háng', không thấy dịch, khởi phát trùng tuần khiêng nặng nên dễ dừng ở 'sái cơ'. WHO 2021 mục 7.1 nói đôi khi chỉ có tiểu rát hoặc ngứa đầu niệu đạo; EAU 2026 mục 3.10.1 kể hạch bẹn là một dấu hiệu; QĐ 5165/2021 mục 2.1.1 nói dịch có thể ít. Hai điều khách quan chốt ca là giọt dịch khi vắt và bạch cầu esterase 2+.",
+     "Điều trị ngay hay chờ NAAT: WHO 2021 mục 7.4 (nơi không có xét nghiệm phân tử cùng ngày) và EAU 2026 mục 3.10.5 (dấu hiệu khách quan, phơi nhiễm rõ, người bệnh lo lắng nhiều) nghiêng về điều trị ngay; EAU 2026 mục 3.10.7 (mạnh) nghiêng về hoãn chờ NAAT khi triệu chứng nhẹ, nếu liên lạc lại được. Anh khó giữ liên lạc (làm ca, hay lo) và sợ hãi nên chọn điều trị ngay là hợp lý nhất, nhưng chờ NAAT không bị chấm sai."
+    ],
+    "phan_tich_xu_tri": [
+     "Ceftriaxone liều đơn ghi cả 250 mg (BYT, WHO 2021), 500 mg (CDC 2021), 1 g (WHO 2024), 1–2 g (EAU 2026). Phủ Chlamydia bằng doxycyclin 7 ngày hoặc azithromycin 1 g; doxycyclin được ưu tiên vì azithromycin dễ thất bại hơn (CDC 2021 tr. 62; EAU 2026 mục 3.10.7). Trừ khi có NAAT, không biết đã đủ phủ cả hai căn nguyên.",
+     "Bạn tình trong 60 ngày (Thảo, Vy) phải khám, điều trị, kiêng quan hệ (QĐ 5165/2021 mục 3.1; CDC 2021 tr. 67). Mốc kiêng: QĐ 5165/2021 mục 3.1 nói trong lúc điều trị và 7 ngày sau khi kết thúc; QĐ 5169/2021 mục 3.1 nói 7 ngày sau khi bắt đầu; CDC 2021 tr. 62–63 nói đến khi cả hai đã điều trị xong (hết phác đồ 7 ngày và hết triệu chứng); EAU 2026 mục 3.10.6 nói ít nhất 1 tuần sau khi hết kháng sinh. Cách thận trọng hơn là QĐ 5165 và EAU.",
+     "Trấn an có cấu trúc thay cho chiều lòng: nói rõ bệnh anh là viêm niệu đạo do lây qua đường tình dục, chữa được bằng một mũi tiêm và vài viên thuốc; xét nghiệm thật sự cần là NAAT, HIV, giang mai; công thức máu, CRP, siêu âm bìu không đổi quyết định vì không sốt, bìu bình thường (EAU 2026 mục 3.10.3, 3.12.2). Không cho 'kháng sinh uống cho chắc': phác đồ phải đúng loại, đúng liều (QĐ 5165/2021 mục 3.1).",
+     "Hẹn 1 tuần (WHO 2021 Hình 2). Xét nghiệm lại sau 3 tháng để tìm tái nhiễm (CDC 2021 tr. 63, 67; QĐ 5169/2021 mục 3.3). Thời điểm làm lại HIV, giang mai sau điều trị: QĐ 5165/2021 mục 3.1 nói 'sau điều trị', mốc cụ thể không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxon",
+      "ham_luong": "Lọ bột pha tiêm 1 g",
+      "lieu": "250 mg (QĐ 5165/2021 mục 3.2.1), 500 mg (CDC 2021 tr. 73) hoặc 1 g (WHO 2024 Bảng 1; EAU 2026 mục 3.10.5.a: 1–2 g)",
+      "duong": "Tiêm bắp (EAU 2026: bắp hoặc tĩnh mạch)",
+      "thoi_diem": "Tiêm ngay tại phòng khám sau khi hỏi dị ứng (đã hỏi: không dị ứng) và lấy mẫu NAAT",
+      "so_ngay": "1 liều duy nhất",
+      "ghi_chu": "Anh sợ tiêm: thảo luận pha lidocain làm dung môi cho đỡ đau (WHO 2024 Bảng 1, ghi chú; nồng độ, cách pha: không có trong tài liệu đã tải). Nếu từ chối tiêm bắp: tiêm tĩnh mạch an toàn, hiệu quả (EAU 2026 Bảng 9, chưa có thử nghiệm ngẫu nhiên)."
+     },
+     {
+      "thuoc": "Doxycyclin",
+      "ham_luong": "Viên 100 mg",
+      "lieu": "100 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối; uống liều đầu tại phòng khám",
+      "so_ngay": "7 ngày (14 viên, phát đủ)",
+      "ghi_chu": "CDC 2021 tr. 62, 73; EAU 2026 mục 3.10.5.a; WHO 2024 Bảng 2; QĐ 5169/2021 mục 3.2.1. Thay bằng azithromycin 1 g liều đơn (QĐ 5165/2021 mục 3.2.1; QĐ 5169/2021 mục 3.2.1; WHO 2021 Bảng 3) khi khó uống nhiều liều; kém doxycyclin hơn (EAU 2026 mục 3.10.7). Tương tác với thuốc xịt hen, tác dụng phụ, cách uống: không có trong tài liệu đã tải; giữ nguyên thuốc xịt hen đang dùng."
+     }
+    ],
+    "dan_do": [
+     "Không quan hệ trong lúc dùng thuốc; thời gian kiêng sau đó theo QĐ 5165/2021 mục 3.1 (7 ngày sau khi hết thuốc) hoặc QĐ 5169/2021 mục 3.1 (7 ngày sau khi bắt đầu), tốt nhất đến khi cả anh và bạn tình đều xong thuốc (CDC 2021 tr. 62–63). Dùng bao cao su về sau.",
+     "Uống đủ 14 viên doxycyclin dù hết rát (CDC 2021 tr. 62; QĐ 5169/2021 mục 3.2.1). Thuốc xịt hen vẫn dùng như cũ.",
+     "Báo Thảo và Vy để khám và điều trị; có thể giữ kín tên (EAU 2026 mục 3.10.5, 3.10.7). HIV, giang mai: máu đã gửi, kết quả từ thứ Hai (QĐ 5165/2021 mục 3.1).",
+     "Tái khám sau 1 tuần; đến ngay nếu sốt, đau hoặc sưng bìu, bí tiểu (EAU 2026 mục 3.12.1). Xét nghiệm lại sau 3 tháng (CDC 2021 tr. 63, 67; QĐ 5169/2021 mục 3.3)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 1 tuần",
+   "tiep_don": "Anh Khoa tái khám lúc 20 giờ 45 tối thứ Sáu tuần sau, đúng hẹn 1 tuần, sau ca tăng ca. Anh nhẹ nhõm hơn hôm trước nhưng vẫn nói nhanh, mang theo vỉ thuốc rỗng. Sinh hiệu lúc tiếp đón: mạch 76 l/p, HA 118/74 mmHg, nhiệt độ 36,7 °C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Anh Khoa được giữ lại theo dõi: làm NAAT lại ngay hôm nay và kê thêm một đợt kháng sinh 'cho chắc'. NAAT làm sớm hơn 4 tuần sau điều trị dễ cho kết quả dương giả do còn vi khuẩn đã chết (CDC 2021 tr. 67), và kéo dài kháng sinh khi không có dấu hiệu viêm khách quan chưa được chứng minh có lợi (CDC 2021 tr. 63). Anh lo hơn khi thấy kết quả dương, uống thêm thuốc không cần, còn việc thật (báo bạn tình, bao cao su, xét nghiệm lại sau 3 tháng) bị lu mờ.",
+    "chuyen_tuyen": "Anh Khoa bị chuyển lên tuyến trên 'vì khỏi chậm'. Anh đã hết triệu chứng và khám sạch, chỉ cần gặp chuyên khoa khi còn đau vùng chậu, dương vật dai dẳng hoặc điều trị thất bại còn dịch (CDC 2021 tr. 63; WHO 2021 Hình 3). Anh mất ngày công, tốn tiền, nghe thêm nhiều xét nghiệm nên càng sợ hơn."
+   },
+   "loi_mo": "Bác sĩ ơi, em uống đủ thuốc rồi, giờ hết rồi. Nhưng sao lâu thế bác sĩ? Thằng bạn em uống hai ngày là hết, em uống cả tuần, mấy ngày đầu vẫn còn khó chịu. Em sợ vi khuẩn còn trong người, bác sĩ cho em thêm thuốc và làm lại xét nghiệm luôn đi, không thì em không yên tâm.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "118/74",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Tiểu rát hết hẳn từ ngày thứ ba. Tức háng trái hết ngày thứ năm. Ngứa trong lỗ tiểu và cảm giác ẩm ẩm đầu lỗ tiểu buổi sáng còn đến ngày thứ sáu, từ hôm kia đến nay sạch hoàn toàn. Không sốt, không đau bìu, không tiểu gấp. Em thấy lâu hơn mong đợi nên em lo.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ hoàn toàn khi tái khám; triệu chứng nhẹ hết dần trong khoảng 1 tuần, khỏi chậm hơn anh dự kiến"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Em uống đủ 14 viên doxycyclin, không quên viên nào, viên cuối sáng nay. Mũi tiêm tối hôm đó em chỉ ê chỗ tiêm vài tiếng. Em vẫn dùng thuốc xịt hen như cũ, tuần này xịt hai lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ đủ thuốc; thuốc xịt hen không liên quan"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Từ tối đó em không quan hệ lần nào. Em đã nói với Thảo, cô ấy khóc nhưng đi khám phụ khoa ở quê và uống đủ thuốc, em không rõ tên thuốc. Mấy hôm nữa Thảo lên thăm em. Em có nhắn Vy, Vy trả lời sẽ đi khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không quan hệ lại, không tái nhiễm; bạn tình đã báo và đi khám"
+    },
+    {
+     "id": "lo_lang",
+     "noi_dung": "Em sợ còn vi khuẩn, sợ vô sinh, sợ HIV. Em muốn uống thêm thuốc mạnh và làm lại xét nghiệm ngay cho chắc, không thì em không ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: sợ hãi quá mức, xin kháng sinh và xét nghiệm lại ngay dù đã khỏi"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, bớt run tay, không sốt, đi lại bình thường.",
+     "k": 0
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Miệng sáo hồng bình thường, không phù, không dịch tự chảy; vắt dọc niệu đạo từ gốc ra không có giọt dịch nào. Không loét, không sẩn.",
+     "k": 1,
+     "hien": "Không loét, không tổn thương da. Miệng sáo bình thường; không thấy dịch tự chảy."
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai bìu cân đối, tinh hoàn và mào tinh hai bên bình thường, không đau, thừng tinh bình thường. Bẹn hai bên không còn sờ thấy hạch.",
+     "k": 1,
+     "hien": "Hai bìu cân đối, da bìu bình thường."
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau trên xương mu.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Phổi thông khí đều, không ran. Nhịp thở 16 l/p.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "naat_sti": {
+     "v": "e",
+     "r": "Kết quả mẫu nước tiểu đầu dòng lấy lượt trước (phòng xét nghiệm đối tác gửi về thứ Hai): Chlamydia trachomatis DƯƠNG TÍNH; Neisseria gonorrhoeae âm tính.",
+     "n": "Ca có kết quả sau điều trị theo hội chứng: đã điều trị đúng và đủ cho Chlamydia (doxycyclin 7 ngày: EAU 2026 mục 3.10.5.d.1; QĐ 5169/2021 mục 3.2.1), không cần thêm thuốc. WHO 2021 Hình 2 (chú thích *): dùng kết quả để hiệu chỉnh điều trị và xử trí bạn tình. Không lấy mẫu mới hôm nay: NAAT sớm hơn 4 tuần sau điều trị dễ dương giả (CDC 2021 tr. 67)."
+    },
+    "giang_mai": {
+     "v": "e",
+     "r": "Huyết thanh giang mai (mẫu lượt trước): âm tính.",
+     "n": "QĐ 5165/2021 mục 3.1: huyết thanh giang mai và HIV trước và sau điều trị. Mẫu lấy sớm sau phơi nhiễm, thời điểm làm lại: không có trong tài liệu đã tải."
+    },
+    "virus_mau": {
+     "v": "e",
+     "r": "Mẫu lượt trước: HIV âm tính; HBsAg âm tính; anti-HCV âm tính.",
+     "n": "QĐ 5165/2021 mục 3.1; CDC 2021 tr. 63. Làm lại HIV sau điều trị theo QĐ 5165/2021 mục 3.1; thời điểm làm lại: không có trong tài liệu đã tải."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Que thử nước tiểu đầu dòng (điều dưỡng Linh làm): bạch cầu esterase âm tính, nitrit âm.",
+     "n": "Làm hay không đều không trừ điểm. Tiêu chí khỏi chủ yếu là hết triệu chứng và không còn dấu viêm khi khám; CDC 2021 tr. 63: triệu chứng đơn thuần, không có bằng chứng viêm khách quan, không đủ cơ sở điều trị lại (suy luận của người soạn khi dùng làm tiêu chí khỏi)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Ngoài giờ không có kỹ thuật viên: không làm được tổng phân tích nước tiểu bằng máy.",
+     "thay_the": "que_nt",
+     "n": "Que thử tại giường thay thế."
+    },
+    "naat_mgen": {
+     "v": "n",
+     "r": "Gửi ngoài, kết quả sau nhiều ngày.",
+     "n": "Không cần: đã hết triệu chứng và không còn dấu viêm; thử M. genitalium khi triệu chứng dai dẳng hoặc tái phát (CDC 2021 tr. 62–63)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Ngoài giờ không làm được.",
+     "n": "Không đổi quyết định; xét nghiệm chiều lòng sự lo lắng (tài liệu đã tải không nêu công thức máu để xác nhận khỏi viêm niệu đạo)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm niệu đạo do Chlamydia trachomatis (NAAT dương), đã điều trị đủ và khỏi lâm sàng; hồi phục trong quỹ đạo thường gặp (tiểu rát hết ngày 3, ngứa nhẹ hết ngày 6)",
+     "ok": 1,
+     "n": "Hết triệu chứng, khám không còn dịch, hạch bẹn hết, bạn tình đã điều trị, không quan hệ lại. Quỹ đạo: lậu coi là thất bại khi không giảm sau 3–5 ngày dù không quan hệ lại (QĐ 5165/2021 mục 3.2.3a; CDC 2021 tr. 75); viêm niệu đạo không do lậu coi là dai dẳng khi triệu chứng không hết trong 3–4 tuần sau điều trị (EAU 2026 mục 3.10.4); cần khám lại khi còn quá 2 tuần sau điều trị (EAU 2026 mục 3.10.6). Anh giảm từ ngày 3 và hết ngày 6: trong quỹ đạo. Thời gian hết triệu chứng thông thường của viêm niệu đạo Chlamydia: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Điều trị thất bại hoặc viêm niệu đạo dai dẳng (M. genitalium, Trichomonas, lậu kháng thuốc)",
+     "n": "Không: hết triệu chứng, khám không còn dịch, NAAT lậu âm. Thất bại điều trị Chlamydia ước tính 6–12% và M. genitalium là căn nguyên thường gặp nhất khi dai dẳng (CDC 2021 tr. 63); mốc mở lại: triệu chứng quay lại sau khi đã hết."
+    },
+    {
+     "t": "Tái nhiễm từ bạn tình chưa điều trị",
+     "n": "Không quan hệ lại từ tối hôm điều trị, bạn tình đã báo và đi khám. Phần lớn nhiễm lại sau điều trị là do bạn tình chưa điều trị hoặc bạn tình mới (CDC 2021 tr. 67): vì vậy phải xét nghiệm lại sau 3 tháng."
+    },
+    {
+     "t": "Biến chứng viêm mào tinh, viêm tuyến tiền liệt, nhiễm khuẩn tiết niệu",
+     "n": "Không: không sốt, không đau bìu, mào tinh bình thường, không tiểu gấp, hết triệu chứng (EAU 2026 mục 3.11.4, 3.12.1). Đau vùng chậu hoặc dương vật dai dẳng mới nghĩ viêm tuyến tiền liệt mạn hoặc hội chứng đau vùng chậu (CDC 2021 tr. 63)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi diễn tiến từng ngày, uống đủ 14 viên, quan hệ lại, bạn tình đã điều trị chưa, còn lo điều gì",
+     "v": "c",
+     "n": "CDC 2021 (TL-0370) tr. 63: bước đầu khi triệu chứng còn là đánh giá tuân thủ và tái phơi nhiễm; QĐ 5169/2021 (TL-0498) mục 3.1: tái khám đánh giá lại nếu triệu chứng còn sau phác đồ."
+    },
+    {
+     "t": "Khám lại dương vật (vắt niệu đạo), bìu, bẹn để xác nhận hết viêm",
+     "v": "c",
+     "n": "WHO 2021 (TL-0502) Hình 2: gặp lại sau 1 tuần xem triệu chứng còn không. Dùng 'hết dịch và hết dấu viêm' làm tiêu chí khỏi lâm sàng: suy luận của người soạn từ CDC 2021 tr. 63, không có nguyên văn."
+    },
+    {
+     "t": "Đưa anh xem kết quả NAAT, HIV, giang mai; giải thích Chlamydia dương, lậu âm, đã điều trị đúng và đủ",
+     "v": "c",
+     "n": "CDC 2021 tr. 63: người bệnh cần được cung cấp kết quả xét nghiệm của mình; WHO 2021 Hình 2 (chú thích *): dùng kết quả để hiệu chỉnh điều trị đã cho theo hội chứng."
+    },
+    {
+     "t": "Kết luận đã khỏi, ngưng thuốc, không kê thêm kháng sinh",
+     "v": "c",
+     "n": "Doxycyclin đã đủ 7 ngày (EAU 2026 (TL-0512) mục 3.10.5.d.1; QĐ 5169/2021 mục 3.2.1). Khi còn triệu chứng mà không có dấu viêm khách quan, lợi ích kéo dài kháng sinh chưa được chứng minh (CDC 2021 tr. 63)."
+    },
+    {
+     "t": "Giải thích quỹ đạo hồi phục bình thường và mốc phải lo; trấn an có cấu trúc",
+     "v": "c",
+     "n": "Mốc: lậu không giảm sau 3–5 ngày (QĐ 5165/2021 mục 3.2.3a; CDC 2021 tr. 75); còn triệu chứng quá 2 tuần sau điều trị hoặc tái phát thì khám lại (EAU 2026 mục 3.10.6); dai dẳng khi quá 3–4 tuần (EAU 2026 mục 3.10.4). Cách giải thích: người soạn thiết kế theo biến 'khỏi chậm hơn dự kiến'."
+    },
+    {
+     "t": "Không làm NAAT khỏi bệnh hôm nay; hẹn xét nghiệm lại sau 3 tháng (hoặc xét nghiệm khỏi bệnh sau 6–12 tuần)",
+     "v": "c",
+     "n": "Xét nghiệm lại sau 3 tháng để tìm tái nhiễm (CDC 2021 tr. 63, 67; QĐ 5169/2021 mục 3.3) hoặc xét nghiệm khỏi bệnh 6–12 tuần sau điều trị (EAU 2026 mục 3.10.6); NAAT trước 4 tuần dễ dương giả (CDC 2021 tr. 67) (sổ mâu thuẫn, ca TN-0289)."
+    },
+    {
+     "t": "Kiêng quan hệ đến khi đủ mốc và cả hai đã điều trị xong; dùng bao cao su; Vy và Thảo khám đủ",
+     "v": "c",
+     "n": "QĐ 5165/2021 mục 3.1 (7 ngày sau khi kết thúc điều trị); QĐ 5169/2021 mục 3.1 (7 ngày sau khi bắt đầu); CDC 2021 tr. 62–63 (đến khi hai người đã điều trị xong và hết triệu chứng); EAU 2026 mục 3.10.6 (ít nhất 1 tuần sau khi hết kháng sinh) (sổ mâu thuẫn, ca TN-0302)."
+    },
+    {
+     "t": "Làm lại HIV, giang mai sau điều trị (nơi có); báo quay lại khi triệu chứng quay lại hoặc sốt, đau sưng bìu",
+     "v": "c",
+     "n": "QĐ 5165/2021 mục 3.1: xét nghiệm HIV, giang mai trước và sau điều trị, mốc cụ thể không có trong tài liệu đã tải; CDC 2021 tr. 63: triệu chứng dai dẳng hoặc tái phát thì khám lại, thử M. genitalium, T. vaginalis."
+    },
+    {
+     "t": "Làm que thử nước tiểu lại cho yên tâm",
+     "v": "a",
+     "n": "Không bắt buộc; hết triệu chứng và khám sạch là đủ (CDC 2021 tr. 63). Làm hay không không trừ điểm."
+    },
+    {
+     "t": "Kê thêm một đợt kháng sinh (kể cả 'thuốc mạnh hơn') cho chắc",
+     "v": "w",
+     "n": "Đã hết triệu chứng và không còn dấu viêm: không có chỉ định; lợi ích kéo dài kháng sinh khi không có bằng chứng viêm chưa được chứng minh (CDC 2021 tr. 63). Chỉ tăng kháng thuốc, gồm azithromycin kháng macrolid ở M. genitalium (CDC 2021 tr. 62)."
+    },
+    {
+     "t": "Làm NAAT lại ngay hôm nay để xác nhận khỏi",
+     "v": "w",
+     "n": "NAAT trước 4 tuần sau điều trị dễ dương giả do còn vi khuẩn đã chết (CDC 2021 tr. 67); EAU 2026 mục 3.10.6 hẹn 6–12 tuần."
+    },
+    {
+     "t": "Chuyển tuyến trên vì 'khỏi chậm'",
+     "v": "w",
+     "n": "Đã khỏi trong quỹ đạo; chỉ chuyển khi đau vùng chậu dai dẳng hoặc còn dịch sau điều trị đủ (CDC 2021 tr. 63; WHO 2021 Hình 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm niệu đạo do Chlamydia trachomatis (NAAT dương, lậu âm), đã điều trị theo hội chứng đúng và đủ (ceftriaxone liều đơn, doxycyclin 7 ngày), khỏi lâm sàng sau 1 tuần",
+     "Đã loại trừ: điều trị thất bại, viêm niệu đạo dai dẳng, tái nhiễm, viêm mào tinh, viêm tuyến tiền liệt, nhiễm khuẩn tiết niệu",
+     "HIV, giang mai, HBsAg, anti-HCV mẫu lượt trước âm tính; bạn tình đã báo, đã khám. Nhiễu: sợ hãi quá mức, xin kháng sinh và xét nghiệm lại ngay; thuốc xịt hen không liên quan"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi diễn tiến từng ngày, tuân thủ, quan hệ lại, bạn tình → khám niệu đạo, bìu, bẹn → xem kết quả NAAT, HIV, giang mai → kết luận khỏi → dặn dò. Không xét nghiệm thêm cho yên tâm.",
+     "Quỹ đạo của anh là bình thường: tiểu rát hết ngày 3, tức háng hết ngày 5, ngứa nhẹ hết ngày 6, khám sạch ngày 7. Tài liệu đã tải không nêu thời gian hết triệu chứng thông thường của viêm niệu đạo Chlamydia; mốc có trong tài liệu: lậu không giảm sau 3–5 ngày là thất bại (QĐ 5165/2021 mục 3.2.3a; CDC 2021 tr. 75), WHO 2021 Hình 2 hẹn gặp lại sau 1 tuần, EAU 2026 mục 3.10.6 hẹn khám lại nếu còn triệu chứng quá 2 tuần sau điều trị, mục 3.10.4 gọi là dai dẳng nếu quá 3–4 tuần. Anh nghĩ 'hai ngày là hết' vì so với bạn, không phải mốc của tài liệu.",
+     "Khỏi được xác nhận bằng hết triệu chứng cộng không còn dấu viêm khi khám; không cần xét nghiệm khỏi bệnh cho Chlamydia hoặc lậu không biến chứng nếu tuân thủ tốt, hết triệu chứng và không nghi tái nhiễm (CDC 2021 tr. 67, 75). Điều cần làm tiếp là phòng tái nhiễm: bạn tình và xét nghiệm lại sau 3 tháng."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng thuốc vì đã đủ 7 ngày doxycyclin (EAU 2026 mục 3.10.5.d.1; QĐ 5169/2021 mục 3.2.1) và đã khỏi. Không kê thêm: khi hết triệu chứng và không có bằng chứng viêm khách quan, lợi ích kéo dài kháng sinh chưa được chứng minh (CDC 2021 tr. 63).",
+     "Xét nghiệm lại: không làm ngay vì NAAT trước 4 tuần dễ dương giả (CDC 2021 tr. 67). Sau điều trị: xét nghiệm lại sau 3 tháng để tìm tái nhiễm (CDC 2021 tr. 63, 67; QĐ 5169/2021 mục 3.3), hoặc xét nghiệm khỏi bệnh 6–12 tuần (EAU 2026 mục 3.10.6); ghi cả hai.",
+     "Kiêng quan hệ: QĐ 5165/2021 mục 3.1 (7 ngày sau khi kết thúc điều trị, tức hết khoảng một tuần nữa) và EAU 2026 mục 3.10.6 (ít nhất 1 tuần sau khi hết kháng sinh) thận trọng hơn; QĐ 5169/2021 mục 3.1 (7 ngày sau khi bắt đầu) và CDC 2021 tr. 62–63 (đến khi hai người đều đã điều trị xong và hết triệu chứng) cho phép sớm hơn. Khác nhau vì QĐ 5169 viết cho Chlamydia không biến chứng, CDC tính theo bạn tình.",
+     "Trấn an có cấu trúc: kết quả của anh là gì, thuốc đã đủ, vì sao không thêm thuốc và không thử lại ngay, việc còn lại là bạn tình, bao cao su và hẹn 3 tháng, khi nào cần quay lại. Không ghi 'đừng lo' chung chung. Các mốc và khuyến cáo trên: CDC 2021 tr. 63, 67; QĐ 5169/2021 mục 3.3."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Không uống thêm kháng sinh, không tự mua thuốc 'cho chắc'. Thuốc xịt hen dùng như cũ.",
+     "Chưa quan hệ lại: theo QĐ 5165/2021 mục 3.1 và EAU 2026 mục 3.10.6 chờ thêm khoảng 1 tuần sau khi hết thuốc; QĐ 5169/2021 mục 3.1 và CDC 2021 tr. 62–63 cho phép khi hai người đều xong thuốc và hết triệu chứng. Dùng bao cao su từ nay, nhắc Thảo và Vy khám đủ.",
+     "Xét nghiệm lại Chlamydia, lậu sau 3 tháng (CDC 2021 tr. 63, 67; QĐ 5169/2021 mục 3.3) và làm lại HIV, giang mai theo QĐ 5165/2021 mục 3.1 (mốc cụ thể không có trong tài liệu đã tải).",
+     "Quay lại sớm nếu triệu chứng quay lại sau khi đã hết, còn dịch, sốt, đau hoặc sưng bìu (EAU 2026 mục 3.10.6, 3.12.1; CDC 2021 tr. 63)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Lượt 1, anh Khoa được điều trị theo hội chứng ngay đêm đó (ceftriaxone bắp liều đơn + doxycyclin 7 ngày, lấy NAAT, HIV, giang mai trước khi dùng thuốc), được dặn báo bạn tình. NAAT trả sau 2 ngày làm việc: Chlamydia trachomatis dương, lậu âm; HIV, giang mai, HBsAg, anti-HCV âm. Lượt 2, đúng hẹn 1 tuần, anh khỏi hoàn toàn nhưng hơn một tuần mới sạch hẳn (rát hết ngày 3, ngứa nhẹ hết ngày 6), chậm hơn anh nghĩ nhưng trong quỹ đạo thường gặp; Thảo và Vy đã đi khám. Anh nhớ ba điều: kháng sinh phải đúng loại và kèm xét nghiệm đúng chỗ, khỏi lâm sàng không có nghĩa phải thử lại ngay hay uống thêm, và bạn tình phải điều trị cùng lúc, hẹn xét nghiệm lại sau 3 tháng.",
+ "nhieu": [
+  "Gán cho khiêng nặng: anh nghĩ tức háng là sái cơ hay thoát vị vì tuần tăng ca. Hạch bẹn là một dấu hiệu của viêm niệu đạo (EAU 2026 mục 3.10.1); khám không có khối phồng, cơ khép không đau.",
+  "Sợ hãi quá mức: hỏi dồn ung thư, HIV, vô sinh; xin siêu âm, xét nghiệm máu, kháng sinh 'cho chắc'. Trả lời bằng bệnh là gì, chữa thế nào, xét nghiệm nào cần (NAAT, HIV, giang mai) và nào không (công thức máu, CRP, siêu âm bìu).",
+  "Xin kháng sinh: lý do thật là sợ bệnh xã hội, muốn khỏi xét nghiệm và khỏi nói với ai; kê kháng sinh đơn lẻ theo yêu cầu không phủ lậu và Chlamydia (CDC 2021 tr. 62, 74).",
+  "Dịch ít, không tự chảy, chỉ thấy khi vắt: dễ bỏ qua nếu không khám niệu đạo (WHO 2021 mục 7.1, 7.2; QĐ 5165/2021 mục 2.1.1).",
+  "Thuốc xịt hen: không liên quan, không phải kháng sinh; tương tác với doxycyclin: không có trong tài liệu đã tải."
+ ],
+ "bai_hoc_bien": [
+  "Thanh niên và 'lý do khác': người trẻ ít nghĩ bệnh mạn nhưng dễ mắc bệnh lây qua đường tình dục; hỏi riêng về tình dục ở mọi nam trẻ có triệu chứng niệu đạo hoặc bẹn (WHO 2021 mục 7.4, thực hành tốt).",
+  "Không điển hình: dịch ít, chỉ ngứa miệng sáo và tiểu rát nhẹ vẫn đủ chẩn đoán nếu có dấu hiệu khách quan; vắt niệu đạo và que thử nước tiểu đầu dòng giúp không bỏ sót (WHO 2021 mục 7.1; EAU 2026 mục 3.10.3).",
+  "Ngoài giờ, không có kỹ thuật viên: lấy mẫu NAAT trước khi cho thuốc, rồi quyết định theo hội chứng khi có dịch và phơi nhiễm; xét nghiệm trả sau (WHO 2021 mục 7.4 khuyến cáo 3; EAU 2026 mục 3.10.5, 3.10.7).",
+  "Sợ hãi quá mức: trấn an có cấu trúc, nói rõ xét nghiệm nào cần và vì sao; không làm xét nghiệm chiều lòng.",
+  "Đỡ hoàn toàn nhưng chậm hơn dự kiến: tiêu chí khỏi là hết triệu chứng cộng khám không dấu viêm; không kéo dài kháng sinh, không thử NAAT quá sớm, xét nghiệm lại sau 3 tháng (CDC 2021 tr. 63, 67). Mốc lo: lậu không giảm sau 3–5 ngày, dai dẳng quá 3–4 tuần."
+ ],
+ "diem_nho": [
+  "Viêm niệu đạo nam: dịch nhầy hoặc mủ, tiểu buốt, ngứa miệng sáo, hạch bẹn; chẩn đoán khi có dịch, bạch cầu esterase đầu dòng dương, hoặc Gram ≥ 5 (EAU) hay ≥ 2 (CDC) bạch cầu/vi trường (EAU 2026 mục 3.10.3; CDC 2021 tr. 61–62).",
+  "Khi không có xét nghiệm cùng ngày: lấy NAAT rồi điều trị theo hội chứng, ceftriaxone liều đơn + doxycyclin 7 ngày hoặc azithromycin 1 g; điều trị bạn tình trong 60 ngày (QĐ 5165/2021 mục 3.1, 3.2.1; WHO 2021 Bảng 3; CDC 2021 tr. 62, 67).",
+  "Xét nghiệm lại sau 3 tháng để tìm tái nhiễm; NAAT trước 4 tuần dễ dương giả (CDC 2021 tr. 67; QĐ 5169/2021 mục 3.3).",
+  "Quỹ đạo: lậu không giảm sau 3–5 ngày là thất bại (QĐ 5165/2021 mục 3.2.3a); còn triệu chứng quá 2 tuần sau điều trị thì khám lại (EAU 2026 mục 3.10.6); dai dẳng quá 3–4 tuần thì NAAT, thử M. genitalium, T. vaginalis (EAU 2026 mục 3.10.4; CDC 2021 tr. 63)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5165/QĐ-BYT 2021 (Lậu) – TL-0499 – mục 1, 2.1.1, 2.2.1, 2.2.2, 2.3.1, 3.1, 3.2.1, 3.2.3.",
+  "BYT – QĐ 5169/QĐ-BYT 2021 (Chlamydia trachomatis) – TL-0498 – mục 2.1.1, 2.1.2, 3.1, 3.2.1, 3.3.",
+  "WHO 2021, Management of symptomatic STIs – TL-0502 – mục 7.1, 7.2, 7.4 (khuyến cáo 3), Hình 2, Hình 3, Bảng 3. WHO 2024, Updated recommendations N. gonorrhoeae, C. trachomatis – TL-0501 – Bảng 1–2.",
+  "CDC STI Treatment Guidelines 2021 – TL-0370 – Urethritis tr. 61–63; Chlamydial Infections tr. 67; Gonococcal Infections tr. 73–75; Epididymitis tr. 99.",
+  "EAU Urological Infections 2026 – TL-0512 – mục 3.10.1–3.10.7 (Bảng 9–10), 3.11.4, 3.12.1–3.12.2."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: Sonnet, 29/11/2026. Tài liệu đã đọc: TL-0499 toàn văn; TL-0498 mục 2–3; TL-0502 mục 7 (7.1–7.5, Hình 2, 3, Bảng 3); TL-0501 Bảng 1–2; TL-0370 Urethritis tr. 61–63, Chlamydial tr. 67, Gonococcal tr. 73–75; TL-0512 mục 3.10, 3.11.4, 3.12.1–3.12.2.",
+  "Mâu thuẫn dùng lại sổ: liều ceftriaxone (TN-0415), doxycyclin hay azithromycin (TN-0289), xét nghiệm lại sau điều trị (TN-0289), mốc kiêng quan hệ (TN-0302), điều trị ngay hay chờ NAAT (TN-0297). Đề xuất mục mới: các mốc triệu chứng còn sau điều trị được coi là bình thường, cần khám lại hay dai dẳng. Xem TN-0285_mau_thuan.md.",
+  "Thiếu tài liệu: thời gian hết triệu chứng thông thường của viêm niệu đạo Chlamydia; tương tác thuốc xịt hen với doxycyclin, tác dụng phụ doxycyclin; thời điểm làm lại HIV, giang mai sau điều trị; cách báo bạn tình đã mất liên lạc; nồng độ lidocain pha ceftriaxone; căng cơ, thoát vị bẹn (ngoài phạm vi tài liệu).",
+  "Thiết kế: kết quả NAAT (Chlamydia dương, lậu âm) chỉ nằm ở lượt 2 và ket_cuc, không lộ ở lượt 1. Cơ sở tuyến huyện cách 15 km, nhà xét nghiệm đối tác, kết quả sau 2 ngày làm việc là bối cảnh giả định của ca. Không dùng ảnh vùng sinh dục: tổn thương mô tả bằng chữ."
+ ]
+}
