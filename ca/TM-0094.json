@@ -1,0 +1,677 @@
+{
+ "ma_ca": "TM-0094",
+ "phien_ban_kho": "0.3",
+ "benh": "TM_viem_ket_mac_cao_tuoi",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm kết mạc (virus/vi khuẩn/dị ứng)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm màng bồ đào",
+   "Glôcôm cấp",
+   "Viêm giác mạc"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Tư",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ (bán rau, tạp hóa ở chợ)",
+  "can_nang": 46,
+  "chieu_cao": 151,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ'. Con gái (chị Lan) gọi mẹ là 'mẹ', xưng 'con', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Bà nói to, thẳng, quen mặc cả ở chợ; tay run nhẹ, tai hơi nghễnh ngãng, mắt kém nên hay hỏi lại. Lo cái ăn hơn lo cái bệnh: nghỉ bán thì mất tiền, khách ngại mua. Tin hàng xóm hơn tin bác sĩ ở trạm; nhưng nếu được giải thích bằng việc cụ thể (đã soi mắt, đã nói ngày được bán lại) thì nghe.",
+  "kieu_nhieu": "Đòi kháng sinh: bà nói ngay từ đầu 'cho tôi thuốc kháng sinh mạnh', nói vì hàng xóm bảo đau mắt đỏ phải uống kháng sinh, và vì lần uống amoxicillin trước 'không ăn thua'. Nếu bác sĩ từ chối bằng một câu 'không cần kháng sinh' thì bà nói 'chỗ nào cũng không cho thuốc' và có thể đòi đi chỗ khác. Chỉ dịu xuống khi bác sĩ gọi tên nỗi lo mất tiền, cho bà biết cụ thể đã kiểm tra gì, và cho bà việc làm được ngay.",
+  "nguoi_nha": "Con gái bà, chị Lan, 52 tuổi, đi cùng. Chị nói ít, nhắc mẹ nghe lời bác sĩ, kể bổ sung khi được hỏi (cháu đỏ mắt, bà bôi thuốc gì, bà hay lau mắt bằng khăn chung). Chị có thể giúp mẹ rửa mắt và tra thuốc.",
+  "ten_nguoi_nha": "Con gái (chị Lan)",
+  "ngoai_hinh": {
+   "da": "#d9ab86",
+   "toc": "#b9b6b0",
+   "kieuToc": "bui",
+   "ao": "#8a6f5a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#dcb08c",
+    "toc": "#2a1f19",
+    "kieuToc": "bui",
+    "ao": "#a06a6a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Tái khám theo hẹn: đỏ hai mắt, chảy nước mắt",
+ "khoa_cls": {
+  "nhom": [
+   "xn"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (không công thức máu, CRP, test nhanh adenovirus, phết kết mạc nhuộm Gram và cấy); vì vậy cũng không có X-quang, CT, nội soi. Có đèn khám, đèn xanh và fluorescein, bảng thị lực, nhiệt kế, huyết áp kế, máy đo SpO₂. Bệnh viện mắt tuyến tỉnh cách vài chục km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 78 tuổi, 46 kg, bán rau và đồ tạp hóa nhỏ ở chợ, con gái đưa đến theo giấy hẹn của trạm y tế xã, vì đỏ hai mắt, chảy nước mắt vài ngày. Bà nói đã uống kháng sinh mà không khỏi. Sinh hiệu lúc tiếp đón: nhiệt 37,0 °C, mạch 78 l/p, HA 136/82 mmHg, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Tư bị giữ lại bệnh viện vì lo bà lớn tuổi và bà sắp khóc vì không được bán hàng. Viêm kết mạc điều trị ngoại trú là chính; nhập viện chỉ khi cần thuốc tiêm cho lậu cầu nặng hoặc ở trẻ sơ sinh (AAO 2018, Provider and Setting). Bà tốn viện phí, nằm chung phòng có nguy cơ lây adenovirus cho người bệnh khác (AAO 2018, Prevention: dịch trong cơ sở y tế) mà vẫn chưa ai dặn bà phải nghỉ bán bao lâu.",
+    "chuyen_tuyen": "Bà Tư được chuyển lên bệnh viện mắt tuyến tỉnh, đi xe cách nhà vài chục km cùng con gái, mất hai buổi chợ và tiền xe. Bà không có dấu hiệu nào để chuyển: không giảm thị lực, không đau vừa-nặng, không mủ nhiều, giác mạc không tổn thương (AAO 2018, Provider and Setting). Ở tuyến trên bà cũng chỉ được dặn rửa tay, rửa mắt và theo dõi, còn niềm tin 'phải kháng sinh mới khỏi' và việc ngừng bôi tuýp thuốc lạ vẫn chưa được nói tới."
+   },
+   "loi_mo": "Chào bác sĩ. Hai mắt tôi đỏ mấy hôm nay, tôi uống thuốc kháng sinh rồi mà không hết. Bác sĩ cho tôi thuốc mạnh hơn để tôi còn đi bán.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "136/82",
+    "nhiet": "37,0",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai mắt đỏ, cộm, chảy nước mắt. Mắt phải đỏ từ ngày thứ ba của đợt bệnh, mắt trái đỏ từ ngày thứ năm; nay là ngày thứ tám. Sáng dậy mi dính ghèn nhưng lau là mở được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, khởi phát lần lượt hai mắt"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hôm kia (ngày thứ sáu) ra trạm y tế xã, cô y tá xem mắt, dặn rửa nước muối, không cho thuốc, hẹn nếu chưa đỡ thì lên phòng khám huyện hôm nay. Bà lên theo giấy hẹn đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật: đến theo hẹn của trạm y tế"
+    },
+    {
+     "id": "khang_sinh_uong",
+     "noi_dung": "Ngày đầu của đợt bệnh bà sổ mũi, hơi đau họng. Bà lấy mấy viên amoxicillin 500 mg còn thừa từ đơn cũ của con trai ra uống: ngày 2 viên, đủ 3 ngày (6 viên). Mắt phải mới đỏ sau khi uống thuốc được 2 ngày. Uống xong mắt không đỡ, sang mắt trái, nên bà nghĩ thuốc 'yếu' hoặc 'vi trùng nhờn thuốc'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: tự uống kháng sinh trước đó, không có tác dụng với mắt"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Cháu ngoại 6 tuổi ở chung nhà bị đỏ mắt, nghỉ học 3 ngày cách đây khoảng 10 ngày; bà hay bế cháu, lau mắt cho cháu, dùng chung khăn mặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người đỏ mắt trong nhà (AAO 2018, Bảng 1: tiếp xúc người nhiễm)"
+    },
+    {
+     "id": "tiet_to",
+     "noi_dung": "Nước mắt chảy nhiều, ghèn ít, trong hoặc trắng đục, dính mi lúc ngủ dậy. Không có mủ vàng xanh, lau đi không đầy lại ngay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất tiết tố: ít, loãng (virus), không mủ"
+    },
+    {
+     "id": "dau_choi",
+     "noi_dung": "Mắt cộm xốn như có bụi, hơi nóng rát, không đau sâu trong hốc mắt, không nhức lên đầu, không sợ ánh sáng, không buồn nôn, không nhìn đèn thấy quầng xanh đỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ cờ đỏ: đau sâu, sợ sáng, quầng sáng, buồn nôn (viêm màng bồ đào, glôcôm cấp, viêm giác mạc)"
+    },
+    {
+     "id": "thi_luc",
+     "noi_dung": "Từ mấy năm nay bà nhìn gần phải đeo kính lão, nhìn xa hơi mờ như mọi khi. Mấy hôm nay thỉnh thoảng nhìn nhòe nhưng chớp mắt hoặc lau ghèn là rõ lại. Không thấy tối đi hay mất một phần thị trường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thị lực không giảm so với nền, nhòe do tiết tố",
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Bà có một tuýp thuốc mỡ nhỏ mua ở chợ 'trị ngứa da', nhãn bạc màu, bà không nhớ tên. Mấy hôm nay thấy khóe mắt và da mi cộm ngứa nên bà bôi mỏng quanh hai khóe mắt ngày 2–3 lần, không bôi vào trong mắt. Tuýp thuốc đang để trong túi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bà đang uống thuốc gì không' thì bà nói 'không có thuốc gì' vì cho rằng thuốc bôi không phải thuốc. Chỉ kể khi bác sĩ hỏi có bôi hay tra gì vào mắt, quanh mắt, hay hỏi thuốc mỡ, thuốc bôi, thuốc đắp.",
+     "k": 1,
+     "y": "Thuốc đang dùng: thuốc bôi da không rõ thành phần, bôi quanh mắt",
+     "nhieu": 1
+    },
+    {
+     "id": "ngua",
+     "noi_dung": "Ngứa nhẹ ở khóe mắt, không ngứa dữ dội cả hai mắt, không hắt hơi từng tràng, không có tiền sử dị ứng mùa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt viêm kết mạc dị ứng"
+    },
+    {
+     "id": "ho_hap",
+     "noi_dung": "Sổ mũi trong và đau họng nhẹ trong 3 ngày đầu, nay gần hết. Không sốt cao, không ho đờm, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng hô hấp trên kèm theo (gợi ý virus)"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Bà bán rau và đồ tạp hóa nhỏ ở chợ gần nhà từ sáng sớm. Cầm tiền, bó rau, nói chuyện với nhiều người mỗi ngày. Mấy ngày nay khách nhìn mắt bà đỏ thì ngại mua, nên bà muốn khỏi thật nhanh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghề buôn bán nhỏ: nguy cơ lây và mất thu nhập"
+    },
+    {
+     "id": "tien_su_mat",
+     "noi_dung": "Chưa mổ mắt, không đeo kính áp tròng, chưa ai nói bà bị cao nhãn áp hay glôcôm. Chưa từng bị mụn nước hay loét ở mắt hay mi. Không có ai trong nhà mù vì bệnh mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử mắt: glôcôm, herpes (tiêu chuẩn chuyển AAO 2018, Provider and Setting)"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Không đái tháo đường, không dùng thuốc ức chế miễn dịch hay corticoid uống. Ăn uống, ngủ bình thường, đi lại được, không té ngã, không lú lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, suy giảm miễn dịch, biểu hiện ở người ≥ 75 tuổi"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc. Uống amoxicillin không nổi mẩn, không ngứa khắp người, không phù mặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng thuốc; loại trừ phản ứng với amoxicillin"
+    },
+    {
+     "id": "cham_soc",
+     "noi_dung": "Bà tự rửa mắt bằng nước đun sôi để nguội, lau bằng khăn mặt chung với cháu. Tay run nhẹ, nhìn kém nên tự tra thuốc nhỏ mắt khó; con gái ở cùng nhà giúp được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cách chăm sóc, nguy cơ lây chéo, khả năng tự tra thuốc"
+    },
+    {
+     "id": "doi_khang_sinh",
+     "noi_dung": "Bà nói thẳng: 'Hàng xóm bảo đau mắt đỏ phải uống kháng sinh mạnh mới hết. Bác sĩ cho tôi kháng sinh loại mạnh, uống mấy hôm là khỏi, tôi còn đi bán.' Nếu bị từ chối sẽ nói 'tôi khám bao nhiêu chỗ rồi, chỗ nào cũng không cho thuốc'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Động cơ đòi kháng sinh: lo mất buôn bán, tin kháng sinh",
+     "nhieu": 1
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Bà thật ra không lo mắt hỏng; bà sợ khách không mua, sợ nghỉ bán mất tiền, và cũng được cô y tá dặn phải lên khám lại. Nếu được nói rõ bao lâu thì đi bán lại được, bà dễ chấp nhận không dùng kháng sinh.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều gì làm bà lo nhất, hoặc hỏi bà bán hàng như thế nào, nghỉ được không.",
+     "k": 1,
+     "y": "Động cơ thật: lo thu nhập, muốn biết khi nào bán lại được"
+    },
+    {
+     "id": "con_gai",
+     "noi_dung": "Con gái bà (chị Lan, 52 tuổi) đi cùng, nói ít, nhắc mẹ nên nghe lời bác sĩ. Chị Lan ở chung nhà, trông cháu, có thể giúp mẹ rửa mắt và tra thuốc.",
+     "che_do": "tu_ke",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Thị lực nhìn xa khoảng 7/10 hai mắt không kính, bà nói giống mọi ngày. Hai mắt: mi phù nhẹ, kết mạc nhãn cầu cương tụ lan tỏa, đậm ở cùng đồ, nhạt dần về phía rìa; phù nhẹ kết mạc. Mắt phải có vài đốm xuất huyết nhỏ dưới kết mạc. Lật mi dưới thấy vài hột nhỏ ở kết mạc sụn mi, không giả mạc. Tiết tố ít, loãng, trong. Giác mạc trong. Đồng tử tròn đều khoảng 3 mm, phản xạ ánh sáng tốt hai bên. Mắt phải nặng hơn mắt trái.",
+     "k": 1,
+     "hien": "Hai mắt đỏ, chảy nước mắt. Thị lực: bà đọc được dòng chữ lớn ở khoảng cách một sải tay (như mọi ngày, theo lời bà)."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein, soi đèn xanh: giác mạc hai mắt trong, không bắt màu, không ổ thâm nhiễm, không tổn thương hình cành cây.",
+     "k": 1,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay: hai nhãn cầu mềm, đều nhau, không căng cứng. Không dùng nhãn áp kế chạm vì nguy cơ lây chéo adenovirus qua dụng cụ (AAO 2018, Prevention). Tiền phòng không nông khi chiếu đèn từ bên, đồng tử không giãn méo.",
+     "k": 1,
+     "hien": "Hai nhãn cầu khi ấn nhẹ qua mi."
+    },
+    "dau_mat_co": {
+     "a": "Hạch trước tai bên phải sờ thấy nhỏ, di động, hơi đau; bên trái chưa sờ thấy. Hạch dưới hàm không to. Tuyến giáp không to.",
+     "k": 1,
+     "hien": "Sờ vùng trước tai, dưới hàm, cổ hai bên."
+    },
+    "da": {
+     "a": "Da hai khóe mắt ngoài và da mi dưới hơi đỏ, khô, bong vảy mịn ở nơi bôi thuốc mỡ; không mụn nước, không loét. Da mặt và thân không phát ban.",
+     "k": 0,
+     "hien": "Da quanh mắt, khóe mắt."
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không giả mạc. Mũi hơi nghẹt, dịch trong. Màng nhĩ bình thường.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Bà tỉnh, nhanh nhẹn theo tuổi, cân nặng 46 kg. Da niêm hồng, không sốt, không phát ban.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Không soi đáy mắt giãn đồng tử: thị lực không giảm so với nền, không có chỉ định; hơn nữa bà là phụ nữ lớn tuổi viễn thị (nguy cơ góc đóng), thuốc giãn đồng tử có thể thúc đẩy cơn glôcôm cấp ở người có góc hẹp (AAO PACD PPP 2026, mục Risk Factors; Management – Primary Angle-Closure Suspect).",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh táo, trả lời đúng ngày tháng và nơi ở, không lú lẫn mới xuất hiện.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "n": "Không có xét nghiệm tại cơ sở; cũng không cần: viêm kết mạc virus chẩn đoán bằng bệnh sử và khám mắt (AAO 2018, Diagnostic Tests: một số ca chẩn đoán dựa trên bệnh sử và khám, ví dụ viêm kết mạc virus kèm nhiễm hô hấp trên)."
+    },
+    "crp": {
+     "n": "Không có tại cơ sở và không đổi quyết định điều trị."
+    },
+    "test_adeno": {
+     "v": "a",
+     "r": "Test nhanh kháng nguyên adenovirus dịch kết mạc: dương tính",
+     "n": "Không bắt buộc: độ nhạy 88–89%, độ đặc hiệu 91–94% (AAO 2018, Diagnostic Tests – Viral). Cơ sở không có xét nghiệm nào nên không làm được; chẩn đoán lâm sàng đã đủ nên việc không làm không trừ điểm."
+    },
+    "phet_ket_mac": {
+     "n": "Cấy kết mạc ít giúp quyết định điều trị ở viêm kết mạc thường, chỉ khi mủ nhiều, tái phát hoặc không đáp ứng (AAO 2018, Diagnostic Tests – Cultures). Ghèn ít, loãng nên không làm; cơ sở cũng không có."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc cấp do virus (nghĩ adenovirus), hai mắt lần lượt, sau nhiễm hô hấp trên, chưa có tổn thương giác mạc",
+     "ok": 1,
+     "n": "Khởi phát đột ngột, mắt thứ hai đỏ sau 2 ngày, nước mắt loãng, hột kết mạc sụn mi, hạch trước tai phải, xuất huyết dưới kết mạc, có sổ mũi đau họng và tiếp xúc cháu đỏ mắt (AAO 2018, Bảng 1 hàng Adenoviral; QĐ 40/2015, Viêm kết mạc cấp, mục 3 'Viêm kết mạc do virus'). Giác mạc không bắt màu fluorescein, thị lực không đổi so với nền."
+    },
+    {
+     "t": "Viêm kết mạc do vi khuẩn",
+     "n": "Ít nghĩ: tiết tố ít và loãng; thể mủ có nhiều tiết tố mủ bẩn hình thành rất nhanh sau khi lau (QĐ 40/2015, Viêm kết mạc cấp, mục 3d); thể vi khuẩn có tiết tố mủ hoặc nhầy mủ (AAO 2018, Bảng 1 hàng Nongonococcal). Bà đã uống amoxicillin 3 ngày mà mắt vẫn tiến triển, cũng không hợp với thể vi khuẩn đáp ứng kháng sinh. Nghĩ lại nếu mủ nhiều (AAO 2018, Provider and Setting)."
+    },
+    {
+     "t": "Viêm kết mạc dị ứng hoặc kích ứng do thuốc bôi quanh mắt",
+     "n": "Ít nghĩ: ngứa chỉ nhẹ ở khóe mắt, không phù mọng nước, không tiết tố nhầy nhiều, một mắt đỏ trước rồi lan sang mắt kia, có hạch trước tai (QĐ 40/2015, Viêm kết mạc dị ứng cấp tính, mục 3d). Mỹ phẩm lạ, thuốc tra mắt, hóa chất có thể là dị nguyên (cùng bài, mục 2) nên tuýp thuốc không rõ vẫn phải ngưng. Da khóe mắt đỏ khô nhẹ có thể do tuýp thuốc, không giải thích được hạch và hột kết mạc."
+    },
+    {
+     "t": "Viêm màng bồ đào (trước)",
+     "n": "Loại trừ: bệnh này có cương tụ rìa, đau nhức mắt, nhìn mờ, tủa sau giác mạc, phản xạ đồng tử chậm (QĐ 40/2015, Viêm màng bồ đào trước cấp tính, mục 3a). Mục 3d: viêm kết mạc cấp không có tủa sau giác mạc, thị lực không giảm, phản xạ đồng tử bình thường. Bà cương tụ nông, không đau sâu, thị lực như nền, đồng tử phản xạ tốt."
+    },
+    {
+     "t": "Glôcôm góc đóng cấp",
+     "n": "Loại trừ dù bà là phụ nữ lớn tuổi viễn thị, hai yếu tố nguy cơ (AAO PACD PPP 2026, mục Risk Factors): không đau nhức mắt lan nửa đầu, không buồn nôn, không quầng xanh đỏ quanh đèn, thị lực không giảm nhiều, đồng tử tròn đều phản xạ tốt, nhãn cầu mềm, tiền phòng không nông (QĐ 40/2015, Glôcôm góc đóng nguyên phát, mục 3a; AAO PACD PPP 2026: đau mắt, nhức đầu, buồn nôn, nhìn mờ có quầng, đồng tử giãn vừa)."
+    },
+    {
+     "t": "Viêm giác mạc",
+     "n": "Loại trừ: fluorescein không bắt màu, không đau, không sợ sáng, thị lực như nền (QĐ 40/2015, Viêm màng bồ đào trước, mục 3d: viêm loét giác mạc có ổ loét). Viêm giác mạc chấm biểu mô và thâm nhiễm dưới biểu mô vẫn có thể xuất hiện về sau (QĐ 40/2015 mục 5; AAO 2018, Treatment – Adenoviral) nên phải hẹn tái khám."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích bệnh do virus, tự khỏi trong khoảng 5–14 ngày; không cần và không có lợi khi uống kháng sinh; dặn không tự dùng kháng sinh còn thừa",
+     "v": "c",
+     "n": "AAO 2018 (Bảng 1, hàng Adenoviral): tự giới hạn, cải thiện trong 5–14 ngày; AAO 2018 (Treatment – Adenoviral Conjunctivitis): tránh kháng sinh vì tác dụng phụ; AAO 2018 (Highlighted Findings): virus không đáp ứng kháng sinh. QĐ 40/2015 (Viêm kết mạc cấp, mục 5): thể virus khỏi sau 5–10 ngày; mục 4b: kháng sinh toàn thân chỉ dùng cho viêm kết mạc lậu cầu, bạch hầu."
+    },
+    {
+     "t": "Kháng sinh nhỏ mắt: không dùng, hoặc nhỏ nhóm aminoglycosid (tobramycin) theo phác đồ viêm kết mạc cấp",
+     "v": "c",
+     "n": "Hai nguồn khác nhau: AAO 2018 (Highlighted Findings): tránh dùng bừa kháng sinh nhỏ, viêm kết mạc virus không đáp ứng kháng sinh, thể vi khuẩn nhẹ tự khỏi, chưa chứng minh thuốc nào hơn thuốc nào [I+, Good, Strong]; QĐ 40/2015 (Viêm kết mạc cấp, mục 4b): tra nhiều lần kháng sinh nhóm aminoglycosid (tobramycin) hoặc fluoroquinolon, thận trọng corticoid. AAO là bản mới hơn và nói riêng cho thể virus; QĐ 40 là phác đồ chung cho viêm kết mạc cấp và dùng trong thực hành tại Việt Nam. Liều tobramycin, số ngày cho người lớn: không có trong tài liệu đã tải (QĐ 40 chỉ nêu '15–30 phút/lần' cho thể nặng trong những ngày đầu). Ghi theo sổ mâu thuẫn (TM-0072); cả hai cách đều đúng."
+    },
+    {
+     "t": "Giảm triệu chứng: lau, rửa mắt bằng nước muối sinh lý 0,9%, nước mắt nhân tạo, chườm lạnh",
+     "v": "c",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): nước mắt nhân tạo hoặc chườm lạnh làm giảm triệu chứng; QĐ 40/2015 (Viêm kết mạc cấp, mục 4b): rửa mắt bằng nước muối sinh lý 0,9% loại bỏ tiết tố; dinh dưỡng giác mạc và nước mắt nhân tạo. Liều và số lần nhỏ mỗi ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng bôi tuýp thuốc không rõ quanh mắt; dặn mang tuýp đến lần sau để xem nhãn",
+     "v": "c",
+     "n": "Không biết thành phần (có thể chứa corticoid hoặc chất kích ứng). AAO 2018 (Highlighted Findings): tránh dùng bừa corticoid tại chỗ; AAO 2018 (Treatment – Adenoviral Conjunctivitis): corticoid nhỏ chỉ giúp ở thể nặng và phải theo dõi sát, dùng kéo dài phải đo nhãn áp để tìm glôcôm và đục thể thủy tinh. QĐ 40/2015 (Viêm kết mạc dị ứng cấp tính, mục 2): mỹ phẩm lạ, thuốc tra mắt, hóa chất có thể là dị nguyên. Thành phần tuýp: không xác định được, không có trong tài liệu."
+    },
+    {
+     "t": "Phòng lây: rửa tay bằng xà phòng và nước, khăn riêng (không dùng chung với cháu), không dụi mắt; hạn chế tiếp xúc người khác 10–14 ngày kể từ khi mắt sau cùng đỏ (mắt trái đỏ ngày 5, nghĩa là đến ngày 15–19)",
+     "v": "c",
+     "n": "AAO 2018 (Prevention): rửa tay xà phòng, khăn riêng, tránh tiếp xúc gần; AAO 2018 (Treatment – Adenoviral Conjunctivitis): tránh tiếp xúc 10–14 ngày từ khởi phát ở mắt sau cùng [I+, Good, Strong]; nghề bán hàng khó, có thể làm việc ở nơi ít tiếp xúc. Nhiều người coi 7 ngày là thời gian lây (AAO 2018, Prevention): chấm a (xem sổ mâu thuẫn, TM-0072). Virus tồn tại trên bề mặt đến 28 ngày (Prevention) nên lau khăn, gối, tay nắm."
+    },
+    {
+     "t": "Hỏi và dặn cháu ngoại 6 tuổi và người trong nhà; nhờ con gái giúp lau mắt, tra thuốc vì bà tay run, nhìn kém",
+     "v": "a",
+     "n": "Lây trong gia đình (AAO 2018, Treatment – Adenoviral: nhiều thành viên trong gia đình). Chai nhỏ mắt nhiều liều dễ lây chéo nếu chạm mắt (Prevention). Việc nhờ con gái là xử trí theo hoàn cảnh bà, tài liệu đã tải không nêu riêng cho người ≥ 75 tuổi."
+    },
+    {
+     "t": "Dặn đến ngay nếu đau nhức sâu trong mắt hoặc nhức lan lên đầu, buồn nôn, nhìn đèn thấy quầng, chói nhiều, nhìn mờ, ghèn mủ vàng xanh nhiều; hẹn tái khám sau khoảng 1 tuần",
+     "v": "c",
+     "n": "AAO 2018 (Provider and Setting): chuyển ngay khi mất thị lực, đau vừa hoặc nặng, mủ nhiều, tổn thương giác mạc, không đáp ứng; AAO PACD PPP 2026: đau mắt, nhức đầu, buồn nôn, nhìn mờ có quầng là triệu chứng cơn góc đóng cấp; QĐ 40/2015, Glôcôm góc đóng nguyên phát, mục 3a. Mốc tái khám 1 tuần do biên tập tự đặt: AAO 2018 (Treatment – Adenoviral Conjunctivitis) chỉ nêu tái khám nếu còn triệu chứng sau 2–3 tuần, và thâm nhiễm dưới biểu mô thường xuất hiện từ 1 tuần sau khởi phát."
+    },
+    {
+     "t": "Nhỏ mắt kháng sinh–corticoid phối hợp (dexamethason + kháng sinh) để mau hết đỏ",
+     "v": "w",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): corticoid nhỏ chỉ giúp ở thể nặng (phù kết mạc rõ, bong biểu mô, có màng), phải theo dõi sát, ở động vật kéo dài thải virus; AAO 2018 (Highlighted Findings): tránh dùng bừa kháng sinh và corticoid. QĐ 40/2015 (Viêm kết mạc cấp, mục 4b): thận trọng corticoid. Bà thể nhẹ, đã có thuốc bôi không rõ quanh mắt."
+    },
+    {
+     "t": "Kê amoxicillin hoặc cephalosporin uống (hoặc fluoroquinolon uống) theo ý bà đòi",
+     "v": "w",
+     "n": "QĐ 40/2015 (Viêm kết mạc cấp, mục 4b): kháng sinh toàn thân chỉ dùng cho viêm kết mạc do lậu cầu, bạch hầu. AAO 2018 (Bacterial Conjunctivitis): kháng sinh toàn thân cần cho Neisseria gonorrhoeae và Chlamydia trachomatis; AAO 2018 (Treatment – Adenoviral Conjunctivitis): tránh kháng sinh vì tác dụng phụ. Bà là virus và đã uống amoxicillin 3 ngày mà không đỡ. Kê thêm làm hỏng niềm tin vào việc không cần kháng sinh."
+    },
+    {
+     "t": "Kê thuốc cảm hoặc thuốc chống dị ứng có tính kháng cholinergic (thuốc thông mũi, kháng histamin thế hệ 1) cho sổ mũi",
+     "v": "w",
+     "n": "AAO PACD PPP 2026 (Management – Primary Angle-Closure Suspect): thuốc cảm, thuốc thông mũi, thuốc chống dị ứng, thuốc ngủ có tính kháng cholinergic có thể làm giãn đồng tử và thúc đẩy cơn glôcôm góc đóng cấp ở người góc hẹp. Bà là phụ nữ lớn tuổi viễn thị, chưa soi góc tiền phòng; sổ mũi gần hết, chỉ định không rõ. Nhận định lâm sàng: tài liệu nói về người đã được chẩn đoán nghi ngờ đóng góc, góc của bà chưa biết."
+    },
+    {
+     "t": "Bảo bà cứ bán hàng như bình thường vì bệnh nhẹ",
+     "v": "w",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): tránh tiếp xúc 10–14 ngày kể từ khởi phát ở mắt sau cùng; nghề bán hàng là nghề tiếp xúc nhiều; virus tồn tại đến 28 ngày trên bề mặt (AAO 2018, Prevention)."
+    },
+    {
+     "t": "Chuyển bệnh viện mắt hoặc nhập viện ngay vì bà lớn tuổi",
+     "v": "w",
+     "n": "AAO 2018 (Provider and Setting): chuyển khi mất thị lực, đau vừa-nặng, mủ nhiều, tổn thương giác mạc, sẹo kết mạc, không đáp ứng, tái phát, tiền sử herpes mắt hoặc suy giảm miễn dịch. Bà không có điều nào; hầu hết điều trị ngoại trú, nhập viện chỉ khi cần thuốc tiêm cho lậu cầu nặng hoặc trẻ sơ sinh."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do virus (nghĩ adenovirus), hai mắt lần lượt (mắt phải ngày 3, mắt trái ngày 5 của đợt bệnh), sau nhiễm hô hấp trên và tiếp xúc cháu ngoại đỏ mắt",
+     "Chưa có tổn thương giác mạc (fluorescein âm tính), thị lực như nền, nhãn cầu mềm",
+     "Kèm: da khóe mắt đỏ khô nhẹ, nghi do tuýp thuốc bôi không rõ thành phần",
+     "Đã tự uống amoxicillin 3 ngày không có tác dụng với bệnh này",
+     "Không có cờ đỏ chuyển chuyên khoa mắt; không phải viêm màng bồ đào, glôcôm góc đóng cấp, viêm giác mạc"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: lý do và diễn tiến hai mắt, tính chất tiết tố, đau-sợ sáng-quầng sáng-buồn nôn, thị lực so với nền, triệu chứng hô hấp, tiếp xúc, thuốc uống và thuốc bôi, tiền sử mắt, nghề nghiệp, rồi mới hỏi điều bà lo nhất. Khám: thị lực, mắt, fluorescein, nhãn áp ước lượng, hạch trước tai, da quanh mắt. Không cần cận lâm sàng.",
+     "Vì sao là virus: khởi phát lần lượt hai mắt, tiết tố loãng, hột kết mạc, hạch trước tai, xuất huyết dưới kết mạc, sổ mũi đau họng, tiếp xúc cháu đỏ mắt (AAO 2018, Bảng 1 hàng Adenoviral; QĐ 40/2015, Viêm kết mạc cấp mục 3). Tự khỏi trong 5–14 ngày (AAO 2018, Bảng 1).",
+     "Vì sao không nghĩ vi khuẩn: tiết tố ít loãng, không mủ bẩn; đã uống amoxicillin 3 ngày mà bệnh vẫn lan sang mắt kia (QĐ 40/2015, mục 3d). Vì sao không nghĩ dị ứng: không ngứa dữ dội, không phù mọng nước, có sốt hô hấp và hạch (QĐ 40/2015, Viêm kết mạc dị ứng cấp tính, mục 3d).",
+     "Ba chẩn đoán phải loại trừ ở bà đều phụ thuộc vào ba câu hỏi và ba động tác khám: có đau sâu, quầng sáng, buồn nôn không (glôcôm cấp); thị lực có tụt khỏi nền không và cương tụ có đậm ở rìa không (viêm màng bồ đào); fluorescein có bắt màu không (viêm giác mạc). Nhãn áp ước lượng bằng ngón tay đủ dùng ở đây; tránh nhãn áp kế chạm vì lây chéo (AAO 2018, Prevention).",
+     "Ghi chú áp dụng ở người ≥ 75 tuổi: AAO 2018 và QĐ 40/2015 không có phần riêng cho nhóm này, tài liệu đã tải không nói thử nghiệm có loại người rất cao tuổi hay không. Vì vậy khám kỹ hơn cờ đỏ (người lớn tuổi viễn thị có nguy cơ góc đóng, AAO PACD PPP 2026, Risk Factors), hỏi về té ngã, lú lẫn và khả năng tự tra thuốc."
+    ],
+    "phan_tich_xu_tri": [
+     "Không kháng sinh uống: virus không đáp ứng, kháng sinh toàn thân chỉ dành cho lậu cầu, chlamydia, bạch hầu (QĐ 40/2015 mục 4b; AAO 2018, Bacterial Conjunctivitis). Kháng sinh nhỏ mắt: ghi cả hai cách (AAO tránh; QĐ 40 cho aminoglycosid) vì hai nguồn khác nhau về năm, đối tượng và mức bằng chứng, không chọn một bên.",
+     "Cách từ chối nhưng giữ lòng tin (người đòi kháng sinh vì sợ mất tiền): (1) nghe hết và gọi tên nỗi lo: 'Bà lo nghỉ bán thì mất tiền, bà muốn khỏi thật nhanh, tôi hiểu.' (2) nói bằng việc đã kiểm: 'Tôi đã soi giác mạc của bà, không trầy, không loét, nhãn cầu mềm, mắt chưa hề nguy hiểm.' (3) giải thích ngắn: 'Mắt bà đỏ do virus giống cảm. Kháng sinh chỉ giết vi trùng, không giết virus, uống thêm không làm khỏi nhanh hơn mà chỉ thêm tác dụng phụ.' (4) nhắc điều bà đã trải qua: 'Bà uống 3 ngày rồi mà mắt vẫn sang bên kia, chính là vì thuốc này không có tác dụng với bệnh này.' (5) cho thứ bà làm được ngay: nước muối, nước mắt nhân tạo, chườm lạnh, rửa tay (AAO 2018, Treatment – Adenoviral), và nói rõ ngày nào bà bán lại được (10–14 ngày từ khi mắt sau cùng đỏ, cùng mục). Đây là kỹ năng giao tiếp, không phải chi tiết chuyên môn cần nguồn.",
+     "Thuốc bôi không rõ: ngưng bôi quanh mắt, mang tuýp lần sau. Lý do thận trọng là có thể chứa corticoid (AAO 2018: tránh corticoid bừa; dùng kéo dài phải đo nhãn áp); thành phần thật không biết nên không khẳng định.",
+     "Chuyển chuyên khoa mắt khi: mất thị lực, đau vừa-nặng, mủ nhiều, tổn thương giác mạc, không đáp ứng (AAO 2018, Provider and Setting). Bà không có. Mốc tái khám 1 tuần là biên tập tự đặt để kiểm giác mạc và nhãn áp; AAO chỉ yêu cầu tái khám nếu còn triệu chứng sau 2–3 tuần."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý) dùng rửa mắt",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa và lau ghèn mỗi khi dính mi; số lần: không có trong tài liệu đã tải",
+      "duong": "Rửa mắt",
+      "thoi_diem": "Sáng khi mới ngủ dậy và khi mi dính ghèn; dùng gạc hoặc bông sạch cho từng mắt, bỏ sau mỗi lần",
+      "so_ngay": "Đến khi hết ghèn",
+      "ghi_chu": "QĐ 40/2015, Viêm kết mạc cấp, mục 4b: rửa mắt bằng nước muối sinh lý 0,9% để loại tiết tố."
+     },
+     {
+      "thuoc": "Nước mắt nhân tạo nhỏ mắt",
+      "ham_luong": "Theo sản phẩm",
+      "lieu": "1–2 giọt khi thấy cộm xốn; liều và số lần theo tờ hướng dẫn sản phẩm, không có trong tài liệu đã tải",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Khi cộm xốn; chị Lan nhỏ giúp",
+      "so_ngay": "Đến khi hết cộm",
+      "ghi_chu": "AAO 2018, Treatment – Adenoviral: nước mắt nhân tạo giảm triệu chứng; QĐ 40/2015 mục 4b. Chai nhiều liều lỡ chạm mắt: bỏ (AAO 2018, Prevention)."
+     },
+     {
+      "thuoc": "Chườm lạnh (khăn sạch ngâm nước lạnh)",
+      "ham_luong": "-",
+      "lieu": "Đắp lên mi nhắm",
+      "duong": "Ngoài da mi",
+      "thoi_diem": "Khi nóng rát hoặc cộm nhiều, nhất là trước khi ngủ",
+      "so_ngay": "Đến khi hết khó chịu",
+      "ghi_chu": "AAO 2018, Treatment – Adenoviral: chườm lạnh giảm triệu chứng. Mỗi lần dùng khăn riêng, giặt nước nóng."
+     },
+     {
+      "thuoc": "Tobramycin nhỏ mắt (chỉ khi bác sĩ chọn theo QĐ 40/2015)",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Không có trong tài liệu đã tải (QĐ 40 chỉ nêu tra nhiều lần trong những ngày đầu cho thể nặng)",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "-",
+      "so_ngay": "-",
+      "ghi_chu": "Lựa chọn thứ hai trong mục 'kháng sinh nhỏ mắt: không dùng hoặc tobramycin'. AAO 2018 (Highlighted Findings) khuyên tránh. Ở ca này ưu tiên không dùng vì thể nhẹ, bà đã dùng kháng sinh uống vô ích."
+     }
+    ],
+    "dan_do": [
+     "Bệnh do virus giống cảm, đã đi sang hai mắt, thường hết sau khoảng 5–14 ngày kể từ lúc mắt đỏ (QĐ 40/2015 mục 5: 5–10 ngày). Kháng sinh không làm bệnh hết nhanh hơn.",
+     "Không uống hoặc nhỏ thuốc còn thừa trong nhà, không bôi tuýp thuốc không nhãn quanh mắt; mang tuýp đến lần sau. Không tự nhỏ thuốc giãn đồng tử hoặc thuốc cảm lạ khi chưa hỏi.",
+     "Rửa tay xà phòng nhiều lần (AAO 2018, Prevention), nhất là sau khi chạm mắt, trước khi cầm tiền và đồ ăn; khăn mặt, gối, khăn lau riêng và giặt nước nóng; không bế, hôn, lau mắt cho cháu nếu không rửa tay. Ngưng đứng bán trực tiếp từ nay đến khoảng ngày 15–19 của đợt bệnh (10–14 ngày từ khi mắt trái đỏ); nhờ chị Lan hoặc người khác bán giúp phần tiếp xúc, bà ngồi trong nhà hoặc phía sau.",
+     "Đến ngay nếu: đau nhức sâu trong mắt hay nhức lan nửa đầu, buồn nôn, thấy quầng sáng quanh đèn, nhìn mờ hẳn, sợ ánh sáng, ghèn mủ vàng xanh nhiều (AAO 2018, Provider and Setting; AAO PACD PPP 2026, Acute Angle-Closure Crisis). Tái khám sau 1 tuần dù đã đỡ (mốc biên tập tự đặt).",
+     "Lời chốt với bà: 'Bà không bị bệnh nặng, mắt bà đang tự khỏi. Việc quan trọng nhất bây giờ là rửa tay và nghỉ đứng bán vài ngày để bà khỏi lây cho khách và cháu; con sẽ nói rõ ngày nào bà bán lại được.'"
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 9 ngày",
+   "tiep_don": "Tái khám theo hẹn sau 9 ngày (ngày 17 của đợt bệnh). Bà nói mắt hết đỏ, hết ghèn, hết cộm xốn; bà mang theo tuýp thuốc mỡ cũ và hỏi có cần uống nốt kháng sinh còn thừa 'cho chắc' không. Sinh hiệu lúc tiếp đón: nhiệt 36,8 °C, mạch 74 l/p, HA 134/80 mmHg, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Tư bị giữ lại bệnh viện 'theo dõi cho chắc' dù đã hết đỏ, hết ghèn, giác mạc trong. Không có chỉ định nhập viện cho viêm kết mạc đã khỏi (AAO 2018, Provider and Setting: hầu hết điều trị ngoại trú). Bà mất thêm ngày bán, tốn viện phí, và nằm phòng bệnh có nguy cơ nhiễm bệnh khác, trong khi điều bà cần là được dặn mốc hết lây.",
+    "chuyen_tuyen": "Bà Tư được chuyển lên tuyến trên để 'kiểm tra tuýp thuốc lạ và mắt cho chắc' dù mắt đã khỏi, nhãn cầu mềm, giác mạc không bắt màu. Chưa có dấu hiệu nào trong danh sách chuyển (mất thị lực, đau, mủ nhiều, tổn thương giác mạc, không đáp ứng, tái phát; AAO 2018, Provider and Setting). Bà tốn một ngày chợ, tiền đi lại, và rời phòng khám vẫn tin rằng mình phải có thêm thuốc mới khỏi hẳn."
+   },
+   "loi_mo": "Chào bác sĩ. Mắt tôi hết đỏ rồi, hết ghèn rồi. Tôi còn mấy viên kháng sinh thừa, bác sĩ cho tôi uống nốt cho chắc nhé?",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "134/80",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mắt hết đỏ, hết ghèn, hết cộm xốn từ khoảng ngày thứ 14 của đợt bệnh, nay là ngày thứ 17. Bà thấy 'khỏi rồi' và hỏi có phải uống thêm thuốc cho chắc không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến: khỏi hoàn toàn, không cần thêm thuốc"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bà rửa nước muối, nhỏ nước mắt nhân tạo vài lần mỗi ngày, chị Lan nhỏ giúp. Không dùng kháng sinh nào, không dùng thuốc nào khác. Đã ngưng tuýp thuốc mỡ sau lần khám trước và mang theo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ: không dùng thuốc khác, ngưng tuýp"
+    },
+    {
+     "id": "tuyp",
+     "noi_dung": "Bà mang tuýp thuốc: nhãn bạc màu, chỉ đọc được chữ 'bôi ngoài da', không đọc được tên thuốc hay thành phần. Da khóe mắt hết đỏ sau khi ngưng tuýp được vài ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc bôi không rõ: ngưng, da quanh mắt hết đỏ, không xác định được thành phần"
+    },
+    {
+     "id": "thi_luc",
+     "noi_dung": "Nhìn mắt rõ như trước khi bệnh. Không nhìn mờ mới, không chói, không thấy quầng sáng, không đau mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chí khỏi: thị lực về nền, không chói đau (nguy cơ thâm nhiễm dưới biểu mô)"
+    },
+    {
+     "id": "ban_hang",
+     "noi_dung": "Nghỉ bán 6 ngày. Thấy khỏi, bà đã bán lại từ ngày thứ 14, đeo kính râm, rửa tay thường hơn. Cháu ngoại và chị Lan không đỏ mắt.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có bán lại chưa, hỏi cụ thể đi bán từ ngày nào, hoặc hỏi người nhà có ai bị lây không.",
+     "k": 1,
+     "y": "Quay lại bán hàng sớm hơn mốc 10–14 ngày từ khi mắt sau cùng đỏ; người nhà không lây"
+    },
+    {
+     "id": "khang_sinh_con",
+     "noi_dung": "Bà vẫn còn mấy viên amoxicillin thừa trong nhà nhưng chưa dùng. Hỏi: 'Có nên uống nốt cho chắc để nó không quay lại không?'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn thuốc thừa, hỏi xin dùng thêm kháng sinh",
+     "nhieu": 1
+    },
+    {
+     "id": "sot_hoi",
+     "noi_dung": "Không sốt, không đau họng, không sổ mũi. Ăn ngủ bình thường, không té ngã.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Thị lực nhìn xa khoảng 7/10 hai mắt không kính, như lần khám trước và theo lời bà là như nền. Kết mạc hai mắt trắng, không cương tụ, không phù, không hột, không xuất huyết mới (đốm xuất huyết cũ ở mắt phải đã mờ). Không tiết tố. Giác mạc trong. Đồng tử tròn đều, phản xạ ánh sáng tốt.",
+     "k": 1,
+     "hien": "Hai mắt trắng, không chảy nước mắt. Thị lực như lần trước."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein, soi đèn xanh: giác mạc hai mắt không bắt màu, không thâm nhiễm dưới biểu mô, không tổn thương chấm biểu mô.",
+     "k": 1,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay: hai nhãn cầu mềm, đều nhau, như lần trước.",
+     "k": 1,
+     "hien": "Hai nhãn cầu khi ấn nhẹ qua mi."
+    },
+    "da": {
+     "a": "Da khóe mắt và mi hết đỏ, hết bong vảy. Da hai tay khô nhẹ, không phát ban.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Hạch trước tai không còn sờ thấy ở cả hai bên.",
+     "k": 0,
+     "hien": "Sờ vùng trước tai."
+    },
+    "toan_than": {
+     "a": "Bà tỉnh táo, nhanh nhẹn, không sốt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_adeno": {
+     "n": "Không cần khi đã khỏi lâm sàng; cơ sở cũng không có."
+    },
+    "phet_ket_mac": {
+     "n": "Không có ghèn, không nghi bội nhiễm; không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc cấp do virus (adenovirus) đã khỏi hoàn toàn, giác mạc không để lại tổn thương, nhãn áp bình thường",
+     "ok": 1,
+     "n": "Hết đỏ, hết tiết tố, thị lực như nền, giác mạc không bắt fluorescein, không thâm nhiễm dưới biểu mô (AAO 2018, Treatment – Adenoviral: khám lại thị lực, đèn khe tìm thâm nhiễm dưới biểu mô, thường xuất hiện từ 1 tuần trở đi sau khởi phát). Bệnh khỏi sau khoảng 14 ngày, trong khoảng 5–14 ngày của AAO 2018 (Bảng 1)."
+    },
+    {
+     "t": "Viêm giác mạc chấm hoặc thâm nhiễm dưới biểu mô sau viêm kết mạc",
+     "n": "Không có: không nhìn mờ mới, không chói, fluorescein không bắt màu, thị lực như nền (QĐ 40/2015, Viêm kết mạc cấp, mục 5: có thể kéo dài gây viêm giác mạc biểu mô; AAO 2018, Treatment – Adenoviral). Vẫn dặn quay lại nếu mờ hoặc chói xuất hiện muộn."
+    },
+    {
+     "t": "Tăng nhãn áp hoặc đục thể thủy tinh do tuýp thuốc bôi quanh mắt (nếu có corticoid)",
+     "n": "Chưa thấy dấu hiệu: nhãn cầu mềm đều, thị lực như nền; tuýp chỉ bôi quanh mắt vài ngày và đã ngưng. Dùng corticoid nhỏ kéo dài mới cần đo nhãn áp định kỳ (AAO 2018, Treatment – Adenoviral). Thành phần tuýp không xác định được."
+    },
+    {
+     "t": "Viêm màng bồ đào hoặc glôcôm góc đóng sau bệnh",
+     "n": "Không có đau, quầng sáng, buồn nôn, thị lực giảm; đồng tử tròn đều (QĐ 40/2015, Viêm màng bồ đào trước mục 3a; Glôcôm góc đóng nguyên phát mục 3a)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận khỏi: hết đỏ, hết ghèn, thị lực về nền, giác mạc không bắt fluorescein; ngưng nước mắt nhân tạo và nước muối, không cần thêm thuốc nào",
+     "v": "c",
+     "n": "AAO 2018 (Bảng 1, hàng Adenoviral): tự giới hạn, cải thiện trong 5–14 ngày; AAO 2018 (Treatment – Adenoviral Conjunctivitis): tái khám để hỏi bệnh, đo thị lực, đèn khe tìm thâm nhiễm dưới biểu mô. Không có thuốc đặc hiệu cho adenovirus, chỉ điều trị triệu chứng (cùng mục). Đèn khe không có ở cơ sở nên dùng fluorescein và thị lực."
+    },
+    {
+     "t": "Không dùng kháng sinh uống còn thừa 'cho chắc'; đổ bỏ thuốc thừa",
+     "v": "c",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): tránh kháng sinh vì tác dụng phụ; QĐ 40/2015 (Viêm kết mạc cấp, mục 4b): kháng sinh toàn thân chỉ dùng cho lậu cầu, bạch hầu. Bà đã khỏi mà chưa uống thêm: bằng chứng ngay trên cơ thể bà rằng bệnh tự hết."
+    },
+    {
+     "t": "Nhắc ngưng hẳn tuýp thuốc không rõ quanh mắt; nếu cần bôi da thì dùng thuốc có tên rõ, hỏi trước khi bôi gần mắt; ước lượng nhãn áp một lần khi đã dùng tuýp chưa rõ thành phần",
+     "v": "c",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): dùng corticoid dài ngày phải đo nhãn áp để tìm glôcôm và đục thể thủy tinh; ở bà chỉ bôi vài ngày và nhãn áp ước lượng bình thường nên không cần theo dõi thêm. Thành phần tuýp: không xác định được, không có trong tài liệu."
+    },
+    {
+     "t": "Phòng lây: bà đã bán lại sớm (ngày 14); dặn tiếp tục rửa tay xà phòng, khăn riêng, hạn chế tiếp xúc gần đến hết 14 ngày kể từ khi mắt trái đỏ (ngày 19), lau khử khuẩn khăn, gối, tay nắm",
+     "v": "c",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): tránh tiếp xúc 10–14 ngày từ khởi phát ở mắt sau cùng [I+, Good, Strong]; AAO 2018 (Prevention): nhiều người coi 7 ngày là thời gian lây (chấm a), virus tồn tại trên bề mặt đến 28 ngày. Mắt trái đỏ ngày 5 nên 10 ngày là ngày 15, 14 ngày là ngày 19; nay là ngày 17."
+    },
+    {
+     "t": "Dặn quay lại nếu nhìn mờ mới, chói, đau mắt, đỏ trở lại; còn đỏ, đau hoặc giảm thị lực sau 2–3 tuần từ khởi phát thì khám chuyên khoa mắt",
+     "v": "c",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): tái khám nếu còn đỏ, đau, giảm thị lực sau 2–3 tuần; thâm nhiễm dưới biểu mô thường xuất hiện từ 1 tuần sau khởi phát và có thể gây nhòe, chói; QĐ 40/2015, mục 5: có thể kéo dài gây viêm giác mạc biểu mô; AAO 2018, Provider and Setting: chuyển khi giảm thị lực, tổn thương giác mạc."
+    },
+    {
+     "t": "Hẹn tái khám lại sau 1–2 tuần để kiểm tra giác mạc dù đã khỏi",
+     "v": "a",
+     "n": "Không có trong tài liệu đã tải mốc này; AAO 2018 (Treatment – Adenoviral) chỉ yêu cầu tái khám khi còn triệu chứng sau 2–3 tuần. Chấp nhận vì thâm nhiễm dưới biểu mô có thể đến muộn, nhưng không bắt buộc."
+    },
+    {
+     "t": "Nhỏ thêm kháng sinh hoặc corticoid nhỏ mắt 'cho chắc' vì bà hỏi",
+     "v": "w",
+     "n": "Bệnh đã khỏi; AAO 2018 (Highlighted Findings): tránh dùng bừa kháng sinh và corticoid tại chỗ; corticoid kéo dài cần theo dõi nhãn áp (AAO 2018 (Treatment – Adenoviral Conjunctivitis))."
+    },
+    {
+     "t": "Bảo bà đã khỏi nên bỏ mọi biện pháp phòng lây và bán hàng như thường",
+     "v": "w",
+     "n": "AAO 2018 (Treatment – Adenoviral Conjunctivitis): tránh tiếp xúc 10–14 ngày kể từ khởi phát ở mắt sau cùng; nay mới ngày 12 sau mắt trái đỏ."
+    },
+    {
+     "t": "Chuyển chuyên khoa mắt hoặc kiểm tra thêm vì tuýp thuốc chưa rõ",
+     "v": "w",
+     "n": "AAO 2018 (Provider and Setting): chuyển khi mất thị lực, đau, mủ nhiều, tổn thương giác mạc, không đáp ứng, tái phát. Bà không có điều nào, nhãn áp và giác mạc đã kiểm."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do virus (adenovirus) hai mắt, đã khỏi hoàn toàn sau khoảng 14 ngày",
+     "Giác mạc trong, fluorescein âm tính, không thâm nhiễm dưới biểu mô; nhãn cầu mềm; thị lực như nền",
+     "Da quanh mắt đã hết đỏ sau khi ngưng tuýp thuốc không rõ; thành phần tuýp không xác định được",
+     "Vẫn còn trong khoảng 10–14 ngày kể từ khi mắt trái đỏ (ngày 17, mốc ngày 15–19)"
+    ],
+    "phan_tich_chan_doan": [
+     "Câu hỏi của lượt này là 'đã khỏi thật chưa và ngưng được chưa', không phải 'bệnh gì'. Tiêu chí khỏi: hết đỏ, hết tiết tố, thị lực về nền, giác mạc không bắt màu, không thâm nhiễm dưới biểu mô (AAO 2018, Treatment – Adenoviral). Cả ba điều kiện được kiểm ở đây: hỏi (mờ, chói, quầng sáng), khám (kết mạc, fluorescein) và ước lượng nhãn áp.",
+     "Vì sao vẫn kiểm giác mạc dù bà đã hết triệu chứng: thâm nhiễm dưới biểu mô thường xuất hiện từ 1 tuần sau khởi phát và đôi khi đến muộn (AAO 2018, Treatment – Adenoviral); chỉ cần quan sát nếu nhẹ, điều trị khi mờ hoặc chói nhiều.",
+     "Vì sao đo nhãn áp một lần: bà từng bôi tuýp thuốc không biết thành phần quanh mắt vài ngày; đo nhãn áp chủ yếu cho người dùng corticoid dài ngày (AAO 2018, Treatment – Adenoviral). Khám bình thường, không cần theo dõi thêm.",
+     "Ghi chú áp dụng ở người ≥ 75 tuổi: tài liệu đã tải không có số liệu riêng; bà khỏi trong khoảng 14 ngày nhưng vẫn là mốc ở đầu trên của 5–14 ngày, nên báo bà không giật mình nếu hơi chậm hơn người trẻ (nhận xét lâm sàng, không có trong tài liệu đã tải)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng hết thuốc: nước muối và nước mắt nhân tạo là thuốc triệu chứng, hết triệu chứng thì ngưng. Không dùng kháng sinh nhỏ hay uống 'cho chắc' (AAO 2018, Highlighted Findings; QĐ 40/2015 mục 4b).",
+     "Câu trả lời cho câu hỏi 'có uống nốt amoxicillin không': 'Bà thấy mắt bà khỏi mà không dùng thêm viên nào chứ? Vậy mắt bà tự khỏi đó. Số thuốc còn lại bà cất kỹ hoặc bỏ, đừng uống khi chưa hỏi.' Cách nói chứng minh bằng chính cơ thể bà, không đối đầu.",
+     "Phòng lây còn quan trọng: bà bán lại ngày 14, sớm hơn mốc 10–14 ngày từ khi mắt sau cùng (ngày 15–19). Không trách bà; nói rõ 2 ngày còn lại: rửa tay xà phòng, khăn riêng, nhờ chị Lan nhận phần cầm tiền nếu được. Mốc 7 ngày (AAO 2018, Prevention) bà đã qua; mốc 10–14 ngày có mức khuyến cáo (Treatment – Adenoviral) nên ghi.",
+     "Quay lại khi nào: nhìn mờ, chói, đau, đỏ lại; còn triệu chứng sau 2–3 tuần từ khởi phát. Không cần hẹn định kỳ thêm (AAO 2018, Treatment – Adenoviral)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc mới",
+      "ham_luong": "-",
+      "lieu": "-",
+      "duong": "-",
+      "thoi_diem": "-",
+      "so_ngay": "-",
+      "ghi_chu": "Bệnh tự giới hạn đã khỏi (AAO 2018, Bảng 1: 5–14 ngày). Ngưng nước muối và nước mắt nhân tạo khi hết triệu chứng. Thuốc kháng sinh còn thừa trong nhà: đổ bỏ, không tự uống."
+     }
+    ],
+    "dan_do": [
+     "Mắt bà đã khỏi, bà không cần thuốc nào nữa. Không uống nốt kháng sinh còn thừa, không bôi tuýp thuốc không nhãn quanh mắt; có tuýp mới cần bôi da thì hỏi trước và dùng thuốc có tên rõ.",
+     "Đến hết khoảng ngày 19 của đợt bệnh (14 ngày từ khi mắt trái đỏ), tiếp tục rửa tay xà phòng nhiều lần, khăn riêng, không dụi mắt, hạn chế tiếp xúc gần; lau khử khuẩn khăn, tay nắm vì virus tồn tại đến 28 ngày (AAO 2018, Prevention).",
+     "Quay lại ngay nếu nhìn mờ mới, chói, đau mắt, đỏ lại. Nếu còn đỏ, đau hoặc giảm thị lực sau 2–3 tuần kể từ khởi phát thì khám chuyên khoa mắt (AAO 2018, Treatment – Adenoviral).",
+     "Lần sau thấy mắt đỏ và xin 'kháng sinh': 'Bà đã thấy rồi, mắt đỏ do virus thì tự khỏi, không cần kháng sinh. Cứ rửa tay, rửa mắt bằng nước muối và đến khám nếu đau hay nhìn mờ.'"
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Hai mắt khỏi sau khoảng 14 ngày, giác mạc trong, nhãn áp bình thường, thị lực như nền. Bà Tư không uống thêm kháng sinh nào, ngưng tuýp thuốc không rõ, nghỉ bán 6 ngày rồi bán lại có rửa tay kỹ; cháu ngoại và chị Lan không lây. Mọi quyết định đều đúng; điều đáng giữ là lần sau bà tin rằng 'mắt đỏ do virus thì tự khỏi', nhờ chính trải nghiệm của mình chứ không chỉ lời bác sĩ.",
+ "nhieu": [
+  "Uống amoxicillin thừa trước khi mắt đỏ: không có tác dụng với viêm kết mạc virus (AAO 2018, Treatment – Adenoviral; QĐ 40/2015, mục 4b). Việc 'uống kháng sinh xong mắt đỏ' chỉ là trùng thời điểm, không phải thuốc gây bệnh; không phát ban, không ngứa khắp người nên không phải dị ứng thuốc.",
+  "Tuýp thuốc bôi da không rõ thành phần quanh khóe mắt: không giải thích được hột kết mạc và hạch trước tai nhưng phải ngưng vì không biết thành phần (có thể corticoid; AAO 2018, Treatment – Adenoviral).",
+  "Mắt nhìn xa mờ từ trước do viễn thị, lão thị: không phải thị lực giảm do bệnh; thị lực như nền, nhòe do tiết tố hết sau chớp mắt hoặc lau (QĐ 40/2015, Viêm màng bồ đào trước mục 3d: viêm kết mạc cấp thị lực không giảm). Viễn thị cũng là yếu tố nguy cơ góc đóng nên vẫn phải hỏi cờ đỏ (AAO PACD PPP 2026, Risk Factors)."
+ ],
+ "bai_hoc_bien": [
+  "Đòi kháng sinh: không dừng ở 'không cần kháng sinh'. Gọi tên nỗi lo (mất tiền bán), nói điều đã kiểm (giác mạc, nhãn áp), giải thích ngắn, rồi cho bà việc làm được và ngày bán lại được. Lời thoại mẫu nằm ở phiếu nhận xét lượt 1.",
+  "Không có xét nghiệm nào: chẩn đoán viêm kết mạc virus thuần lâm sàng (AAO 2018, Diagnostic Tests); ba động tác khám thay xét nghiệm là thị lực, fluorescein, nhãn áp ước lượng bằng ngón tay (tránh nhãn áp kế chạm vì lây chéo).",
+  "Người rất cao tuổi: tìm cờ đỏ kỹ hơn (phụ nữ lớn tuổi viễn thị là nhóm nguy cơ góc đóng, AAO PACD PPP 2026); tránh thuốc giãn đồng tử và thuốc kháng cholinergic; hỏi về té ngã, lú lẫn, tay run khi tra thuốc. Tài liệu đã tải không có khuyến cáo riêng cho người ≥ 75 tuổi.",
+  "Đỡ hoàn toàn khi tái khám: xác nhận khỏi bằng thị lực và fluorescein, ngưng thuốc, không dùng kháng sinh 'cho chắc', và vẫn phải nhớ mốc phòng lây 10–14 ngày từ khi mắt sau cùng đỏ.",
+  "Lý do thật là lo thu nhập: hỏi 'điều gì làm bà lo nhất' và 'bà bán hàng thế nào' lấy ra đúng động cơ để không đối đầu."
+ ],
+ "diem_nho": [
+  "Viêm kết mạc adenovirus: khởi phát đột ngột, thường lần lượt hai mắt, tiết tố loãng, hột kết mạc, hạch trước tai, tự khỏi trong 5–14 ngày (AAO 2018, Bảng 1; QĐ 40/2015 mục 5: 5–10 ngày).",
+  "Tránh dùng bừa kháng sinh và corticoid nhỏ mắt (AAO 2018, Highlighted Findings). QĐ 40/2015 mục 4b lại cho kháng sinh nhỏ nhóm aminoglycosid hoặc fluoroquinolon; ghi cả hai cách, kháng sinh toàn thân chỉ cho lậu cầu, bạch hầu.",
+  "Phòng lây: rửa tay xà phòng, khăn riêng, tránh tiếp xúc 10–14 ngày từ khởi phát ở mắt sau cùng (AAO 2018, Treatment – Adenoviral); nhiều người coi 7 ngày là thời gian lây (Prevention); virus tồn tại trên bề mặt đến 28 ngày.",
+  "Cờ đỏ chuyển chuyên khoa mắt: mất thị lực, đau vừa-nặng, mủ nhiều, tổn thương giác mạc, sẹo kết mạc, không đáp ứng, tái phát, tiền sử herpes mắt, suy giảm miễn dịch (AAO 2018, Provider and Setting). Cơn glôcôm góc đóng cấp: đau mắt, nhức đầu, buồn nôn, nhìn mờ có quầng, đồng tử giãn vừa (AAO PACD PPP 2026)."
+ ],
+ "nguon": [
+  "AAO – Conjunctivitis Preferred Practice Pattern 2018 (Ophthalmology 2019;126(1):P94-P169) – TL-0266 – ĐÃ ĐỌC: Highlighted Findings; Bảng 1 (hàng Adenoviral, Nongonococcal, Allergic); Care Process – Physical Examination, Diagnostic Tests (Cultures, Viral); Prevention; Treatment – Adenoviral Conjunctivitis, Bacterial Conjunctivitis; Provider and Setting; Counseling and Referral",
+  "BYT – QĐ 40/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt – TL-0242 – ĐÃ ĐỌC: Viêm kết mạc cấp (mục 1–6, đặc biệt 3, 4b, 5); Viêm kết mạc dị ứng cấp tính (mục 2, 3d, 4); Bệnh viêm màng bồ đào trước cấp tính (mục 3a, 3c, 3d); Glôcôm góc đóng nguyên phát (mục 3a)",
+  "AAO – Primary Angle-Closure Disease Preferred Practice Pattern 2026 (Ophthalmology 2026;133(4):P153-P201) – TL-0047 – ĐÃ ĐỌC: Risk Factors; Acute Angle-Closure Crisis (triệu chứng); điều trị người nghi ngờ đóng góc (cảnh báo thuốc kháng cholinergic)",
+  "Lưu ý nguồn: TL-0555 trong kho (ghi là AAO Conjunctivitis PPP 2023) thực chất là Dry Eye Syndrome PPP; không dùng. Bản Conjunctivitis PPP mới hơn 2018 chưa có trong kho. Không có tài liệu đã tải nói riêng về viêm kết mạc ở người ≥ 75 tuổi."
+ ],
+ "phien_ban_ca": "1 – viết ngày 30/11/2026",
+ "ghi_chu_bien_tap": [
+  "Bản 1 (30/11/2026): ca 2 lượt, viêm kết mạc adenovirus ở bà 78 tuổi bán hàng nhỏ, đòi kháng sinh sau khi tự uống amoxicillin thừa; lý do thật là đến theo hẹn của trạm y tế và lo mất thu nhập; có tuýp thuốc bôi không rõ quanh mắt. Không có xét nghiệm (khoa_cls xn, app kéo theo X-quang, CT, nội soi). Không có ảnh da (khám da không phải then chốt).",
+  "Đã đọc: TL-0266 (AAO 2018, các mục nêu ở nguon), TL-0242 (QĐ 40/2015, các mục nêu ở nguon), TL-0047 (AAO PACD PPP 2026, Risk Factors, Acute Angle-Closure Crisis, điều trị người nghi ngờ đóng góc). Theo sổ mâu thuẫn mục TM-0072: kháng sinh nhỏ mắt ghi cả hai cách (một mục c), mốc lây 10–14 ngày (c) và 7 ngày (a).",
+  "Thiếu tài liệu: liều và số ngày tobramycin cho người lớn, số lần nhỏ nước mắt nhân tạo, mốc tái khám 1 tuần ở lượt 1 và 1–2 tuần ở lượt 2 (biên tập tự đặt), thành phần tuýp thuốc, khuyến cáo riêng cho người ≥ 75 tuổi; cảnh báo kháng cholinergic của AAO PACD áp dụng cho người đã nghi ngờ đóng góc, góc của bà chưa biết (nhận định lâm sàng)."
+ ]
+}
