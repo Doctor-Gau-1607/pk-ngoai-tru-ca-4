@@ -1,0 +1,528 @@
+{
+ "ma_ca": "TN-0411",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TN_viem_mao_tinh",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Viêm mào tinh - tinh hoàn",
+  "chan_doan_phai_loai_tru": [
+   "Xoắn tinh hoàn",
+   "U tinh hoàn"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Hướng dẫn viên du lịch",
+  "yeu_to_khoi_phat": "Sau stress công việc",
+  "thuoc_dang_dung": "Thuốc dị ứng tự mua (cetirizin)",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch"
+ },
+ "benh_nhan": {
+  "ten": "Võ Thanh Phong",
+  "tuoi": 33,
+  "gioi": "Nam",
+  "nghe": "Hướng dẫn viên du lịch (dẫn đoàn nội địa, chạy tour nhiều ngày liền, ngồi xe đường dài)",
+  "can_nang": 70,
+  "chieu_cao": 173,
+  "xung_ho": "Bác sĩ gọi anh là 'anh Phong'. Anh tự xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nói chuyện lưu loát, lịch sự, quen kể chuyện và làm khách vui nên hay nói vòng, đưa ra lý do 'nghe có vẻ hợp lý' (stress, ngồi xe lâu). Sĩ diện, sợ vợ biết chuyện riêng. Tin truyền chai nước biển pha vitamin là 'lại sức nhanh' như đồng nghiệp từng làm.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi chung về bệnh sử, tiểu tiện hay quan hệ thì trả lời 'bình thường, không có gì'; hỏi thẳng về bạn tình mới thì chối 'em chỉ có vợ'. Chỉ kể thật tiết dịch niệu đạo vài tuần trước và lần quan hệ không bao cao su khi bác sĩ hỏi riêng, kín đáo, không phán xét, nói rõ giữ bí mật và vì sao cần biết (vợ cũng cần được khám). Nói về bìu chỉ khi bác sĩ hỏi hoặc khám đến đó.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c58f68",
+   "toc": "#1f1815",
+   "kieuToc": "ngan",
+   "ao": "#3f6f8a",
+   "aoKieu": "polo",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đau tức vùng bẹn trái và hạ vị 4 ngày, người rã rời",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (kéo theo không có CT, nội soi). Có xét nghiệm máu, nước tiểu, test nhanh và siêu âm tại chỗ; quyết định chủ yếu bằng hỏi bệnh, khám, siêu âm, theo dõi có mốc, có dấu hiệu nặng thì chuyển tuyến."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Võ Thanh Phong, 33 tuổi, hướng dẫn viên du lịch. Đến khám vì đau tức vùng bẹn trái kéo xuống hạ vị khoảng 4 ngày, người rã rời, mấy đêm nay ngủ ít. Anh nói mình căng thẳng vì mùa cao điểm. Sinh hiệu: mạch 84 l/p, HA 118/74 mmHg, nhiệt độ 37,4 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện cho anh Phong để truyền dịch và kháng sinh tĩnh mạch đúng ý anh là quá tay: không sốt, ăn uống được, không mất nước, CRP chỉ 14 mg/L, siêu âm không có áp xe. Nhập viện kèm bù dịch dành cho đau nặng, sốt, áp xe hoặc dấu hiệu toàn thân (EAU Urological Infections 2026 mục 3.12.3; CDC STI 2021 tr. 99). Anh nằm viện vài ngày, mất tour 12 ngày bắt đầu tuần sau, tốn viện phí, và càng tin rằng 'mệt thì phải truyền', trong khi việc cần làm là một mũi ceftriaxone, doxycyclin đủ ngày, báo bạn tình và hẹn xem lại sau 72 giờ.",
+    "chuyen_tuyen": "Chuyển anh Phong đi mổ thám sát ngay là quá mức: đau tăng từ từ nhiều ngày, không nôn, còn phản xạ da bìu, nâng bìu đỡ đau, tinh hoàn không cao, TWIST 2 điểm (Barbosa 2013; EAU Paediatric Urology 2026 mục 8.2). Thám sát khẩn dành cho đau dữ dội khởi phát đột ngột nghi xoắn (EAU Urological Infections 2026 Hình 2). Chuyển gấp làm chậm mũi kháng sinh đầu tiên, anh mất nửa ngày đi lại, tốn kém, và vẫn phải điều trị viêm mào tinh khi đến nơi.",
+    "theo_doi": "Cho anh Phong thuốc giảm đau rồi hẹn 2 ngày sau, đợi kết quả NAAT mới kê kháng sinh, là sai: CDC khuyến cáo điều trị theo kinh nghiệm cho nam giới hoạt động tình dục ngay tại lần khám, trước khi có kết quả xét nghiệm, để tránh biến chứng (vô sinh, đau mạn) và lây cho người khác (CDC STI 2021 tr. 99). Hai ngày chờ, mào tinh tiếp tục viêm, anh về nhà ở cùng vợ và dễ lây cho vợ, và vì lịch tour anh có thể không quay lại đúng hẹn."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy hôm nay em đau tức vùng bẹn bên trái, kéo xuống bụng dưới, ê cả bên lưng. Chắc tại mùa cao điểm em chạy tour liên tục, ngồi xe nhiều, căng thẳng quá. Em thấy người rã rời, bác sĩ khám xem em bị gì giúp em.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "118/74",
+    "nhiet": "37,4",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau tức vùng bẹn trái và hạ vị 4 ngày, ê lưng trái, người rã rời. Nghĩ do ngồi xe lâu, căng thẳng. Hỏi muốn gì hôm nay thì nói 'khám cho yên tâm'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (đau bẹn – hạ vị, không nhắc tới bìu)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đau bắt đầu âm ỉ ở bẹn trái sau 3 ngày liền ngồi xe chạy đoàn, tăng dần từng ngày, đi bộ nhiều thì ê hơn. Không đau dữ dội đột ngột, không buồn nôn, không nôn, không va đập hay chấn thương vùng kín. Đau không thành cơn quặn, đổi tư thế không bớt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát và tính chất đau: phân biệt xoắn tinh hoàn và cơn đau quặn thận"
+    },
+    {
+     "id": "bui",
+     "noi_dung": "Hai ngày nay thấy bìu trái nặng, sờ vào đau, hơi to hơn bên phải. Anh tưởng thoát vị nên ngại nói, tự nhủ 'chắc do ngồi nhiều'. Không thấy khối phồng ở bẹn khi ho hay rặn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng bìu mà anh không tự kể"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Chiều hôm qua thấy hơi gai lạnh vài phút, không đo nhiệt độ, không rét run, không đổ mồ hôi đêm. Hôm nay không thấy nóng người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt rõ: lệch chuẩn so với viêm mào tinh điển hình"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Đi tiểu bình thường, dòng mạnh, không buốt, không máu, không tiểu nhiều lần, không tiểu đêm. Lưng ê nhẹ bên trái nhưng không thành cơn quặn lan xuống bẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tiểu hiện tại, phân biệt sỏi niệu quản và nhiễm khuẩn tiết niệu"
+    },
+    {
+     "id": "nieu_dao_cu",
+     "noi_dung": "Khoảng 10–12 ngày trước anh tiểu rát đầu dương vật 3–4 ngày, vài sáng thấy một giọt dịch nhầy đục ở miệng sáo, tự hết nên bỏ qua. Anh nghĩ là dị ứng nên uống thêm cetirizin vài ngày.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'tiểu tiện thế nào' thì nói 'bình thường'. Chỉ kể khi bác sĩ hỏi cụ thể vài tuần qua có tiểu rát, ngứa hay tiết dịch ở đầu dương vật không, sau khi đã giải thích vì sao cần hỏi và bảo đảm bí mật.",
+     "k": 1,
+     "y": "Tiền sử viêm niệu đạo gần đây (gợi ý căn nguyên lây qua đường tình dục)"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Có vợ 4 năm. Khoảng 3 tuần trước, ở chuyến đoàn Phú Quốc, anh có một lần quan hệ đường âm đạo với một đồng nghiệp cùng đoàn, không dùng bao cao su; không quan hệ hậu môn. Về nhà quan hệ với vợ 2 lần, không bao cao su, vợ chưa có triệu chứng và không biết chuyện. Gần 2 năm chưa xét nghiệm HIV.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có tiền sử gì không' thì nói 'không'. Hỏi thẳng về bạn tình mới lần đầu thì chối 'em chỉ có vợ'. Chỉ kể thật khi bác sĩ hỏi riêng, kín đáo, không phán xét, nói rõ giữ bí mật và vì sao cần biết (bệnh có thể lây qua đường tình dục, vợ cũng cần khám), hoặc hỏi lần hai sau khi anh đã yên tâm.",
+     "k": 1,
+     "y": "Tiền sử tình dục nguy cơ: bạn tình mới không bao cao su, vợ cần xử trí cùng"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Cetirizin 10 mg tự mua ở tiệm thuốc từ năm ngoái vì hắt hơi do máy lạnh xe; tuần qua uống mỗi tối vì tưởng ngứa đầu dương vật là dị ứng. Không tự mua kháng sinh, không dùng thuốc giảm đau hay thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng, kể cả thuốc tự mua"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc, chưa từng bị phản ứng khi tiêm kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng thuốc (trước khi tiêm ceftriaxone)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khỏe mạnh, chưa từng viêm mào tinh, không sỏi thận, không đặt ống thông tiểu hay thủ thuật tiết niệu, không tiểu đường, không bị quai bị, không sưng tuyến mang tai gần đây. Không ho kéo dài hay tiếp xúc người bệnh lao.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố nguy cơ nhiễm khuẩn tiết niệu, quai bị, lao"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn uống được, không nôn, không tiêu chảy. Trên xe hay uống ít nước, khoảng 1 lít mỗi ngày, vì ngại dừng xe đi vệ sinh. Nước tiểu vàng bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không mất nước, uống được: không có chỉ định truyền dịch"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Ba tour liên tiếp gần 3 tuần, ngồi xe 6–8 giờ mỗi ngày, ngủ 4–5 giờ, bị khách khiếu nại và công ty nhắc nhở. Anh cho đó là nguyên nhân của mọi thứ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Stress công việc: nghe hợp lý nhưng không giải thích bìu sưng đau và viêm niệu đạo"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Tuần sau anh phải dẫn đoàn 12 ngày, không thể nghỉ. Một đồng nghiệp bảo 'mệt thì truyền chai nước biển pha vitamin là lại sức liền', anh đến đây mong được truyền dịch cho khỏe nhanh và đỡ đau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi hôm nay anh mong muốn điều gì, điều gì làm anh quyết định đi khám, hoặc anh nghĩ cần gì để khỏe lại nhanh. Sẽ chấp nhận khi được giải thích đúng bệnh và đúng thuốc, không bị chê trách.",
+     "k": 1,
+     "y": "Động cơ thật: muốn được truyền dịch cho lại sức"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói chuyện lưu loát, vẻ mệt mỏi, mắt thâm quầng. Da niêm hồng, môi ẩm, mắt không trũng, nếp véo da mất nhanh: không mất nước. Không phát ban, không vàng da.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sưng tuyến mang tai hai bên, hạch cổ không to.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn đau nhẹ vùng bẹn – hạ vị trái, không phản ứng thành bụng, không cảm ứng phúc mạc, không điểm đau ruột thừa, không khối, không cầu bàng quang. Không có khối thoát vị bẹn khi ho hay rặn.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đầy, chạm thận âm tính, vỗ góc sườn lưng âm tính hai bên.",
+     "k": 1
+    },
+    "bui_tinh_hoan": {
+     "a": "Bìu trái sưng nhẹ, da bìu không đỏ rõ, ấm hơn bên phải một chút. Tinh hoàn trái nằm trong bìu, ngang mức bên phải, trục dọc, mật độ mềm đều, không có khối cứng. Mào tinh trái to, đau, rõ nhất ở đuôi, hơi cứng, còn phân biệt được mào tinh với tinh hoàn. Thừng tinh trái hơi dày, đau nhẹ. Phản xạ da bìu trái còn. Nâng bìu lên thì đau giảm (dấu Prehn dương tính). Không giãn tĩnh mạch thừng tinh. Bìu phải bình thường. Vài hạch bẹn trái khoảng 1 cm, mềm, đau nhẹ. Không thoát vị bẹn.",
+     "k": 1,
+     "hien": "Bìu trái hơi to hơn bìu phải, da không đỏ rõ. Hai tinh hoàn nằm ngang mức nhau. Anh rụt người khi chạm vào phía sau bìu trái."
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Dương vật không loét, không sẩn, bao quy đầu lộn được. Miệng sáo hơi đỏ. Vắt dọc niệu đạo ra một giọt dịch nhầy hơi đục, rất ít, đủ để phết lam.",
+     "k": 1,
+     "hien": "Dương vật không loét, không tổn thương da, bao quy đầu lộn được. Miệng sáo hơi đỏ."
+    },
+    "truc_trang": {
+     "a": "Cơ thắt hậu môn bình thường. Tuyến tiền liệt không to, không đau, mật độ đều, không nóng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "naat_sti": {
+     "v": "e",
+     "r": "Đã lấy nước tiểu đầu dòng trước khi tiêm kháng sinh, gửi phòng xét nghiệm; kết quả sau 24–48 giờ.",
+     "n": "Khuyến cáo mạnh: nước tiểu giữa dòng cấy và nước tiểu đầu dòng làm NAAT (EAU Urological Infections 2026 mục 3.12.2, 3.12.6). Mọi nghi viêm mào tinh cấp đều làm NAAT C. trachomatis và N. gonorrhoeae, mẫu ưu tiên là nước tiểu (CDC STI 2021 tr. 99). Phải lấy mẫu trước khi dùng kháng sinh dù kết quả chưa có tại chỗ."
+    },
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Đã gửi nước tiểu giữa dòng cấy; kết quả sau 48 giờ.",
+     "n": "Khuyến cáo mạnh: cấy nước tiểu giữa dòng (EAU Urological Infections 2026 mục 3.12.2, 3.12.6); cấy nước tiểu cho mọi nam giới để tìm vi khuẩn đường niệu và kháng sinh đồ (CDC STI 2021 tr. 99)."
+    },
+    "gram_nieu_dao": {
+     "v": "u",
+     "r": "Nhuộm Gram dịch niệu đạo: nhiều bạch cầu đa nhân (khoảng 8–10 trên vi trường dầu), không thấy song cầu Gram âm trong bạch cầu.",
+     "ab": 1,
+     "n": "≥ 2 bạch cầu đa nhân mỗi vi trường dầu là bằng chứng viêm niệu đạo, tức có bằng chứng viêm khách quan (CDC STI 2021 tr. 99). Gram không thấy song cầu chưa đủ loại trừ lậu (QĐ 5165/2021 mục 2.2.1); vì vậy vẫn phủ lậu khi điều trị."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Nước tiểu đầu dòng: bạch cầu esterase 1+, nitrit âm tính, không có hồng cầu, protein âm tính.",
+     "ab": 1,
+     "bang": {
+      "u_sg": 1.022,
+      "u_ph": 6.0,
+      "u_leu": "1+",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ery": "Âm tính"
+     },
+     "n": "Bạch cầu esterase dương tính ở nước tiểu đầu dòng là bằng chứng viêm (CDC STI 2021 tr. 99). Nước tiểu bình thường cũng không loại trừ viêm mào tinh, nước tiểu bất thường cũng không loại trừ xoắn (EAU Paediatric Urology 2026 mục 8.2). Ngưỡng hồng cầu niệu để loại sỏi không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 11,6 G/L · Neutrophil 74% · Hb 148 g/L · TC 255 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 11.6,
+      "neu_pct": 74.0,
+      "neu": 8.6,
+      "lym_pct": 18.0,
+      "lym": 2.1,
+      "mono_pct": 6.0,
+      "mono": 0.7,
+      "eos_pct": 1.0,
+      "eos": 0.1,
+      "baso_pct": 1.0,
+      "baso": 0.1,
+      "rbc": 5.0,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 88.0,
+      "mch": 29.6,
+      "mchc": 336,
+      "rdw": 13.0,
+      "plt": 255
+     },
+     "n": "Bạch cầu tăng nhẹ, ưu thế đa nhân: hỗ trợ viêm nhiễm khuẩn nhưng không đặc hiệu. Ngưỡng bạch cầu để chọn nơi điều trị không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 14 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 14
+     },
+     "n": "Tuổi, đái tháo đường, sốt và CRP cao có thể chỉ điểm bệnh nặng cần nhập viện (CDC STI 2021 tr. 99); CRP 14 mg/L, không sốt, ăn uống được: điều trị ngoại trú. Ngưỡng CRP để nhập viện không có trong tài liệu đã tải."
+    },
+    "sa_bui": {
+     "v": "u",
+     "r": "Siêu âm Doppler bìu: mào tinh trái to (đuôi dày 13 mm), giảm âm không đồng nhất, tăng tưới máu trên Doppler màu; tinh hoàn trái kích thước và hồi âm bình thường, dòng máu tương đương bên phải; ít dịch màng tinh hoàn. Không có khối trong tinh hoàn, không ổ áp xe. Bìu phải bình thường.",
+     "ab": 1,
+     "n": "Hữu ích ở ca này vì đau bẹn – hạ vị, không sốt, không có X-quang hay CT, siêu âm là phương tiện hình ảnh duy nhất; siêu âm chính xác hơn tổng phân tích nước tiểu và giúp loại trừ bệnh khác (EAU Urological Infections 2026 mục 3.12.2); cần khi nghi u tinh hoàn (EAU Testicular Cancer 2026 mục 5.7) và có thể thấy ổ áp xe, dự báo cần phẫu thuật (EAU Urological Infections 2026 mục 3.12.4). CDC STI 2021 tr. 99 chỉ để dành siêu âm cho nghi xoắn hoặc khi không chẩn đoán được bằng hỏi, khám, xét nghiệm: không làm cũng chấp nhận. Dòng máu còn không loại trừ hoàn toàn xoắn (EAU Paediatric Urology 2026 mục 8.2); không để siêu âm làm chậm thám sát khi nghi xoắn (EAU Urological Infections 2026 Hình 2)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Siêu âm bụng: hai thận kích thước và nhu mô bình thường, không ứ nước, không thấy sỏi; bàng quang thành mỏng, không cặn; không thấy hạch hố chậu to.",
+     "ab": 0,
+     "n": "Không bắt buộc khi đã khu trú tổn thương ở mào tinh và nước tiểu không có hồng cầu. Với đau bẹn – hố chậu nghi cơn đau quặn thận, chẩn đoán xác định sỏi bằng CT không cản quang sau khi siêu âm (EAU Urolithiasis 2025 mục 3.3.1.a); cơ sở không có X-quang nên không có CT: nếu không đỡ hoặc còn nghi sỏi thì chuyển tuyến có CT."
+    },
+    "giang_mai": {
+     "v": "u",
+     "r": "RPR: kết quả sau 24 giờ.",
+     "n": "Mọi nam giới viêm mào tinh cấp cần xét nghiệm HIV và giang mai (CDC STI 2021 tr. 100); xét nghiệm huyết thanh giang mai và HIV trước và sau điều trị lậu (QĐ 5165/2021 mục 3.1)."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "HIV, HBsAg, anti-HCV: kết quả sau 24 giờ.",
+     "n": "HIV cho mọi nam giới viêm mào tinh cấp (CDC STI 2021 tr. 100; QĐ 5165/2021 mục 3.1); HBsAg và anti-HCV là phần mở rộng, không có trong tài liệu đã tải cho bệnh này."
+    },
+    "ct_nieu": {
+     "n": "Cơ sở không có X-quang nên không có CT. Không cần cho chẩn đoán viêm mào tinh; CT chỉ để xác nhận sỏi niệu quản khi nghi đau quặn thận sau siêu âm (EAU Urolithiasis 2025 mục 3.3.1.a)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mào tinh – tinh hoàn cấp bên trái, thể không điển hình (đau bẹn – hạ vị, không sốt rõ, viêm niệu đạo ít triệu chứng); căn nguyên nhiều khả năng lây qua đường tình dục (C. trachomatis, có thể N. gonorrhoeae), chưa có kết quả NAAT và cấy",
+     "ok": 1,
+     "n": "Đau, sưng, tăng nhiệt mào tinh một bên, tăng dần vài ngày, đau khu trú phía sau tinh hoàn; viêm niệu đạo kèm dịch ở nam trẻ có bạn tình mới không bao cao su (EAU Urological Infections 2026 mục 3.12.1). Viêm mào tinh do STI thường kèm viêm niệu đạo, mà viêm niệu đạo này hay không có triệu chứng (CDC STI 2021 tr. 98): vì vậy dịch rất ít không loại trừ."
+    },
+    {
+     "t": "Xoắn tinh hoàn",
+     "n": "Khởi phát từ từ nhiều ngày, không nôn, đau ở mào tinh chứ không ở tinh hoàn, tinh hoàn không cao và trục dọc, còn phản xạ da bìu, nâng bìu đỡ đau (EAU Paediatric Urology 2026 mục 8.2). TWIST: sưng 2 điểm, các mục còn lại 0, tổng 2 điểm, nguy cơ thấp (Barbosa 2013, xây ở trẻ em; áp dụng cho người lớn không có trong tài liệu đã tải). Xoắn là chẩn đoán phân biệt quan trọng nhất ở nam trẻ (EAU Urological Infections 2026 mục 3.12.1)."
+    },
+    {
+     "t": "U tinh hoàn",
+     "n": "U thường là khối không đau, tuy đau bìu hoặc đau bụng – lưng có thể gặp và làm chẩn đoán muộn (EAU Testicular Cancer 2026 mục 5.1). Ở đây sưng đau cấp, mật độ tinh hoàn mềm đều, siêu âm không có khối trong tinh hoàn. Còn sưng sau khi hết kháng sinh thì phải tìm u, áp xe, nhồi máu, lao, nấm (CDC STI 2021 tr. 100)."
+    },
+    {
+     "t": "Cơn đau quặn thận / sỏi niệu quản trái",
+     "n": "Đau bẹn lan lưng dễ nghĩ tới, nhưng đau không thành cơn quặn, nước tiểu không có hồng cầu, chạm thận và vỗ hố thắt lưng âm tính, siêu âm không ứ nước. CT không cản quang là chuẩn xác nhận sỏi (EAU Urolithiasis 2025 mục 3.3.1.a) nhưng cơ sở không có; chẩn đoán đã có đủ bằng khám khu trú và siêu âm."
+    },
+    {
+     "t": "Thoát vị bẹn nghẹt, viêm hạch bẹn",
+     "n": "Thoát vị nghẹt nằm trong các nguyên nhân gây bìu cấp (EAU Paediatric Urology 2026 mục 8.1). Khám không có khối ở bẹn khi ho rặn, bụng mềm không chướng, không nôn; hạch bẹn nhỏ mềm là phản ứng đi kèm."
+    },
+    {
+     "t": "Viêm mào tinh do Enterobacterales / nhiễm khuẩn tiết niệu, viêm tuyến tiền liệt",
+     "n": "Thường gặp ở người lớn tuổi có tiền sử nhiễm khuẩn tiết niệu, phì đại tuyến tiền liệt, thủ thuật (EAU Urological Infections 2026 mục 3.12.1); anh không có, nước tiểu nitrit âm tính, tuyến tiền liệt bình thường. Vẫn phủ ban đầu vì tuổi và tiền sử tình dục không đủ dự đoán căn nguyên (mục 3.12.4)."
+    },
+    {
+     "t": "Viêm tinh hoàn do quai bị",
+     "n": "Nghĩ tới khi tổn thương hai bên bìu, có hội chứng giống cúm và tuyến nước bọt to (EAU Urological Infections 2026 mục 3.12.1); anh chỉ một bên, tuyến mang tai không to."
+    },
+    {
+     "t": "Đau cơ – dây chằng vùng bẹn do ngồi xe lâu, stress",
+     "n": "Giải thích đau bẹn và mệt nhưng không giải thích bìu sưng đau, mào tinh to và dịch niệu đạo. Tài liệu đã tải không nêu stress hay ngồi xe lâu gây viêm mào tinh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng, kín đáo, không phán xét về quan hệ tình dục (bạn tình mới, bao cao su), tiểu rát và tiết dịch vài tuần qua; nói rõ giữ bí mật và vì sao cần biết; hỏi thêm khi anh chối lần đầu",
+     "v": "c",
+     "n": "Tiền sử tình dục âm tính không loại trừ STI ở nam giới hoạt động tình dục (EAU Urological Infections 2026 mục 3.12.6, mức bằng chứng 3); tuổi và tiền sử tình dục chưa đủ dự đoán căn nguyên (mục 3.12.4). Kỹ thuật hỏi theo sổ cái (nhiễu 'Giấu tiền sử'), không bắt buộc nguồn."
+    },
+    {
+     "t": "Loại trừ xoắn tinh hoàn tại phòng khám bằng lâm sàng (kiểu khởi phát, nôn, vị trí đau, phản xạ da bìu, dấu Prehn, TWIST); không chuyển cấp cứu, không để việc chờ kết quả làm chậm nếu nghi xoắn",
+     "v": "c",
+     "n": "Mất phản xạ da bìu nhạy 100%, đặc hiệu 66%; nâng bìu giảm đau gặp ở viêm mào tinh, không gặp ở xoắn (EAU Paediatric Urology 2026 mục 8.2). TWIST ≤ 2: nguy cơ thấp, không cần siêu âm; 3–4: làm siêu âm; ≥ 5: thám sát (Barbosa 2013, xây ở trẻ em). Đau dữ dội khởi phát đột ngột: thám sát khẩn (EAU Urological Infections 2026 Hình 2; CDC STI 2021 tr. 99)."
+    },
+    {
+     "t": "Lấy nước tiểu đầu dòng (NAAT) và giữa dòng (cấy) TRƯỚC khi tiêm kháng sinh; phết Gram dịch niệu đạo; HIV và giang mai",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.12.2, 3.12.6 (khuyến cáo mạnh); CDC STI 2021 tr. 99–100: điều trị ngay tại lần khám, không chờ kết quả; HIV và giang mai cho mọi nam giới viêm mào tinh (CDC tr. 100; QĐ 5165/2021 mục 3.1)."
+    },
+    {
+     "t": "Tiêm bắp ceftriaxone liều duy nhất: 1 g (EAU 2026, WHO 2024) hoặc 500 mg (CDC 2021) hoặc 250 mg (QĐ 5165/2021)",
+     "v": "c",
+     "n": "Có viêm niệu đạo nên phải phủ lậu: ceftriaxone phối hợp thuốc có tác dụng với Chlamydia (EAU Urological Infections 2026 mục 3.12.4 phác đồ 2, mục 3.12.6: 1.000 mg tiêm bắp hoặc tĩnh mạch). WHO 2024 Bảng 1: 1 g (có thể dùng lidocain làm dung môi vì đau). CDC STI 2021 tr. 99: 500 mg (1 g nếu ≥ 150 kg). QĐ 5165/2021 mục 3.2.1: 250 mg. Ba mức khác nhau do khác năm và dữ liệu đề kháng (xem sổ mâu thuẫn, mục liều ceftriaxone, TN-0415)."
+    },
+    {
+     "t": "Doxycyclin uống 200 mg liều đầu rồi 100 mg × 2 lần/ngày, 10 ngày (CDC) đến 10–14 ngày tùy đáp ứng (EAU); dặn tránh phơi nắng trực tiếp vì anh dẫn tour ngoài trời",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.12.4 phác đồ 2; CDC STI 2021 tr. 99 (100 mg × 2 lần/ngày × 10 ngày). Doxycyclin gây nhạy cảm ánh sáng (QĐ 75/2015, Trứng cá mục 5); cách che chắn cụ thể không có trong tài liệu đã tải. Phác đồ 7 ngày (QĐ 5169/2021 mục 3.2.1) là cho Chlamydia sinh dục không biến chứng, không phải viêm mào tinh."
+    },
+    {
+     "t": "Paracetamol 500–1.000 mg mỗi lần, cách 6–8 giờ, tối đa 4 g/24 giờ; nằm nghỉ, nâng bìu, chườm mát đến khi hết viêm tại chỗ",
+     "v": "c",
+     "n": "QĐ 361/2014, Hướng dẫn sử dụng thuốc giảm đau mục 3.1. Nằm nghỉ, nâng bìu, NSAID đến khi hết sốt và viêm tại chỗ (CDC STI 2021 tr. 99–100); chườm mát, nâng bìu (EAU Urological Infections 2026 mục 3.12.3)."
+    },
+    {
+     "t": "Không truyền dịch: giải thích anh ăn uống được, không mất nước, bệnh cần kháng sinh đúng thuốc đủ ngày chứ không cần chai nước biển; khai thác lý do thật anh muốn truyền để lại sức cho tour tuần sau, hướng dẫn uống đủ nước, ngủ đủ, cân nhắc đổi người dẫn tour",
+     "v": "c",
+     "n": "Nhập viện kèm kháng sinh tĩnh mạch và bù dịch chỉ dành cho đau nặng, sốt, áp xe hoặc dấu hiệu toàn thân (EAU Urological Infections 2026 mục 3.12.3); đa số viêm mào tinh điều trị ngoại trú (CDC STI 2021 tr. 99). Chỉ định truyền dịch cho người không mất nước: không có trong tài liệu đã tải. Thời điểm quay lại công việc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Điều trị bạn tình: mọi bạn tình trong 60 ngày trước khởi phát (đồng nghiệp ở chuyến Phú Quốc và vợ) được khám, xét nghiệm và điều trị; kiêng quan hệ trong lúc điều trị và ít nhất 7 ngày sau khi hết thuốc, đến khi cả hai điều trị xong và hết triệu chứng; dùng bao cao su; hỗ trợ anh nói với vợ",
+     "v": "c",
+     "n": "CDC STI 2021 tr. 100 (60 ngày; kiêng đến khi cả hai điều trị xong và hết triệu chứng); QĐ 5165/2021 mục 3.1 (60 ngày; kiêng khi điều trị và 7 ngày sau); EAU Urological Infections 2026 mục 3.12.3, 3.12.6 (theo chính sách quốc gia về truy vết). Mốc kiêng khác nhau giữa các nguồn: xem sổ mâu thuẫn, mục thời gian kiêng quan hệ (TN-0302). Cách nói với vợ không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không đòi X-quang hay CT; nhận ra giới hạn của cơ sở: nếu không đỡ sau 72 giờ, đau tăng, sốt, nghi áp xe hoặc vẫn nghi sỏi thì đánh giá lại và chuyển tuyến có CT",
+     "v": "c",
+     "n": "CT chỉ để xác nhận sỏi niệu quản khi đau hố thắt lưng sau siêu âm (EAU Urolithiasis 2025 mục 3.3.1.a), không cần cho viêm mào tinh. Không đỡ trong 72 giờ phải đánh giá lại chẩn đoán và điều trị (CDC STI 2021 tr. 100). Có áp xe: có thể phải phẫu thuật dẫn lưu (EAU Urological Infections 2026 mục 3.12.4)."
+    },
+    {
+     "t": "Hẹn tái khám sau 72 giờ hoặc sớm hơn nếu không đỡ; đánh giá lại 14 ngày sau khi hết thuốc; quay lại ngay nếu đau tăng vọt, nôn, sốt cao rét run, sưng nhanh",
+     "v": "c",
+     "n": "Không đỡ trong 72 giờ phải đánh giá lại (CDC STI 2021 tr. 100); đánh giá lại 14 ngày sau khi kết thúc điều trị nếu nghi STI (EAU Urological Infections 2026 mục 3.12.3). Đau tăng đột ngột là mốc mở lại hồ sơ nghi xoắn (EAU Urological Infections 2026 Hình 2)."
+    },
+    {
+     "t": "Xét nghiệm lại sau 3 tháng để tìm tái nhiễm (CDC 2021; QĐ 5169/2021) hoặc xét nghiệm khỏi bệnh 6–12 tuần sau khi hết thuốc (EAU 2026)",
+     "v": "a",
+     "n": "CDC STI 2021 tr. 11, 67; QĐ 5169/2021 mục 3.3; EAU Urological Infections 2026 mục 3.10.6. Mục đích khác nhau: tìm tái nhiễm hay xác nhận khỏi; hai cách đều chấp nhận (sổ mâu thuẫn, mục xét nghiệm lại sau điều trị, TN-0289)."
+    },
+    {
+     "t": "Ceftriaxone phối hợp azithromycin 1 g uống liều duy nhất thay cho doxycyclin; hoặc thêm NSAID ngắn ngày",
+     "v": "a",
+     "n": "QĐ 5165/2021 mục 3.2.1 (lậu kèm đồng nhiễm Chlamydia, không bàn riêng viêm mào tinh); azithromycin chưa được thử trong viêm mào tinh (EAU Urological Infections 2026 mục 3.12.3). NSAID: CDC STI 2021 tr. 99–100 và EAU mục 3.12.3 cho dùng hỗ trợ; liều NSAID không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Levofloxacin 500 mg × 1 lần/ngày × 10–14 ngày đơn độc, hoặc doxycyclin kèm trimethoprim-sulfamethoxazol, không phủ lậu",
+     "v": "w",
+     "n": "Dành cho người nguy cơ lậu thấp, không có viêm niệu đạo, không có dịch niệu đạo (EAU Urological Infections 2026 mục 3.12.4 phác đồ 1); anh có viêm niệu đạo (Gram nhiều bạch cầu). Fluoroquinolon không dùng cho lậu (EAU mục 3.12.3)."
+    },
+    {
+     "t": "Azithromycin 1 g đơn độc, doxycyclin 7 ngày đơn độc, hoặc kháng sinh uống 3 ngày/amoxicillin rồi cho về",
+     "v": "w",
+     "n": "Không bao phủ lậu, azithromycin chưa thử trong viêm mào tinh, không đủ ngày (EAU Urological Infections 2026 mục 3.12.3, 3.12.4). Phác đồ 7 ngày là cho Chlamydia sinh dục không biến chứng (QĐ 5169/2021 mục 3.2.1). Amoxicillin không nằm trong phác đồ viêm mào tinh nào của tài liệu đã tải."
+    },
+    {
+     "t": "Truyền dịch (nước biển, vitamin) theo yêu cầu rồi cho về, hoặc nhập viện truyền kháng sinh tĩnh mạch ngay",
+     "v": "w",
+     "n": "Chỉ định truyền dịch cho người không mất nước: không có trong tài liệu đã tải. Nhập viện dành cho đau nặng, sốt, áp xe, dấu hiệu toàn thân (EAU Urological Infections 2026 mục 3.12.3)."
+    },
+    {
+     "t": "Chụp CT bụng hoặc xét nghiệm dấu ấn ung thư; hoặc chuyển mổ thám sát ngay",
+     "v": "w",
+     "n": "U thường là khối không đau, hình ảnh học là siêu âm bìu (EAU Testicular Cancer 2026 mục 5.1, 5.7); thám sát khẩn dành cho nghi xoắn (EAU Urological Infections 2026 Hình 2)."
+    },
+    {
+     "t": "Kết luận 'do stress, ngồi xe lâu', cho thuốc giảm đau hoặc thuốc dị ứng, không kháng sinh, không hỏi tiền sử tình dục",
+     "v": "h",
+     "n": "Bỏ sót viêm mào tinh do STI: không phá vỡ chuỗi lây cho bạn tình, tăng nguy cơ biến chứng như vô sinh, đau mạn (QĐ 5165/2021 mục 2.2.2; CDC STI 2021 tr. 99). Điều trị theo kinh nghiệm là chỉ định ngay tại lần khám (CDC tr. 99)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mào tinh – tinh hoàn cấp bên trái, kèm viêm niệu đạo ít triệu chứng",
+     "Căn nguyên nhiều khả năng lây qua đường tình dục: C. trachomatis, có thể N. gonorrhoeae (chưa có kết quả NAAT và cấy)",
+     "Thể không điển hình: đau bẹn – hạ vị, ê lưng, không sốt rõ (37,4 °C), dịch niệu đạo rất ít, anh không tự nhắc tới bìu",
+     "Nguy cơ xoắn tinh hoàn thấp, đã loại trừ bằng lâm sàng (TWIST 2 điểm) và siêu âm có dòng máu; không có dấu hiệu u tinh hoàn, sỏi niệu quản, thoát vị hay áp xe",
+     "Mức độ nhẹ – vừa (không sốt, CRP 14 mg/L, ăn uống được, không mất nước): điều trị ngoại trú, hẹn đánh giá lại sau 72 giờ",
+     "Yếu tố đi kèm: bạn tình mới không bao cao su, vợ cần điều trị cùng, tiền sử tiểu rát tiết dịch tự hết; stress và ngồi xe lâu chỉ là nhiễu; lý do thật là muốn truyền dịch"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi khởi phát và tính chất đau (từ từ, không nôn) → hỏi trực tiếp về bìu → hỏi riêng về tiểu rát, tiết dịch, quan hệ tình dục, bao cao su → khám bụng, hố thắt lưng, bìu, niệu đạo → lấy mẫu → điều trị trước khi có kết quả. Viêm mào tinh cấp: đau, sưng, tăng nhiệt mào tinh một bên, tăng dần vài ngày, đau phía sau tinh hoàn (EAU Urological Infections 2026 mục 3.12.1).",
+     "Vì sao suýt bỏ sót: anh kể 'đau bẹn, ê lưng' chứ không nói bìu, không sốt, dịch niệu đạo rất ít. Viêm niệu đạo đi kèm viêm mào tinh do STI thường không có triệu chứng (CDC STI 2021 tr. 98), và tiền sử tình dục âm tính không loại trừ STI (EAU 2026 mục 3.12.6). Hỏi chung chung sẽ chỉ nhận được 'không có gì'; hỏi riêng, kín đáo, không phán xét mới ra tiền sử thật.",
+     "Điểm dừng chẩn đoán (xoắn): khởi phát từ từ, không nôn, đau ở mào tinh, tinh hoàn không cao, còn phản xạ da bìu, nâng bìu đỡ đau (EAU Paediatric Urology 2026 mục 8.2). TWIST: sưng 2 điểm, các mục khác 0 = 2 điểm, nguy cơ thấp (Barbosa 2013; 3–4 làm siêu âm, ≥ 5 thám sát), nhưng không nên dựa riêng lẻ (EAU Paediatric Urology mục 8.2). Mốc mở lại hồ sơ: đau tăng vọt đột ngột, nôn, tinh hoàn co cao: thám sát khẩn, không chờ siêu âm (EAU Urological Infections 2026 Hình 2).",
+     "Điểm dừng chẩn đoán (u): u thường là khối không đau, tuy đau bìu hoặc bụng – lưng vẫn gặp (EAU Testicular Cancer 2026 mục 5.1); ở đây sưng đau cấp, siêu âm không có khối. Nếu còn sưng đau sau khi hết kháng sinh: tìm u, áp xe, nhồi máu, lao, nấm (CDC STI 2021 tr. 100).",
+     "Ràng buộc nguồn lực: không có X-quang nên không có CT. Chẩn đoán không cần CT; siêu âm bìu và bụng là công cụ hình ảnh duy nhất và đủ dùng. Nếu còn nghi sỏi hoặc áp xe sau 72 giờ thì chuyển tuyến có CT (EAU Urolithiasis 2025 mục 3.3.1.a).",
+     "Nhiễu: stress và ngồi xe lâu nghe hợp lý nhưng không giải thích bìu sưng đau và viêm niệu đạo; tài liệu đã tải không nêu chúng là nguyên nhân. Lý do thật là muốn truyền dịch: mở bằng 'hôm nay anh mong muốn điều gì, anh nghĩ cần gì để khỏe lại?'."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí: về nhà, hẹn lại. Đa số viêm mào tinh điều trị ngoại trú; nhập viện khi đau nặng, sốt, áp xe, dấu hiệu toàn thân hoặc không tuân thủ được thuốc (EAU Urological Infections 2026 mục 3.12.3; CDC STI 2021 tr. 99).",
+     "Có viêm niệu đạo nên phủ lậu và Chlamydia: ceftriaxone liều duy nhất + doxycyclin (EAU 2026 mục 3.12.4 phác đồ 2). Ceftriaxone ghi cả ba nguồn: 1 g (EAU 2026 mục 3.12.6; WHO 2024 Bảng 1), 500 mg (CDC 2021 tr. 99), 250 mg (QĐ 5165/2021 mục 3.2.1), khác nhau do khác năm và dữ liệu đề kháng lậu, WHO 2024 tăng lên 1 g. Doxycyclin: CDC 10 ngày, EAU 10–14 ngày tùy đáp ứng. Cả hai cách đều đúng.",
+     "Chấm a: ceftriaxone + azithromycin 1 g (QĐ 5165/2021 mục 3.2.1); NSAID ngắn ngày (EAU mục 3.12.3, CDC tr. 99–100); xét nghiệm lại 3 tháng hoặc 6–12 tuần. Chấm w: levofloxacin đơn độc, azithromycin hoặc doxycyclin 7 ngày đơn độc, kháng sinh 3 ngày, truyền dịch theo yêu cầu, CT, nhập viện hay mổ thám sát. Chấm h: không kháng sinh, quy cho stress.",
+     "Anh không cần truyền dịch: không sốt, ăn uống được, không mất nước, nhập viện bù dịch chỉ dành cho ca nặng (EAU 2026 mục 3.12.3). Lời thoại gợi ý: 'Anh Phong, anh mệt vì thiếu ngủ và vì viêm ở mào tinh. Chai nước biển không chữa được viêm. Một mũi tiêm hôm nay và doxycyclin uống đủ 10 ngày mới trúng nguyên nhân. Chuyện anh kể với tôi, tôi giữ kín; nhưng vợ anh cũng cần được khám và uống thuốc, nếu không anh khỏi rồi lại bị lây lại.' (EAU 2026 mục 3.12.3; CDC tr. 100).",
+     "Bạn tình trong 60 ngày trước khởi phát; kiêng quan hệ; HIV và giang mai (CDC tr. 100; QĐ 5165/2021 mục 3.1; EAU mục 3.12.6). Tinh dịch có thể kém trong lúc viêm, hồi phục sau điều trị thành công (EAU 2026 mục 3.12.4). Đau có thể còn vài tuần sau khi hết thuốc (CDC tr. 100). Thời điểm trở lại dẫn tour và số ngày nghỉ: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxone",
+      "ham_luong": "Lọ 1 g (pha lidocain nếu có)",
+      "lieu": "1 g (EAU 2026, WHO 2024) hoặc 500 mg (CDC 2021) hoặc 250 mg (QĐ 5165/2021), một liều duy nhất",
+      "duong": "Tiêm bắp",
+      "thoi_diem": "Tại phòng khám, ngay sau khi lấy mẫu NAAT và cấy",
+      "so_ngay": "Một liều duy nhất",
+      "ghi_chu": "EAU Urological Infections 2026 mục 3.12.4, 3.12.6; WHO 2024 Bảng 1 (tiêm bắp 1 g có thể đau, cân nhắc lidocain làm dung môi); CDC STI 2021 tr. 99; QĐ 5165/2021 mục 3.2.1. Hỏi dị ứng thuốc trước khi tiêm (CDC STI 2021 tr. 98, mục Drug Allergy: nguy cơ phản ứng chéo với penicillin không đáng kể ở cephalosporin thế hệ 3)."
+     },
+     {
+      "thuoc": "Doxycyclin",
+      "ham_luong": "100 mg",
+      "lieu": "200 mg (2 viên) liều đầu, sau đó 100 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, đều đặn; bắt đầu ngay hôm nay",
+      "so_ngay": "10 ngày (CDC 2021) đến 10–14 ngày tùy đáp ứng (EAU 2026)",
+      "ghi_chu": "EAU Urological Infections 2026 mục 3.12.4 phác đồ 2; CDC STI 2021 tr. 99. Nhạy cảm ánh sáng (QĐ 75/2015, Trứng cá mục 5): tránh phơi nắng trực tiếp khi dẫn tour. Cách uống kèm thức ăn không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần, cách 6–8 giờ khi đau",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi cần, tối đa 4 g/24 giờ",
+      "ghi_chu": "QĐ 361/2014 (TL-0286) Hướng dẫn sử dụng thuốc giảm đau mục 3.1."
+     }
+    ],
+    "dan_do": [
+     "Tiêm một mũi hôm nay, uống doxycyclin đủ 10 ngày (có thể đến 14 ngày theo hẹn), không tự ngưng khi bớt đau, không tự mua thêm kháng sinh (CDC tr. 99; EAU 2026 mục 3.12.4).",
+     "Nằm nghỉ, kê cao bìu, chườm mát; uống đủ nước, ngủ đủ; tránh phơi nắng trực tiếp khi dùng doxycyclin (CDC tr. 99–100; EAU 2026 mục 3.12.3; QĐ 75/2015).",
+     "Paracetamol 1–2 viên 500 mg mỗi 6–8 giờ khi đau, không quá 4 g/24 giờ (QĐ 361/2014).",
+     "Kiêng quan hệ đến khi cả hai điều trị xong và hết triệu chứng, ít nhất 7 ngày sau khi hết thuốc; báo vợ và đồng nghiệp ở chuyến Phú Quốc đi khám; dùng bao cao su (CDC tr. 100; QĐ 5165/2021 mục 3.1).",
+     "Quay lại ngay nếu đau tăng vọt, nôn, bìu sưng nhanh, sốt cao rét run; chưa đỡ sau 72 giờ cũng phải quay lại; tái khám sau 3 ngày và 14 ngày sau khi hết thuốc (CDC tr. 100; EAU 2026 mục 3.12.3). Xét nghiệm lại sau 3 tháng hoặc 6–12 tuần (CDC tr. 11; QĐ 5169/2021 mục 3.3; EAU 2026 mục 3.10.6)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Phong nghe giải thích, đồng ý không truyền dịch, nhận một mũi ceftriaxone và đơn doxycyclin 10 ngày. Sau 36 giờ NAAT cho kết quả C. trachomatis dương tính, N. gonorrhoeae âm tính; cấy nước tiểu, RPR và HIV âm tính. Sau 72 giờ anh đỡ đau quá nửa, mào tinh còn cứng nhẹ khoảng 4 tuần. Anh nhờ bác sĩ hỗ trợ nói với vợ; vợ đi khám, NAAT dương tính Chlamydia không triệu chứng, được điều trị, hai người kiêng quan hệ đủ đợt. Anh giao tour 12 ngày cho đồng nghiệp. Đây là kết cục của cách xử trí đúng. Nhưng 10–12 ngày trước anh đã bỏ qua tiểu rát và tiết dịch, tự uống cetirizin. Nếu bác sĩ làm theo ý anh (truyền dịch, kê levofloxacin hoặc kháng sinh vài ngày, không hỏi tiền sử tình dục) thì anh vẫn có thể đỡ, vì Chlamydia nhạy với fluoroquinolon (EAU 2026 mục 3.12.3), nhưng đó chỉ là may mắn: lậu âm tính (fluoroquinolon không dùng cho lậu, EAU mục 3.12.3), vợ không có biến chứng nặng, anh chưa có áp xe. Kết cục tốt không biến cách xử trí thiếu hỏi tiền sử, thiếu báo bạn tình và truyền dịch không chỉ định thành đúng.",
+ "nhieu": [
+  "Giấu tiền sử: lượt khám hỏi chung thì anh trả lời 'bình thường'; chối bạn tình mới lần đầu; chỉ kể thật tiết dịch niệu đạo cũ và lần quan hệ không bao cao su khi được hỏi riêng, kín đáo, không phán xét. Anh cũng không tự nhắc tới bìu.",
+  "Stress công việc, ngồi xe lâu, nhịn tiểu: nghe hợp lý nhưng không giải thích bìu sưng đau và dịch niệu đạo.",
+  "Thuốc dị ứng tự mua (cetirizin): anh nghĩ ngứa đầu dương vật là dị ứng, uống thêm vài ngày; không phải kháng sinh nên không che mờ bệnh, nhưng là dấu vết của lần viêm niệu đạo trước đó.",
+  "Lý do thật là muốn được truyền dịch: không nói lúc đầu, chỉ nói khi được hỏi mong muốn của anh; truyền dịch không có chỉ định ở người ăn uống được, không mất nước."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: tiền sử tình dục âm tính không loại trừ STI (EAU 2026 mục 3.12.6); hỏi riêng, kín đáo, bảo đảm bí mật, giải thích vì sao cần biết, hỏi lại lần hai.",
+  "Thể không điển hình: đau bẹn – hạ vị, không sốt, ít dịch niệu đạo: vẫn phải khám bìu và niệu đạo ở mọi nam trẻ đau bẹn – hạ vị; viêm niệu đạo do STI hay không triệu chứng (CDC STI 2021 tr. 98).",
+  "Không có X-quang: không cần CT cho viêm mào tinh; dùng siêu âm bìu và bụng; có mốc 72 giờ và tiêu chuẩn chuyển tuyến có CT nếu nghi sỏi, áp xe.",
+  "Lý do thật là muốn truyền dịch: hỏi mong muốn của người bệnh, giải thích vì sao không truyền, đưa thứ anh thật sự cần (kháng sinh đúng, nghỉ ngơi, báo vợ).",
+  "Kết cục tốt không hợp thức hóa quy trình sai: kê kháng sinh bừa, truyền dịch theo ý, không hỏi tiền sử, không điều trị bạn tình có thể may mắn không sao nhưng vẫn sai."
+ ],
+ "diem_nho": [
+  "Viêm mào tinh cấp: đau, sưng, tăng nhiệt mào tinh một bên, tăng dần vài ngày; nam trẻ thường do STI kèm viêm niệu đạo, viêm niệu đạo này thường không triệu chứng (EAU 2026 mục 3.12.1; CDC STI 2021 tr. 98).",
+  "Loại trừ xoắn: khởi phát đột ngột kèm nôn, tinh hoàn cao, mất phản xạ da bìu, nâng bìu không đỡ; TWIST ≤ 2 thấp, ≥ 5 thám sát (Barbosa 2013, xây ở trẻ em); nghi xoắn thì thám sát khẩn, không chờ Doppler (EAU 2026 Hình 2; EAU Paediatric Urology 2026 mục 8.2).",
+  "Có viêm niệu đạo: ceftriaxone liều duy nhất (1 g EAU/WHO; 500 mg CDC; 250 mg QĐ 5165/2021) + doxycyclin 10 ngày (CDC) đến 10–14 ngày (EAU). NAAT đầu dòng, cấy giữa dòng, HIV, giang mai.",
+  "Bạn tình trong 60 ngày trước khởi phát; không đỡ sau 72 giờ phải đánh giá lại; đánh giá lại 14 ngày sau khi hết thuốc (CDC tr. 100; EAU mục 3.12.3). Nhập viện bù dịch, kháng sinh tĩnh mạch khi đau nặng, sốt, áp xe (EAU mục 3.12.3).",
+  "Doxycyclin gây nhạy cảm ánh sáng, người làm ngoài trời cần được dặn (QĐ 75/2015, Trứng cá mục 5). Còn sưng đau sau khi hết thuốc: tìm u, áp xe, nhồi máu, lao, nấm (CDC tr. 100)."
+ ],
+ "nguon": [
+  "EAU Guidelines on Urological Infections, Limited update 03/2026 – TL-0512 – mục 3.10.6, 3.12.1–3.12.6, Hình 2.",
+  "CDC STI Treatment Guidelines 2021, MMWR 70(4) – TL-0370 – Epididymitis tr. 98–100; Retesting tr. 11; Chlamydial Infections tr. 67.",
+  "WHO 2024 Updated recommendations for the treatment of N. gonorrhoeae, C. trachomatis – TL-0501 – Bảng 1.",
+  "BYT – QĐ 5165/QĐ-BYT 2021, Lậu – TL-0499 – mục 2.2.1, 2.2.2, 3.1, 3.2.1.",
+  "BYT – QĐ 5169/QĐ-BYT 2021, Chlamydia trachomatis – TL-0498 – mục 3.2.1, 3.3.",
+  "EAU Guidelines on Paediatric Urology, Limited update 03/2026 – TL-0506 – mục 8.1, 8.2.",
+  "Barbosa JA et al. TWIST score, J Urol 2013 – TL-0105.",
+  "EAU Guidelines on Testicular Cancer, Limited update 03/2026 – TL-0510 – mục 5.1, 5.7.",
+  "EAU Guidelines on Urolithiasis 2025 (kho cũ tltk-10000-ca, 08 Tiết niệu) – mục 3.3.1.a.",
+  "BYT – QĐ 361/QĐ-BYT 2014 – TL-0286 – Hướng dẫn sử dụng thuốc giảm đau mục 3.1.",
+  "BYT – QĐ 75/QĐ-BYT 2015 – TL-0241 – Trứng cá, mục 5 Điều trị (tác dụng phụ nhạy cảm ánh sáng của doxycyclin)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 30/11/2026 (TN-0411, lô 86; cặp tương phản P-0579 vai B với TN-0481 'Đau bìu mạn').",
+  "Tài liệu đã đọc đối chiếu bản chữ: TL-0512 mục 3.12.1–3.12.6, 3.10.6, Hình 2; TL-0370 tr. 11, 67, 98–100; TL-0501 Bảng 1; TL-0499 mục 2.2.1, 2.2.2, 3.1, 3.2.1; TL-0498 mục 2.1.2, 3.1, 3.2.1, 3.3; TL-0506 mục 8.1, 8.2; TL-0105 (tóm tắt, bảng điểm TWIST); TL-0510 mục 5.1, 5.7; EAU Urolithiasis 2025 mục 3.3.1.a; TL-0286 thuốc giảm đau mục 3.1; TL-0241 Trứng cá mục 5.",
+  "Thiếu tài liệu: chỉ định truyền dịch cho người không mất nước; thời điểm trở lại làm việc, số ngày nghỉ; liều NSAID cho chỉ định này; ngưỡng CRP và bạch cầu để nhập viện; TWIST ở người lớn; tương tác doxycyclin với cetirizin; cách che nắng; cách uống doxycyclin; kỹ thuật báo tin cho bạn tình; HBsAg, anti-HCV trong viêm mào tinh.",
+  "Mâu thuẫn đã có mục trong sổ, ca ghi cả hai/ba cách: liều ceftriaxone (TN-0415); thời gian kiêng quan hệ (TN-0302); xét nghiệm lại sau điều trị (TN-0289). Doxycyclin 10 hay 10–14 ngày: nêu cả hai (không phải mâu thuẫn, mục TN-0415). Vai trò siêu âm bìu: CDC để dành cho nghi xoắn, EAU cho là chính xác hơn tổng phân tích nước tiểu; ca ghi cả hai, chấm u (không bắt buộc).",
+  "Thiết kế tự quyết: đặt thể không điển hình (đau bẹn – hạ vị – ê lưng, không sốt, dịch niệu đạo rất ít); NAAT Chlamydia dương tính, lậu âm; vợ quan hệ không bao cao su sau chuyến đi nên thuộc bạn tình 60 ngày; cetirizin là thuốc dị ứng tự mua có từ trước, không tương tác đã biết trong tài liệu; chọn ket_luan ve_hen, không dùng siêu âm làm điều kiện bắt buộc; ca không dùng ảnh da."
+ ]
+}
