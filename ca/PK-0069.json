@@ -1,0 +1,675 @@
+{
+ "ma_ca": "PK-0069",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "PK_roi_loan_kinh_nguyet",
+ "so_cai": {
+  "chuyen_khoa": "Phụ khoa - thai sớm",
+  "chan_doan_dich": "Rối loạn kinh nguyệt",
+  "chan_doan_phai_loai_tru": [
+   "Có thai",
+   "Bệnh tuyến giáp",
+   "PCOS",
+   "U xơ"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Tài xế xe tải",
+  "yeu_to_khoi_phat": "Sau ăn đồ sống (gỏi cá)",
+  "thuoc_dang_dung": "Đông y đắp ngoài da",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Kim Cúc",
+  "tuoi": 46,
+  "gioi": "Nữ",
+  "nghe": "Tài xế xe tải đường dài (chạy tuyến Bắc–Nam, mỗi chuyến 3–4 ngày, ngồi lái 10–12 giờ mỗi ngày); chồng cũng chạy xe tuyến Việt–Lào, về nhà cách vài tháng",
+  "can_nang": 60,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi chị là 'chị Cúc'. Chị xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chị Cúc nhanh nhẩu, nói nhanh, hay ngắt lời, luôn nghĩ tới điều xấu nhất; rưng rưng khi bị hỏi dồn. Ngoài đường chị cứng cáp, nhưng vào cơ sở y tế thì rất sợ; hay xoắn tay, hỏi lặp lại câu vừa được trả lời.",
+  "kieu_nhieu": "Sợ hãi quá mức: ngay từ đầu hỏi 'có nguy hiểm tới tính mạng không bác sĩ, nói thật đi', đòi chụp CT, 'làm hết xét nghiệm cho em yên tâm', kể đã đọc trên mạng 'ra máu lâu là rất nguy hiểm'. Được trấn an chung chung thì càng lo; chỉ dịu khi bác sĩ nói rõ đã loại trừ gì, chưa loại trừ gì, làm gì tiếp và khi nào. Chị không nói tên nỗi sợ thật (bạn thân vừa mất vì ung thư cổ tử cung), chỉ nói khi được hỏi điều gì làm chị lo nhất hoặc vì sao hôm nay đi khám.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c8946a",
+   "toc": "#1c1512",
+   "kieuToc": "buoc",
+   "ao": "#3b5a73",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Kinh nguyệt rối loạn mấy tháng nay, kỳ này ra máu 11 ngày chưa dứt; chị cho rằng do ăn gỏi cá ở đám cưới rồi lo bị bệnh nặng",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am",
+   "tham_do"
+  ],
+  "loi_bao": "Cơ sở không có xét nghiệm nào (máu, nước tiểu, que thử thai, nội tiết, Pap/HPV, vi sinh), không có siêu âm, không có điện tim và các thăm dò tại giường khác. Chỉ có khám lâm sàng, máy đo huyết áp, cân, bộ khám phụ khoa (mỏ vịt, khám hai tay). Bệnh viện huyện cách khoảng 35 km có xét nghiệm, siêu âm đầu dò âm đạo, Pap/HPV và soi buồng tử cung."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 46 tuổi, tài xế xe tải đường dài, đi khám một mình ngay sau khi chạy xe về. Chị nói rất nhanh, hai tay xoắn vào nhau, mắt đỏ hoe: kinh nguyệt rối loạn mấy tháng nay, kỳ này ra máu đã 11 ngày chưa dứt; chị cho rằng do bữa gỏi cá ở đám cưới đồng nghiệp rồi hỏi liền 'có phải em bị bệnh nặng không bác sĩ'. Cân nặng 60 kg, cao 156 cm. Sinh hiệu lúc tiếp đón: HA 118/76 mmHg, mạch 96 l/p, nhiệt 36,8 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Chị Cúc chỉ được dặn 'tuổi này kinh loạn là bình thường, chờ xem', không thuốc, không kế hoạch. Chị đã ra máu 11 ngày, nhạt và mệt; tiền mãn kinh vẫn phải loại trừ nguyên nhân ác tính (QĐ 315/2015, Rong kinh rong huyết mục 2.4.2) và nên điều trị triệu chứng khi nguy cơ thấp (NICE NG88 2018, mục 1.3.1). Chị về nhà với nỗi sợ nguyên vẹn, tiếp tục mất máu trên xe đường dài, càng tin bác sĩ 'không dám nói'.",
+    "nhap_vien": "Chị Cúc bị giữ lại nhập viện để cầm máu dù HA 118/76, mạch 96, còn đi đứng tự nhiên; đây không phải chảy máu cấp cần can thiệp ngay (FIGO 2018, mục 2). Chị mất cả tuần thu nhập, tốn viện phí, và việc nằm viện củng cố niềm tin 'em bệnh nặng lắm' trong khi chỉ cần thuốc ngoại trú và hẹn khảo sát.",
+    "chuyen_tuyen": "Chị Cúc được gửi ngay lên bệnh viện huyện để soi buồng tử cung và sinh thiết ngay lần đầu. Chị chưa dùng thuốc nên chưa thuộc nhóm 'điều trị không kết quả', chưa ra máu giữa kỳ dai dẳng hay có yếu tố nguy cơ cao như béo phì (NICE NG88 2018, mục 1.3.1, 1.3.10; FIGO 2018, Hình 6B). Chị mất ngày công, tiền đi 35 km, chịu thủ thuật sớm mà vẫn chưa có thuốc cho đợt ra máu đang diễn ra.",
+    "cap_cuu": "Chị Cúc bị chuyển cấp cứu vì 'ra máu âm đạo kéo dài'. Chị tỉnh táo, không choáng, không đau bụng dữ dội nên không có chỉ định cấp cứu (FIGO 2018, mục 2). Chị mất nửa ngày ở phòng cấp cứu rồi được cho về với đúng loại thuốc phòng khám có thể kê, nỗi sợ không hề giảm."
+   },
+   "loi_mo": "Bác sĩ ơi em lo lắm. Mấy tháng nay kinh nguyệt em loạn xạ, kỳ này ra máu mười một ngày rồi chưa hết. Chắc tại bữa gỏi cá hôm đám cưới, em ăn xong là ra máu nhiều hẳn. Em đọc trên mạng nói ra máu lâu là rất nguy hiểm. Bác sĩ nói thật đi, em có sao không? Cho em đi chụp CT hay xét nghiệm gì cũng được, miễn em yên tâm.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "118/76",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi khám vì kinh nguyệt loạn mấy tháng nay; kỳ này bắt đầu 11 ngày trước chưa dứt. Chị nghĩ do ăn gỏi cá ở đám cưới nên 'nhiễm độc, động tử cung', và rất sợ bị bệnh nặng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và quan niệm của người bệnh"
+    },
+    {
+     "id": "chu_ky",
+     "noi_dung": "Trước đây kinh đều 28–30 ngày, 5 ngày, lượng vừa, không đau, đều đến đầu năm nay. Khoảng năm tháng nay chu kỳ lúc 21 ngày, lúc 55 ngày; kỳ này cách kỳ trước 48 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mô hình chu kỳ: trước đó đều, nay thất thường (nghĩ rối loạn phóng noãn)"
+    },
+    {
+     "id": "luong",
+     "noi_dung": "Kỳ này 3 ngày đầu rỉ ít, từ ngày thứ 4 ra nhiều hơn, thấm 4–5 miếng mỗi ngày, vài cục nhỏ bằng hạt lạc. Mấy hôm nay mệt, hồi hộp, leo lên cabin xe thì hụt hơi. Không đau bụng dưới nhiều, không ra máu giữa kỳ, không ra máu sau quan hệ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng và thời gian ra máu; triệu chứng thiếu máu; chưa có ra máu giữa kỳ hay sau giao hợp"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đám cưới đồng nghiệp cách đây 10 ngày, chị ăn gỏi cá. Không đau bụng, không tiêu chảy, không sốt, không vàng da, không đau tức hạ sườn phải. Thật ra máu đã rỉ từ một ngày trước tiệc; sau tiệc ra nhiều hơn nên chị gán cho gỏi cá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát (gỏi cá) không phải nguyên nhân; ra máu có trước",
+     "nhieu": 1
+    },
+    {
+     "id": "bung_bua",
+     "noi_dung": "Khoảng ba tháng nay hay nóng bừng mặt, nhất là khi ngồi lái lâu; ban đêm ra mồ hôi ướt áo hai ba lần, ngủ chập chờn, dễ cáu gắt. Không run tay, không sụt cân, không sợ nóng kéo dài, không hồi hộp thành cơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tiền mãn kinh và sàng lọc triệu chứng giáp"
+    },
+    {
+     "id": "san_phu",
+     "noi_dung": "Hai lần sinh thường (con 22 và 19 tuổi), không sẩy thai, không nạo, không đặt vòng, không dùng thuốc tránh thai, không mổ vùng bụng. Chưa từng làm Pap hay HPV vì 'chạy xe suốt, không có thời gian'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử sản phụ khoa; chưa tầm soát ung thư cổ tử cung"
+    },
+    {
+     "id": "quan_he",
+     "noi_dung": "Chồng chạy xe tuyến Việt–Lào, lần gần nhất về nhà cách đây khoảng bảy tháng; từ đó chị không quan hệ với ai. Không khí hư hôi, không ngứa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử tình dục: loại trừ có thai bằng bệnh sử khi không có que thử thai"
+    },
+    {
+     "id": "giap_pcos",
+     "noi_dung": "Cân nặng nhiều năm nay ổn định. Không mọc râu, không mụn, không rụng tóc từng mảng. Kinh đều từ nhỏ đến đầu năm nay; hai lần có thai tự nhiên sau vài tháng. Không tiền sử bệnh tuyến giáp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu cường androgen hay kinh thưa từ trẻ (loại trừ PCOS), không triệu chứng giáp"
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Không chảy máu kéo dài sau nhổ răng hay sinh nở, không hay chảy máu cam, không bầm tím dễ; kinh từ nhỏ không bao giờ ra nhiều. Không dùng aspirin, thuốc kháng đông; không bệnh gan, thận, tiểu đường. Mẹ cao huyết áp; gia đình ruột thịt không ai ung thư vú, buồng trứng, nội mạc tử cung hay đại tràng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc đông máu bằng bệnh sử; tiền sử gia đình ung thư (yếu tố nguy cơ nội mạc)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hai tuần nay dán cao dán Đông y (mua ở chợ, nhãn ghi chiết xuất thảo dược, không ghi hàm lượng) dọc thắt lưng mỗi đêm vì đau lưng do ngồi lái lâu, và đôi khi đắp ngải cứu rang muối lên bụng dưới cho 'ấm tử cung'. Không uống thuốc nội tiết, thuốc tránh thai, thuốc giảm đau chống viêm hay thuốc nam. Chưa uống gì để cầm máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: thuốc Đông y đắp ngoài da"
+    },
+    {
+     "id": "nghe_chay_xe",
+     "noi_dung": "Mỗi chuyến chạy 3–4 ngày, ngủ trên xe, ít chỗ vệ sinh nên thay băng không đều, hay nhịn uống nước; có hôm hoa mắt khi đứng dậy khỏi ghế lái. Chuyến kế tiếp ba ngày nữa, chị sợ mất tiền công nếu nghỉ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghề nghiệp: an toàn lái xe khi thiếu máu, khả năng uống thuốc đúng giờ"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật chị đi khám: chị Loan, bạn thân cùng hội tài xế, mới mất hai tháng trước vì ung thư cổ tử cung; chị Loan cũng 'ra máu kéo dài mà cứ nghĩ do tuổi', đi khám khi đã muộn. Chị Cúc cũng ra máu kéo dài, chưa từng làm Pap nên tin chắc mình sắp giống chị Loan. Chị lấy chuyện gỏi cá làm cớ vì sợ nói ra thì thành thật.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'còn lo gì nữa không' thì chị đáp 'không, em chỉ muốn cầm máu thôi'. Chỉ nói khi bác sĩ hỏi điều gì làm chị lo nhất, chị nghĩ mình bị bệnh gì, vì sao hôm nay quyết định đi khám, hoặc hỏi về Pap, ung thư, người quen từng bệnh.",
+     "k": 1,
+     "y": "Động cơ thật: sợ mắc ung thư (sau cái chết của bạn thân)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói nhanh, run nhẹ hai tay. Cân nặng 60 kg, cao 156 cm, BMI 24,7. Niêm mạc mắt hồng nhạt, lòng bàn tay nhạt nhẹ. Không rậm lông, không mụn, không bầm tím.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân, không rung khi sờ. Hạch cổ, hạch thượng đòn không sờ thấy.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, T1, T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số khoảng 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran. Nhịp thở 18 l/p.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, di động đều hai bên, nhịp thở 18 l/p, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối ở hạ vị, không sờ thấy tử cung qua thành bụng, gan lách không to, không đau hạ sườn phải.",
+     "k": 1
+    },
+    "phu_khoa": {
+     "a": "Âm hộ, âm đạo bình thường, không khí hư mủ. Mỏ vịt: máu đỏ sẫm rỉ từ lỗ cổ tử cung, không từ thành âm đạo; cổ tử cung trơn láng, lộ tuyến hẹp quanh lỗ ngoài, không polyp, không loét, không khối sùi, không chảy máu thêm khi chạm nhẹ bằng que bông. Khám hai tay: tử cung ngả trước, kích thước gần bình thường, chắc, di động, không đau; phần phụ không khối, không đau; lắc cổ tử cung không đau.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính (nếu làm được).",
+     "n": "Lần quan hệ cuối cách đây khoảng bảy tháng nên bệnh sử đủ loại trừ thai; thử thai là bước đầu khi người trong tuổi sinh đẻ ra máu (FIGO 2018, mục 6.1; QĐ 315/2015, Rong kinh rong huyết mục 2.2). Cơ sở không có, làm hay không đều chấp nhận."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 108 g/L · MCV 80 fL · TC 360 G/L (nếu làm được ở bệnh viện huyện).",
+     "n": "Công thức máu cho mọi người ra máu nhiều (NICE NG88 2018, mục 1.2.6; FIGO 2018, mục 6.1). Cơ sở không có; thay bằng dấu thiếu máu lâm sàng (niêm mạc nhạt, mạch 96, hụt hơi) và dặn đi khám ngay nếu chóng mặt, ngất."
+    },
+    "sa_chau": {
+     "v": "a",
+     "r": "Siêu âm đầu dò âm đạo (nếu làm được): tử cung 82 × 48 × 40 mm đồng nhất, nội mạc 10 mm đều, buồng trứng hai bên không u.",
+     "n": "FIGO 2018, mục 6.5: siêu âm đầu dò âm đạo thường nên làm sớm; NICE NG88 2018, mục 1.3.1, 1.3.12: nguy cơ thấp có thể điều trị trước, siêu âm khi sờ thấy tử cung qua bụng, nghi khối hoặc khám không kết luận. Cơ sở không có siêu âm nên chưa làm hôm nay là chấp nhận được (sổ mâu thuẫn, PK-0181)."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH, FT4 trong giới hạn bình thường.",
+     "n": "Không có dấu hiệu bệnh giáp: NICE NG88 2018, mục 1.2.10 không thử hormone giáp ở rong kinh trừ khi có dấu hiệu khác; QĐ 315/2015, Rong kinh rong huyết mục 2.1 chỉ yêu cầu chú ý dấu hiệu nhược giáp khi khám."
+    },
+    "fsh_lh": {
+     "v": "n",
+     "r": "FSH tăng nhẹ, dao động.",
+     "n": "Ở tiền mãn kinh nội tiết không ổn định, chẩn đoán dựa lâm sàng (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 2.1); NICE NG88 2018, mục 1.2.9: không thử hormone nữ (sổ mâu thuẫn, PK-0071). Làm cũng không hại, chỉ tốn tiền."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 14 ng/mL (nếu làm được).",
+     "n": "FIGO 2018, mục 6.1 đề nghị đo ferritin; NICE NG88 2018, mục 1.2.8 đã bỏ; QĐ 1832/2022, Thiếu máu thiếu sắt mục 4.1 dùng ngưỡng dưới 30 ng/mL. Chấp nhận, không bắt buộc (sổ mâu thuẫn, PK-0188)."
+    },
+    "pap_hpv": {
+     "v": "a",
+     "r": "Pap/HPV (nếu làm được): chưa làm được khi còn ra máu.",
+     "n": "Chị chưa từng tầm soát nên cần làm; xét nghiệm HPV yêu cầu không ra máu âm đạo (QĐ 3792/2024, mục 3.1.2) nên hoãn đến khi hết ra máu rồi làm ở tuyến có xét nghiệm. Chu kỳ sàng lọc: QĐ 3792/2024, Phần 3 mục 2 (khác USPSTF/WHO, sổ mâu thuẫn PK-0266)."
+    },
+    "soi_buong_tc": {
+     "v": "a",
+     "r": "Soi buồng tử cung kèm sinh thiết (nếu làm được): chưa cần ở lượt này.",
+     "n": "Nguy cơ thấp, chưa điều trị thuốc, chưa ra máu giữa kỳ dai dẳng: được phép điều trị trước (NICE NG88 2018, mục 1.3.1, 1.3.10); nhưng từ 45 tuổi là mốc cân nhắc lấy mẫu nội mạc (FIGO 2018, mục 6.4), chuyển ngay cũng chấp nhận (sổ mâu thuẫn, PK-0181)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn kinh nguyệt tiền mãn kinh: chảy máu tử cung bất thường do rối loạn phóng noãn (AUB-O), đợt ra máu 11 ngày, nghi thiếu máu nhẹ (chưa có Hb)",
+     "ok": 1,
+     "n": "Kinh đều nhiều chục năm, năm tháng nay chu kỳ 21–55 ngày: bình thường 24–38 ngày, dao động tối đa 9 ngày ở 42–45 tuổi (FIGO 2018, Hình 1, mục 3.1; không có ngưỡng riêng cho 46 tuổi trong tài liệu đã tải); dưới 21 hoặc trên 35 ngày là không đều (Monash/ESHRE 2023, khuyến cáo 1.1.1). Ra máu 11 ngày vượt cả FIGO 2018 (trên 8 ngày, Bảng 1) và QĐ 315/2015 (trên 7 ngày, mục 1). Tuổi 46, bốc hỏa, mồ hôi đêm: tiền mãn kinh, chẩn đoán lâm sàng (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 2.1). Ra máu không đều xen vô kinh là kiểu rối loạn phóng noãn; kéo dài 5 tháng là mạn tính (FIGO 2018, mục 6.2, mục 2)."
+    },
+    {
+     "t": "Có thai",
+     "n": "Lần quan hệ cuối bảy tháng trước, tử cung khám gần bình thường, cổ tử cung không mềm hé: loại trừ bằng bệnh sử và khám khi không có que thử thai (FIGO 2018, mục 6.1)."
+    },
+    {
+     "t": "Bệnh tuyến giáp (cường giáp, nhược giáp)",
+     "n": "Không hồi hộp thành cơn, run, sụt cân; tuyến giáp không to; cân nặng ổn định. Mồ hôi đêm do bốc hỏa (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.1.2). Không thử hormone giáp khi không có dấu hiệu (NICE NG88 2018, mục 1.2.10)."
+    },
+    {
+     "t": "Hội chứng buồng trứng đa nang (PCOS)",
+     "n": "Kinh đều đến đầu năm nay, hai lần có thai tự nhiên, không cường androgen: không đủ cơ sở; PCOS cần kinh không đều kèm cường androgen hoặc buồng trứng đa nang sau khi loại trừ nguyên nhân khác (Monash/ESHRE 2023, khuyến cáo 1.1.1 và Algorithm 1)."
+    },
+    {
+     "t": "U xơ tử cung",
+     "n": "Không đau, không chèn ép, không sờ thấy tử cung qua bụng, khám hai tay tử cung kích thước gần bình thường, mật độ đều. Không loại trừ polyp hay u xơ nhỏ khi chưa có siêu âm (FIGO 2018, mục 6.5; NICE NG88 2018, mục 1.3.12)."
+    },
+    {
+     "t": "Polyp, tăng sản hoặc ung thư nội mạc tử cung",
+     "n": "Chưa loại hẳn: tiền mãn kinh phải loại trừ ác tính (QĐ 315/2015, Rong kinh rong huyết mục 2.4.2; Ung thư niêm mạc tử cung mục 2.1.1). Nguy cơ thấp lúc này (BMI 24,7, chưa ra máu giữa kỳ, không tiền sử gia đình) nên điều trị thuốc trước (NICE NG88 2018, mục 1.3.1, 1.3.10); lấy mẫu khi dai dẳng hoặc điều trị không kết quả (FIGO 2018, mục 6.4)."
+    },
+    {
+     "t": "Tổn thương cổ tử cung, ung thư cổ tử cung",
+     "n": "Cổ tử cung trơn láng, lộ tuyến hẹp, không khối sùi, không dễ chảy máu khi chạm (QĐ 315/2015, Ung thư cổ tử cung mục 2.1); máu ra từ lỗ cổ tử cung. Chưa từng Pap nên chưa loại hẳn tổn thương tiền ung thư: hẹn Pap/HPV khi hết ra máu (QĐ 3792/2024, mục 3.1.2)."
+    },
+    {
+     "t": "Rối loạn đông máu",
+     "n": "Bệnh sử có cấu trúc âm tính: kinh không nhiều từ nhỏ, không chảy máu sau nhổ răng hay sinh nở, không bầm tím (FIGO 2018, mục 6.3, Bảng 3; NICE NG88 2018, mục 1.2.7)."
+    },
+    {
+     "t": "Nhiễm sán lá gan nhỏ sau ăn gỏi cá",
+     "n": "Gỏi cá là phơi nhiễm nhưng chị không có triệu chứng (QĐ 1172/2022, mục 2.1); ca nghi ngờ cần phơi nhiễm và có triệu chứng (mục 4.1). Tài liệu đã tải không nêu mối liên quan giữa gỏi cá và kinh nguyệt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cầm máu và điều hòa chu kỳ bằng medroxyprogesterone acetate 10 mg/ngày × 10 ngày/tháng, hoặc tranexamic acid 250–500 mg × 3 lần/ngày đến khi ngừng ra máu, hoặc đặt LNG-IUS ở tuyến trên",
+     "v": "c",
+     "n": "QĐ 315/2015, Rong kinh rong huyết Bảng 1 (ô Mạn: medroxyprogesterone acetate 10 mg/ngày × 10 ngày/tháng) và mục 3.2.2 (từ ngày 16 của vòng kinh, 3 vòng liền); NICE NG88 2018, mục 1.5.3, 1.5.9 (tranexamic acid, progestogen chu kỳ) và mục 1.5.2 (LNG-IUS đầu tay khi không có tổn thương). Liều tranexamic: QĐ 456/2026, mục VIII: 250 hoặc 500 mg × 3 lần/ngày, tối đa 750–2.000 mg/24 giờ (viết cho u xơ tử cung). Chọn một thuốc; phối hợp progestin với tranexamic: không có trong tài liệu đã tải. Ba cách khác năm và nguồn lực, không nguồn nào nói cách kia có hại (sổ mâu thuẫn, PK-0061)."
+    },
+    {
+     "t": "Dặn an toàn khi lái xe: không lái khi chóng mặt hoa mắt, dừng xe nghỉ; thấm băng ồ ạt, ngất thì vào cơ sở y tế gần nhất",
+     "v": "c",
+     "n": "Lời dặn an toàn theo nghề tài xế; ngưỡng thấm bao nhiêu băng mỗi giờ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trấn an có cấu trúc: nói rõ đã khám gì, chưa thấy khối ở cổ tử cung hay tử cung, nguy cơ thấp nên điều trị thuốc trước nhưng chưa loại hẳn ung thư nên hẹn Pap/HPV và đặt mốc chuyển tuyến; không chiều theo yêu cầu chụp CT hay xét nghiệm tràn lan",
+     "v": "c",
+     "n": "QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.4.3: giải thích triệu chứng do thay đổi nội tiết, nêu bệnh ung thư có thể gặp và hướng dẫn xét nghiệm phát hiện sớm; NICE NG88 2018, mục 1.4.1."
+    },
+    {
+     "t": "Hướng dẫn làm Pap/HPV khi hết ra máu, ở cơ sở có xét nghiệm; sau đó tầm soát theo chu kỳ",
+     "v": "c",
+     "n": "QĐ 3792/2024, mục 3.1.2: điều kiện xét nghiệm HPV là không ra máu âm đạo; Phần 3 mục 2: HPV mỗi 5 năm hoặc tế bào học/VIA mỗi 3 năm (khác USPSTF 2018 và WHO 2021, sổ mâu thuẫn PK-0266)."
+    },
+    {
+     "t": "Bổ sung sắt uống và chế độ ăn nhiều đạm khi có dấu hiệu thiếu máu lâm sàng",
+     "v": "c",
+     "n": "QĐ 315/2015, Rong kinh rong huyết mục 3.2.4: dinh dưỡng giàu đạm, bổ sung sắt; liều QĐ 1832/2022, Thiếu máu mục 4.2.1a: 100–200 mg sắt/ngày, 3–6 tháng; Thiếu máu thiếu sắt mục 5.2: 2 mg sắt/kg/ngày. Chưa có Hb nên không dặn dài hạn."
+    },
+    {
+     "t": "Ngưng đắp ngải cứu rang muối lên bụng dưới, theo dõi da chỗ dán cao",
+     "v": "c",
+     "n": "Thuốc Đông y đắp ngoài da: không có trong tài liệu đã tải; theo sổ mâu thuẫn (NH-0440 mục 3): ngưng đắp là c, tiếp tục là a."
+    },
+    {
+     "t": "Hẹn tái khám theo mốc, chuyển tuyến lấy mẫu nội mạc sớm hơn nếu ra máu giữa kỳ, ra máu dai dẳng hoặc thuốc không kết quả",
+     "v": "c",
+     "n": "NICE NG88 2018, mục 1.3.10, 1.5.6; FIGO 2018, mục 6.4; QĐ 315/2015, mục 3.2.2 (thuốc 3 vòng kinh liền). Khoảng cách tái khám cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuyển bệnh viện huyện ngay hôm nay để siêu âm, soi buồng tử cung và lấy mẫu nội mạc",
+     "v": "a",
+     "n": "Chấp nhận: FIGO 2018, mục 6.4 (thường cân nhắc lấy mẫu từ 45 tuổi); QĐ 315/2015, mục 3.2 (điều trị bởi sản phụ khoa tuyến huyện trở lên). Nhưng NICE NG88 2018, mục 1.3.1 cho điều trị thuốc trước khi nguy cơ thấp (sổ mâu thuẫn, PK-0181)."
+    },
+    {
+     "t": "Nạo hoặc sinh thiết 'mù' nội mạc tử cung ngay tại phòng khám",
+     "v": "w",
+     "n": "NICE NG88 2018, mục 1.3.11, 1.5.23: không sinh thiết mù, không nạo như điều trị; phòng khám không có điều kiện thủ thuật. QĐ 315/2015, mục 3.2.2 coi nạo là điều trị tốt (sổ mâu thuẫn, PK-0065)."
+    },
+    {
+     "t": "Cắt tử cung ngay vì ra máu ở tuổi gần mãn kinh",
+     "v": "w",
+     "n": "NICE NG88 2018, mục 1.5.6: chỉ xét phẫu thuật khi điều trị thuốc không kết quả và đã chẩn đoán nguyên nhân; QĐ 315/2015, mục 3.2.3: chỉ xét khi điều trị thuốc không hiệu quả."
+    },
+    {
+     "t": "Kê estrogen hoặc liệu pháp nội tiết mãn kinh cho cơn bốc hỏa khi còn ra máu chưa rõ nguyên nhân",
+     "v": "w",
+     "n": "QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.4.2: chống chỉ định nội tiết khi nghi ung thư hoặc đang xuất huyết âm đạo bất thường chưa chẩn đoán được nguyên nhân."
+    },
+    {
+     "t": "Cho chụp CT hoặc MRI và làm xét nghiệm chỉ điểm ung thư để chiều lòng người bệnh",
+     "v": "w",
+     "n": "NICE NG88 2018, mục 1.3.17: không dùng MRI đầu tay; QĐ 315/2015, Ung thư niêm mạc tử cung mục 2.2: CA-125 thường chỉ tăng ở giai đoạn muộn. CT cho rong kinh: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn kinh nguyệt tiền mãn kinh: chảy máu tử cung bất thường do rối loạn phóng noãn (AUB-O), mạn tính, đợt ra máu 11 ngày; nghi thiếu máu nhẹ trên lâm sàng (chưa có Hb)",
+     "Đã loại trừ bằng bệnh sử và khám: có thai, bệnh tuyến giáp, PCOS, u xơ tử cung lớn, rối loạn đông máu, viêm nhiễm đường sinh dục, tổn thương cổ tử cung nhìn thấy được",
+     "Chưa loại hẳn (không có siêu âm, xét nghiệm): polyp, tăng sản hoặc ung thư nội mạc; tổn thương tiền ung thư cổ tử cung (chưa từng Pap)",
+     "Lý do thật đến khám: sợ mắc ung thư sau cái chết của bạn thân; nhiễu: gỏi cá, thuốc Đông y đắp ngoài da, tra mạng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: mô hình chu kỳ; lượng và thời gian ra máu, triệu chứng thiếu máu; tiền sử sản phụ khoa và tình dục (riêng tư, không phán xét) để loại thai khi không có que thử; bốc hỏa, giáp, cường androgen; bệnh sử đông máu; thuốc kể cả Đông y đắp ngoài da; nghề; gia đình; cuối cùng 'điều gì làm chị lo nhất' (QĐ 315/2015, Rong kinh rong huyết mục 2.1; FIGO 2018, mục 6.1–6.3).",
+     "Khám: dấu thiếu máu, tuyến giáp, tim phổi, bụng, mỏ vịt và hai tay để biết máu ra từ lỗ cổ tử cung (FIGO 2018, mục 6.1) và loại tổn thương thực thể (QĐ 315/2015, mục 2.1; NICE NG88 2018, mục 1.2.4–1.2.5). Không có xét nghiệm nào nên lập luận hoàn toàn lâm sàng: thai bằng bệnh sử, thiếu máu bằng niêm mạc và mạch, cấu trúc bằng khám hai tay (không loại polyp hay u xơ nhỏ, FIGO 2018, mục 6.5).",
+     "Phân loại: chu kỳ 24–38 ngày, hành kinh tối đa 8 ngày (FIGO 2018, Hình 1, mục 3.1); dưới 21 hoặc trên 35 ngày là không đều (Monash/ESHRE 2023, khuyến cáo 1.1.1); QĐ 315/2015, mục 1: quá 7 ngày. Chị vượt cả hai bộ ngưỡng nên kết luận giống nhau. Tiền mãn kinh kéo dài 2–5 năm (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 2).",
+     "Chưa gọi là ung thư, chưa loại hẳn: từ 45 tuổi là mốc cân nhắc lấy mẫu nội mạc (FIGO 2018, mục 6.4), nhưng nguy cơ thấp thì điều trị thuốc trước (NICE NG88 2018, mục 1.3.1, 1.3.10); cả hai hướng chấp nhận (sổ mâu thuẫn, PK-0181). Người sợ hãi: nói rõ đã loại gì, chưa loại gì, làm gì tiếp; lý do thật chỉ lộ khi hỏi mở và chỉ ra việc đúng là Pap/HPV, không phải CT (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.4.3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Cầm máu và điều hòa: medroxyprogesterone acetate 10 mg/ngày × 10 ngày (QĐ 315/2015, Bảng 1, mục 3.2.2), hoặc tranexamic acid (NICE NG88 2018, mục 1.5.3, 1.5.9; liều QĐ 456/2026, mục VIII), hoặc LNG-IUS (NICE NG88 2018, mục 1.5.2) nhưng cần tuyến trên. QĐ 315 mô tả bắt đầu từ ngày 16 của vòng kinh; khi đang ra máu, thời điểm bắt đầu ngay không được nêu riêng trong tài liệu đã tải.",
+     "Bổ sung sắt khi có dấu hiệu thiếu máu (QĐ 315/2015, mục 3.2.4; QĐ 1832/2022, Thiếu máu mục 4.2.1a), không kê dài hạn vì chưa có Hb. Pap/HPV khi hết ra máu (QĐ 3792/2024, mục 3.1.2) và mốc chuyển tuyến lấy mẫu nội mạc (NICE NG88 2018, mục 1.3.10, 1.5.6; FIGO 2018, mục 6.4). Không làm: nạo hoặc sinh thiết mù (NICE NG88 2018, mục 1.3.11), cắt tử cung (mục 1.5.6), estrogen khi ra máu chưa rõ (QĐ 315/2015, mục 3.4.2), CT hoặc MRI chiều lòng (NICE NG88 2018, mục 1.3.17); giải thích vì sao không làm cũng là một phần trấn an."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Medroxyprogesterone acetate",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn tối, cùng giờ mỗi ngày (đặt báo thức điện thoại, uống trước khi nghỉ đêm dù đang trên xe)",
+      "so_ngay": "10 ngày (QĐ 315/2015, Bảng 1: 10 mg/ngày × 10 ngày/tháng; mục 3.2.2: lặp lại ba vòng kinh liền)",
+      "ghi_chu": "QĐ 315/2015, Rong kinh rong huyết Bảng 1 (ô Mạn; ra máu 2–7 ngày sau viên cuối) và mục 3.2.2 (từ ngày 16 của vòng kinh). Thay bằng tranexamic acid 250–500 mg × 3 lần/ngày đến khi ngừng ra máu, tối đa 750–2.000 mg/24 giờ (QĐ 456/2026, mục VIII; NICE NG88 2018, mục 1.5.3): chỉ dùng một trong hai. Chống chỉ định, tác dụng phụ medroxyprogesterone: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat + acid folic",
+      "ham_luong": "50 mg sắt nguyên tố/viên",
+      "lieu": "2 viên/ngày (100 mg sắt)",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói; nếu khó chịu dạ dày thì uống trong bữa ăn; uống cùng nước cam hoặc vitamin C",
+      "so_ngay": "Đến lần khám lại; nếu xác định thiếu máu thiếu sắt thì 3–6 tháng và thêm 3 tháng sau khi Hb bình thường",
+      "ghi_chu": "QĐ 1832/2022, Thiếu máu mục 4.2.1a (100–200 mg sắt/ngày, 3–6 tháng); Thiếu máu thiếu sắt mục 5.1, 5.2 (thêm 3 tháng sau Hb bình thường; 2 mg sắt/kg/ngày ≈ 120 mg cho 60 kg; phân đen, táo bón không phải xuất huyết tiêu hóa). Bổ sung sắt trong rong kinh rong huyết: QĐ 315/2015, mục 3.2.4."
+     }
+    ],
+    "dan_do": [
+     "Ra máu không phải do gỏi cá: máu rỉ từ trước tiệc, chị không có triệu chứng tiêu hóa hay gan mật. Ăn cá nấu chín (QĐ 1172/2022, mục 8).",
+     "Uống đủ 10 ngày, cùng giờ mỗi ngày; quên viên thì nhắn lại, đừng uống bù gấp đôi (cách xử trí quên thuốc: không có trong tài liệu đã tải). Ra máu như kinh sau viên cuối 2–7 ngày là dự kiến (QĐ 315/2015, Bảng 1).",
+     "An toàn khi lái xe: không lái khi chóng mặt hay hoa mắt, dừng xe nghỉ; thấm băng ồ ạt, ngất hoặc đau bụng dữ dội thì vào cơ sở y tế gần nhất. Ngưỡng thấm bao nhiêu băng mỗi giờ: không có trong tài liệu đã tải.",
+     "Ghi lịch ra máu từng ngày. Quay lại sớm, không chờ hết thuốc, nếu ra máu giữa hai kỳ, ra máu sau quan hệ vợ chồng, hoặc vẫn ra máu dai dẳng dù uống đủ thuốc, vì khi đó phải chuyển tuyến soi buồng và lấy mẫu nội mạc (NICE NG88 2018, mục 1.3.4, 1.3.10; QĐ 315/2015, Ung thư cổ tử cung mục 2.1).",
+     "Hết ra máu thì làm Pap/HPV (QĐ 3792/2024, mục 3.1.2, Phần 3 mục 2): việc đúng để giải tỏa nỗi sợ như chị Loan, không phải chụp CT. Dừng đắp ngải cứu lên bụng dưới; cao dán thắt lưng giữ nếu da không kích ứng (không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tái khám sau khoảng sáu tuần. Chị Cúc vừa chạy xe về, đi một mình, vẫn nói nhanh nhưng đỡ run hơn lần trước. Chị nói thuốc làm máu bớt nhiều, nhưng mấy hôm nay lại rỉ ít máu nâu đỏ, chị sợ 'thuốc không hợp' hoặc bệnh nặng thêm. Sinh hiệu lúc tiếp đón: HA 116/74 mmHg, mạch 88 l/p, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Cúc được kê thêm hai vòng medroxyprogesterone và hẹn ba tháng sau, không chuyển tuyến. Chị đã ra máu giữa kỳ kéo dài, một lần ra máu sau quan hệ, tuổi 46, chưa từng tầm soát cổ tử cung; ra máu giữa kỳ dai dẳng là chỉ định soi buồng tử cung (NICE NG88 2018, mục 1.3.4, 1.3.10), ra máu sau giao hợp phải nghĩ tới tổn thương cổ tử cung (QĐ 315/2015, Ung thư cổ tử cung mục 2.1). Chị rỉ máu thêm nhiều tuần, nỗi sợ 'giống chị Loan' nặng dần, polyp hay tổn thương cổ tử cung nếu có bị bỏ sót thêm cả quý.",
+    "nhap_vien": "Chị Cúc bị nhập viện nội trú để 'làm hết các xét nghiệm' theo yêu cầu. Huyết động ổn định, chỉ rỉ ít máu; khảo sát cần là Pap/HPV, soi cổ tử cung, soi buồng và sinh thiết, mà soi buồng ngoại trú là kỹ thuật chuẩn (NICE NG88 2018, mục 1.3.4–1.3.7). Chị nằm nhiều ngày, mất thu nhập, vẫn chưa biết lịch khảo sát, và việc nhập viện càng khẳng định rằng mình 'đã giống chị Loan'.",
+    "cap_cuu": "Chị Cúc bị đưa đi cấp cứu giữa đêm vì rỉ ít máu. Chị tỉnh táo, không choáng, không đau bụng dữ dội nên không phải chảy máu cấp (FIGO 2018, mục 2). Bác sĩ cấp cứu cầm máu rồi hẹn khám phụ khoa ngày khác; chị mất thêm một chuyến xe và thêm một lần tin rằng bệnh đã 'nguy kịch'."
+   },
+   "loi_mo": "Bác sĩ ơi, em uống thuốc theo đơn thì máu bớt nhiều, có kinh lại như bình thường. Mà mấy hôm nay em lại ra máu nâu nâu, em sợ lắm. Thuốc này không hợp với em hay em nặng thêm hả bác sĩ? Em ngủ không được, cứ nghĩ lung tung.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "116/74",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám vì đã uống thuốc, máu đỡ nhiều, nhưng mấy hôm nay lại rỉ máu nâu đỏ; chị sợ thuốc không hợp hoặc bệnh nặng thêm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Uống thuốc, máu giảm dần và ngưng sau 4 ngày. Sau viên cuối khoảng 4 ngày máu ra lại 5 ngày, 2–3 miếng mỗi ngày như kinh bình thường. Sạch 12 ngày, rồi rỉ máu nâu hồng 4 ngày giữa kỳ, hết vài ngày, và từ 5 ngày nay lại rỉ ít máu nâu đỏ, chỉ cần lót băng mỏng. Chưa tới kỳ kinh kế tiếp. Không chóng mặt, hết hụt hơi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sau điều trị: đỡ một phần, còn ra máu giữa kỳ dai dẳng"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống medroxyprogesterone được 8 trên 10 viên, bỏ hai viên vì chạy xe đêm quên giờ, không bỏ vì sợ thuốc. Sắt uống đều hai viên mỗi ngày, hơi táo bón, phân sẫm màu, chị lo là chảy máu dạ dày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị: 8/10 viên; phân biệt hồi phục chậm với thất bại điều trị sớm"
+    },
+    {
+     "id": "giao_hop",
+     "noi_dung": "Chồng về nghỉ một tuần, đi lại cách đây khoảng 10 ngày, hai vợ chồng quan hệ hai lần, đều dùng bao cao su. Lần thứ hai chị ra ít máu đỏ tươi ngay sau quan hệ, khoảng nửa ngày thì hết, không đau. Chị xấu hổ vì thấy 'giống hệt chị Loan' nên không dám nói.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'còn gì khác không' thì chị đáp 'không có gì đâu bác sĩ'. Chỉ kể khi bác sĩ hỏi riêng về quan hệ vợ chồng gần đây, bao cao su, hoặc ra máu sau quan hệ.",
+     "k": 1,
+     "y": "Ra máu sau giao hợp: dấu hiệu cần loại trừ tổn thương cổ tử cung"
+    },
+    {
+     "id": "pap",
+     "noi_dung": "Vẫn chưa làm Pap hay HPV lần nào: trạm y tế xã không làm được, chuyến xe nào cũng gấp. Chị định đi làm 'cho yên tâm' nhưng 'sợ biết kết quả'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa tầm soát ung thư cổ tử cung"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chị mất ngủ nhiều hơn, mơ thấy chị Loan, vừa đi thắp hương cho chị Loan về. Chị hỏi thẳng: 'có phải em cũng bị giống chị Loan không bác sĩ'. Chị muốn bác sĩ 'chụp hết, xét nghiệm hết' để biết ngay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi sợ mắc ung thư vẫn là lý do thật; cần trấn an có cấu trúc"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Công ty xếp chuyến Nam–Bắc ba ngày nữa; chị nghỉ được nếu có giấy bác sĩ nói cần đi bệnh viện, nhưng sợ mất tiền công và mất khách quen.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rào cản đi bệnh viện: nghề tài xế"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, lo lắng nhưng bớt run. Cân nặng 60 kg. Niêm mạc mắt hồng hơn lần trước, lòng bàn tay hồng nhạt nhẹ.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối hạ vị, không đau hố chậu hai bên.",
+     "k": 1
+    },
+    "phu_khoa": {
+     "a": "Âm hộ, âm đạo bình thường, không khí hư mủ. Mỏ vịt: ít máu nâu đỏ từ lỗ cổ tử cung; vùng lộ tuyến quanh lỗ ngoài rộng hơn lần trước một chút, chạm nhẹ bằng que bông rỉ máu đỏ tươi ở rìa; không khối sùi, không loét, không polyp nhìn thấy. Khám hai tay: tử cung ngả trước, kích thước gần bình thường, di động, không đau; phần phụ không khối; lắc cổ tử cung không đau.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Âm tính (nếu làm được ở bệnh viện).",
+     "n": "Quan hệ hai lần cách đây khoảng 10 ngày (có bao cao su) nên bệnh sử không còn đủ để loại trừ thai; thử thai là bước đầu khi ra máu ở người trong tuổi sinh đẻ và trước thủ thuật (FIGO 2018, mục 6.1; QĐ 315/2015, Rong kinh rong huyết mục 2.2)."
+    },
+    "sa_chau": {
+     "v": "e",
+     "r": "Siêu âm đầu dò âm đạo (nếu làm được ở bệnh viện): tử cung 82 × 48 × 40 mm, nội mạc 11 mm hơi không đều, có một vùng tăng âm khoảng 7 mm ở thành sau nghi polyp; buồng trứng hai bên bình thường, không dịch túi cùng.",
+     "n": "Ra máu giữa kỳ dai dẳng gợi ý polyp hoặc bệnh lý nội mạc; siêu âm đầu dò âm đạo nên làm sớm nhưng không nhạy 100% (FIGO 2018, mục 6.5; NICE NG88 2018, mục 1.3.4, 1.3.9, 1.3.12). Cơ sở không có siêu âm nên là lý do chuyển tuyến."
+    },
+    "soi_ctc": {
+     "v": "u",
+     "r": "Soi cổ tử cung (nếu làm được ở bệnh viện): lộ tuyến, thấy toàn bộ vùng chuyển tiếp, không vùng trắng với acid acetic.",
+     "n": "Ra máu sau giao hợp và cổ tử cung chạm chảy máu cần soi cổ tử cung; tổn thương nghi ngờ thì sinh thiết (QĐ 315/2015, Ung thư cổ tử cung mục 2.1, 2.2.1). VIA dùng được ở tuyến cơ sở (QĐ 3792/2024, mục 3.3) nhưng phòng khám này không có thăm dò nào."
+    },
+    "pap_hpv": {
+     "v": "e",
+     "r": "Pap và HPV nguy cơ cao (nếu làm được ở bệnh viện): Pap không có tế bào bất thường; HPV nguy cơ cao âm tính.",
+     "n": "Chưa từng tầm soát (QĐ 3792/2024, Phần 3 mục 2); xét nghiệm HPV yêu cầu không ra máu âm đạo (mục 3.1.2), tuyến trên chọn thời điểm, có thể làm kèm soi cổ tử cung."
+    },
+    "soi_buong_tc": {
+     "v": "e",
+     "r": "Soi buồng tử cung kèm sinh thiết (nếu làm được ở bệnh viện): polyp nội mạc khoảng 6 mm ở thành sau, cắt trong lúc soi; giải phẫu bệnh: polyp tuyến lành tính, không tăng sản, không ác tính.",
+     "n": "Ra máu giữa kỳ dai dẳng, điều trị chưa trọn, từ 45 tuổi: cần soi buồng và lấy mẫu nội mạc (NICE NG88 2018, mục 1.3.4, 1.3.6, 1.3.10; FIGO 2018, mục 6.4). QĐ 315/2015, mục 3.2.2 mô tả nạo niêm mạc; NICE và FIGO ưu tiên mẫu lấy qua soi, không sinh thiết mù (mục 1.3.11): ghi cả hai (sổ mâu thuẫn, PK-0065)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn kinh nguyệt tiền mãn kinh (AUB-O) đáp ứng một phần với progestin, còn ra máu giữa kỳ dai dẳng và một lần ra máu sau giao hợp: cần loại trừ tổn thương nội mạc và cổ tử cung",
+     "ok": 1,
+     "n": "Sau một đợt medroxyprogesterone (8 trên 10 viên) máu đỡ rõ, ra máu như kinh sau viên cuối đúng dự kiến 2–7 ngày (QĐ 315/2015, Bảng 1): đáp ứng bước đầu. Nhưng ra máu giữa kỳ lặp lại, hiện vẫn rỉ, và có một lần ra máu sau giao hợp: ra máu giữa kỳ dai dẳng là chỉ định soi buồng (NICE NG88 2018, mục 1.3.4); điều trị chưa trọn thì cân nhắc sinh thiết khi soi (mục 1.3.10); từ 45 tuổi là mốc lấy mẫu (FIGO 2018, mục 6.4). Chẩn đoán vẫn là rối loạn kinh nguyệt tiền mãn kinh nhưng chưa loại trừ nguyên nhân thực thể."
+    },
+    {
+     "t": "Hồi phục chậm bình thường hay thất bại điều trị sớm",
+     "n": "Chưa thể gọi là thất bại thuốc: mới dùng một vòng, bỏ hai viên, QĐ 315/2015, mục 3.2.2 dùng progestin ba vòng kinh liền. Cũng không phải hồi phục bình thường vì ra máu giữa kỳ và sau giao hợp là dấu hiệu cảnh báo độc lập (NICE NG88 2018, mục 1.3.4, 1.5.6)."
+    },
+    {
+     "t": "Tổn thương cổ tử cung: lộ tuyến chạm chảy máu, polyp cổ tử cung, viêm, tổn thương tiền ung thư hoặc ung thư",
+     "n": "Lộ tuyến thường lành tính, nhưng ra máu sau giao hợp và cổ tử cung chạm chảy máu cũng là biểu hiện của ung thư cổ tử cung xâm nhập (QĐ 315/2015, Ung thư cổ tử cung mục 2.1); polyp cổ tử cung cũng gây ra máu sau giao hợp (Tổn thương lành tính cổ tử cung mục 2.1.3). Cần loại trừ tiền ung thư hoặc ung thư trước khi điều trị (mục 3.1); chưa từng Pap nên chưa loại trừ được (QĐ 3792/2024, Phần 3 mục 2)."
+    },
+    {
+     "t": "Polyp, tăng sản hoặc ung thư nội mạc tử cung",
+     "n": "Chưa loại trừ: ra máu giữa kỳ dai dẳng, tuổi 46, điều trị chưa trọn (NICE NG88 2018, mục 1.3.4, 1.3.10; FIGO 2018, mục 6.4). Ra máu bất thường ở tiền mãn kinh là triệu chứng hay gặp của ung thư nội mạc (QĐ 315/2015, Ung thư niêm mạc tử cung mục 2.1.1)."
+    },
+    {
+     "t": "Có thai",
+     "n": "Quan hệ hai lần cách đây khoảng 10 ngày dù có bao cao su, nên cần thử thai ở tuyến trên (FIGO 2018, mục 6.1). Kinh có như thường sau thuốc, tử cung không to, không đau bụng: khả năng thấp."
+    },
+    {
+     "t": "Bệnh tuyến giáp, PCOS, u xơ tử cung",
+     "n": "Đã loại trừ ở lượt 1, lượt này không có dữ kiện mới (tuyến giáp không to, tử cung bình thường khi khám hai tay, không cường androgen: FIGO 2018, mục 6.5; Monash/ESHRE 2023, khuyến cáo 1.1.1 và Algorithm 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện huyện (sản phụ khoa) sớm, không cấp cứu, để thử thai, siêu âm đầu dò, soi cổ tử cung kèm Pap/HPV, soi buồng tử cung và lấy mẫu nội mạc (sinh thiết khi soi theo NICE/FIGO hoặc nạo niêm mạc theo QĐ 315)",
+     "v": "c",
+     "n": "Ra máu giữa kỳ dai dẳng, điều trị chưa trọn, từ 45 tuổi, chưa Pap: NICE NG88 2018, mục 1.3.4, 1.3.10, 1.5.6; FIGO 2018, mục 6.4 (AUB dai dẳng hoặc điều trị chưa đủ thì cần lấy mẫu nội mạc, nếu có thể kèm soi buồng). Ra máu sau giao hợp: QĐ 315/2015, Ung thư cổ tử cung mục 2.1, 2.2.1. QĐ 315/2015, mục 3.2.2: nạo niêm mạc vừa cầm máu vừa lấy giải phẫu bệnh; NICE NG88 2018, mục 1.3.11: chỉ lấy mẫu khi soi. Hai cách khác năm và kỹ thuật, ghi cả hai (sổ mâu thuẫn, PK-0065). Thời hạn chuyển cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Viết giấy chuyển tóm tắt: đợt thuốc đã dùng, ra máu giữa kỳ, ra máu sau giao hợp, lộ tuyến chạm chảy máu, chưa Pap, quan hệ 10 ngày trước có bao cao su",
+     "v": "c",
+     "n": "NICE NG88 2018, mục 1.5.6: chuyển tuyến có tính đến khảo sát đã làm; thử thai trước thủ thuật vì mới quan hệ (FIGO 2018, mục 6.1); giấy chuyển giúp chọn thời điểm Pap/HPV (QĐ 3792/2024, mục 3.1.2)."
+    },
+    {
+     "t": "Trấn an có cấu trúc: đi bệnh viện để soi và xét nghiệm cho chắc, không có nghĩa là đã ung thư; nêu những gì chưa loại trừ; mời chị kể nỗi sợ giống chị Loan; không chụp CT hay xét nghiệm tràn lan",
+     "v": "c",
+     "n": "QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.4.3; NICE NG88 2018, mục 1.4.1. CT, MRI không phải khảo sát đầu tay (NICE NG88 2018, mục 1.3.17)."
+    },
+    {
+     "t": "Nếu ra máu nhiều lên trong lúc chờ: tranexamic acid 250–500 mg × 3 lần/ngày đến khi ngừng ra máu, tối đa 750–2.000 mg/24 giờ; không dùng estrogen",
+     "v": "c",
+     "n": "NICE NG88 2018, mục 1.5.9, 1.5.10: tranexamic acid và/hoặc NSAID trong lúc chờ khảo sát; liều QĐ 456/2026, mục VIII (viết cho u xơ tử cung); không dùng nội tiết mãn kinh khi ra máu chưa rõ (QĐ 315/2015, mục 3.4.2)."
+    },
+    {
+     "t": "An toàn khi lái xe: không nhận chuyến Nam–Bắc, nghỉ chạy đến khi có khảo sát; không lái khi chóng mặt; xin giấy cho cơ quan nếu cần",
+     "v": "c",
+     "n": "Lời dặn theo nghề tài xế; thời gian nghỉ cụ thể: không có trong tài liệu đã tải. Việc đi khảo sát quan trọng hơn chuyến xe."
+    },
+    {
+     "t": "Tiếp tục medroxyprogesterone 10 mg/ngày × 10 ngày từ ngày 16 của vòng kinh trong lúc chờ khảo sát",
+     "v": "a",
+     "n": "QĐ 315/2015, Rong kinh rong huyết mục 3.2.2 và Bảng 1; NICE NG88 2018, mục 1.5.3. Chấp nhận nếu đã loại trừ thai, nhưng kê nội tiết trước khi có mẫu nội mạc không bắt buộc (sổ mâu thuẫn, PK-0071). Phối hợp với tranexamic acid: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nạo hoặc sinh thiết 'mù' nội mạc tử cung, hoặc sinh thiết cổ tử cung tại phòng khám",
+     "v": "w",
+     "n": "NICE NG88 2018, mục 1.3.11: không sinh thiết mù; phòng khám không có điều kiện thủ thuật và không có giải phẫu bệnh."
+    },
+    {
+     "t": "Cho uống thêm ba vòng progestin và hẹn tái khám sau ba tháng, không chuyển tuyến",
+     "v": "w",
+     "n": "QĐ 315/2015, mục 3.2.2 dùng progestin ba vòng, nhưng ra máu giữa kỳ dai dẳng, ra máu sau giao hợp và chưa Pap phải được khảo sát (NICE NG88 2018, mục 1.3.4, 1.3.10; FIGO 2018, mục 6.4; QĐ 315/2015, Ung thư cổ tử cung mục 2.1). Hẹn ba tháng làm chậm chẩn đoán; thời hạn chính xác: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê estrogen hoặc liệu pháp nội tiết mãn kinh cho bốc hỏa khi còn ra máu chưa rõ nguyên nhân",
+     "v": "w",
+     "n": "QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.4.2: chống chỉ định khi nghi ung thư hoặc xuất huyết âm đạo bất thường chưa chẩn đoán được."
+    },
+    {
+     "t": "Đốt, áp lạnh hoặc đặt thuốc điều trị lộ tuyến ngay tại phòng khám",
+     "v": "w",
+     "n": "QĐ 315/2015, Tổn thương lành tính cổ tử cung mục 3.1: cần loại trừ tiền ung thư hoặc ung thư trước khi điều trị; chưa có Pap hay soi cổ tử cung."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn kinh nguyệt tiền mãn kinh (AUB-O) đáp ứng một phần với progestin; còn ra máu giữa kỳ dai dẳng và một lần ra máu sau giao hợp",
+     "Lộ tuyến cổ tử cung chạm chảy máu, chưa loại trừ tổn thương tiền ung thư; chưa loại trừ polyp, tăng sản hoặc ung thư nội mạc",
+     "Cần thử thai ở tuyến trên vì mới quan hệ; nhiễu: uống 8/10 viên, nỗi sợ giống bạn thân, rào cản nghề tài xế"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: diễn tiến sau thuốc theo ngày; đếm số viên đã uống; ra máu giữa kỳ và sau quan hệ (riêng tư, không phán xét); quan hệ gần đây, bao cao su; Pap; sốt, khí hư, đau bụng, sụt cân; điều gì làm chị lo nhất.",
+     "Khám: mỏ vịt thấy máu từ lỗ cổ tử cung, vùng lộ tuyến rộng hơn và rỉ máu khi chạm; hai tay tử cung bình thường. Không có xét nghiệm nên không phân định được lộ tuyến lành tính với tổn thương nghi ngờ: đó là lý do chuyển tuyến (QĐ 315/2015, Ung thư cổ tử cung mục 2.1; Tổn thương lành tính cổ tử cung mục 3.1).",
+     "Hồi phục chậm bình thường hay thất bại điều trị sớm: một vòng thuốc, bỏ hai viên nên chưa thể gọi là thất bại (QĐ 315/2015, mục 3.2.2). Nhưng ra máu giữa kỳ dai dẳng, ra máu sau giao hợp và tuổi từ 45 là lý do khảo sát độc lập, không chờ đủ ba vòng (NICE NG88 2018, mục 1.3.4, 1.3.10; FIGO 2018, mục 6.4).",
+     "Lấy mẫu nội mạc: nạo niêm mạc (QĐ 315/2015, mục 3.2.2) hoặc sinh thiết khi soi buồng, không sinh thiết mù (NICE NG88 2018, mục 1.3.10–1.3.11; FIGO 2018, mục 6.4); ghi cả hai."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến sớm, không cấp cứu: huyết động ổn định, chỉ rỉ ít máu (FIGO 2018, mục 2). Kèm giấy chuyển và dặn thử thai trước thủ thuật (FIGO 2018, mục 6.1). Trong lúc chờ, nếu ra máu nhiều lên dùng tranexamic acid (NICE NG88 2018, mục 1.5.9; liều QĐ 456/2026, mục VIII); tránh estrogen (QĐ 315/2015, mục 3.4.2). Tiếp tục progestin chấp nhận được nhưng không bắt buộc trước khi có mẫu nội mạc.",
+     "Trấn an có cấu trúc: không khẳng định cũng không phủ nhận ung thư; nói bệnh viện sẽ làm gì và vì sao Pap/HPV và soi mới là việc đúng, không phải CT (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.4.3; NICE NG88 2018, mục 1.3.17)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tranexamic acid",
+      "ham_luong": "250 mg hoặc 500 mg/viên",
+      "lieu": "1 viên × 3 lần/ngày (250–500 mg mỗi lần); tối đa 750–2.000 mg/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi ra máu nhiều lên trong lúc chờ khám tuyến trên; uống ba lần chia đều trong ngày",
+      "so_ngay": "Đến khi ngừng ra máu (QĐ 456/2026, mục VIII); số ngày tối đa mỗi đợt: không có trong tài liệu đã tải",
+      "ghi_chu": "NICE NG88 2018, mục 1.5.9, 1.5.10 (tranexamic acid và/hoặc NSAID khi cần điều trị trong lúc chờ khảo sát); liều, thận trọng theo QĐ 456/2026, mục VIII (bối cảnh u xơ tử cung; thận trọng ở người đang điều trị huyết khối, suy thận; tác dụng phụ thống kinh, buồn nôn). Không dùng cùng thuốc tránh thai (QĐ 456/2026, mục VIII). Chị không có tiền sử huyết khối."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat + acid folic",
+      "ham_luong": "50 mg sắt nguyên tố/viên",
+      "lieu": "2 viên/ngày (100 mg sắt)",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói; khó chịu dạ dày thì uống trong bữa ăn",
+      "so_ngay": "Tiếp tục cho tới khi có Hb ở bệnh viện; nếu xác định thiếu sắt thì 3–6 tháng và thêm 3 tháng sau Hb bình thường (QĐ 1832/2022, Thiếu máu mục 4.2.1a; Thiếu máu thiếu sắt mục 5.1)",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng từ lượt 1. Phân sẫm màu và táo bón do sắt không phải xuất huyết tiêu hóa (QĐ 1832/2022, Thiếu máu thiếu sắt mục 5.2)."
+     }
+    ],
+    "dan_do": [
+     "Chị đã làm đúng khi quay lại: thuốc giúp máu đỡ; ra máu giữa kỳ và sau quan hệ cần bệnh viện kiểm tra bằng soi và xét nghiệm, không phải do chị làm sai điều gì.",
+     "Đi bệnh viện huyện sớm (thời hạn cụ thể: không có trong tài liệu đã tải), mang giấy chuyển, lịch ghi máu và thuốc đã dùng; nhờ thử thai, siêu âm, Pap/HPV, soi cổ tử cung, soi buồng tử cung (FIGO 2018, mục 6.1, 6.4, 6.5; NICE NG88 2018, mục 1.3.4; QĐ 3792/2024, mục 3.1.2).",
+     "Chưa chạy chuyến Nam–Bắc trước khi khảo sát. Thấm băng ồ ạt, chóng mặt muốn ngất, đau bụng dữ dội thì dừng xe, vào cơ sở y tế gần nhất, không chờ hẹn.",
+     "Dùng bao cao su khi quan hệ cho đến khi khảo sát xong (thời gian cụ thể: không có trong tài liệu đã tải); không tự đặt thuốc hay đắp lên cổ tử cung. Nỗi sợ như chị Loan nên nói với bác sĩ bệnh viện (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.4.3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tại bệnh viện huyện chị Cúc được thử thai âm, siêu âm thấy polyp nội mạc nhỏ, soi cổ tử cung thấy lộ tuyến không tổn thương nghi ngờ; Pap và HPV (làm khi hết ra máu) âm tính. Polyp được cắt khi soi buồng tử cung, giải phẫu bệnh lành tính, không tăng sản (NICE NG88 2018, mục 1.3.6, 1.3.10). Chị uống medroxyprogesterone ba vòng kinh (QĐ 315/2015, mục 3.2.2), nỗi sợ dịu hẳn khi có kết quả. Sáu tháng sau, hết thuốc và chạy xe dài ngày trở lại, chị ra máu 9 ngày, chu kỳ lại 24–60 ngày: rối loạn phóng noãn nền của tiền mãn kinh kéo dài 2–5 năm (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 2) chưa được xử lý, cộng việc chị tự ngưng thuốc khi 'thấy khỏi'. Đây là tái phát chứ không phải chẩn đoán sai; lần này chị được đặt LNG-IUS (NICE NG88 2018, mục 1.5.2), giải thích phải chờ vài chu kỳ (mục 1.4.3), hợp nghề chạy xe hơn thuốc hằng tháng. Tỉ lệ tái phát sau polypectomy hay ngưng progestin: không có trong tài liệu đã tải.",
+ "nhieu": [
+  "Bữa gỏi cá: ra máu có từ trước tiệc, chị không có triệu chứng tiêu hóa hay gan mật; tài liệu đã tải không nêu mối liên quan giữa gỏi cá và kinh nguyệt (QĐ 1172/2022, mục 2.1, 4.1).",
+  "Thuốc Đông y đắp ngoài da (cao dán thắt lưng, ngải cứu rang muối chườm bụng): không có trong tài liệu đã tải; ngưng đắp bụng là c, tiếp tục là a.",
+  "Bốc hỏa, mồ hôi đêm, hồi hộp: tiền mãn kinh và lo âu, không phải bệnh giáp (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 3.1.2, 3.1.3).",
+  "Sợ hãi quá mức: tra mạng, đòi CT và xét nghiệm tràn lan, hỏi lặp lại; lý do thật chỉ mở ra khi hỏi điều gì làm chị lo nhất."
+ ],
+ "bai_hoc_bien": [
+  "Không có xét nghiệm nào: ra quyết định thuần lâm sàng. Thai loại bằng bệnh sử, thiếu máu bằng niêm mạc và mạch, cấu trúc bằng khám hai tay; mỗi lỗ hổng (polyp nhỏ, Pap chưa làm) thành một mốc chuyển tuyến chứ không phải lý do chiều lòng bằng CT.",
+  "Sợ hãi quá mức: trấn an chung chung làm lo hơn; trấn an có cấu trúc là nói đã loại gì, chưa loại gì, làm gì tiếp, mốc nào. Câu hỏi mở 'điều gì làm chị lo nhất' đưa ra lý do thật và dẫn tới việc đúng là Pap/HPV.",
+  "Đỡ một phần: trước khi gọi là thất bại phải đếm viên thuốc; nhưng ra máu giữa kỳ dai dẳng, ra máu sau giao hợp và tuổi từ 45 là lý do khảo sát độc lập với hiệu quả thuốc.",
+  "Tái phát: nguyên nhân nền (rối loạn phóng noãn tiền mãn kinh) chưa xử lý khi chỉ dùng thuốc ngắn hạn; chọn phương pháp hợp nghề (LNG-IUS cho người chạy xe dài ngày)."
+ ],
+ "diem_nho": [
+  "Chu kỳ bình thường 24–38 ngày; hành kinh tối đa 8 ngày; dao động tối đa 9 ngày ở 42–45 tuổi (FIGO 2018, Hình 1, mục 3.1); không đều khi dưới 21 hoặc trên 35 ngày (Monash/ESHRE 2023, khuyến cáo 1.1.1); ra máu quá 7 ngày (QĐ 315/2015, Rong kinh rong huyết mục 1).",
+  "Tiền mãn kinh kéo dài 2–5 năm, chẩn đoán dựa lâm sàng, xét nghiệm nội tiết không có ý nghĩa; phải loại trừ nguyên nhân ác tính (QĐ 315/2015, Mãn kinh – tiền mãn kinh mục 2.1; Rong kinh rong huyết mục 2.4.2).",
+  "Thuốc: medroxyprogesterone acetate 10 mg/ngày × 10 ngày/tháng, ba vòng (QĐ 315/2015, Bảng 1, mục 3.2.2); tranexamic acid 250–500 mg × 3 lần/ngày, tối đa 750–2.000 mg/24 giờ (QĐ 456/2026, mục VIII); LNG-IUS đầu tay khi không có tổn thương (NICE NG88 2018, mục 1.5.2).",
+  "Ra máu sau giao hợp và cổ tử cung chạm chảy máu cần loại trừ ung thư cổ tử cung (QĐ 315/2015, Ung thư cổ tử cung mục 2.1); xét nghiệm HPV yêu cầu không ra máu âm đạo (QĐ 3792/2024, mục 3.1.2)."
+ ],
+ "nguon": [
+  "FIGO 2018 – Munro MG và cs, The two FIGO systems for normal and abnormal uterine bleeding (Int J Gynaecol Obstet 2018;143:393–408) – TL-0642 – mục 2, 3.1, 6.1–6.5, Hình 1, Bảng 1, Bảng 3, Hình 6B.",
+  "NICE NG88 Heavy menstrual bleeding (2018, cập nhật 2026) – TL-0640 – mục 1.2.1–1.2.10, 1.3.1–1.3.13, 1.3.17, 1.4.1, 1.4.3, 1.5.2, 1.5.3, 1.5.6, 1.5.9, 1.5.10, 1.5.23.",
+  "BYT – QĐ 315/QĐ-BYT 2015 (TL-0036, kho cũ) – Rong kinh rong huyết mục 1, 2.1, 2.2, 2.4.2, 3.2, Bảng 1, 3.2.2–3.2.4; Mãn kinh – tiền mãn kinh mục 1, 2.1, 2.2, 3.1.2, 3.4.2, 3.4.3; Ung thư cổ tử cung mục 2.1, 2.2; Ung thư niêm mạc tử cung mục 2.1.1, 2.2; Tổn thương lành tính cổ tử cung mục 2.1.3, 3.1.",
+  "BYT – QĐ 3792/QĐ-BYT 2024, Dự phòng và kiểm soát ung thư cổ tử cung (kho cũ) – Phần 3 mục 2, mục 3.1.2, 3.3.",
+  "BYT – QĐ 456/QĐ-BYT 2026, Xử trí u xơ cơ tử cung (kho cũ; bản chữ lỗi mã hóa nhưng đọc được liều) – mục VIII, tranexamic acid.",
+  "BYT – QĐ 1832/QĐ-BYT 2022, Một số bệnh lý huyết học (kho cũ) – Thiếu máu mục 4.2.1a; Thiếu máu thiếu sắt mục 3.2, 4.1, 5.1, 5.2.",
+  "BYT – QĐ 1172/QĐ-BYT 2022, Sán lá gan nhỏ – TL-0167 – mục 2.1, 4.1, 8. Monash/ESHRE International PCOS Guideline 2023 – TL-0624 – khuyến cáo 1.1.1, Algorithm 1."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-04: viết ca PK-0069 (rối loạn kinh nguyệt tiền mãn kinh, nữ 46 tuổi tài xế xe tải, 2 lượt, không có xét nghiệm nào; lượt 1 điều trị thuốc, lượt 2 đỡ một phần nhưng ra máu giữa kỳ và sau giao hợp nên chuyển tuyến).",
+  "Tài liệu đã đọc: FIGO 2018 mục 2, 3.1, 6.1–6.5, Hình 1, 6B; NICE NG88 mục 1.2–1.5; QĐ 315/2015 (Rong kinh rong huyết, Mãn kinh – tiền mãn kinh, Ung thư cổ tử cung, Ung thư niêm mạc tử cung, Tổn thương lành tính cổ tử cung); QĐ 3792/2024 mục 3.1.2, 3.3, Phần 3 mục 2; QĐ 456/2026 mục VIII; QĐ 1832/2022; QĐ 1172/2022 mục 2.1, 4.1, 8; Monash/ESHRE 2023 khuyến cáo 1.1.1, Algorithm 1.",
+  "Thiếu tài liệu: khoảng cách tái khám sau progestin; thời hạn chuyển tuyến; thời điểm bắt đầu progestin khi đang ra máu; ngưỡng thấm băng cần đi cấp cứu; tác dụng phụ, chống chỉ định medroxyprogesterone; liều NSAID cho rong kinh; thuốc Đông y đắp ngoài da; liên quan gỏi cá với kinh nguyệt; tỉ lệ tái phát; ngưỡng chu kỳ FIGO cho tuổi trên 45.",
+  "Sổ mâu thuẫn đã tra (rong kinh, tranexamic, NG88, ferritin, nạo niêm mạc, FSH/LH, chu kỳ, Pap/HPV, gỏi cá, đắp Đông y): dùng lại PK-0188, PK-0065, PK-0181, PK-0071, PK-0070, PK-0266, NH-0440, TT-0146; không có mâu thuẫn mới, không đề xuất danh mục mới."
+ ]
+}
