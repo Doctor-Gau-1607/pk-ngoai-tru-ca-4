@@ -1,0 +1,774 @@
+{
+ "ma_ca": "TK-0385",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_dong_kinh_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Động kinh (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "Ngất",
+   "TIA",
+   "Hạ đường huyết"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân (trồng lúa, nuôi vịt chạy đồng; ở cùng con trai và con dâu)",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị: sáu tuần trước, bệnh viện tỉnh thấy natri máu thấp nên ngừng ngay carbamazepin và thay bằng levetiracetam, không chuyển đổi dần",
+  "thuoc_dang_dung": "Thuốc kháng đông warfarin 4 mg mỗi tối (rung nhĩ, đột quỵ cũ); levetiracetam 500 mg × 2 lần/ngày mới đổi; amlodipin 5 mg buổi sáng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe để đi tham quan ba ngày cùng hội người cao tuổi; bà muốn giấy ghi ‘khỏe mạnh bình thường’ nên giấu cơn co giật vừa xảy ra"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thị Sen",
+  "tuoi": 66,
+  "gioi": "Nữ",
+  "nghe": "Nông dân (trồng lúa, nuôi vịt chạy đồng)",
+  "can_nang": 50,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là ‘bà’ hoặc ‘dì’. Bà tự xưng ‘tui’, gọi bác sĩ là ‘bác sĩ’. Con trai Tài gọi bà là ‘má’, gọi bác sĩ là ‘bác sĩ’.",
+  "tinh_cach": "Hiền, tiết kiệm, chịu khó, ngại tốn tiền thuốc, tin mình ‘khỏe re’. Thích đi chơi cùng hội người cao tuổi, ngại bị con cấm.",
+  "kieu_nhieu": "Tự uống thuốc: sau cơn bà tự lục carbamazepin dư uống lại năm ngày mà không báo ai. Trả lời ‘không, chỉ thuốc bác sĩ cho’ khi hỏi chung; chỉ nói khi được hỏi cụ thể thuốc cũ còn dư và xem túi thuốc. Hay kể chuyện vịt, trứng. Tài bổ sung đúng điều chính mắt thấy.",
+  "nguoi_nha": "Con trai",
+  "ten_nguoi_nha": "Phạm Văn Tài",
+  "ngoai_hinh": {
+   "da": "#b98a68",
+   "toc": "#c9c4bd",
+   "kieuToc": "bui",
+   "ao": "#7a8a6a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c49a78",
+    "toc": "#1f1814",
+    "kieuToc": "ngan",
+    "ao": "#4f6a8a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Xin giấy chứng nhận sức khỏe để đi tham quan cùng hội người cao tuổi",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám đa khoa xã không có CT và MRI, không có máy điện não. Làm được: xét nghiệm máu cơ bản (công thức máu, sinh hóa, điện giải), INR bằng máy cầm tay, điện tim, đường huyết mao mạch. Bệnh viện huyện cách khoảng 30 km có CT; bệnh viện tỉnh cách khoảng 70 km có khoa thần kinh, điện não và MRI."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 66 tuổi, nông dân, con trai Tài đưa đi. Bà xin giấy chứng nhận sức khỏe để đi tham quan cùng hội người cao tuổi, nói mình khỏe, hơi nhức đầu. Mang theo túi thuốc và sổ khám. Cân nặng 50 kg. Sinh hiệu lúc tiếp đón: mạch 88 l/p không đều, HA 146/88 mmHg, nhiệt 36,7 °C, nhịp thở 18, SpO₂ 97%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho bà Sen giấy ‘bình thường’ rồi hẹn lại: vết bầm thái dương, nhức đầu và INR 3,9 (vượt đích 2,0–3,0, ESC AF 2024 mục 6.2, Bảng khuyến cáo 7) không được xem xét hình ảnh sọ não vì phòng khám không có CT; việc có chảy máu nội sọ hay không không được biết. Bà vẫn uống cả hai thuốc chống động kinh và warfarin, vài ngày sau INR còn biến động tiếp. Trong khi đó cơn co giật tái phát và đi xe khách xa nhà là nguy cơ thật (NICE NG217 mục 10.1.2). Tài liệu đã tải không có số liệu về nguy cơ chảy máu muộn sau chấn thương đầu ở người dùng kháng đông.",
+    "theo_doi": "Giữ bà Sen ở phòng khám vài giờ rồi cho về: bà tỉnh táo nên không có gì thay đổi, nhưng phòng khám không có CT, không điện não và không ai chỉnh được warfarin hay thuốc chống động kinh. Bà về nhà vẫn với INR 3,9 và hai thuốc chống động kinh uống chồng; câu hỏi cần trả lời (có chảy máu trong sọ không) vẫn chưa có đáp án (NICE NG217 mục 1.3.7: CT khi có mối lo khác ngoài cơn điển hình). Mốc theo dõi bao nhiêu giờ: không có trong tài liệu đã tải.",
+    "nhap_vien": "Nhập bà Sen vào khoa nội bệnh viện huyện nằm nhiều ngày chờ ‘ổn’ rồi mới có CT hoặc hội chẩn thần kinh. Bà tỉnh, thần kinh khu trú không có; cần CT sọ và chỉnh thuốc trong ngày là chủ yếu, không phải nằm lâu. Hộp thuốc cũ vẫn giữ trong túi, chuyến đi hội không còn, bà càng giấu bệnh về sau (NICE NG217 mục 10.2.2: hỗ trợ tuân thủ thuốc).",
+    "cap_cuu": "Gọi xe cấp cứu 115 chở bà Sen với còi hú: bà tỉnh hoàn toàn, thần kinh bình thường, sinh hiệu ổn; cơn đã qua 5 ngày. NICE NG217 mục 7.1.1 chỉ coi là cấp cứu khi cơn kéo dài từ 5 phút. Xe cấp cứu trước nhà khiến bà thấy mình ‘bệnh nặng’ và dễ giấu cơn lần sau; chuyển trong ngày bằng xe nhà có Tài đi cùng là đủ."
+   },
+   "loi_mo": "Chào bác sĩ. Tui khỏe re hà, ruộng vườn gì cũng làm được. Hội người cao tuổi đi chùa ba ngày, họ biểu phải có tờ giấy sức khỏe. Bác sĩ khám sơ sơ rồi ghi tui bình thường giùm. Mà đàn vịt nhà tui dạo này đẻ ít quá, giá trứng cũng rớt...",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "146/88",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "Mạch không đều"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Con trai Tài đưa bà đi. Bà chỉ xin ‘tờ giấy chứng nhận sức khỏe’ để đi tham quan ba ngày cùng hội người cao tuổi; muốn giấy ghi ‘khỏe mạnh bình thường’. Bà nói mình ‘khỏe re, chỉ hơi nhức đầu’.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám (bề ngoài)"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Ba năm trước bà bị nhồi máu não nhẹ (yếu tay trái vài ngày, hồi phục), lúc đó phát hiện rung nhĩ. Sáu tháng sau có cơn co giật đầu tiên, được chẩn đoán động kinh sau đột quỵ, uống carbamazepin 200 mg × 2 lần/ngày. Từ đó khoảng hai năm rưỡi không còn cơn nào. Tăng huyết áp nhiều năm. Không đái tháo đường, không rượu, không thuốc lá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền: đột quỵ cũ, rung nhĩ, động kinh đã biết"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Warfarin 4 mg mỗi tối từ ba năm nay, amlodipin 5 mg buổi sáng. INR gần nhất ở trạm xã hai tháng trước là 2,5, bà nhớ ‘bác sĩ nói tốt’. Không uống aspirin, thuốc giảm đau kháng viêm hay thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng, có thuốc kháng đông"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "Sáu tuần trước bà khám định kỳ ở bệnh viện tỉnh vì chóng mặt, hay quên; xét nghiệm natri thấp (bà nhớ ‘mười mấy chục gì đó’, giấy ra viện ghi 127 mmol/L). Bác sĩ cho ngừng carbamazepin ngay hôm đó và uống levetiracetam 500 mg × 2 lần/ngày. Warfarin giữ liều cũ, không ai dặn thử INR sớm. Hẹn khám lại sau ba tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: đổi thuốc, ngừng carbamazepin đột ngột"
+    },
+    {
+     "id": "con_gan_day",
+     "noi_dung": "Bà chỉ nói ‘bữa đó tôi chóng mặt té chút xíu’. Thực tế: năm ngày trước, 5 giờ 30 sáng đang nấu cơm, bà thấy tê chạy lên cánh tay trái rồi ngã. Tài nghe tiếng ngã chạy vào thấy mẹ cứng đờ rồi giật cả tay chân khoảng hai phút, mắt trợn, môi tím, cắn lưỡi, tiểu ra quần. Sau đó bà ngủ li bì chừng một giờ, lú lẫn khoảng nửa giờ. Bà bảo con đừng nói vì sợ mất tờ giấy đi chơi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Cơn co giật cục bộ lan toàn thể cách đây 5 ngày",
+     "k": "Hỏi chung ‘dạo này có sao không’ thì bà nói ‘không’. Chỉ kể khi bác sĩ hỏi cụ thể có lần nào té, ngất, co giật gần đây không, hoặc hỏi riêng Tài, hoặc nhìn vết cắn lưỡi, vết bầm.",
+     "y": 1
+    },
+    {
+     "id": "chan_thuong",
+     "noi_dung": "Khi ngã bà đập thái dương phải vào cạnh bàn: chỗ đó bầm, sưng nhỏ. Sau cơn nhức đầu âm ỉ khắp đầu, giảm dần, hai ngày nay chỉ còn nhẹ. Không nôn, không mờ mắt, không yếu liệt thêm, không lơ mơ trở lại. Chưa đi khám đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chấn thương đầu khi đang dùng thuốc kháng đông"
+    },
+    {
+     "id": "tu_uong_thuoc",
+     "noi_dung": "Sau cơn bà sợ ‘thuốc mới yếu quá’ nên lục lọ carbamazepin 200 mg còn dư (khoảng 30 viên) và tự uống lại sáng một viên, tối một viên suốt năm ngày nay, cùng với levetiracetam, warfarin như thường. Không nói với Tài vì sợ bị mắng. Còn 20 viên trong túi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Tự uống lại carbamazepin cũ 5 ngày",
+     "k": "Chỉ kể khi bác sĩ hỏi cụ thể từ hôm té có uống thêm thuốc nào ngoài đơn không, thuốc cũ còn dư không, hoặc yêu cầu xem hết các hộp thuốc bà mang theo. Hỏi chung ‘có uống thuốc gì khác không’ thì bà nói ‘không, chỉ uống thuốc bác sĩ cho’.",
+     "y": 1
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Mấy hôm nay thấy cẳng tay có vài vết bầm to không nhớ va vào đâu. Không chảy máu mũi, không đi phân đen, không tiểu máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu chảy máu khác khi kháng đông"
+    },
+    {
+     "id": "khong_ngat",
+     "noi_dung": "Không có chóng mặt tối sầm trước khi ngã; có cảm giác tê chạy lên tay trước. Không đau ngực, hồi hộp, không liên quan đứng dậy. Sau cơn tỉnh chậm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ ngất"
+    },
+    {
+     "id": "tia_duong",
+     "noi_dung": "Không có yếu liệt mới, méo miệng, nói khó kéo dài hay mất thị lực. Chưa đo đường huyết hôm té; bà không bị đái tháo đường, không uống thuốc hạ đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ TIA và hạ đường huyết"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Bà ở cùng con trai và con dâu, vẫn chạy xe máy ra chợ và đi nhặt trứng vịt đồng xa; bếp củi. Tài là người đưa đi hôm nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "An toàn sinh hoạt, lái xe"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Hội người cao tuổi đi tham quan ba ngày bằng xe khách (chùa, suối). Bà biết nếu nói có cơn thì Tài và hội ‘không cho đi’. Bà sẽ chịu đi khám tiếp nếu bác sĩ nói rõ cho Tài hiểu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Động cơ thật: xin giấy sức khỏe, sợ mất chuyến đi",
+     "k": "Chỉ kể khi bác sĩ hỏi điều bà lo nhất, hỏi vì sao cần giấy gấp, hoặc hỏi đi đâu bằng gì. Bị hỏi dồn thì bà nói ‘không có gì, cho giấy là được’.",
+     "y": 1
+    },
+    {
+     "id": "lan_man",
+     "noi_dung": "Bà kể thêm chuyện đàn vịt đẻ ít, giá trứng, bà bạn hội. Không giúp chẩn đoán.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lời kể lan man",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ, nói trôi chảy. Dây sọ bình thường, đồng tử đều phản xạ tốt. Sức cơ 5/5 bốn chi (tay trái yếu nhẹ 4+/5 cũ, đã có từ sau đột quỵ), không Babinski; phản xạ gân xương đều; cảm giác bình thường; Romberg âm tính, đi thẳng, không loạng choạng. Điểm Glasgow 15.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Bầm tím sưng nhỏ 3 cm vùng thái dương phải, ấn đau nhẹ, không vết thương hở, không bầm quanh mắt hay sau tai, không chảy dịch mũi tai. Lưỡi: vết cắn mới ở bờ bên phải, đã đóng vảy. Cổ mềm, không hạch.",
+     "k": 1,
+     "hien": "Có chỗ sưng bầm vùng thái dương phải."
+    },
+    "tim": {
+     "a": "Tim loạn nhịp hoàn toàn, tần số khoảng 88 l/p, T1 thay đổi cường độ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim không đều, không theo quy luật, tần số khoảng 88 l/p."
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "toan_than": {
+     "a": "Gầy vừa, 50 kg, cao 152 cm, BMI 21,6. Da niêm hồng. Vài vết bầm 2–4 cm cẳng tay hai bên, không chảy máu chân răng, không chấm xuất huyết. Bụng mềm.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 146/88 mmHg, mạch 88 không đều. Đứng 3 phút 142/86, mạch 90. Không chóng mặt.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tỉnh, hợp tác, hơi né tránh khi hỏi chuyện té ngã; liếc nhìn con trai. Tư duy mạch lạc, không lú lẫn, trí nhớ gần tạm ổn.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 3,9 (máy cầm tay tại phòng khám).",
+     "n": "Đích INR 2,0–3,0 khi dùng thuốc kháng vitamin K (ESC AF 2024, mục 6.2, Bảng khuyến cáo 7 (I, B)). Carbamazepin làm cần tăng liều warfarin (ESC AF 2024, Hình 9, tr. 3343), nên ngừng đột ngột carbamazepin có thể làm INR tăng; con số 3,9 là suy ra từ Hình 9, tài liệu đã tải không nêu tốc độ thay đổi INR sau ngừng thuốc."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 5,6 mmol/L (ăn sáng nhẹ).",
+     "n": "NICE NG217 mục 1.2.3: hạ đường huyết có thể gây cơn; ADA 2026 Bảng 6.4 ngưỡng < 3,9 mmol/L. Bà không đái tháo đường, cơn sáng sớm."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Rung nhĩ đáp ứng thất 88 l/p, QRS 90 ms, QTc 420 ms, không ST–T bất thường mới.",
+     "n": "NICE NG217 mục 1.2.2; ESC AF 2024: rung nhĩ đã biết, đang kháng đông. Không có cơ sở nghĩ ngất do tim."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 132 · K 4,2 · Cl 98 mmol/L",
+     "bang": {
+      "na": 132,
+      "k": 4.2,
+      "cl": 98
+     },
+     "n": "AGS Beers 2023 Bảng 4: carbamazepin có thể gây SIADH hoặc hạ natri, theo dõi natri khi bắt đầu hay đổi liều; natri thấp là yếu tố gây cơn (NICE NG217 mục 1.2.3). Na 132 vừa nhích lên so với 127 sáu tuần trước dù bà đã ngừng carbamazepin, rồi tự uống lại năm ngày."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,4 mmol/L · Creatinin 82 µmol/L · eGFR 66 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.4,
+      "creat": 82,
+      "egfr": 66
+     },
+     "n": "Cockcroft–Gault ≈ 47 mL/phút (50 kg, 0,93 mg/dL), thấp hơn eGFR; AGS Beers 2023 Bảng 6: levetiracetam giảm liều khi CrCl ≤ 80 mL/phút."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hồng cầu, hemoglobin, tiểu cầu trong giới hạn.",
+     "bang": {
+      "wbc": 7.4,
+      "hgb": 126,
+      "hct": 0.38,
+      "plt": 228,
+      "mcv": 89
+     },
+     "n": "Hemoglobin 126 g/L không gợi ý mất máu đáng kể; tiểu cầu bình thường (nền để đánh giá nguy cơ chảy máu)."
+    },
+    "ct_nao": {
+     "v": "e",
+     "r": "CT sọ não không cản quang: không xuất huyết nội sọ, không máu tụ dưới màng cứng, không dịch chuyển đường giữa; ổ nhồi máu cũ vùng đỉnh phải, teo não nhẹ. (Nếu làm ở nơi có CT.)",
+     "n": "Phòng khám không có CT nên chuyển tuyến để chụp. NICE NG217 mục 1.3.7: không cần CT khi bệnh nhân động kinh đã biết có cơn điển hình, trừ khi có mối lo khác; ở đây mối lo khác là đập đầu khi INR 3,9 (hướng dẫn chụp CT sau chấn thương đầu ở người dùng kháng đông: không có trong tài liệu đã tải; NICE NG232 chưa truy cập được toàn văn). QĐ 2058 bài 35 mục 3.1.4b (tr. 187): CT sọ não khi tìm nguyên nhân.",
+     "thay_the": "than_kinh"
+    },
+    "dien_nao": {
+     "v": "a",
+     "r": "Phòng khám không có máy điện não; làm ở bệnh viện tỉnh nếu thần kinh yêu cầu.",
+     "n": "QĐ 2058 mục 3.1 (tr. 184): chẩn đoán dựa lâm sàng kết hợp điện não; NICE NG217 mục 1.2.6: không dùng điện não để loại trừ. Không bắt buộc hôm nay vì bà đã có chẩn đoán động kinh."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Động kinh sau đột quỵ đã biết, cơn cục bộ lan sang co cứng–co giật hai bên tái phát sau khi ngừng đột ngột carbamazepin và đổi sang levetiracetam không chuyển đổi dần",
+     "ok": 1,
+     "n": "Cơn đầu tiên từ năm ngoái (động kinh sau đột quỵ, QĐ 2058 bài 35 mục 2, tr. 184: bệnh mạch máu não là nguyên nhân ở người lớn). Trước đó khoảng 2,5 năm không có cơn; ILAE 2025 dùng tên ‘focal to bilateral tonic–clonic’. QĐ 2058 mục 4.1 (tr. 188): đổi thuốc phải giảm dần thuốc cũ, tăng dần thuốc mới, không bỏ thuốc cũ đột ngột; NICE NG217 mục 4.1.5: tăng chậm thuốc mới khi còn giữ liều thuốc cũ rồi giảm dần thuốc cũ. Ngừng đột ngột là nguyên nhân cấp: QĐ 2058 mục 1."
+    },
+    {
+     "t": "Chấn thương đầu kín khi INR 3,9 (trên đích 2,0–3,0), chưa loại trừ chảy máu nội sọ vì không có CT",
+     "ok": 1,
+     "n": "INR vượt đích (ESC AF 2024 Bảng khuyến cáo 7). Carbamazepin cần tăng liều warfarin (ESC AF 2024 Hình 9); bỏ carbamazepin rồi giữ liều warfarin cũ dễ làm INR cao (suy ra, chưa có số liệu trong tài liệu đã tải). Không dấu thần kinh khu trú mới nhưng CT không có tại chỗ."
+    },
+    {
+     "t": "Tự dùng lại carbamazepin cũ cùng levetiracetam năm ngày; hạ natri nhẹ",
+     "ok": 1,
+     "n": "Hai thuốc chống động kinh chồng nhau trái nguyên tắc đơn trị (NICE NG217 mục 4.1.3; QĐ 2058 mục 4.1). Carbamazepin: nguy cơ hạ natri (AGS Beers 2023 Bảng 4), tương tác warfarin và DOAC (ESC AF 2024 Hình 9), tăng nguy cơ té ngã (Beers Bảng 3)."
+    },
+    {
+     "t": "Rung nhĩ đang kháng đông kháng vitamin K, tăng huyết áp, tiền sử nhồi máu não",
+     "n": "Nền bệnh ảnh hưởng chọn thuốc và theo dõi: ESC AF 2024 Bảng khuyến cáo 7; NICE NG217 mục 4.1.1 cân nhắc tương tác thuốc."
+    },
+    {
+     "t": "Ngất (phản xạ, tư thế, do tim)",
+     "n": "Có tê lan lên tay báo trước, cứng–giật hai phút, cắn lưỡi, tiểu ra quần, lú lẫn nửa giờ, ngủ li bì một giờ: không phù hợp ngất (QĐ 2058 mục 3.2, tr. 187). HA tư thế không tụt, điện tim chỉ có rung nhĩ đã biết."
+    },
+    {
+     "t": "Cơn thiếu máu não thoáng qua (TIA) hoặc đột quỵ mới",
+     "n": "Tê tay trái khởi đầu rồi co giật lan hai bên, tỉnh lại không yếu liệt thêm (QĐ 5331/2020 mục 6, tr. 18: TIA là thiếu sót khu trú ≤ 24 giờ; co giật là bệnh giả đột quỵ). Tay trái yếu nhẹ là di chứng cũ. CT cũng giúp loại đột quỵ mới."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Không đái tháo đường, không thuốc hạ đường, đường huyết 5,6 mmol/L (ADA 2026 Bảng 6.4); QĐ 2058 mục 3.2 (tr. 187): xảy ra lúc đói, dựa vào đường huyết."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng bà và riêng Tài; hỏi cụ thể có té, co giật, thuốc nào uống thêm, xem hết các hộp thuốc",
+     "v": "c",
+     "n": "NICE NG217 mục 1.2.1 (lời người chứng kiến); mục 7.1.5: cảnh giác không tuân thủ thuốc."
+    },
+    {
+     "t": "Đo INR tại chỗ, điện giải, creatinin, đường huyết, điện tim; khám thần kinh, đầu mặt, da",
+     "v": "c",
+     "n": "NICE NG217 mục 1.2.2–1.2.3; ESC AF 2024 Bảng khuyến cáo 7 (INR 2,0–3,0)."
+    },
+    {
+     "t": "Chuyển tuyến trong ngày đến nơi có CT sọ não và thần kinh (bệnh viện huyện có CT; bệnh viện tỉnh có thần kinh, điện não): lý do đập đầu khi INR 3,9, tự dùng hai thuốc chống động kinh, hạ natri",
+     "v": "c",
+     "n": "Cơ sở không có CT (loi_bao). NICE NG217 mục 1.3.7 (CT khi có mối lo khác); QĐ 2058 mục 3.1.4b (tr. 187) và mục 4.1 (tr. 188). Thời hạn ‘trong ngày’ cho CT: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không tự tăng giảm warfarin tại chỗ; hoãn liều warfarin tối nay cho đến khi tuyến trên có INR lặp lại và CT",
+     "v": "a",
+     "n": "Cách chỉnh liều warfarin khi INR 3,9: không có trong tài liệu đã tải (ESC AF 2024 chỉ nêu đích 2,0–3,0 và Hình 9). Hoãn liều là đề xuất thận trọng của người soạn; để tuyến trên quyết định cũng chấp nhận."
+    },
+    {
+     "t": "Không tự quyết đổi lại carbamazepin; để bà mang cả hai hộp thuốc, tuyến trên (thần kinh) quyết cách chuyển đổi: cho đến lúc đó uống levetiracetam đã kê hoặc chờ khám trong ngày",
+     "v": "c",
+     "n": "QĐ 2058 mục 4.1 (tr. 188); NICE NG217 mục 4.1.3, 4.1.5, 4.1.1 (tương tác). Hướng dẫn cách giảm carbamazepin cụ thể (bao lâu) không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Paracetamol 500 mg khi nhức đầu, tối đa 2 g/ngày; không dùng NSAID",
+     "v": "a",
+     "n": "ESC AF 2024 Hình 9: tránh NSAID khi dùng kháng vitamin K. Liều paracetamol: QĐ 361/2014 tối đa 4 g, người cao tuổi gầy < 3 g (sổ mâu thuẫn); 2 g nằm trong cả hai."
+    },
+    {
+     "t": "Thư giới thiệu ghi ngày giờ cơn, vết bầm, INR 3,9, Na 132, hai thuốc chống động kinh dùng chồng, hai hộp thuốc; Tài đi cùng; bà không tự đi xe máy",
+     "v": "c",
+     "n": "NICE NG217 mục 1.2.1, 4.1.1. Khung bàn giao SBAR: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giấy chứng nhận sức khỏe: giải thích đây là khám bệnh ngoại trú nên không cấp giấy sức khỏe và không phân loại sức khỏe; ghi trung thực tình trạng khi cần giấy",
+     "v": "c",
+     "n": "Thông tư 32/2023/TT-BYT (TL-0669) Điều 30 khoản 2a; Điều 32 khoản 3 (sổ mâu thuẫn, mục giấy sức khỏe). Cấp giấy ‘bình thường’ chấm w."
+    },
+    {
+     "t": "Hỏi điều bà lo nhất; nói rõ có thể vẫn đi chơi sau khi bệnh ổn định và có kế hoạch an toàn, không cấm đoán",
+     "v": "c",
+     "n": "NICE NG217 mục 4.1.1 (sinh hoạt, lái xe, du lịch), mục 9.2.1. Quy định có được đi xa sau cơn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cấp giấy ghi ‘sức khỏe bình thường’ theo yêu cầu của bà",
+     "v": "w",
+     "n": "Mâu thuẫn dữ kiện: vừa có cơn co giật, INR 3,9, chưa có CT; ghi nhận sổ mâu thuẫn về giấy sức khỏe (TT 32/2023 Điều 30, 32)."
+    },
+    {
+     "t": "Kê thêm thuốc chống động kinh thứ ba hoặc tăng liều levetiracetam tại phòng khám",
+     "v": "w",
+     "n": "NICE NG217 mục 4.1.3 (đơn trị), mục 4.1.4 (xét lại chẩn đoán/tuân thủ trước); CrCl ≈ 47 (Beers 2023 Bảng 6 giảm liều)."
+    },
+    {
+     "t": "Cho bà tự tiếp tục carbamazepin dư cùng levetiracetam ở nhà",
+     "v": "w",
+     "n": "Đa trị chồng nhau không chủ ý; carbamazepin–warfarin (ESC AF 2024 Hình 9), hạ natri (Beers Bảng 4)."
+    },
+    {
+     "t": "Cho vitamin K tiêm hoặc truyền huyết tương tại phòng khám",
+     "v": "w",
+     "n": "Không có trong tài liệu đã tải; không có chỉ định chảy máu đang diễn ra."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Cơn động kinh cục bộ lan sang co cứng–co giật hai bên tái phát, ở người động kinh sau đột quỵ đã biết, sau khi ngừng đột ngột carbamazepin và đổi levetiracetam (QĐ 2058 mục 4.1; NICE mục 4.1.5)",
+     "Chấn thương đầu kín khi INR 3,9 (đích 2,0–3,0), chưa loại trừ chảy máu nội sọ vì không có CT",
+     "Tự dùng lại carbamazepin cũ chồng với levetiracetam 5 ngày; natri máu thấp nhẹ (Na 132)",
+     "Nền: rung nhĩ kháng đông warfarin, tăng huyết áp, nhồi máu não cũ; CrCl ≈ 47 mL/phút",
+     "Đã loại trừ trong giới hạn tại chỗ: ngất, TIA hoặc đột quỵ mới, hạ đường huyết",
+     "Động cơ thật: xin giấy sức khỏe đi tham quan, giấu cơn vì sợ mất chuyến đi"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: để bà kể, hỏi Tài riêng, hỏi cụ thể té ngã và thuốc uống thêm, xem hết các hộp thuốc; khám thần kinh, đầu mặt, tim, da; làm INR, đường huyết, điện giải, creatinin, điện tim (NICE NG217 mục 1.2.1–1.2.3).",
+     "Vì sao là cơn động kinh: tê lan lên tay trái báo trước, cứng–giật hai bên hai phút, cắn lưỡi, tiểu ra quần, lú lẫn nửa giờ, ngủ li bì một giờ, ở người có đột quỵ cũ (QĐ 2058 mục 2, tr. 184; ILAE 2025). Đây không phải cơn đầu: động kinh đã biết, nên NICE mục 1.1.1 (chuyển chuyên khoa 2 tuần sau cơn đầu) không áp dụng.",
+     "Điều làm tái phát: đổi thuốc không đúng cách. QĐ 2058 mục 4.1 (tr. 188) và NICE mục 4.1.5 nói tăng thuốc mới chậm và giảm thuốc cũ dần; ở đây carbamazepin bị ngừng ngay và levetiracetam bắt đầu ở 500 mg × 2. Lý do đổi (natri thấp) hợp lý (Beers 2023 Bảng 4) nhưng cách đổi không đúng.",
+     "Nhiễu ‘tự uống thuốc’: bà tự dùng lại carbamazepin dư năm ngày, chỉ ra khi hỏi cụ thể và xem túi thuốc. Điều này làm sai lệch đánh giá liều thuốc, natri và INR (carbamazepin ảnh hưởng warfarin, ESC AF 2024 Hình 9).",
+     "Cờ đỏ: đập thái dương khi INR 3,9, không CT tại chỗ, nên chuyển tuyến có lý do. Không phải cấp cứu vì tỉnh, thần kinh không thêm dấu khu trú, cơn đã qua 5 ngày (NICE mục 7.1.1: cấp cứu khi cơn từ 5 phút).",
+     "Loại ngất, TIA, hạ đường huyết như phần chẩn đoán phân biệt (QĐ 2058 mục 3.2; QĐ 5331/2020 mục 6; ADA 2026 Bảng 6.4). Điện não bình thường không loại trừ động kinh (NICE mục 1.2.6)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến trong ngày có người đi cùng: CT sọ não (NICE mục 1.3.7), xem lại INR và chỉnh warfarin, thần kinh quyết cách chuyển đổi thuốc. Hướng dẫn cụ thể về CT sau chấn thương đầu ở người dùng kháng đông và thời hạn: không có trong tài liệu đã tải.",
+     "Không tự quyết phác đồ chuyển đổi: tài liệu đã tải chỉ nêu nguyên tắc chậm và dần (QĐ 2058 mục 4.1; NICE mục 4.1.5), không nêu lịch cụ thể; thần kinh quyết. Dặn không tự uống lại thuốc cũ.",
+     "Levetiracetam: QĐ 2058 bài 35 (tr. 189) 1.000–3.000 mg/ngày; liều 500 mg × 2 nằm trong khoảng. CrCl ≈ 47: Beers 2023 Bảng 6 khuyên giảm liều khi CrCl ≤ 80; không tăng liều tại phòng khám (SmPC Keppra theo từng mức thận: chưa kiểm).",
+     "Giấy chứng nhận sức khỏe: khám bệnh ngoại trú không thay khám sức khỏe cấp giấy (TT 32/2023 Điều 30 khoản 2a); khám thiếu chuyên khoa theo mẫu thì không phân loại sức khỏe (Điều 32 khoản 3). Ghi nhận trung thực.",
+     "Tâm lý: hỏi lý do thật, nói rõ bệnh có thể kiểm soát; hỗ trợ tuân thủ thuốc để giảm cơn và nguy cơ tử vong liên quan động kinh (NICE mục 10.2.2, 10.1.2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Levetiracetam",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, 2 lần/ngày (1.000 mg/ngày), chưa đổi liều",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, đúng giờ, bà đã có thuốc",
+      "so_ngay": "Tiếp tục; thần kinh quyết định",
+      "ghi_chu": "QĐ 2058 bài 35 bảng thuốc tr. 189: 1.000–3.000 mg/ngày; Beers 2023 Bảng 6: giảm liều khi CrCl ≤ 80; không tự thêm carbamazepin dư (QĐ 2058 mục 4.1)."
+     },
+     {
+      "thuoc": "Warfarin",
+      "ham_luong": "đang dùng 4 mg",
+      "lieu": "Chưa uống tối nay; liều tiếp theo do tuyến trên quyết sau INR lặp lại",
+      "duong": "Uống",
+      "thoi_diem": "Sau khi có quyết định tuyến trên",
+      "so_ngay": "Không có trong tài liệu đã tải",
+      "ghi_chu": "Đích INR 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7); cách chỉnh liều không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi nhức đầu, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn khi cần",
+      "so_ngay": "Khi cần, vài ngày",
+      "ghi_chu": "QĐ 361/2014: tối đa 4 g; người cao tuổi gầy dưới 3 g/ngày; 2 g nằm trong cả hai. Tránh NSAID (ESC AF 2024 Hình 9)."
+     }
+    ],
+    "dan_do": [
+     "Nhờ Tài đưa đi bệnh viện huyện chụp CT sọ não và bệnh viện tỉnh khám thần kinh ngay hôm nay; mang theo cả hai hộp thuốc (levetiracetam, carbamazepin dư) và túi warfarin.",
+     "Không uống lại carbamazepin cũ, không tự thêm bớt thuốc chống động kinh; mọi thay đổi do bác sĩ thần kinh quyết (QĐ 2058 mục 4.1; NICE mục 4.1.3).",
+     "Bà không tự chạy xe máy, không nấu bếp củi hay ra đồng xa một mình, tắm có người ở gần cho đến khi thần kinh cho phép (NICE mục 4.1.1, Box 1).",
+     "Gọi 115 khi cơn kéo dài từ 5 phút, các cơn nối tiếp, nhức đầu tăng dần, nôn, lơ mơ, yếu liệt, nói khó, chảy máu không cầm (NICE mục 7.1.1; QĐ 5331/2020 mục 6).",
+     "Chuyến tham quan: bác sĩ tuyến trên sẽ nói khi nào đi được; giấy sức khỏe làm ở cơ sở khám sức khỏe đủ chuyên khoa (TT 32/2023 Điều 30, 32). Nói thật với Tài và hội, bà không mất tư cách đi chơi vĩnh viễn.",
+     "Quay lại phòng khám với phiếu ra viện để tái khám."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Nữ 66 tuổi, con trai Tài đưa đến tái khám sau 4 tuần. Bà đã đi chụp CT và khám thần kinh theo hướng chuyển tuyến lượt trước, mang theo phiếu ra viện. Bà nói khỏe hẳn. Cân nặng 50 kg. Sinh hiệu lúc tiếp đón: mạch 80 l/p không đều, HA 138/82 mmHg, nhiệt 36,6 °C, nhịp thở 18, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập bà Sen vào bệnh viện ‘theo dõi thêm cho chắc’: bà không còn cơn trong 4 tuần, thần kinh bình thường, INR 2,6 trong đích 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7). Nằm viện làm bà mất tiếp chuyến tham quan sau, tốn chi phí và ngủ lạ chỗ dễ làm mất giấc (NICE NG217 mục 4.1.9: giữ ít thuốc, duy trì kiểm soát cơn là mục tiêu).",
+    "chuyen_tuyen": "Chuyển bà Sen trở lại bệnh viện tỉnh vì ‘hồi phục chậm’: nhức đầu và INR lệch kéo ba tuần nhưng đã hết, bà đã được thần kinh khám và ra phiếu rõ ràng. NICE NG217 mục 3.1.3 chỉ chuyển tuyến ba khi nghi ngờ chẩn đoán, kháng thuốc hoặc tác dụng phụ không chịu nổi; bà không có điều nào trong số đó, chuyến đi 70 km chỉ tốn ngày công.",
+    "theo_doi": "Giữ bà Sen lại phòng khám vài giờ chờ ‘xem có cơn không’: bà ổn định 4 tuần, nên không có gì mới để theo dõi; việc cần là hẹn kiểm INR, điện giải và nhắc tuân thủ thuốc (NICE NG217 mục 4.4.3, 10.2.2). Mốc theo dõi bao nhiêu giờ: không có trong tài liệu đã tải."
+   },
+   "loi_mo": "Bác sĩ ơi, tui hết nhức đầu rồi, chắc hôm nay cho tui cái giấy đi chơi được chưa. Mà mấy viên thuốc động kinh này uống hoài chán quá, tui tính bỏ cho gọn. Tài nó giành chia thuốc vô hộp hoài...",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "138/82",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "Mạch không đều (rung nhĩ đã biết)"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bà và Tài đến tái khám sau 4 tuần theo hẹn. Bà nói ‘khỏe rồi, hỏi lại chuyện cái giấy đi chơi’.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến lượt 2"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Hôm đó lên bệnh viện huyện chụp CT: không chảy máu trong sọ, có ổ nhồi máu cũ bên phải, teo não nhẹ. INR lặp lại 3,9: nghỉ hai liều warfarin, giảm xuống 3 mg mỗi tối. Lên bệnh viện tỉnh thần kinh: ngưng hẳn carbamazepin, giữ levetiracetam 500 mg × 2 lần/ngày, không thêm thuốc; điện não bình thường; Na 134 rồi 138. Bà nộp 20 viên carbamazepin dư cho trạm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến sau chuyển tuyến"
+    },
+    {
+     "id": "khong_con",
+     "noi_dung": "Không còn cơn co giật hay cảm giác tê chạy lên tay nào trong 4 tuần. Tài ngủ cùng phòng bên cạnh, không nghe động.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không còn cơn: đỡ hoàn toàn"
+    },
+    {
+     "id": "hoi_phuc_cham",
+     "noi_dung": "Nhức đầu hết sau gần 3 tuần (Tài tưởng một tuần là hết), chóng mặt và mệt tới tuần thứ ba, vết bầm vàng rồi hết sau hai tuần. INR phải chỉnh ba lần mới về đích: 1,7 rồi 3,3 rồi 2,6.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khỏi chậm hơn dự kiến"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống levetiracetam sáng và tối đều bằng hộp chia ngày của Tài; uống warfarin 3 mg lúc 8 giờ tối. Không còn uống carbamazepin. Không thuốc nam hay thuốc giảm đau kháng viêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ thuốc"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Hơi buồn ngủ buổi trưa tuần đầu rồi hết, không cáu gắt, không ý nghĩ tự hại. Ăn ngủ khá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ levetiracetam"
+    },
+    {
+     "id": "giay2",
+     "noi_dung": "Hội người cao tuổi đã đi chuyến trước; còn một chuyến sau hai tháng. Bà vẫn muốn giấy ‘bình thường’ và hỏi bao giờ ngưng thuốc cho ‘khỏi uống hoài’. Bà cũng muốn lại chạy xe máy ra chợ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nhu cầu: giấy, ngừng thuốc, lái xe máy",
+     "k": "Chỉ nói khi bác sĩ hỏi về kế hoạch sắp tới, chuyến đi, xe máy hoặc hỏi bà muốn gì ở lần khám này.",
+     "y": 1
+    },
+    {
+     "id": "lan_man2",
+     "noi_dung": "Bà kể đàn vịt đã đẻ lại, giá trứng nhích lên. Không giúp chẩn đoán.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lời kể lan man",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ, nói trôi chảy. Dây sọ bình thường. Tay trái yếu nhẹ 4+/5 như cũ, không Babinski; phản xạ đều; Romberg âm tính, đi thẳng. Glasgow 15.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vết bầm thái dương phải đã hết; lưỡi lành sẹo nhỏ bờ phải. Cổ mềm.",
+     "k": 0,
+     "hien": "Không còn vết bầm thái dương phải."
+    },
+    "tim": {
+     "a": "Tim loạn nhịp hoàn toàn khoảng 80 l/p, không âm thổi.",
+     "k": 1,
+     "hien": "Tim không đều, tần số khoảng 80 l/p."
+    },
+    "toan_than": {
+     "a": "Da niêm hồng, không còn vết bầm mới; không chảy máu chân răng.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Tỉnh, vui, hợp tác, không lo âu quá. Không ý nghĩ tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "inr": {
+     "v": "e",
+     "r": "INR 2,6 (máy cầm tay).",
+     "n": "Đích 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7; TTR trên 70% mới nên cân nhắc tiếp tục kháng vitamin K lâu dài). Tần suất kiểm INR cụ thể: không có trong tài liệu đã tải."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 4,3 · Cl 102 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.3,
+      "cl": 102
+     },
+     "n": "Natri về bình thường sau khi ngừng hẳn carbamazepin (Beers 2023 Bảng 4)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,0 mmol/L · Creatinin 80 µmol/L · eGFR 68 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.0,
+      "creat": 80,
+      "egfr": 68
+     },
+     "n": "Nền chọn liều: Beers 2023 Bảng 6 (levetiracetam khi CrCl ≤ 80); Cockcroft–Gault ≈ 48 mL/phút."
+    },
+    "dien_nao": {
+     "v": "n",
+     "r": "Điện não đồ đã làm ở bệnh viện tỉnh, bình thường (theo phiếu).",
+     "n": "Không làm lại hôm nay; điện não bình thường không loại trừ động kinh (NICE NG217 mục 1.2.6)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Động kinh sau đột quỵ đã biết, đã ổn định 4 tuần không cơn trên levetiracetam đơn trị",
+     "ok": 1,
+     "n": "Không còn cơn từ sau lần chuyển thuốc đúng cách ở tuyến trên (QĐ 2058 mục 4.1; NICE NG217 mục 4.1.3, 4.1.5). Chưa ngừng thuốc vì vừa có cơn: NICE mục 4.6.2 chỉ đánh giá ngừng thuốc sau 2 năm không cơn; QĐ 2058 tr. 190: có thể ngừng sau 2,5–5 năm hết cơn, ngừng từ từ."
+    },
+    {
+     "t": "Rung nhĩ kháng đông warfarin, INR nay trong đích",
+     "ok": 1,
+     "n": "INR 2,6 (ESC AF 2024 Bảng khuyến cáo 7, đích 2,0–3,0). Hồi phục chậm: INR phải chỉnh ba lần; carbamazepin đã ngừng nên nhu cầu warfarin giảm so với trước (suy ra từ ESC AF 2024 Hình 9)."
+    },
+    {
+     "t": "Hồi phục sau chấn thương đầu kín và sau hạ natri: đã hết",
+     "n": "CT không chảy máu; nhức đầu, chóng mặt, bầm đã hết sau khoảng 3 tuần, lâu hơn người nhà dự đoán. Thời gian hồi phục bình thường: không có trong tài liệu đã tải, nên chỉ ghi nhận quỹ đạo đi lên không có dấu hiệu nặng."
+    },
+    {
+     "t": "Cơn tái phát do chuyển đổi/ tuân thủ thuốc",
+     "n": "Nguyên nhân cơn lượt trước là ngừng đột ngột và chồng thuốc (QĐ 2058 mục 1, 4.1; NICE NG217 mục 7.1.5). Hiện bà uống đều: không còn nghĩ thất bại điều trị (NICE mục 4.1.4)."
+    },
+    {
+     "t": "Cơn mới, TIA, hạ đường huyết",
+     "n": "Không cơn trong 4 tuần, không thiếu sót mới, không đái tháo đường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi cơn và cảm giác báo trước, tuân thủ từng buổi, tác dụng phụ, tâm trạng; hỏi điều bà muốn hôm nay",
+     "v": "c",
+     "n": "NICE NG217 mục 4.4.3, 4.1.1, 7.1.5."
+    },
+    {
+     "t": "Làm INR, điện giải (Na), creatinin; khám thần kinh",
+     "v": "c",
+     "n": "ESC AF 2024 Bảng khuyến cáo 7; AGS Beers 2023 Bảng 4, 6."
+    },
+    {
+     "t": "Tiếp tục levetiracetam 500 mg × 2 lần/ngày, không ngừng thuốc lúc này",
+     "v": "c",
+     "n": "NICE NG217 mục 4.6.2 (đánh giá ngừng sau 2 năm không cơn) hoặc QĐ 2058 tr. 190 (có thể ngừng sau 2,5–5 năm không cơn; không ngừng đột ngột, mục 3 Phòng bệnh): hai mốc khác nhau cho thời điểm cân nhắc, cả hai đều chưa tới vì bà vừa có cơn. Sổ mâu thuẫn mục ‘Thời điểm cân nhắc ngừng thuốc’ (TK-0399)."
+    },
+    {
+     "t": "Tiếp tục warfarin 3 mg tối theo tuyến trên, INR đích 2,0–3,0, hẹn kiểm lại",
+     "v": "c",
+     "n": "ESC AF 2024 Bảng khuyến cáo 7; Hình 9. Khoảng cách giữa các lần kiểm INR: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giấy sức khỏe: giải thích đây là khám bệnh nên không cấp giấy sức khỏe, hướng dẫn đến cơ sở khám đủ chuyên khoa; nếu cần ghi tình trạng thì ghi trung thực có động kinh đang điều trị",
+     "v": "c",
+     "n": "TT 32/2023/TT-BYT Điều 30 khoản 2a; Điều 32 khoản 3 (sổ mâu thuẫn, mục giấy sức khỏe)."
+    },
+    {
+     "t": "Dặn không chạy xe máy tự lái cho đến khi thần kinh cho phép; bà đi tham quan chung với người nhà biết cách xử trí cơn",
+     "v": "c",
+     "n": "NICE NG217 mục 4.1.1 và 4.6.3 (lái xe); quy định thời gian không cơn để lái xe ở Việt Nam: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cân nhắc bổ sung canxi và vitamin D do dùng carbamazepin lâu ngày",
+     "v": "a",
+     "n": "NICE NG217 mục 4.3.4 (carbamazepin làm giảm mật độ xương; cân nhắc canxi, vitamin D cho người có nguy cơ); liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đo nồng độ levetiracetam trong máu",
+     "v": "a",
+     "n": "NICE NG217 mục 4.4.3: cân nhắc khi cơn chưa kiểm soát, tác dụng phụ, tuân thủ kém; hiện không có điều nào, nên không cần."
+    },
+    {
+     "t": "Ngừng levetiracetam theo yêu cầu của bà",
+     "v": "w",
+     "n": "NICE NG217 mục 4.6.2; QĐ 2058 tr. 190, mục 3 Phòng bệnh (không dừng đột ngột). Vừa có cơn 5 tuần trước."
+    },
+    {
+     "t": "Cấp giấy ‘sức khỏe bình thường’",
+     "v": "w",
+     "n": "TT 32/2023 Điều 30, 32; sổ mâu thuẫn."
+    },
+    {
+     "t": "Cho phép bà lại chạy xe máy ra chợ vì đã khỏi",
+     "v": "w",
+     "n": "NICE NG217 mục 4.1.1, 4.6.3; vừa có cơn co giật."
+    },
+    {
+     "t": "Cho uống thêm carbamazepin hoặc tăng liều levetiracetam",
+     "v": "w",
+     "n": "NICE NG217 mục 4.1.3, 4.1.4; không còn cơn; CrCl ≈ 48 (Beers 2023 Bảng 6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Động kinh sau đột quỵ đã biết, 4 tuần không còn cơn trên levetiracetam đơn trị 500 mg × 2 lần/ngày",
+     "Rung nhĩ kháng đông warfarin 3 mg/ngày, INR 2,6 trong đích 2,0–3,0",
+     "Hồi phục đầy đủ nhưng chậm hơn dự kiến (nhức đầu, chóng mặt, mệt gần 3 tuần; INR chỉnh ba lần); natri đã về 138",
+     "Nhu cầu của bà: giấy sức khỏe, ngừng thuốc, chạy xe máy; chưa cấp giấy ‘bình thường’, chưa ngừng thuốc, chưa chạy xe"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ hoàn toàn: không cơn 4 tuần, thần kinh về nền, INR 2,6 trong đích 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7), Na bình thường (Beers 2023 Bảng 4). Dạy tiêu chí xác nhận ổn định: không cơn, uống đều, không tác dụng phụ, chỉ số theo dõi trong đích.",
+     "Chậm hơn dự kiến ở chỗ nào: INR phải chỉnh ba lần vì carbamazepin biến mất làm warfarin mạnh hơn (ESC AF 2024 Hình 9, suy ra); triệu chứng sau chấn thương kéo gần 3 tuần. Quỹ đạo vẫn đi lên, không dấu hiệu nặng nên không lo; mốc bình thường của hồi phục sau chấn thương đầu: không có trong tài liệu đã tải.",
+     "Cơn tái phát lượt trước giải thích bằng ngừng đột ngột và chồng thuốc chứ không phải thất bại của levetiracetam (NICE mục 4.1.4, 7.1.5; QĐ 2058 mục 4.1).",
+     "Khi nào ngừng thuốc: NICE mục 4.6.2 đánh giá sau 2 năm không cơn; QĐ 2058 tr. 190 có thể ngừng sau 2,5–5 năm; cả hai đều chưa tới, ngừng phải giảm dần ít nhất 3 tháng (NICE mục 4.6.4).",
+     "Khi nào cần xét nghiệm kiểm tra dù đã khỏi: INR, natri, creatinin theo dõi (Beers Bảng 4, 6; ESC Bảng khuyến cáo 7)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục thuốc, không ngừng, không tăng liều (NICE mục 4.1.3, 4.6.2; QĐ 2058 mục 4.1, tr. 190).",
+     "Warfarin 3 mg theo tuyến trên với INR 2,6; kiểm lại sớm khi có đổi thuốc khác (ESC AF 2024 Hình 9).",
+     "Giấy sức khỏe: không cấp ‘bình thường’; hướng dẫn đến cơ sở khám sức khỏe đủ chuyên khoa (TT 32/2023 Điều 30, 32).",
+     "An toàn: không tự lái xe máy chờ thần kinh cho phép; có người đi cùng khi đi xa; hộp chia thuốc của Tài (NICE mục 4.1.1, 10.2.2).",
+     "Canxi, vitamin D: cân nhắc (NICE mục 4.3.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Levetiracetam",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "Tiếp tục, không ngừng tự ý",
+      "ghi_chu": "QĐ 2058 bài 35 tr. 189: 1.000–3.000 mg/ngày; Beers 2023 Bảng 6: giảm liều khi CrCl ≤ 80; không tăng liều."
+     },
+     {
+      "thuoc": "Warfarin",
+      "ham_luong": "3 mg",
+      "lieu": "1 viên mỗi lần",
+      "duong": "Uống",
+      "thoi_diem": "8 giờ tối",
+      "so_ngay": "Tiếp tục, theo INR",
+      "ghi_chu": "Đích INR 2,0–3,0 (ESC AF 2024 Bảng khuyến cáo 7); khoảng cách kiểm INR không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi đau đầu, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014; tránh NSAID (ESC AF 2024 Hình 9)."
+     }
+    ],
+    "dan_do": [
+     "Má uống levetiracetam sáng tối đều, không tự bỏ; hết 2,5–5 năm không cơn mới bàn giảm dần (QĐ 2058 tr. 190; NICE mục 4.6.2, 4.6.4).",
+     "Warfarin 3 mg lúc 8 giờ tối; báo ngay khi thầy thuốc khác đổi thuốc chống động kinh, kháng sinh, thuốc nam (ESC AF 2024 Hình 9). Hẹn kiểm INR, natri, creatinin lại ở phòng khám.",
+     "Chưa chạy xe máy một mình; đi chơi xa có Tài hoặc người biết xử trí cơn đi cùng.",
+     "Giấy sức khỏe làm ở cơ sở khám sức khỏe đủ chuyên khoa, nói thật tình trạng động kinh đang điều trị (TT 32/2023 Điều 30, 32).",
+     "Gọi 115 khi cơn từ 5 phút, các cơn nối tiếp, nhức đầu tăng dần, nôn, yếu liệt, nói khó, chảy máu (NICE mục 7.1.1).",
+     "Tái khám theo hẹn; mang hộp thuốc và sổ ghi cơn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bốn tuần sau lượt 1, CT không có chảy máu; INR được chỉnh ba lần mới về đích; thần kinh ngừng hẳn carbamazepin, giữ levetiracetam 500 mg × 2 lần/ngày. Bà hết cơn, hết nhức đầu và chóng mặt sau gần ba tuần, lâu hơn gia đình tưởng. Ở lượt 2 bà vẫn muốn ngừng thuốc và xin giấy ‘bình thường’; được giải thích và hẹn tái khám. Chuyển tuyến có lý do ở lượt 1 giúp phát hiện sớm vấn đề INR và chuẩn hóa cách đổi thuốc.",
+ "nhieu": [
+  "Tự uống lại carbamazepin cũ 5 ngày: bà trả lời ‘không’ nếu hỏi chung; phải hỏi cụ thể thuốc cũ còn dư và xem túi thuốc.",
+  "Lý do thật là xin giấy sức khỏe: bà giấu cơn vì sợ mất chuyến đi; gọi tên được nhờ hỏi riêng Tài và hỏi điều bà lo.",
+  "Lời kể lan man chuyện vịt, trứng; không có bẫy cấu trúc nhưng cờ đỏ đập đầu khi INR cao và không có CT."
+ ],
+ "bai_hoc_bien": [
+  "Đổi thuốc chống động kinh phải dần dần: giảm dần thuốc cũ, tăng dần thuốc mới (QĐ 2058 bài 35 mục 4.1; NICE NG217 mục 4.1.5); ngừng đột ngột là nguyên nhân cơn (QĐ 2058 mục 1).",
+  "Carbamazepin ảnh hưởng thuốc kháng đông: tăng nhu cầu warfarin và tránh với DOAC (ESC AF 2024 Hình 9); bỏ thuốc thì phải kiểm INR sớm.",
+  "Không có CT: chuyển tuyến có lý do (đập đầu, INR 3,9), không cấp cứu khi bệnh nhân tỉnh và cơn đã qua (NICE NG217 mục 1.3.7, 7.1.1).",
+  "Ca đỡ hoàn toàn nhưng khỏi chậm: nhận quỹ đạo hồi phục, xét nghiệm kiểm tra dù đã khỏi (INR, Na, creatinin), chưa ngừng thuốc khi chưa đủ mốc (NICE 4.6.2; QĐ 2058 tr. 190).",
+  "Giấy sức khỏe: khám bệnh ngoại trú không phải khám sức khỏe cấp giấy; không cấp giấy ‘bình thường’ (TT 32/2023 Điều 30 khoản 2a, Điều 32 khoản 3)."
+ ],
+ "diem_nho": [
+  "Định nghĩa động kinh: ≥ 2 cơn không có yếu tố khởi phát cách > 24 giờ (QĐ 2058 mục 1; ILAE 2014 Bảng 2).",
+  "Thuốc đầu tay cơn cục bộ: lamotrigin hoặc levetiracetam (NICE NG217 mục 5.2.1); carbamazepin bậc hai (mục 5.2.2).",
+  "Cấp cứu khi cơn kéo dài từ 5 phút (NICE NG217 mục 7.1.1).",
+  "Carbamazepin: nguy cơ hạ natri ở người cao tuổi (AGS Beers 2023 Bảng 4).",
+  "INR đích 2,0–3,0 khi dùng thuốc kháng vitamin K (ESC AF 2024 Bảng khuyến cáo 7)."
+ ],
+ "nguon": [
+  "BYT – QĐ 2058/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp – TL-0443 – Bài 35 Động kinh: mục 1, 2 (tr. 184), 3.1, 3.1.4, 3.2 (tr. 184–187), 4.1 (tr. 188), 4.2.1 (tr. 188–189), Tiên lượng (tr. 189–190), Phòng bệnh (tr. 190).",
+  "NICE NG217 2022 (cập nhật 2025) – Epilepsies in children, young people and adults – TL-0466 – mục 1.1.1, 1.2.1–1.2.6, 1.3.7, 3.1.3, 4.1.1–4.1.5, 4.1.9, 4.3.4, 4.4.3, 4.6.2–4.6.4, 5.2.1–5.2.2, 7.1.1, 7.1.5, 9.2.1, 10.1.2, 10.2.2, Box 1.",
+  "ILAE 2014 – Fisher RS et al., Epilepsia 2014;55:475-82 – TL-0490 – Bảng 2. ILAE 2025 – Beniczky S et al., Epilepsia 2025;66:1804-23 – TL-0456 (thuật ngữ focal to bilateral tonic–clonic).",
+  "ESC 2024 Guidelines for the management of atrial fibrillation, Eur Heart J 2024;45:3314-3414 – TL-0303 – Hình 9 (Common drug interactions with oral anticoagulants, tr. 3343), Bảng khuyến cáo 11 (INR 2,0–3,0, TTR > 70%).",
+  "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052-81 – TL-0022 – Bảng 3, 4 (carbamazepin: SIADH, hạ natri), Bảng 6 (levetiracetam khi CrCl ≤ 80: giảm liều).",
+  "BYT – QĐ 5331/QĐ-BYT 2020, Hướng dẫn chẩn đoán và xử trí đột quỵ não – TL-0030 – mục 6 (tr. 18). ADA Standards of Care 2026 – TL-0296 – Bảng 6.4. BYT – QĐ 361/QĐ-BYT 2014 – TL-0286 – Phụ lục thuốc giảm đau mục 3.1, Phụ lục NSAID mục 3.3.",
+  "Thông tư 32/2023/TT-BYT (TL-0669) – Điều 30 khoản 2a, Điều 32 khoản 3.",
+  "Nguồn bổ sung tự tìm: NICE NG232 Head injury (https://www.nice.org.uk/guidance/ng232) – không truy cập được toàn văn trong lượt viết; không dùng chi tiết nào trong ca."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-04. Tài liệu đã đọc: TL-0443 QĐ 2058 bài 35; TL-0466 NICE NG217; TL-0490 ILAE 2014; TL-0456 ILAE 2025; TL-0303 ESC AF 2024 (Hình 9, Bảng khuyến cáo 7); TL-0022 Beers 2023 (Bảng 4, 6); TL-0030 QĐ 5331; TL-0669 TT 32/2023; TL-0296 ADA 2026; TL-0286 QĐ 361.",
+  "Thiếu tài liệu: hướng dẫn CT sau chấn thương đầu ở người dùng kháng đông (NICE NG232 không truy cập được); chỉnh liều warfarin khi INR 3,9; tốc độ thay đổi INR sau ngừng carbamazepin (chỉ suy ra từ ESC AF 2024 Hình 9); lịch chuyển đổi carbamazepin sang levetiracetam; liều levetiracetam theo mức thận 30–49 mL/phút (SmPC chưa kiểm); thời gian hồi phục bình thường sau chấn thương đầu; thời hạn không cơn để lái xe ở Việt Nam; khoảng cách kiểm INR; liều canxi, vitamin D; khung SBAR.",
+  "Số liệu bệnh nhân (INR 3,9, Na 127/132/138, thời điểm đổi thuốc) là hư cấu do người soạn thiết kế để khớp bệnh cảnh, không phải số liệu nguồn."
+ ]
+}
