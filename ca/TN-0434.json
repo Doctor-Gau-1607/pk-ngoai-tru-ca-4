@@ -1,0 +1,788 @@
+{
+ "ma_ca": "TN-0434",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-07)",
+ "benh": "TN_suy_sinh_duc_nam",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Suy sinh dục nam / testosterone thấp",
+  "chan_doan_phai_loai_tru": [
+   "Trầm cảm",
+   "Suy giáp"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Tiểu thương chợ",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Võ Văn Tư",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Tiểu thương chợ (bán rau củ ở chợ huyện)",
+  "can_nang": 78,
+  "chieu_cao": 165,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chắt chiu, ít nói, quen đếm từng đồng sau mỗi buổi chợ; chậm nói chuyện nhạy cảm, hay đổ cho tuổi tác. Hiểu biết y khoa ít, nhưng thật thà và làm theo khi hiểu rõ lý do.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: vào phòng là hỏi giá từng xét nghiệm, hỏi 'không đổi cách chữa thì khỏi làm'. Từ chối xét nghiệm nếu không nghe giải thích vì sao cần; đồng ý nhanh khi bác sĩ nói rõ xét nghiệm nào đổi được quyết định, tổng chi phí bao nhiêu và việc nào hoãn được. Chuyện chăn gối chỉ nói khi được hỏi riêng. Lý do thật (đến vì tờ hẹn, sợ tốn tiền, sợ nghỉ bán mất mối hàng) chỉ lộ khi hỏi điều gì làm bác lo.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98a63",
+   "toc": "#cfcac2",
+   "kieuToc": "ngan",
+   "ao": "#6b7f5a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Mệt mỏi kéo dài, tái khám theo giấy hẹn",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Cơ sở không có máy siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Võ Văn Tư, 67 tuổi, tiểu thương chợ, đến lúc 7 giờ 15 sáng, chưa ăn sáng, mang theo tờ hẹn tái khám của trạm y tế phường kèm một tờ kết quả xét nghiệm. Ông than mệt mỏi, uể oải nhiều tháng. Sinh hiệu: HA 136/82 mmHg, mạch 74 l/p, nhiệt 36,7°C, nhịp thở 16 l/p, SpO2 97%, cân nặng 78 kg, cao 165 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông Tư bị gửi lên bệnh viện tỉnh để chụp MRI tuyến yên và khám nội tiết. Mất một ngày bán hàng và vài triệu đồng, trong khi testosterone 9,1 nmol/L cao hơn ngưỡng 6 nmol/L, không đau đầu, thị trường bình thường nên không có chỉ định (EAU 2026 mục 3.3.5). Ông dễ bỏ giữa chừng vì ngại tốn kém, ra về vẫn chưa biết bia, cân nặng và giấc ngủ mới là việc chính.",
+    "nhap_vien": "Ông Tư nhập viện 'để kiểm tra vì mệt', làm cùng lúc nhiều xét nghiệm hormone, hình ảnh. Ông mất nhiều ngày bán hàng, tốn viện phí lớn hơn nhiều so với hai xét nghiệm cần làm, trong khi không có dấu hiệu nặng nào cần nằm viện. Ra viện ông vẫn không biết mình bị gì và vẫn uống bia mỗi chiều."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi mệt mấy tháng nay, chắc do tuổi với chuyến xe về quê hồi trước. Trạm y tế hẹn tôi đến đây, chứ tôi thấy cũng không có gì. Xét nghiệm mắc lắm nghen bác sĩ.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "136/82",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, uể oải, người rã rời nhiều tháng, trưa ngủ gật, nặng hơn từ sau chuyến xe khách về quê ba tháng trước (ngồi 14 tiếng). Hôm nay đến vì tờ hẹn tái khám của trạm y tế phường; ông không đau chỗ nào.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, bối cảnh khởi phát"
+    },
+    {
+     "id": "xn_cu",
+     "noi_dung": "Hai tuần trước khám sức khỏe người cao tuổi ở trạm y tế phường, được đo testosterone lúc 8 giờ sáng, nhịn ăn: 8,8 nmol/L (khoảng 254 ng/dL). Tờ kết quả ghi 'thấp, đo lại, khám chuyên khoa'. Ông giữ tờ giấy, không hiểu nghĩa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Mẫu testosterone thứ nhất (sáng, nhịn ăn)"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Hôm nay mang theo khoảng 800 nghìn đồng; bán rau mỗi ngày được hai ba trăm nghìn. Hỏi giá từng xét nghiệm và xét nghiệm nào 'không đổi cách chữa thì khỏi làm'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nhiễu: không đủ tiền, phải xếp ưu tiên"
+    },
+    {
+     "id": "suc",
+     "noi_dung": "Thức dậy vẫn mệt. Khiêng thùng rau lên xe phải nghỉ giữa chừng, đứng bán buổi chiều không nổi. Ngủ trưa gần 2 tiếng. Vợ nói ông 'chậm chạp, ít nói'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng toàn thân, ảnh hưởng công việc"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Khoảng một năm nay ham muốn giảm rõ, buổi sáng gần như không còn cương, quan hệ cách vài tháng một lần và cương không cứng. Ông cho là 'tuổi này rồi', không dám nói với ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng, kín đáo về chuyện vợ chồng, ham muốn, cương buổi sáng. Hỏi chung 'còn gì nữa không' thì đáp 'không, tuổi già mà'.",
+     "k": 1,
+     "y": "Triệu chứng tình dục (đặc hiệu nhất)"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Buồn buồn, ít nói, nhưng vẫn thích đưa cháu đi học, vẫn ăn được, không thấy mình vô dụng, không nghĩ đến chuyện tự hại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ trầm cảm"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Không sợ lạnh, không táo bón, da không khô, không phù mặt, giọng không đổi. Cân nặng tăng khoảng 4 kg trong hai năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ suy giáp"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Chuyến xe 14 tiếng về quê ba tháng trước. Sau đó chân không sưng hay đau bắp, không khó thở, không đau ngực. Ông tin 'đi xa mệt luôn tới giờ'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "nho_mui",
+     "noi_dung": "Nhỏ mũi lọ mua ở nhà thuốc (nhãn có chữ naphazolin) mỗi tối cả hai bên khoảng 3 năm, 'không nhỏ là nghẹt mũi không ngủ được'; ban ngày đôi khi nhỏ thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ngủ khoảng 5 tiếng vì 3 giờ sáng dậy lấy hàng. Ngáy to; vợ chưa thấy ngưng thở. Ban ngày buồn ngủ, nhất là buổi trưa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giấc ngủ, ngáy (nghi ngưng thở khi ngủ)"
+    },
+    {
+     "id": "bia",
+     "noi_dung": "Chiều sau chợ uống 3–4 lon bia gần như mỗi ngày. Không hút thuốc. Ít vận động ngoài việc bán hàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu bia, vận động"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không dùng thuốc giảm đau mạnh, corticoid, thuốc có hormone, thuốc bổ lạ. Không uống thuốc huyết áp hay tiểu đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc làm giảm testosterone"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Chưa bao giờ thử đường, mỡ máu. Không bệnh tim, đột quỵ, huyết khối. Không bị bệnh nặng hay mổ gần đây, không sốt hay ho mấy tháng nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh đồng mắc, bệnh cấp"
+    },
+    {
+     "id": "tinh_hoan_cu",
+     "noi_dung": "Không quai bị, không chấn thương bìu, không xạ trị hay hóa trị, không mổ tinh hoàn. Hai con đã lớn, vợ 63 tuổi đã mãn kinh, không muốn có thêm con.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguyên nhân tinh hoàn, ý định sinh con"
+    },
+    {
+     "id": "yen",
+     "noi_dung": "Không đau đầu, nhìn rõ, không chảy dịch núm vú, không vú to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu khối vùng yên"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Tiểu đêm 2 lần, tia tiểu hơi yếu, không buốt, không máu. Tự chấm triệu chứng tiểu ở mức nhẹ (IPSS khoảng 6).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tiểu, IPSS (trước khi cân nhắc testosterone)"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Ông đến vì tờ giấy hẹn và vợ nhắc, không phải vì lo bệnh. Ông sợ bị nói 'bệnh nặng, phải thử nhiều thứ, tốn tiền', và sợ nghỉ bán vài ngày mất mối hàng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều gì làm bác lo nhất, vì sao hôm nay đến, hoặc nói rõ chi phí và việc cần làm.",
+     "k": 1,
+     "y": "Lý do thật: tái khám theo hẹn, ngại tốn kém"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cao 165 cm, nặng 78 kg, BMI 28,7 kg/m². Vòng eo 96 cm. Da hơi nhăn, lông nách và lông ngực thưa. Vẻ mặt mệt, nói chậm.",
+     "k": 1,
+     "hien": "Cân nặng 78 kg, cao 165 cm. Vòng eo 96 cm."
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân. Không hạch cổ.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Thị lực tốt hai mắt, thị trường đối chiếu bình thường hai bên.",
+     "k": 1
+    },
+    "vu": {
+     "a": "Hai vú không to, không khối, không tiết dịch núm vú, hạch nách không sờ thấy.",
+     "k": 1
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai tinh hoàn trong bìu, trơn đều, mật độ hơi mềm, kích thước ước lượng bằng tay còn gần bình thường (dài khoảng 4 cm mỗi bên). Mào tinh, thừng tinh bình thường, không giãn tĩnh mạch thừng tinh, không đau. Cơ sở không có siêu âm nên không đo thể tích bằng siêu âm.",
+     "k": 1
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Dương vật kích thước bình thường, không mảng xơ, miệng sáo không dịch.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Cơ thắt tốt. Tuyến tiền liệt kích thước vừa, mật độ đều, không nốt, không đau, rãnh giữa còn.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, trả lời chậm, khí sắc hơi trầm nhưng còn mỉm cười khi nói về cháu. PHQ-9 khoảng 6 điểm. Không ý nghĩ tự hại. Định hướng bình thường.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc hai hốc mũi đỏ, phù, cuốn dưới to; không polyp, không mủ. Họng bình thường.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p. T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng to, mỡ nhiều ở bụng, mềm, không điểm đau, gan lách không sờ thấy, không cầu bàng quang.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Hai cẳng chân không phù, không đau bắp chân, hai bên cân đối, không giãn tĩnh mạch nổi.",
+     "k": 1
+    },
+    "suc_co": {
+     "a": "Sức cơ gốc chi và ngọn chi 5/5; ngồi xổm đứng dậy được, hơi chậm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "androgen": {
+     "v": "e",
+     "r": "Testosterone toàn phần 9,1 nmol/L (khoảng 262 ng/dL), lấy 7 giờ 45 sáng, nhịn ăn · DHEA-S trong khoảng của phòng xét nghiệm",
+     "ab": 1,
+     "n": "Mẫu sáng 7–10 giờ, nhịn ăn, lặp lại khi < 12 nmol/L (EAU 2026 mục 3.3.4, 3.3.5; AUA 2018 KC 2; ES 2018 KC 1.1). Mẫu 8,8 (tờ cũ) và 9,1 (hôm nay) đều thấp hơn cả ba ngưỡng: EAU 12 nmol/L; AUA 300 ng/dL (khoảng 10,4); ES 264 ng/dL (khoảng 9,2) (xem TN-0434_mau_thuan: dùng lại mục ngưỡng testosterone). Ca không có bệnh cấp gần đây nên mẫu có giá trị (EAU 2026 mục 3.3.2)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose máu đói 5,9 mmol/L",
+     "ab": 1,
+     "n": "FPG 5,6–6,9 mmol/L là tiền đái tháo đường (ADA 2026 Bảng 2.2). Chi phí thấp (25 nghìn đồng) nhưng đổi được kế hoạch lối sống; béo phì, đề kháng insulin gắn với suy sinh dục chức năng (EAU 2026 mục 3.3.3, 3.4.3.a)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 138 g/L · Hct 42% · BC 6,8 G/L · TC 240 G/L",
+     "n": "Hb/Hct cần trước khi khởi testosterone (AUA 2018 KC 11); đường lối sống trước thì hoãn được, không trừ điểm."
+    },
+    "shbg": {
+     "v": "a",
+     "r": "SHBG 30 nmol/L, albumin 42 g/L · testosterone tự do tính 189 pmol/L (công thức Vermeulen, ước tính của người biên soạn)",
+     "ab": 1,
+     "n": "Nên làm khi béo phì (SHBG thường giảm: EAU 2026 Bảng 3.3) hoặc testosterone gần giới hạn dưới (EAU 2026 mục 3.3.4, khuyến cáo mạnh 'khi có chỉ định'; ES 2018 Hình 1). fT tính dưới 220 pmol/L (EAU 2026 mục 3.3.4). Đáng 250 nghìn đồng chỉ khi định khởi testosterone ngay; hoãn được nếu chọn lối sống trước, vì testosterone thấp rõ dưới mọi ngưỡng."
+    },
+    "fsh_lh": {
+     "v": "a",
+     "r": "LH 3,8 IU/L · FSH 5,0 IU/L · Estradiol trong khoảng của phòng xét nghiệm (LH không tăng dù testosterone thấp: gợi ý thứ phát/chức năng)",
+     "ab": 1,
+     "n": "AUA 2018 KC 6 (mạnh): đo LH ở mọi người testosterone thấp; ES 2018 KC 1.3; EAU 2026 Hình 3.1 ghi 'cân nhắc LH khi cần tìm cơ chế'. Chỉ mục này khác nhau về mức bắt buộc; với túi tiền hạn hẹp và kế hoạch lối sống trước, hoãn sang lần sau chấp nhận được; cần ngay nếu định khởi testosterone."
+    },
+    "prl": {
+     "v": "a",
+     "r": "Prolactin 8,6 ng/mL (bình thường)",
+     "n": "AUA 2018 KC 7: đo khi testosterone thấp kèm LH thấp/bình thường; EAU 2026 mục 3.3.4: có thể làm ở người giảm ham muốn. Không đau đầu, thị trường bình thường nên hoãn được."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,2 mIU/L · FT4 14 pmol/L (bình thường)",
+     "n": "Loại trừ suy giáp (khoảng TSH 0,4–4,0 mIU/L: ATA 2014, phần khuyến cáo 1). Lâm sàng không gợi ý suy giáp; xét nghiệm tùy chọn khi túi tiền hạn hẹp."
+    },
+    "psa": {
+     "v": "a",
+     "r": "PSA toàn phần 1,3 ng/mL",
+     "n": "AUA 2018 KC 12: nam > 40 tuổi trước khi khởi testosterone; EAU 2026 mục 3.5.8: PSA, Hct, thăm trực tràng bắt buộc trước và trong điều trị (nhưng mục 3.5.8 cũng nói nam > 70 tuổi nên bàn riêng); ES 2018 KC 2.3: nam 55–69 tuổi bàn và chọn theo dõi (xem sổ mâu thuẫn). Chưa cần nếu chưa khởi testosterone."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "HbA1c 5,8%",
+     "ab": 1,
+     "n": "HbA1c 5,7–6,4% là tiền đái tháo đường (ADA 2026 Bảng 2.2). Glucose đói đã đủ để định hướng; HbA1c đắt hơn, hoãn được."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 5,5 · LDL-C 3,4 · HDL-C 1,0 · TG 2,3 mmol/L",
+     "ab": 1,
+     "n": "Đánh giá nguy cơ tim mạch trước khi cân nhắc testosterone (EAU 2026 mục 3.5.5, 3.5.9); không bắt buộc ở lượt này."
+    },
+    "mri_yen": {
+     "n": "Không có chỉ định: testosterone 9,1 nmol/L cao hơn 6 nmol/L (EAU 2026 mục 3.3.5, khuyến cáo yếu khi < 6), không đau đầu, thị trường bình thường, LH không thấp rõ."
+    },
+    "dxa": {
+     "n": "Không có chỉ định ở lượt này: DXA chỉ xem xét lúc bắt đầu testosterone ở người suy sinh dục nặng (EAU 2026 mục 3.5.8). Tốn 200 nghìn đồng không đổi quyết định."
+    },
+    "psg": {
+     "n": "Ngáy, béo, buồn ngủ ban ngày nhưng chưa có ngưng thở chứng kiến: chưa bắt buộc; nếu khởi testosterone phải nhớ ngưng thở nặng chưa điều trị là chống chỉ định (ES 2018 KC 2.2; EAU 2026 mục 3.5.7 nói chưa thấy testosterone gây hoặc làm nặng ngưng thở)."
+    },
+    "tinh_dich_do": {
+     "n": "Không muốn có thêm con: không cần (AUA 2018 KC 10, 16, 23; EAU 2026 mục 3.5.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Suy sinh dục nam khởi phát muộn, thể chức năng (liên quan béo bụng, tiền đái tháo đường, bia, ngủ kém): testosterone sáng nhịn ăn 8,8 và 9,1 nmol/L kèm triệu chứng tình dục",
+     "ok": 1,
+     "n": "Triệu chứng tình dục + testosterone thấp lặp lại (EAU 2026 mục 3.3.1, 3.3.5; AUA 2018 KC 1–3; ES 2018 KC 1.1). Cả hai mẫu dưới ngưỡng của ba nguồn. Dạng chức năng là chẩn đoán loại trừ sau khi đã nghĩ tới nguyên nhân thực thể (EAU 2026 mục 3.3.5)."
+    },
+    {
+     "t": "Thừa cân/béo phì độ I (BMI 28,7), béo bụng (vòng eo 96 cm), tiền đái tháo đường (glucose đói 5,9 mmol/L)",
+     "ok": 1,
+     "n": "BMI 25–29,9 là béo phì độ I theo WHO áp dụng cho người châu Á; vòng bụng ≥ 90 cm ở nam là béo trung tâm (QĐ 2892/QĐ-BYT 2022 Bảng 4.1, mục 4.2; số hiệu chưa kiểm độc lập). ADA 2026 Bảng 2.2."
+    },
+    {
+     "t": "Trầm cảm",
+     "n": "PHQ-9 khoảng 6 điểm (mức nhẹ từ 5, ngưỡng 10 cho trầm cảm điển hình: Kroenke 2001), còn thích đưa cháu đi học, không ý nghĩ tự hại. Mệt, ít nói cũng gặp ở suy sinh dục (EAU 2026 Bảng 3.2); triệu chứng trầm cảm nặng thì dùng điều trị thông thường (EAU 2026 mục 3.4.2.f)."
+    },
+    {
+     "t": "Suy giáp",
+     "n": "Không sợ lạnh, táo bón, da khô; tuyến giáp không to; không phù. Suy giáp còn làm giảm SHBG (EAU 2026 Bảng 3.3). TSH tùy chọn."
+    },
+    {
+     "t": "Suy sinh dục nguyên phát (tinh hoàn)",
+     "n": "Tinh hoàn xuống đủ, mật độ hơi mềm nhưng kích thước gần bình thường, không quai bị, chấn thương, xạ hóa trị; LH không tăng (EAU 2026 Bảng 3.1, Hình 3.1)."
+    },
+    {
+     "t": "Tăng prolactin / khối vùng yên",
+     "n": "Không đau đầu, thị trường bình thường, không chảy dịch núm vú; testosterone > 6 nmol/L (EAU 2026 mục 3.3.2, 3.3.5)."
+    },
+    {
+     "t": "Ngưng thở khi ngủ tắc nghẽn (đồng mắc chưa xác nhận)",
+     "n": "Ngáy to, béo, buồn ngủ ban ngày; ngủ chỉ 5 tiếng và nghẹt mũi do thuốc nhỏ mũi cũng góp phần. Ảnh hưởng quyết định testosterone (ES 2018 KC 2.2) nhưng chưa cần đo ngủ đồ ở lượt này."
+    },
+    {
+     "t": "Bệnh cấp hoặc huyết khối sau chuyến xe dài",
+     "n": "Chuyến xe cách đây ba tháng, chân không sưng đau, SpO2 97%, không khó thở; mệt kéo dài cả năm trước chuyến đi. Testosterone chỉ nên đo khi không có bệnh cấp (EAU 2026 mục 3.3.2)."
+    },
+    {
+     "t": "Do thuốc (opioid, corticoid, lạm dụng rượu nặng)",
+     "n": "Không dùng opioid/corticoid; bia 3–4 lon/ngày là yếu tố góp phần cần giảm (ES 2018 Bảng 1: lạm dụng rượu; EAU 2026 mục 3.3.2, 3.4.3.c)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói rõ với ông: tờ 'thấp' là có thật, nhưng chưa phải bệnh nặng; liệt kê xét nghiệm nào đổi được quyết định (testosterone lặp, đường huyết) và xét nghiệm nào có thể hoãn; cho ông biết tổng chi phí hôm nay",
+     "v": "c",
+     "n": "Chia sẻ quyết định và nói rõ lợi–hại (EAU 2026 mục 3.4.3.c, khuyến cáo mạnh). Xét nghiệm chọn theo việc nó có đổi quyết định hay không (cách thiết kế của người biên soạn)."
+    },
+    {
+     "t": "Hỏi riêng chuyện vợ chồng, ham muốn, cương buổi sáng; hỏi ý định có con, thuốc đang dùng, rượu bia, ngủ",
+     "v": "c",
+     "n": "Triệu chứng tình dục đặc hiệu nhất (EAU 2026 mục 3.3.5, Bảng 3.2); luôn bàn về sinh con (EAU 2026 mục 3.3.2; AUA 2018 KC 10, 16)."
+    },
+    {
+     "t": "Xác nhận testosterone thấp bằng mẫu sáng 7–10 giờ, nhịn ăn, lặp lại: dùng mẫu 8,8 nmol/L đã có và đo mẫu hôm nay",
+     "v": "c",
+     "n": "EAU 2026 mục 3.3.4, 3.3.5 (lặp lại ≥ 2 lần khi < 12 nmol/L); AUA 2018 KC 2; ES 2018 KC 1.1 (cũng nêu 30% nam có mẫu đầu thấp sẽ bình thường khi đo lại)."
+    },
+    {
+     "t": "Đo BMI, vòng eo, khám tinh hoàn, thăm trực tràng, đo glucose đói",
+     "v": "c",
+     "n": "EAU 2026 mục 3.3.3 (BMI và vòng eo cho mọi người; thăm trực tràng cho mọi người trước testosterone); ADA 2026 Bảng 2.2."
+    },
+    {
+     "t": "Loại trừ trầm cảm bằng PHQ-9 và hỏi triệu chứng; loại trừ suy giáp bằng lâm sàng (TSH tùy chọn)",
+     "v": "c",
+     "n": "PHQ-9 (Kroenke 2001); ATA 2014 (TSH 0,4–4,0 mIU/L); EAU 2026 mục 3.3.2."
+    },
+    {
+     "t": "Quyết định testosterone cùng ông, hai cách đều đúng: (A) làm lối sống và điều trị đồng mắc 3 tháng rồi đo lại testosterone sáng nhịn ăn trước khi quyết; hoặc (B) bàn khởi testosterone ngay sau khi có LH, PSA, Hct, thăm trực tràng và giải thích lợi–hại (nam ≥ 65 tuổi cần thảo luận cá nhân hóa)",
+     "v": "c",
+     "n": "(A) EAU 2026 mục 3.4.3.c (mạnh: lối sống, giảm cân, bỏ thuốc ảnh hưởng, điều trị đồng mắc trước khi khởi testosterone) và 3.4.3.a; AUA 2018 KC 21. (B) EAU 2026 mục 3.4.1 (TT < 12 nmol/L có triệu chứng, không chống chỉ định thì phù hợp); ES 2018 KC 2.1 và KC 2.4 (≥ 65 tuổi, triệu chứng và testosterone thấp nhất quán: cá nhân hóa sau khi bàn lợi–hại, không dùng thường quy). Xem TN-0434_mau_thuan (dùng lại mục khởi trị ngay hay lối sống trước)."
+    },
+    {
+     "t": "Kế hoạch lối sống cụ thể: giảm bia dần (còn dưới 1–2 lon/ngày rồi ngưng), giảm cân 2–3 kg mỗi tháng, tập đi bộ nhanh khoảng 150 phút/tuần chia 3–5 buổi, ngủ đủ hơn",
+     "v": "c",
+     "n": "QĐ 2892/QĐ-BYT 2022 mục 6.1.1 (giảm 5–15% cân trong 6 tháng), 6.2.1 (2–3 kg/tháng), 6.2.2 (≥ 150 phút/tuần cường độ trung bình, 3–5 lần), 6.2.3 (giảm rượu); ES 2018 Bảng 1 (rượu, béo phì, rối loạn giấc ngủ). Mức bia an toàn cụ thể: không có trong tài liệu đã tải; mức '1–2 lon rồi ngưng' là lựa chọn của người biên soạn."
+    },
+    {
+     "t": "Giảm dần rồi ngưng thuốc nhỏ mũi, dùng rửa mũi nước muối 0,9%; khám tai mũi họng nếu vẫn nghẹt",
+     "v": "c",
+     "n": "Xịt co mạch thời gian ngắn (ví dụ 3 ngày), dùng kéo dài có thể làm bệnh nặng hơn (QĐ 5643/QĐ-BYT 2015, bài Viêm mũi xoang cấp tính, mục 4.2.1); ARIA-EAACI 2024–2025 (tltk-10000-ca): khuyên không dùng thuốc co mạch mũi quá 5 ngày. Rửa mũi thường xuyên bằng nước muối sinh lý (cùng mục)."
+    },
+    {
+     "t": "Dặn khi nào quay lại sớm hơn hẹn và hẹn tái khám sau 3 tháng: testosterone sáng nhịn ăn, glucose đói, cân nặng, vòng eo",
+     "v": "c",
+     "n": "Đánh giá đầu tiên sau 3 tháng (EAU 2026 mục 3.5.8; AUA 2018 KC 31 nếu đã dùng thuốc). Thời gian hẹn 3 tháng khớp với phương án A (EAU 2026 mục 3.4.3.c)."
+    },
+    {
+     "t": "Thêm ngay SHBG/testosterone tự do, LH, prolactin, TSH trong lượt này (nếu ông chịu chi phí)",
+     "v": "a",
+     "n": "EAU 2026 mục 3.3.4, 3.3.5 và AUA 2018 KC 6–7 khuyên làm khi chẩn đoán; chấp nhận, nhưng với kế hoạch lối sống trước và túi tiền hạn hẹp thì hoãn cũng đúng."
+    },
+    {
+     "t": "Chuyển tuyến nội tiết/MRI tuyến yên ngay",
+     "v": "a",
+     "n": "Không có chỉ định (MRI khi testosterone < 6 nmol/L, prolactin tăng, triệu chứng khối: EAU 2026 mục 3.3.5); chấp nhận nhưng tốn kém, không đổi xử trí."
+    },
+    {
+     "t": "Bắt đầu testosterone ngay lượt này khi chưa thăm trực tràng, PSA, Hct và chưa bàn lợi–hại với ông",
+     "v": "w",
+     "n": "EAU 2026 mục 3.3.3, 3.5.8 (thăm trực tràng, PSA, Hct bắt buộc trước điều trị); AUA 2018 KC 11–12; ES 2018 KC 2.2, 2.4."
+    },
+    {
+     "t": "Kê testosterone để ông 'hết mệt, khỏe người như xưa'",
+     "v": "w",
+     "n": "EAU 2026 mục 3.4.2.f (mạnh): không dùng testosterone để tăng sức sống, sức mạnh ở nam lớn tuổi; AUA 2018 KC 15."
+    },
+    {
+     "t": "Kê thuốc bổ, vitamin, 'thuốc tăng sinh lý' thay xét nghiệm và lối sống",
+     "v": "w",
+     "n": "Không có trong tài liệu đã tải bằng chứng cho hướng này; bỏ lỡ nguyên nhân chức năng (EAU 2026 mục 3.4.3.c)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Suy sinh dục nam khởi phát muộn, thể chức năng: testosterone sáng nhịn ăn 8,8 nmol/L (mẫu cũ) và 9,1 nmol/L (hôm nay); LH 3,8 IU/L không tăng nếu đã làm",
+     "Triệu chứng: mệt, ngủ gật ban ngày, giảm cơ; giảm ham muốn, mất cương buổi sáng (triệu chứng tình dục đặc hiệu nhất)",
+     "Yếu tố góp phần: thừa cân/béo bụng (BMI 28,7; vòng eo 96 cm), tiền đái tháo đường (glucose đói 5,9), bia 3–4 lon/ngày, ngủ 5 tiếng và ngáy, nghẹt mũi do nhỏ mũi kéo dài",
+     "Đã loại trừ: trầm cảm (PHQ-9 khoảng 6), suy giáp lâm sàng, suy sinh dục nguyên phát, khối vùng yên, bệnh cấp, huyết khối sau chuyến xe",
+     "Điều kiện nếu bàn testosterone: không muốn có con, tuyến tiền liệt bình thường khi thăm trực tràng, IPSS thấp, chưa biến cố tim mạch; còn thiếu PSA, Hct"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: lời khai là 'mệt', ông đến vì tờ hẹn. Bẫy không điển hình: ông không tự nói chuyện tình dục, đổ lỗi cho tuổi và chuyến xe. Hỏi riêng về ham muốn và cương buổi sáng mới ra (EAU 2026 mục 3.3.5, Bảng 3.2). Mệt cả năm trước chuyến xe nên chuyến xe chỉ là nhiễu; hỏi chân, ngực, khó thở để loại huyết khối.",
+     "Khám: BMI, vòng eo (EAU 2026 mục 3.3.3); tinh hoàn, vú; thăm trực tràng. Không có siêu âm nên dựa vào khám tay và hỏi triệu chứng tiểu (IPSS thấp; ngưỡng > 19 là chống chỉ định tương đối: EAU 2026 mục 3.4.1).",
+     "Xét nghiệm: testosterone toàn phần sáng 7–10 giờ, nhịn ăn, lặp lại (EAU 2026 mục 3.3.4; AUA 2018 KC 2; ES 2018 KC 1.1). Mẫu ăn rồi có thể thấp giả hơn 30% (EAU 2026 mục 3.3.4); khoảng 30% mẫu đầu thấp sẽ bình thường khi đo lại (ES 2018). Ba nguồn có ngưỡng khác nhau: EAU 12 nmol/L, AUA 300 ng/dL (khoảng 10,4), ES 264 ng/dL (khoảng 9,2); hai mẫu của ông thấp hơn cả ba nên chẩn đoán không phụ thuộc nguồn.",
+     "Ưu tiên xét nghiệm theo túi tiền: testosterone lặp (450 nghìn đồng) vì xác nhận chẩn đoán; glucose đói (25 nghìn đồng) vì đổi kế hoạch lối sống. Có thể hoãn: SHBG, LH, prolactin, TSH, PSA, Hct, HbA1c, lipid, DXA, MRI, ngủ đồ; mỗi mục có nêu lý do ở phần CLS. Nếu khởi testosterone ngay thì phải làm LH, PSA, Hct (và SHBG nếu gần ngưỡng).",
+     "Dạng chức năng: béo phì, đề kháng insulin, rượu và ngủ kém ức chế trục dưới đồi–tuyến yên (EAU 2026 mục 3.3; ES 2018 Bảng 1). Đây là chẩn đoán loại trừ; loại trừ nguyên nhân thực thể bằng lâm sàng (không đau đầu, thị trường bình thường, tinh hoàn bình thường) và xét nghiệm khi cần.",
+     "Lý do thật: ông đến vì tờ hẹn và sợ tốn tiền. Nói trước chi phí và việc nào đổi được cách chữa giúp ông ở lại điều trị."
+    ],
+    "phan_tich_xu_tri": [
+     "Quyết định testosterone, hai cách cùng đúng: (A) lối sống và điều trị đồng mắc 3 tháng rồi đo lại (EAU 2026 mục 3.4.3.c, mạnh; lưu ý lợi ích lối sống lên testosterone nhỏ, 1–2 nmol/L, và 60–86% cân giảm bị lấy lại sau 3 năm: EAU 2026 mục 3.4.3.a); hoặc (B) khởi testosterone ngay sau khi bàn lợi–hại (ES 2018 KC 2.1, 2.4: ≥ 65 tuổi thì cá nhân hóa, không dùng thường quy; EAU 2026 mục 3.4.1). Ca này chọn A vì ông thừa cân, đang uống nhiều bia, ngủ kém, tiền đái tháo đường, và túi tiền hạn hẹp.",
+     "Lợi ích nói thật: testosterone cải thiện ham muốn, cương nhẹ (EAU 2026 mục 3.4.2.f; AUA 2018 KC 14), không dùng để 'hết mệt' (EAU 2026 mục 3.4.2.f; AUA 2018 KC 15). Nếu bàn B: TRAVERSE không kém giả dược về MACE (EAU 2026 mục 3.5.5), nhưng gãy xương lâm sàng 3,50% so với 2,46% (HR 1,43; NEJM 2024;390:203) và thuyên tắc phổi 0,9% so với 0,5% (EAU 2026 mục 3.5.6); cần theo dõi Hct, PSA, thăm trực tràng (EAU 2026 mục 3.5.8).",
+     "Lối sống: cân nặng, rượu, vận động, ngủ (QĐ 2892/QĐ-BYT 2022 mục 6.1.1, 6.2.1–6.2.3; ES 2018 Bảng 1). Ngưng dần thuốc nhỏ mũi: nghẹt mũi kéo dài làm ngủ kém và dùng kéo dài làm bệnh nặng hơn (QĐ 5643/2015, viêm mũi xoang cấp tính, mục 4.2.1).",
+     "Hẹn 3 tháng: nếu khỏi và testosterone về bình thường thì không cần thuốc; nếu vẫn thấp và còn triệu chứng thì làm LH, prolactin, SHBG rồi bàn testosterone (EAU 2026 Hình 3.1; ES 2018 KC 1.3).",
+     "Cho về thay vì chuyển tuyến hay nhập viện: không có dấu cờ đỏ, testosterone > 6 nmol/L, không khối vùng yên (EAU 2026 mục 3.3.5)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê testosterone ở lượt này (phương án A: lối sống trước, đo lại sau 3 tháng)",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không áp dụng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Đánh giá lại sau 3 tháng",
+      "ghi_chu": "Lối sống, giảm cân, bỏ thuốc ảnh hưởng, điều trị đồng mắc trước khi bắt đầu testosterone (EAU 2026 mục 3.4.3.c). Nếu chọn B: liều và chế phẩm không có trong tài liệu đã tải cho lượt này; xem ca TN-0441 (gel 1%) làm ví dụ. Testosterone không dùng để hết mệt (EAU 2026 mục 3.4.2.f)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "0,9% (nước muối sinh lý)",
+      "lieu": "Rửa mũi 1–2 lần/ngày (số lần: không có trong tài liệu đã tải)",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Sáng và trước khi ngủ, thay cho nhỏ naphazolin",
+      "so_ngay": "Đến khi hết nghẹt mũi; giảm dần naphazolin rồi ngưng",
+      "ghi_chu": "Rửa mũi thường xuyên bằng nước muối sinh lý (QĐ 5643/QĐ-BYT 2015, bài Viêm mũi xoang cấp tính, mục 4.2.1); thuốc co mạch chỉ dùng ngắn ngày, dùng kéo dài có thể làm bệnh nặng hơn (QĐ 5643/2015, viêm mũi xoang cấp tính, mục 4.2.1). Cách ngưng dần, thuốc xịt corticoid thay thế: không có trong tài liệu đã tải cho tình huống này."
+     }
+    ],
+    "dan_do": [
+     "Bác đo hai lần cho thấy nội tiết nam thấp, liên quan cái bụng, bia và giấc ngủ; chưa phải bệnh nặng, và mình xử lý được. Xét nghiệm hôm nay chỉ làm hai thứ đổi được cách chữa; mấy thứ còn lại để sau nếu cần.",
+     "Giảm bia dần, tập đi bộ nhanh ít nhất 150 phút mỗi tuần chia 3–5 buổi, giảm cân 2–3 kg mỗi tháng (QĐ 2892/QĐ-BYT 2022 mục 6.2.1, 6.2.2), ngủ nhiều hơn (cố ngủ 7 tiếng nếu được; số giờ cụ thể: không có trong tài liệu đã tải).",
+     "Giảm dần thuốc nhỏ mũi, dùng nước muối sinh lý rửa mũi; không tự mua thuốc bổ 'sinh lý' (EAU 2026 mục 3.4.2.f).",
+     "Hẹn 3 tháng (EAU 2026 mục 3.5.8; 3.4.3.c): đến sáng sớm 7–10 giờ, nhịn ăn, mang tờ kết quả cũ; đo lại testosterone và đường huyết. Đến sớm nếu sốt, đau ngực, khó thở, sưng đau bắp chân, đau đầu dữ dội, nhìn mờ, hoặc sụt cân không rõ lý do."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tháng",
+   "tiep_don": "Tái khám sau 3 tháng theo hẹn, ông đã làm lối sống và ngưng dần thuốc nhỏ mũi như đã dặn. Ông đến lúc 7 giờ 30 sáng, chưa ăn sáng. Sinh hiệu: HA 126/78 mmHg, mạch 70 l/p, nhiệt 36,6°C, nhịp thở 16 l/p, SpO2 98%, cân nặng 71 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông Tư bị gửi lên khám nội tiết tỉnh 'vì từng thấp testosterone'. Ông mất một ngày bán hàng và nhiều trăm nghìn đồng, nhận thêm xét nghiệm hormone và có thể bị đề nghị MRI, dù testosterone đã 12,4 nmol/L và hết triệu chứng nên không có chỉ định (EAU 2026 mục 3.3.5). Ông lo mình 'có bệnh dai dẳng', dễ bỏ lối sống đang giữ.",
+    "nhap_vien": "Ông Tư nằm viện vài ngày 'để theo dõi nội tiết' sau khi đã khỏi. Ông mất thu nhập và viện phí, bị gắn nhãn 'bệnh nội tiết' trong khi chỉ cần giữ lối sống và quay lại khi có triệu chứng; không có chỉ định nhập viện nào (EAU 2026 mục 3.3.5).",
+    "theo_doi": "Ông Tư được giữ lại 'theo dõi tại phòng khám' với lịch thử máu hormone mỗi tháng. Mỗi lần khoảng 450 nghìn đồng, ông sẽ bỏ dở sau vài tháng vì tốn kém, trong khi không có hướng dẫn nào trong kho khuyến cáo lặp xét nghiệm hormone thường quy ở người đã khỏi (EAU 2026 mục 3.3.5: chỉ sàng lọc người có triệu chứng)."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi khỏe hơn nhiều rồi, khiêng thùng không phải nghỉ nữa. Giờ có phải uống thuốc gì không, hay thử máu nữa không? Tôi mang có chút tiền thôi.",
+   "sinh_hieu": {
+    "mach": 70,
+    "ha": "126/78",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám sau 3 tháng theo hẹn. Ông nói 'khỏe hơn nhiều', muốn biết có phải uống thuốc không. Hôm nay mang khoảng 500 nghìn đồng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, nhiễu tiền"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Ông ngưng bia chiều từ tháng đầu, chỉ còn 1 lon dịp lễ. Đi bộ nhanh khoảng 30 phút gần như mỗi sáng, ăn bớt cơm tối. Cân nặng giảm từ 78 xuống 71 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ lối sống (nguyên nhân khỏi)"
+    },
+    {
+     "id": "suc",
+     "noi_dung": "Hết ngủ gật buổi trưa, khiêng thùng rau không phải nghỉ, đứng bán trọn buổi chiều. Vợ nói ông 'nhanh nhẹn, hay nói lại'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng toàn thân đã hết"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Ham muốn trở lại, buổi sáng cương lại 2–3 lần mỗi tuần, quan hệ được và cương tốt hơn trước. Ông tự nói luôn vì 'giờ hết ngại rồi'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tình dục đã hết"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Vui hơn, không còn buồn; vẫn đưa cháu đi học. Không nghĩ đến chuyện tự hại.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "mui_ngu",
+     "noi_dung": "Đã ngưng nhỏ mũi sau 2 tuần, rửa nước muối; mũi thông hơn. Ngủ khoảng 6–7 tiếng, ngáy nhẹ hơn, ban ngày không buồn ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngừng thuốc nhỏ mũi, giấc ngủ"
+    },
+    {
+     "id": "dau_hieu",
+     "noi_dung": "Không sốt, không đau đầu, không nhìn mờ, không sụt cân ngoài ý muốn. Không sưng đau bắp chân.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_lang",
+     "noi_dung": "Ông lo 'khỏi rồi có tái phát không, có phải uống thuốc suốt đời không, mỗi lần thử máu 450 nghìn đồng nặng quá'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông còn lo gì, hoặc khi bác sĩ đề nghị hẹn lại hay thử thêm.",
+     "k": 1,
+     "y": "Lo tái phát, chi phí, tránh thử máu thừa"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Nặng 71 kg, cao 165 cm, BMI 26,1 kg/m². Vòng eo 89 cm. Vẻ mặt tươi, nói nhanh hơn lần trước.",
+     "k": 1,
+     "hien": "Cân nặng 71 kg. Vòng eo 89 cm."
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, khí sắc ổn, PHQ-9 khoảng 3 điểm. Không ý nghĩ tự hại.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi hồng, cuốn dưới hết phù, không mủ.",
+     "k": 0
+    },
+    "bui_tinh_hoan": {
+     "a": "Hai tinh hoàn mật độ chắc hơn lần trước, kích thước như cũ, không khối, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "androgen": {
+     "v": "e",
+     "r": "Testosterone toàn phần 12,4 nmol/L (khoảng 358 ng/dL), lấy 7 giờ 50 sáng, nhịn ăn",
+     "n": "Mẫu sáng nhịn ăn (EAU 2026 mục 3.3.4). 12,4 nmol/L không thấp theo cả ba nguồn: ≥ 12 (EAU 2026 mục 3.3.5), ≥ 300 ng/dL (AUA 2018 KC 1), ≥ 264 ng/dL (ES 2018 Hình 1). Nằm trong khoảng 9,6–30 nmol/L dùng làm đích ở thử nghiệm TTrials (EAU 2026 mục 3.5.8). Mức tăng so với 8,8–9,1 lớn hơn mức 1–2 nmol/L EAU mô tả cho giảm cân (mục 3.4.3.a); phù hợp thiết kế ca là nhiều yếu tố cùng cải thiện (bia, giấc ngủ, cân nặng); tỉ lệ đáp ứng ở người lớn tuổi: không có trong tài liệu đã tải."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose máu đói 5,4 mmol/L (bình thường)",
+     "n": "Dưới 5,6 mmol/L (ADA 2026 Bảng 2.2); rẻ (25 nghìn đồng), xác nhận đồng mắc cải thiện."
+    },
+    "shbg": {
+     "v": "a",
+     "r": "SHBG 34 nmol/L, albumin 43 g/L · testosterone tự do tính 254 pmol/L (Vermeulen, ước tính của người biên soạn)",
+     "n": "Không cần khi testosterone toàn phần ≥ 12 nmol/L và hết triệu chứng (EAU 2026 Hình 3.1: TT ≥ 12 thì suy sinh dục khó xảy ra, fT tính chỉ cân nhắc khi SHBG thay đổi); fT > 220 pmol/L (EAU 2026 mục 3.3.4). Chấp nhận nhưng tốn 250 nghìn đồng."
+    },
+    "fsh_lh": {
+     "n": "Testosterone đã bình thường, không còn nhu cầu phân loại nguyên phát/thứ phát (EAU 2026 Hình 3.1)."
+    },
+    "prl": {
+     "n": "Hết triệu chứng và testosterone bình thường: không có chỉ định (AUA 2018 KC 7 chỉ khi testosterone thấp)."
+    },
+    "psa": {
+     "n": "Không dùng testosterone nên chưa cần PSA theo dõi (AUA 2018 KC 12; EAU 2026 mục 3.5.8 nói riêng cho người dùng testosterone); sàng lọc ung thư tuyến tiền liệt thực hiện theo hướng dẫn riêng, không bàn ở ca này."
+    },
+    "ctm": {
+     "n": "Chưa có chỉ định: Hb/Hct chỉ cần khi cân nhắc testosterone (AUA 2018 KC 11)."
+    },
+    "tsh": {
+     "n": "Không cần: không có triệu chứng suy giáp, triệu chứng cũ đã hết khi lối sống thay đổi."
+    },
+    "dxa": {
+     "n": "Không có chỉ định: DXA chỉ xem xét lúc bắt đầu testosterone ở người suy sinh dục nặng (EAU 2026 mục 3.5.8)."
+    },
+    "mri_yen": {
+     "n": "Không có chỉ định: testosterone bình thường, hết triệu chứng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Suy sinh dục nam khởi phát muộn thể chức năng, đã hồi phục sau điều chỉnh lối sống: hết triệu chứng, testosterone sáng nhịn ăn 12,4 nmol/L",
+     "ok": 1,
+     "n": "Hết triệu chứng và testosterone ≥ cả ba ngưỡng (EAU 2026 mục 3.3.5; AUA 2018 KC 1–3; ES 2018 KC 1.1). Ông không cần testosterone: không dùng ở người đủ testosterone (EAU 2026 mục 3.4.2.f, mạnh)."
+    },
+    {
+     "t": "Thừa cân độ I (BMI 26,1), tiền đái tháo đường đã trở về bình thường (glucose đói 5,4 mmol/L)",
+     "ok": 1,
+     "n": "BMI 25–29,9 béo phì độ I theo WHO châu Á (QĐ 2892/2022 Bảng 4.1); vòng eo 89 cm dưới 90 cm (mục 4.2); glucose < 5,6 mmol/L (ADA 2026 Bảng 2.2)."
+    },
+    {
+     "t": "Suy sinh dục dai dẳng cần dùng testosterone",
+     "n": "Không: hết triệu chứng và testosterone 12,4 nmol/L, trên cả ba ngưỡng; EAU 2026 mục 3.4.2.f không dùng testosterone cho nam đủ testosterone."
+    },
+    {
+     "t": "Trầm cảm",
+     "n": "PHQ-9 khoảng 3 điểm, khí sắc tốt; trầm cảm đã không phải nguyên nhân (Kroenke 2001)."
+    },
+    {
+     "t": "Suy giáp",
+     "n": "Triệu chứng đã hết khi lối sống thay đổi; không có dấu suy giáp; không cần TSH."
+    },
+    {
+     "t": "Viêm mũi do dùng thuốc co mạch kéo dài",
+     "n": "Đã ngưng naphazolin sau 2 tuần, mũi hết phù; dùng kéo dài có thể làm bệnh nặng hơn (QĐ 5643/2015, viêm mũi xoang cấp tính, mục 4.2.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận khỏi bằng hai tiêu chí: hết triệu chứng và testosterone sáng nhịn ăn không còn thấp; kết luận không cần testosterone",
+     "v": "c",
+     "n": "EAU 2026 mục 3.3.5 (chẩn đoán cần triệu chứng cộng testosterone thấp nhất quán; ≥ 12 nmol/L: không thấp); AUA 2018 KC 3; ES 2018 KC 1.1; EAU 2026 mục 3.4.2.f (mạnh): không dùng testosterone ở nam đủ testosterone."
+    },
+    {
+     "t": "Giữ lối sống: duy trì cân nặng, vận động, hạn chế bia, ngủ đủ; nói rõ cân dễ tăng lại (60–86% sau 3 năm)",
+     "v": "c",
+     "n": "EAU 2026 mục 3.4.3.a (60–86% cân giảm bị lấy lại sau 3 năm); QĐ 2892/QĐ-BYT 2022 mục 6.1.2 (duy trì giảm cân)."
+    },
+    {
+     "t": "Không lặp xét nghiệm hormone định kỳ khi không có triệu chứng; đo lại testosterone sáng nhịn ăn nếu triệu chứng tình dục hoặc mệt quay lại, hoặc tăng cân lại",
+     "v": "c",
+     "n": "Chỉ sàng lọc ở người có triệu chứng (EAU 2026 mục 3.3.5, mạnh; ES 2018 KC 1.2). Lịch đo lại định kỳ khi đã khỏi: không có trong tài liệu đã tải; 'khi triệu chứng hoặc cân tăng lại' là lựa chọn của người biên soạn."
+    },
+    {
+     "t": "Tiếp tục không dùng thuốc nhỏ mũi co mạch; rửa mũi khi nghẹt; khám tai mũi họng nếu tái diễn",
+     "v": "c",
+     "n": "QĐ 5643/QĐ-BYT 2015, viêm mũi xoang cấp tính, mục 4.2.1; ARIA-EAACI 2024–2025 (tltk-10000-ca)."
+    },
+    {
+     "t": "Nói rõ chi phí lần sau: chỉ làm xét nghiệm khi có triệu chứng quay lại, không thử máu 'cho chắc'",
+     "v": "c",
+     "n": "Nhiễu tiền của ca. Không có hướng dẫn nào trong kho khuyến cáo lặp xét nghiệm hormone thường quy ở người đã khỏi (EAU 2026 mục 3.3.5: chỉ sàng lọc người có triệu chứng)."
+    },
+    {
+     "t": "Tiếp tục theo dõi đường huyết và vòng eo định kỳ, hẹn lại khi có triệu chứng hoặc sau khoảng 12 tháng",
+     "v": "a",
+     "n": "Đồng mắc tiền đái tháo đường đã cải thiện; chu kỳ theo dõi sau khi glucose bình thường không bàn ở ca này (ADA 2026: không đối chiếu); mốc 12 tháng là lựa chọn của người biên soạn."
+    },
+    {
+     "t": "Đo thêm SHBG/testosterone tự do, LH, prolactin, PSA để 'chắc ăn'",
+     "v": "a",
+     "n": "Không đổi quyết định khi testosterone ≥ 12 nmol/L và hết triệu chứng (EAU 2026 Hình 3.1); chấp nhận nhưng tốn tiền và đi ngược nhiễu tiền của ca."
+    },
+    {
+     "t": "Khởi testosterone gel để 'giữ cho khỏe, tránh tái phát'",
+     "v": "w",
+     "n": "Không dùng testosterone ở nam đủ testosterone (EAU 2026 mục 3.4.2.f, mạnh); thuốc ức chế gonadotropin và sinh tinh (EAU 2026 mục 3.5.1); gãy xương lâm sàng 3,50% so với 2,46% giả dược ở TRAVERSE (NEJM 2024;390:203)."
+    },
+    {
+     "t": "Chuyển nội tiết, chụp MRI hay DXA vì 'từng thấp testosterone'",
+     "v": "w",
+     "n": "Không có chỉ định ở người đã bình thường, hết triệu chứng (EAU 2026 mục 3.3.5: MRI khi testosterone < 6 nmol/L, prolactin tăng, triệu chứng khối; DXA chỉ cân nhắc lúc khởi testosterone: mục 3.5.8)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Suy sinh dục nam khởi phát muộn thể chức năng, đã hồi phục: hết triệu chứng; testosterone sáng nhịn ăn 12,4 nmol/L (khoảng 358 ng/dL), lần đo trước 8,8 và 9,1 nmol/L",
+     "Yếu tố đã xử lý: giảm 7 kg (78 xuống 71 kg; BMI 28,7 xuống 26,1), bỏ bia chiều, ngưng thuốc nhỏ mũi, ngủ đủ hơn; glucose đói 5,9 xuống 5,4 mmol/L",
+     "Không cần testosterone; không dùng thuốc nào cho bệnh này",
+     "Đã loại trừ lại: trầm cảm (PHQ-9 khoảng 3), suy giáp, nguyên nhân thực thể"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí xác nhận khỏi: (1) hết triệu chứng tình dục, mệt, ngủ gật; (2) testosterone toàn phần sáng nhịn ăn không còn thấp. 12,4 nmol/L ≥ 12 (EAU 2026 mục 3.3.5), ≥ 300 ng/dL (AUA 2018 KC 1), ≥ 264 ng/dL (ES 2018 Hình 1): cả ba nguồn đều coi là không thấp, nên không cần chọn nguồn.",
+     "Vì sao testosterone tăng nhiều hơn mức nhỏ mà EAU mô tả (1–2 nmol/L, mục 3.4.3.a): thiết kế ca là nhiều yếu tố cùng cải thiện (giảm cân 7 kg, bỏ bia, ngủ tốt hơn, đường huyết về bình thường). Mức tăng thường gặp ở người cao tuổi: không có trong tài liệu đã tải.",
+     "Điểm dạy: mẫu thấp đầu tiên không có nghĩa phải dùng thuốc; thể chức năng có thể hồi phục (EAU 2026 mục 3.3.5, 3.4.3.c). Vì thế đo lại testosterone sáng nhịn ăn sau khi làm lối sống mới là quyết định đúng, không phải khởi thuốc ngay.",
+     "Không có siêu âm: ca không cần siêu âm; khám tay tinh hoàn, thăm trực tràng lần trước và hỏi triệu chứng tiểu là đủ."
+    ],
+    "phan_tich_xu_tri": [
+     "Không dùng testosterone: không có lợi cho người đủ testosterone (EAU 2026 mục 3.4.2.f, mạnh); nếu dùng sẽ ức chế sinh tinh và gonadotropin (EAU 2026 mục 3.5.1) và thêm nguy cơ (TRAVERSE: gãy xương lâm sàng 3,50% so với 2,46%, HR 1,43, NEJM 2024;390:203; thuyên tắc phổi cao hơn nhẹ: EAU 2026 mục 3.5.5).",
+     "Duy trì: cân dễ tăng lại, 60–86% sau 3 năm (EAU 2026 mục 3.4.3.a); duy trì giảm cân là mục tiêu chính (QĐ 2892/2022 mục 6.1.2).",
+     "Khi nào đo lại testosterone dù đã khỏi: khi triệu chứng (ham muốn, cương buổi sáng, mệt) quay lại hoặc cân nặng tăng lại; sàng lọc chỉ ở người có triệu chứng (EAU 2026 mục 3.3.5, mạnh; ES 2018 KC 1.2). Khi đó đo mẫu sáng 7–10 giờ nhịn ăn, lặp lại (EAU 2026 mục 3.3.4). Chu kỳ định kỳ khi đã khỏi: không có trong tài liệu đã tải.",
+     "Cho về thay vì nhập viện hay chuyển tuyến: hết triệu chứng, xét nghiệm bình thường, không cờ đỏ.",
+     "Xếp ưu tiên xét nghiệm: chỉ testosterone lặp (cần để xác nhận khỏi) và glucose đói (rẻ); bỏ SHBG, LH, prolactin, PSA, Hct, TSH, DXA, MRI vì không đổi quyết định."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không áp dụng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "Không dùng testosterone ở nam đủ testosterone (EAU 2026 mục 3.4.2.f, mạnh); ngưng thuốc nhỏ mũi và dùng rửa nước muối 0,9% (QĐ 5643/2015, viêm mũi xoang cấp tính, mục 4.2.1); không cần thuốc nào khác."
+     }
+    ],
+    "dan_do": [
+     "Bác khỏi rồi: hết mệt, ham muốn và cương trở lại, testosterone trong khoảng bình thường. Không phải uống thuốc nội tiết; thuốc đó không giúp người đã đủ.",
+     "Giữ cái bụng và bia như đang làm: cân dễ lên lại, nhiều người lấy lại phần lớn trong vài năm (EAU 2026 mục 3.4.3.a). Cân tăng lại hoặc mệt, giảm ham muốn quay lại thì đến sáng sớm, nhịn ăn, đo lại testosterone.",
+     "Không cần thử máu hormone 'cho chắc' khi vẫn khỏe: tốn tiền và không làm bác khỏe hơn (EAU 2026 mục 3.3.5: chỉ sàng lọc người có triệu chứng).",
+     "Giữ rửa mũi nước muối, không nhỏ lại thuốc co mạch; khám lại khi sốt, đau đầu dữ dội, nhìn mờ, sụt cân không rõ lý do, hoặc sưng đau bắp chân."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông giữ cân nặng quanh 71 kg, vẫn bán trọn buổi chợ, không cần dùng testosterone. Ông biết khi nào cần quay lại (triệu chứng hoặc cân tăng lại) nên không đi thử máu 'cho chắc' nữa. Ca khỏi do nguyên nhân chức năng có thể đảo ngược; điều chỉnh lối sống trước, đo lại trước khi dùng thuốc là cách vừa an toàn vừa tiết kiệm.",
+ "nhieu": [
+  "Chuyến xe khách 14 tiếng ba tháng trước: không sưng đau chân, không khó thở; mệt đã có từ cả năm trước. Hỏi về chân, ngực, khó thở để loại huyết khối rồi quay lại tìm nguyên nhân thật.",
+  "Thuốc nhỏ mũi naphazolin dùng kéo dài: không làm giảm testosterone nhưng làm ngủ kém, nghẹt mũi, là một phần của giấc ngủ xấu cần xử lý.",
+  "Không đủ tiền xét nghiệm: bác sĩ phải nói xét nghiệm nào đổi quyết định (testosterone lặp, đường huyết) và xét nghiệm nào hoãn được (SHBG, LH, prolactin, PSA, Hct, TSH, DXA, MRI)."
+ ],
+ "bai_hoc_bien": [
+  "Ca không điển hình: người 67 tuổi than 'mệt', không tự nói chuyện tình dục. Hỏi riêng về ham muốn và cương buổi sáng; triệu chứng tình dục là đặc hiệu nhất (EAU 2026 mục 3.3.5, Bảng 3.2).",
+  "Chẩn đoán cần triệu chứng cộng testosterone thấp lặp lại, sáng 7–10 giờ, nhịn ăn (EAU 2026 mục 3.3.4–3.3.5; AUA 2018 KC 1–3; ES 2018 KC 1.1). Ngưỡng khác nhau giữa ba nguồn nên ghi cả ba.",
+  "Không đủ tiền: chọn xét nghiệm theo việc nó có đổi quyết định hay không; testosterone lặp quyết định chẩn đoán, các xét nghiệm phân loại hoãn được khi chọn lối sống trước.",
+  "Thể chức năng (béo phì, bia, ngủ kém) có thể hồi phục: làm lối sống, điều trị đồng mắc, đo lại trước khi dùng testosterone (EAU 2026 mục 3.4.3.c, mạnh); khi khỏi thì không dùng thuốc (EAU 2026 mục 3.4.2.f).",
+  "Khỏi rồi thì xét nghiệm lại khi có triệu chứng hoặc cân tăng lại; 60–86% cân giảm bị lấy lại sau 3 năm (EAU 2026 mục 3.4.3.a)."
+ ],
+ "diem_nho": [
+  "Suy sinh dục nam: triệu chứng đặc hiệu (giảm ham muốn, mất cương buổi sáng) cộng testosterone toàn phần thấp nhất quán, đo sáng nhịn ăn (EAU 2026 mục 3.3.5).",
+  "Ngưỡng testosterone toàn phần: EAU 12 nmol/L; AUA 300 ng/dL (khoảng 10,4); ES 264 ng/dL (khoảng 9,2) (EAU 2026 mục 3.3.5; AUA 2018 KC 1; ES 2018 Hình 1).",
+  "Béo phì làm giảm SHBG nên testosterone toàn phần thấp giả: đo SHBG và tính fT khi gần ngưỡng (fT tính < 220 pmol/L: EAU 2026 mục 3.3.4, Bảng 3.3).",
+  "Trước khi dùng testosterone: hỏi ý định có con, thăm trực tràng, PSA, Hb/Hct, nguy cơ tim mạch (EAU 2026 mục 3.3.3, 3.5.8; AUA 2018 KC 11–12, 23). Nam ≥ 65 tuổi: cá nhân hóa, không dùng thường quy (ES 2018 KC 2.4).",
+  "Không dùng testosterone để 'hết mệt, tăng sức' (EAU 2026 mục 3.4.2.f; AUA 2018 KC 15)."
+ ],
+ "nguon": [
+  "TL-0509 · EAU Guidelines on Sexual and Reproductive Health, Limited Update March 2026 – mục 3.3.1–3.3.5 (Bảng 3.1–3.3, Hình 3.1), 3.4.1 (Bảng 3.4), 3.4.2.f, 3.4.3.a, 3.4.3.c, 3.5.1, 3.5.5, 3.5.7, 3.5.8 (Bảng 3.6).",
+  "TL-0534 · AUA Evaluation and Management of Testosterone Deficiency 2018 (Mulhall JP, J Urol 2018;200:423) – khuyến cáo 1–3, 6–7, 10–12, 14–16, 21, 23, 31 (bản 2024 chỉ rà soát xác nhận, theo kho).",
+  "TL-0537 · Endocrine Society 2018 (Bhasin S, JCEM 2018;103:1715) – khuyến cáo 1.1–1.3, 2.1–2.4; Hình 1; Bảng 1, 2 (ghi chú). Chưa kiểm được bản mới hơn tính đến 10/2026 (theo kho).",
+  "TL-0541 · TRAVERSE fracture substudy (Snyder PJ, NEJM 2024;390:203) – tóm tắt: 3,50% so với 2,46%, HR 1,43 (KTC 95% 1,04–1,97).",
+  "TL-0600 · Kroenke K, et al. The PHQ-9. J Gen Intern Med 2001;16:606 – ngưỡng 5, 10. TL-0326 · ATA Hypothyroidism 2014 – TSH 0,4–4,0 mIU/L. TL-0674 · ADA 2026 Standards of Care, mục 2, Bảng 2.2. TL-0281 · QĐ 2892/QĐ-BYT 2022 – Bảng 4.1; mục 4.2, 6.1.1, 6.1.2, 6.2.1–6.2.3 (số hiệu chưa kiểm độc lập, theo kho).",
+  "TL-0130 · BYT 2015, QĐ 5643/QĐ-BYT, Hướng dẫn chẩn đoán và điều trị một số bệnh tai mũi họng – bài viêm mũi xoang cấp, mục 4.2.1 (rửa mũi nước muối sinh lý; xịt co mạch ngắn ngày, dùng kéo dài làm bệnh nặng hơn). ARIA-EAACI 2024–2025, Allergic rhinitis Part I intranasal treatments (kho cũ tltk-10000-ca) – thuốc co mạch mũi không dùng kéo dài quá 5 ngày."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-07): viết mới. Đã đọc: TL-0509 mục 3.3.1–3.3.5, 3.4.1, 3.4.2.e–f, 3.4.3.a–c, 3.5.1, 3.5.5, 3.5.7, 3.5.8; TL-0534 khuyến cáo 1–31; TL-0537 tóm tắt khuyến cáo, Bảng 1, 2, ghi chú 7 (30% đo lại bình thường); TL-0541 tóm tắt; TL-0281 mục 4.2, 6.1–6.2; TL-0130 mục 4.2.1 viêm mũi xoang cấp tính; TL-0600; TL-0326; TL-0674 Bảng 2.2.",
+  "Số liệu thiết kế: testosterone 8,8 (mẫu trạm y tế, ngoài ca), 9,1 và 12,4 nmol/L (đổi sang ng/dL nhân 28,84); fT tính theo công thức Vermeulen do người biên soạn tự tính từ SHBG và albumin (không phải kết quả của tài liệu). Mức tăng 3,3 nmol/L cao hơn mức 1–2 nmol/L của EAU, đã ghi rõ trong ca.",
+  "Mâu thuẫn dùng lại (đã có trong sổ, ca đầu TN-0441): mục 1 ngưỡng testosterone, mục 2 khởi testosterone ngay hay lối sống trước, mục 4 PSA (ghi cả hai cách trong ca). Mục 3 Hct không áp dụng (không khởi thuốc). Xem TN-0434_mau_thuan.md.",
+  "Chỗ thiếu tài liệu: mức bia an toàn; số giờ ngủ khuyến cáo; số lần rửa mũi; cách ngưng dần thuốc nhỏ mũi; lịch đo lại testosterone khi đã khỏi; chế phẩm testosterone lưu hành và giá tại Việt Nam; giá xét nghiệm lấy từ danh mục app.",
+  "Thuyên tắc phổi 0,9% so với 0,5% (TRAVERSE) lấy từ EAU 2026 mục 3.5.6, đoạn về huyết khối tĩnh mạch; thử nghiệm mẹ TRAVERSE (NEJM 2023;389:107) chỉ đọc qua EAU 2026."
+ ]
+}
