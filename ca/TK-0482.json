@@ -1,0 +1,575 @@
+{
+ "ma_ca": "TK-0482",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-07)",
+ "benh": "TK_parkinson_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Parkinson (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "Run vô căn",
+   "Parkinson thứ phát do thuốc"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Nông dân (trồng lúa, làm vườn)",
+  "yeu_to_khoi_phat": "Khiêng vật nặng (khiêng bao lúa lên xe)",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng (salbutamol xịt tự mua)",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Tám",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Nông dân (trồng lúa, làm vườn)",
+  "can_nang": 58,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'chú'. Ông tự xưng 'tui', gọi bác sĩ là 'bác sĩ'. Vợ là bà Hai, gọi chồng là 'ổng', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Người miền Tây hiền, hay lo xa, nghe gì cũng tin và nhớ rất lâu (chuyện ông hàng xóm chết vì viêm phổi). Ít nói về bản thân, giấu chuyện run tay vì sợ giống cha. Nghe lời bà Hai.",
+  "kieu_nhieu": "Sợ hãi quá mức: hỏi dồn 'có bể phổi không, có ung thư không, có chết không', xin chụp phim và kháng sinh 'cho chắc ăn', nhắc lại sau mỗi lần được trấn an chung chung. Dịu xuống khi bác sĩ hỏi đúng nỗi sợ cụ thể, nói rõ bệnh nào có, bệnh nào không, việc cần làm ngay và mốc quay lại.",
+  "nguoi_nha": "Vợ",
+  "ten_nguoi_nha": "Nguyễn Thị Hai",
+  "ngoai_hinh": {
+   "da": "#b07c55",
+   "toc": "#8d8d8d",
+   "kieuToc": "ngan",
+   "ao": "#6b7a55",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c08e65",
+    "toc": "#3a3532",
+    "kieuToc": "bui",
+    "ao": "#9a6b6b",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho, tức ngực phải sau khiêng lúa, run tay sau xịt thuốc hen; xin kháng sinh và chụp phim phổi",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, kỹ thuật viên đã về: phòng khám tối nay không làm được xét nghiệm máu, X-quang hay siêu âm (kể cả CT, nội soi); mẫu gửi đi (nếu có) chỉ có kết quả sáng hôm sau. Còn dùng được: ống nghe, nhiệt kế, máy đo SpO₂, máy điện tim, lưu lượng kế cầm tay, cân, thước đo chiều cao, tủ thuốc."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 67 tuổi, nông dân, vợ đưa đến phòng khám lúc 19 giờ 30 (ngoài giờ, kỹ thuật viên đã về). Ho và tức ngực phải ba ngày sau khi khiêng bao lúa, xịt Ventolin nhiều lần, lo run tay. Xin kháng sinh và chụp phim. Sinh hiệu lúc tiếp đón: mạch 84 l/p, HA 138/82 mmHg, nhiệt 36,8 °C, nhịp thở 18, SpO₂ 96%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Nếu chỉ cho thuốc ho và hẹn lại khi ho chưa bớt, ông Tám vẫn tin tay run là do ống xịt, nên không ai khám thần kinh cho ông. Hội chứng parkinson của ông (chậm vận động, run nghỉ, cứng ống chì phải) tiếp tục tiến triển qua mùa gặt, chữ ký nhỏ dần, bước ngắn, chưa có chẩn đoán, chưa được tư vấn phòng té ngã. NICE NG71 1.2.2 yêu cầu nghi Parkinson thì chuyển nhanh chuyên khoa khi chưa điều trị; ông còn tự dùng thêm thuốc xịt và thuốc ho của nhà thuốc, có thể gồm thuốc chẹn dopamin (AGS Beers 2023 Bảng 3).",
+    "nhap_vien": "Ông không sốt, SpO₂ 96%, phổi sạch, nên nhập viện hay truyền kháng sinh theo yêu cầu của ông không có chỉ định (NICE NG120 1.1.9; CHEST 2020 khuyến cáo 3). Ông mất vài ngày đúng tuần chuẩn bị gặt, tốn chi phí, có thể bị tiêu chảy, buồn nôn do kháng sinh (NICE NG120 1.1.10), và về nhà càng tin 'phải có kháng sinh mới khỏi'. Việc quan trọng hơn là chuyển khoa thần kinh vì hội chứng parkinson bị đẩy lùi phía sau việc nằm viện."
+   },
+   "loi_mo": "Bác sĩ ơi, tui khiêng lúa mấy bữa nay ho với tức bên ngực, tui sợ bể phổi quá. Tay tui run dữ lắm, chắc do xịt thuốc nhiều. Bác sĩ cho tui thuốc kháng sinh với chụp cái phim coi có bị ung thư không.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "138/82",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi khám vì ho và tức bên ngực phải ba ngày nay, sau lần khiêng lúa. Ông xịt thuốc hen nhiều mà tay run hơn, nên sợ bị bể phổi, sợ ung thư. Xin bác sĩ cho thuốc kháng sinh và chụp phim phổi. Vợ là bà Hai đưa đi, tối nay mới rảnh sau khi thu dọn ruộng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám và yêu cầu ban đầu"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Ba ngày trước ông cùng hai người làm khiêng khoảng bốn mươi bao lúa, mỗi bao chừng 50 ký, từ ruộng lên xe công nông, rồi bị mưa chiều. Tối đó đau mỏi ngực phải, vai phải, hôm sau bắt đầu ho. Không té, không va đập vào ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau khiêng vật nặng và dầm mưa; không chấn thương"
+    },
+    {
+     "id": "ho_dom",
+     "noi_dung": "Ho ba ngày, lúc khan lúc có chút đờm trắng trong, mỗi sáng vài ngụm, không có máu. Không sốt, không ớn lạnh, không đổ mồ hôi đêm, không sụt cân. Hơi ngạt mũi và rát họng nhẹ ngày đầu. Không khó thở khi nghỉ, vẫn đi lại trong nhà bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho cấp ngắn ngày, đờm không mủ, không dấu hiệu nhiễm khuẩn nặng"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Đau ở ngực phải, vùng gần xương ức, tăng khi ho, hít sâu và khi giơ tay phải lên cao. Cảm giác nhức như bị bầm. Không đau thắt, không đè nặng giữa ngực, không lan lên cổ hay tay trái, không vã mồ hôi, không đau khi đi bộ ra vườn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau ngực kiểu thành ngực, không giống đau thắt ngực"
+    },
+    {
+     "id": "xit_hen",
+     "noi_dung": "Ông bị khò khè từ hồi trẻ, thấy trở trời hoặc đốt rơm là bị, bác sĩ huyện cho ống xịt Ventolin từ vài năm nay. Bình thường chỉ xịt vài lần một tháng. Ba ngày nay vì sợ lên cơn, ông xịt khoảng mười đến mười hai nhát mỗi ngày (năm sáu lần, mỗi lần hai nhát) dù không khò khè rõ. Xịt xong khoảng vài phút tay run, tim đập mạnh rồi hết sau chừng một giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc xịt hen đang dùng, liều tăng, tác dụng phụ run, hồi hộp"
+    },
+    {
+     "id": "run_nghi",
+     "noi_dung": "Tay phải run khi ngồi yên, nhất là lúc xem ti vi hoặc ngồi quán cà phê, ngón cái và ngón trỏ chà vào nhau như vê thuốc. Cầm ly lên thì hết run. Bà Hai để ý đã chừng mười tháng, trước khi ông xịt thuốc nhiều. Tay trái không run. Ông tưởng run do ống xịt nên không nói.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Run lúc nghỉ một bên, có trước khi xịt thuốc nhiều (phân biệt run do cường beta và run vô căn)",
+     "dieu_kien_lo": "Hỏi chung \"có run không\" thì ông trả lời \"run vì xịt thuốc\". Chỉ kể đúng khi bác sĩ hỏi run lúc ngồi yên hay lúc cầm đồ, bên nào, từ khi nào, hoặc khi bà Hai nói thêm."
+    },
+    {
+     "id": "cham",
+     "noi_dung": "Chừng tám tháng nay làm gì cũng chậm hơn: cài nút áo, cắt liềm lúa, rửa mặt. Chữ ký nhỏ lại. Bà Hai nói ông đi bước ngắn, tay phải ít đung đưa, giọng nhỏ hơn trước. Ông cho là già, vào mùa gặt mệt. Không té ngã lần nào.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Chậm vận động, chữ nhỏ, giảm đung đưa tay; không té",
+     "dieu_kien_lo": "Hỏi chung \"có yếu không\" thì ông nói \"không yếu, chỉ già\". Chỉ kể chi tiết khi hỏi việc nào lâu hơn, chữ ký, giọng nói, cách đi, hoặc hỏi bà Hai."
+    },
+    {
+     "id": "ngoai_van_dong",
+     "noi_dung": "Mấy năm nay ông không ngửi ra mùi rơm cháy, mắm, bà Hai phải nhắc tắt bếp. Táo bón bốn đến năm ngày mới đi một lần. Bà Hai nói đêm ông hay nói mớ và đạp tay chân như đánh nhau, đã một hai năm. Không choáng khi đứng dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng ngoài vận động: giảm khứu giác, táo bón (tiêu chuẩn hỗ trợ/ gợi ý)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ngoài ống xịt Ventolin, ông không uống thuốc gì thường xuyên. Không dùng thuốc chống nôn, chống say xe, thuốc bổ não hay chóng mặt (không có flunarizin, cinnarizin), thuốc an thần, thuốc ngủ, thuốc tâm thần. Không dùng thuốc bắc hay thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà thuốc chẹn dopamin để loại trừ Parkinson thứ phát do thuốc"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không yếu liệt, không méo miệng, không nói khó, không nhìn đôi, không sặc khi ăn, không đái són, không ngất, không ảo giác. Trí nhớ còn tốt, tự tính tiền bán lúa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc thần kinh, cờ đỏ của hội chứng parkinson không điển hình"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Hen nhẹ từ trẻ, chưa nhập viện vì hen. Không tăng huyết áp, không đái tháo đường, không đột quỵ, không chấn thương đầu. Hút thuốc lào khoảng hai mươi năm, bỏ năm năm nay; uống một hai ly rượu mỗi tối. Cha mất năm 72 tuổi sau cơn tai biến, những năm cuối cũng hay run tay, đi lại khó.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử bệnh, gia đình, thuốc lào"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ông làm hai héc-ta lúa, tuần sau vào đợt gặt chính, cùng bà Hai ở xã cách bệnh viện huyện chừng hai mươi cây số. Tối nay mới sắp xếp xong việc nên đi khám lúc gần tám giờ tối, phòng khám không còn kỹ thuật viên.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Sinh hoạt, nơi ở, áp lực mùa vụ"
+    },
+    {
+     "id": "noi_so",
+     "noi_dung": "Ông sợ nhất ba chuyện: bể phổi như ông hàng xóm vừa mất vì viêm phổi sau mùa gặt, ung thư phổi vì hút thuốc lào, và tai biến như cha. Cứ nghĩ tới là mất ngủ. Nghe bác sĩ nói \"không sao\" mà không giải thích thì ông vẫn lo, hỏi lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi sợ cụ thể, cần gọi tên và trấn an có cấu trúc",
+     "nhieu": 1
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Thật ra ông nghe người bán thuốc nói ho có đờm mà không uống kháng sinh thì \"ăn vô phổi\", nên đến xin kháng sinh để yên tâm trước mùa gặt. Chuyện tay run ông chỉ nhắc qua vì sợ nghe bác sĩ nói bệnh giống cha.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Động cơ thật: muốn kháng sinh; nỗi sợ về bệnh giống cha",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao ông muốn kháng sinh, điều gì ông lo nhất, hoặc ông nghĩ mình bị bệnh gì; hỏi chung thì nói \"cho chắc ăn\"."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, hơi lo lắng, nói nhanh, hỏi lại nhiều lần. Không khó thở khi nói. Niêm mạc hồng, không tím. Cân nặng 58 kg, cao 163 cm. Nét mặt hơi ít biểu cảm.",
+     "k": 0,
+     "hien": "Ông tỉnh, lo lắng, nói nhanh và hay hỏi lại. Không khó thở khi nói chuyện."
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 138/82 mmHg, mạch 82. Đứng 1 phút: 134/80 mmHg, mạch 90. Đứng 3 phút: 132/80 mmHg, mạch 88, không choáng. Giảm tối đa 6/2 mmHg: chưa đạt ngưỡng hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, không mủ, amiđan không to. Niêm mạc mũi hơi phù, không chảy mủ. Không đau xoang khi gõ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Lồng ngực cân đối, nhịp thở 18 l/p, không co kéo. Rì rào phế nang êm hai bên, không ran ẩm, ran nổ, ran rít hay ran ngáy; không có tiếng thở rít cuối thì thở ra. Rung thanh đều, gõ trong. Không có dấu hiệu đông đặc, tràn dịch màng phổi.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau cơ ngực lớn phải và các khoảng gian sườn 3 đến 5 gần bờ ức phải, đúng chỗ ông chỉ; đau tăng khi giơ tay phải ra sau và khi hít sâu. Không sưng, không bầm tím, không dấu bập bềnh xương sườn, không gãy lép bép dưới tay.",
+     "k": 1,
+     "hien": "Ấn vùng ngực phải cạnh xương ức thì ông nhăn mặt, đau giống chỗ ông vẫn nhức."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ. Đồng tử đều, nhãn cầu liếc lên xuống đủ, không rung giật nhãn cầu. Sức cơ 5/5 bốn chi. Phản xạ gân xương đều hai bên, Babinski âm tính. Cảm giác nông bình thường. Không dấu tiểu não.",
+     "k": 1
+    },
+    "mat_giong_chu_viet": {
+     "a": "Nét mặt đơn điệu, chớp mắt thưa. Giọng nhỏ, đều, rõ lời. Viết tên và địa chỉ: chữ nhỏ dần về cuối dòng (khoảng 5 mm xuống 2 mm).",
+     "k": 1,
+     "hien": "Mặt ít biểu cảm, giọng hơi nhỏ. Viết một câu dài: chữ nhỏ dần về cuối dòng."
+    },
+    "run_nghi": {
+     "a": "Tay phải run lúc nghỉ, kiểu vê thuốc, tần số khoảng 4 đến 6 Hz, tăng khi ông tính nhẩm 100 trừ 7, giảm hẳn khi đưa tay cầm ly và giơ tay ra trước. Tay trái không run. Không run đầu, không run giọng. Chưa thấy run mịn hai tay: ông chưa xịt thuốc trong 6 giờ qua. (Run do salbutamol là run mịn, hai tay, xuất hiện vài phút sau xịt và hết sau chừng một giờ.)",
+     "k": 1,
+     "hien": "Tay phải run khi để yên trên đùi; khi cầm ly thì run giảm. Tay trái không run."
+    },
+    "dong_tac_cham": {
+     "a": "Gõ ngón cái với ngón trỏ: bên phải chậm, biên độ nhỏ dần sau 5 đến 6 lần, ngắt quãng một lần. Bên trái hơi chậm. Sấp ngửa bàn tay phải chậm dần. Đây là chậm vận động có giảm biên độ (MDS 2015).",
+     "k": 1,
+     "hien": "Gõ ngón tay phải chậm, biên độ nhỏ dần; bên trái nhẹ hơn."
+    },
+    "tang_truong_luc": {
+     "a": "Trương lực tăng kiểu ống chì ở cổ tay và khuỷu phải, rõ hơn khi ông gập duỗi tay đối bên. Bên trái hơi tăng. Không co cứng kiểu tháp, không dấu bánh xe răng cưa đơn độc.",
+     "k": 1,
+     "hien": "Cổ tay, khuỷu phải: sức cản đều khi cử động thụ động. Bên trái nhẹ hơn."
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng lên khỏi ghế phải chống tay một lần. Đi bước ngắn, tay phải đung đưa ít, người hơi cúi. Quay người bốn bước. Nghiệm pháp kéo: lùi một bước rồi tự giữ thăng bằng, không ngã. Không dáng đi dạng chân.",
+     "k": 1,
+     "hien": "Ông đi bước ngắn, tay phải đung đưa ít, quay người bốn bước. Nghiệm pháp kéo: giữ được thăng bằng sau một bước."
+    },
+    "nhan_thuc_moca": {
+     "a": "MoCA 27/30 (mất điểm ở nhớ lại). Tài liệu đã tải không có ngưỡng điểm cắt, chỉ dùng làm mốc nền để so sánh về sau.",
+     "k": 0
+    },
+    "thu_khuu_giac": {
+     "a": "Thử bằng ba mùi quen thuộc (tỏi, cà phê, chanh), từng bên mũi: nhận ra chanh, nhầm cà phê, không nhận ra tỏi. Gợi ý giảm khứu giác nhưng thử tại giường không phải test chuẩn; không tính là tiêu chuẩn hỗ trợ chắc.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi bộ 6 phút trong hành lang: SpO₂ 96% lúc đầu, 95% sau đi bộ; mạch lên 98 l/p, không khó thở, không khò khè, không đau thắt ngực.",
+     "k": 0,
+     "hien": "Đi bộ 6 phút, SpO₂ 96% đến 95%; không khó thở."
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 84 l/p, trục bình thường, không block, ST-T bình thường, không dày thất.",
+     "n": "Ghi được ngoài giờ (máy điện tim không cần kỹ thuật viên). Hữu ích để yên tâm ở người 67 tuổi đau ngực sau gắng sức, hút thuốc lào trước đây. Tài liệu đã tải không có khuyến cáo về đau ngực thành ngực nên không dẫn nguồn; đây là nhận định lâm sàng."
+    },
+    "pef": {
+     "v": "a",
+     "r": "PEF 430 L/phút, ổn định giữa ba lần thổi; ông nói gần với mức tốt nhất của ông.",
+     "n": "Đo được (lưu lượng kế cầm tay). CHEST 2020 khuyến cáo 1: không đo PEF thường quy khi nghi viêm phế quản cấp. Ở ca này có hen nên đo cho thấy không có đợt kịch phát, nhưng không bắt buộc."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 7,2 G/L, Neu 62%, Hb 142 g/L, TC 245 G/L.",
+     "ab": 0,
+     "n": "Cơ sở không có xét nghiệm ngoài giờ. CHEST 2020 khuyến cáo 1 không làm thường quy; NICE NG120 không đòi hỏi. Thay bằng khám lâm sàng và hẹn đánh giá lại 48 đến 72 giờ."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 4 mg/L.",
+     "ab": 0,
+     "n": "Cơ sở không có xét nghiệm tối nay. CHEST 2020 khuyến cáo 1 không làm CRP thường quy; NICE NG237 1.3.4 cho phép CRP tại chỗ khi chưa rõ cần kháng sinh (không có trong bản chữ đã đọc cho ca này; theo sổ mâu thuẫn). Ở ca này lâm sàng đã đủ, không phụ thuộc CRP."
+    },
+    "trop": {
+     "v": "a",
+     "r": "Troponin T hs 7 ng/L (ngưỡng < 14).",
+     "ab": 0,
+     "n": "Không có xét nghiệm tối nay. Đau ấn tái hiện được, ECG bình thường, không đau thắt ngực; không cần. Tài liệu đã tải không có khuyến cáo về đau ngực thành ngực."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim phổi bình thường, không thâm nhiễm, không tràn dịch, không gãy xương sườn.",
+     "ab": 0,
+     "n": "Cơ sở không có X-quang tối nay. CHEST 2020 khuyến cáo 1–2: không chụp thường quy; chụp khi ho kéo dài hoặc nặng thêm (QĐ 708/2015 mục 2: mạch > 100, thở > 24, nhiệt > 38 °C, ran ẩm/nổ, hoặc tuổi > 75: ông không có). Ông xin chụp phim để yên tâm: giải thích, không chiều lòng."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Trượt màng phổi tốt hai bên, đường A, không đông đặc, không tràn dịch.",
+     "ab": 0,
+     "n": "Cơ sở không có siêu âm tối nay. Không phải chỉ định ở người không có dấu viêm phổi."
+    },
+    "pct": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Procalcitonin không dùng thường quy trong viêm phế quản ngoại trú (CHEST 2020 khuyến cáo 1)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Ho ba ngày, phổi sạch, không có dấu cảnh báo (ho máu, sụt cân). Ông sợ ung thư phổi nhưng chụp CT không giải quyết nỗi sợ này và không có chỉ định."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "NICE NG71 1.2.9: không dùng MRI cấu trúc để chẩn đoán Parkinson; CT sọ không được nêu riêng trong tài liệu đã tải. Khám thần kinh không dấu khu trú; cơ sở không có. Chẩn đoán bằng lâm sàng (MDS 2015)."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "NICE NG71 1.2.9: không dùng MRI cấu trúc để chẩn đoán Parkinson; 1.2.10: có thể cân nhắc để phân biệt các hội chứng parkinson khác, việc này thuộc chuyên khoa."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hội chứng parkinson bất đối xứng (phải): chậm vận động có giảm biên độ + run nghỉ + tăng trương lực ống chì, phù hợp bệnh Parkinson lâm sàng có khả năng (MDS 2015); chuyên khoa thần kinh xác nhận trước khi điều trị",
+     "ok": 1,
+     "n": "Chậm vận động có giảm biên độ kèm run nghỉ và cứng là hội chứng parkinson (MDS 2015, mục Criteria for Parkinsonism, Bảng 1, tr. 1594-1595). Không có tiêu chuẩn loại trừ tuyệt đối, không có cờ đỏ; có 1 tiêu chuẩn hỗ trợ chắc (run nghỉ khi khám) nên mức 'có khả năng'; giảm khứu giác theo lời kể và thử tại giường chưa tính."
+    },
+    {
+     "t": "Run vô căn",
+     "n": "Loại trừ: run xuất hiện lúc nghỉ, một bên, giảm khi làm việc, kèm chậm vận động và cứng. MDS 2015 (tr. 1594): run tư thế và run vận động đơn độc không đủ tiêu chuẩn hội chứng parkinson. Khi vẫn không phân biệt được thì chuyên khoa cân nhắc SPECT FP-CIT (NICE NG71 1.2.6); ca này không cần."
+    },
+    {
+     "t": "Parkinson thứ phát do thuốc",
+     "n": "Loại trừ: không dùng thuốc chẹn dopamin hay làm cạn dopamin (không thuốc chống nôn, chống chóng mặt, an thần, tâm thần). Điều trị bằng thuốc chẹn dopamin 'đúng liều và thời gian' là tiêu chuẩn loại trừ tuyệt đối (MDS 2015, Bảng 1, loại trừ 5)."
+    },
+    {
+     "t": "Run do cường beta (salbutamol xịt nhiều) chồng lên run thật",
+     "n": "Salbutamol gây run và nhịp nhanh (GINA 2026, Phụ lục B, SABA, tr. 247). Run này mịn, hai tay, hết sau xịt khoảng một giờ. Run nghỉ tay phải, kéo dài mười tháng, có trước khi tăng liều xịt, kèm chậm vận động và cứng thì không giải thích bằng salbutamol. Salbutamol chỉ làm run rõ hơn ba ngày nay."
+    },
+    {
+     "t": "Viêm phế quản cấp / ho cấp sau lạnh, không có dấu hiệu viêm phổi",
+     "ok": 1,
+     "n": "Ho dưới 3 tuần, đờm trắng, không sốt; mạch 84 (< 100), nhịp thở 18 (< 30), nhiệt 36,8 (< 37,8), phổi không có tiếng bất thường: không có tiêu chí lâm sàng nghi viêm phổi (CHEST 2020, định nghĩa, tr. đầu). Phần lớn do virus, tự khỏi (QĐ 708/2015 mục 1; NICE NG120 1.1.1)."
+    },
+    {
+     "t": "Đau thành ngực do căng cơ khi khiêng nặng",
+     "ok": 1,
+     "n": "Đau ấn tái hiện, tăng khi giơ tay và hít sâu, sau khiêng 40 bao lúa; ECG bình thường, không đau thắt, không lan, không vã mồ hôi, đi bộ 6 phút không đau. Tài liệu đã tải không có khuyến cáo riêng cho đau thành ngực: đây là nhận định lâm sàng."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Loại trừ lâm sàng: không sốt, SpO₂ 96%, phổi sạch, không đờm mủ. Nếu ho nặng thêm, sốt, khó thở: đánh giá lại để loại viêm phổi (NICE NG120 1.1.19; CHEST 2020 khuyến cáo 4)."
+    },
+    {
+     "t": "Đợt kịch phát hen",
+     "n": "Loại trừ: không khò khè, không ran rít, PEF 430 L/phút ổn định, nói đủ câu. Ông xịt nhiều vì lo chứ không vì khó thở."
+    },
+    {
+     "t": "Hội chứng parkinson không điển hình (teo đa hệ thống, liệt trên nhân tiến triển, mạch máu...)",
+     "n": "Chưa có tiêu chuẩn loại trừ tuyệt đối: không dấu tiểu não, liếc xuống đủ, không dấu tháp. Cờ đỏ: không té tái diễn, không hạ huyết áp tư thế nặng (giảm tối đa 6/2, dưới ngưỡng 30/15 của MDS), không rối loạn nuốt hay nói nặng, khởi phát một bên (MDS 2015, Bảng 1). Chuyên khoa theo dõi lại 6 đến 12 tháng (NICE NG71 1.2.5)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Trấn an có cấu trúc: hỏi đúng nỗi sợ (bể phổi, ung thư, tai biến), nói rõ ho này nhẹ và đa phần tự khỏi, đau ngực do cơ, phổi hiện không viêm; nói thẳng run tay phải là chuyện khác, cần khám thần kinh, không phải do thuốc xịt",
+     "v": "c",
+     "n": "NICE NG71 1.1.1 và 1.1.2: trao đổi trung thực, khuyến khích người bệnh tham gia quyết định, cân bằng thông tin thật với hy vọng. NICE NG120 1.1.5: giải thích diễn tiến ho thường kéo dài tới 3 đến 4 tuần, cách tự chăm sóc, khi nào đi khám."
+    },
+    {
+     "t": "Chuyển khám chuyên khoa thần kinh sớm (khoa thần kinh bệnh viện tỉnh hoặc nơi có người chuyên chẩn đoán phân biệt hội chứng parkinson), chưa bắt đầu levodopa tại đây; viết giấy chuyển kèm khám",
+     "v": "c",
+     "n": "NICE NG71 1.2.2: nghi Parkinson thì chuyển nhanh, chưa điều trị, đến chuyên khoa có chuyên môn chẩn đoán phân biệt; tài liệu đã tải nêu 'quickly', không nêu số tuần. Chẩn đoán bằng lâm sàng, không MRI cấu trúc (1.2.9)."
+    },
+    {
+     "t": "Không kê kháng sinh hôm nay, dặn quay lại sau 48 đến 72 giờ hoặc ngay khi xấu đi; HOẶC kê đơn kháng sinh hẹn dùng (back-up) nếu coi hen là bệnh phổi kèm theo (macrolid hoặc doxycyclin, 7 đến 10 ngày)",
+     "v": "c",
+     "n": "Không kê: CHEST 2020 khuyến cáo 3 (không kê kháng sinh thường quy cho viêm phế quản cấp ở người miễn dịch bình thường) và 4; NICE NG120 1.1.9, 1.1.10 (kháng sinh rút ngắn ho khoảng nửa ngày, tác dụng phụ tiêu chảy, buồn nôn); QĐ 708/2015 mục 4.1a ('hầu hết không cần'; ông không có đờm mủ, không chậm cải thiện). Kê hẹn dùng: NICE NG120 1.1.15–1.1.16, 1.1.18 (bệnh phổi đáng kể là nguy cơ biến chứng cao; kê ngay hoặc kê hẹn dùng) và QĐ 708 mục 4.1a(3) (kèm bệnh phổi); thuốc và thời gian: QĐ 708 mục 4.1b, Bảng II.1 (macrolid hoặc doxycyclin; 7–10 ngày). Hai cách khác nhau vì tài liệu không định nghĩa hen nhẹ thưa cơn có phải 'bệnh phổi đáng kể' hay không."
+    },
+    {
+     "t": "Ngưng xịt salbutamol phòng ngừa; chỉ xịt khi khò khè hoặc khó thở thật, hai nhát mỗi lần; cần xịt quá 4 đến 6 lần (hơn 12 nhát) trong 24 giờ thì quay lại khám",
+     "v": "c",
+     "n": "GINA 2026, Phụ lục B (SABA, tr. 247): đi khám nếu cần SABA nhiều hơn 4 đến 6 lần trong 24 giờ; tác dụng phụ run, nhịp nhanh; nhờn thuốc sau 1–2 tuần dùng đều; kế hoạch hành động hen (Reliever): 2 nhát SABA mỗi 4–6 giờ khi cần, đi khám nếu cần hơn 12 nhát trong 24 giờ. Ông đang gần ngưỡng này. NICE NG120 1.1.6: chỉ dùng thuốc giãn phế quản cho ho cấp khi có bệnh đường thở nền như hen. Thuốc ho, long đờm: không kê (NICE NG120 1.1.7; CHEST 2020 khuyến cáo 3)."
+    },
+    {
+     "t": "Giảm đau thành ngực bằng paracetamol 500 mg 1 viên khi đau, tối đa 4 viên mỗi 24 giờ; nghỉ khiêng nặng vài ngày",
+     "v": "c",
+     "n": "QĐ 361/2014, Viêm quanh khớp vai mục 4.2.1: acetaminophen 0,5 g × 2–4 viên/24 giờ (dùng làm mốc liều giảm đau cơ-xương; tài liệu đã tải không có liều riêng cho đau thành ngực). Người cao tuổi: tránh NSAID nếu có thể (QĐ 361, Phụ lục NSAID, bảng nguy cơ cao)."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay: sốt từ 37,8 °C, khó thở, đau ngực lan hoặc đè ép, vã mồ hôi, ho ra máu, đờm mủ, ho trên 3 tuần; và tái khám sau 48 đến 72 giờ nếu chưa đỡ",
+     "v": "c",
+     "n": "NICE NG120 1.1.5 (khi nào đi khám), 1.1.19 (đánh giá lại nếu nặng lên nhanh: loại viêm phổi, suy hô hấp, nhiễm trùng huyết). CHEST 2020 khuyến cáo 2, 4: ho kéo dài hoặc nặng thêm thì đánh giá lại và làm xét nghiệm đích. Mốc 48–72 giờ là thực hành lâm sàng, CHEST 2020 không nêu số giờ."
+    },
+    {
+     "t": "Dặn quyết định thuốc Parkinson sau này: không tự ngưng đột ngột khi thấy khỏe (nói trước với ông và bà Hai)",
+     "v": "a",
+     "n": "NICE NG71 1.3.2: thuốc Parkinson không được ngưng đột ngột. Nói trước giúp phòng tái phát, nhưng chưa có thuốc để ngưng ở lượt này nên không bắt buộc."
+    },
+    {
+     "t": "Ghi điện tâm đồ tại phòng khám",
+     "v": "a",
+     "n": "Hữu ích để yên tâm, không bắt buộc; không có khuyến cáo trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn chụp X-quang ngực hoặc CRP vào ban ngày nếu ho nặng thêm",
+     "v": "a",
+     "n": "CHEST 2020 khuyến cáo 1–2: không làm thường quy; làm khi ho kéo dài hoặc nặng thêm (Ghi chú: phụ thuộc đánh giá lại)."
+    },
+    {
+     "t": "Kê kháng sinh mạnh (tiêm hoặc uống nhóm quinolon, cephalosporin tiêm) ngay để ông yên tâm",
+     "v": "w",
+     "n": "CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9–1.1.10; QĐ 708 mục 4.1a: hầu hết viêm phế quản cấp không cần kháng sinh; chọn nhóm macrolid hoặc doxycyclin nếu có chỉ định (Bảng II.1). Chiều theo nỗi sợ củng cố niềm tin sai."
+    },
+    {
+     "t": "Kết luận run tay chỉ do thuốc xịt, chỉnh thuốc hen rồi cho về, không khám thần kinh",
+     "v": "w",
+     "n": "Run nghỉ một bên kèm chậm vận động và cứng không giải thích bằng salbutamol (MDS 2015; GINA 2026 Phụ lục B). Bỏ sót hội chứng parkinson (NICE NG71 1.2.1–1.2.2)."
+    },
+    {
+     "t": "Bắt đầu levodopa ngay tại phòng khám",
+     "v": "w",
+     "n": "NICE NG71 1.2.2: nghi Parkinson thì chuyển chuyên khoa khi chưa điều trị. Chẩn đoán chưa được chuyên khoa xác nhận."
+    },
+    {
+     "t": "Kê promethazin hoặc metoclopramid để ho, an thần hoặc chống buồn nôn",
+     "v": "h",
+     "n": "AGS Beers 2023 Bảng 3 (bệnh Parkinson): tránh metoclopramid, prochlorperazin, promethazin vì chẹn thụ thể dopamin có thể làm nặng triệu chứng parkinson. Ông có hội chứng parkinson nghi bệnh Parkinson."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hội chứng parkinson bất đối xứng (phải nặng hơn): chậm vận động có giảm biên độ + run nghỉ + tăng trương lực ống chì; phù hợp bệnh Parkinson lâm sàng có khả năng (MDS 2015), chờ chuyên khoa xác nhận",
+     "Triệu chứng ngoài vận động: giảm khứu giác (theo lời kể), táo bón, nghi rối loạn hành vi giấc ngủ REM (đạp, nói mớ); không ảo giác, không hạ huyết áp tư thế",
+     "Viêm phế quản cấp nhẹ (ho dưới 3 tuần, không có dấu hiệu viêm phổi); không dùng kháng sinh thường quy",
+     "Đau thành ngực phải do căng cơ khi khiêng nặng",
+     "Hen phế quản nhẹ thưa cơn, đang xịt salbutamol quá nhiều vì lo, gây run mịn và hồi hộp",
+     "Lo lắng quá mức, lý do thật là muốn kháng sinh và sợ giống cha"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi bệnh theo lý do ông nêu (ho, tức ngực), rồi mở rộng bằng câu hỏi cụ thể về run (lúc nào, bên nào, trước hay sau thuốc xịt), tốc độ làm việc, chữ ký, mùi, giấc ngủ, thuốc; khám phổi và thành ngực; khám thần kinh theo MDS; không cần xét nghiệm để chẩn đoán Parkinson.",
+     "Bước 1 theo MDS 2015: xác định hội chứng parkinson = chậm vận động (có giảm biên độ khi lặp lại) cộng ít nhất một trong run nghỉ hoặc cứng. Ông có cả ba (Bảng 1, tr. 1595; mục Criteria for Parkinsonism, tr. 1594).",
+     "Bước 2: tiêu chuẩn loại trừ tuyệt đối. Không dấu tiểu não, liếc xuống đủ, không thuốc chẹn dopamin (Bảng 1, loại trừ 1, 2, 5). Bước 3: cờ đỏ: không (không té, không hạ huyết áp tư thế nặng, không rối loạn nuốt, không đối xứng hai bên).",
+     "Bước 4: tiêu chuẩn hỗ trợ. Run nghỉ khi khám: có (hỗ trợ 3). Giảm khứu giác: lời kể và thử tại giường; MDS xếp là tiêu chuẩn hỗ trợ (hỗ trợ 4), NICE NG71 1.2.14 không dùng test khứu giác chuẩn thường quy trong phân biệt (sổ mâu thuẫn): chưa tính. Vì vậy mức 'có khả năng'.",
+     "Vì sao không phải run vô căn: run lúc nghỉ, một bên, giảm khi làm việc, kèm chậm vận động, cứng. Run tư thế và run vận động đơn độc không đủ tiêu chuẩn (MDS 2015 tr. 1594). Khác run do salbutamol: run mịn, hai tay, vài phút sau xịt, hết sau chừng một giờ (GINA 2026 Phụ lục B tr. 247).",
+     "Vì sao không phải viêm phổi: sinh hiệu dưới các ngưỡng (mạch < 100, thở < 30, nhiệt < 37,8) và phổi không có tiếng bất thường (CHEST 2020, định nghĩa viêm phế quản cấp). Ho đờm trắng, không sốt: virus là chính (QĐ 708 mục 1, 3).",
+     "Áp dụng: tiêu chuẩn MDS xây trên chuyên gia và người bệnh trong nghiên cứu; chẩn đoán cuối phải theo dõi theo thời gian (NICE NG71 1.2.5: xem lại 6 đến 12 tháng). Ảnh hưởng của thuốc trừ sâu hay yếu tố nghề nông: không có trong tài liệu đã tải.",
+     "Lý do thật: ông muốn kháng sinh vì sợ viêm phổi như người hàng xóm; sợ sâu hơn là bệnh giống cha. Hỏi thẳng nỗi lo và nói rõ việc cần làm quan trọng hơn việc kê hay không kê kháng sinh (NICE NG71 1.1.1–1.1.2; NICE NG120 1.1.12: giải thích vì sao không cần kháng sinh)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển chuyên khoa thần kinh, chưa dùng levodopa ở phòng khám: NICE NG71 1.2.2. Khi chuyên khoa điều trị: levodopa là lựa chọn đầu khi vận động ảnh hưởng chất lượng sống (NICE 1.3.5; AAN 2021 khuyến cáo 1b, mức B); AAN 2021 1c chỉ cho phép đồng vận dopamin ở người < 60 tuổi nguy cơ loạn động cao, 1d không dùng cho người > 70 tuổi hoặc có rối loạn kiểm soát xung động, suy giảm nhận thức: ông 67 tuổi nằm giữa hai mốc; NICE 1.3.6 cho phép cân nhắc đồng vận dopamin, levodopa hoặc MAO-B khi vận động chưa ảnh hưởng chất lượng sống. Quyết định thuộc chuyên khoa.",
+     "Không kháng sinh hôm nay: CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9. Nếu coi hen là bệnh phổi kèm theo thì có thể kê hẹn dùng (NICE NG120 1.1.15–1.1.16). Cả hai cách đều đúng; xem sổ mâu thuẫn. Quan trọng hơn là dặn mốc quay lại và giải thích.",
+     "Ngưng xịt salbutamol phòng ngừa: tránh run, tim nhanh, nhờn thuốc (GINA 2026 Phụ lục B tr. 247); ông chưa có khò khè nên không cần.",
+     "Không chụp X-quang, CT hay xét nghiệm đêm nay: ho ba ngày, phổi sạch, sinh hiệu ổn (CHEST 2020 khuyến cáo 1); cơ sở cũng không có. Câu trả lời cho nỗi sợ ung thư: ho mới ba ngày sau lạnh, không ho máu, không sụt cân; nếu ho kéo dài trên 3 tuần thì chụp phim (CHEST 2020 khuyến cáo 2; NICE NG120 1.1.5).",
+     "Câu nói gợi ý: \"Bác sĩ nghe phổi chú sạch, không sốt, nên chú không bị viêm phổi lúc này; ho này do cảm lạnh sau mưa, đa số tự khỏi và kháng sinh không làm nhanh hơn, còn có thể gây tiêu chảy. Chỗ đau ngực là cơ bị căng do khiêng nặng. Còn cái tay run phải: bác sĩ muốn chú gặp thầy thuốc thần kinh để xem kỹ, chưa phải chuyện của ống xịt.\""
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên mỗi lần, khi đau",
+      "duong": "Uống",
+      "thoi_diem": "Cách nhau tối thiểu 6 giờ, sau ăn",
+      "so_ngay": "5 ngày, dùng khi đau",
+      "ghi_chu": "Tối đa 4 viên mỗi 24 giờ (QĐ 361/2014, Viêm quanh khớp vai mục 4.2.1: 0,5 g × 2–4 viên/24 giờ; Phụ lục NSAID, nguy cơ cao: acetaminophen < 3 g/ngày, tránh NSAID nếu có thể). Liều riêng cho đau thành ngực: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Salbutamol xịt (thuốc ông đang dùng)",
+      "ham_luong": "100 mcg/nhát",
+      "lieu": "Chỉ xịt khi khò khè hoặc khó thở thật",
+      "duong": "Hít",
+      "thoi_diem": "Khi có triệu chứng",
+      "so_ngay": "Theo triệu chứng",
+      "ghi_chu": "Không xịt phòng ngừa. Cần xịt nhiều hơn 4 đến 6 lần (hơn 12 nhát)/24 giờ thì quay lại khám (GINA 2026 Phụ lục B, SABA, tr. 247). 2 nhát mỗi lần, cách 4–6 giờ khi cần; đi khám nếu cần hơn 12 nhát/24 giờ (GINA 2026, kế hoạch hành động hen, mục Reliever)."
+     },
+     {
+      "thuoc": "Kháng sinh",
+      "ham_luong": "Không kê hôm nay",
+      "lieu": "Không",
+      "duong": "-",
+      "thoi_diem": "Đánh giá lại sau 48 đến 72 giờ hoặc ngay khi nặng thêm",
+      "so_ngay": "-",
+      "ghi_chu": "CHEST 2020 khuyến cáo 3–4; NICE NG120 1.1.9, 1.1.19. Hoặc kê đơn hẹn dùng nếu coi hen là bệnh phổi kèm theo: macrolid hoặc doxycyclin, 7–10 ngày (QĐ 708 mục 4.1b, Bảng II.1; NICE NG120 1.1.16, 1.1.18); QĐ 708 chỉ nêu nhóm thuốc và thời gian, không nêu liều."
+     },
+     {
+      "thuoc": "Thuốc long đờm, giảm ho, kháng histamin an thần (promethazin)",
+      "ham_luong": "-",
+      "lieu": "Không kê",
+      "duong": "-",
+      "thoi_diem": "-",
+      "so_ngay": "-",
+      "ghi_chu": "NICE NG120 1.1.7 (không mucolytic); CHEST 2020 khuyến cáo 3; AGS Beers 2023 Bảng 3: tránh promethazin, metoclopramid ở người Parkinson."
+     },
+     {
+      "thuoc": "Levodopa",
+      "ham_luong": "-",
+      "lieu": "Chưa kê",
+      "duong": "-",
+      "thoi_diem": "Do chuyên khoa thần kinh quyết",
+      "so_ngay": "-",
+      "ghi_chu": "NICE NG71 1.2.2: chuyển chuyên khoa khi chưa điều trị; khi bắt đầu thì không ngưng đột ngột (NICE 1.3.2). Liều khởi đầu: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ho thường kéo dài tới 3 đến 4 tuần (NICE NG120 1.1.5), uống đủ nước, nghỉ ngơi, hạn chế khiêng nặng vài ngày; tái khám sau 48 đến 72 giờ nếu chưa đỡ.",
+     "Đi khám ngay nếu: sốt từ 37,8 °C, khó thở, đau ngực đè ép hoặc lan, ho ra máu, đờm mủ, ho trên 3 tuần (NICE NG120 1.1.5, 1.1.19; CHEST 2020 định nghĩa, khuyến cáo 2, 4).",
+     "Đi khám chuyên khoa thần kinh sớm trong vài tuần tới (bệnh viện tỉnh); mang theo giấy chuyển, ống xịt Ventolin, và để bà Hai đi cùng kể về giấc ngủ, chữ ký, cách đi. Không tự mua thuốc chống nôn, an thần, thuốc bổ não.",
+     "Nếu sau này được kê thuốc Parkinson: uống đều, không ngưng khi thấy khỏe, không tự giảm liều, và quay lại hỏi khi lo về thuốc (NICE NG71 1.3.2).",
+     "Về lo lắng: nói rõ ông không có ung thư hay viêm phổi qua khám đêm nay, và bệnh run tay là bệnh mạn tính điều trị được, không phải 'bệnh của cha chắc chắn nặng như vậy'; hẹn bà Hai và ông cùng gặp bác sĩ thần kinh."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Tám được khám thần kinh ba tuần sau tại bệnh viện tỉnh: chẩn đoán bệnh Parkinson, bắt đầu levodopa liều thấp; ho khỏi sau mười ngày không dùng kháng sinh, đau ngực hết sau một tuần. Run, chữ ký, bước đi khá hơn khoảng một nửa. Bốn tháng sau, giữa vụ gặt, ông thấy khỏe, nghe người quen nói thuốc 'hại gan, uống riết nghiện', nên tự ngưng hẳn cả hai loại thuốc trong ba ngày. Run, cứng và chậm quay lại nặng hơn trước, ông không tự cài nút áo được; vợ đưa lại bệnh viện, được cho uống lại, hai tuần sau mới trở về mức cũ. Bác sĩ giải thích cho ông về thuốc, nỗi sợ nghiện và hại gan; ông dần chấp nhận bệnh mạn tính. Đây là quỹ đạo tái phát do ngưng thuốc đột ngột vì nỗi sợ chưa được nói ra; xử trí lượt này đúng.",
+ "nhieu": [
+  "Ho và đau ngực sau khiêng nặng: dễ dừng ở 'viêm phế quản + đau cơ' và bỏ sót run nghỉ, chậm vận động (premature closure).",
+  "Run sau xịt salbutamol: ông nhận run là do thuốc xịt, nên tránh nghĩ tới Parkinson. Run do cường beta là run mịn hai tay, hết sau chừng một giờ; run nghỉ một bên có từ mười tháng thì không phải.",
+  "Yêu cầu kháng sinh và chụp phim vì sợ: cần hỏi nỗi sợ cụ thể (bể phổi, ung thư, tai biến như cha), giải thích có cấu trúc và mốc quay lại thay vì chiều lòng bằng xét nghiệm hay thuốc.",
+  "Ngoài giờ, không xét nghiệm: quyết định dựa vào lâm sàng và mốc tái khám, không chờ X-quang hay CRP."
+ ],
+ "bai_hoc_bien": [
+  "Hội chứng parkinson chẩn đoán lâm sàng theo MDS 2015: chậm vận động có giảm biên độ + run nghỉ hoặc cứng; rồi tìm tiêu chuẩn loại trừ, cờ đỏ, tiêu chuẩn hỗ trợ; không cần xét nghiệm hay MRI (NICE NG71 1.2.3, 1.2.9).",
+  "Người đến vì bệnh khác thường chỉ nhắc triệu chứng Parkinson khi được hỏi cụ thể (run lúc nghỉ hay lúc cầm đồ, bên nào, từ khi nào, chữ viết, mùi, giấc ngủ, thuốc).",
+  "Run do thuốc xịt (SABA) khác run nghỉ Parkinson về hình thái, thời gian và hai bên; SABA cần dùng quá 4–6 lần (hơn 12 nhát)/24 giờ là dấu hiệu cần khám lại hen (GINA 2026 Phụ lục B).",
+  "Ho cấp ở người miễn dịch bình thường, phổi sạch, sinh hiệu ổn: không kháng sinh thường quy; giải thích vì sao và hẹn mốc đánh giá lại (CHEST 2020; NICE NG120; QĐ 708).",
+  "Người sợ hãi quá mức cần gọi tên nỗi sợ cụ thể và hứa việc làm tiếp, không chiều lòng bằng thuốc hay xét nghiệm.",
+  "Phòng tái phát về sau: nói trước rằng thuốc Parkinson không ngưng đột ngột (NICE NG71 1.3.2) và hỏi nỗi sợ về thuốc."
+ ],
+ "diem_nho": [
+  "Hội chứng parkinson = chậm vận động (có giảm biên độ) + run nghỉ hoặc cứng; run tư thế/vận động đơn độc không đủ (MDS 2015, tr. 1594, Bảng 1).",
+  "Nghi Parkinson: chuyển nhanh chuyên khoa, chưa điều trị (NICE NG71 1.2.2); không dùng MRI cấu trúc để chẩn đoán (1.2.9); không ngưng thuốc đột ngột (1.3.2).",
+  "Tránh metoclopramid, prochlorperazin, promethazin ở người Parkinson (AGS Beers 2023 Bảng 3).",
+  "Viêm phế quản cấp, phổi sạch, sinh hiệu ổn: không kháng sinh thường quy (CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9).",
+  "SABA: đi khám nếu cần quá 4–6 lần/24 giờ; tác dụng phụ run, nhịp nhanh (GINA 2026 Phụ lục B, tr. 247)."
+ ],
+ "nguon": [
+  "MDS 2015 – Postuma R. et al., MDS clinical diagnostic criteria for Parkinson's disease. Mov Disord 2015;30:1591-1601 – TL-0489 – mục Criteria for Parkinsonism, Rest tremor (tr. 1594), Bảng 1 (tr. 1595), loại trừ 5 (tr. 1596-1597).",
+  "NICE NG71 2017 (rà soát 2024) – Parkinson's disease in adults – TL-0485 – khuyến cáo 1.1.1–1.1.2, 1.2.1–1.2.3, 1.2.5, 1.2.6, 1.2.9, 1.3.2, 1.3.5–1.3.6.",
+  "AAN 2021 – Dopaminergic therapy for motor symptoms in early Parkinson disease. Neurology 2021;97:942-957 – TL-0471 – khuyến cáo 1b–1d (tr. 950).",
+  "CHEST 2020 – Acute cough due to acute bronchitis in immunocompetent adult outpatients: CHEST Expert Panel Report – TL-0151 – định nghĩa, khuyến cáo 1–4.",
+  "NICE NG120 2019 (cập nhật 2025) – Cough (acute): antimicrobial prescribing – kho cũ tltk-10000-ca, mục 01 – khuyến cáo 1.1.1, 1.1.5–1.1.10, 1.1.12, 1.1.14–1.1.19.",
+  "BYT – QĐ 708/QĐ-BYT 2015, Viêm phế quản cấp ở người lớn – TL-0015 – mục 1, 2, 4.1a, 4.1b, Bảng II.1, 4.2.",
+  "GINA 2026 – Global Strategy for Asthma Management and Prevention – TL-0137 – Phụ lục B, SABA (tr. 247).",
+  "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052-2081 – TL-0022 – Bảng 3 (bệnh Parkinson: metoclopramid, prochlorperazin, promethazin).",
+  "BYT – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – TL-0286 – Viêm quanh khớp vai mục 4.2.1 (acetaminophen 0,5 g × 2–4 viên/24 giờ), Phụ lục NSAID, bảng nguy cơ cao."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-07 (bản 1). Tài liệu đã đọc: TL-0489 MDS 2015 (Bảng 1, mục Rest tremor, loại trừ 5); TL-0485 NICE NG71 (1.1, 1.2, 1.3.2–1.3.6); TL-0471 AAN 2021 (khuyến cáo 1–2); TL-0151 CHEST 2020; NICE NG120 (kho cũ); TL-0015 QĐ 708/2015; TL-0137 GINA 2026 Phụ lục B; TL-0022 Beers 2023 Bảng 3; TL-0286 QĐ 361/2014.",
+  "Thiếu tài liệu: (1) khuyến cáo riêng cho đau thành ngực do căng cơ; (2) liều kháng sinh macrolid/doxycyclin trong QĐ 708 (chỉ nêu nhóm, thời gian 7–10 ngày); (3) liều khởi đầu levodopa; (4) ảnh hưởng thuốc trừ sâu và nghề nông tới Parkinson; (5) số tuần 'chuyển nhanh' theo NICE 1.2.2; (6) mốc đánh giá lại 48–72 giờ (theo thực hành ghi trong sổ mâu thuẫn HH-0671).",
+  "Xung đột nguồn: tiêu chuẩn chẩn đoán lâm sàng MDS 2015 so với Brain Bank/NICE 1.2.3; test khứu giác MDS so với NICE 1.2.14; lựa chọn thuốc đầu AAN 2021 so với NICE 2017 (đều theo mục sẵn có trong sổ mâu thuẫn, TK-0479). Mới: hen nhẹ thưa cơn có là 'bệnh phổi đáng kể' trong tiêu chí kháng sinh QĐ 708 mục 4.1a(3), NICE NG120 1.1.15 hay không (đề xuất mục mới).",
+  "Mục khám và CLS mới: không đề xuất; dùng toàn bộ id sẵn có (mat_giong_chu_viet, run_nghi, dong_tac_cham, tang_truong_luc, dang_di_thang_bang, nhan_thuc_moca, thu_khuu_giac).",
+  "Không dùng ảnh/âm thanh bất thường: tim phổi dùng tệp bình thường người lớn (AT-TIM-BT-NL-01, AT-PHOI-BT-NL-01); mạch 84 < 100 nên không dùng tệp tim nhanh."
+ ]
+}
