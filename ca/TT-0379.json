@@ -1,0 +1,829 @@
+{
+ "ma_ca": "TT-0379",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-08)",
+ "benh": "TT_roi_loan_luong_cuc_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn lưỡng cực (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "Trầm cảm đơn cực",
+   "Cường giáp"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Nông dân (làm khoảng 1,5 ha lúa và vườn cây ăn trái ở xã cách phòng khám 8 km)",
+  "yeu_to_khoi_phat": "Sau ăn hải sản (bữa đám giỗ nhà, ăn ghẹ và ốc, đau bụng đi lỏng một ngày rồi tự hết)",
+  "thuoc_dang_dung": "Không dùng thuốc nào",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư (cha mất vì ung thư gan 14 tháng trước)"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Sang",
+  "tuoi": 29,
+  "gioi": "Nam",
+  "nghe": "Nông dân: làm khoảng 1,5 ha lúa và vườn cây ăn trái ở xã cách phòng khám 8 km. Vợ bán tạp hóa nhỏ tại nhà; con trai 2 tuổi; có thẻ bảo hiểm y tế hộ nông dân.",
+  "can_nang": 62,
+  "chieu_cao": 168,
+  "xung_ho": "Anh xưng 'tui', gọi bác sĩ là 'bác sĩ'; gọi vợ là 'bả' hoặc 'vợ tui'. Bác sĩ gọi anh là 'anh Sang', gọi vợ là 'chị Hạnh'.",
+  "tinh_cach": "Hiền, ít nói, chịu khó, thật thà; trả lời đúng điều được hỏi và làm theo lời dặn. Đàn ông 'không than', hay giấu chuyện buồn; ngại bị so với người cậu từng nằm bệnh viện tâm thần.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: trả lời thẳng, chịu đi xét nghiệm, ghi lại lời dặn. Chỉ kể điều được hỏi và tin lý do là 'độc hải sản'; không tự kể chuyện lúc 'vui lạ' vì không coi là bệnh. Nếu bác sĩ giải thích vì sao hỏi thì anh kể hết.",
+  "nguoi_nha": "Vợ, chị Lê Thị Hạnh, 27 tuổi, bán tạp hóa. Lượt 1 chị ở nhà trông con; lượt 2 và 3 chị chở anh đến, nhớ rõ ngày giờ, kể khi được hỏi riêng; hiền, hay lo.",
+  "ten_nguoi_nha": "Chị Hạnh (vợ)",
+  "ngoai_hinh": {
+   "da": "#b98a5e",
+   "toc": "#1f1a17",
+   "kieuToc": "ngan",
+   "ao": "#6f7d5a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d0a077",
+    "toc": "#2a2018",
+    "kieuToc": "dai",
+    "ao": "#b5657a",
+    "aoKieu": "thun"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, ăn không ngon, ngủ kém, sụt cân từ sau bữa đám giỗ có ăn hải sản; muốn khám tổng quát và thử máu xem có bệnh nặng không",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 29 tuổi, nông dân, đi xe máy một mình đến phòng khám lúc 8 giờ sáng. Anh nói từ sau bữa đám giỗ có ăn hải sản cách đây khoảng 4 tuần, trong người mệt, ăn không ngon, ngủ kém, xuống cân; anh muốn khám tổng quát và thử máu xem có bệnh nặng không. Anh không dùng thuốc nào. Sinh hiệu lúc tiếp đón: mạch 78 l/p, HA 112/70 mmHg, nhiệt 36,8 °C, nhịp thở 16 l/p, SpO₂ 99%, cân nặng 62 kg, cao 168 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh được nhập khoa nội bệnh viện huyện 'kiểm tra tổng quát': ba ngày làm CT, nội soi, siêu âm đều bình thường, mất ba ngày công và nhiều tiền giữa mùa vụ. Không ai hỏi về tâm trạng, giấc ngủ; anh ra viện vẫn ngủ chập chờn, càng nghĩ bệnh mình 'khó thấy'. Nhập viện sớm dành cho mức nặng, nhất là có ý tưởng tự sát; mức nhẹ điều trị ngoại trú (QĐ 2058/2020 Bài 19 mục 4.1), anh không có ý tưởng tự sát.",
+    "chuyen_tuyen": "Anh được chuyển lên bệnh viện ung bướu tuyến trên để 'tầm soát ung thư'. Đi lại hai ngày, nhiều xét nghiệm tốn kém, tất cả bình thường; khí sắc trầm vẫn không ai nhắc tới nên anh về nhà với nỗi sợ 'còn bệnh chưa tìm ra'. Rối loạn khí sắc do bệnh cơ thể chỉ là một chẩn đoán phân biệt, loại bằng xét nghiệm thường quy trước (QĐ 2058/2020 Bài 19 mục 3.2, 3.3.1)."
+   },
+   "loi_mo": "Chào bác sĩ. Bác sĩ khám tổng quát giùm tui nha. Tháng trước nhà có đám giỗ, tui ăn ghẹ với ốc, về đau bụng đi cầu lỏng một bữa rồi hết. Mà từ đó người tui cứ mệt rã ra, ăn không ngon, đêm ngủ chập chờn rồi thức tờ mờ sáng. Tui sợ còn độc hải sản hay có bệnh gì nặng. Bác sĩ cho tui thử máu, siêu âm coi sao.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "112/70",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khi_sac",
+     "noi_dung": "Khoảng 4 tuần nay anh buồn, nặng nề, ít nói. Không muốn ra ruộng, bỏ đá banh chiều thứ bảy, không thích gì. Mệt cả ngày dù không làm nặng. Khó tập trung (tính tiền công sai hai lần). Thấy mình 'vô dụng'. Buổi sáng nặng hơn buổi chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khí sắc trầm, mất thích thú, giảm năng lượng ≥ 2 tuần, kèm giảm tập trung, tự trọng thấp (QĐ 2058/2020 Bài 20 mục 3.1.1)"
+    },
+    {
+     "id": "ngu_an",
+     "noi_dung": "Ngủ chập chờn, thức lúc 3 đến 4 giờ sáng rồi nằm không ngủ lại được; không ngủ ngày. Ăn ít, mỗi bữa nửa chén cơm; sụt khoảng 3 kg (65 xuống 62 kg) trong 4 tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rối loạn giấc ngủ, thay đổi ngon miệng và cân nặng (QĐ 2058/2020 Bài 20 mục 3.1.1)"
+    },
+    {
+     "id": "ung_thu_lo",
+     "noi_dung": "Cha mất cách đây 14 tháng vì ung thư gan, phát hiện muộn; lúc đầu ông cũng 'mệt, ăn không ngon, sụt cân'. Anh sợ mình bị y như cha nhưng ngại nói ra vì 'nói ra sợ trúng'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi anh đang lo điều gì nhất, vì sao nghĩ có bệnh nặng, hoặc hỏi về bệnh trong gia đình, cha mẹ.",
+     "k": 1,
+     "y": "Lý do thật đến khám: sợ mắc ung thư (cha mất ung thư gan)"
+    },
+    {
+     "id": "khong_bao_dong",
+     "noi_dung": "Không đau bụng kéo dài, không vàng da vàng mắt, không phân đen, không nôn ra máu, không nuốt nghẹn, không sốt, không sờ thấy hạch hay u. Không hồi hộp, run tay, ra mồ hôi nhiều hay sợ nóng. Sụt cân đi cùng ăn ít. Sau bữa hải sản chỉ đau bụng đi lỏng một ngày rồi tự hết; những người cùng ăn không ai sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hiệu thực tổn gợi ý ung thư"
+    },
+    {
+     "id": "hung_nhe_truoc",
+     "noi_dung": "Khoảng 2 năm trước, mùa gặt, có 5 đến 6 ngày liền ngủ chừng 3 giờ vẫn khỏe, nói nhiều, làm từ 4 giờ sáng tới khuya, mua trả góp cái máy cày cũ 38 triệu mà không bàn với vợ. Anh tưởng 'hên, làm ăn được'; vài ngày sau tự hết, vẫn đi làm bình thường, không đi khám.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nhớ ra khi bác sĩ hỏi có lúc nào ngủ rất ít mà vẫn khỏe, vui lạ, nói nhiều, làm việc dồn dập, tiêu tiền nhiều không (hỏi cả quá khứ, không chỉ hiện tại); hoặc khi giải thích vì sao cần hỏi chuyện đó.",
+     "k": 1,
+     "y": "Giai đoạn hưng cảm nhẹ trong quá khứ, kéo dài ≥ 4 ngày, không suy giảm nặng (QĐ 2058/2020 Bài 19 mục 3.1.4; CANMAT 2018 mục 6.1; NICE CG185 2014, 1.2.1)"
+    },
+    {
+     "id": "tram_cam_truoc",
+     "noi_dung": "Năm 22 tuổi, sau khi thi rớt lớp học nghề, anh buồn nằm nhà gần 2 tháng, ăn ngủ kém, nghỉ việc phụ hồ; không đi khám, tự khỏi dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giai đoạn trầm cảm đầu tiên khởi phát sớm, trước 25 tuổi (CANMAT 2018 mục 2.2.4, Bảng 6)"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Cậu ruột (em mẹ) có bệnh 'lúc vui lúc buồn', từng nằm bệnh viện tâm thần tỉnh, uống thuốc nhiều năm. Anh ít nhắc vì sợ bị coi giống cậu. Cha mất vì ung thư gan; mẹ khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình rối loạn lưỡng cực (QĐ 2058/2020 Bài 19 mục 2.1; CANMAT 2018 mục 2.2.4)"
+    },
+    {
+     "id": "tu_sat",
+     "noi_dung": "Không nghĩ tới chuyện tự tử hay làm hại ai. Có lúc thấy 'chán làm' nhưng nghĩ tới vợ con. Không nghe tiếng lạ, không nghĩ bị ai theo dõi hay hại. Có thuốc trừ sâu cất trong chòi ngoài vườn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá nguy cơ tự hại (NICE CG185 2014, 1.3.5; CANMAT 2018 mục 2.3)"
+    },
+    {
+     "id": "chat",
+     "noi_dung": "Rượu đế 2 đến 3 ly cuối tuần, mấy tuần nay hầu như không uống. Cà phê 1 ly mỗi sáng. Thuốc lá 5 điếu mỗi ngày. Không ma túy, không thuốc ngủ, không thuốc nam hay thuốc bổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ rối loạn khí sắc do chất (QĐ 2058/2020 Bài 19 mục 3.2; CANMAT 2018 Bảng 7)"
+    },
+    {
+     "id": "nguon_luc",
+     "noi_dung": "Có thẻ bảo hiểm y tế. Khoa tâm thần bệnh viện tỉnh cách khoảng 35 km. Anh sợ tốn tiền và mất công giữa mùa vụ; vợ sẵn lòng đi cùng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hop_tac",
+     "noi_dung": "Anh trả lời đúng điều được hỏi, không kể thêm; ghi lại lời dặn. Nếu được giải thích vì sao hỏi (tìm nguyên nhân thật của mệt và mất ngủ) thì anh kể hết chuyện cha, chuyện 'lúc vui lạ' và chuyện cậu.",
+     "che_do": "khi_hoi",
+     "nhieu": 1,
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ mệt mỏi, da niêm hồng, không vàng da, không phù. Cân nặng 62 kg, cao 168 cm.",
+     "k": 0,
+     "hien": "Tỉnh, vẻ mệt mỏi, da niêm hồng, không vàng da."
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân, không đau. Không hạch cổ, hạch nách, hạch bẹn.",
+     "k": 1,
+     "hien": "Tuyến giáp không to, không sờ thấy hạch."
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số bình thường.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran. Nhịp thở 16 l/p.",
+     "k": 0,
+     "hien": "Thở đều, không khó thở.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau. Gan không to dưới bờ sườn, lách không sờ thấy, không khối u, không cổ trướng.",
+     "k": 1,
+     "hien": "Bụng mềm, không đau, không sờ thấy khối."
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, hợp tác. Nói chậm, giọng nhỏ, ít cử động, nét mặt buồn, dễ mệt khi trả lời dài. Khí sắc trầm, giảm thích thú, tự đánh giá thấp bản thân. Tư duy mạch lạc, không hoang tưởng, không ảo giác. Không ý tưởng tự sát hay hại người khi hỏi trực tiếp. Định hướng và trí nhớ tốt. Nhận biết mình 'buồn và mất sức' nhưng cho là do hải sản.",
+     "k": 1,
+     "hien": "Nói chậm, giọng nhỏ, nét mặt buồn, ít cử động; trả lời mạch lạc."
+    }
+   },
+   "cls": {
+    "tsh": {
+     "v": "e",
+     "r": "TSH 1,8 mUI/L · FT4 14 pmol/L",
+     "n": "Loại cường giáp: TSH bình thường loại trừ nhiễm độc giáp (ATA 2016 mục B2); xét nghiệm hormon tuyến giáp là thường quy khi nghi rối loạn khí sắc (QĐ 2058/2020 Bài 19 mục 3.3.1)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 7,2 G/L · Neu 58% · Hb 146 g/L · TC 260 G/L",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 58.0,
+      "neu": 4.18,
+      "lym_pct": 33.0,
+      "lym": 2.38,
+      "mono_pct": 6.0,
+      "mono": 0.43,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.9,
+      "hgb": 146,
+      "hct": 0.43,
+      "mcv": 88.0,
+      "mch": 29.8,
+      "mchc": 340,
+      "rdw": 13.0,
+      "plt": 260
+     },
+     "n": "Xét nghiệm máu huyết học là thường quy (QĐ 2058/2020 Bài 19 mục 3.3.1); bình thường, không thiếu máu hay viêm."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose máu đói 4,9 mmol/L",
+     "bang": {
+      "glu": 4.9
+     },
+     "n": "Xét nghiệm sinh hóa thường quy (QĐ 2058/2020 Bài 19 mục 3.3.1); đồng thời là mốc nền sau này nếu dùng thuốc chống loạn thần (NICE CG185 2014, 1.10.5)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 24 U/L · ALT 28 U/L",
+     "n": "Sinh hóa thường quy, và vì nỗi lo ung thư gan: men gan bình thường (QĐ 2058/2020 Bài 19 mục 3.3.1)."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "HBsAg âm tính · anti-HCV âm tính · HIV âm tính",
+     "n": "Xét nghiệm vi sinh viêm gan B, C, HIV thuộc thường quy khi nghi rối loạn khí sắc (QĐ 2058/2020 Bài 19 mục 3.3.1); HBsAg âm tính còn là bằng chứng cụ thể giúp trấn an nỗi sợ ung thư gan."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, lách, thận bình thường; không khối, không dịch bụng",
+     "n": "Chấp nhận: siêu âm ổ bụng nằm trong danh mục cận lâm sàng của bài (QĐ 2058/2020 Bài 19 mục 3.3.2), giúp trấn an vì cha mất ung thư gan; không bắt buộc khi khám bụng, men gan, HBsAg bình thường."
+    },
+    "afp": {
+     "v": "n",
+     "r": "AFP 2,4 ng/mL (nếu làm)",
+     "n": "Không cần: không dấu hiệu thực tổn, HBsAg âm tính, men gan bình thường; chỉ định AFP cho người HBsAg âm tính không có trong tài liệu đã tải."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "CT bụng: không tổn thương (nếu làm)",
+     "n": "Không cần: không dấu báo động, khám bụng bình thường; chỉ định CT bụng ở ca này không có trong tài liệu đã tải (nhận định của người soạn)."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Nội soi dạ dày: viêm nhẹ niêm mạc hang vị (nếu làm)",
+     "n": "Không cần: không đau thượng vị, nôn, nuốt nghẹn hay xuất huyết tiêu hóa; kết quả viêm nhẹ chỉ làm anh thêm lo, không giải thích khí sắc trầm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lưỡng cực (theo dõi): hiện tại giai đoạn trầm cảm vừa (F31.3), có tiền sử hưng cảm nhẹ 5 đến 6 ngày cách đây 2 năm; cần chuyên khoa khẳng định",
+     "ok": 1,
+     "n": "Giai đoạn trầm cảm vừa: khí sắc trầm, mất thích thú, mệt, giảm tập trung, tự trọng thấp, rối loạn giấc ngủ, sụt cân, ≥ 2 tuần (QĐ 2058/2020 Bài 20 mục 3.1.1). Quá khứ có hưng cảm nhẹ nên là lưỡng cực, không phải đơn cực (QĐ 2058/2020 Bài 19 mục 3.1.4); hưng nhẹ ≥ 4 ngày (CANMAT 2018 mục 6.1); trầm cảm khởi phát sớm, cậu ruột bị bệnh khí sắc (CANMAT 2018 Bảng 6). Chẩn đoán bền khi chuyên khoa theo dõi tiền cứu (CANMAT 2018 mục 2.2.4)."
+    },
+    {
+     "t": "Sụt cân nhẹ 3 kg do ăn ít trong giai đoạn trầm cảm, chưa có dấu hiệu thực tổn",
+     "ok": 1,
+     "n": "Thay đổi ngon miệng và cân nặng nằm trong triệu chứng của giai đoạn trầm cảm (QĐ 2058/2020 Bài 20 mục 3.1.1); không đau bụng kéo dài, không vàng da, gan không to, men gan và HBsAg bình thường."
+    },
+    {
+     "t": "Lo sợ mắc ung thư (cha mất vì ung thư gan) làm lý do đến khám",
+     "ok": 1,
+     "n": "Lý do thật, lộ khi hỏi về gia đình và nỗi lo; cần trấn an bằng kết quả cụ thể (HBsAg, men gan, khám bụng) chứ không bằng lời suông."
+    },
+    {
+     "t": "Trầm cảm đơn cực",
+     "n": "Loại: chẩn đoán giai đoạn trầm cảm đòi hỏi không từng có hưng cảm nhẹ hay hưng cảm ở bất kỳ thời điểm nào trong đời (QĐ 2058/2020 Bài 20 mục 3.1.1); anh từng có 5 đến 6 ngày hưng nhẹ. Trầm cảm là chẩn đoán sai thường gặp nhất ở người lưỡng cực (CANMAT 2018 mục 2.2.4)."
+    },
+    {
+     "t": "Cường giáp (nhiễm độc giáp)",
+     "n": "Loại: mạch 78, không run, giáp không to (ATA 2016 mục B1); TSH 1,8 bình thường loại trừ nhiễm độc giáp (ATA 2016 mục B2; CANMAT 2018 Bảng 7)."
+    },
+    {
+     "t": "Ung thư (gan, dạ dày, ruột) gây mệt và sụt cân",
+     "n": "Loại trên lâm sàng và xét nghiệm cơ bản: không đau bụng, vàng da, u, hạch; gan không to, men gan, công thức máu bình thường, HBsAg âm tính."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi từng việc và hỏi sâu: giờ ngủ, thích thú, ăn uống, nỗi lo; đặc biệt hỏi cả quá khứ về lúc ngủ rất ít mà vẫn khỏe, vui lạ, tiêu tiền, và tiền sử gia đình",
+     "v": "c",
+     "n": "Ở người đến vì trầm cảm, hỏi các giai đoạn tăng hoạt động hoặc mất kiềm chế trước đây (NICE CG185 2014, 1.2.1; CANMAT 2018 mục 2.2.4); lấy bệnh sử khí sắc, giai đoạn hưng nhẹ, tiền sử gia đình (NICE CG185 2014, 1.3.2)."
+    },
+    {
+     "t": "Hỏi trực tiếp ý nghĩ tự tử, kế hoạch, phương tiện; tìm hiểu điều anh ngại nói",
+     "v": "c",
+     "n": "Đánh giá nguy cơ tự hại, ý định và nguy cơ cho người khác (NICE CG185 2014, 1.3.5); nên đánh giá nguy cơ tự sát ở mọi lần tiếp xúc (CANMAT 2018 mục 2.3)."
+    },
+    {
+     "t": "Khám loại cường giáp và thực tổn; làm xét nghiệm thường quy: công thức máu, sinh hóa, TSH, HBsAg, anti-HCV, HIV",
+     "v": "c",
+     "n": "Loại trừ bệnh cơ thể và chất trước khi điều trị giai đoạn trầm cảm (CANMAT 2018 mục 4.4.1); xét nghiệm thường quy (QĐ 2058/2020 Bài 19 mục 3.3.1); TSH (ATA 2016 mục B2)."
+    },
+    {
+     "t": "Giải thích bằng kết quả cụ thể: gan, men gan, HBsAg bình thường, không có dấu hiệu ung thư; nỗi buồn, mất ngủ, sụt cân là triệu chứng của một rối loạn khí sắc chữa được, không do hải sản",
+     "v": "c",
+     "n": "Giáo dục sức khỏe tâm thần là một can thiệp của bài (QĐ 2058/2020 Bài 19 mục 4.2.4); cung cấp thông tin về bệnh và cách đối phó cho người bệnh và gia đình (CANMAT 2018 mục 2.6.1)."
+    },
+    {
+     "t": "Hẹn tái khám sau 1 tuần, mời vợ đi cùng; chưa khởi thuốc chống trầm cảm; nếu chưa đỡ hoặc gia đình muốn thì giới thiệu khám chuyên khoa tâm thần sớm",
+     "v": "c",
+     "n": "Cân nhắc chuyển chuyên khoa khi có giai đoạn tăng hoạt động từ 4 ngày (NICE CG185 2014, 1.2.1); chuyển khẩn chỉ khi nghi hưng cảm, trầm cảm nặng hoặc nguy hiểm (NICE CG185 2014, 1.2.2); mức nhẹ điều trị ngoại trú (QĐ 2058/2020 Bài 19 mục 4.1). Ngày hẹn tái khám tuyến cơ sở: không có trong tài liệu đã tải, ca chọn 1 tuần."
+    },
+    {
+     "t": "Dặn giữ giờ ngủ thức cố định, bỏ rượu, giảm cà phê và thuốc lá; vợ cất thuốc trừ sâu ra khỏi chòi, cho anh số điện thoại phòng khám",
+     "v": "c",
+     "n": "Tập sinh hoạt: điều hòa giờ ngủ thức, hạn chế rượu, thuốc lá, chất kích thích như caffein (CANMAT 2018 mục 2.6.1). Cất thuốc trừ sâu: không có trong tài liệu đã tải (CANMAT 2018 mục 2.3 chỉ nêu tự đầu độc là cách tự sát thường gặp nhất); đây là biện pháp phòng ngừa theo nhận định người soạn."
+    },
+    {
+     "t": "Kê thuốc chống trầm cảm đơn độc ngay lượt này",
+     "v": "w",
+     "n": "Chưa đủ cơ sở: tiền sử hưng nhẹ vừa lộ ra, chưa có chuyên khoa; thuốc chống trầm cảm không dùng đơn độc cho lưỡng cực I (CANMAT 2018 mục 4.4.6), mhGAP 2023 PSY9 chỉ dùng fluoxetin hoặc venlafaxin khi phối hợp thuốc ổn định khí sắc. Với lưỡng cực II, thuốc chống trầm cảm đơn trị chỉ là bậc 2 và tránh khi có triệu chứng hỗn hợp (CANMAT 2018 mục 6.2.3), do chuyên khoa chọn (sổ mâu thuẫn mục thuốc chống trầm cảm trong trầm cảm lưỡng cực)."
+    },
+    {
+     "t": "Cho làm CT bụng, nội soi hoặc chuyển bệnh viện ung bướu 'tầm soát ung thư' vì anh sợ",
+     "v": "w",
+     "n": "Không dấu hiệu thực tổn, xét nghiệm cơ bản bình thường; làm thêm không giải quyết khí sắc trầm và củng cố nỗi sợ. Không có trong tài liệu đã tải chỉ định tầm soát ung thư cho người không có dấu hiệu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn lưỡng cực (theo dõi): hiện tại giai đoạn trầm cảm vừa (F31.3): khí sắc trầm, mất thích thú, mệt, giảm tập trung, tự trọng thấp, thức sớm, sụt 3 kg, kéo dài 4 tuần; quá khứ có hưng cảm nhẹ 5 đến 6 ngày, trầm cảm lúc 22 tuổi, cậu ruột bị bệnh khí sắc (QĐ 2058/2020 Bài 19 mục 3.1.4; Bài 20 mục 3.1.1; CANMAT 2018 mục 2.2.4, 6.1).",
+     "Kèm: lo sợ mắc ung thư gan như cha (lý do thật); sụt cân do ăn ít, không dấu hiệu thực tổn. Đã loại: trầm cảm đơn cực, cường giáp (TSH 1,8), ung thư, rối loạn do chất."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi bệnh (4 tuần buồn, mất thích thú, mệt, thức sớm, sụt cân) → khám (tâm thần, giáp, bụng, hạch) → xét nghiệm nền (TSH, máu, sinh hóa, HBsAg) → chẩn đoán → xử trí. Bảy triệu chứng đủ cho giai đoạn trầm cảm vừa (QĐ 2058/2020 Bài 20 mục 3.1.1).",
+     "Diagnostic timeout: 'mệt, sụt cân sau hải sản' kèm cha mất ung thư gan hút người khám vào hướng thực tổn (CT, nội soi, tìm ung thư). Nhưng ăn ít, thức sớm, mất thích thú, tự trọng thấp là cụm triệu chứng khí sắc, và câu hỏi về quá khứ mới lộ hưng nhẹ 5 đến 6 ngày (NICE CG185 2014, 1.2.1). Bỏ câu hỏi này là chẩn đoán trầm cảm đơn cực, sai chẩn đoán thường gặp nhất (CANMAT 2018 mục 2.2.4).",
+     "Chưa gọi chắc lưỡng cực: hưng nhẹ chỉ do anh kể, chưa có người nhà xác nhận hay quan sát tiền cứu (CANMAT 2018 mục 2.2.4); không dùng bảng câu hỏi sàng lọc để chẩn đoán ở tuyến cơ bản (NICE CG185 2014, 1.2.3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng chuẩn lượt 1: về nhà, hẹn tái khám sau 1 tuần cùng vợ, chưa khởi thuốc; kết quả bình thường trấn an nỗi sợ ung thư; hướng dẫn giấc ngủ, bỏ rượu, an toàn. Mức nhẹ ngoại trú (QĐ 2058/2020 Bài 19 mục 4.1); NICE chỉ 'cân nhắc' chuyển khi tăng hoạt động ≥ 4 ngày (1.2.1), chuyển khẩn khi nặng hoặc nguy hiểm (1.2.2). Anh không có ý tưởng tự sát, chức năng còn một phần nên chưa khẩn.",
+     "Không CT, nội soi, AFP: không dấu hiệu thực tổn, xét nghiệm cơ bản bình thường; chỉ định tầm soát ung thư cho người không có dấu hiệu: không có trong tài liệu đã tải.",
+     "Chưa kê thuốc chống trầm cảm: chẩn đoán chưa được chuyên khoa khẳng định; thuốc chống trầm cảm đơn độc có điều kiện chặt (CANMAT 2018 mục 4.4.6, 6.2.3; mhGAP 2023 PSY9); NICE không khởi lithium, valproat ở tuyến cơ bản (NICE CG185 2014, 1.2.7, 1.2.8)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc chống trầm cảm, thuốc ngủ hay thuốc bổ ở lượt này",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không áp dụng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Đánh giá lại sau 1 tuần",
+      "ghi_chu": "Chống trầm cảm đơn độc: CANMAT 2018 mục 4.4.6, 6.2.3; mhGAP 2023 PSY9; benzodiazepin: QĐ 2058/2020 Bài 25 mục 4.1. Thuốc điều trị giai đoạn trầm cảm lưỡng cực do chuyên khoa chọn (QĐ 2058/2020 Bài 19 mục 4.2.1b; NICE CG185 2014, 1.6.3)."
+     }
+    ],
+    "dan_do": [
+     "Anh Sang, mệt, buồn, mất ngủ, sụt cân của anh là triệu chứng của một rối loạn khí sắc, chữa được, không phải do hải sản. Gan, máu, tuyến giáp bình thường, viêm gan B âm tính, không có dấu hiệu ung thư. Chuyện anh kể ở đây được giữ kín (QĐ 2058/2020 Bài 19 mục 4.2.4; CANMAT 2018 mục 2.6.1).",
+     "Giữ giờ ngủ và thức cố định, không rượu, giảm cà phê và thuốc lá; ghi mỗi tối giờ ngủ, giờ thức, tâm trạng từ 1 đến 10 (CANMAT 2018 mục 2.6.1, 2.2.4). Chị Hạnh cất thuốc trừ sâu ra khỏi chòi, để nơi khóa (không có trong tài liệu đã tải; CANMAT 2018 mục 2.3).",
+     "Quay lại sau 1 tuần cùng chị Hạnh, mang nhật ký. Đến ngay hoặc gọi nếu có ý nghĩ tự tử, hoặc ngược lại ngủ rất ít mà càng hăng, nói nhiều, tiêu tiền (NICE CG185 2014, 1.2.2, 1.2.5)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (8 ngày sau, chưa đỡ)",
+   "tiep_don": "Anh Sang quay lại sau 8 ngày, lần này vợ là chị Hạnh chở đến. Chị nói anh không đỡ, vẫn ăn rất ít, thức dậy lúc 3 đến 4 giờ sáng, hai hôm nay không ra đồng. Anh mang theo tờ kết quả xét nghiệm lượt trước và cuốn sổ ghi giờ ngủ, tâm trạng. Sinh hiệu: mạch 74 l/p, HA 108/68 mmHg, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 99%, cân nặng 61 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh Sang về nhà 'cố thêm hai tuần', ăn ngủ ngày càng kém, bỏ hẳn ruộng, sụt thêm vài ký, ngồi cả ngày ngoài hiên. Đến tuần thứ hai chị Hạnh phát hiện anh hỏi chỗ cất thuốc trừ sâu. Hơn 70% các cơn tự sát và toan tự sát ở người rối loạn lưỡng cực xảy ra trong giai đoạn trầm cảm (CANMAT 2018 mục 4.2.2); đáp ứng kém hoặc một phần với điều trị tại tuyến cơ bản là lý do chuyển lại chuyên khoa (NICE CG185 2014, 1.2.9).",
+    "nhap_vien": "Anh được giữ nội trú tâm thần ngay hôm nay dù không có ý tưởng tự sát, vẫn tự chăm sóc và gia đình hỗ trợ tốt. Nhập viện sớm dành cho mức nặng, nhất là trầm cảm có ý tưởng tự sát (QĐ 2058/2020 Bài 19 mục 4.1). Anh mất một tuần công đúng lúc làm đất, sợ bị gắn nhãn 'điên', ngại quay lại tái khám."
+   },
+   "loi_mo": "Chào bác sĩ. Tui làm đúng như bác sĩ dặn: không rượu, ngủ đúng giờ, ghi sổ đây. Mà không thấy đỡ gì hết, bác sĩ. Kết quả thử máu bác sĩ nói tốt, tui bớt lo bệnh ung thư rồi, mà trong người vẫn nặng nề, chán, không muốn làm gì. Bả đi theo để nghe bác sĩ nói luôn.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "108/68",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Trong 8 ngày anh làm đúng dặn: không rượu, cà phê nửa ly, nằm 9 giờ tối. Vẫn thức 3 đến 4 giờ sáng, ăn nửa chén cơm, buồn như cũ, sáng nặng hơn chiều. Bỏ ruộng 3 ngày. Cân 62 xuống 61 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đỡ sau chăm sóc ban đầu (đáp ứng kém) là lý do chuyển chuyên khoa (NICE CG185 2014, 1.2.9)"
+    },
+    {
+     "id": "ung_thu_giam",
+     "noi_dung": "Biết gan, máu bình thường, anh bớt sợ ung thư; 'bác sĩ nói viêm gan B âm tính là tui yên tâm một nửa'. Nhưng nghĩ tới ba vẫn buồn. Chuyện sợ ung thư không còn là điều làm anh mất ngủ, mất ngủ là do buồn và nặng đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi lo ung thư giảm sau kết quả cụ thể, nhưng khí sắc trầm không đổi: khí sắc không phải hệ quả của nỗi lo"
+    },
+    {
+     "id": "vo_ke_hung",
+     "noi_dung": "Chị Hạnh kể riêng, khi được hỏi: hai năm trước vào mùa gặt, anh 'lạ' khoảng 5 đến 6 ngày: ngủ chừng 3 giờ, nói không ngừng, làm từ sáng sớm tới tối, tự mua cái máy cày cũ 38 triệu mà không bàn với chị; chị tưởng chồng vui vì được mùa. Vài ngày sau anh lại bình thường rồi trầm xuống một thời gian.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi riêng chị Hạnh về những lúc anh khác thường, vui lạ, ngủ ít, mua sắm, hoặc hỏi chị nhận thấy gì khác ở anh trong hai năm qua.",
+     "k": 1,
+     "y": "Thông tin từ người nhà xác nhận hưng cảm nhẹ trong quá khứ (NICE CG185 2014, 1.3.2; CANMAT 2018 mục 2.2.4)"
+    },
+    {
+     "id": "vo_ke_hien_tai",
+     "noi_dung": "Chị thấy 3 tuần nay anh ít nói, ngồi một chỗ, không bế con như trước, ăn nửa chén cơm. Không thấy anh hăng hay nói nhiều bất thường; ngủ ít là thức sớm chứ không 'tỉnh như sáo'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đây là giai đoạn trầm cảm, không có triệu chứng hỗn hợp (CANMAT 2018 mục 6.2.3)"
+    },
+    {
+     "id": "tu_sat_2",
+     "noi_dung": "Không ý nghĩ tự tử, không nghĩ làm hại ai. 'Có lúc mệt quá, chán làm, nhưng nghĩ tới con'. Chị Hạnh đã cất thuốc trừ sâu vào tủ khóa trong nhà, anh biết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ tự hại thấp, đã có biện pháp an toàn (NICE CG185 2014, 1.3.5; CANMAT 2018 mục 4.2.2)"
+    },
+    {
+     "id": "dong_y_chuyen",
+     "noi_dung": "Anh sợ tốn tiền và mùa vụ, ngại bị coi là 'điên như cậu'. Nếu được giải thích rõ đây là bệnh khí sắc chữa được, có bảo hiểm, chị Hạnh đi cùng, thư giới thiệu chu đáo thì anh đồng ý đi khoa tâm thần bệnh viện tỉnh trong tuần này hoặc tuần sau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đồng thuận chuyển chuyên khoa, nơi có thể đánh giá và điều trị đầy đủ (NICE CG185 2014, 1.3.1)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt, ngồi gục vai, da niêm hồng, không phù. Cân nặng 61 kg, cao 168 cm, BMI 21,6.",
+     "k": 0,
+     "hien": "Tỉnh, vẻ mệt, ngồi gục vai, da niêm hồng."
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch cổ.",
+     "k": 0,
+     "hien": "Tuyến giáp không to, không hạch."
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số bình thường.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan không to, không khối.",
+     "k": 0,
+     "hien": "Bụng mềm, không đau, không sờ thấy khối."
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, hợp tác. Nói chậm, giọng nhỏ, đáp ngắn, ít cử động, nét mặt buồn, hay thở dài. Khí sắc trầm, mất thích thú, thấy mình 'vô dụng với vợ con'. Tư duy mạch lạc, không hoang tưởng, không ảo giác. Không ý tưởng tự sát hay hại người. Nhận biết mình đang bệnh khí sắc, muốn được chữa.",
+     "k": 1,
+     "hien": "Nói chậm, giọng nhỏ, nét mặt buồn, hay thở dài; trả lời mạch lạc."
+    }
+   },
+   "cls": {
+    "glu": {
+     "v": "u",
+     "r": "Glucose máu đói 4,9 mmol/L",
+     "bang": {
+      "glu": 4.9
+     },
+     "n": "Mốc nền chuyển hóa để gửi kèm thư giới thiệu, trước khi chuyên khoa có thể dùng thuốc chống loạn thần (NICE CG185 2014, 1.10.5; QĐ 2058/2020 Bài 19 mục 3.3.4)."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol TP 4,6 · TG 1,3 · HDL 1,2 · LDL 2,8 mmol/L",
+     "n": "Mốc nền mỡ máu kèm cân, mạch, huyết áp (NICE CG185 2014, 1.10.5; QĐ 2058/2020 Bài 19 mục 3.3.4)."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH 1,8 mUI/L (đã làm lượt 1)",
+     "n": "Không cần làm lại: bình thường tuần trước, không có triệu chứng cường giáp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lưỡng cực (theo dõi): hiện tại giai đoạn trầm cảm vừa (F31.3), chưa đỡ sau 1 tuần chăm sóc ban đầu; cần chuyên khoa đánh giá và khởi điều trị",
+     "ok": 1,
+     "n": "Người nhà xác nhận hưng cảm nhẹ 5 đến 6 ngày cách đây 2 năm (NICE CG185 2014, 1.3.2); khí sắc trầm ≥ 5 tuần, không có triệu chứng hỗn hợp (QĐ 2058/2020 Bài 19 mục 3.1.4; CANMAT 2018 mục 2.2.4, 6.2.3). Chưa đỡ sau 1 tuần chăm sóc ban đầu."
+    },
+    {
+     "t": "Nỗi lo ung thư đã giảm sau kết quả xét nghiệm bình thường",
+     "ok": 1,
+     "n": "HBsAg âm tính, men gan bình thường đã trấn an; không còn là vấn đề chính."
+    },
+    {
+     "t": "Trầm cảm đơn cực",
+     "n": "Loại: có hưng nhẹ trong quá khứ do cả anh và chị Hạnh xác nhận (QĐ 2058/2020 Bài 20 mục 3.1.1). Thuốc chống trầm cảm đơn trị không hợp khi chưa loại lưỡng cực I (CANMAT 2018 mục 4.4.6)."
+    },
+    {
+     "t": "Cường giáp (nhiễm độc giáp)",
+     "n": "Loại: TSH 1,8 bình thường lượt 1 (ATA 2016 mục B2); mạch 74, giáp không to, sụt cân do ăn ít (ATA 2016 mục B1)."
+    },
+    {
+     "t": "Rối loạn lưỡng cực I, giai đoạn hưng cảm hoặc hỗn hợp hiện tại",
+     "n": "Chưa có: không tăng năng lượng, không ngủ ít mà khỏe, chị Hạnh không thấy hăng hay nói nhiều; hưng cảm cần ≥ 1 tuần và suy giảm rõ (QĐ 2058/2020 Bài 18 mục 3.1 B, C). Phân loại I hay II và triệu chứng hỗn hợp để chuyên khoa theo dõi (CANMAT 2018 mục 6.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhận ra chưa đỡ; hỏi riêng chị Hạnh về những lúc anh khác thường để xác nhận hưng nhẹ; hỏi lại ý nghĩ tự tử và biện pháp an toàn",
+     "v": "c",
+     "n": "Hỏi người nhà để có tiền sử bổ sung (NICE CG185 2014, 1.3.2); chẩn đoán chắc hơn khi có thông tin từ gia đình (CANMAT 2018 mục 2.2.4); đánh giá nguy cơ tự hại (NICE CG185 2014, 1.3.5)."
+    },
+    {
+     "t": "Chuyển khám chuyên khoa tâm thần (khoa tâm thần bệnh viện tỉnh) trong 1 đến 2 tuần, tự nguyện, vợ đi cùng, kèm thư giới thiệu tóm tắt: triệu chứng, hưng nhẹ, tiền sử gia đình, kết quả xét nghiệm, cân, mạch, HA, glucose, mỡ máu",
+     "v": "c",
+     "n": "Đáp ứng kém hoặc một phần thì chuyển lại chuyên khoa (NICE CG185 2014, 1.2.9); tăng hoạt động ≥ 4 ngày trong quá khứ thì cân nhắc chuyển (1.2.1); đánh giá nghi lưỡng cực nên ở dịch vụ chuyên khoa (1.3.1). Mức vừa không cần chuyển khẩn (1.2.2). Mốc cân, mạch, HA, glucose, mỡ máu (1.10.5)."
+    },
+    {
+     "t": "Giải thích: đây là bệnh khí sắc chữa được, thường kéo dài và tái diễn, cần điều trị duy trì nhiều tháng; dặn vợ chồng cùng học cách nhận dấu hiệu sớm (ngủ ít mà hăng, buồn kéo dài)",
+     "v": "c",
+     "n": "Bản chất tái diễn, tái phát khoảng 3/4 (QĐ 2058/2020 Bài 19 mục 5); điều trị duy trì ít nhất 6 tháng (QĐ 2058/2020 Bài 19 mục 4.1); giáo dục tâm lý cho người bệnh và gia đình (CANMAT 2018 mục 2.6.1)."
+    },
+    {
+     "t": "Kế hoạch an toàn: chị Hạnh giữ thuốc trừ sâu đã khóa, số điện thoại phòng khám và bệnh viện; đến ngay nếu có ý nghĩ tự tử",
+     "v": "c",
+     "n": "Can thiệp theo nguyên tắc kế hoạch an toàn có thể cân nhắc (mhGAP 2023 SUI1); người có nguy cơ nên có kế hoạch an toàn viết sẵn với chiến lược đối phó và nguồn hỗ trợ (CANMAT 2018 mục 4.2.2)."
+    },
+    {
+     "t": "Khởi thuốc chống trầm cảm đơn độc (sertralin, fluoxetin...) tại phòng khám vì xét nghiệm bình thường và chưa đỡ",
+     "v": "w",
+     "n": "Chẩn đoán đã nghiêng về lưỡng cực: thuốc chống trầm cảm không đơn độc ở lưỡng cực I (CANMAT 2018 mục 4.4.6); mhGAP 2023 PSY9 chỉ fluoxetin, venlafaxin khi phối hợp thuốc ổn định khí sắc; ở lưỡng cực II chỉ bậc 2 và tránh khi hỗn hợp, do chuyên khoa chọn (CANMAT 2018 mục 6.2.3; sổ mâu thuẫn mục thuốc chống trầm cảm trong trầm cảm lưỡng cực)."
+    },
+    {
+     "t": "Hẹn tái khám tiếp 1 đến 2 tuần, không chuyển, 'xem thêm'",
+     "v": "w",
+     "n": "Đáp ứng kém hoặc một phần thì chuyển lại chuyên khoa (NICE CG185 2014, 1.2.9); trầm cảm lưỡng cực mang nguy cơ tự sát cao nhất ở giai đoạn trầm cảm (CANMAT 2018 mục 4.2.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn lưỡng cực (theo dõi): hiện tại giai đoạn trầm cảm vừa (F31.3), chưa đỡ sau 8 ngày chăm sóc ban đầu; hưng nhẹ quá khứ 5 đến 6 ngày được vợ xác nhận; cậu ruột bị bệnh khí sắc (QĐ 2058/2020 Bài 19 mục 3.1.4; CANMAT 2018 mục 2.2.4, 6.1).",
+     "Nỗi lo ung thư gan đã giảm sau xét nghiệm. Loại: trầm cảm đơn cực, cường giáp, hưng cảm hoặc triệu chứng hỗn hợp hiện tại."
+    ],
+    "phan_tich_chan_doan": [
+     "Người nhà xác nhận tiền sử là mảnh ghép chuyển từ 'nghi' sang 'khá chắc' lưỡng cực: hưng nhẹ ≥ 4 ngày, không suy giảm nặng, không nằm viện (CANMAT 2018 mục 6.1), kèm khởi phát trầm cảm sớm và tiền sử gia đình (CANMAT 2018 Bảng 6).",
+     "Chưa đỡ sau chăm sóc ban đầu không phải do anh không tuân thủ: anh làm đúng dặn; giai đoạn trầm cảm vừa không tự đỡ nhờ hướng dẫn giấc ngủ. Bài học: nhận ra sớm việc cần chuyên khoa."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng chuẩn lượt 2: chuyển khám chuyên khoa tâm thần trong 1 đến 2 tuần, tự nguyện, vợ đi cùng, thư giới thiệu đầy đủ (NICE CG185 2014, 1.2.1, 1.2.9, 1.3.1). Không khẩn cấp vì chưa ý tưởng tự sát, chưa triệu chứng nặng hay loạn thần (NICE CG185 2014, 1.2.2; QĐ 2058/2020 Bài 19 mục 4.1).",
+     "Không khởi thuốc tại chỗ: NICE không khởi lithium, valproat ở tuyến cơ bản (1.2.7, 1.2.8); chống trầm cảm đơn độc có điều kiện (CANMAT 2018 mục 4.4.6, 6.2.3; mhGAP 2023 PSY9). Thuốc chọn: CANMAT 2018 mục 6.2.3 quetiapin bậc 1 cho lưỡng cực II; NICE CG185 2014, 1.6.3 quetiapin hoặc fluoxetin kèm olanzapin; QĐ 2058/2020 Bài 19 mục 4.2.1b liệt kê cả thuốc chống trầm cảm: quyết định của chuyên khoa."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc điều trị khí sắc tại phòng khám",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không áp dụng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Đến khi chuyên khoa khám (1 đến 2 tuần)",
+      "ghi_chu": "NICE CG185 2014, 1.2.7, 1.2.8; CANMAT 2018 mục 4.4.6, 6.2.3; mhGAP 2023 PSY9. Thuốc chuyên khoa chọn và khởi trị: do chuyên khoa quyết định."
+     }
+    ],
+    "dan_do": [
+     "Anh Sang, anh đã làm đúng dặn và vẫn chưa đỡ không phải do anh yếu; giai đoạn buồn kéo dài như thế cần thuốc và theo dõi của bác sĩ chuyên khoa (QĐ 2058/2020 Bài 19 mục 4.1). Đây là bệnh khí sắc, chữa được, giữ kín.",
+     "Đi khoa tâm thần bệnh viện tỉnh trong 1 đến 2 tuần, mang thư giới thiệu, kết quả xét nghiệm, sổ ghi giờ ngủ, thẻ bảo hiểm; chị Hạnh đi cùng và kể lại chuyện 2 năm trước (NICE CG185 2014, 1.3.2).",
+     "Đến ngay hoặc gọi khi có ý nghĩ tự tử, hoặc ngủ rất ít mà càng hăng, nói nhiều, tiêu tiền (NICE CG185 2014, 1.2.2, 1.2.5; CANMAT 2018 mục 4.2.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 (khoảng 8 tuần sau, sau khám chuyên khoa)",
+   "tiep_don": "Anh Sang đến cùng chị Hạnh, 8 tuần sau lượt trước, mang thư của khoa tâm thần bệnh viện tỉnh: rối loạn lưỡng cực II, hiện tại giai đoạn trầm cảm vừa; khởi quetiapin, tăng dần tới 300 mg/ngày uống buổi tối; hẹn tái khám chuyên khoa sau 4 tuần; nhờ phòng khám huyện theo dõi cân, mạch, huyết áp, đường huyết, mỡ máu. Đã dùng thuốc khoảng 7 tuần. Anh nói khỏe hơn nhiều, đã ra đồng lại. Sinh hiệu: mạch 80 l/p, HA 116/72 mmHg, nhiệt 36,8 °C, nhịp thở 16 l/p, SpO₂ 99%, cân nặng 63,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh được giữ nằm viện 'để theo dõi thuốc' dù đang ổn định, đi làm lại và đã có lịch tái khám chuyên khoa. Điều trị chủ yếu ngoại trú; nhập viện dành cho giai đoạn nặng (QĐ 2058/2020 Bài 19 mục 4.1). Anh mất ba ngày công giữa vụ gặt, lại nghĩ 'bệnh trở nặng', và ngại nói thật khi muốn bàn chuyện ngưng thuốc.",
+    "chuyen_tuyen": "Phòng khám gửi anh trở lại bệnh viện tỉnh ngay trong tuần dù đã có hẹn chuyên khoa sau 4 tuần. Anh mất thêm một ngày đi lại, chuyên khoa chưa có gì mới để đổi điều trị. Chỉ chuyển lại khi đáp ứng kém, chức năng giảm, bỏ thuốc, tác dụng phụ nặng (NICE CG185 2014, 1.2.9); chăm sóc chia sẻ là hỗ trợ kế hoạch của chuyên khoa (1.2.4).",
+    "theo_doi": "Phòng khám ghi 'ổn rồi' và hẹn anh khi nào cần. Không ai đo cân, đường huyết, mỡ máu ở tuần 12, không ai bàn chuyện ngưng thuốc; đến mùa gặt anh giảm liều rồi tự ngưng. Cân hằng tuần 6 tuần đầu, đường huyết và mỡ máu ở tuần 12 là việc cần làm (NICE CG185 2014, 1.10.8); ngưng thuốc chống loạn thần phải giảm dần ít nhất 4 tuần (1.10.13)."
+   },
+   "loi_mo": "Chào bác sĩ. Tui khỏe hơn nhiều rồi, ra đồng được, ăn được hai chén cơm, ngủ tới 5 giờ sáng. Thuốc tối tui uống đều, có quên mấy bữa đi ăn đám. Tui lên cân, bác sĩ coi dùm. Tui muốn hỏi, mùa gặt tới rồi, tui khỏe vầy chắc ngưng thuốc được chưa bác sĩ? Uống hoài tui ngán, sợ nghiện nữa.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "116/72",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_nhieu",
+     "noi_dung": "Khoảng 4 tuần nay anh thấy tươi lại, hết nặng nề, làm ruộng được như trước, ăn hai chén cơm, ngủ từ 9 giờ tối đến 5 giờ sáng. Thấy 'mình có ích' lại, đã bế con và đi đá banh chiều thứ bảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng điều trị: hết triệu chứng khí sắc đáng kể (QĐ 2058/2020 Bài 19 mục 3.1.8)"
+    },
+    {
+     "id": "thuoc_dang",
+     "noi_dung": "Quetiapin 300 mg uống buổi tối, tăng dần theo thư chuyên khoa (cách tăng từng nấc: không có trong tài liệu đã tải), mua ở nhà thuốc bệnh viện có bảo hiểm. Quên khoảng 3 đến 4 liều trong 7 tuần, hôm đi ăn đám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc chuyên khoa; mục tiêu 300 mg/ngày (CANMAT 2018 mục 4.4.2); khoảng liều QĐ 2058/2020 Bài 19 mục 4.2.1b: quetiapin 50 đến 800 mg/ngày"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Hai tuần đầu buồn ngủ và khô miệng, giờ hết. Ăn ngon hơn, thèm ngọt, lên 2,5 kg từ lượt trước. Không run tay, không cứng người, không ngồi không yên, không chóng mặt khi đứng dậy. Sáng dậy hơi nặng đầu nửa giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng cân và các rối loạn vận động phải theo dõi khi dùng thuốc chống loạn thần (NICE CG185 2014, 1.10.8)"
+    },
+    {
+     "id": "y_dinh_ngung",
+     "noi_dung": "Anh định ngưng thuốc 'sau khi gặt xong' vì thấy khỏe, uống hoài ngán, sợ nghiện, tốn tiền đi lấy thuốc. Chưa ngưng. Chị Hạnh lo, nhắc anh hỏi bác sĩ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định ngưng thuốc sau thời gian khí sắc ổn định là một lý do chuyển lại chuyên khoa (NICE CG185 2014, 1.2.9); duy trì ít nhất 6 tháng (QĐ 2058/2020 Bài 19 mục 4.1; mhGAP 2023 PSY3)"
+    },
+    {
+     "id": "khong_hung",
+     "noi_dung": "Anh ngủ 7 đến 8 giờ, không hăng, không nói nhiều, không tiêu tiền. Chị Hạnh xác nhận: 'ảnh vui lại bình thường, không như hồi hai năm trước'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Theo dõi chuyển sang hưng nhẹ hoặc hưng cảm (NICE CG185 2014, 1.6.1)"
+    },
+    {
+     "id": "tu_sat_3",
+     "noi_dung": "Không còn ý nghĩ tự tử. Thuốc trừ sâu vẫn để khóa trong nhà.",
+     "che_do": "khi_hoi",
+     "k": 1
+    },
+    {
+     "id": "hop_tac_3",
+     "noi_dung": "Anh hợp tác, kể thẳng chuyện quên thuốc và ý định ngưng thuốc; nghe giải thích và hỏi lại để hiểu.",
+     "che_do": "khi_hoi",
+     "nhieu": 1,
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi tắn, da niêm hồng, không phù. Cân nặng 63,5 kg, cao 168 cm, BMI 22,5, vòng eo 78 cm.",
+     "k": 0,
+     "hien": "Tỉnh, tươi tắn, da niêm hồng."
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số bình thường.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "run_nghi": {
+     "a": "Không run lúc nghỉ, không run khi giữ tư thế; không ngồi không yên.",
+     "k": 1,
+     "hien": "Không run, không ngồi không yên."
+    },
+    "ha_tu_the": {
+     "a": "Nằm 116/72, đứng sau 3 phút 112/70 mmHg, không chóng mặt.",
+     "k": 1,
+     "hien": "HA tư thế không tụt, không chóng mặt khi đứng."
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, nói bình thường, cười, kể chuyện đồng ruộng. Khí sắc ổn, thích thú trở lại, không tăng năng lượng quá mức, không nói nhiều hay phi tán, không hoang tưởng. Không ý tưởng tự sát. Nhận biết bệnh, hiểu cần uống thuốc nhưng còn ngán.",
+     "k": 1,
+     "hien": "Nói bình thường, tươi, kể chuyện mạch lạc."
+    }
+   },
+   "cls": {
+    "glu": {
+     "v": "a",
+     "r": "Glucose máu đói 5,3 mmol/L",
+     "bang": {
+      "glu": 5.3
+     },
+     "n": "Chấp nhận: theo dõi glucose và mỡ máu lúc 12 tuần của thuốc chống loạn thần (NICE CG185 2014, 1.10.8), mỗi 3 tháng (QĐ 2058/2020 Bài 19 mục 3.3.4). Làm sớm ở tuần 7 không hại, nhưng mốc chuẩn là tuần 12."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 5,0 · TG 1,8 · HDL 1,1 · LDL 3,0 mmol/L",
+     "n": "Chấp nhận như trên; nhích nhẹ so với mốc nền (TG 1,3, LDL 2,8), cùng chiều với tăng cân; hẹn làm lại tuần 12 (NICE CG185 2014, 1.10.8)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lưỡng cực II: hiện tại thuyên giảm (không còn rối loạn khí sắc đáng kể) dưới điều trị quetiapin; cần tiếp tục điều trị duy trì",
+     "ok": 1,
+     "n": "Đáp ứng sau khoảng 7 tuần, hết triệu chứng khí sắc đáng kể, tương ứng bảng thuyên giảm (QĐ 2058/2020 Bài 19 mục 3.1.8); bệnh có bản chất tái diễn, tái phát khoảng 3/4 (QĐ 2058/2020 Bài 19 mục 5) nên chưa gọi là khỏi."
+    },
+    {
+     "t": "Tăng cân nhẹ 2,5 kg từ lượt trước do thuốc, chuyển hóa chưa bất thường",
+     "ok": 1,
+     "n": "Theo dõi cân hằng tuần trong 6 tuần đầu và lúc 12 tuần, glucose và mỡ máu lúc 12 tuần (NICE CG185 2014, 1.10.8); TG, LDL nhích nhẹ so với mốc nền, chưa có chỉ định can thiệp riêng."
+    },
+    {
+     "t": "Ý định ngưng thuốc sớm khi thấy khỏe, kèm quên một vài liều",
+     "ok": 1,
+     "n": "Nguy cơ tái phát; ngưng khi ổn định cần chuyên khoa (NICE CG185 2014, 1.2.9); tuân thủ giúp giảm tái diễn, nhập viện và tự sát (QĐ 2058/2020 Bài 19 mục 6)."
+    },
+    {
+     "t": "Trầm cảm đơn cực",
+     "n": "Loại: hưng nhẹ trong quá khứ được vợ xác nhận (QĐ 2058/2020 Bài 20 mục 3.1.1), chuyên khoa đã chẩn đoán lưỡng cực II."
+    },
+    {
+     "t": "Cường giáp (nhiễm độc giáp)",
+     "n": "Loại: TSH bình thường, mạch 80, không run, giáp không to (ATA 2016 mục B1, B2)."
+    },
+    {
+     "t": "Chuyển pha sang hưng nhẹ hoặc hưng cảm do thuốc, tác dụng ngoại tháp",
+     "n": "Chưa có: ngủ 7 đến 8 giờ, không hăng, không tiêu tiền; không run, không ngồi không yên (NICE CG185 2014, 1.6.1, 1.10.8)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục quetiapin; không ngưng khi đã khỏe. Liều: giữ 300 mg/ngày hoặc hạ xuống liều duy trì thấp hơn do chuyên khoa quyết, không tự chỉnh tại phòng khám",
+     "v": "c",
+     "n": "Quetiapin 300 mg/ngày mục tiêu (CANMAT 2018 mục 4.4.2) hoặc duy trì quetiapin 100 mg/ngày (QĐ 2058/2020 Bài 19 mục 4.2.1c); CANMAT 2018 mục 6.2.4 duy trì theo thuốc đã hiệu quả ở giai đoạn cấp. Khác nhau vì tài liệu BYT ghi liều duy trì tối thiểu, CANMAT dựa trên thử nghiệm duy trì sau khi thuyên giảm với đúng thuốc đã dùng."
+    },
+    {
+     "t": "Thời gian: ít nhất 6 tháng, rồi chuyên khoa bàn tiếp duy trì dài hạn",
+     "v": "c",
+     "n": "Duy trì ít nhất 6 tháng (QĐ 2058/2020 Bài 19 mục 4.1; mhGAP 2023 PSY3); NICE CG185 2014, 1.6.12 tiếp thêm 3 đến 6 tháng sau khi hết triệu chứng rồi đánh giá, 1.6.11 bàn điều trị dài hạn trong 4 tuần sau khi hết triệu chứng. Hai cách cùng hướng, khác mốc đánh giá."
+    },
+    {
+     "t": "Theo dõi chuyển hóa: cân hằng tuần đến hết tuần 6 rồi tuần 12; mạch, HA sau mỗi lần đổi liều; hẹn glucose đói và mỡ máu ở tuần 12 (khoảng 5 tuần nữa); báo chuyên khoa kết quả; hỏi lại tự hại, chuyển pha hưng nhẹ, tác dụng phụ ngoại tháp",
+     "v": "c",
+     "n": "NICE CG185 2014, 1.10.8; theo dõi đường huyết, mỡ máu mỗi 3 tháng (QĐ 2058/2020 Bài 19 mục 3.3.4); gửi kết quả cho chuyên khoa (NICE CG185 2014, 1.2.11)."
+    },
+    {
+     "t": "Giải thích bệnh tái diễn, cách nhận dấu hiệu sớm (ngủ ít mà hăng, buồn kéo dài), kế hoạch hành động; vợ nhắc thuốc; ghi nhật ký giờ ngủ và tâm trạng",
+     "v": "c",
+     "n": "Tâm lý giáo dục cho người bệnh và gia đình, nhận diện dấu hiệu tiền triệu (CANMAT 2018 mục 2.6.1); can thiệp tâm lý hỗ trợ duy trì (mhGAP 2023 PSY12); phát hiện sớm tái phát (QĐ 2058/2020 Bài 19 mục 6)."
+    },
+    {
+     "t": "Giải đáp lo ngại 'nghiện', 'uống hoài', tiền thuốc; hẹn anh liên lạc chuyên khoa trước khi ngưng; nếu phải ngưng thì giảm dần ít nhất 4 tuần",
+     "v": "c",
+     "n": "Giảm dần ít nhất 4 tuần khi ngưng thuốc chống loạn thần (NICE CG185 2014, 1.10.13); dự định ngưng thuốc cần chuyển lại chuyên khoa (NICE CG185 2014, 1.2.9). Tài liệu đã tải không có mục nói riêng về nguy cơ lệ thuộc quetiapin."
+    },
+    {
+     "t": "Cho ngưng quetiapin vì anh khỏe",
+     "v": "w",
+     "n": "Duy trì ít nhất 6 tháng (QĐ 2058/2020 Bài 19 mục 4.1; mhGAP 2023 PSY3); ngưng phải giảm dần ít nhất 4 tuần (NICE CG185 2014, 1.10.13)."
+    },
+    {
+     "t": "Gửi lại bệnh viện tỉnh ngay trong tuần hoặc cho nhập viện",
+     "v": "w",
+     "n": "Không có chỉ định: đáp ứng tốt, đã có lịch chuyên khoa; chỉ chuyển lại khi đáp ứng kém, chức năng giảm, bỏ thuốc, tác dụng phụ nặng (NICE CG185 2014, 1.2.9); nhập viện cho mức nặng (QĐ 2058/2020 Bài 19 mục 4.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn lưỡng cực II (theo chuyên khoa), hiện tại thuyên giảm dưới điều trị quetiapin 300 mg/ngày sau khoảng 7 tuần (QĐ 2058/2020 Bài 19 mục 3.1.8; CANMAT 2018 mục 6.2.3, 6.2.4).",
+     "Kèm: tăng cân nhẹ do thuốc, chuyển hóa chưa bất thường; ý định ngưng thuốc sớm. Đã loại: chuyển pha, tác dụng ngoại tháp, cường giáp, trầm cảm đơn cực."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi bệnh (mood, giấc ngủ, ăn uống, chuyển pha, tuân thủ, tác dụng phụ, ý định ngưng thuốc) → khám (cân, mạch, HA tư thế, run, tâm thần) → glucose, mỡ máu (không bắt buộc, mốc chuẩn tuần 12) → xác nhận thuyên giảm → xử trí duy trì.",
+     "Diagnostic timeout: 'khỏe rồi' dễ dẫn tới 'cho ngưng thuốc'. Tái phát khoảng 3/4 và phục hồi chức năng chậm hơn phục hồi triệu chứng (QĐ 2058/2020 Bài 19 mục 5); điều trị duy trì giúp giảm tái diễn, nhập viện và tự sát (QĐ 2058/2020 Bài 19 mục 6).",
+     "Không chuyển pha: ngủ 7 đến 8 giờ, không hăng; hỏi vợ xác nhận (NICE CG185 2014, 1.6.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng chuẩn lượt 3: về nhà, tiếp tục thuốc, hẹn đo glucose, mỡ máu tuần 12 và tái khám chuyên khoa đúng lịch; không chuyển thêm, không nhập viện (NICE CG185 2014, 1.2.4, 1.2.9; QĐ 2058/2020 Bài 19 mục 4.1).",
+     "Hai nguồn về thời gian duy trì: BYT và mhGAP ít nhất 6 tháng; NICE tiếp 3 đến 6 tháng sau khi hết triệu chứng rồi đánh giá. Ghi cả hai, quyết định kéo dài do chuyên khoa.",
+     "Liều duy trì quetiapin: BYT Bài 19 mục 4.2.1c ghi 100 mg/ngày; CANMAT 2018 mục 6.2.4 duy trì bằng thuốc đã hiệu quả. Phòng khám không tự giảm liều."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Quetiapin (kê tại bệnh viện tỉnh, phòng khám giữ nguyên)",
+      "ham_luong": "Viên 100 mg hoặc 300 mg theo toa chuyên khoa",
+      "lieu": "300 mg/ngày (mục tiêu CANMAT 2018 mục 4.4.2; khoảng liều QĐ 2058/2020 Bài 19 mục 4.2.1b: 50 đến 800 mg/ngày); duy trì có thể 100 mg/ngày (QĐ 2058/2020 Bài 19 mục 4.2.1c), do chuyên khoa quyết",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối trước khi ngủ (theo toa chuyên khoa)",
+      "so_ngay": "Ít nhất 6 tháng (QĐ 2058/2020 Bài 19 mục 4.1; mhGAP 2023 PSY3); chuyên khoa đánh giá tiếp sau 3 đến 6 tháng (NICE CG185 2014, 1.6.12)",
+      "ghi_chu": "Không ngưng đột ngột; ngưng thì giảm dần ít nhất 4 tuần (NICE CG185 2014, 1.10.13). Cách tăng liều từng nấc: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Anh Sang, anh đáp ứng tốt với thuốc nhưng bệnh này hay tái; uống thuốc đều ít nhất 6 tháng, không ngưng khi chưa hỏi bác sĩ chuyên khoa, không ngưng đột ngột (QĐ 2058/2020 Bài 19 mục 4.1, 5; NICE CG185 2014, 1.10.13).",
+     "Uống buổi tối cùng giờ, chị Hạnh nhắc khi anh đi ăn đám. Quên một liều thì uống tiếp liều sau, không uống gấp đôi (không có trong tài liệu đã tải; nhận định người soạn).",
+     "Cân mỗi tuần ở nhà, bớt đồ ngọt, đi bộ hằng ngày; làm glucose đói và mỡ máu ở tuần 12 (khoảng 5 tuần nữa) (NICE CG185 2014, 1.10.8). Tái khám khoa tâm thần đúng hẹn. Đến ngay nếu ngủ rất ít mà càng hăng, tiêu tiền, buồn trở lại hoặc nghĩ tới tự tử (NICE CG185 2014, 1.2.2, 1.2.5)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Sang đi khoa tâm thần bệnh viện tỉnh cùng chị Hạnh, được chẩn đoán rối loạn lưỡng cực II giai đoạn trầm cảm và dùng quetiapin; khoảng 7 tuần sau khí sắc, giấc ngủ, ăn uống ổn, anh ra đồng lại, hết sợ ung thư. Anh thuyên giảm ổn định nhưng chưa gọi là khỏi: bệnh có bản chất tái diễn, tái phát khoảng 3/4 (QĐ 2058/2020 Bài 19 mục 5); anh tiếp tục thuốc ít nhất 6 tháng (QĐ 2058/2020 Bài 19 mục 4.1; mhGAP 2023 PSY3), theo dõi cân, đường huyết, mỡ máu (NICE CG185 2014, 1.10.8) và tái khám chuyên khoa. Thời gian và liều duy trì dài hạn do chuyên khoa quyết định; tài liệu đã tải không nêu mốc cụ thể cho trường hợp này.",
+ "nhieu": [
+  "Bệnh nhân hợp tác tốt nhưng chỉ kể điều được hỏi và tin lý do là 'độc hải sản': người khám dễ dừng ở 'mệt, sụt cân, cha mất ung thư gan' rồi làm tầm soát ung thư. Chuyện 'lúc vui lạ' và chuyện cậu chỉ lộ khi được giải thích vì sao hỏi; lượt 3 anh nói thẳng ý định ngưng thuốc, là cơ hội để giải thích thay vì dặn suông."
+ ],
+ "bai_hoc_bien": [
+  "Cặp tương phản với TT-0387 (loạn thần chuyển tuyến): ở đây không loạn thần, không cờ đỏ; khó là nhận ra lưỡng cực khi anh đến vì buồn, ăn ít, sụt cân và sợ ung thư. Ba lớp che: sự kiện hải sản (nhiễu có thật), nỗi sợ ung thư (lý do thật) và hưng nhẹ quá khứ anh không coi là bệnh.",
+  "'Không đỡ' dạy: chăm sóc ban đầu (xét nghiệm nền, giáo dục, giấc ngủ, an toàn) không làm một giai đoạn trầm cảm vừa tự hết; đáp ứng kém là lúc chuyển lại chuyên khoa (NICE CG185 2014, 1.2.9). Lượt 3 dạy giữ thuốc duy trì khi bệnh nhân thấy khỏe."
+ ],
+ "diem_nho": [
+  "Đến vì trầm cảm: luôn hỏi quá khứ về lúc ngủ ít mà khỏe, vui lạ, tiêu tiền, và tiền sử gia đình; hưng nhẹ ≥ 4 ngày là ngưỡng cân nhắc chuyển (NICE CG185 2014, 1.2.1; CANMAT 2018 mục 6.1). Chẩn đoán trầm cảm đơn cực chỉ khi không từng có hưng cảm nhẹ hoặc hưng cảm (QĐ 2058/2020 Bài 20 mục 3.1.1).",
+  "Tuyến cơ bản không khởi lithium, valproat (NICE CG185 2014, 1.2.7, 1.2.8); thuốc chống trầm cảm đơn độc có điều kiện chặt trong lưỡng cực (CANMAT 2018 mục 4.4.6, 6.2.3; mhGAP 2023 PSY9). Quetiapin là bậc 1 cho trầm cảm lưỡng cực II (CANMAT 2018 mục 6.2.3); theo dõi cân, glucose, mỡ máu (NICE CG185 2014, 1.10.5, 1.10.8)."
+ ],
+ "nguon": [
+  "QĐ 2058/QĐ-BYT 2020 (TL-0443): Bài 18 mục 3.1; Bài 19 mục 2.1, 3.1.4, 3.1.8, 3.2, 3.3.1, 3.3.2, 3.3.4, 4.1, 4.2.1b, 4.2.1c, 4.2.4, 5, 6; Bài 20 mục 3.1.1; Bài 25 mục 4.1.",
+  "WHO mhGAP 2023 (TL-0573): PSY3, PSY9, PSY12; SUI1.",
+  "CANMAT/ISBD 2018, Yatham LN et al., Bipolar Disord 2018;20:97-170 (TL-0592): mục 2.2.4, Bảng 6, Bảng 7, mục 2.3, 2.6.1, 4.2.2, 4.4.1, 4.4.2, 4.4.6, 6.1, 6.2.3, 6.2.4.",
+  "NICE CG185 2014, cập nhật 2/2016 (TL-0595): 1.2.1, 1.2.2, 1.2.3, 1.2.4, 1.2.5, 1.2.7, 1.2.8, 1.2.9, 1.2.11, 1.3.1, 1.3.2, 1.3.5, 1.6.1, 1.6.3, 1.6.11, 1.6.12, 1.10.5, 1.10.6, 1.10.8, 1.10.13.",
+  "ATA 2016, Ross DS et al., Thyroid 2016;26:1343-1421 (TL-0324): mục B1, B2."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-08: bản 1, 3 lượt. Đã đọc: QĐ 2058/2020 (TL-0443) Bài 18 mục 3.1, Bài 19 toàn bài, Bài 20 mục 3.1.1, Bài 25 mục 4.1; mhGAP 2023 PSY3, PSY9, PSY12, SUI1; CANMAT/ISBD 2018 mục 2.2.4, 2.3, 2.6, 4.2.2, 4.4.1 đến 4.4.6, 6.1, 6.2.3, 6.2.4; NICE CG185 mục 1.2, 1.3, 1.6, 1.10; ATA 2016 mục B1, B2.",
+  "Hướng chuẩn: lượt 1 về hẹn 1 tuần, chưa khởi thuốc (gộp một mục c với giới thiệu chuyên khoa sớm, như mục sổ TT-0383); lượt 2 chuyển chuyên khoa vì chưa đỡ; lượt 3 duy trì thuốc chuyên khoa, theo dõi chuyển hóa, chống ngưng thuốc sớm. Không có ý tưởng tự sát nên không cờ đỏ.",
+  "Không có trong tài liệu đã tải: ngày hẹn tái khám tuyến cơ sở (ca chọn 1 tuần), cách tăng quetiapin từng nấc, giờ uống, cất thuốc trừ sâu (suy từ CANMAT 2018 mục 2.3), cách xử trí quên liều, chỉ định AFP hay CT bụng khi không dấu báo động, nguy cơ lệ thuộc quetiapin. Chuyên khoa chọn quetiapin là lựa chọn người soạn (CANMAT 2018 mục 6.2.3; NICE CG185 2014, 1.6.3).",
+  "Mâu thuẫn ghi cả hai cách: thuốc chống trầm cảm trong trầm cảm lưỡng cực; thời gian duy trì (BYT, mhGAP ≥ 6 tháng; NICE tiếp 3 đến 6 tháng rồi đánh giá); liều duy trì quetiapin (BYT 100 mg; CANMAT theo liều đã hiệu quả)."
+ ]
+}
