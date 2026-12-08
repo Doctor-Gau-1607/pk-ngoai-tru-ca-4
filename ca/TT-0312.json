@@ -1,0 +1,602 @@
+{
+ "ma_ca": "TT-0312",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TT_nghien_thuoc_la_thieu_mau",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Nghiện thuốc lá (tư vấn cai)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh phổi/tim do thuốc lá"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Bảo vệ",
+  "yeu_to_khoi_phat": "Sau lao động ngoài trời nắng",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm"
+ },
+ "benh_nhan": {
+  "ten": "Trần Văn Sáu",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Bảo vệ kho vật tư (trực cổng, đi tuần ngoài sân)",
+  "can_nang": 53,
+  "chieu_cao": 165,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Kiệm lời, cần mẫn, tính toán từng đồng vì lương bảo vệ ít và không muốn xin thêm con cháu. Hay nói 'thôi, khỏi', 'để lúc nào rảnh tôi lên'. Cứng đầu nhưng nghe lời nếu được giải thích đúng nỗi lo của mình. Hút thuốc từ năm 23 tuổi, coi mệt là chuyện tuổi già và 'phổi hỏng vì thuốc'.",
+  "kieu_nhieu": "Ở xa, khó tái khám: nhà ở xã cách phòng khám khoảng 45 km, một chuyến xe khách mỗi sáng, lên được là nhờ xe chở nông sản. Ông liên tục xin 'thuốc uống một lần cho nhiều ngày', nói 'tôi không lên lại được đâu', từ chối mọi thứ phải hẹn lại hoặc phải đi nơi khác. Chỉ chịu thương lượng khi bác sĩ giải thích vì sao việc này không thể bỏ, nêu rõ chi phí và cách đi một chuyến cho trọn.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98a63",
+   "toc": "#d6d3cc",
+   "kieuToc": "ngan",
+   "ao": "#6f7f8f",
+   "aoKieu": "dong_phuc",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Xin thuốc bỏ thuốc lá, mệt hụt hơi nhiều tháng",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Cơ sở không có máy siêu âm (nên cũng không có CT và nội soi). Nội soi dạ dày và đại tràng làm ở bệnh viện tỉnh, cách khoảng 45 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 78 tuổi, bảo vệ kho vật tư ở xã cách phòng khám khoảng 45 km, đi một mình bằng xe chở nông sản. Ông đến để xin thuốc bỏ thuốc lá, nói mấy tháng nay mệt, hụt hơi. Cân nặng 53 kg. Sinh hiệu lúc tiếp đón: mạch 104 l/p, HA 118/68 mmHg, nhiệt 36,8 °C, SpO₂ 96%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Ông Sáu nhận thuốc cai thuốc lá và viên sắt, hẹn tái khám sau 4 tuần. Nhà ông cách 45 km, một chuyến xe, lại ngại tốn tiền, nên ông không quay lại và cũng không đi nội soi. Viên sắt làm ông bớt mệt nên yên tâm, trong khi nguồn mất máu (có thể là loét hoặc ung thư dạ dày) vẫn không được tìm; ở người thiếu máu thiếu sắt được thăm dò có khoảng 8–10% tìm thấy ung thư (BSG 2021 mục Who to investigate). Vài tuần sau ông đi ngoài phân đen và ngất ngoài sân kho, vào viện muộn, Hb thấp hơn. Sắt chỉ dùng song song với thăm dò, không thay thế (BSG 2021 khuyến cáo 17).",
+    "theo_doi": "Ông Sáu được cho sắt và dặn quay lại kiểm Hb sau 2 tuần. Hb có thể tăng chút nhờ sắt (BSG 2021 khuyến cáo 5: tăng Hb từ 10 g/L trong 2 tuần gợi thiếu sắt tuyệt đối), nhưng điều đó chỉ khẳng định thiếu sắt chứ không tìm ra chỗ chảy máu. Ông ở xa nên không lên lại được, thành ra thăm dò đường tiêu hóa bị trì hoãn vô thời hạn (BSG 2021 khuyến cáo 2, 11).",
+    "nhap_vien": "Ông Sáu được nhận vào nội trú ngay để theo dõi và truyền máu. Ông ổn định huyết động, Hb 88 g/L chưa tới ngưỡng truyền (BSG 2021 khuyến cáo 19: truyền máu chỉ khi triệu chứng nặng hoặc suy tuần hoàn; ACG 2021 UGIB khuyến cáo 2: ngưỡng 7 g/dL). Ông tốn nhiều ngày công và chi phí, sợ nhất điều đã ngại từ đầu, nên có thể xin về giữa chừng trước khi nội soi xong.",
+    "cap_cuu": "Ông Sáu bị chuyển cấp cứu bằng xe cứu thương như một ca xuất huyết tiêu hóa cấp. Ông không nôn máu, không ngất, huyết áp nằm 118/68: đây là thiếu máu mạn nên không phải cấp cứu (ACG 2021 UGIB Bảng 2). Chi phí cấp cứu rất cao so với thu nhập, ông có thể xin về và bỏ nội soi; việc tìm nguyên nhân thiếu máu vẫn chưa được làm."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi hút thuốc hơn năm chục năm rồi, giờ mệt, đi mấy bước đã hụt hơi. Chắc phổi hỏng hết. Bác sĩ cho tôi thuốc bỏ thuốc lá, uống một lần cho nhiều ngày giùm, tôi ở xa lắm, không lên lại được đâu.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "118/68",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": [
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến xin thuốc bỏ thuốc lá. Mấy tháng nay mệt, hụt hơi, tưởng phổi hỏng vì hút thuốc lâu năm; ba hôm trước làm ngoài nắng thì choáng, phải ngồi nghỉ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám và nỗi lo ban đầu"
+    },
+    {
+     "id": "hut_thuoc",
+     "noi_dung": "Hút từ năm 23 tuổi, hiện khoảng 25 điếu mỗi ngày (hơn một bao). Điếu đầu tiên vào khoảng 10 phút sau khi thức dậy; ban đêm thức dậy đi tiểu cũng hút một điếu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng hút, thời gian, mức phụ thuộc nicotin"
+    },
+    {
+     "id": "lan_cai",
+     "noi_dung": "Đã bỏ hai lần, lần lâu nhất khoảng ba tuần, rồi hút lại vì đồng nghiệp trực cùng hút và ông bứt rứt, khó ngủ. Chưa từng dùng thuốc hỗ trợ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử cai, lý do tái nghiện"
+    },
+    {
+     "id": "dong_luc",
+     "noi_dung": "Cháu ngoại 4 tuổi ghét mùi thuốc, bắt ông 'bỏ đi ông ơi'. Lần này ông muốn bỏ thật, nhưng sợ mất ngủ và bứt rứt như hai lần trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Động lực cai, trở ngại"
+    },
+    {
+     "id": "ho_dam",
+     "noi_dung": "Ho khạc ít đờm trắng buổi sáng nhiều năm nay, không đổi gần đây. Không ho ra máu, không khò khè, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng hô hấp mạn: không đổi, không dấu báo động"
+    },
+    {
+     "id": "met_gang_suc",
+     "noi_dung": "Mấy tháng nay đi từ cổng ra kho phải dừng lại thở, trước kia đi một mạch; leo cầu thang hai tầng phải nghỉ giữa chừng. Nghỉ chừng vài phút là đỡ. Không khò khè, không đau ngực khi gắng sức.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có khó thở không' thì nói 'tuổi già, hút thuốc nhiều thì thở yếu'. Chỉ kể khi bác sĩ hỏi việc trước làm được mà nay phải dừng, hoặc đi bao xa, lên mấy bậc thì mệt.",
+     "k": 1,
+     "y": "Khó thở khi gắng sức, hỏi theo chức năng"
+    },
+    {
+     "id": "hoa_mat",
+     "noi_dung": "Đứng dậy nhanh thì tối sầm vài giây. Hôm làm ngoài nắng ông choáng, mắt hoa, phải ngồi bệt xuống gốc cây, không ngất, không té. Từ đó ông uống nhiều nước nhưng vẫn mệt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi hoa mắt, tối sầm khi đứng dậy, hoặc hỏi kỹ chuyện hôm làm ngoài nắng.",
+     "k": 1,
+     "y": "Choáng, tối sầm khi đứng, không chỉ do nắng"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Nóng rát vùng thượng vị từng đợt, nhiều tháng nay (khoảng một năm), hay bị lúc đói hoặc ban đêm; ợ chua; ăn vài thìa đã thấy no. Nhai viên thuốc dạ dày thì dịu vài giờ. Không nôn, không nôn ra máu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có đau bụng không' thì nói 'dạ dày cũ rồi, tôi có thuốc'. Chỉ kể khi bác sĩ hỏi cụ thể thượng vị, nóng rát lúc đói hay ban đêm, ăn có no sớm không.",
+     "k": 1,
+     "y": "Triệu chứng dạ dày bị thuốc tự mua che lấp"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Mấy tháng nay phân thường sẫm màu, thỉnh thoảng đen và dính, nhưng ông nghĩ do ăn uống hoặc do tuổi. Chưa từng uống thuốc sắt hay bột than. Không thấy máu đỏ tươi, không nôn ra máu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể màu phân (sẫm, đen, dính); hỏi 'đại tiện bình thường không' thì ông nói 'bình thường'.",
+     "k": 1,
+     "y": "Phân sẫm đen mạn: gợi mất máu tiêu hóa"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Sụt khoảng 5 kg trong sáu tháng (từ 58 kg còn 53 kg), quần phải thắt lại. Ông cho là do ăn ít và 'già đi'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sụt cân: dấu báo động"
+    },
+    {
+     "id": "thuoc_day_day",
+     "noi_dung": "Từ khoảng tám tháng nay ông mua ở tiệm thuốc đầu chợ loại viên nhai trắng chữa dạ dày, không nhớ tên, uống 2–3 viên mỗi ngày khi nóng rát. Chưa bao giờ đi khám dạ dày hay soi dạ dày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc dạ dày tự mua, chưa từng thăm dò"
+    },
+    {
+     "id": "nsaid_am",
+     "noi_dung": "Không uống aspirin, thuốc giảm đau chống viêm (ibuprofen, diclofenac…), không dùng thuốc nam, không dùng thuốc chống đông. Thỉnh thoảng uống một ly rượu nhỏ ngày lễ, không uống thường xuyên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ NSAID, aspirin, thuốc chống đông, rượu"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Em trai ruột mất vì ung thư dạ dày năm 66 tuổi. Bố mất vì bệnh gì ông không rõ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình ung thư dạ dày"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Không đau thắt ngực, không khó thở khi nằm, không phù chân, không ngất, không hồi hộp từng cơn. Chưa từng được nói có bệnh tim, huyết áp hay tiểu đường vì chưa bao giờ khám tổng quát.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc triệu chứng tim mạch"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn cơm với rau và cá kho, ít thịt. Sau bữa ăn ông uống trà đặc theo thói quen, mỗi ngày 3–4 chén.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chế độ ăn nghèo sắt, trà đặc cản hấp thu sắt"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Ngủ được, ăn kém hơn trước. Không buồn chán, không nghĩ đến tự làm hại mình. Chưa dùng thuốc an thần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tâm trạng trước khi dùng thuốc cai"
+    },
+    {
+     "id": "nang",
+     "noi_dung": "Mỗi ngày trực 12 giờ, đi tuần ngoài sân kho. Tuần trước kho nhập hàng, ông phụ khiêng bao dưới nắng gần ba giờ liền, uống ít nước, rồi choáng. Ông nghĩ chỉ là say nắng và hết rồi nhưng vẫn mệt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Nhà và nơi trực cách phòng khám khoảng 45 km đường đèo. Chỉ có xe khách buổi sáng hoặc nhờ xe chở nông sản, mỗi chuyến ông mất cả ngày công và tiền xe. Điện thoại của ông là máy bàn phím, nhận được tin nhắn và gọi được. Con gái ở thành phố, cháu ngoại ở với bà ngoại cùng xã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khoảng cách, phương tiện, điện thoại: cơ sở của kế hoạch trọn gói"
+    },
+    {
+     "id": "tai_chinh",
+     "noi_dung": "Lương bảo vệ khoảng 4,5 triệu một tháng. Lần trước con gái trả hơn 1 triệu để thử máu, kết quả chỉ nói 'tuổi già thôi', ông thấy tốn mà vô ích. Ông sợ làm nhiều xét nghiệm, sợ bị giữ lại nằm viện, không muốn phiền con cái.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều gì làm ông lo nhất, vì sao hôm nay mới đi khám, hoặc khi đề nghị xét nghiệm, chuyển viện và nhắc chi phí; ông sẽ nói 'tốn tiền, thôi khỏi, cho tôi thuốc bỏ thuốc lá là được'.",
+     "k": 1,
+     "y": "Lý do thật: ngại tốn tiền, sợ xét nghiệm và nhập viện"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, gầy (53 kg, cao 165 cm, BMI 19,5). Da và niêm mạc nhợt rõ: kết mạc mi dưới nhợt, lòng bàn tay nhợt. Không vàng da, không phù. Mùi thuốc lá nồng, đầu ngón tay phải ám vàng nâu.",
+     "k": 1,
+     "hien": "Gầy, da xạm nắng, môi và kết mạc nhợt."
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 118/68 mmHg, mạch 100 l/p. Đứng 1 phút: 104/62 mmHg, mạch 118 l/p, ông nói tối sầm, phải vịn tường. Mạch tăng rõ khi đứng kèm choáng: gợi ý thiếu thể tích tuần hoàn.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, nhanh 104 l/p. T1, T2 rõ, không âm thổi, không T3. Tĩnh mạch cổ không nổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số nhanh khoảng 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Lồng ngực cân đối, không hình thùng. Rì rào phế nang êm hai phế trường, không ran, thì thở ra không kéo dài.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, nhịp thở 20 l/p, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng lõm nhẹ, mềm. Ấn đau nhẹ vùng thượng vị, không phản ứng thành bụng, không sờ thấy khối, gan lách không to. Không có hạch Virchow hố thượng đòn trái.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Cơ vòng hậu môn bình thường, không khối, không trĩ sa. Tuyến tiền liệt lớn nhẹ, mềm, không nhân. Găng dính phân màu nâu sẫm, không có máu đỏ tươi, không đen như hắc ín.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Khóe miệng hai bên nứt nhẹ. Lưỡi nhạt màu, nhẵn ở rìa. Răng rụng nhiều, đeo hàm giả trên. Không loét miệng, không mảng trắng.",
+     "k": 1
+    },
+    "da_dau_mong": {
+     "a": "Móng tay hơi dẹt, hai ngón trỏ có móng lõm nhẹ. Không dùi trống. Da đầu bình thường.",
+     "k": 1
+    },
+    "di_bo_spo2": {
+     "a": "Đi bộ 150 m trong hành lang: phải dừng hai lần vì mệt, SpO₂ 96% giảm nhẹ còn 95%, mạch tăng 104 lên 126 l/p. Không khò khè, không tím.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù, không giãn tĩnh mạch, cơ bắp chân teo nhẹ.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, khí sắc trung bình, không buồn chán, không có ý nghĩ tự hại. Định hướng đúng.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "Điểm 4AT bằng 0: tỉnh táo, định hướng đúng, chú ý tốt, không rối loạn cấp.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Hb 88 g/L · MCV 71 fL · BC 7,9 G/L · TC 462 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 7.9,
+      "rbc": 3.94,
+      "hgb": 88,
+      "hct": 0.28,
+      "mcv": 71.0,
+      "mch": 22.3,
+      "mchc": 314,
+      "rdw": 17.8,
+      "plt": 462
+     },
+     "n": "Thiếu máu hồng cầu nhỏ (BSG 2021 khuyến cáo 3; AGA 2020: Hb < 13 g/dL). WHO 2024 Bảng 3: nam 15–65 tuổi Hb 80–109 g/L là mức vừa (ngưỡng cho trên 65 tuổi: không có trong tài liệu đã tải). Hút trên 20 điếu/ngày: WHO 2024 Bảng 5 trừ 6 g/L khỏi Hb quan sát (khoảng 82 g/L)."
+    },
+    "ferritin_sat": {
+     "v": "e",
+     "r": "Ferritin 7 ng/mL · sắt huyết thanh 4 µmol/L · bão hòa transferrin 6%",
+     "ab": 1,
+     "n": "Xác nhận thiếu sắt trước khi thăm dò (BSG 2021 khuyến cáo 4). Ferritin 7 thấp hơn mọi ngưỡng: 15 µg/L (BSG 2021 tr. 4), 30 ng/mL (QĐ 1832/2022), 45 ng/mL (AGA 2020 khuyến cáo 1)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 8,6 mmol/L · Creatinin 92 µmol/L · eGFR 73 mL/ph/1,73m²",
+     "ab": 1,
+     "n": "Chức năng thận đủ để dùng các thuốc cai. Ure hơi cao có thể do mất thể tích hoặc mất máu tiêu hóa; urea là một mục của thang Glasgow-Blatchford (ACG 2021 Bảng 2). Liều varenicline theo chức năng thận và theo tuổi ≥ 75: không có trong tài liệu đã tải."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang nhanh 102 l/p, trục trung gian, không ST chênh, không sóng Q, không dày thất.",
+     "ab": 1,
+     "n": "Loại trừ thiếu máu cơ tim, rối loạn nhịp trước khi dùng nicotin và trước chuyển viện; nhịp xoang nhanh phù hợp thiếu máu."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Phổi sáng đều hai bên, không nốt, không đông đặc, không tràn dịch màng phổi. Vài đường xơ nhẹ vùng rốn phổi. Bóng tim không to.",
+     "ab": 0,
+     "n": "Không có tổn thương nhu mô. CT ngực liều thấp tầm soát ung thư phổi: không có trong tài liệu đã tải."
+    },
+    "ho_hap_ky": {
+     "v": "u",
+     "r": "FEV1/FVC 0,76 sau test hồi phục phế quản, không có rối loạn thông khí tắc nghẽn.",
+     "ab": 0,
+     "n": "Loại trừ COPD: chẩn đoán cần FEV1/FVC < 0,7 sau test hồi phục (GOLD 2026, mục Diagnostic criteria). Giá trị hiện tại là bình thường, không giải thích được hụt hơi."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Bilirubin, urobilinogen, protein, glucose, ceton, hồng cầu, bạch cầu, nitrit đều âm tính; tỷ trọng 1.020, pH 6.",
+     "n": "Thiếu máu thiếu sắt cần kiểm tra hồng cầu niệu (BSG 2021 khuyến cáo 7; mục Preliminary investigations)."
+    },
+    "fit": {
+     "v": "a",
+     "r": "FIT định lượng 38 µg Hb/g phân (ngưỡng 10 µg Hb/g): dương tính.",
+     "ab": 1,
+     "n": "Không bắt buộc. BSG 2021 khuyến cáo 10: chưa đủ cơ sở dùng FIT ở thiếu máu thiếu sắt; ACPGBI/BSG 2022 khuyến cáo 12: gợi ý FIT để định mức khẩn. Kết quả không đổi việc nội soi hai đầu (BSG 2021 khuyến cáo 11)."
+    },
+    "hp_phan": {
+     "v": "a",
+     "r": "Kháng nguyên H. pylori trong phân: dương tính.",
+     "n": "Không đổi việc phải nội soi; diệt H. pylori không làm Hb đáp ứng sắt tốt hơn (BSG 2021 mục Preliminary investigations). Phác đồ diệt để bác sĩ nội soi quyết, không kê ở ca này."
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi dạ dày; làm cùng buổi với nội soi đại tràng ở bệnh viện tỉnh, cách khoảng 45 km.)",
+     "n": "Nam giới thiếu máu thiếu sắt: nội soi dạ dày và đại tràng đầu tay (BSG 2021 khuyến cáo 11; AGA 2020 khuyến cáo 2); khó tiêu từ 60 tuổi nên nội soi (ACG/CAG 2017 Statement 1)."
+    },
+    "noi_soi_dt": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi đại tràng; làm cùng buổi với nội soi dạ dày ở bệnh viện tỉnh.)",
+     "n": "Soi hai đầu cùng một buổi (BSG 2021 mục Imaging of the GI tract; AGA 2020 khuyến cáo 2), giảm số lần đi lại."
+    },
+    "trop": {
+     "n": "Không đau ngực, ECG không thiếu máu cơ tim, không khó thở khi nằm."
+    },
+    "nt_probnp": {
+     "n": "Không phù, không khó thở khi nằm, tĩnh mạch cổ không nổi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghiện thuốc lá: rối loạn do sử dụng nicotin, phụ thuộc nicotin mức cao (khoảng 25 điếu/ngày, hơn 50 năm)",
+     "ok": 1,
+     "n": "ICD-11 6C4A.2 phụ thuộc nicotin (TL-0571, mục 6C4A). Chỉ báo phụ thuộc cao: hút trong 30 phút sau thức dậy, hút ban đêm, từ 20 điếu/ngày trở lên (GOLD 2026, mục Smoking cessation, tr. 54). Ông đã tự bỏ hai lần nhưng tái nghiện."
+    },
+    {
+     "t": "Thiếu máu thiếu sắt mức vừa (Hb 88 g/L, ferritin 7 ng/mL), nghi mất máu tiêu hóa trên mạn tính, chưa loại trừ loét hoặc ung thư dạ dày",
+     "ok": 1,
+     "n": "Hb thấp, hồng cầu nhỏ, ferritin thấp (BSG 2021 khuyến cáo 3–4); nam 78 tuổi, đau thượng vị, phân sẫm đen mạn, sụt cân, em trai ung thư dạ dày: cần nội soi hai đầu (BSG 2021 khuyến cáo 2, 11; AGA 2020 khuyến cáo 2; ACG/CAG 2017 Statement 1). Triệu chứng này KHÔNG được giải thích bởi nghiện thuốc lá."
+    },
+    {
+     "t": "COPD hoặc bệnh phổi khác do hút thuốc",
+     "n": "Rì rào phế nang êm, không ran, X-quang ngực sạch; FEV1/FVC 0,76 sau test hồi phục, không đạt tiêu chuẩn tắc nghẽn (GOLD 2026, mục Diagnostic criteria). SpO₂ gần như không giảm khi đi bộ trong khi mạch tăng mạnh: kiểu mệt do thiếu máu, không do phổi."
+    },
+    {
+     "t": "Bệnh tim do thuốc lá (bệnh mạch vành, suy tim)",
+     "n": "Không đau ngực, không khó thở khi nằm, không phù; ECG không ST chênh, không sóng Q; tim nhanh do thiếu máu. Không có siêu âm tim nên dựa vào lâm sàng và ECG."
+    },
+    {
+     "t": "Say nắng, mất nước do làm việc ngoài trời",
+     "n": "Say nắng cần thân nhiệt trên 40 °C kèm rối loạn tri giác (ERC 2025 First Aid, mục Heat stroke); ông tỉnh, nhiệt 36,8 °C. Mất nước nhẹ có thể góp phần choáng hôm trước nhưng không giải thích mệt nhiều tháng, Hb thấp, ferritin thấp."
+    },
+    {
+     "t": "Xuất huyết tiêu hóa cấp (nôn máu, đại tiện phân đen hắc ín, ngất)",
+     "n": "Không nôn máu, không đen hắc ín hôm nay, không ngất, HA nằm 118/68: mất máu mạn, không cần cấp cứu; nếu xuất hiện các dấu hiệu này thì đi cấp cứu ngay (ACG 2021 Bảng 2)."
+    },
+    {
+     "t": "Thiếu máu do bệnh mạn, thiếu B12 hoặc folate đơn thuần",
+     "n": "MCV 71 fL nhỏ, ferritin 7 ng/mL, bão hòa transferrin 6%: thiếu sắt tuyệt đối (BSG 2021 mục Definitions). B12 và folate có thể thiếu kèm ở người lớn tuổi nhưng không phải nguyên nhân chính ở đây."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tư vấn cai thuốc lá ngay hôm nay: khuyên dứt khoát, hỏi mức sẵn sàng, đặt ngày bỏ trong 1–2 tuần, dặn kích hoạt thèm thuốc, tận dụng động lực (cháu ngoại)",
+     "v": "c",
+     "n": "Tư vấn ngắn 30 giây đến 3 phút cho mọi người dùng thuốc lá (WHO 2024 khuyến cáo 1, mạnh); hỗ trợ hành vi sâu hơn cho người muốn bỏ (khuyến cáo 2); phối hợp hành vi và thuốc (khuyến cáo 8). USPSTF 2021: Grade A cho hành vi kèm thuốc."
+    },
+    {
+     "t": "Dùng thuốc hỗ trợ cai: thuốc thay thế nicotin (miếng dán 21 mg/ngày + kẹo nhai 2 mg khi thèm) HOẶC varenicline; không cần chờ sau nội soi",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 4 (mạnh): varenicline, NRT, bupropion đều là thuốc đầu tay; NRT phối hợp (miếng dán + dạng tác dụng ngắn) là một lựa chọn. Canadian Task Force 2025: hai loại NRT hiệu quả hơn một loại. Liều theo QĐ 4235/2012 Bảng 9.4 (tr. 62). Liều varenicline theo thận và ≥ 75 tuổi: không có trong tài liệu đã tải. Hai cách đều đúng; không dùng chung."
+    },
+    {
+     "t": "Chuyển lên bệnh viện tỉnh (khoa tiêu hóa) NGAY TRONG NGÀY hoặc sáng hôm sau để nội soi dạ dày và đại tràng cùng một buổi, kèm giấy chuyển ghi Hb, ferritin, triệu chứng, người nhà đi cùng",
+     "v": "c",
+     "n": "Nam giới thiếu máu thiếu sắt mới: nội soi dạ dày và đại tràng đầu tay (BSG 2021 khuyến cáo 11; AGA 2020 khuyến cáo 2); thăm dò khẩn khi chưa có giải thích rõ (BSG 2021 khuyến cáo 2); khó tiêu từ 60 tuổi nên nội soi (ACG/CAG 2017 Statement 1). Ở xa, khó quay lại: gói việc trong một chuyến."
+    },
+    {
+     "t": "Cân nhắc lợi hại nội soi cùng ông: 78 tuổi nhưng tự đi lại, chưa có bệnh nặng kèm, nên đủ điều kiện nội soi; giải thích bằng lời dễ hiểu và hỏi ý muốn của ông",
+     "v": "c",
+     "n": "BSG 2021 khuyến cáo 29 (mục The elderly, tr. 16): cân nhắc lợi hại ở người có bệnh nặng kèm hoặc thể trạng yếu, bàn với người bệnh và gia đình. Ông tự đi lại, không bệnh nặng kèm."
+    },
+    {
+     "t": "Bắt đầu sắt đường uống ngay hôm nay: sắt sulfat 200 mg (65 mg sắt nguyên tố) 1 viên/ngày hoặc cách ngày nếu khó chịu, uống lúc đói, xa trà; kiểm Hb sau 4 tuần",
+     "v": "c",
+     "n": "Không trì hoãn sắt khi chờ thăm dò (BSG 2021 khuyến cáo 17); 1 viên/ngày, không dung nạp thì cách ngày (khuyến cáo 18); kiểm Hb trong 4 tuần, tiếp tục khoảng 3 tháng sau khi Hb bình thường (khuyến cáo 20); trà ức chế hấp thu tan sau khoảng 60 phút (mục Oral IRT, tr. 12). Hàm lượng viên sắt ở Việt Nam: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ghi giấy dặn dò bằng văn bản có số điện thoại của phòng khám, dấu hiệu phải đi cấp cứu ngay (phân đen hắc ín, nôn máu hoặc nôn dịch như bã cà phê, ngất, đau ngực, khó thở tăng) và hẹn gọi điện hỏi thăm sau 1 tuần",
+     "v": "c",
+     "n": "Ở xa, khó tái khám: dặn bằng văn bản, có số điện thoại. Phân đen, ngất, mạch ≥ 100 là mục của thang Glasgow-Blatchford (ACG 2021 UGIB Bảng 2). Tư vấn qua điện thoại là hỗ trợ hành vi (WHO 2024 khuyến cáo 2)."
+    },
+    {
+     "t": "Ngưng thuốc dạ dày tự mua kéo dài che triệu chứng hoặc mang hộp thuốc cho bác sĩ nội soi xem; tránh aspirin, thuốc giảm đau chống viêm; ghi nhận thuốc vào giấy chuyển",
+     "v": "c",
+     "n": "Tiền sử thuốc (NSAID, thuốc ức chế bơm proton lâu dài có thể góp phần thiếu sắt) là một phần khai thác bệnh sử (BSG 2021 khuyến cáo 6 và mục Initial clinical assessment). Tương tác thuốc kháng acid – sắt: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích bằng lời dễ hiểu vì sao cần chỉ vài việc (hai xét nghiệm máu hôm nay, một lần nội soi hai đầu), không làm thêm thứ không đổi xử trí; hỏi rõ nỗi lo chi phí và khả năng đi cùng người nhà",
+     "v": "c",
+     "n": "Động cơ thật là ngại tốn tiền và sợ nằm viện; trả lời đúng thì ông mới chịu đi nội soi. Giá nội soi, bảo hiểm y tế: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhắn tin hỗ trợ cai thuốc lá qua điện thoại máy bàn phím",
+     "v": "a",
+     "n": "WHO 2024 khuyến cáo 3 (có điều kiện, mức bằng chứng trung bình): tin nhắn là một lựa chọn bổ trợ. Chấp nhận, không bắt buộc."
+    },
+    {
+     "t": "Bupropion hoặc cytisine làm thuốc cai thay cho varenicline hoặc NRT",
+     "v": "a",
+     "n": "WHO 2024 khuyến cáo 4: bupropion là thuốc đầu tay, cytisine chỉ có ở một số nước. QĐ 4235/2012 Bảng 9.4: bupropion có thể tăng huyết áp, co giật. Cytisine ở Việt Nam: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chỉ cho thuốc cai thuốc lá và hẹn tái khám sau 4 tuần ở phòng khám này, không thăm dò thiếu máu",
+     "v": "w",
+     "n": "Đóng hồ sơ sớm: thiếu máu thiếu sắt ở nam 78 tuổi không giải thích được bằng nghiện thuốc lá và cần nội soi hai đầu (BSG 2021 khuyến cáo 2, 11; AGA 2020 khuyến cáo 2). Ông ở xa, hẹn xa thì sẽ không quay lại."
+    },
+    {
+     "t": "Chỉ cho viên sắt rồi theo dõi Hb, không chuyển nội soi",
+     "v": "w",
+     "n": "Sắt phải dùng song song với thăm dò chứ không thay thế (BSG 2021 khuyến cáo 17); ung thư được tìm thấy ở 8–10% người thiếu máu thiếu sắt được thăm dò (BSG 2021 mục Who to investigate)."
+    },
+    {
+     "t": "Kết luận COPD do hút thuốc và kê thuốc giãn phế quản",
+     "v": "w",
+     "n": "COPD cần FEV1/FVC < 0,7 sau test hồi phục (GOLD 2026, mục Diagnostic criteria); FEV1/FVC 0,76. Thuốc giãn phế quản không có lý do."
+    },
+    {
+     "t": "Chẩn đoán say nắng và mất nước, cho uống nước điện giải rồi về",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn say nắng (ERC 2025 First Aid: nhiệt độ lõi trên 40 °C kèm rối loạn tri giác); bỏ sót thiếu máu thiếu sắt."
+    },
+    {
+     "t": "Chuyển cấp cứu truyền máu",
+     "v": "w",
+     "n": "Ông ổn định huyết động, không xuất huyết cấp. Truyền máu chỉ khi triệu chứng nặng hoặc suy tuần hoàn (BSG 2021 khuyến cáo 19); ngưỡng truyền ở xuất huyết tiêu hóa trên là Hb 7 g/dL (ACG 2021 UGIB khuyến cáo 2); Hb 88 g/L chưa tới."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghiện thuốc lá (phụ thuộc nicotin mức cao), khoảng 25 điếu/ngày, hơn 50 năm; đã bỏ hai lần không thành; có động lực mới (cháu ngoại)",
+     "Thiếu máu thiếu sắt mức vừa (Hb 88 g/L, MCV 71 fL, ferritin 7 ng/mL, bão hòa transferrin 6%)",
+     "Nghi mất máu tiêu hóa trên mạn tính (đau thượng vị bị thuốc tự mua che lấp, phân sẫm đen, sụt cân 5 kg, em trai ung thư dạ dày); chưa loại trừ loét hoặc ung thư dạ dày",
+     "Không có bệnh phổi tắc nghẽn (FEV1/FVC 0,76), không có biểu hiện bệnh tim do thuốc lá",
+     "Mất thể tích nhẹ (mạch tăng 18 l/p khi đứng, choáng); không xuất huyết tiêu hóa cấp; không say nắng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh đúng: lý do khám → mức độ hút (số điếu, điếu đầu sau thức dậy, hút đêm) → hai lần cai trước → mệt theo chức năng (đi bao xa thì dừng) → dạ dày, màu phân, sụt cân, thuốc tự mua → gia đình → điều gì làm ông lo nhất. Khám: da niêm, tim, phổi, bụng, thăm trực tràng, đo HA tư thế; CLS: công thức máu, ferritin, ECG, hô hấp ký, X-quang ngực.",
+     "Vì sao có nghiện thuốc lá: ICD-11 6C4A.2 (TL-0571, mục 6C4A); chỉ báo phụ thuộc cao gồm hút trong 30 phút sau thức dậy, hút ban đêm, từ 20 điếu/ngày (GOLD 2026, mục Smoking cessation, tr. 54), ông đủ cả ba. Đây là chẩn đoán đích: người đến xin cai là cơ hội điều trị ở mọi tuổi.",
+     "Bẫy hai chẩn đoán (premature closure): tìm ra nghiện thuốc lá và 'phổi hỏng' rồi đóng hồ sơ. Dữ kiện KHÔNG được giải thích bởi nghiện thuốc lá: da niêm nhợt, nứt khóe miệng, lưỡi nhẵn, móng lõm; mạch tăng và choáng khi đứng; đau thượng vị mạn, phân sẫm đen, sụt cân; Hb 88 g/L, ferritin 7 ng/mL; khi đi bộ SpO₂ gần như không đổi nhưng mạch tăng 104 lên 126 l/p (BSG 2021 khuyến cáo 2, 11).",
+     "Vì sao thiếu máu thiếu sắt: Hb dưới giới hạn dưới, MCV nhỏ, ferritin 7 ng/mL (BSG 2021 khuyến cáo 3–4). Ferritin thấp hơn mọi ngưỡng nên không còn bàn cãi 30 hay 45 ng/mL (QĐ 1832/2022; AGA 2020 khuyến cáo 1; sổ mâu thuẫn TQ-0046). Hút nhiều làm Hb quan sát cao hơn thực khoảng 6 g/L (WHO 2024 Bảng 5), nên thiếu máu còn nặng hơn con số 88.",
+     "Vì sao nghĩ mất máu tiêu hóa: nam giới thiếu máu thiếu sắt thì phải tìm nguyên nhân tiêu hóa (BSG 2021 khuyến cáo 2, 6, 7, 11); đau thượng vị bị viên nhai che lấp, phân sẫm đen, sụt cân, em trai ung thư dạ dày. Khó tiêu từ 60 tuổi có chỉ định nội soi (ACG/CAG 2017 Statement 1). Ung thư dạ dày có thể chỉ biểu hiện đau thượng vị, mệt, chán ăn, thiếu máu (QĐ 3127/2020 mục 3.1); thuốc lá là yếu tố nguy cơ (mục 2.1).",
+     "Vì sao không phải bệnh phổi hay tim do thuốc lá (chẩn đoán phải loại trừ): COPD cần FEV1/FVC < 0,7 sau test hồi phục (GOLD 2026, mục Diagnostic criteria), ông 0,76; phổi nghe êm, X-quang sạch. Không đau ngực, ECG không thiếu máu cơ tim, không phù. Không có siêu âm tim nên dựa vào lâm sàng và ECG; nếu Hb đã khá mà còn mệt khi gắng sức thì chuyển tim mạch.",
+     "Vì sao không phải say nắng: cần nhiệt độ lõi trên 40 °C kèm rối loạn tri giác (ERC 2025 First Aid, mục Heat stroke); ông 36,8 °C, tỉnh. Nắng chỉ là yếu tố khởi phát: người thiếu máu mạn dễ choáng khi mất nước nhẹ.",
+     "Lý do thật: ông tưởng phổi hỏng, nhưng điều khó nói là ngại tốn tiền xét nghiệm và sợ nằm viện. Không hỏi 'điều gì làm bác lo nhất' thì ông chỉ nhận thuốc cai rồi về.",
+     "Lưu ý áp dụng (≥ 75 tuổi): WHO 2024, Canadian Task Force 2025 và USPSTF 2021 nói về người từ 18 tuổi, tài liệu đã tải không có phân tích riêng cho ≥ 75; ngưỡng thiếu máu WHO 2024 chỉ cho tuổi 15–65. BSG 2021 khuyến cáo 28–29: thiếu sắt ở người lớn tuổi thường đa nguyên nhân, cân nhắc lợi hại nội soi theo thể trạng."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển bệnh viện tỉnh nội soi dạ dày và đại tràng cùng buổi, KHÔNG hẹn lại ở phòng khám: nam giới thiếu máu thiếu sắt mới chẩn đoán cần nội soi hai đầu đầu tay (BSG 2021 khuyến cáo 11; AGA 2020 khuyến cáo 2), thăm dò khẩn khi chưa có giải thích rõ (BSG 2021 khuyến cáo 2). Ông ở xa, mạch nhanh khi đứng nên chuyển trong ngày hoặc sáng hôm sau, có người nhà đi cùng.",
+     "Vì sao không nhập viện hay cấp cứu: huyết áp nằm 118/68, tỉnh, không xuất huyết cấp; truyền máu chỉ khi triệu chứng nặng hoặc suy tuần hoàn (BSG 2021 khuyến cáo 19), ngưỡng Hb 7 g/dL ở xuất huyết tiêu hóa trên (ACG 2021 UGIB khuyến cáo 2). Thang Glasgow-Blatchford (ACG 2021 Bảng 2) dành cho xuất huyết cấp nên không áp đúng, nhưng mạch ≥ 100, Hb thấp, ure cao đều là mục của thang: không nên hẹn xa.",
+     "Sắt uống ngay vì nội soi đại tràng chưa sắp tới (BSG 2021 khuyến cáo 17); 1 viên/ngày, không dung nạp thì cách ngày (khuyến cáo 18); kiểm Hb trong 4 tuần, tiếp tục khoảng 3 tháng sau khi Hb bình thường (khuyến cáo 20). Dặn viên sắt làm phân sẫm; phân đen hắc ín kèm choáng là dấu cấp cứu. Phân đen do chảy máu so với do sắt: không có trong tài liệu đã tải.",
+     "Cai thuốc lá bắt đầu ngay, không chờ nội soi: tư vấn ngắn 30 giây–3 phút (WHO 2024 khuyến cáo 1) kèm hỗ trợ sâu và thuốc (khuyến cáo 2, 8); NRT phối hợp, varenicline hoặc bupropion đều là thuốc đầu tay (khuyến cáo 4); liều theo QĐ 4235/2012 Bảng 9.4. Thuốc lá điện tử không dùng để cai (USPSTF 2021: I; Canadian Task Force 2025: gợi ý không dùng).",
+     "Chọn thuốc theo bệnh nhân: nicotin có thể gây hồi hộp, đau ngực không do thiếu máu; chống chỉ định khi nhồi máu cơ tim hoặc đột quỵ mới xảy ra, ông không có (GOLD 2026 Phụ lục 3, tr. 142). Varenicline gây buồn nôn, ác mộng, có thể trầm cảm, ý định tự sát (QĐ 4235/2012 Bảng 9.4); ông không trầm cảm. Hai cách đều đúng.",
+     "Ở xa, khó tái khám: một chuyến có người nhà đi cùng, giấy chuyển đủ thông tin, dặn bằng văn bản kèm số điện thoại, gọi hỏi thăm sau 1 tuần (tư vấn qua điện thoại, WHO 2024 khuyến cáo 2), nhắn tin hỗ trợ cai (khuyến cáo 3, có điều kiện). Giá nội soi, bảo hiểm y tế: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sắt sulfat (hoặc fumarat, gluconat)",
+      "ham_luong": "200 mg sắt sulfat (65 mg sắt nguyên tố) mỗi viên (BSG 2021 Bảng 3)",
+      "lieu": "1 viên/ngày; nếu khó chịu dạ dày thì 1 viên cách ngày",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói (sáng sớm hoặc giữa hai bữa), cách trà ít nhất 1 giờ",
+      "so_ngay": "Đến khi Hb bình thường rồi thêm khoảng 3 tháng; kiểm Hb sau 4 tuần",
+      "ghi_chu": "BSG 2021 khuyến cáo 17, 18, 20; thức ăn giảm hấp thu đến 75%, không cần vitamin C (mục Oral IRT). Hàm lượng và tên thương mại ở Việt Nam: không có trong tài liệu đã tải. Phân sẫm do sắt là bình thường."
+     },
+     {
+      "thuoc": "Lựa chọn 1 (thuốc thay thế nicotin): miếng dán nicotin",
+      "ham_luong": "21 mg rồi 14 mg, 7 mg mỗi 24 giờ (QĐ 4235/2012 Bảng 9.4)",
+      "lieu": "21 mg/ngày × 6 tuần, 14 mg/ngày × 2 tuần, 7 mg/ngày × 2 tuần",
+      "duong": "Dán ngoài da",
+      "thoi_diem": "Một miếng mỗi sáng, đổi vị trí dán; bắt đầu vào ngày bỏ thuốc",
+      "so_ngay": "10 tuần",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4 (tác dụng phụ: đau đầu, mất ngủ, buồn nôn, chóng mặt). Không dùng khi nhồi máu cơ tim hoặc đột quỵ mới xảy ra (GOLD 2026 Phụ lục 3, tr. 142)."
+     },
+     {
+      "thuoc": "Lựa chọn 1 (kèm miếng dán): kẹo nhai nicotin",
+      "ham_luong": "2 mg",
+      "lieu": "2–4 mg mỗi 1–8 giờ khi thèm, rồi giảm dần",
+      "duong": "Nhai chậm, ngậm giữa má và lợi",
+      "thoi_diem": "Khi thèm thuốc mạnh",
+      "so_ngay": "Giảm dần trong 10 tuần dán",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4; WHO 2024 khuyến cáo 4 (NRT phối hợp); Canadian Task Force 2025. Ông đeo hàm giả trên nên nhai nhẹ. Không dùng chung với varenicline."
+     },
+     {
+      "thuoc": "Lựa chọn 2 (thay cho lựa chọn 1): varenicline",
+      "ham_luong": "0,5 mg và 1 mg",
+      "lieu": "Ngày 1–3: 0,5 mg sáng; ngày 4–7: 0,5 mg × 2 lần; tuần 2–12: 1 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và chiều, sau ăn",
+      "so_ngay": "12 tuần",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4 (tác dụng phụ: buồn nôn, rối loạn giấc ngủ, ác mộng, trầm cảm, ý định tự sát); WHO 2024 khuyến cáo 4. Chỉnh liều theo thận và tuổi ≥ 75: không có trong tài liệu đã tải; eGFR của ông 73. Chỉ dùng một trong hai lựa chọn."
+     }
+    ],
+    "dan_do": [
+     "Hôm nay chỉ cần làm hai việc: bỏ thuốc lá và đi soi dạ dày, đại tràng một lần ở bệnh viện tỉnh. Mệt của bác không phải do phổi hỏng: phổi và tim chưa thấy bệnh, mà trong người thiếu sắt nặng, nhiều khả năng do dạ dày hoặc ruột chảy máu rỉ rả. Cần tìm ra chỗ chảy máu, vì có khi đó là loét, có khi là ung thư (BSG 2021 khuyến cáo 2, 11).",
+     "Bác đừng đi một mình: gọi con gái hoặc người cùng xã đi cùng; mang giấy chuyển, hộp thuốc dạ dày đang dùng và kết quả hôm nay; đi hôm nay hoặc sáng mai, không đợi rảnh. Soi dạ dày và đại tràng làm cùng một buổi nên chỉ một chuyến (AGA 2020 khuyến cáo 2).",
+     "Ngưng thuốc dạ dày viên nhai tự mua; không uống aspirin, ibuprofen, diclofenac. Uống viên sắt mỗi sáng lúc đói, cách trà ít nhất 1 giờ (BSG 2021 mục Oral IRT); phân sẽ sẫm hơn, đó là bình thường.",
+     "ĐI CẤP CỨU NGAY (gọi 115 hoặc ra trạm y tế gần nhất) nếu: nôn ra máu hoặc bã cà phê, đi ngoài phân đen dính như hắc ín, ngất hoặc suýt ngất, đau ngực, khó thở tăng, tim đập rất nhanh lúc nghỉ (BSG 2021 khuyến cáo 19; ACG 2021 Bảng 2). Dặn đồng nghiệp trực cùng để họ biết gọi cấp cứu.",
+     "Đứng dậy từ từ; tạm nghỉ việc khiêng vác dưới nắng cho tới khi có kết quả nội soi; uống đủ nước.",
+     "Cai thuốc lá: chọn một ngày trong 1–2 tuần tới làm ngày bỏ; dán miếng dán mỗi sáng, nhai kẹo khi thèm theo đúng liều (hoặc varenicline nếu được đổi). Nhờ đồng nghiệp không hút trước mặt ông. Khi thèm: uống nước, đi lại 10 phút, nghĩ đến cháu ngoại. Lỡ hút một điếu không phải là thất bại; tái nghiện là phổ biến vì nghiện là bệnh mạn (GOLD 2026 tr. 54).",
+     "Dặn bằng văn bản, nhờ điều dưỡng Linh ghi số điện thoại phòng khám: gọi khi thèm nặng, chóng mặt tăng hoặc không đi nội soi được; phòng khám gọi hỏi thăm sau 1 tuần và có thể nhắn tin hỗ trợ cai (WHO 2024 khuyến cáo 3). Số đường dây tư vấn cai thuốc lá quốc gia: không có trong tài liệu đã tải.",
+     "Sau nội soi: mang kết quả và đơn của tuyến tỉnh về hoặc gọi báo; kiểm Hb sau 4 tuần uống sắt (BSG 2021 khuyến cáo 20). Nếu Hb khá mà vẫn mệt khi gắng sức, cần khám tim mạch."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Sáu nghe giải thích, đồng ý đi nội soi sáng hôm sau cùng người cháu rể. Nội soi ở bệnh viện tỉnh thấy loét hang vị, sinh thiết không có tế bào ác tính; ông được điều trị loét và tiếp tục sắt, Hb về bình thường sau vài tháng. Ông bỏ thuốc lá được 5 tháng nhờ miếng dán và cuộc gọi hỏi thăm. Điểm gãy trong chuỗi quyết định ở ca này nằm ở những lần trước: tiệm thuốc bán viên dạ dày cả năm mà không ai hỏi màu phân, lần khám trước chỉ nói 'tuổi già' mà không thử máu. Nếu hôm nay chỉ tư vấn cai thuốc lá thì thiếu máu và nguồn mất máu bị bỏ sót.",
+ "nhieu": [
+  "Làm việc ngoài nắng, choáng hôm trước: gợi say nắng hoặc mất nước, nhưng không có sốt cao hay rối loạn tri giác (ERC 2025 First Aid, mục Heat stroke), và không giải thích mệt nhiều tháng.",
+  "Tin 'phổi hỏng vì hút thuốc': mệt khi gắng sức và ho khạc đờm buổi sáng gợi COPD, nhưng FEV1/FVC 0,76, phổi nghe êm, X-quang sạch; mạch tăng mạnh còn SpO₂ gần như không đổi.",
+  "Viên thuốc dạ dày tự mua che triệu chứng nhiều tháng; người bệnh không coi đau dạ dày là bệnh."
+ ],
+ "bai_hoc_bien": [
+  "Premature closure: người xin thuốc cai và nghĩ 'phổi hỏng' dễ khiến bác sĩ dừng ở nghiện thuốc lá. Hỏi: 'Dữ kiện nào chẩn đoán này chưa giải thích?' (da niêm nhợt, mạch nhanh, phân sẫm, sụt cân, đau thượng vị).",
+  "Thiếu máu thiếu sắt ở nam giới lớn tuổi luôn là dấu hiệu của mất máu tiêu hóa cho tới khi chứng minh khác (BSG 2021 khuyến cáo 2, 11; AGA 2020 khuyến cáo 2).",
+  "Người hút thuốc nhiều có Hb quan sát cao hơn thực: thiếu máu nặng hơn con số xét nghiệm (WHO 2024 Bảng 5).",
+  "Ở xa, khó tái khám: xử trí trọn gói trong một chuyến, giấy chuyển đủ thông tin, người nhà đi cùng, dặn bằng văn bản có số điện thoại. Hẹn xa có nghĩa là mất theo dõi.",
+  "Không có siêu âm: lâm sàng, ECG, hô hấp ký và hai xét nghiệm máu đủ để đi đến nội soi; lý do thật (ngại tốn tiền) quyết định ông có đi hay không."
+ ],
+ "diem_nho": [
+  "Người từ 60 tuổi có khó tiêu nên nội soi để loại trừ ung thư đường tiêu hóa trên (ACG/CAG 2017 Statement 1).",
+  "Nam giới thiếu máu thiếu sắt mới chẩn đoán: nội soi dạ dày và đại tràng cùng buổi (BSG 2021 khuyến cáo 11; AGA 2020 khuyến cáo 2).",
+  "Sắt uống không chờ thăm dò: 1 viên/ngày, kiểm Hb sau 4 tuần, tiếp tục khoảng 3 tháng sau khi Hb bình thường (BSG 2021 khuyến cáo 17, 18, 20).",
+  "Cai thuốc lá: tư vấn ngắn (WHO 2024 khuyến cáo 1) kèm thuốc (khuyến cáo 4, 8); NRT phối hợp, varenicline hoặc bupropion đều đầu tay; liều theo QĐ 4235/2012 Bảng 9.4."
+ ],
+ "nguon": [
+  "WHO 2024 – Clinical treatment guideline for tobacco cessation in adults – TL-0572 – khuyến cáo 1–5, 8 (tr. xii–xiii).",
+  "USPSTF 2021 – Interventions for tobacco smoking cessation in adults – TL-0589 – Grade A (hành vi + thuốc), I (thuốc lá điện tử).",
+  "Canadian Task Force on Preventive Health Care 2025 – Tobacco smoking cessation in adults – tltk-10000-ca (10 Tâm thần cơ bản) – khuyến cáo chính và mục thuốc (hai loại NRT; gợi ý không dùng thuốc lá điện tử).",
+  "BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp – TL-0131 – bài BPTNMT mục 3.1, Bảng 9.4 (tr. 62): liều NRT, bupropion, varenicline.",
+  "GOLD 2026 – Global Strategy for COPD – TL-0138 – mục Diagnostic criteria (FEV1/FVC < 0,7); mục Smoking cessation (tr. 53–54); Phụ lục 3 (tr. 142).",
+  "WHO 2024 – ICD-11 CDDR – TL-0571 – mục 6C4A (tr. 447), 6C4A.2 phụ thuộc nicotin.",
+  "BSG 2021 – Iron deficiency anaemia in adults – TL-0219 – khuyến cáo 2–8, 10, 11, 17–20, 28–29; mục Definitions (tr. 4), Initial clinical assessment, Imaging of the GI tract, Who to investigate, Oral IRT (tr. 12), The elderly (tr. 16).",
+  "AGA 2020 – GI evaluation of iron deficiency anemia – TL-0684 – khuyến cáo 1 (ferritin 45 ng/mL), 2 (nội soi hai đầu).",
+  "ACPGBI/BSG 2022 – FIT ở người có triệu chứng nghi ung thư đại trực tràng – TL-0214 – khuyến cáo 12 (FIT ở thiếu máu thiếu sắt).",
+  "ACG/CAG 2017 – Management of dyspepsia – TL-0232 – Statement 1 (nội soi từ 60 tuổi).",
+  "ACG 2021 – Upper GI and ulcer bleeding – TL-0076 – khuyến cáo 1–2; Bảng 2 (thang Glasgow-Blatchford).",
+  "BYT – QĐ 3127/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị ung thư dạ dày – TL-0170 – mục 2.1, 3.1.",
+  "WHO 2024 – Guideline on haemoglobin cutoffs to define anaemia – TL-0244 – Bảng 2, 3, 5.",
+  "BYT – QĐ 1832/QĐ-BYT 2022, Thiếu máu thiếu sắt – tltk-10000-ca (00 Dùng chung) – mục 4.1 (ferritin 30 ng/mL).",
+  "ERC 2025 – First Aid Guidelines – TL-0143 – mục Heat stroke (nhiệt độ lõi trên 40 °C kèm rối loạn tri giác).",
+  "Không có trong tài liệu đã tải: liều varenicline theo chức năng thận và tuổi ≥ 75; tương tác thuốc kháng acid – sắt; tên thương mại, hàm lượng sắt và nicotin ở Việt Nam; giá nội soi, bảo hiểm y tế; số đường dây tư vấn cai thuốc lá quốc gia; ngưỡng Hb cho tuổi trên 65; phân đen do chảy máu so với do sắt; CT liều thấp tầm soát ung thư phổi; cytisine ở Việt Nam; chẩn đoán heat exhaustion."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-09): viết theo đặc tả sổ cái TT-0312. Hai chẩn đoán cùng lúc: nghiện thuốc lá (đích) và thiếu máu thiếu sắt nghi mất máu tiêu hóa; bệnh phổi/tim do thuốc lá được loại trừ bằng hô hấp ký, X-quang ngực, ECG, khám. Bẫy: người đến xin thuốc cai, tự nghĩ 'phổi hỏng'; sau khi biết nghiện thuốc lá dễ đóng hồ sơ.",
+  "Cách hiểu biến: choáng sau làm ngoài nắng là lý do khởi phát đi khám; thuốc đang dùng là viên nhai dạ dày tự mua (che triệu chứng); lý do thật là ngại tốn tiền, sợ nằm viện; ở xa nên chuyển trọn gói có người nhà đi cùng; không có siêu âm kéo theo không có CT, nội soi tại phòng khám.",
+  "Mâu thuẫn dùng lại mục cũ: FIT ở thiếu máu thiếu sắt (TH-0936, chấm a), ngưỡng ferritin (TQ-0046; ferritin 7 thấp hơn mọi ngưỡng), phân độ Hb nam (TQ-0049; Hb 88 là 'vừa' theo cả WHO 2024 và QĐ 1832/2022). Không có mâu thuẫn thật mới.",
+  "Tài liệu đã đọc: xem mục nguon (kèm vị trí). Chỗ thiếu tài liệu liệt kê ở dòng cuối mục nguon. Không dùng ảnh da và nguồn bổ sung tự tìm."
+ ]
+}
