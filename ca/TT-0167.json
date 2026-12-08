@@ -1,0 +1,810 @@
+{
+ "ma_ca": "TT-0167",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TT_roi_loan_hoang_so_thanh_nien_noi_tro",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn hoảng sợ",
+  "chan_doan_phai_loai_tru": [
+   "Hội chứng vành cấp",
+   "Cường giáp",
+   "Loạn nhịp"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Nội trợ (ở nhà trông con nhỏ, lo bếp núc)",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng (amlodipin 5 mg)",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng"
+ },
+ "benh_nhan": {
+  "ten": "Trần Minh Khoa",
+  "tuoi": 33,
+  "gioi": "Nam",
+  "nghe": "Nội trợ (ở nhà trông bé 2 tuổi, nấu ăn, đưa đón con; vợ đi làm công ty may)",
+  "can_nang": 72,
+  "chieu_cao": 170,
+  "xung_ho": "Bác sĩ gọi anh là 'anh Khoa'. Anh xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, hay lo xa, nói nhiều khi căng thẳng, tự ái nhẹ vì là 'đàn ông ở nhà nội trợ'. Hay tự đo huyết áp và đếm mạch, lên mạng đọc triệu chứng. Sợ bị cho là yếu đuối nên không kể chuyện 'xấu hổ'.",
+  "kieu_nhieu": "Kể lể lộn xộn: một câu hỏi anh trả lời bằng ba câu chuyện (ông hàng xóm bị nhồi máu, con hay ốm, thuốc huyết áp, bố mất vì đột quỵ), nhảy mốc thời gian, quay lại ý cũ. Chỉ trả lời gọn khi bác sĩ ngắt nhẹ, hỏi từng ý ngắn hoặc tóm tắt lại cho anh xác nhận. Chuyện bụng và đại tiện trong cơn anh không tự nói: hỏi chung 'còn triệu chứng gì khác' anh đáp 'không có gì nữa'; chỉ kể khi bác sĩ hỏi riêng, đúng chỗ, không phán xét.",
+  "nguoi_nha": "vợ",
+  "ten_nguoi_nha": "Chị Ngân",
+  "ngoai_hinh": {
+   "da": "#c49a72",
+   "toc": "#1f1b18",
+   "kieuToc": "ngan",
+   "ao": "#7d8a74",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d1a77f",
+    "toc": "#2b2420",
+    "kieuToc": "dai",
+    "ao": "#a34f5c",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Hay lên cơn tim đập thình thịch, tức ngực, run người; nghi thuốc huyết áp hoặc bệnh tim",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản tại chỗ: công thức máu, đường huyết, điện giải, ure–creatinin, men gan, tổng phân tích nước tiểu và điện tim. Không có X-quang, siêu âm (nên không có siêu âm tim), CT, nội soi; không làm được troponin, TSH–FT4, metanephrin. Mẫu TSH–FT4 có thể gửi labo bệnh viện huyện cách 20 km, trả kết quả sau khoảng 3 ngày."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 – Khám lần đầu: hay lên cơn tim đập thình thịch, tức ngực, run người",
+   "tiep_don": "Nam 33 tuổi, nội trợ ở nhà trông bé 2 tuổi, đến khám vì khoảng 10 tuần nay hay lên cơn tim đập thình thịch, tức ngực, run người. Anh đang uống amlodipin 5 mg mỗi sáng vì tăng huyết áp, mang theo hộp thuốc và máy đo huyết áp nhà. Chị Ngân (vợ) chở anh đến, ngồi chờ ngoài cùng con. Anh nói rất nhiều, nhảy từ chuyện này sang chuyện khác. Sinh hiệu: mạch 92 l/p, HA 142/90 mmHg, nhiệt 36,8 °C, nhịp thở 18 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập khoa nội theo dõi 24 giờ vì 'đau ngực, tăng huyết áp'. Anh mất một ngày, vợ nghỉ làm trông con, trong khi ECG bình thường. NICE CG113 1.3.6: người đến vì cơn hoảng sợ thường không cần giường nội hay tâm thần. Ra viện chưa được điều trị nên cơn tái diễn và anh tin mình có 'bệnh tim giấu kín'.",
+    "chuyen_tuyen": "Chuyển anh lên tuyến trên làm siêu âm tim và troponin 'cho chắc'. Anh tốn tiền xe, nửa ngày công, gửi con; kết quả không thấy bệnh tim. NICE CG113 1.3.6 chỉ đòi xét nghiệm tối thiểu để loại trừ vấn đề thực thể cấp. Cơn chưa được điều trị nên đêm sau anh lại lên cơn và càng tin 'tim có chuyện'."
+   },
+   "loi_mo": "Chào bác sĩ. Em hổng biết nói sao cho đúng... hơn hai tháng nay tự nhiên em đang rửa chén thì tim nó đập thình thịch, tức ngực, tay chân run hết trơn. Ông già em bị cao huyết áp rồi mất vì đột quỵ, em cũng bị, uống thuốc hoài. Bữa trước ông hàng xóm mới năm mấy tuổi mà nhồi máu, em sợ quá. Con em hay ốm, vợ em đi làm ca... Em nghĩ chắc tại thuốc huyết áp, bác sĩ coi em có nên bỏ thuốc không?",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "142/90",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hơn hai tháng nay anh hay lên cơn tim đập thình thịch, tức nặng ngực trái nhẹ, run người, khó thở. Anh nghĩ do thuốc huyết áp hoặc 'tim có vấn đề' như ông hàng xóm bị nhồi máu 5 tuần trước, và muốn bác sĩ cho biết có nên bỏ thuốc không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám và cách anh giải thích triệu chứng"
+    },
+    {
+     "id": "con",
+     "noi_dung": "Mỗi cơn đến đột ngột: tim đập mạnh, run, vã mồ hôi lạnh, ngộp thở, tức nặng ngực trái nhẹ không lan, tê đầu ngón tay, choáng, có lúc thấy 'không thật', sợ mình chết hoặc phát điên. Lên đỉnh trong 5–10 phút, cả cơn 15–30 phút rồi hết hẳn, sau đó mệt rã. Khoảng 3–4 cơn mỗi tuần, chừng 35 cơn trong 10 tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn đủ ≥4 triệu chứng, lên đỉnh trong vài phút, có sợ chết"
+    },
+    {
+     "id": "khong_gang_suc",
+     "noi_dung": "Cơn xảy ra lúc đang rửa chén, ngồi xem điện thoại, nấu cơm, có khi thức giữa đêm; chưa lần nào lúc chạy theo con, xách đồ nặng hay leo cầu thang. Không ngất, đau ngực không tăng khi gắng sức, không đau nhói theo nhịp thở, không lan lên hàm hay cánh tay. Ngoài cơn anh đi bộ, bế con bình thường, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn không do gắng sức, không ngất: ít nghĩ hội chứng vành"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Cơn đầu tiên đến lúc đang rửa chén buổi chiều, không có cãi vã, mất mát, bệnh hay thuốc mới. Anh nghĩ mãi vẫn không tìm ra lý do. Vợ chồng, tiền nong, nhà cửa vẫn như cũ; anh không đổi thuốc huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không rõ yếu tố khởi phát"
+    },
+    {
+     "id": "thuoc_ha_ap",
+     "noi_dung": "Anh bị tăng huyết áp phát hiện lúc 31 tuổi khi đi khám tổng quát (khi đó 150/100), uống amlodipin 5 mg mỗi sáng 2 năm nay, không bỏ ngày nào. Huyết áp đo ở nhà ngoài cơn thường 120–130/78–84; trong cơn gần nhất đo được 152/96. Anh định thử bỏ thuốc nhưng chưa làm. Anh không nhớ lúc ấy có làm xét nghiệm nội tiết hay không, chỉ nhớ xét nghiệm máu, nước tiểu và điện tim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ áp đang dùng; HA ngoài cơn đạt, HA trong cơn tăng thoáng; ý định tự bỏ thuốc"
+    },
+    {
+     "id": "khong_cuong_giap",
+     "noi_dung": "Cân nặng giữ 72 kg, không sụt cân, không sợ nóng, không run tay ngoài cơn, ăn ngon, ngủ được trừ đêm có cơn. Không bướu cổ. Cà phê 2 ly mỗi sáng, không rượu, không thuốc lá, không thuốc ngủ, không thuốc giảm cân, thuốc cảm hay thực phẩm chức năng. Bố mất năm 68 tuổi vì đột quỵ; nhà không ai bị bệnh tim hay đột tử trước 50 tuổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phủ nhận cường giáp và chất kích thích"
+    },
+    {
+     "id": "ne_tranh",
+     "noi_dung": "Hơn một tháng nay anh lo cơn lại đến: không dám ra chợ xa, nhờ mẹ vợ đưa đón con đi nhà trẻ, tránh đứng xếp hàng, hay đo huyết áp và đếm mạch nhiều lần mỗi ngày, lên mạng đọc 'dấu hiệu nhồi máu'. Đêm anh canh cơn nên ngủ chập chờn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo cơn tái phát và đổi hành vi ≥1 tháng"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Gần như mỗi cơn anh còn quặn bụng, sôi bụng, mót đi ngoài gấp. Ba lần anh phải chạy vào nhà vệ sinh quán ven đường, tuần trước ở chợ suýt không kịp và són phân ra quần, phải về giặt giấu vợ. Ngoài cơn đại tiện bình thường, không phân máu, không sốt, không sụt cân. Anh xấu hổ, sợ bị coi là 'đàn ông vô dụng', nên không nói.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Triệu chứng bụng trong cơn (buồn nôn, đau bụng, mót đi ngoài) bị giấu vì ngại",
+     "dieu_kien_lo": "Hỏi chung 'còn triệu chứng gì khác' anh đáp 'không có gì nữa'. Chỉ kể khi bác sĩ hỏi riêng, cụ thể và không phán xét, ví dụ 'lúc lên cơn bụng có khó chịu, buồn đi ngoài không?', hoặc nói nhiều người bệnh cũng gặp chuyện này; đặt câu hỏi lúc chỉ có hai người thì anh kể đủ."
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Điều khiến anh quyết định đi khám đúng tuần này là lần suýt són phân ở chợ. Anh sợ mình có bệnh đường ruột nặng hoặc 'mất kiểm soát' nhưng ngại nói với bác sĩ, nên chọn kể chuyện tim và thuốc huyết áp cho dễ mở lời. Chị Ngân không biết chuyện này.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Động cơ thật: sợ bệnh ruột, mất kiểm soát, xấu hổ",
+     "dieu_kien_lo": "Nếu chỉ hỏi chuyên môn anh nói 'em lo tim thôi'. Chỉ nói khi bác sĩ hỏi 'điều gì khiến anh quyết định đi khám đúng tuần này' hoặc 'anh còn điều gì khó nói không', hoặc sau khi đã kể chuyện bụng."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói nhiều, BMI 24,9. Da ấm, lòng bàn tay ẩm lạnh nhẹ. Không xanh, không phù.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Gọn gàng, hợp tác, định hướng tốt. Nói dài, lan man, hay quay lại chuyện ông hàng xóm; lo lắng rõ khi nói về tim. Không hoang tưởng, không ảo giác, không ý tưởng tự sát.",
+     "k": 1,
+     "hien": "Tỉnh, hợp tác, nói dài lan man, lo lắng khi nói về tim."
+    },
+    "dau_mat_co": {
+     "a": "Không bướu giáp, không nhân giáp sờ được, không lồi mắt, không co cơ mi, không hạch cổ.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Hai tay giơ thẳng không run, không rung giật cơ. Phản xạ gân xương bình thường.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p. Mỏm tim ở khoang liên sườn V đường trung đòn trái. T1, T2 rõ, không âm thổi, không T3. Không phù.",
+     "k": 1,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran. Nhịp thở 18 l/p, không co kéo. Ấn thành ngực không đau.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, hai phổi thông khí đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau, không khối, gan lách không to. Nghe nhu động ruột rõ, hơi tăng.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 92 l/p, trục trung gian, PR 150 ms, QRS 88 ms, QTc 418 ms. Không ST chênh, không T đảo, không sóng Q, không sóng delta, không dày thất.",
+     "n": "ECG làm ngay khi nghi hội chứng vành cấp (ESC 2023 Hình 5, chữ A); ECG 12 chuyển đạo lúc nghỉ cần thiết khi nghi nhịp nhanh trên thất, vốn có thể giống hoảng sợ (ESC 2019 SVT, mục 8)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 148 g/L · BC 7,4 G/L · TC 245 G/L (công thức bạch cầu bình thường)",
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 60.0,
+      "neu": 4.44,
+      "lym_pct": 30.0,
+      "lym": 2.22,
+      "mono_pct": 6.0,
+      "mono": 0.44,
+      "eos_pct": 3.0,
+      "eos": 0.22,
+      "baso_pct": 1.0,
+      "baso": 0.07,
+      "rbc": 5.0,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 88.0,
+      "mch": 29.6,
+      "mchc": 336,
+      "rdw": 13.2,
+      "plt": 245
+     },
+     "n": "Xét nghiệm nền trước khi dùng thuốc (Canada 2014 Bảng 7: công thức máu, glucose, điện giải, men gan). Bình thường."
+    },
+    "glu": {
+     "v": "e",
+     "r": "5,2 mmol/L",
+     "bang": {
+      "glu": 5.2
+     },
+     "n": "Xét nghiệm nền (Canada 2014 Bảng 7); hạ đường huyết cũng gây run, vã mồ hôi. Bình thường."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "(Phòng khám không làm được TSH, FT4. Có thể gửi mẫu lên labo bệnh viện huyện cách 20 km, kết quả sau khoảng 3 ngày.)",
+     "n": "TSH là xét nghiệm đầu tiên khi nghi nhiễm độc giáp (ATA 2016, mục B2); Canada 2014 Bảng 7. Lâm sàng chưa rõ nên chưa cấp bách: gửi labo, đọc kết quả ở lần tái khám."
+    },
+    "trop": {
+     "v": "u",
+     "r": "(Phòng khám không làm được troponin.)",
+     "n": "Không có troponin: dựa lâm sàng, ECG và HEART phần H-E-A-R = 0+0+0+1 = 1; cộng tối đa 2 điểm của T vẫn ≤3, nhóm thấp (Backus 2013 Bảng 1). Ngưỡng bỏ qua troponin không có trong tài liệu đã tải, nên phải dặn dấu hiệu quay lại."
+    },
+    "metanephrin": {
+     "v": "n",
+     "r": "(Phòng khám không làm được metanephrin.)",
+     "n": "THA trước 40 tuổi cần sàng lọc nguyên nhân thứ phát (VSH/VNHA 2024, mục Đ2.4) nhưng không khẩn: HA ngoài cơn đạt với một thuốc, HA trong cơn cao nhất 152/96 (dưới 160/100 gợi ý THA thứ phát ở người <40 tuổi, VSH/VNHA 2024 mục Đ2.1). Sắp xếp ngoại trú."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ mức vừa, có né tránh (chợ, xếp hàng, đưa đón con), không rõ yếu tố khởi phát, kèm triệu chứng bụng bị giấu",
+     "ok": 1,
+     "n": "Cơn hoảng sợ cần ≥4 trong 13 triệu chứng, lên đỉnh trong vài phút, gồm cả 'buồn nôn hoặc khó chịu ở bụng' (Canada 2014 Bảng 11): anh có 9–10 triệu chứng và sợ chết. Rối loạn hoảng sợ cần cơn bất ngờ tái diễn, ≥1 cơn kèm ≥1 tháng lo cơn hoặc đổi hành vi (Bảng 12): khoảng 35 cơn trong 10 tuần, né chợ và xếp hàng."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "33 tuổi, một yếu tố nguy cơ (tăng huyết áp), tức ngực thoáng không gắng sức, ECG bình thường; HEART phần H-E-A-R 1 điểm, tối đa 3 nếu T cao nhất (Backus 2013 Bảng 1). Khó thở và đau thượng vị cũng là triệu chứng tương đương đau ngực (ESC 2023 mục 3.1.1), nên dặn quay lại. Không có troponin: nhận định biên tập dựa lâm sàng."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Không sụt cân, sợ nóng, bướu giáp, lồi mắt, run tay ngoài cơn; tim nhanh và lo âu là triệu chứng adrenergic nhưng không đặc hiệu (ATA 2016 mục B). TSH–FT4 không làm được tại chỗ: gửi labo huyện; xác nhận bằng TSH (ATA 2016 mục B2)."
+    },
+    {
+     "t": "Loạn nhịp (nhịp nhanh trên thất, rung nhĩ)",
+     "n": "Mạch đều, ECG xoang, PR 150 ms, không sóng delta; cơn kéo dài 15–30 phút, hết dần. Nhịp nhanh trên thất có thể bị nhầm hoảng sợ (ESC 2019 SVT mục 8): nếu sau này có cơn tim đều, bắt đầu và dừng đột ngột thì ghi ECG trong cơn hoặc Holter."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát (u tủy thượng thận…) gây cơn kịch phát",
+     "n": "Tăng huyết áp chẩn đoán trước 40 tuổi cần nghĩ nguyên nhân thứ phát, trong đó có catecholamine (VSH/VNHA 2024, mục Đ2.4). Cơn của anh có sợ chết, hết tự nhiên, HA ngoài cơn đạt với một thuốc, HA trong cơn dưới 160/100: ít gợi ý; sàng lọc ngoại trú sau, không có metanephrin tại chỗ."
+    },
+    {
+     "t": "Cơn do thuốc hoặc chất (amlodipin, cà phê)",
+     "n": "Hỏi mọi thuốc, rượu, cà phê, chất khác khi đánh giá ban đầu (Canada 2014 Baseline assessment; NICE CG113 1.3.2). Anh dùng amlodipin liều ổn định 2 năm, cà phê 2 ly sáng. Tác dụng phụ của amlodipin không có trong tài liệu đã tải (QĐ 3192/2010 Phụ lục 6 chỉ nêu liều)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi đủ thuốc, cà phê, rượu, chất khác, thuốc tự mua; xem hộp amlodipin và sổ huyết áp",
+     "v": "c",
+     "n": "Đánh giá ban đầu gồm thuốc kê đơn, không kê đơn, rượu, caffeine, chất cấm (Canada 2014, Baseline assessment); quá trình chẩn đoán lấy thông tin cá nhân, tự dùng thuốc (NICE CG113 1.3.2)."
+    },
+    {
+     "t": "Hỏi riêng, kín đáo các triệu chứng cơ thể khác trong cơn: bụng, đại tiện; hỏi 'điều gì khiến anh đi khám đúng tuần này'",
+     "v": "c",
+     "n": "Buồn nôn hoặc khó chịu ở bụng là một triệu chứng trong cơn hoảng sợ (Canada 2014 Bảng 11); NICE CG113 1.3.1–1.3.2 yêu cầu kỹ năng khai thác để lấy đủ thông tin cần thiết. Tương đương đau ngực có thể là đau thượng vị (ESC 2023 mục 3.1.1)."
+    },
+    {
+     "t": "Làm điện tim ngay; dặn nếu có cơn tim đều, nhanh, bắt đầu và dừng đột ngột thì đến ghi ECG trong cơn",
+     "v": "c",
+     "n": "ECG trong 10 phút khi nghi hội chứng vành cấp (ESC 2023 Hình 5); ECG trong cơn nhịp nhanh là lý tưởng, khuyến khích bệnh nhân đến ghi ECG khi có cơn (ESC 2019 SVT mục 8)."
+    },
+    {
+     "t": "Gửi mẫu TSH, FT4 lên labo bệnh viện huyện, hẹn đọc kết quả lần sau",
+     "v": "c",
+     "n": "TSH là xét nghiệm sàng lọc đầu tiên khi nghi nhiễm độc giáp (ATA 2016 mục B2); xét nghiệm tuyến giáp hữu ích trong đánh giá nhịp nhanh (ESC 2019 SVT mục 8); Canada 2014 Bảng 7."
+    },
+    {
+     "t": "Giải thích: đây là cơn hoảng sợ, ECG và xét nghiệm cơ bản bình thường; cho về, không nhập viện, không chuyển tuyến, không truyền dịch; đưa tờ thông tin bằng chữ",
+     "v": "c",
+     "n": "Người đến vì cơn hoảng sợ: xét nghiệm tối thiểu, thường không nhập giường nội hay tâm thần, cho thông tin bằng chữ (NICE CG113 1.3.6, 1.3.24)."
+    },
+    {
+     "t": "Dặn quay lại ngay: đau ngực kiểu đè nặng, kéo dài hoặc lan tay, hàm; vã mồ hôi lạnh; khó thở khi gắng sức; ngất; tim đập nhanh đều bắt đầu và dừng đột ngột",
+     "v": "c",
+     "n": "Đau, đè nặng, nóng rát; khó thở, đau thượng vị, đau tay hoặc hàm là biểu hiện hội chứng vành cấp (ESC 2023 mục 3.1.1); nhịp nhanh trên thất (ESC 2019 SVT mục 8). Ngưỡng thời gian đau ngực để đi cấp cứu không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giữ nguyên amlodipin 5 mg, không tự ngưng; đo huyết áp tại nhà ngoài cơn (3–7 ngày, 2 lần/ngày, mỗi lần 2 phép đo) và ghi riêng huyết áp trong cơn",
+     "v": "c",
+     "n": "Duy trì thuốc hạ áp; mục tiêu < 130/80 mmHg nếu dung nạp (VSH/VNHA 2024, mục B và Đ3.3); đo HA tại nhà theo nguyên tắc 3-7-2-2 (mục Đ1.2.2); amlodipin 5 mg là liều thường dùng (QĐ 3192/2010 Phụ lục 6)."
+    },
+    {
+     "t": "Tăng liều hoặc thêm thuốc hạ áp dựa trên HA 142/90 lúc khám hoặc HA đo trong cơn",
+     "v": "w",
+     "n": "Chẩn đoán và theo dõi THA dựa trên HA tại nhà hoặc ABPM ngoài cơn (VSH/VNHA 2024, mục Đ1.2.2–Đ1.2.3); HA ngoài cơn của anh đạt mục tiêu. Việc không nên chỉnh theo HA trong cơn lo là nhận định biên tập, không có câu riêng trong tài liệu đã tải."
+    },
+    {
+     "t": "Đồng ý để anh tự ngưng amlodipin cho thử, vì nghi thuốc gây cơn",
+     "v": "w",
+     "n": "THA đã xác định cần duy trì thuốc (VSH/VNHA 2024, mục B và Đ3.3). Tác dụng phụ gây cơn hoảng sợ của amlodipin không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bắt đầu sertralin 25 mg (nửa viên 50 mg) mỗi sáng sau ăn trong 7 ngày đầu, rồi 50 mg/ngày nếu dung nạp",
+     "v": "c",
+     "n": "SSRI đầu tay (WFSBP 2022 Bảng 9; mhGAP 2023 ANX1; NICE CG113 1.3.25; Canada 2014 Bảng 15); khởi liều thấp, tăng chậm (NICE 1.3.27; WFSBP tr. 86 nửa liều cho người Đông Á, không nêu riêng Việt Nam); đích 50–200 mg (WFSBP Bảng 7). Mốc 25 mg và 7 ngày là quyết định biên tập. Tương tác sertralin–amlodipin không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hướng dẫn CBT ngắn tự học có hướng dẫn, tập thở chậm, vận động đều; dần đối mặt tình huống né (ra chợ ngắn, xếp hàng)",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2 (mạnh), ANX3, ANX4, ANX5; NICE CG113 1.3.9, 1.3.11, 1.3.15–1.3.18 (CBT ngắn khoảng 7 giờ, kèm tài liệu tự học)."
+    },
+    {
+     "t": "Không kê benzodiazepin (mhGAP, NICE), hoặc chỉ ghép ngắn hạn tối đa 7 ngày lúc mới khởi SSRI (WFSBP)",
+     "v": "c",
+     "n": "mhGAP 2023 ANX6 (tr. 25): không khuyến cáo, chỉ cấp cứu 3–7 ngày; NICE CG113 1.3.20: không kê. WFSBP 2022 Bảng 9 (LoE B, RG 2): ghép vài tuần đầu trước khi SSRI có tác dụng. Khác năm, bằng chứng, bối cảnh (mục TT-0177 trong sổ mâu thuẫn). Số ngày 7 là cận trên thận trọng."
+    },
+    {
+     "t": "Kê benzodiazepin dùng đều hằng ngày hoặc dài ngày",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6 (mạnh): rủi ro dụ thuộc nếu dùng quá 3–7 ngày; NICE CG113 1.3.20: kết quả dài hạn kém hơn. WFSBP Bảng 9 chỉ cho ca kháng trị, không tiền sử lạm dụng chất."
+    },
+    {
+     "t": "Giảm cà phê, hỏi ý nghĩ tự hại và trầm cảm; hẹn tái khám sau 2 tuần",
+     "v": "c",
+     "n": "Caffeine nằm trong đánh giá ban đầu (Canada 2014 Baseline assessment); mức giảm không có trong tài liệu đã tải. NICE CG113 1.3.4: cảnh giác trầm cảm. Theo dõi 1–2 tuần lúc đầu rồi mỗi 4 tuần (Canada 2014). Anh 33 tuổi nên quy định theo dõi tự sát hằng tuần cho người dưới 30 (NICE 1.2.30) không áp dụng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ mức vừa, có né tránh (khoảng 35 cơn trong 10 tuần, né chợ và xếp hàng >1 tháng), không rõ yếu tố khởi phát",
+     "Triệu chứng bụng (quặn, mót đi ngoài, từng són phân) nằm trong cơn, bị giấu vì ngại; chưa thấy bệnh tiêu hóa thực thể",
+     "Đã loại hội chứng vành cấp (lâm sàng, ECG, HEART phần H-E-A-R), nhiễm độc giáp (lâm sàng, chờ TSH), loạn nhịp (ECG xoang)",
+     "Tăng huyết áp độ 1 phát hiện năm 31 tuổi, đang kiểm soát bằng amlodipin 5 mg"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: (1) cho anh kể rồi ngắt nhẹ, hỏi từng ý ngắn, tóm tắt lại; (2) mô tả cơn, gắng sức; (3) thuốc, cà phê, rượu (NICE 1.3.2; Canada 2014 Baseline); (4) hỏi riêng triệu chứng bụng; (5) khám; (6) ECG, xét nghiệm cơ bản, gửi TSH; (7) hỏi lý do thật của lần khám.",
+     "Diagnostic timeout: bệnh nguy hiểm nào giải thích được cơn (vành, loạn nhịp, cường giáp, u tủy thượng thận)? Thuốc, chất nào làm nặng? Cơn có đủ tiêu chuẩn không (Canada 2014 Bảng 11, 12)? Hội chứng vành cấp: ECG bình thường, H-E-A-R 1 điểm (Backus 2013 Bảng 1) nhưng không có troponin nên dặn quay lại (ESC 2023 mục 3.1.1, Hình 5). Cường giáp: TSH gửi labo (ATA 2016 B2). Loạn nhịp: ECG xoang (ESC 2019 SVT mục 8)."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ amlodipin, ghi HA nhà ngoài cơn, không chỉnh thuốc theo HA lúc lo (VSH/VNHA 2024 Đ1.2.2, mục B/Đ3.3); sàng lọc THA thứ phát xếp ngoại trú (Đ2.4).",
+     "Sertralin khởi liều thấp cộng CBT ngắn tự học (mhGAP 2023 ANX1–ANX3; NICE 1.3.9, 1.3.12, 1.3.27); chỉ CBT hoặc chỉ thuốc đều chấm a. Benzodiazepin: không kê hoặc ghép ≤7 ngày chấm c (cả hai có nguồn), dùng đều chấm w (mhGAP ANX6; NICE 1.3.20; WFSBP Bảng 9). Không nhập viện, không chuyển tuyến (NICE 1.3.6)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "25 mg (nửa viên) × 1 lần/ngày trong 7 ngày; sau đó 50 mg (1 viên) × 1 lần/ngày nếu dung nạp",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn",
+      "so_ngay": "14 ngày rồi tái khám; điều trị nhiều tháng",
+      "ghi_chu": "SSRI đầu tay (WFSBP 2022 Bảng 9; mhGAP 2023 ANX1; NICE CG113 1.3.25); tăng chậm (NICE 1.3.27); đích 50–200 mg (WFSBP Bảng 7). Mốc 25 mg và 7 ngày là quyết định biên tập. Báo trước tác dụng phụ đầu (tiêu hóa, bồn chồn, rối loạn tình dục; Canada 2014 Safety and side effects), tăng lo âu thoáng qua (NICE 1.3.23)."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng, không kê mới)",
+      "ham_luong": "5 mg/viên",
+      "lieu": "1 viên × 1 lần/ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Duy trì, tái khám huyết áp theo hẹn",
+      "ghi_chu": "Giữ nguyên theo đơn đang dùng; liều ban đầu 5 mg, duy trì 2,5–10 mg (QĐ 3192/2010 Phụ lục 6); mục tiêu < 130/80 mmHg (VSH/VNHA 2024 mục B, Đ3.3)."
+     }
+    ],
+    "dan_do": [
+     "Đây là cơn hoảng sợ, không phải nhồi máu: tim và xét nghiệm cơ bản không thấy bệnh. Thuốc cần vài tuần mới đỡ rõ, uống đều mỗi sáng, không tự ngưng đột ngột (NICE CG113 1.3.24, 1.3.30). Trong cơn bụng khó chịu và mót đi ngoài là một phần của cơn, rất nhiều người bị, không phải 'yếu đuối' (Canada 2014 Bảng 11).",
+     "Không tự bỏ amlodipin. Đo huyết áp tại nhà 3–7 ngày, sáng và tối, mỗi lần 2 phép đo; ghi riêng số đo lúc lên cơn, không sửa thuốc theo số đo trong cơn (VSH/VNHA 2024 Đ1.2.2).",
+     "Quay lại ngay nếu đau ngực đè nặng kéo dài, lan tay hoặc hàm, vã mồ hôi lạnh, khó thở khi gắng sức, ngất, hoặc tim đập nhanh đều bắt đầu và dừng đột ngột (ESC 2023 mục 3.1.1; ESC 2019 SVT mục 8).",
+     "Làm bài CBT tự học mỗi tuần, tập thở chậm, đi bộ đều; tập dần ra chợ 10–15 phút rồi dài hơn, tập đứng xếp hàng (mhGAP 2023 ANX2–ANX5). Mang kết quả TSH gửi labo huyện khi tái khám sau 2 tuần.",
+     "Ngại chuyện bụng thì nói riêng với bác sĩ: đây là một phần của bệnh và chữa được."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – Tái khám tuần 2: đỡ một phần",
+   "tiep_don": "Tái khám sau 2 tuần theo hẹn, anh đi một mình, mang sổ ghi huyết áp, ghi cơn và tờ kết quả TSH, FT4 gửi labo huyện. Anh uống sertralin đều (25 mg 7 ngày, rồi 50 mg được 7 ngày), vẫn dùng amlodipin 5 mg, làm 2 bài CBT tự học. Anh nói 'đỡ chừng một nửa, chưa hết'. Sinh hiệu: mạch 80 l/p, HA 128/82 mmHg, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển anh sang khoa tâm thần tuyến trên vì 'chưa khỏi sau 2 tuần'. Anh mới uống sertralin 50 mg khoảng một tuần; WFSBP 2022 tr. 87 khuyến cáo thử ít nhất 4 tuần (nêu cho lo âu lan tỏa và ám sợ xã hội, áp dụng suy rộng). NICE CG113 1.3.35 chỉ chuyển chuyên khoa khi đã qua hai can thiệp mà vẫn còn triệu chứng đáng kể. Anh mất công đi lại, ngại nói chuyện bụng và có thể bỏ thuốc.",
+    "nhap_vien": "Nhập viện nội trú theo dõi vì 'đỡ không hết'. Anh nằm viện nhiều ngày, vợ phải nghỉ làm trông con, trong khi cơn đã thưa và nhẹ hơn, ECG và xét nghiệm ổn. NICE CG113 1.3.6 nêu người có cơn hoảng sợ thường không cần giường nội hay tâm thần. Ra viện anh vẫn chỉ có thuốc đang dùng, mất lòng tin vào điều trị ngoại trú."
+   },
+   "loi_mo": "Bác sĩ ơi, hai tuần nay em đỡ chừng một nửa, cơn thưa hơn mà nhẹ hơn. Mấy bữa đầu uống thuốc em hơi nôn nao, bụng sôi, đi ngoài phân sệt hai lần, em lo thuốc không hợp. Cuối tuần vợ rủ ra chợ, em đi mà cứ canh nhà vệ sinh... Mẹ vợ em còn hỏi sao dạo này em hay đo huyết áp. Bác sĩ tăng thuốc cho nhanh khỏi, hay cho em ít thuốc an thần uống khi lên cơn được không?",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "128/82",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "cai_thien",
+     "noi_dung": "Cơn tim giảm từ 3–4 cơn mỗi tuần xuống còn 2 cơn, mỗi cơn nhẹ hơn, 5–10 phút, ít khi vã mồ hôi. Một cơn xảy ra ở siêu thị, anh ngồi xuống thở chậm như bài tập thì qua. Anh vẫn lo cơn quay lại và vẫn né xếp hàng lâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ một phần ở tuần 2: số cơn giảm, mức độ nhẹ hơn, còn né tránh"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Ba ngày đầu uống 25 mg anh hơi bồn chồn, buồn nôn nhẹ; tuần đầu sôi bụng, phân sệt hai lần, từ ngày 10 đỡ dần. Không phát ban, không phân đen, không chảy máu, không sốt. Chuyện vợ chồng chưa thấy thay đổi gì. Anh ăn ngủ được, không buồn chán, không ý nghĩ tự hại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ đầu của SSRI, thoáng qua; không dấu nguy hiểm"
+    },
+    {
+     "id": "tieu_hoa_con",
+     "noi_dung": "Chuyện bụng đỡ hơn nhưng còn: tuần trước một lần mót gấp ở chợ, anh vào kịp nhà vệ sinh, không són. Anh ngại, chưa nói với vợ, vì vậy vẫn né chợ xa và cổng trường lúc đông. Anh biết đây là một phần của cơn nhờ lời bác sĩ giải thích lần trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng bụng và né tránh còn dai dẳng"
+    },
+    {
+     "id": "dung_thuoc",
+     "noi_dung": "Anh uống sertralin và amlodipin đều, không quên ngày nào. Huyết áp nhà ngoài cơn 118–128/76–82, cao nhất 136/88 lúc lên cơn. Anh đã bỏ ý định tự ngưng amlodipin. Có hôm anh định uống 2 viên sertralin cho mau hết nhưng chưa làm, sợ phản tác dụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ thuốc; HA nhà đạt mục tiêu; ý định tự tăng liều"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói chậm hơn lần trước, vẻ bớt căng thẳng. Da ấm, lòng bàn tay khô.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Hợp tác, nói vẫn dài nhưng bớt lan man, tự tóm tắt được. Lo lắng nhẹ khi nói chuyện chợ. Không ý tưởng tự sát, không chán nản.",
+     "k": 1,
+     "hien": "Tỉnh, hợp tác, bớt lan man, lo lắng nhẹ."
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p. T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, nhu động ruột bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "tsh": {
+     "v": "e",
+     "r": "TSH 2,1 mUI/L · FT4 14 pmol/L (bình thường). Mẫu gửi labo bệnh viện huyện từ lần khám trước.",
+     "n": "Kết quả mẫu gửi lượt 1. TSH bình thường loại nhiễm độc giáp (ATA 2016 mục B2: TSH nhạy nhất trong đánh giá nhiễm độc giáp)."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 80 l/p, PR 152 ms, QRS 88 ms, QTc 415 ms, không biến đổi ST–T.",
+     "n": "Không cần lặp lại: ECG lượt 1 bình thường, không cơn tim đều, không ngất, không đau ngực mới."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ đáp ứng một phần ở tuần 2 điều trị sertralin cộng CBT ngắn",
+     "ok": 1,
+     "n": "Cơn giảm một nửa, nhẹ hơn, còn né tránh nhẹ và triệu chứng bụng. Mốc đánh giá hiệu quả SSRI là ít nhất 4 tuần; đáp ứng một phần ở tuần 4 vẫn có thể đáp ứng thêm trong 4–6 tuần sau (WFSBP 2022 tr. 87, nêu cho lo âu lan tỏa và ám sợ xã hội, áp dụng suy rộng); NICE CG113 1.3.28: không cải thiện sau 12 tuần mới đổi."
+    },
+    {
+     "t": "Thất bại điều trị sớm, cần đổi thuốc",
+     "n": "Chưa đủ thời gian: mới uống 50 mg khoảng 1 tuần, cơn đã giảm một nửa (WFSBP tr. 87; NICE 1.3.28 mốc 12 tuần)."
+    },
+    {
+     "t": "Tác dụng phụ giai đoạn đầu của sertralin (tiêu hóa, bồn chồn)",
+     "n": "SSRI hay gây đau đầu, kích thích, triệu chứng tiêu hóa, rối loạn tình dục; phần lớn xuất hiện sớm, thoáng qua trong 2 tuần đầu (Canada 2014 Safety and side effects); thoáng tăng lo âu lúc bắt đầu (NICE 1.3.23). NICE 1.2.31: nhẹ thì theo dõi sát."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đánh giá đáp ứng: đếm cơn, mức né tránh, tác dụng phụ; kết luận đỡ một phần ở tuần 2 chưa phải thất bại; tiếp tục thuốc và CBT",
+     "v": "c",
+     "n": "Thử thuốc ít nhất 4 tuần trước khi can thiệp thêm; đáp ứng một phần ở tuần 4 vẫn có thể thêm đáp ứng trong 4–6 tuần (WFSBP 2022 tr. 87, suy rộng từ lo âu lan tỏa/ám sợ xã hội); nhiều tác dụng phụ xuất hiện sớm và thoáng qua trong 2 tuần đầu (Canada 2014 Safety and side effects)."
+    },
+    {
+     "t": "Giữ sertralin 50 mg mỗi sáng, chưa tăng liều lúc này; đánh giá lại ở tuần 4, nếu còn triệu chứng đáng kể thì tăng trong khoảng 50–200 mg",
+     "v": "c",
+     "n": "Tăng liều chậm cho đến khi đáp ứng (NICE CG113 1.3.27); khi liều thấp hoặc vừa không đủ thì tăng lên mức khuyến cáo cao nhất (WFSBP tr. 86); dải 50–200 mg (WFSBP Bảng 7). Mốc tuần 4 là quyết định biên tập."
+    },
+    {
+     "t": "Giải thích tác dụng phụ đầu thoáng qua; dặn không ngưng thuốc đột ngột, không tự gấp đôi liều; hỏi riêng cả chuyện tình dục, bụng",
+     "v": "c",
+     "n": "Thông báo tác dụng phụ, độ trễ tác dụng, cách uống (NICE CG113 1.3.23–1.3.24, 1.3.29); ngưng đột ngột gây hội chứng ngừng thuốc (NICE 1.3.30–1.3.32; Canada 2014 Safety and side effects). Rối loạn tình dục là tác dụng phụ gây phiền nhiều nhất (Canada 2014; mhGAP 2023 ANX1 Remarks)."
+    },
+    {
+     "t": "Tiếp tục CBT ngắn tự học: hoàn thành các bài, tập thở, tập dần đối mặt (xếp hàng, chợ, đón con); hỏi triệu chứng bụng riêng, khích lệ nói với vợ",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2–ANX5; NICE CG113 1.3.9, 1.3.11, 1.3.15–1.3.18; tập đối mặt nỗi sợ là thành phần CBT cho hoảng sợ (NICE 1.3.36: vai trò của né tránh). Khích lệ nói với vợ là nhận định biên tập."
+    },
+    {
+     "t": "Không kê thuốc an thần uống khi lên cơn (mhGAP, NICE), hoặc nếu chọn ghép benzodiazepin những tuần đầu SSRI thì tối đa 7 ngày (WFSBP)",
+     "v": "c",
+     "n": "mhGAP 2023 ANX6 (tr. 25): không khuyến cáo, chỉ cấp cứu lo âu nặng 3–7 ngày; NICE 1.3.20: không kê. WFSBP 2022 Bảng 9 (LoE B, RG 2): ghép trong vài tuần đầu trước khi SSRI có tác dụng. Hai nguồn khác năm, bằng chứng, bối cảnh; cơn đã giảm nên không có chỉ định cấp cứu."
+    },
+    {
+     "t": "Kê benzodiazepin uống khi lên cơn kéo dài nhiều tuần",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6 (mạnh): nguy cơ lệ thuộc nếu dùng quá 3–7 ngày; NICE 1.3.20: kết quả dài hạn kém hơn."
+    },
+    {
+     "t": "Giữ amlodipin 5 mg; tiếp tục đo huyết áp nhà ngoài cơn; huyết áp nhà 118–128/76–82 đạt mục tiêu",
+     "v": "c",
+     "n": "Mục tiêu < 130/80 mmHg nếu dung nạp (VSH/VNHA 2024 mục B, Đ3.3); đo HA tại nhà (Đ1.2.2). Tương tác sertralin–amlodipin không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần (tuần 4), rồi mỗi 2–4 tuần trong 3 tháng đầu",
+     "v": "c",
+     "n": "Theo dõi lúc đầu 1–2 tuần rồi mỗi 4 tuần (Canada 2014, Baseline assessment); NICE CG113 1.2.32: mỗi 2–4 tuần trong 3 tháng đầu (khuyến cáo cho lo âu lan tỏa, áp dụng suy rộng)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ đáp ứng một phần sau 2 tuần sertralin cộng CBT ngắn tự học",
+     "Còn triệu chứng bụng và né tránh nhẹ; tác dụng phụ giai đoạn đầu của sertralin đã giảm",
+     "Cường giáp đã loại bằng TSH, FT4 bình thường",
+     "Tăng huyết áp độ 1 đang kiểm soát (HA nhà 118–128/76–82)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: (1) cho anh nói rồi tóm tắt lại; (2) so sánh số cơn, mức độ, né tránh với lượt 1; (3) tác dụng phụ, tuân thủ, ý định tự tăng liều; (4) hỏi riêng chuyện bụng; (5) đọc TSH, FT4; (6) quyết định tiếp tục, chưa đổi.",
+     "Đỡ một phần ở tuần 2: phân biệt hồi phục chậm bình thường với thất bại sớm bằng mốc thời gian (WFSBP tr. 87: ít nhất 4 tuần; NICE 1.3.28: 12 tuần). Triệu chứng bụng lúc này có hai nguồn có thể chồng nhau: cơn hoảng sợ và tác dụng phụ đầu của SSRI (Canada 2014 Safety and side effects).",
+     "Kết quả TSH 2,1 và FT4 14 đóng ý nghĩ cường giáp (ATA 2016 mục B2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ 50 mg đến tuần 4 rồi xét tăng (NICE 1.3.27; WFSBP tr. 86–87); tăng ngay cũng chấp nhận được. Thuốc cộng CBT, không benzodiazepin theo yêu cầu (mhGAP ANX6; NICE 1.3.20) hoặc nếu ghép thì ≤7 ngày (WFSBP Bảng 9).",
+     "Không chuyển tuyến, không nhập viện: mới 2 tuần, cơn nhẹ hơn (NICE 1.3.35)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "50 mg (1 viên) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn",
+      "so_ngay": "14 ngày rồi tái khám; điều trị nhiều tháng",
+      "ghi_chu": "Giữ liều, đánh giá tuần 4 (WFSBP 2022 tr. 87); dải 50–200 mg (WFSBP Bảng 7); tăng chậm khi cần (NICE CG113 1.3.27). Không ngưng đột ngột (NICE 1.3.30)."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng, không kê mới)",
+      "ham_luong": "5 mg/viên",
+      "lieu": "1 viên × 1 lần/ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Duy trì",
+      "ghi_chu": "Giữ nguyên theo đơn đang dùng; mục tiêu < 130/80 mmHg (VSH/VNHA 2024 mục B, Đ3.3)."
+     }
+    ],
+    "dan_do": [
+     "Đỡ một nửa sau 2 tuần là tốt, thuốc cần ít nhất 4 tuần để đánh giá; buồn nôn, sôi bụng thường hết dần sau 2 tuần đầu (WFSBP tr. 87; Canada 2014). Không tự gấp đôi liều, không ngưng đột ngột (NICE CG113 1.3.30).",
+     "Không có thuốc an thần uống khi lên cơn; khi lên cơn ngồi xuống, thở chậm theo bài tập (mhGAP 2023 ANX4; ANX6).",
+     "Tiếp tục tập ra chợ, xếp hàng, đón con tăng dần; bụng khó chịu trong cơn là một phần của cơn. Nên nói với vợ để chị cùng giúp (biên tập).",
+     "Tiếp tục đo huyết áp nhà 2 lần/ngày vài ngày mỗi tuần, ghi riêng số lúc lên cơn; không bỏ amlodipin. Quay lại ngay nếu đau ngực đè nặng kéo dài, ngất, khó thở khi gắng sức, phân đen hoặc chảy máu bất thường (ESC 2023 mục 3.1.1; NICE 1.2.29). Tái khám sau 2 tuần (tuần 4)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 – Tái khám tuần 12: hết cơn, muốn ngưng thuốc",
+   "tiep_don": "Tái khám tuần 12 theo hẹn. Điện thoại tuần 4 anh còn một cơn nhẹ mỗi tuần nên giữ sertralin 50 mg, tuần 8 anh báo ổn. Anh vẫn uống sertralin 50 mg và amlodipin 5 mg, đã hoàn thành 6 bài CBT. Anh nói 'hơn năm tuần nay không có cơn nào', muốn hỏi chuyện ngưng thuốc. Sinh hiệu: mạch 74 l/p, HA 122/76 mmHg, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển anh lên chuyên khoa tâm thần và tim mạch 'cho chắc trước khi ngưng thuốc'. Anh đã hết cơn hơn 5 tuần, ECG và TSH bình thường. NICE CG113 1.3.35 chỉ chuyển khi sau hai can thiệp vẫn còn triệu chứng đáng kể. Anh tốn thêm tiền xe, một ngày công, gửi con; có thể hiểu là bệnh chưa khỏi nên lo lắng quay lại.",
+    "nhap_vien": "Nhập viện nội để làm trọn gói tầm soát tăng huyết áp trẻ. Sàng lọc nguyên nhân thứ phát (VSH/VNHA 2024 Đ2.4) không đòi hỏi nằm viện; anh mất nhiều ngày, vợ nghỉ làm và câu hỏi ngưng thuốc vẫn chưa được giải quyết."
+   },
+   "loi_mo": "Em khỏe nhiều rồi bác sĩ ơi, hơn năm tuần nay không có cơn nào, em đi chợ, đón con được, hôm qua còn đứng xếp hàng mua cơm cả 10 phút. Giờ em muốn ngưng cả thuốc này lẫn thuốc huyết áp cho nhẹ người, bác sĩ thấy sao? À, bữa trước em kể với vợ chuyện cái bụng, chị cười bảo 'trời, tưởng gì'.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "122/76",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_con",
+     "noi_dung": "Hơn 5 tuần không có cơn tim đập, run hay sợ chết. Chỉ một lần tim hơi thoáng đập khi xem lại tin tức ông hàng xóm, anh thở chậm thì qua. Anh đi chợ, đón con, đứng xếp hàng được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuyên tắc triệu chứng, hết né tránh"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Không còn mót đi ngoài hay quặn bụng từ khoảng 4 tuần nay. Anh đã kể với vợ chuyện bụng; chị không chê, còn rủ anh đi chợ cùng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng bụng đã hết; anh đã nói với vợ"
+    },
+    {
+     "id": "dinh_ngung",
+     "noi_dung": "Anh muốn ngưng sertralin và cả amlodipin vì 'hết bệnh', nghe nói thuốc tâm thần 'nghiện' và thuốc huyết áp 'uống lâu hại thận'. Huyết áp nhà 114–124/72–80, anh đo hai lần mỗi tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định ngưng cả hai thuốc và lý do"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Hết buồn nôn, sôi bụng, ngủ ổn, tăng 1 kg. Không chảy máu bất thường. Không ý nghĩ tự làm hại mình, cà phê 1 ly mỗi sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ, an toàn"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Từ tuần 6 anh thấy hơi giảm ham muốn và lâu đạt cực khoái hơn trước, chưa ảnh hưởng nhiều nhưng anh ngại nói, sợ bác sĩ bảo 'phải ngưng thuốc'.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tác dụng phụ tình dục của SSRI, bị giấu vì ngại",
+     "dieu_kien_lo": "Hỏi chung 'có tác dụng phụ gì không' anh đáp 'không'. Chỉ kể khi bác sĩ hỏi riêng, cụ thể về sinh hoạt vợ chồng, nói đó là tác dụng phụ thường gặp, không phán xét."
+    }
+   ],
+   "kham": {
+    "tam_than": {
+     "a": "Thoải mái, nói gọn, mạch lạc. Không lo lắng quá mức, không chán nản, không ý tưởng tự sát.",
+     "k": 1,
+     "hien": "Tỉnh, thoải mái, nói gọn, mạch lạc."
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p. T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, nhu động ruột bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 74 l/p, không biến đổi ST–T.",
+     "n": "Không cần: hết cơn, ECG lượt 1 bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ đã thuyên giảm sau 12 tuần sertralin 50 mg cộng CBT ngắn tự học",
+     "ok": 1,
+     "n": "Hết cơn hơn 5 tuần, hết né tránh, hết triệu chứng bụng. Còn đang trong giai đoạn duy trì: tiếp tục thuốc ít nhất 6 tháng sau khi đạt liều tối ưu rồi mới giảm dần (NICE CG113 1.3.27) và 6–12 tháng sau khi hết hầu hết triệu chứng (WFSBP 2022 tr. 86)."
+    },
+    {
+     "t": "Tác dụng phụ tình dục của sertralin (giảm ham muốn, chậm xuất tinh)",
+     "n": "Rối loạn tình dục là tác dụng phụ thường gặp và gây phiền nhất ở người dùng SSRI (Canada 2014 Safety and side effects; mhGAP 2023 ANX1 Remarks). Mức nhẹ, theo dõi. Cách xử trí: theo dõi nếu nhẹ, giảm liều hoặc đổi thuốc nếu phiền (NICE 1.2.31, nêu cho tác dụng phụ sớm, áp dụng suy rộng)."
+    },
+    {
+     "t": "Tăng huyết áp độ 1, đang kiểm soát; chưa loại hết nguyên nhân thứ phát (khởi phát trước 40 tuổi)",
+     "n": "HA nhà 114–124/72–80 đạt mục tiêu < 130/80 (VSH/VNHA 2024 mục B, Đ3.3). Người được chẩn đoán THA trước 40 tuổi được khuyến cáo sàng lọc nguyên nhân thứ phát (Đ2.4); anh không nhớ đã làm xét nghiệm nội tiết."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không ngưng sertralin lúc này: tiếp tục 50 mg mỗi sáng ít nhất 6 tháng sau khi đạt liều tối ưu, hết triệu chứng rồi mới giảm dần; không tự ngưng",
+     "v": "c",
+     "n": "NICE CG113 1.3.27: tiếp tục ≥6 tháng sau liều tối ưu rồi giảm liều; WFSBP 2022 tr. 86: 6–12 tháng sau khi hết hầu hết triệu chứng; giảm từ từ trong thời gian dài để tránh ngừng thuốc (NICE 1.3.30–1.3.32). Khung thời gian cụ thể cho anh Khoa là biên tập."
+    },
+    {
+     "t": "Đồng ý ngưng sertralin ngay vì đã hết cơn",
+     "v": "w",
+     "n": "Ngưng sớm dễ tái phát; ngưng đột ngột gây ngừng thuốc (NICE CG113 1.3.27, 1.3.30–1.3.32; WFSBP tr. 86)."
+    },
+    {
+     "t": "Giữ amlodipin 5 mg, giải thích tăng huyết áp cần duy trì thuốc, không liên quan hoảng sợ; tiếp tục đo HA nhà vài ngày mỗi tuần",
+     "v": "c",
+     "n": "Duy trì thuốc hạ áp, mục tiêu < 130/80 mmHg nếu dung nạp (VSH/VNHA 2024 mục B, Đ3.3); đo HA nhà (Đ1.2.2)."
+    },
+    {
+     "t": "Đồng ý ngưng amlodipin vì HA nhà đẹp và đã hết lo",
+     "v": "w",
+     "n": "HA đạt do đang dùng thuốc; VSH/VNHA 2024 mục B, Đ3.3: duy trì thuốc hạ áp suốt đời khi THA đã xác nhận."
+    },
+    {
+     "t": "Hỏi riêng về tác dụng phụ, kể cả sinh hoạt vợ chồng; giải thích tác dụng phụ tình dục thường gặp, không phải lý do tự ngưng, theo dõi hoặc bàn giảm liều/đổi thuốc ở lần sau",
+     "v": "c",
+     "n": "Canada 2014 Safety and side effects; mhGAP 2023 ANX1 Remarks; NICE CG113 1.2.31: theo dõi sát nếu nhẹ, giảm liều hoặc đổi thuốc nếu phiền; không ngưng đột ngột (1.3.30)."
+    },
+    {
+     "t": "Củng cố CBT: nhận dấu hiệu sớm, thở chậm, tiếp tục đối mặt tình huống; biết quay lại sớm nếu cơn trở lại; khen việc đã nói với vợ",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2–ANX5; NICE CG113 1.3.9, 1.3.11. Khen việc nói với vợ là nhận định biên tập."
+    },
+    {
+     "t": "Hẹn tái khám sau 3 tháng, gọi sớm nếu cơn trở lại hoặc tác dụng phụ phiền",
+     "v": "c",
+     "n": "NICE CG113 1.2.32: mỗi 3 tháng sau 3 tháng đầu (khuyến cáo cho lo âu lan tỏa, áp dụng suy rộng)."
+    },
+    {
+     "t": "Sắp xếp ngoại trú ở tuyến trên (nội tiết hoặc tim mạch) sàng lọc tăng huyết áp thứ phát nếu chưa làm đủ; phòng khám không làm được renin–aldosteron, metanephrin",
+     "v": "c",
+     "n": "Người được chẩn đoán THA trước 40 tuổi khuyến cáo sàng lọc nguyên nhân thứ phát (VSH/VNHA 2024 Đ2.4). Danh mục xét nghiệm nên làm cụ thể không đọc kỹ trong tài liệu: nhận định biên tập."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ đã thuyên giảm sau 12 tuần sertralin 50 mg cộng CBT ngắn tự học; đang giai đoạn duy trì",
+     "Tác dụng phụ tình dục nhẹ của sertralin (giảm ham muốn), anh giấu vì ngại",
+     "Tăng huyết áp độ 1 kiểm soát tốt bằng amlodipin 5 mg; cần sàng lọc nguyên nhân thứ phát ngoại trú vì khởi phát trước 40 tuổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: (1) hỏi số cơn và né tránh so với lượt 1, 2; (2) hỏi riêng triệu chứng bụng, tác dụng phụ kể cả tình dục; (3) lý do muốn ngưng hai thuốc; (4) khám tâm thần, tim; (5) xem sổ huyết áp.",
+     "Hồi phục không đồng nghĩa ngưng thuốc: thời gian duy trì NICE 1.3.27 (≥6 tháng sau liều tối ưu), WFSBP tr. 86 (6–12 tháng sau remission). Ngưng sớm hay đột ngột thì nguy cơ tái phát và hội chứng ngừng thuốc (NICE 1.3.30–1.3.32).",
+     "Hai thuốc, hai bệnh: sertralin cho hoảng sợ, amlodipin cho THA; hết lo không có nghĩa hết THA (VSH/VNHA 2024 mục B, Đ3.3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ cả hai thuốc, giảm sertralin chậm khi đến hạn (NICE 1.3.27, 1.3.30); chưa chuyển tuyến vì đã đáp ứng (NICE 1.3.35).",
+     "Tác dụng phụ tình dục nhẹ: theo dõi, bàn giảm liều hoặc đổi thuốc nếu phiền (NICE 1.2.31). Sàng lọc THA thứ phát hẹn ngoại trú (VSH/VNHA 2024 Đ2.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "50 mg (1 viên) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn",
+      "so_ngay": "3 tháng rồi tái khám; tổng điều trị ít nhất 6 tháng sau liều tối ưu",
+      "ghi_chu": "Giai đoạn duy trì (NICE CG113 1.3.27; WFSBP 2022 tr. 86); khi ngưng phải giảm dần từ từ (NICE 1.3.30). Dải liều 50–200 mg (WFSBP Bảng 7)."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng, không kê mới)",
+      "ham_luong": "5 mg/viên",
+      "lieu": "1 viên × 1 lần/ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Duy trì suốt đời, tái khám huyết áp theo hẹn",
+      "ghi_chu": "Giữ nguyên theo đơn đang dùng; duy trì thuốc hạ áp, mục tiêu < 130/80 mmHg (VSH/VNHA 2024 mục B, Đ3.3)."
+     }
+    ],
+    "dan_do": [
+     "Hết cơn là thuốc và luyện tập đang có tác dụng. Chưa ngưng sertralin: uống tiếp ít nhất 6 tháng sau liều tối ưu rồi bác sĩ giảm dần; không tự ngưng đột ngột (NICE CG113 1.3.27, 1.3.30). Thuốc này không gây nghiện (NICE 1.3.31).",
+     "Không bỏ amlodipin dù huyết áp đẹp, vì huyết áp đẹp nhờ thuốc (VSH/VNHA 2024 mục B, Đ3.3). Đo huyết áp nhà vài ngày mỗi tuần, ghi sổ. Xin hẹn khám nội tiết hoặc tim mạch ở tuyến trên về nguyên nhân tăng huyết áp tuổi trẻ.",
+     "Giảm ham muốn là tác dụng phụ thường gặp, nói với bác sĩ để có cách xử trí, đừng tự bỏ thuốc.",
+     "Giữ thói quen thở chậm, tập ra ngoài, đứng xếp hàng. Nếu cơn trở lại, quay lại sớm; quay lại ngay nếu đau ngực đè nặng kéo dài, ngất, khó thở khi gắng sức (ESC 2023 mục 3.1.1). Tái khám sau 3 tháng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Khoa tiếp tục sertralin 50 mg và amlodipin 5 mg, hoàn thành 6 bài CBT, hết cơn từ tuần 7 và từ tuần 8 hết mót đi ngoài, đi chợ và đón con trở lại. Anh kể chuyện bụng với vợ, được chị thông cảm. Anh không ngưng amlodipin, uống sertralin đủ thời gian rồi giảm dần theo hẹn (NICE CG113 1.3.27, 1.3.30), không tái phát và đi khám sàng lọc tăng huyết áp trẻ ngoại trú. Ca ổn định, khỏi bệnh.",
+ "nhieu": [
+  "Kể lể lộn xộn: anh trả lời một câu hỏi bằng nhiều câu chuyện (hàng xóm nhồi máu, bố đột quỵ, con ốm). Cần ngắt nhẹ, hỏi từng ý, tóm tắt lại cho anh xác nhận để cấu trúc lại bệnh sử (NICE CG113 1.3.1, 1.3.5).",
+  "Triệu chứng thật bị giấu vì ngại: quặn bụng, mót đi ngoài, từng són phân trong cơn; chỉ kể khi được hỏi riêng, cụ thể, không phán xét (Canada 2014 Bảng 11: buồn nôn hoặc khó chịu ở bụng thuộc cơn hoảng sợ).",
+  "Tăng huyết áp đang dùng amlodipin: anh nghi thuốc gây cơn, định tự ngưng; HA lúc lo (142/90, 152/96 trong cơn) dễ làm tăng thuốc oan, trong khi HA nhà ngoài cơn đã đạt (VSH/VNHA 2024 Đ1.2.2, mục B/Đ3.3).",
+  "Đỡ một phần ở tuần 2 dễ bị đọc là thất bại hoặc là tác dụng phụ thuốc; hết cơn ở tuần 12 dễ bị đọc là 'khỏi, ngưng thuốc' (WFSBP tr. 86–87; NICE 1.3.27)."
+ ],
+ "bai_hoc_bien": [
+  "Người kể lộn xộn: ngắt nhẹ, hỏi từng ý ngắn, tóm tắt và xác nhận; hỏi riêng, đúng chỗ về triệu chứng gây xấu hổ (bụng, đại tiện, tình dục) vì người bệnh nam hay giấu (NICE CG113 1.3.1–1.3.2; Canada 2014 Bảng 11).",
+  "Thiếu troponin và TSH: dùng lâm sàng, ECG, H-E-A-R, gửi TSH labo, dặn dấu hiệu quay lại; không nhập viện, không chuyển tuyến (NICE 1.3.6; ESC 2023 mục 3.1.1; Backus 2013 Bảng 1; ATA 2016 B2).",
+  "Người tăng huyết áp đang điều trị: không chỉnh thuốc theo HA lúc lo hoặc trong cơn, đo HA nhà ngoài cơn; THA trước 40 tuổi cần sàng lọc nguyên nhân thứ phát (VSH/VNHA 2024 Đ1.2.2, Đ2.4).",
+  "Đỡ một phần ở tuần 2 chưa phải thất bại (WFSBP tr. 87: ít nhất 4 tuần; NICE 1.3.28: 12 tuần); hết cơn vẫn tiếp tục thuốc rồi giảm dần; hỏi cả tác dụng phụ tình dục (NICE 1.3.27, 1.3.30; Canada 2014 Safety and side effects)."
+ ],
+ "diem_nho": [
+  "Cơn hoảng sợ: ≥4 trong 13 triệu chứng, lên đỉnh trong vài phút, gồm buồn nôn hoặc khó chịu ở bụng; rối loạn hoảng sợ cần ≥1 tháng lo cơn hoặc đổi hành vi (Canada 2014 Bảng 11, 12).",
+  "HEART: H 0–2, E 0–2, A (≤45 tuổi 0), R (1–2 yếu tố nguy cơ 1), T 0–2; nhóm thấp 0–3 (Backus 2013 Bảng 1 và tóm tắt). Khi thiếu troponin chỉ tính H-E-A-R, không dùng để loại trừ.",
+  "Đầu tay: SSRI (WFSBP 2022 Bảng 9; mhGAP ANX1) và CBT ngắn (mhGAP ANX2); không benzodiazepin đều đặn (mhGAP ANX6; NICE 1.3.20). Đánh giá thuốc ≥4 tuần (WFSBP tr. 87), duy trì ≥6 tháng sau liều tối ưu (NICE 1.3.27).",
+  "HA nhà: nguyên tắc 3-7-2-2, ≥135/85 chẩn đoán THA (VSH/VNHA 2024 Đ1.2.2); mục tiêu < 130/80 nếu dung nạp (mục B, Đ3.3); THA <40 tuổi cần tìm nguyên nhân thứ phát (Đ2.4)."
+ ],
+ "nguon": [
+  "WHO – mhGAP guideline 2023 (ấn bản 3) – TL-0573 – ANX1 (và Remarks), ANX2–ANX6 (ANX6 tr. 25).",
+  "NICE – CG113 GAD and panic disorder in adults (2011, cập nhật 2020) – TL-0598 – 1.2.29–1.2.32 (GAD, áp dụng suy rộng), 1.3.1–1.3.6, 1.3.9, 1.3.11–1.3.12, 1.3.15–1.3.36.",
+  "WFSBP 2022 – Guidelines for treatment of anxiety, OCD and PTSD, Part I (World J Biol Psychiatry 2022;24:79-117) – TL-0587 – Bảng 7, Bảng 9, phần Duration, Dosing, Treatment resistance (tr. 86–87).",
+  "Canadian clinical practice guidelines for anxiety, PTSD and OCD (Katzman 2014, BMC Psychiatry) – TL-0596 – Baseline assessment, Bảng 7, 11, 12, 15, Safety and side effects, phần Panic disorder.",
+  "ESC 2023 – Guidelines for the management of acute coronary syndromes – TL-0069 – mục 3.1.1, Hình 5.",
+  "ESC 2019 – Guidelines for the management of patients with supraventricular tachycardia – TL-0687 – mục 8.",
+  "ATA 2016 – Guidelines for diagnosis and management of hyperthyroidism – TL-0324 – mục B, B2.",
+  "Backus BE và cs. 2013 – A prospective validation of the HEART score (Int J Cardiol 2013;168:2153) – TL-0110 – Bảng 1 và tóm tắt.",
+  "VSH/VNHA 2024 – Chiến lược thực hành lâm sàng quản lý tăng huyết áp tại Việt Nam – TL-0288 – Đ1.2.2, Đ1.2.3, Đ2.1–Đ2.4, Đ3.3.",
+  "BYT – QĐ 3192/QĐ-BYT 2010, Hướng dẫn chẩn đoán và điều trị tăng huyết áp – TL-0287 – Phụ lục 6."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-08): viết theo tài liệu đã tải; đã đọc TL-0573 ANX1–ANX6, TL-0598 1.2.29–1.2.32 và 1.3.1–1.3.36, TL-0587 Bảng 7, 9 và phần Duration/Dosing/Treatment resistance, TL-0596 Baseline assessment, Bảng 7, 11, 12, 15, Safety and side effects, TL-0069 mục 3.1.1 và Hình 5, TL-0687 mục 8, TL-0324 mục B2, TL-0110 Bảng 1, TL-0288 Đ1.2.2, Đ2.1–Đ2.4, Đ3.3, TL-0287 Phụ lục 6.",
+  "Không có trong tài liệu đã tải: liều sertralin 25 mg, mốc 7 ngày và mốc tăng liều tuần 4; ngưỡng thời gian đau ngực để đi cấp cứu; ngưỡng bỏ troponin; tác dụng phụ amlodipin, tương tác sertralin–amlodipin; mức giảm cà phê; danh mục xét nghiệm sàng lọc THA thứ phát; lịch tái khám 3 tháng cho hoảng sợ (NICE 1.2.32 chỉ cho lo âu lan tỏa). Mốc 4 tuần WFSBP tr. 87 viết cho lo âu lan tỏa và ám sợ xã hội, áp dụng suy rộng.",
+  "Mâu thuẫn benzodiazepin trong hoảng sợ (mhGAP 2023 ANX6 và NICE 1.3.20 so với WFSBP 2022 Bảng 9) đã có trong tai-lieu/mau_thuan.md mục TT-0177: ghi cả hai cách trong một mục c; dùng đều chấm w. Không có mâu thuẫn mới."
+ ]
+}
