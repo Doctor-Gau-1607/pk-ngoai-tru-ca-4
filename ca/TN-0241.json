@@ -1,0 +1,602 @@
+{
+ "ma_ca": "TN-0241",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-17)",
+ "benh": "TN_viem_tuyen_tien_liet",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Viêm tuyến tiền liệt",
+  "chan_doan_phai_loai_tru": [
+   "BPH",
+   "Ung thư TLT",
+   "Áp xe"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Thay đổi thời tiết",
+  "thuoc_dang_dung": "Thuốc nhỏ mắt corticoid",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát"
+ },
+ "benh_nhan": {
+  "ten": "Lê Quang Thịnh",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Hưu trí (nguyên giáo viên tiểu học), sống một mình, con gái ở nước ngoài; sáng nào cũng tập dưỡng sinh ngoài công viên",
+  "can_nang": 64,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nhã nhặn, nói chuyện chậm rãi và dài dòng như giảng bài, hay kể lại từng đợt bệnh theo ngày tháng. Đã đi ba nơi mà bệnh cứ tái nên mất niềm tin: câu đầu thường là 'thuốc nào cũng đỡ vài tuần rồi đâu lại vào đấy'. Mang theo xấp giấy cũ xếp lộn xộn, hơi tự ái nếu bị bảo làm lại mọi thứ mà không được giải thích. Chỉ nói chuyện thật lòng (nỗi lo ung thư, chuyện sắp đi xa) khi bác sĩ hỏi ông mong gì từ buổi khám.",
+  "kieu_nhieu": "Từng khám ba nơi không khỏi: mệt mỏi, hoài nghi, hay đoán trước 'lại cho kháng sinh nữa chứ gì'; kể vòng vo, trộn chuyện mắt, chuyện khớp, chuyện 'trúng gió' vào bệnh sử; dễ nản nếu phải làm lại xét nghiệm đã có mà không được giải thích vì sao.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c49a74",
+   "toc": "#b5b5b5",
+   "kieuToc": "ngan",
+   "ao": "#4d5d4a",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Tiểu rắt, tức đáy chậu, tái đi tái lại gần 7 tháng, khám ba nơi chưa khỏi",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám tư ở thị trấn chỉ làm được xét nghiệm cơ bản: công thức máu; sinh hóa nền (glucose, ure, creatinin, điện giải, AST, ALT, CRP); tổng phân tích và que thử nước tiểu; lấy mẫu nước tiểu giữa dòng gửi cấy nơi khác, kết quả sau 48 giờ. Không có siêu âm, X-quang, CT, nội soi; không làm PSA, NAAT, cấy máu, nghiệm pháp 2 ly (không lấy dịch tuyến). Không có giường lưu. Bệnh viện huyện cách khoảng 15 km (30 phút xe máy) có siêu âm, PSA, NAAT, cấy và khoa ngoại – tiết niệu."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Lê Quang Thịnh, 67 tuổi, nghỉ hưu (nguyên giáo viên tiểu học), đến phòng khám lúc 8 giờ sáng một mình bằng xe máy, mặc áo khoác mỏng vì trời lạnh. Ông nói 'bệnh tiểu rắt cũ của tôi lại tái', đã khám ba nơi chưa khỏi, mang theo xấp giấy cũ. Sinh hiệu: HA 142/84 mmHg, mạch 68 l/p, nhiệt độ 36,9 °C, nhịp thở 16 l/p, SpO₂ 98%, cân nặng 64 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Thịnh bị nhập viện truyền kháng sinh tĩnh mạch như viêm tuyến tiền liệt cấp nặng, dù không sốt, mạch 68, tiểu được và uống được (nhập viện, tiêm tĩnh mạch là cho thể có sốt cao hoặc nhiễm khuẩn huyết: QĐ 3931/2015 bài 14 mục 3a; ngoại trú được khi nhẹ – vừa: EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.3). Ông nằm vài ngày, tốn tiền, bệnh viện cũng chỉ cấy và quay lại một đợt fluoroquinolon, nên ông tin 'nặng, chữa không dứt', còn nỗi lo ung thư và chuyến đi vẫn chưa ai hỏi tới.",
+    "chuyen_tuyen": "Ông Thịnh bị chuyển thẳng lên bệnh viện tỉnh hôm nay vì 'nghi ung thư, tái phát nhiều lần': mất cả ngày, và nếu nhân đó đo PSA lúc nước tiểu còn nitrit, PSA có thể cao giả (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.g.3: tăng khoảng 20% ở CBP; EAU Prostate Cancer 2026 (TL-0507) Bảng 5.3), làm ông hoảng hơn. Sinh thiết khi viêm tuyến chưa điều trị làm tăng nguy cơ nhiễm khuẩn huyết (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.e). Ba nơi trước đã làm ông mệt; thêm nơi thứ tư mà cấy, tồn lưu vẫn chưa được làm đúng thì chỉ tốn thêm thời gian."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi nghỉ hưu rồi, rảnh nên ghé khám lại cho kỹ. Dạo này trời trở lạnh, cái bệnh tiểu rắt của tôi lại tái. Khám ba nơi rồi, thuốc nào cũng đỡ vài tuần rồi đâu lại vào đấy. Bác sĩ cứ xem xấp giấy này của tôi đã.",
+   "sinh_hieu": {
+    "mach": 68,
+    "ha": "142/84",
+    "nhiet": "36,9",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tiểu rắt, buốt nhẹ cuối dòng và tức vùng đáy chậu, dưới bụng, mới tái lại 5 ngày nay. Bệnh này đã đi đi lại lại gần 7 tháng, khám ba nơi, uống thuốc đợt nào cũng đỡ vài tuần rồi lại như cũ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đợt này bắt đầu sau hôm đầu mùa gió lạnh, trời tụt xuống khoảng 14 °C. Sáng hôm đó ông đi chợ sớm, rồi tập dưỡng sinh ngoài công viên gần hai tiếng, nhịn tiểu cho 'đỡ lạnh'. Tối cùng ngày tiểu rắt, cuối dòng hơi buốt. Ông nghĩ mình 'trúng gió'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau thay đổi thời tiết, nhịn tiểu"
+    },
+    {
+     "id": "tieu_tien",
+     "noi_dung": "Ngày tiểu 10–11 lần, đêm dậy 3 lần. Tia tiểu yếu, phải chờ rồi rặn mới ra, tiểu xong còn cảm giác chưa hết. Đợt này thêm buốt nhẹ cuối dòng. Không tiểu ra máu, không bí tiểu hẳn. Tự chấm IPSS khoảng 16 điểm, chất lượng sống 4/6.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng đường tiểu dưới, IPSS ước 16 (mức trung bình)"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Tức nặng âm ỉ ở đáy chậu, lan lên hạ vị và gốc dương vật, mức 3–4/10. Ngồi lâu hoặc ngồi ghế đá lạnh thì tăng, nằm co chân thì đỡ. Không đau lưng, không đau bìu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vị trí, tính chất, yếu tố tăng giảm của đau"
+    },
+    {
+     "id": "am_tinh",
+     "noi_dung": "Không sốt, không ớn lạnh run rẩy (đo ở nhà tối qua 37,2 °C), không sụt cân, không đau xương, không đại tiện ra máu. Chưa lần nào bí tiểu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu nhiễm khuẩn nặng, không dấu báo động ung thư"
+    },
+    {
+     "id": "ba_dot_truoc",
+     "noi_dung": "Đợt 1 (khoảng 7 tháng trước): trạm y tế phường, tiểu buốt rắt, sốt nhẹ; ciprofloxacin 500 mg × 2 lần/ngày × 5 ngày, hết. Đợt 2 (khoảng 5 tháng trước, 3 tuần sau đó): bệnh viện huyện, có làm tổng phân tích nước tiểu và cấy; ciprofloxacin 500 mg × 2 lần/ngày × 7 ngày, hết. Đợt 3 (khoảng 2 tháng trước, 4 tuần sau đó): phòng khám nam khoa tư, không cấy, truyền thuốc 3 ngày (không nhớ tên) rồi levofloxacin 500 mg × 1 lần/ngày × 7 ngày, hết. Đợt nào ông cũng uống đủ, đỡ sau 2–3 ngày, 3–6 tuần sau thì tái; gần 5 triệu đồng, không ai giải thích vì sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba đợt kháng sinh ngắn (5–7 ngày), fluoroquinolon trong 6 tháng, tái phát sau mỗi đợt"
+    },
+    {
+     "id": "giay_cu",
+     "noi_dung": "Ông đưa xấp giấy: (1) Kết quả cấy nước tiểu bệnh viện huyện 5 tháng trước: E. coli ≥ 10^5 CFU/mL; nhạy ciprofloxacin, levofloxacin, trimethoprim-sulfamethoxazol, cefixime; kháng ampicillin. (2) Siêu âm bụng - tuyến tiền liệt cùng đợt: 'tuyến tiền liệt khoảng 38 mL, không ổ bất thường, thành bàng quang hơi dày'; không ghi nước tiểu tồn lưu. (3) Xét nghiệm máu cùng đợt: creatinin bình thường, đường huyết đói 5,4 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cấy cũ E. coli (cùng vi khuẩn), kháng sinh đồ; chưa đo nước tiểu tồn lưu; không cần lặp lại siêu âm"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Vợ mất 3 năm trước, từ đó không quan hệ. Không dịch chảy ra từ miệng sáo, không từng bị bệnh lây qua đường tình dục, không máu trong tinh dịch.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ STI thấp; loại trừ máu trong tinh"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Tăng huyết áp 6 năm, uống amlodipin 5 mg mỗi sáng. Không đái tháo đường, không sỏi thận, không đặt ống thông tiểu, không mổ, không từng đau gân, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, loại trừ yếu tố nguy cơ khác"
+    },
+    {
+     "id": "thuoc_nho_mat",
+     "noi_dung": "Nhỏ mắt dexamethason 0,1% mỗi ngày 3 lần, đã hai tháng nay, 'mỗi khi trở trời mắt đỏ ngứa', mua theo toa cũ của bác sĩ mắt, chưa tái khám. Ông tin chính thuốc này 'làm yếu sức đề kháng' nên bệnh tiểu cứ tái.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Corticoid nhỏ mắt kéo dài tự dùng (nhiễu)",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì chỉ kể amlodipin. Chỉ kể khi hỏi thuốc nhỏ, thuốc mắt hoặc mắt ông có bệnh gì."
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Trà đặc 4 ly/ngày, nước lọc chừng 1 lít vì 'uống nhiều đi tiểu nhiều'. Không hút thuốc. Tập dưỡng sinh sáng sớm ngoài trời, hay nhịn tiểu vì nhà vệ sinh công viên xa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thói quen: uống ít nước, nhịn tiểu, trà đặc"
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Mệt mỏi, hơi chán: 'ba nơi ba cách nói, uống hoài không dứt'. Hay nghĩ 'chữa không khỏi' hoặc 'có khi là cái gì ác tính'. Dễ nản nếu bị bảo làm lại từ đầu mà không giải thích.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất niềm tin sau ba nơi; nỗi lo ngầm"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Thật ra ông muốn được khám tổng quát một lượt cho yên tâm: một người bạn cùng lứa vừa mổ ung thư tuyến tiền liệt, và hai tháng nữa ông sang ở với con gái ba tháng, ngại ốm ở xa. Ông muốn nghe chắc 'không phải ung thư' và 'giải quyết dứt điểm' trước khi đi.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: kiểm tra tổng quát, sợ ung thư, sắp đi xa",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông mong điều gì nhất từ buổi khám, ông lo điều gì, vì sao chọn khám hôm nay, hoặc hỏi người quen có ai bệnh tuyến tiền liệt. Hỏi triệu chứng thì chỉ kể chuyện tiểu rắt."
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Mắt đỏ ngứa mỗi khi trở trời, nhìn rõ, không đau nhức mắt. Chưa mổ đục thủy tinh thể; bác sĩ mắt bảo 'sau này có thể phải mổ'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bệnh mắt dị ứng (nhiễu); liên quan chọn thuốc chẹn alpha"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ mệt nhưng nói chuyện chậm rãi, đi lại một mình. Da niêm hồng, không sốt, không vã mồ hôi. Cân nặng 64 kg, BMI 24,1.",
+     "k": 0,
+     "hien": "Ông tỉnh, hơi mệt, không sốt, cân đối."
+    },
+    "ha_tu_the": {
+     "a": "Nằm 142/84 mmHg, mạch 68 l/p; đứng sau 3 phút 138/82 mmHg, mạch 74 l/p, không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 68 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 68 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Hai phổi thông khí đều, rì rào phế nang rõ, không ran.",
+     "k": 0,
+     "hien": "Thở êm, hai phổi thông khí đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Ấn hạ vị tức nhẹ, không phản ứng thành bụng; gõ trên xương mu không đục, không sờ thấy cầu bàng quang (không đo được thể tích tồn lưu). Hố chậu hai bên không đau, không khối.",
+     "k": 1,
+     "hien": "Ấn hạ vị ông hơi nhăn mặt, bụng mềm."
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đau, chạm thận âm tính, góc sườn lưng không đau khi gõ.",
+     "k": 0
+    },
+    "bui_tinh_hoan": {
+     "a": "Bìu cân đối, không phù nề. Hai tinh hoàn, mào tinh, thừng tinh không to, không đau, không nóng đỏ. Vùng bẹn không hạch.",
+     "k": 1,
+     "hien": "Bìu cân đối, không sưng đỏ."
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Dương vật bình thường, bao quy đầu lộn được, miệng sáo không đỏ, không hẹp. Vắt dọc niệu đạo không ra dịch.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Cơ thắt hậu môn bình thường, không búi trĩ viêm. Tuyến tiền liệt to vừa (ước khoảng 40 mL, chỉ là ước lượng thô), hai thùy cân đối, rãnh giữa còn mờ nhẹ, mật độ chắc đàn hồi đồng đều, hơi đau khi ấn, không nóng, không vùng mềm nhão ba động, không nhân cứng, bề mặt nhẵn. Cơ nâng hậu môn hai bên hơi căng. Chỉ thăm nhẹ một lần, không xoa bóp tuyến. Găng không dính máu.",
+     "k": 1,
+     "hien": "Ông hơi nhăn mặt khi ngón tay ấn vào mặt trước trực tràng."
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt đỏ nhạt, không tiết tố mủ, giác mạc trong, đồng tử đều. Đọc chữ nhỏ ở khoảng cách 40 cm tốt.",
+     "k": 0,
+     "hien": "Mắt hơi đỏ, không có tiết tố."
+    },
+    "nhan_ap": {
+     "a": "Phòng khám không có nhãn áp kế. Ông cho biết lần đo nhãn áp gần nhất ở bệnh viện cách đây 9 tháng 'bình thường'.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cột sống thắt lưng không điểm đau, Lasègue âm tính. Gân gót hai bên (gân Achilles) không sưng, không đau khi ấn hay kiễng gót; khớp háng, khớp cùng chậu không đau.",
+     "k": 0,
+     "hien": "Ông đi lại, kiễng gót bình thường."
+    },
+    "nuoc_tieu_mau": {
+     "a": "Ông tiểu mẫu mới: nước tiểu vàng hơi đục, không đỏ, mùi hơi nồng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Đã lấy mẫu nước tiểu giữa dòng TRƯỚC khi dùng kháng sinh, gửi cấy nơi khác; kết quả và kháng sinh đồ sau 48 giờ.",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.7.2.b: nhiễm khuẩn hệ thống nghi ngờ thì làm tổng phân tích và cấy kèm kháng sinh đồ; mục 3.11.5.a: điều trị theo cấy là 'chuẩn tối ưu'; AUA Male Chronic Pelvic Pain 2025 (TL-0519) Bảng 4: CBP cần tiền sử tái nhiễm khuẩn tiết niệu cùng vi khuẩn. Đợt 1 và đợt 3 chưa có cấy: kết quả cấy hôm nay quyết định chọn thuốc."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,6 G/L (neutrophil 66%) · Hb 138 g/L · TC 248 G/L",
+     "bang": {
+      "wbc": 9.6,
+      "neu_pct": 66.0,
+      "neu": 6.34,
+      "lym_pct": 25.0,
+      "lym": 2.4,
+      "mono_pct": 7.0,
+      "mono": 0.67,
+      "eos_pct": 1.6,
+      "eos": 0.15,
+      "baso_pct": 0.4,
+      "baso": 0.04,
+      "rbc": 4.6,
+      "hgb": 138,
+      "hct": 0.41,
+      "mcv": 89.0,
+      "mch": 30.0,
+      "mchc": 337,
+      "rdw": 13.2,
+      "plt": 248
+     },
+     "n": "Công thức máu chủ yếu cho viêm cấp (EAU Infections 2026 mục 3.11.4.h, yếu); bình thường không loại được CBP."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Que nhúng: bạch cầu esterase 2+, nitrit dương tính, hồng cầu âm tính, protein vết, glucose âm tính. Soi cặn: 20–30 bạch cầu/QTLC, không hồng cầu.",
+     "ab": 1,
+     "bang": {
+      "u_sg": 1.015,
+      "u_ph": 6.0,
+      "u_leu": "2+ (125)",
+      "u_nit": "Dương tính",
+      "u_pro": "Vết",
+      "u_ery": "Âm tính"
+     },
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.4.c, 3.11.4.h: que nitrit, bạch cầu có giá trị tiên đoán dương 95%, âm 70% (nêu cho viêm cấp). Đang có bạch cầu, nitrit: cần cấy trước liều đầu."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bạch cầu esterase 2+, nitrit dương tính.",
+     "n": "Đã làm tổng phân tích nước tiểu thì không cần làm riêng que thử."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,6 · Creatinin 92 µmol/L · eGFR 77 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.6,
+      "creat": 92,
+      "egfr": 77
+     },
+     "n": "Cần cho chọn kháng sinh; chỉnh liều theo eGFR: không có trong tài liệu đã tải."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,3 · Cl 103 mmol/L",
+     "n": "Nguy cơ tăng kali với trimethoprim-sulfamethoxazol: không có trong tài liệu đã tải."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose đói 5,6 mmol/L",
+     "bang": {
+      "glu": 5.6
+     },
+     "n": "Loại đái tháo đường là yếu tố thuận lợi nhiễm khuẩn tiết niệu tái phát (QĐ 3931/2015 bài 11 mục 2.4.1)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 11 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 11
+     },
+     "n": "Làm mốc; tài liệu đã tải không nêu CRP trong chẩn đoán viêm tuyến tiền liệt."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 24 · ALT 22 U/L",
+     "n": "Làm mốc; theo dõi men gan khi dùng fluoroquinolon dài ngày: không có trong tài liệu đã tải."
+    },
+    "sa_tlt": {
+     "v": "u",
+     "r": "Nếu làm ở bệnh viện huyện: tuyến tiền liệt khoảng 42 mL, đồng nhất, không ổ tụ dịch; nước tiểu tồn lưu khoảng 140 mL; thành bàng quang dày nhẹ.",
+     "n": "Phòng khám không có siêu âm. EAU Urological Infections 2026 (TL-0512) mục 3.11.4.f, 3.11.4.h: chỉ chọn lọc khi nghi áp xe; hôm nay không sốt, không ba động. Nhưng tồn lưu là yếu tố thuận lợi tái nhiễm (QĐ 3931/2015 (TL-0285) bài 11 mục 2.4.1: > 100 mL; EAU Male LUTS 2026 (TL-0504) mục 4.8): siêu âm cũ chưa đo, hẹn đo ở bệnh viện huyện trong 1–2 tuần."
+    },
+    "psa": {
+     "v": "n",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.4.g.3, 3.11.4.h (LE 3): tránh đo PSA khi đang viêm, không thêm thông tin chẩn đoán; EAU Prostate Cancer 2026 (TL-0507) Bảng 5.3: nhiễm khuẩn tiết niệu làm PSA tăng giả. Ông muốn tầm soát: bàn sau khi hết nhiễm khuẩn (EAU Prostate Cancer 2026 (TL-0507) mục 5.1.3); thời điểm cụ thể không có trong tài liệu đã tải."
+    },
+    "naat_sti": {
+     "v": "a",
+     "r": "Cơ sở không làm được NAAT; bệnh viện huyện có.",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.4.h (yếu): tác nhân không điển hình ở CBP; ông không bạn tình 3 năm, không dịch niệu đạo, đã có E. coli: giá trị thấp."
+    },
+    "cay": {
+     "v": "n",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.4.h: cấy máu cho viêm tuyến tiền liệt cấp (yếu); ông không sốt, huyết động ổn định. Phòng khám cũng không làm được."
+    },
+    "soi_bang_quang": {
+     "v": "a",
+     "n": "AUA Male Chronic Pelvic Pain 2025 (TL-0519) (phần Đánh giá): có thể nội soi bàng quang khi nhiều triệu chứng tiểu, tồn lưu tăng hoặc tái nhiễm khuẩn, để tìm hẹp niệu đạo, tuyến to, sỏi bàng quang; do tiết niệu quyết định sau khi có tồn lưu."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tuyến tiền liệt mạn do vi khuẩn (NIH loại II), đợt bùng phát nhẹ, nhiều khả năng E. coli, tái phát sau ba đợt fluoroquinolon ngắn 5–7 ngày; chưa có cấy đợt này",
+     "ok": 1,
+     "n": "Tái nhiễm khuẩn tiết niệu cùng vi khuẩn (E. coli đã cấy 5 tháng trước), đỡ sau kháng sinh, khỏe giữa các đợt, nay nước tiểu có bạch cầu và nitrit, đau đáy chậu, tuyến chắc đau nhẹ (AUA Male Chronic Pelvic Pain 2025 (TL-0519) Bảng 1, Bảng 4; EAU Urological Infections 2026 (TL-0512) mục 3.11.4.a: triệu chứng ≥ 3 tháng, đau đáy chậu và LUTS). Phân loại chắc chắn cần nghiệm pháp 2 hoặc 4 ly Meares–Stamey (mục 3.11.4.h, mạnh), làm ở tuyến tiết niệu khi ổn."
+    },
+    {
+     "t": "Phì đại lành tính tuyến tiền liệt kèm triệu chứng đường tiểu dưới, nghi có tồn lưu nước tiểu: là yếu tố thuận lợi tái phát, chưa phải chẩn đoán chính",
+     "ok": 1,
+     "n": "Tia yếu, chờ, đêm 3 lần, IPSS khoảng 16 (trung bình, EAU Male LUTS 2026 (TL-0504) mục 4.2.1: 8–19), tuyến to vừa (EAU Male LUTS 2026 (TL-0504) mục 4.4.1). Có thể cùng tồn tại với CBP. Đợt này buốt, đau đáy chậu, nitrit dương, tái phát cùng vi khuẩn: BPH đơn thuần không đủ giải thích (AUA Male Chronic Pelvic Pain 2025 (TL-0519) phần Giới thiệu: đau vùng chậu phân biệt CP/CPPS với BPH). Tồn lưu chưa đo: QĐ 3931/2015 (TL-0285) bài 11 mục 2.4.1 (tồn dư > 100 mL là nguyên nhân thuận lợi)."
+    },
+    {
+     "t": "Viêm tuyến tiền liệt cấp do vi khuẩn (NIH loại I)",
+     "n": "Không sốt, mạch 68, bạch cầu máu 9,6, tuyến không nóng (EAU Infections 2026 mục 3.11.4.a, 3.11.4.c; QĐ 3931/2015 (TL-0285) bài 14 mục 2a)."
+    },
+    {
+     "t": "Hội chứng đau vùng chậu mạn không do vi khuẩn (CP/CPPS, NIH loại III)",
+     "n": "Nước tiểu có nitrit, bạch cầu, từng cấy E. coli: nhiễm khuẩn thật; NIH III thường cấy âm (AUA Male Chronic Pelvic Pain 2025 (TL-0519) Bảng 4). Nếu cấy và 2 ly đều âm thì xét lại (AUA Male Chronic Pelvic Pain 2025 (TL-0519) KC 42)."
+    },
+    {
+     "t": "Viêm bàng quang đơn thuần",
+     "n": "Ở nam phải tìm viêm tuyến tiền liệt, mào tinh để chọn kháng sinh và thời gian (QĐ 3931/2015 (TL-0285) bài 11 mục 2.3.1); tuyến đau, tái phát cùng vi khuẩn."
+    },
+    {
+     "t": "Ung thư tuyến tiền liệt",
+     "n": "Không nhân cứng, không sụt cân, không đau xương; chưa PSA nên chưa loại hẳn. PSA tăng cả khi viêm (EAU Prostate Cancer 2026 (TL-0507) mục 5.2.2, Bảng 5.3; EAU Urological Infections 2026 (TL-0512) mục 3.11.4.g.3); bàn tầm soát sau điều trị (EAU Prostate Cancer 2026 (TL-0507) mục 5.1.3: kỳ vọng sống > 15 năm, đã tư vấn, muốn kiểm tra thì PSA và thăm trực tràng)."
+    },
+    {
+     "t": "Áp xe tuyến tiền liệt",
+     "n": "Nghiêng về không: không sốt, không bí tiểu, tuyến không ba động. Nghi thì chụp hình ảnh (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.c, 3.11.4.h); cơ sở không có siêu âm: theo dõi 48–72 giờ, quay lại sớm nếu sốt, bí tiểu."
+    },
+    {
+     "t": "Viêm niệu đạo hoặc viêm mào tinh do bệnh lây qua đường tình dục",
+     "n": "Không bạn tình 3 năm, không dịch niệu đạo, bìu không đau (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.h)."
+    },
+    {
+     "t": "Lao hoặc ung thư đường tiết niệu (tiểu kích thích kéo dài ở người cao tuổi)",
+     "n": "Không tiểu máu, không sụt cân, không máu trong tinh dịch (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.c: nghĩ lao khi có mủ hoặc máu trong tinh dịch). Còn triệu chứng sau điều trị đúng hoặc tiểu máu thì chuyển tiết niệu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nghe ông kể theo ngày tháng, xem hết xấp giấy cũ; nói rõ sẽ không bắt làm lại những gì đã có (siêu âm, cấy cũ) và giải thích vì sao lần này khác",
+     "v": "c",
+     "n": "Nhiễu 'khám ba nơi': tái lập niềm tin (giao tiếp, không cần nguồn). Chọn thuốc dựa cả kháng sinh đồ cũ lẫn kháng sinh đã dùng (EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.1)."
+    },
+    {
+     "t": "Hỏi riêng điều ông mong nhất, ông lo gì, vì sao hôm nay mới đi; trả lời rõ nỗi lo ung thư và chuyến đi xa",
+     "v": "c",
+     "n": "Lý do thật: kiểm tra tổng quát, sợ ung thư. Hôm nay thăm trực tràng không nhân cứng; PSA hoãn tới sau nhiễm khuẩn (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.h; EAU Prostate Cancer 2026 (TL-0507) Bảng 5.3, mục 5.1.3); thời điểm đo cụ thể sau điều trị: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi thuốc đang dùng gồm thuốc nhỏ mắt; ghi nhận dexamethason nhỏ mắt dùng kéo dài, không tự ý kê thêm hay bảo ngừng đột ngột, dặn tái khám mắt (nhãn áp) và báo bác sĩ mắt về thuốc mới",
+     "v": "c",
+     "n": "Tác động toàn thân của corticoid nhỏ mắt: không có trong tài liệu đã tải (khoảng trống, chuyển khám mắt). NICE NG250 2025 Bảng 1 (ghi chú levofloxacin, MHRA 1/2024, kho cũ): tránh dùng chung corticoid với fluoroquinolon, không nêu đường nhỏ mắt: thận trọng."
+    },
+    {
+     "t": "Thăm trực tràng nhẹ một lần; khám gân gót trước khi nghĩ tới fluoroquinolon dài ngày; KHÔNG xoa bóp tuyến hôm nay",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.7.2.a: bắt buộc thăm trực tràng ở nam đau đáy chậu; mục 3.11.4.c, 3.11.4.h: không xoa bóp trong viêm cấp (mạnh), nguy cơ nhiễm khuẩn huyết. Nghiệm pháp 2 hoặc 4 ly (mạnh cho CBP, mục 3.11.4.h; AUA Male Chronic Pelvic Pain 2025 (TL-0519) Bảng 4) làm ở tuyến tiết niệu khi ổn, thời điểm so với kháng sinh: không có trong tài liệu đã tải. Gân Achilles: AUA 2025 phần giải thích KC 42."
+    },
+    {
+     "t": "Cấy nước tiểu giữa dòng + kháng sinh đồ TRƯỚC liều kháng sinh đầu; tổng phân tích nước tiểu, công thức máu, creatinin–eGFR, điện giải, glucose",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.7.2.b, 3.11.4.d, 3.11.5.a (điều trị theo cấy là chuẩn tối ưu); QĐ 3931/2015 (TL-0285) bài 14 mục 2b. Không lặp lại siêu âm cũ."
+    },
+    {
+     "t": "Kháng sinh: chờ cấy 48 giờ rồi chọn theo kháng sinh đồ, HOẶC bắt đầu ngay một thuốc không phải fluoroquinolon theo kháng sinh đồ cũ (E. coli nhạy trimethoprim-sulfamethoxazol): 160/800 mg × 2 lần/ngày, đổi theo cấy; nếu cấy xác nhận CBP thì tổng 4–6 tuần (fluoroquinolon nếu nhạy)",
+     "v": "c",
+     "n": "Mục sổ mới (TN-0241_mau_thuan.md). A: EAU Urological Infections 2026 (TL-0512) mục 3.11.5.a: theo cấy là tối ưu, CBP 4–6 tuần; AUA Male Chronic Pelvic Pain 2025 (TL-0519) KC 42: tránh lặp đợt kháng sinh mù; ông ổn định (EAU mục 3.7.3.a.3). B: EAU mục 3.7.3, 3.7.3.a.1: khởi đầu không chậm trễ, theo kháng sinh đồ cũ; mục 3.7.4 (mạnh): không fluoroquinolon kinh nghiệm khi đã dùng trong 6 tháng; Bảng 5: trimethoprim-sulfamethoxazol 160/800 mg × 2 lần/ngày × 14 ngày; QĐ 3931/2015 (TL-0285) bài 11 mục 2.3.2: 7–10 ngày (viêm bàng quang nam). Thời gian khác vì khác bệnh; CBP 4–6 tuần."
+    },
+    {
+     "t": "Tamsulosin 0,4 mg tối mỗi ngày cho triệu chứng tiểu; dặn đứng dậy chậm vì đang dùng amlodipin; hỏi lịch mổ đục thủy tinh thể",
+     "v": "c",
+     "n": "AUA Male Chronic Pelvic Pain 2025 (TL-0519) KC 18: nên dùng chẹn alpha khi có triệu chứng tiểu; EAU Male LUTS 2026 (TL-0504) mục 5.2.1 (mạnh): LUTS trung bình–nặng; chóng mặt, hạ huyết áp tư thế, té ngã > 66 tuổi; IFIS khi mổ đục thủy tinh thể. Liều 0,4 mg: 'liều chuẩn' nêu ở mục 5.2.7.c; bảng liều không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm đau: paracetamol 500 mg khi đau, tối đa 3 g/ngày (thận trọng) hoặc 4 g/ngày; tránh tự dùng thuốc giảm đau chống viêm kéo dài",
+     "v": "c",
+     "n": "AUA 2025 (TL-0519) KC 22; EAU Chronic Pelvic Pain 2026 (TL-0503) phần thuốc giảm đau: NSAID nhiều tác dụng phụ hơn paracetamol; QĐ 361/2014 (TL-0286) Phụ lục thuốc giảm đau mục 3.1 (≤ 4 g/24 giờ) hoặc QĐ 3610/2015 (TL-0035) mục 6 (≤ 3 g/ngày); 3 g thận trọng hơn (sổ TM-0250)."
+    },
+    {
+     "t": "Uống khoảng 2 lít nước/ngày, giảm trà đặc, không nhịn tiểu quá 6 giờ, đi tiểu trước khi ra ngoài tập, giữ ấm",
+     "v": "c",
+     "n": "QĐ 3931/2015 (TL-0285) bài 11 mục 2.3.2: uống đủ nước, không nhịn tiểu quá 6 giờ; bài 14 mục 3c (viêm cấp): nước tiểu khoảng 2 lít/24 giờ. Giữ ấm, giảm trà: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn 48–72 giờ lấy kết quả cấy, đổi thuốc theo kháng sinh đồ; hẹn bệnh viện huyện đo nước tiểu tồn lưu bằng siêu âm và khám tiết niệu; dặn sốt, rét run, bí tiểu thì quay lại ngay",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.6: theo dõi 48–72 giờ; mục 3.11.5.d: khoảng 10% viêm tuyến cấp bí tiểu; EAU Male LUTS 2026 (TL-0504) mục 4.8; QĐ 3931/2015 (TL-0285) bài 11 mục 2.4.1."
+    },
+    {
+     "t": "Levofloxacin hoặc ciprofloxacin kinh nghiệm ngay hôm nay, chưa chờ cấy",
+     "v": "a",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.5.a: fluoroquinolon đầu tay kinh nghiệm cho CBP (mạnh); QĐ 3931/2015 bài 11 mục 2.3.2: quinolon thấm tuyến tốt nhất. Nhưng mục 3.7.4 (mạnh): không dùng khi đã dùng fluoroquinolon trong 6 tháng (ông dùng levofloxacin 2 tháng trước). Xem mục sổ mới."
+    },
+    {
+     "t": "Thuốc giảm đau chống viêm không steroid ngắn ngày nếu đau nhiều",
+     "v": "a",
+     "n": "QĐ 3931/2015 (TL-0285) bài 14 mục 3c; AUA 2025 KC 20. Ông 67 tuổi, tăng huyết áp: thận trọng; ngưỡng an toàn ở người cao tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Siêu âm đo nước tiểu tồn lưu và thể tích tuyến ngay trong tuần tại bệnh viện huyện",
+     "v": "a",
+     "n": "EAU Male LUTS 2026 (TL-0504) mục 4.8; QĐ 3931/2015 bài 11 mục 2.4.1. Không bắt buộc ngay hôm nay vì không sốt, không bí tiểu (EAU Infections mục 3.11.4.h)."
+    },
+    {
+     "t": "Đợt kháng sinh 5–7 ngày nữa như ba nơi trước, không cấy",
+     "v": "w",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.4: ở nam 7 ngày kém hơn 14 ngày; mục 3.11.5.a: CBP 4–6 tuần; AUA 2025 KC 42 phần giải thích: lặp đợt kháng sinh kèm kháng thuốc, tác dụng phụ."
+    },
+    {
+     "t": "Kê fluoroquinolon 6 tuần ngay không cấy, như viêm tuyến mạn 'cứ cho đủ liều dài'",
+     "v": "w",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.7.4 (mạnh); mục 3.11.5.a: ưu tiên theo cấy; AUA 2025 KC 42 và phần giải thích: tránh lặp lại kháng sinh, fluoroquinolon dài ngày tổn thương gân Achilles."
+    },
+    {
+     "t": "Xoa bóp tuyến tiền liệt lấy dịch ngay hôm nay tại phòng khám",
+     "v": "w",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.4.c, 3.11.4.h: xoa bóp trong viêm cấp gây nhiễm khuẩn huyết (mạnh); nước tiểu đang có nitrit, bạch cầu; thời điểm an toàn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đo PSA hôm nay để 'khám tổng quát cho yên tâm'",
+     "v": "w",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.4.h: tránh PSA khi đang viêm; EAU Prostate Cancer 2026 (TL-0507) Bảng 5.3: nhiễm khuẩn tiết niệu làm PSA tăng giả; kết quả cao sẽ làm ông lo thêm."
+    },
+    {
+     "t": "Sinh thiết tuyến tiền liệt hoặc chụp hình thăm dò để loại ung thư khi chưa điều trị nhiễm khuẩn",
+     "v": "h",
+     "n": "EAU Urological Infections 2026 (TL-0512) mục 3.11.4.e: sinh thiết không khuyên dùng khi viêm tuyến chưa điều trị vì nguy cơ nhiễm khuẩn huyết."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tuyến tiền liệt mạn do vi khuẩn (NIH loại II), đợt bùng phát nhẹ, nhiều khả năng E. coli (cấy 5 tháng trước), tái phát sau ba đợt fluoroquinolon 5–7 ngày; mức nhẹ, điều trị ngoại trú (AUA Male Chronic Pelvic Pain 2025 (TL-0519) Bảng 1; EAU Urological Infections 2026 (TL-0512) mục 3.11.1, 3.11.4.a)",
+     "Triệu chứng đường tiểu dưới trung bình (IPSS khoảng 16), tuyến to vừa, nghi tồn lưu nước tiểu chưa đo: yếu tố thuận lợi tái phát (BPH đồng mắc)",
+     "Chưa loại ung thư tuyến tiền liệt (chưa PSA, đúng thời điểm hoãn); không nghĩ áp xe; không viêm cấp",
+     "Nhiễu và lý do thật: mất niềm tin sau ba nơi; thực ra ông muốn khám tổng quát, sợ ung thư, sắp đi xa ba tháng; corticoid nhỏ mắt tự dùng kéo dài; thói quen uống ít nước, nhịn tiểu khi tập ngoài trời lạnh"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi tiểu, đau, sốt, ba đợt trước → xem giấy cũ → hỏi lý do thật và thuốc nhỏ mắt → khám bụng hạ vị, bìu, niệu đạo, thăm trực tràng nhẹ, gân gót → nước tiểu, công thức máu, creatinin, điện giải, glucose, CẤY trước liều đầu → chẩn đoán → xử trí (EAU Urological Infections 2026 (TL-0512) mục 3.7.2.a, 3.7.2.b, 3.11.4.c, 3.11.4.d).",
+     "Tái nhiễm khuẩn cùng vi khuẩn, đỡ sau kháng sinh, ổn giữa các đợt = CBP (AUA Male Chronic Pelvic Pain 2025 (TL-0519) Bảng 1, Bảng 4); triệu chứng ≥ 3 tháng, đau đáy chậu kèm LUTS (mục 3.11.4.a); xác lập bằng nghiệm pháp 2 hoặc 4 ly (mục 3.11.4.h, mạnh) ở tuyến tiết niệu.",
+     "Vì sao tái: ba đợt chỉ 5–7 ngày trong khi CBP cần 4–6 tuần (EAU Urological Infections 2026 (TL-0512) mục 3.11.5.a, Bảng 10); ở nam 7 ngày kém hơn 14 ngày (EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.4); thuốc khó thấm mô tuyến (mục 3.11.2); nền chưa xử lý: nước tiểu tồn lưu chưa đo (QĐ 3931/2015 (TL-0285) bài 11 mục 2.4.1), uống ít, nhịn tiểu. Corticoid nhỏ mắt làm tái phát: không có trong tài liệu đã tải.",
+     "Không viêm cấp, không áp xe: không sốt, không bí tiểu, tuyến không nóng, không ba động (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.c). Ung thư: không nhân cứng; PSA tăng cả khi viêm (EAU Prostate Cancer 2026 (TL-0507) Bảng 5.3; EAU Urological Infections 2026 (TL-0512) mục 3.11.4.g.3: khoảng 20% CBP): hoãn PSA, bàn sau điều trị (EAU Prostate Cancer 2026 (TL-0507) mục 5.1.3).",
+     "Lý do thật (sợ ung thư, sắp đi xa) được nói thẳng nên ông đồng ý kế hoạch 'cấy trước, thuốc đúng, siêu âm tồn lưu, rồi mới PSA'."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú: không sốt, uống được (EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.3). Cấy trước liều đầu (EAU Urological Infections 2026 (TL-0512) mục 3.7.2.b, 3.11.4.d). Hai cách đều đúng: chờ 48 giờ theo cấy (EAU Urological Infections 2026 (TL-0512) mục 3.11.5.a; AUA Male Chronic Pelvic Pain 2025 (TL-0519) KC 42) hoặc bắt đầu ngay trimethoprim-sulfamethoxazol vì E. coli cũ nhạy (EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.1, Bảng 5; QĐ 3931/2015 (TL-0285) bài 11 mục 2.3.2). Fluoroquinolon kinh nghiệm: mục 3.11.5.a là đầu tay cho CBP, mục 3.7.4 cản khi đã dùng trong 6 tháng; ghi cả hai (xem mục sổ).",
+     "Khi cấy về: nếu nhạy, fluoroquinolon 4–6 tuần cho CBP (EAU Urological Infections 2026 (TL-0512) mục 3.11.5.a, 3.11.5.e, Bảng 10); levofloxacin 500 mg × 1 lần/ngày, quinolon là nhóm thấm tuyến tốt nhất (QĐ 3931/2015 (TL-0285) bài 11 mục 2.3.2, bài 14 mục 3b). Cấy và 2 ly âm thì đánh giá lại CP/CPPS, tránh lặp lại kháng sinh (AUA Male Chronic Pelvic Pain 2025 (TL-0519) KC 42).",
+     "Tamsulosin 0,4 mg tối: LUTS trung bình (EAU Male LUTS 2026 (TL-0504) mục 4.2.1, 5.2.1; AUA Male Chronic Pelvic Pain 2025 (TL-0519) KC 18). Dặn chóng mặt tư thế (đang dùng amlodipin), hỏi lịch mổ đục thủy tinh thể (EAU Male LUTS 2026 (TL-0504) mục 5.2.1). Paracetamol khi đau (AUA KC 22); NSAID chỉ ngắn ngày, thận trọng.",
+     "Siêu âm đo tồn lưu trong 1–2 tuần (EAU Male LUTS 2026 (TL-0504) mục 4.8; QĐ 3931/2015 (TL-0285) bài 11 mục 2.4.1); tồn lưu đáng kể cần điều trị tối ưu (EAU Urological Infections 2026 (TL-0512) mục 3.5.3). Nghiệm pháp 2 ly và quyết định PSA do tiết niệu (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.h; EAU Prostate Cancer 2026 (TL-0507) mục 5.1.3).",
+     "Khác ba nơi trước: có cấy, đủ thời gian, tìm nguyên nhân nền; không lặp lại xét nghiệm đã có, không thêm đợt 'mù' thứ tư."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Trimethoprim-sulfamethoxazol (nhánh bắt đầu ngay; bỏ qua nếu chọn chờ cấy 48 giờ)",
+      "ham_luong": "Viên 480 mg (80/400 mg) hoặc 960 mg (160/800 mg)",
+      "lieu": "160/800 mg × 2 lần/ngày (EAU Urological Infections 2026 (TL-0512) Bảng 5; QĐ 3931/2015 (TL-0285) bài 11 mục 2.3.2: 2 viên 480 mg × 2 lần/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Sau khi lấy mẫu cấy, sau ăn, uống nhiều nước",
+      "so_ngay": "Đến khi có kháng sinh đồ (48–72 giờ) rồi đổi theo kết quả; QĐ 3931 mục 2.3.2: 7–10 ngày; EAU Bảng 5: 14 ngày; CBP xác nhận: tổng 4–6 tuần (EAU mục 3.11.5.a)",
+      "ghi_chu": "E. coli cũ nhạy thuốc này. Chỉnh liều theo eGFR 77, nguy cơ tăng kali, tương tác với amlodipin: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Levofloxacin (CHỈ kê khi cấy về nhạy, không kê hôm nay)",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg × 1 lần/ngày (QĐ 3931/2015 bài 14 mục 3b; EAU Bảng 10: liều uống tối ưu hằng ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Cùng một giờ mỗi ngày, sau khi có kháng sinh đồ",
+      "so_ngay": "4–6 tuần cho CBP (EAU Urological Infections 2026 (TL-0512) mục 3.11.5.a, Bảng 10)",
+      "ghi_chu": "Cấy tác nhân nội bào thì đổi doxycyclin 100 mg × 2 lần/ngày × 10 ngày hoặc azithromycin 500 mg/ngày tối đa 3 tuần (Bảng 10). Ngừng và báo khi đau gân gót, khớp (AUA 2025 KC 42, phần giải thích). Liều theo eGFR, QT, tuổi: không có trong tài liệu đã tải; NICE NG250 2025 Bảng 1 (kho cũ): tránh dùng chung corticoid với fluoroquinolon."
+     },
+     {
+      "thuoc": "Tamsulosin",
+      "ham_luong": "Viên 0,4 mg",
+      "lieu": "0,4 mg × 1 lần/ngày (liều chuẩn, EAU Male LUTS 2026 (TL-0504) mục 5.2.7.c; bảng liều: không có trong tài liệu đã tải)",
+      "duong": "Uống",
+      "thoi_diem": "Sau bữa tối",
+      "so_ngay": "Dùng liên tục, đánh giá lại ở lần khám tiết niệu",
+      "ghi_chu": "EAU Male LUTS 2026 mục 5.2.1 (mạnh); AUA 2025 KC 18. Hạ huyết áp tư thế, ngã; báo bác sĩ mắt trước mổ đục thủy tinh thể (IFIS)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500–1.000 mg mỗi lần",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi đau, cách 6–8 giờ, tối đa 3 g/24 giờ (thận trọng) hoặc 4 g/24 giờ",
+      "so_ngay": "Vài ngày, đến khi hết đau",
+      "ghi_chu": "QĐ 361/2014 (TL-0286) Phụ lục thuốc giảm đau mục 3.1 (≤ 4 g/24 giờ); QĐ 3610/2015 (TL-0035) mục 6 (≤ 3 g/ngày); AUA KC 22."
+     }
+    ],
+    "dan_do": [
+     "Bệnh của bác là viêm tuyến tiền liệt mạn do vi khuẩn bùng lên, nhiều khả năng cùng một con E. coli mỗi lần. Ba đợt thuốc ngắn trước làm bác đỡ nhưng chưa dọn hết vi khuẩn trong tuyến; cần cấy để biết đúng thuốc và uống đủ nhiều tuần. Bác không bị 'trúng gió' hay 'yếu sức đề kháng' do thuốc nhỏ mắt, nhưng gió lạnh và nhịn tiểu làm triệu chứng bùng lên.",
+     "Hôm nay lấy nước tiểu cấy trước khi uống thuốc; 48–72 giờ sau bác quay lại lấy kết quả, em chỉnh thuốc theo kháng sinh đồ (EAU Urological Infections 2026 mục 3.7.3.a.6). Nếu cấy hợp, bác uống một đợt 4–6 tuần (mục 3.11.5.a), không dừng khi hết triệu chứng ở ngày thứ 3.",
+     "Uống nước khoảng 2 lít mỗi ngày, không nhịn tiểu quá 6 giờ (QĐ 3931/2015 bài 11 mục 2.3.2, bài 14 mục 3c); bớt trà đặc, mặc ấm. Tamsulosin uống sau bữa tối (liều chuẩn 0,4 mg, EAU Male LUTS 2026 mục 5.2.7.c), đứng dậy từ từ vì bác đang dùng thuốc huyết áp; báo bác sĩ mắt nếu sắp mổ đục thủy tinh thể.",
+     "Muốn khám tổng quát: em đã khám tuyến, chưa thấy nhân cứng, nhưng chưa thể làm PSA lúc đang viêm vì kết quả sẽ tăng giả. Sau điều trị bác sĩ tiết niệu sẽ bàn với bác chuyện PSA. Trước chuyến đi, cần làm xong: kết quả cấy, đợt thuốc, siêu âm xem bàng quang còn tồn nước tiểu không. Em viết giấy tóm tắt ba đợt thuốc cho bác sĩ tiết niệu để bác khỏi kể lại.",
+     "Quay lại ngay nếu sốt, rét run, tiểu nhỏ giọt hoặc không tiểu được, đau dữ dội đáy chậu, tiểu ra máu (EAU Urological Infections 2026 mục 3.11.5.d). Dừng thuốc và báo ngay nếu đau gót chân, đau gân, tiêu chảy nặng. Tuyệt đối không tự xoa bóp, không tự mua kháng sinh uống thêm."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Hai ngày sau ông quay lại lấy kết quả (số liệu dựng cho ca, minh họa): cấy mọc E. coli ≥ 10^5 CFU/mL, nhạy levofloxacin và trimethoprim-sulfamethoxazol. Ông uống levofloxacin 500 mg × 1 lần/ngày, hết buốt sau 4 ngày; siêu âm ở bệnh viện huyện: tuyến khoảng 42 mL, tồn lưu khoảng 140 mL. Ông uống 4 tuần rồi tự ngưng vì 'khỏe rồi, sợ hại gân', ngưng luôn tamsulosin, lại uống ít nước và nhịn tiểu khi tập. Bốn tuần sau, đúng đợt gió mùa kế tiếp, ông tái phát nhẹ, cấy vẫn E. coli cùng kháng sinh đồ: tái phát do nguyên nhân nền chưa xử lý (tồn lưu, thói quen) và đợt kháng sinh dừng sớm hơn 4–6 tuần (EAU Urological Infections 2026 mục 3.11.5.a). Tiết niệu hẹn nghiệm pháp 2 ly, điều trị tồn lưu, bàn PSA (EAU 2026 mục 3.11.6: đợt dài hơn, liều cao hơn hoặc thuốc khác).",
+ "nhieu": [
+  "Ba nơi không khỏi: ông mất niềm tin, kể dài; dạy lắng nghe, nói rõ lần này khác ở đâu, không bắt làm lại siêu âm, cấy đã có (EAU Urological Infections 2026 (TL-0512) mục 3.7.3.a.1).",
+  "Ba đợt fluoroquinolon 5–7 ngày, hai đợt không cấy (EAU 2026 mục 3.11.4.d, 3.11.5.a); fluoroquinolon trong 6 tháng làm hôm nay không dùng ngay như đầu tay (mục 3.7.4).",
+  "Corticoid nhỏ mắt kéo dài: ông tin là nguyên nhân tái phát; ghi nhận, không kết luận (không có trong tài liệu đã tải), chuyển khám mắt.",
+  "Lý do thật là khám tổng quát, sợ ung thư và sắp đi xa; chỉ lộ khi hỏi ông mong gì. PSA hôm nay bị hoãn vì đang nhiễm khuẩn (EAU 2026 mục 3.11.4.h).",
+  "Chỉ có xét nghiệm cơ bản: không PSA, NAAT, siêu âm, nghiệm pháp 2 ly; thay bằng cấy gửi ngoài, hẹn 48–72 giờ, giới thiệu bệnh viện huyện (EAU 2026 mục 3.7.3.a.6)."
+ ],
+ "bai_hoc_bien": [
+  "Nam giới tái nhiễm khuẩn tiết niệu cùng vi khuẩn là gợi ý viêm tuyến tiền liệt mạn do vi khuẩn (AUA Male Chronic Pelvic Pain 2025 (TL-0519) Bảng 1, Bảng 4); hỏi từng đợt: thuốc gì, mấy ngày, có cấy không, giấy tờ đâu.",
+  "Hỏi 'ông mong điều gì nhất' để lộ lý do thật; trả lời nỗi lo ung thư mà không đo PSA sai thời điểm (EAU 2026 mục 3.11.4.h; EAU Prostate Cancer 2026 (TL-0507) Bảng 5.3). Diagnostic timeout: ba đợt tái phát, đã ai tìm nguyên nhân nền chưa?",
+  "Tìm nguyên nhân nền: tồn lưu, uống ít, nhịn tiểu (QĐ 3931/2015 (TL-0285) bài 11 mục 2.4.1; EAU Male LUTS 2026 (TL-0504) mục 4.8).",
+  "Không lặp lại đợt kháng sinh ngắn mù; cấy trước liều đầu, đủ thời gian khi xác nhận CBP; thận trọng gân khi dùng fluoroquinolon dài ngày (AUA 2025 KC 42)."
+ ],
+ "diem_nho": [
+  "CBP: triệu chứng ≥ 3 tháng, đau đáy chậu kèm LUTS (EAU Urological Infections 2026 (TL-0512) mục 3.11.4.a); phân loại bằng nghiệm pháp 2 hoặc 4 ly (mục 3.11.4.h, mạnh); fluoroquinolon đầu tay, 4–6 tuần, tối ưu theo cấy (mục 3.11.5.a, Bảng 10); tác nhân nội bào: doxycyclin hoặc azithromycin (mục 3.11.5.a); đợt lặp lại dài hơn, liều cao hơn hoặc thuốc khác (mục 3.11.6).",
+  "Không dùng fluoroquinolon kinh nghiệm khi đã dùng trong 6 tháng (EAU 2026 mục 3.7.4, mạnh); PSA tránh khi đang viêm (mục 3.11.4.h); không xoa bóp tuyến trong viêm cấp (mục 3.11.4.c).",
+  "Chẹn α1 cho LUTS trung bình – nặng (EAU Male LUTS 2026 (TL-0504) mục 5.2.1, mạnh; AUA 2025 KC 18); IPSS 8–19 trung bình (mục 4.2.1); IFIS với chẹn α1 khi mổ đục thủy tinh thể."
+ ],
+ "nguon": [
+  "EAU Guidelines on Urological Infections, Limited Update March 2026 (TL-0512) – mục 3.5.3, 3.7.2.a–b, 3.7.3.a.1, 3.7.3.a.3, 3.7.3.a.4, 3.7.3.a.6, 3.7.4, 3.11.1–3.11.6, Bảng 5, Bảng 9, Bảng 10.",
+  "AUA Male Chronic Pelvic Pain Guideline 2025 (TL-0519; Lai HH, et al. J Urol 2025;214(2)) – Bảng 1, Bảng 4; KC 18, 20, 22, 42 và phần giải thích KC 42.",
+  "EAU Guidelines on Chronic Pelvic Pain 2026 (TL-0503) – phần α-blockers, kháng sinh, thuốc giảm đau (paracetamol, NSAID).",
+  "EAU Guidelines on Management of Non-neurogenic Male LUTS, Update March 2026 (TL-0504) – mục 4.2.1, 4.4.1, 4.8, 5.2.1, 5.2.7.c.",
+  "EAU Guidelines on Prostate Cancer, Limited Update March 2026 (TL-0507) – mục 5.1.3, 5.2.2, Bảng 5.3.",
+  "BYT – QĐ 3931/QĐ-BYT 2015 (TL-0285) – bài 11 (mục 2.3.1, 2.3.2, 2.4.1), bài 14 (mục 2a, 2b, 3a–3c).",
+  "BYT – QĐ 361/QĐ-BYT 2014 (TL-0286), Phụ lục thuốc giảm đau mục 3.1; BYT – QĐ 3610/QĐ-BYT 2015 (TL-0035), mục 6.",
+  "NICE NG250 2025, Bảng 1 (ghi chú levofloxacin theo MHRA 1/2024) – kho cũ tltk-10000-ca, mục 01 Hô hấp cấp tính."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: 2026-12-17. Đã đọc: TL-0512 mục 3.5.3, 3.7.2–3.7.4, 3.11.1–3.11.6, Bảng 5, 10; TL-0519 Bảng 1, 4, KC 17–22, 42 và phần giải thích; TL-0503 phần α-blockers, kháng sinh, thuốc giảm đau; TL-0504 mục 4.2.1, 4.4.1, 4.8, 5.2.1; TL-0507 mục 5.1.3, 5.2.2, Bảng 5.3; TL-0285 bài 11 mục 2.3–2.4, bài 14; NICE NG250 2025 Bảng 1 (kho cũ).",
+  "Mâu thuẫn: dùng mục sổ TN-0233 (thời gian kháng sinh cho viêm cấp, không dùng), TN-0228 (kháng sinh kinh nghiệm kéo dài ở người đã dùng nhiều đợt không cấy), TM-0250 (trần paracetamol 3 g hay 4 g), corticoid nhỏ mắt (khoảng trống tài liệu). Mâu thuẫn mới đề xuất: fluoroquinolon kinh nghiệm cho CBP tái phát khi đã dùng fluoroquinolon trong 6 tháng (TN-0241_mau_thuan.md).",
+  "Không có trong tài liệu đã tải: liều tamsulosin (bảng liều); chỉnh liều levofloxacin, trimethoprim-sulfamethoxazol theo eGFR; nguy cơ tăng kali; tương tác corticoid nhỏ mắt với fluoroquinolon; thời điểm PSA sau nhiễm khuẩn; thời điểm nghiệm pháp 2 ly so với kháng sinh; ngưỡng NSAID ở người cao tuổi; giữ ấm; ảnh hưởng toàn thân của corticoid nhỏ mắt. Kết cục là số liệu dựng cho ca.",
+  "Thiết kế: một lượt, ket_luan ve_hen (cấy trước, hẹn 48–72 giờ, siêu âm tồn lưu); neu_sai: nhap_vien, chuyen_tuyen. Không có ảnh da (không có dấu hiệu da then chốt); âm thanh tim, phổi bình thường (AT-TIM-BT-NL-01, AT-PHOI-BT-NL-01)."
+ ]
+}
