@@ -1,0 +1,607 @@
+{
+ "ma_ca": "TM-0052",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TM_viem_ket_mac",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm kết mạc (virus/vi khuẩn/dị ứng)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm màng bồ đào",
+   "Glôcôm cấp",
+   "Viêm giác mạc"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Thị Sáu",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ (tiệm tạp hóa đầu ngõ)",
+  "can_nang": 45,
+  "chieu_cao": 148,
+  "xung_ho": "Bà 78 tuổi, xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'cô' hoặc 'con'; gọi con gái là 'con Lan'. Chị Lan (52 tuổi) xưng 'con', gọi bà là 'mẹ'.",
+  "tinh_cach": "Bà Sáu hiền, hay cười, quen chịu đựng và 'mình già rồi, sao cũng được'. Bán hàng cả ngày nên sợ nghỉ mất khách quen. Giảm nhẹ mọi triệu chứng: 'không đau, thấy rõ mà'. Sợ kim tiêm, sợ rút máu, sợ tốn tiền. Hay dụi mắt bằng khăn tay.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: bà nói 'không đau, thấy rõ như thường, không sao đâu', chỉ nhận mờ khi bác sĩ hỏi cụ thể từng việc (đếm tiền, đọc giá, nhận mặt khách, ra nắng). Hỏi 'có đau không, có mờ không' thì bà đáp 'không'. Chị Lan nhận ra nhưng ngại cãi mẹ.",
+  "nguoi_nha": "Con gái, chị Lan, 52 tuổi, đưa mẹ đi; phụ bán buổi chiều, thấy mẹ nheo mắt, tính nhầm tiền nhưng bà không nhận.",
+  "ten_nguoi_nha": "Con gái (chị Lan)",
+  "ngoai_hinh": {
+   "da": "#d9b08c",
+   "toc": "#d8d8d8",
+   "kieuToc": "bui",
+   "ao": "#8a7a9a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#d4a77f",
+    "toc": "#1d1512",
+    "kieuToc": "dai",
+    "ao": "#6a8a7a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đỏ hai mắt, cộm, chảy nước mắt; muốn khám tổng quát",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Nguyễn Thị Sáu, 78 tuổi, bán tạp hóa nhỏ ở đầu ngõ, con gái là chị Lan đưa đến. Bà cười hiền, tay đưa lên dụi mắt, nói mắt hơi đỏ, 'không sao đâu'. Sinh hiệu: nhiệt 36,9 °C, mạch 80 l/p, huyết áp 148/84 mmHg, nhịp thở 18 l/p, SpO₂ 96%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà Sáu được gửi lên bệnh viện mắt tỉnh ngay trong ngày, đường xa, chị Lan phải đóng cửa tiệm cả buổi. Bà đã từ chối xét nghiệm vì ngại tốn tiền nên khó theo khám tiếp ở nơi mới, và nằm chờ chung với nhiều người đỏ mắt khác. Hầu hết viêm kết mạc điều trị được ngoại trú, chuyển nhãn khoa khi có cờ đỏ như giảm thị lực, đau vừa-nặng, tổn thương giác mạc (AAO Conjunctivitis PPP 2018, Provider and Setting); lần này chưa có, bà lại ngại bỏ khám sau đó.",
+    "nhap_vien": "Bà được giữ lại nằm viện theo dõi. Bà hoảng, nhất quyết xin về vì không ai bán hàng, ký giấy ra viện. Viêm kết mạc cấp điều trị ngoại trú là chính; nhập viện chỉ cần cho thể nặng cần thuốc tiêm (lậu cầu) hoặc nhũ nhi (AAO Conjunctivitis PPP 2018, Provider and Setting; QĐ 40/QĐ-BYT 2015, mục 4b: kháng sinh toàn thân chỉ dùng cho lậu cầu, bạch hầu). Tốn kém, bà mất niềm tin và ngại quay lại tái khám."
+   },
+   "loi_mo": "Chào cô. Tôi hơi đỏ mắt thôi, không đau đớn gì đâu, thấy rõ như thường. Con gái nó cứ bắt tôi đi. Mà đã tới đây rồi thì cô khám tổng quát luôn cho tôi nha.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "148/84",
+    "nhiet": "36,9",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": [
+     "Huyết áp hơi cao, chưa có tiền sử, đo lại khi nghỉ"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai mắt đỏ, cộm như có bụi, chảy nước mắt. Mắt phải đỏ trước, 4 ngày nay; mắt trái đỏ theo sau, 2 ngày nay. Sáng ngủ dậy mi hơi dính. Bà nói 'không đau đớn gì, chỉ hơi cộm thôi'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: đỏ mắt hai mắt, mắt này rồi mắt kia (xuất hiện lúc đầu ở một mắt, sau lan sang hai mắt – QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp, mục 3a; AAO Conjunctivitis PPP 2018, Table 1: adenovirus thường hai mắt nối tiếp nhau)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 6 ngày trước có đợt không khí lạnh, bà ngồi quầy tạp hóa ở đầu ngõ, gió lùa. Sau đó sổ mũi nước trong, hơi rát họng 2 ngày rồi mới đỏ mắt. Tuần trước cháu ngoại 5 tuổi ở cùng nhà bị đỏ mắt, bà hay bồng cháu, đã khỏi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau đợt lạnh, có nhiễm hô hấp trên và tiếp xúc người đỏ mắt (yếu tố thuận lợi: tiếp xúc người nhiễm, nhiễm hô hấp trên đồng thời – AAO Conjunctivitis PPP 2018, Table 1, adenovirus; QĐ 40 mục 3a: thể virus kèm biểu hiện cảm cúm, thường thành dịch)"
+    },
+    {
+     "id": "tiet_to",
+     "noi_dung": "Nước mắt chảy trong và loãng, có ít nhầy trắng, sáng dậy mi hơi dính, lau là hết. Không có ghèn mủ vàng đặc, không ngứa nhiều. Không có người nào trong nhà dùng chung thuốc nhỏ mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiết tố nước, không mủ: hướng viêm kết mạc virus; mủ bẩn nhiều gợi ý thể vi khuẩn mủ (QĐ 40 mục 3a, 3d); ngứa nhiều gợi ý dị ứng (QĐ 40, Viêm kết mạc dị ứng cấp tính, mục 3a)"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Bà nói 'thấy rõ như thường'. Hỏi cụ thể thì bà đếm tiền lẻ, đọc giá trên gói hàng vẫn được, nhận ra khách quen từ xa; chỉ buổi sáng nhìn hơi nhòe nhòe cho đến khi lau mắt. Không sợ ánh sáng nhiều, hơi chói khi ra nắng nên bà nheo mắt. Mắt không đau, không nhức sâu trong hốc mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng thị giác còn giữ, không đau nhức sâu, không sợ sáng nhiều: chưa có cờ đỏ (đau vừa-nặng, giảm thị lực, tổn thương giác mạc – AAO Conjunctivitis PPP 2018, Provider and Setting). Triệu chứng hỏi bằng chức năng vì bà giảm nhẹ mức độ"
+    },
+    {
+     "id": "loai_tru",
+     "noi_dung": "Không nhức đầu, không buồn nôn, không nôn. Không thấy quầng màu quanh bóng đèn. Không bị chấn thương mắt, không bụi hay hóa chất bắn vào mắt, không đeo kính áp tròng, không mổ mắt. Chưa từng bị mụn nước mọc quanh mắt hay trên mặt, chưa từng được nói bị bệnh mắt do herpes.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ glôcôm góc đóng cấp (nhức mắt lan nửa đầu, buồn nôn, quầng xanh đỏ quanh đèn – QĐ 40/QĐ-BYT 2015, Glôcôm góc đóng nguyên phát, mục 3a), viêm giác mạc/herpes (đau nhức, sợ sáng, giảm thị lực – QĐ 40, Viêm giác mạc do herpes, mục 3a) và tiền sử cần hỏi (AAO Conjunctivitis PPP 2018, Diagnosis – History)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Bà không nhớ đang uống thuốc gì. Chị Lan kể mẹ mỗi sáng uống 1 viên trắng nhỏ, tối 1 viên vàng 'bổ xương' do chị mua ở tiệm thuốc đầu chợ, có cả lúc đi khám phòng khám tư cách đây mấy tháng; hộp thuốc ở nhà, chị không rõ tên. Bà chưa nhỏ bất kỳ thuốc nhỏ mắt nào, cũng chưa uống thuốc dị ứng hay thuốc cảm.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc đang dùng không rõ loại: phải ghi 'không rõ', nhờ mang túi thuốc lần sau (hỏi thuốc nhỏ và thuốc toàn thân – AAO Conjunctivitis PPP 2018, Diagnosis – History; thuốc kháng cholinergic có thể gây giãn đồng tử và cơn góc đóng ở mắt góc hẹp – AAO PACD PPP 2026, Management – PACS)",
+     "dieu_kien_lo": "Bà không tự kể. Lộ khi bác sĩ hỏi 'bà uống thuốc gì mỗi ngày, kể cả thuốc bổ, thuốc mua ở tiệm?' hoặc hỏi chị Lan."
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Bà nói nhỏ: 'Lâu rồi tôi chưa khám bệnh, dạo này hay mệt, chân tê. Tiện đây cô khám tổng quát giùm tôi luôn, đo huyết áp, xem tôi có bệnh gì không'. Bà thấy mắt đỏ chỉ là cớ để đi khám.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật đến khám: muốn kiểm tra tổng quát",
+     "dieu_kien_lo": "Bà chỉ nói khi bác sĩ hỏi 'ngoài mắt ra, hôm nay bà còn muốn tôi giúp việc gì không?' hoặc 'dạo này bà thấy trong người thế nào?'."
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi bác sĩ đề nghị xét nghiệm (rút máu, đường huyết, ngoáy mắt thử virus): bà lắc đầu 'tôi không làm đâu, rút máu mất sức, tốn tiền, ngoáy mắt tôi sợ lắm, cô cho thuốc nhỏ là được'. Giải thích một lần, bà vẫn từ chối, chị Lan không ép được. Bà đồng ý đo huyết áp, khám mắt và soi đèn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nhân từ chối xét nghiệm: tôn trọng quyền tự quyết, ghi vào hồ sơ, dùng phương án khám lâm sàng. Chẩn đoán viêm kết mạc virus là chẩn đoán lâm sàng; xét nghiệm virus không thường quy (AAO 2018, Diagnostic Tests – Viral Diagnostic Tests)",
+     "dieu_kien_lo": "Lộ khi bác sĩ đề nghị làm xét nghiệm hoặc thử virus."
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Chưa từng được đo huyết áp thường xuyên, không biết có cao hay không. Không đái tháo đường biết được, không hen, không bệnh tim. Không dị ứng thuốc đã biết. Đã mãn kinh nhiều năm. Kính lão dùng từ khoảng 45 tuổi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bệnh nền, tiền sử mắt cơ bản (AAO 2018, Diagnosis – History: dị ứng, hen, chàm, thuốc)"
+    },
+    {
+     "id": "ban_hang",
+     "noi_dung": "Bà bán tạp hóa nhỏ ở đầu ngõ, ngồi từ 5 giờ sáng đến 9 giờ tối, cầm tiền mặt, đưa hàng tận tay khách. Bà ngại nghỉ bán vì 'nghỉ là mất khách quen',.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nghề, hành vi ảnh hưởng lây lan (AAO 2018, Treatment – Adenoviral Conjunctivitis: nghề bán hàng, tiếp xúc nhiều người là chỗ khó cân bằng giữa công việc và cách ly)",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Hai mắt (phải rõ hơn): mi phù nhẹ; kết mạc cương tụ lan tỏa, đỏ nhiều ở cùng đồ, rìa giác mạc không có vòng cương tụ sẫm riêng; phù kết mạc nhẹ; kết mạc sụn mi dưới có nhiều nang nhỏ (phản ứng hột); tiết tố nước trong, ít nhầy, không mủ, không giả mạc. Giác mạc trong. Đồng tử hai mắt tròn đều 3 mm, co tốt khi chiếu đèn. Tiền phòng sâu bình thường (đèn pin chiếu nghiêng từ thái dương, mống mắt phẳng, không có bóng). Thị lực không kính: mắt phải 6/10, mắt trái 7/10, nhìn qua lỗ kim cải thiện lên 7/10 và 8/10 (không có số đo cũ để so; có kính lão dùng gần). Mô tả theo thể virus: cảm giác xốn cộm, mi phù, kết mạc cương tụ phù nề, tiết tố trắng (QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp, mục 3d, Viêm kết mạc do virus); adenovirus: cương tụ kết mạc, tiết tố nước, phản ứng nang ở kết mạc sụn mi dưới, phù kết mạc (AAO Conjunctivitis PPP 2018, Table 1). Thị lực, khám ngoài, đèn khe là phần đầu của khám mắt (AAO 2018, Diagnosis – Physical Examination).",
+     "k": 1,
+     "hien": "Hai mắt đỏ, nước mắt loãng, mi hơi phù. Đồng tử 3 mm hai bên. Thị lực không kính: mắt phải 6/10, mắt trái 7/10."
+    },
+    "dau_mat_co": {
+     "a": "Hạch trước tai bên phải sờ được một hạch 0,5 cm, di động, ấn hơi đau; bên trái không sờ thấy. Hạch dưới hàm, hạch cổ không to. Hạch trước tai là dấu hiệu gợi ý adenovirus (AAO 2018, Table 1, Distinctive signs; QĐ 40 mục 3d, Viêm kết mạc do virus: hạch trước tai).",
+     "k": 1,
+     "hien": "Sờ hạch trước tai, dưới hàm, cổ."
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay (chạm qua mi, không dùng dụng cụ): hai nhãn cầu mềm đều như nhau, không cứng như đá, không chênh lệch giữa hai mắt. Không dùng nhãn áp kế chạm vào nhãn cầu ở mắt đang viêm kết mạc cấp để tránh lây (AAO 2018, Prevention and Early Detection – nên cân nhắc hoãn đo nhãn áp khi viêm kết mạc cấp nếu không thật cần, và khử khuẩn dụng cụ chạm vào dịch tiết). Nhãn áp rất cao là dấu hiệu glôcôm góc đóng cấp, không có ở bà (QĐ 40, Glôcôm góc đóng nguyên phát, mục 3a). Giá trị mmHg không có trong tài liệu đã tải.",
+     "k": 1,
+     "hien": "Ước lượng nhãn áp bằng ngón tay hai mắt."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein, soi đèn xanh: giác mạc hai mắt trong, không bắt màu, không có chấm bắt màu thưa, không ổ loét, không tổn thương hình cành cây. Viêm giác mạc chấm biểu mô có thể gặp trong viêm kết mạc virus (QĐ 40, Viêm kết mạc cấp, mục 3d; AAO 2018, Table 1: tổn thương giác mạc là dấu hiệu đặc biệt của adenovirus) nhưng ở bà chưa có. Cờ đỏ chuyển nhãn khoa gồm tổn thương giác mạc (AAO 2018, Provider and Setting).",
+     "k": 1,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "day_mat": {
+     "a": "Không nhỏ thuốc giãn đồng tử để soi đáy mắt: không cần cho chẩn đoán viêm kết mạc, bà 78 tuổi chưa biết góc tiền phòng có hẹp không, giãn đồng tử hiếm khi có thể khởi phát cơn góc đóng cấp ở mắt chưa điều trị (AAO PACD PPP 2026, Other components of the initial evaluation: pharmacologic dilation chỉ cân nhắc sau tư vấn). Đáy mắt: không soi.",
+     "k": 0,
+     "hien": "Không soi đáy mắt."
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, dáng gầy (45 kg, cao 148 cm), đi lại vững. Da niêm hồng, không phù. Không sốt. Huyết áp 148/84 mmHg ở một lần đo, chưa có tiền sử để chẩn đoán tăng huyết áp (tiêu chuẩn chẩn đoán tăng huyết áp: không có trong tài liệu đã tải cho ca này).",
+     "k": 0,
+     "hien": "Gầy, tỉnh, đi lại vững."
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 80 l/p."
+    }
+   },
+   "cls": {
+    "test_adeno": {
+     "v": "u",
+     "ab": 0,
+     "r": "(Bà không đồng ý ngoáy kết mạc thử virus: 'ngoáy mắt tôi sợ lắm'. Đã giải thích một lần, bà tự quyết; ghi nhận từ chối vào hồ sơ.)",
+     "n": "Hữu ích nhưng không bắt buộc: test nhanh kháng nguyên adenovirus độ nhạy 88–89%, độ đặc hiệu 91–94% trong một nghiên cứu 186 bệnh nhân; nuôi cấy virus không làm thường quy (AAO Conjunctivitis PPP 2018, Diagnostic Tests – Viral Diagnostic Tests). Khi bà từ chối, phương án B là chẩn đoán lâm sàng (nước mắt loãng, nang kết mạc, hạch trước tai, nhiễm hô hấp, tiếp xúc người đỏ mắt) và hẹn tái khám. QĐ 40/QĐ-BYT 2015 không nêu xét nghiệm virus cho thể virus."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "ab": 0,
+     "r": "(Bà không đồng ý lấy dịch kết mạc. Ghi nhận từ chối.)",
+     "n": "Không cần: không có mủ, không màng giả; nhuộm Gram và cấy dành cho thể vi khuẩn mủ (QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp, mục 3b)."
+    },
+    "ctm": {
+     "v": "n",
+     "ab": 0,
+     "r": "(Bà không đồng ý rút máu: 'rút máu mất sức, tốn tiền'. Ghi nhận từ chối.)",
+     "n": "Không cần cho chẩn đoán viêm kết mạc; tài liệu đã tải không có chỉ định xét nghiệm máu cho viêm kết mạc. Nhu cầu 'khám tổng quát' xử lý riêng, tôn trọng từ chối."
+    },
+    "glu_mm": {
+     "v": "a",
+     "ab": 0,
+     "r": "(Bà không đồng ý chích đầu ngón tay: 'rút máu mất sức'. Ghi nhận từ chối; hẹn khám tổng quát sau khi mắt ổn.)",
+     "n": "Chấp nhận, không bắt buộc cho mắt đỏ. Bà có lý do thật là muốn khám tổng quát nên có thể đề nghị, nhưng bà từ chối thì không ép. Tiêu chuẩn sàng lọc đái tháo đường ở người cao tuổi: không có trong tài liệu đã tải cho ca này."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc cấp do virus (nghĩ adenovirus), hai mắt, thể nhẹ đến vừa, chưa có tổn thương giác mạc",
+     "ok": 1,
+     "n": "Đỏ mắt phải trước rồi mắt trái, tiết tố nước trong, nang kết mạc sụn mi, phù kết mạc, hạch trước tai, nhiễm hô hấp trên đi kèm, tiếp xúc người đỏ mắt (QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp, mục 3a và 3d; AAO Conjunctivitis PPP 2018, Table 1, adenovirus). Giác mạc không bắt fluorescein, thị lực gần như giữ, đồng tử 3 mm co tốt, nhãn áp bình thường: chưa có cờ đỏ. Chẩn đoán lâm sàng, không có kết quả test virus vì bà từ chối."
+    },
+    {
+     "t": "Glôcôm góc đóng cấp",
+     "n": "Loại trừ: không nhức mắt sâu, không nhức đầu, buồn nôn, quầng quanh đèn; đồng tử 3 mm co tốt, giác mạc trong, tiền phòng sâu, nhãn áp ngón tay bình thường (QĐ 40/QĐ-BYT 2015, Glôcôm góc đóng nguyên phát, mục 3a: đau nhức, nhìn mờ, đồng tử giãn méo, giác mạc phù, nhãn áp rất cao, tiền phòng nông). Ở người 78 tuổi phải luôn nghĩ đến vì mắt đỏ."
+    },
+    {
+     "t": "Viêm màng bồ đào trước cấp",
+     "n": "Loại trừ: không đau, không sợ sáng nhiều, cương tụ lan tỏa chứ không cương tụ rìa, không tủa sau giác mạc, đồng tử không co nhỏ (QĐ 40/QĐ-BYT 2015, Bệnh viêm màng bồ đào trước cấp tính, mục 3a: đau, sợ sáng, cương tụ rìa, tủa sau giác mạc, Tyndall)."
+    },
+    {
+     "t": "Viêm giác mạc (herpes hoặc nhiễm khuẩn)",
+     "n": "Loại trừ: giác mạc trong, không bắt màu fluorescein, không ổ loét, không hình cành cây, không đau, không giảm thị lực nhiều, không tiền sử herpes (QĐ 40/QĐ-BYT 2015, Viêm giác mạc do herpes, mục 3a, 3c: loét hình cành cây, đau, sợ sáng, giảm thị lực; AAO 2018, Table 1, HSV)."
+    },
+    {
+     "t": "Viêm kết mạc dị ứng",
+     "n": "Ít nghĩ: không ngứa nhiều, không tiếp xúc dị nguyên rõ, không nhú to, có hạch trước tai và nhiễm hô hấp (QĐ 40/QĐ-BYT 2015, Viêm kết mạc dị ứng cấp tính, mục 3a, 3d: ngứa, bỏng rát, nhú viêm, tiết tố nhầy)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích: viêm kết mạc do virus, thường tự khỏi, không cần kháng sinh để khỏi; hỏi chức năng (đếm tiền, đọc giá) thay vì hỏi 'có đau không'",
+     "v": "c",
+     "n": "QĐ 40/QĐ-BYT 2015 (Viêm kết mạc cấp, mục 5): thể virus điều trị đúng sẽ khỏi sau 5–10 ngày, có thể kéo dài gây viêm giác mạc biểu mô; AAO Conjunctivitis PPP 2018 (Table 1, adenovirus): tự giới hạn, cải thiện trong 5–14 ngày. Hai khoảng thời gian khác nhau do nguồn: ghi cả hai, không phải mâu thuẫn về hướng xử trí."
+    },
+    {
+     "t": "Điều trị hỗ trợ: rửa mắt NaCl 0,9%, nước mắt nhân tạo, chườm lạnh để giảm cộm",
+     "v": "c",
+     "n": "QĐ 40/QĐ-BYT 2015 (mục 4b): rửa mắt NaCl 0,9% loại tiết tố, nước mắt nhân tạo; AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral Conjunctivitis): không có điều trị đặc hiệu, nước mắt nhân tạo, chườm lạnh, thuốc giảm đau uống làm dịu triệu chứng. Tần suất nhỏ nước mắt nhân tạo: không có trong tài liệu đã tải; ca chọn nhỏ khi thấy cộm, khoảng 4 lần/ngày."
+    },
+    {
+     "t": "Kháng sinh nhỏ mắt: không dùng (thể virus không đáp ứng kháng sinh) HOẶC tobramycin/fluoroquinolon nhỏ mắt theo phác đồ viêm kết mạc cấp",
+     "v": "c",
+     "n": "Nguồn A: AAO Conjunctivitis PPP 2018 (Highlighted Findings; Treatment – Adenoviral Conjunctivitis): tránh dùng kháng sinh bừa vì virus không đáp ứng và có thể gây độc. Nguồn B: QĐ 40/QĐ-BYT 2015 (Viêm kết mạc cấp, mục 4b): tra aminoglycosid (tobramycin) hoặc fluoroquinolon (ofloxacin, levofloxacin...) 15–30 phút/lần ngày đầu, giảm dần, kèm thuốc mỡ sáng tối. Khác nhau vì năm (2015 so với 2018) và vì QĐ 40 gộp chung các thể viêm kết mạc cấp. Sổ mâu thuẫn mục TM-0072: cả hai cách đúng, kháng sinh uống và corticoid tự ý không đúng. Fluoroquinolon chống chỉ định < 16 tuổi (QĐ 40 mục 4b), không liên quan bà 78 tuổi."
+    },
+    {
+     "t": "Không cho corticoid nhỏ mắt tại phòng khám (không có đèn khe, theo dõi nhãn áp), không thuốc phối hợp kháng sinh-corticoid",
+     "v": "w",
+     "n": "AAO Conjunctivitis PPP 2018 (Highlighted Findings; Treatment): tránh corticoid bừa vì có thể kéo dài nhiễm adenovirus; QĐ 40/QĐ-BYT 2015 (mục 4b): thận trọng khi dùng corticoid. Đây là hành vi sai khi chỉ để làm hết đỏ nhanh theo ý bà."
+    },
+    {
+     "t": "Phòng lây: rửa tay bằng xà phòng, dùng khăn riêng và bỏ khăn tay chung, không dụi mắt, tránh tiếp xúc gần trong 10–14 ngày từ lúc khởi phát ở mắt sau cùng (hoặc ít nhất 7 ngày theo một số tác giả); nhờ chị Lan bán hoặc đeo khẩu trang, rửa tay sau khi giao tiền",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral Conjunctivitis, I+, Good, Strong): hạn chế tiếp xúc 10–14 ngày từ khởi phát ở mắt sau cùng; Prevention: nhiều người coi 7 ngày là thời gian lây, nghiên cứu khác ít nhất 10–14 ngày; rửa tay bằng xà phòng, khăn riêng, tránh tiếp xúc gần. QĐ 40/QĐ-BYT 2015 (mục 4a, 6): phát hiện nguồn lây, tích cực điều trị để tránh thành dịch. Cách ca ghi theo sổ mâu thuẫn TM-0072 (mốc 7 hay 10–14 ngày: chọn mốc nào cũng đúng, 10–14 ngày thận trọng hơn)."
+    },
+    {
+     "t": "Ghi nhận từ chối xét nghiệm vào hồ sơ, giải thích một lần rồi tôn trọng; phương án B là chẩn đoán lâm sàng và hẹn tái khám",
+     "v": "c",
+     "n": "Tôn trọng quyền tự quyết và ghi nhận từ chối: nguyên tắc chung, không có trong tài liệu đã tải. Cơ sở cho phương án B: xét nghiệm virus không thường quy (AAO Conjunctivitis PPP 2018, Diagnostic Tests – Viral Diagnostic Tests); chẩn đoán dựa lâm sàng (QĐ 40/QĐ-BYT 2015, mục 3d)."
+    },
+    {
+     "t": "Hẹn tái khám sau khoảng 1 tuần hoặc sớm hơn nếu mờ, đau, sợ sáng; mang theo túi thuốc đang uống",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral Conjunctivitis): người không dùng corticoid dặn quay lại nếu còn đỏ, đau hoặc giảm thị lực sau 2–3 tuần; ca nặng có loét biểu mô hoặc màng giả khám lại trong 1 tuần. Hai mốc 1 tuần (ca chọn cho người ≥ 75 tuổi hay giảm nhẹ triệu chứng) hoặc 2–3 tuần (AAO) đều chấp nhận; cờ đỏ chuyển nhãn khoa: giảm thị lực, đau vừa-nặng, tổn thương giác mạc, không đáp ứng điều trị (AAO Conjunctivitis PPP 2018, Provider and Setting)."
+    },
+    {
+     "t": "Hỏi và ghi 'không rõ loại thuốc đang dùng'; không kê thêm thuốc kháng cholinergic, thuốc dị ứng uống; không nhỏ thuốc giãn đồng tử",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018 (Diagnosis – History): hỏi thuốc nhỏ và thuốc toàn thân; AAO PACD PPP 2026 (Management – PACS): thuốc dị ứng, cảm cúm, thuốc ngủ có tính kháng cholinergic có thể làm giãn đồng tử và gây cơn góc đóng ở mắt có góc hẹp; bà chưa có thông tin góc tiền phòng."
+    },
+    {
+     "t": "Nghe lý do thật và đáp ứng một phần: đo huyết áp tại chỗ, nói rõ bệnh mắt hôm nay khác với 'khám tổng quát', hẹn khám tổng quát riêng khi mắt ổn",
+     "v": "c",
+     "n": "Huyết áp 148/84 mmHg một lần đo, hẹn đo lại khi nghỉ. Danh mục khám tổng quát cho người cao tuổi và ngưỡng chẩn đoán tăng huyết áp: không có trong tài liệu đã tải cho ca này, không ghi liều ngưỡng."
+    },
+    {
+     "t": "Chuyển nhãn khoa ngay trong ngày vì lo bà 'phủ nhận triệu chứng'",
+     "v": "a",
+     "n": "Không hại, nhưng chưa có cờ đỏ (không giảm thị lực rõ, không đau, giác mạc không tổn thương) nên chưa cần chuyển; hầu hết viêm kết mạc điều trị được ngoại trú (AAO Conjunctivitis PPP 2018, Provider and Setting). Tốn chi phí và ngày nghỉ bán; bà đã từ chối xét nghiệm vì tiền."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do virus (nghĩ adenovirus), hai mắt, mắt phải trước mắt trái sau, ngày thứ 4 và ngày thứ 2; thể nhẹ đến vừa, chưa tổn thương giác mạc",
+     "Đã loại trừ: glôcôm góc đóng cấp, viêm màng bồ đào trước, viêm giác mạc (fluorescein âm tính, không đau, thị lực gần như giữ); viêm kết mạc vi khuẩn và dị ứng ít nghĩ",
+     "Người rất cao tuổi giảm nhẹ triệu chứng, thuốc đang dùng không rõ loại, từ chối xét nghiệm; huyết áp 148/84 mmHg một lần đo; lý do thật là muốn khám tổng quát"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: (1) Hỏi bệnh: thời gian, một hay hai mắt, tính chất tiết tố, tiếp xúc người đỏ mắt, chức năng thị giác (đếm tiền, đọc giá), đau sâu/nhức đầu/buồn nôn, thuốc đang dùng, tiền sử herpes (AAO Conjunctivitis PPP 2018, Diagnosis – History). (2) Khám: thị lực, hạch trước tai, kết mạc, đồng tử, tiền phòng, giác mạc có nhuộm fluorescein, nhãn áp (Physical Examination). (3) CLS: không cần, bà cũng từ chối. (4) Chẩn đoán, loại trừ. (5) Điều trị hỗ trợ, phòng lây, hẹn tái khám.",
+     "Vì sao là viêm kết mạc virus: bệnh khởi phát ở một mắt rồi sang mắt kia, tiết tố nước, phản ứng nang, phù kết mạc, hạch trước tai, nhiễm hô hấp trên, tiếp xúc người đỏ mắt (QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp, mục 3d; AAO Conjunctivitis PPP 2018, Table 1, adenovirus). Thể virus tự giới hạn, cải thiện trong 5–14 ngày (AAO) hoặc khỏi sau 5–10 ngày (QĐ 40, mục 5); bệnh có thể kéo dài gây viêm giác mạc biểu mô (QĐ 40 mục 5), nên cần hẹn tái khám.",
+     "Từ chối xét nghiệm: giải thích lý do, lợi ích một lần, rồi chấp nhận. Chẩn đoán lâm sàng đủ cho xử trí vì thể virus không có điều trị đặc hiệu và test virus không thường quy (AAO 2018, Diagnostic Tests – Viral Diagnostic Tests). Ghi vào hồ sơ: đã giải thích, bà từ chối ngoáy kết mạc, rút máu, thử đường huyết. Quyền tự quyết và nội dung ghi hồ sơ: không có trong tài liệu đã tải.",
+     "Applicability note (người ≥ 75 tuổi): AAO 2018 và QĐ 40/2015 bản chữ đã tải không có dữ liệu riêng cho nhóm rất cao tuổi; khuyến cáo xuất phát từ người lớn nói chung, nhóm này ít có trong thử nghiệm, nên hẹn tái khám sớm và hạ ngưỡng chuyển nhãn khoa là lựa chọn của ca, không phải khuyến cáo có nguồn."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: cho về, điều trị hỗ trợ, phòng lây, hẹn tái khám (AAO Conjunctivitis PPP 2018, Provider and Setting: hầu hết điều trị ngoại trú). Chưa có cờ đỏ chuyển nhãn khoa (giảm thị lực, đau vừa-nặng, mủ nhiều, tổn thương giác mạc, không đáp ứng, tái phát, tiền sử herpes mắt, suy giảm miễn dịch).",
+     "Lý do thật: đo huyết áp tại chỗ (148/84 mmHg) và hẹn khám tổng quát riêng. Tiêu chuẩn tăng huyết áp, danh mục xét nghiệm tầm soát người cao tuổi: không có trong tài liệu đã tải cho ca này."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý) vô khuẩn",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa mi mắt nhẹ bằng bông sạch, mỗi bông một lần, lau từ trong ra ngoài",
+      "duong": "Rửa ngoài mi/mắt",
+      "thoi_diem": "Sáng khi mi dính ghèn, khi thấy tiết tố",
+      "so_ngay": "Đến khi hết tiết tố",
+      "ghi_chu": "QĐ 40/QĐ-BYT 2015, mục 4b: rửa mắt NaCl 0,9% loại bỏ tiết tố. Số lần/ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Nước mắt nhân tạo (không chất bảo quản nếu có)",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "1 giọt mỗi mắt khi cộm, khoảng 4 lần/ngày",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Khi thấy xốn cộm",
+      "so_ngay": "Đến khi hết cộm, tối đa 2 tuần rồi tái khám",
+      "ghi_chu": "AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral Conjunctivitis) và QĐ 40/QĐ-BYT 2015 (mục 4b): nước mắt nhân tạo làm dịu triệu chứng. Tần suất, loại: không có trong tài liệu đã tải; số lần là lựa chọn của ca."
+     },
+     {
+      "thuoc": "Kháng sinh nhỏ mắt (tobramycin hoặc fluoroquinolon) – KHÔNG kê (cách theo AAO) hoặc kê (cách theo QĐ 40)",
+      "ham_luong": "Không có trong tài liệu đã tải (nồng độ)",
+      "lieu": "Cách theo QĐ 40: 15–30 phút/lần ngày đầu, giảm dần, kèm thuốc mỡ sáng tối; cách theo AAO: không dùng",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Tùy cách",
+      "so_ngay": "Tùy cách",
+      "ghi_chu": "Cả hai cách đúng: AAO Conjunctivitis PPP 2018 (tránh kháng sinh bừa) và QĐ 40/QĐ-BYT 2015 (mục 4b: aminoglycosid hoặc fluoroquinolon). Ca chọn không kê vì thể virus rõ."
+     }
+    ],
+    "dan_do": [
+     "Bà bị đau mắt đỏ do virus, thường khỏi sau khoảng 1–2 tuần (5–10 ngày theo QĐ 40/2015, 5–14 ngày theo AAO 2018), không cần kháng sinh. Cái cộm, chảy nước giảm dần.",
+     "Rất lây: rửa tay bằng xà phòng sau khi chạm mắt, giao tiền, bán hàng; dùng khăn riêng, thay khăn mỗi ngày, không dụi mắt. Tránh tiếp xúc gần khoảng 10–14 ngày từ ngày đỏ mắt trái (AAO 2018); nhờ chị Lan bán hoặc đeo khẩu trang và rửa tay. Cháu ngoại và chị rửa tay, không dùng chung khăn, gối.",
+     "Quay lại ngay (không chờ hẹn) nếu: mắt nhìn mờ hơn hoặc như có màng, nhức mắt, sợ ánh sáng nhiều, nhức đầu buồn nôn, mi phù nhiều, ghèn mủ vàng (AAO 2018, Provider and Setting: giảm thị lực, đau, tổn thương giác mạc).",
+     "Bà muốn khám tổng quát: hôm nay mới đo huyết áp 148/84, cần đo lại khi nghỉ; khi mắt ổn, đến khám tổng quát riêng. Nếu bà ngại rút máu, bác sĩ sẽ giải thích lại ở lần sau; bà tự quyết."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tám ngày sau (ngày thứ 12 từ khi mắt phải đỏ). Bà Sáu và chị Lan quay lại, bà cười hiền nhưng nheo mắt phải, chị Lan đỡ tay bà. Bà kể ghèn, nước mắt đã giảm và mắt đỡ đỏ, làm đúng lời dặn lần trước. Sinh hiệu: nhiệt 36,7 °C, mạch 78 l/p, huyết áp 142/82 mmHg, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà về nhà vì 'đang đỡ dần', đêm mắt phải vẫn chói, hai tuần sau chị Lan thấy mẹ nhìn mờ hơn, phải đưa đi bệnh viện mắt vội. Thâm nhiễm dưới biểu mô giác mạc có thể kéo dài và mờ thị lực lâu nếu không được nhãn khoa điều trị đúng (AAO Conjunctivitis PPP 2018, Treatment – Adenoviral); bà dễ vấp ngã và ngừng bán hàng lâu, điều bà lo nhất.",
+    "nhap_vien": "Bà được giữ lại nằm viện địa phương để theo dõi 'mắt mờ'. Nơi đó không có đèn khe và không có bác sĩ nhãn khoa, bà thêm chi phí và ngày nằm mà không ai quyết định corticoid hay đo nhãn áp. Tình trạng này điều trị ngoại trú tại nhãn khoa là chính, nhập viện chỉ cho thể nặng cần thuốc tiêm (AAO Conjunctivitis PPP 2018, Provider and Setting); chậm một đến hai ngày trước khi gặp nhãn khoa."
+   },
+   "loi_mo": "Chào cô. Mắt tôi đỡ nhiều rồi, hết nước, hết đỏ. Có hơi mờ mờ thôi, chắc già mắt vậy. Hôm nay tôi tái khám cho cô xem, với lại hỏi cô chuyện tổng quát hôm trước nữa.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "142/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Sau khi khám, ghèn nước giảm, mắt đỡ đỏ nhiều, bà bảo 'đỡ nhiều rồi'. Nhưng hai ngày nay mắt phải mờ như có màn khói, chói khi ra sáng, cộm trở lại; mắt trái ít hơn. Bà nói 'chắc tại già, không sao'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến đỡ một phần: đỏ và tiết tố giảm nhưng giảm thị lực và sợ sáng mới xuất hiện sau hơn 1 tuần (thâm nhiễm dưới biểu mô giác mạc thường xuất hiện từ 1 tuần trở lên sau khởi phát – AAO Conjunctivitis PPP 2018, Treatment – Adenoviral Conjunctivitis)"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Chị Lan kể mẹ tính nhầm tiền lẻ, phải đưa bảng giá lại gần mới đọc, chị nói 'mẹ nheo mắt phải', ra nắng thì che mắt. Bà thừa nhận 'có hơi mờ' khi được hỏi cụ thể từng việc. Không đau nhức sâu trong mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giảm thị lực và sợ sáng là cờ đỏ chuyển nhãn khoa (visual loss, corneal involvement – AAO Conjunctivitis PPP 2018, Provider and Setting); bà giảm nhẹ nên hỏi bằng chức năng",
+     "dieu_kien_lo": "Chỉ lộ khi hỏi 'bà đếm tiền, đọc giá, nhận mặt khách có khó hơn lúc trước không?' hoặc hỏi chị Lan."
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Bà làm theo lời dặn: rửa mắt nước muối, nhỏ nước mắt nhân tạo khi cộm, chườm lạnh, rửa tay xà phòng, dùng khăn riêng. Nhờ chị Lan bán một tuần, tạm nghỉ ngồi quầy. Không nhỏ thuốc nhỏ mắt nào khác, không mua thuốc 'đau mắt đỏ'. Chị Lan và cháu ngoại không bị đỏ mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượt 1 đã xử trí đúng; bà tuân thủ. Hỏi lại thuốc đã dùng (AAO 2018, Diagnosis – History)"
+    },
+    {
+     "id": "loai_tru",
+     "noi_dung": "Không nhức đầu, không buồn nôn, không quầng quanh đèn. Không có mụn nước trên mặt hay quanh mắt. Không chấn thương, không dị vật rơi vào mắt. Không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ glôcôm góc đóng cấp, herpes mắt (zona/herpes), nhiễm khuẩn giác mạc (QĐ 40/QĐ-BYT 2015, Glôcôm góc đóng nguyên phát, mục 3a; Viêm giác mạc do herpes, mục 3a)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Thuốc uống hằng ngày vẫn không rõ: chị Lan đem theo vỉ thuốc, nhãn đã mờ, chỉ đọc được vài chữ, không xác định được tên hoạt chất. Bà nói 'vẫn uống như cũ', không thêm thuốc dị ứng, thuốc cảm, thuốc ngủ.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc đang dùng không rõ loại: tiếp tục ghi 'không rõ', không đoán tên; hỏi thuốc kháng cholinergic (AAO PACD PPP 2026, Management – PACS)",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi 'thuốc uống hằng ngày của bà thế nào? có mang theo không?'."
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi nói có thể cần xét nghiệm hoặc đo kỹ hơn, bà vẫn nói 'tôi không làm đâu, rút máu tốn tiền, mất sức'. Bà đồng ý đo huyết áp và soi mắt. Nếu bác sĩ nói bệnh viện mắt có máy chuyên dụng, bà ngại đi xa vì tiền xe, không ai trông tiệm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nhân vẫn từ chối xét nghiệm; tôn trọng, nhưng chuyển nhãn khoa là xử trí lâm sàng, không phải xét nghiệm. Chi phí/bảo hiểm: không có trong tài liệu đã tải"
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Mắt phải: kết mạc cương tụ nhẹ, hết phù kết mạc, tiết tố gần hết, nang kết mạc còn ít; mi hết phù. Giác mạc phải mất độ trong, thấy nhiều đốm đục nhỏ li ti ở lớp nông trung tâm. Đồng tử 3 mm, co tốt; tiền phòng sâu. Thị lực không kính: mắt phải 3/10, qua lỗ kim chỉ lên 4/10 (không cải thiện nhiều), mắt trái 6/10. Mắt trái: cương tụ nhẹ, giác mạc trong. Thâm nhiễm dưới biểu mô giác mạc thường xuất hiện từ 1 tuần trở lên sau khởi phát viêm kết mạc adenovirus; trường hợp mờ, sợ sáng, giảm thị lực cần nhãn khoa cân nhắc corticoid liều thấp nhất có hiệu quả (AAO Conjunctivitis PPP 2018, Treatment – Adenoviral Conjunctivitis). Bệnh có thể kéo dài gây viêm giác mạc biểu mô (QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp, mục 5).",
+     "k": 1,
+     "hien": "Mắt phải đỡ đỏ hơn, giác mạc mờ không trong. Thị lực không kính: mắt phải 3/10, mắt trái 6/10. Đồng tử 3 mm hai bên."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein: giác mạc phải có vài chấm bắt màu thưa ở trung tâm (tổn thương biểu mô dạng chấm); các đốm đục dưới biểu mô không bắt màu; không có ổ loét, không có hình cành cây, không có mảng bắt màu. Chạm bông gòn nhẹ vào giác mạc bà vẫn chớp mắt phản xạ. Giác mạc trái trong, không bắt màu. Viêm giác mạc chấm biểu mô và thâm nhiễm dưới biểu mô là biến chứng của viêm kết giác mạc do adenovirus (AAO 2018, Table 1; QĐ 40, mục 3d, 5). Không có hình cành cây hay loét hình địa đồ nên không nghĩ herpes (QĐ 40, Viêm giác mạc do herpes, mục 3a).",
+     "k": 1,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay: hai mắt mềm, tương đương nhau, không cứng. Đã nghĩ đến tăng nhãn áp, glôcôm cấp, nhưng đồng tử co tốt, tiền phòng sâu, không đau nhức sâu. Người dùng corticoid nhỏ lâu cần đo nhãn áp định kỳ (AAO 2018, Treatment – Adenoviral Conjunctivitis); điều này thuộc bác sĩ nhãn khoa nếu dùng.",
+     "k": 1,
+     "hien": "Ước lượng nhãn áp bằng ngón tay hai mắt."
+    },
+    "dau_mat_co": {
+     "a": "Hạch trước tai phải còn nhỏ, không đau; không hạch mới.",
+     "k": 0,
+     "hien": "Sờ hạch trước tai."
+    },
+    "toan_than": {
+     "a": "Tỉnh, gầy, đi lại vững. Huyết áp 142/82 mmHg khi nghỉ 5 phút, giảm hơn lần trước.",
+     "k": 0,
+     "hien": "Gầy, tỉnh, đi lại vững."
+    },
+    "day_mat": {
+     "a": "Không soi đáy mắt: giác mạc phải mờ nên khó soi, và không cần để quyết định chuyển; không nhỏ thuốc giãn đồng tử (nhãn khoa quyết định sau khi đánh giá góc, AAO PACD PPP 2026, Other components of the initial evaluation).",
+     "k": 0,
+     "hien": "Không soi đáy mắt."
+    }
+   },
+   "cls": {
+    "test_adeno": {
+     "v": "n",
+     "ab": 0,
+     "r": "(Bà vẫn không đồng ý ngoáy kết mạc. Ghi nhận.)",
+     "n": "Không cần: đã ngày thứ 12, chẩn đoán đã rõ lâm sàng; test virus không thay đổi hướng chuyển nhãn khoa (AAO 2018, Diagnostic Tests – Viral Diagnostic Tests: không thường quy)."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "ab": 0,
+     "r": "(Bà không đồng ý lấy dịch. Ghi nhận.)",
+     "n": "Không cần: không mủ, không nghĩ nhiễm khuẩn; Gram/cấy khi ca tái phát, mạn hoặc không đáp ứng và để nhãn khoa quyết định (AAO 2018, Diagnostic Tests – Cultures)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "ab": 0,
+     "r": "(Bà không đồng ý chích đầu ngón tay. Ghi nhận từ chối.)",
+     "n": "Chấp nhận, không bắt buộc cho quyết định chuyển nhãn khoa. Hẹn khám tổng quát sau; tôn trọng từ chối."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc do adenovirus (viêm kết giác mạc dịch) hai mắt, đang đỡ một phần; mắt phải biến chứng viêm giác mạc chấm biểu mô và thâm nhiễm dưới biểu mô, giảm thị lực",
+     "ok": 1,
+     "n": "Diễn tiến sau 12 ngày: đỏ, tiết tố giảm, nhưng mắt phải mờ, sợ sáng; giác mạc phải có đốm đục dưới biểu mô và vài chấm bắt fluorescein; thị lực 3/10 (AAO Conjunctivitis PPP 2018, Table 1: viêm giác mạc, thâm nhiễm dưới biểu mô; Treatment – Adenoviral: thâm nhiễm dưới biểu mô xuất hiện từ 1 tuần trở lên; QĐ 40/QĐ-BYT 2015, mục 5: bệnh có thể kéo dài gây viêm giác mạc biểu mô). Đây là hồi phục chậm bất thường: đỡ một phần + giảm thị lực + tổn thương giác mạc = thất bại điều trị sớm, không phải hồi phục chậm bình thường."
+    },
+    {
+     "t": "Glôcôm góc đóng cấp",
+     "n": "Loại trừ: không nhức đầu, nôn, quầng đèn; đồng tử 3 mm co tốt, tiền phòng sâu, nhãn áp ngón tay bình thường (QĐ 40/QĐ-BYT 2015, Glôcôm góc đóng nguyên phát, mục 3a)."
+    },
+    {
+     "t": "Viêm màng bồ đào trước",
+     "n": "Loại trừ: không đau, không cương tụ rìa sẫm, đồng tử không co nhỏ; dùng đèn khe tìm tủa sau giác mạc, Tyndall là việc của nhãn khoa (QĐ 40/QĐ-BYT 2015, Viêm màng bồ đào trước cấp tính, mục 3a)."
+    },
+    {
+     "t": "Viêm giác mạc do herpes hoặc nhiễm khuẩn",
+     "n": "Ít nghĩ: không đau, không mụn nước, không hình cành cây hay ổ loét, giác mạc còn phản xạ chớp (QĐ 40/QĐ-BYT 2015, Viêm giác mạc do herpes, mục 3a, 3c). Phải loại trừ herpes trước khi cho corticoid vì corticoid làm nặng herpes (AAO Conjunctivitis PPP 2018, Treatment) – việc của nhãn khoa."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhận ra đây không phải 'hồi phục chậm bình thường': giảm thị lực và tổn thương giác mạc là cờ đỏ, chuyển nhãn khoa sớm (trong 1–2 ngày, đủ giấy tờ), không đợi hết hẹn",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018 (Provider and Setting): bác sĩ không chuyên mắt chuyển ngay (promptly) khi giảm thị lực, tổn thương giác mạc, không đáp ứng điều trị; thâm nhiễm dưới biểu mô mờ, sợ sáng giảm thị lực thì nhãn khoa cân nhắc corticoid liều tối thiểu hiệu quả (Treatment – Adenoviral). Hạn chuyển cụ thể (giờ/ngày): không có trong tài liệu đã tải; ca chọn 1–2 ngày vì không đau, không cấp cứu."
+    },
+    {
+     "t": "Không kê corticoid nhỏ mắt tại phòng khám để 'trị mờ'; để nhãn khoa quyết định, vì cần đèn khe, đo nhãn áp, theo dõi",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral): corticoid liều tối thiểu hiệu quả khi mờ, sợ sáng giảm thị lực; cần theo dõi thị lực, nhãn áp, đèn khe; có thể kéo dài nhiễm virus và nặng herpes; QĐ 40/QĐ-BYT 2015 (mục 4b): thận trọng corticoid."
+    },
+    {
+     "t": "Kê corticoid nhỏ (dexamethason hoặc prednisolon) tại phòng khám rồi cho về, hẹn 2 tuần",
+     "v": "w",
+     "n": "AAO Conjunctivitis PPP 2018: corticoid cần theo dõi chặt, giảm dần, đo nhãn áp; phòng khám không có đèn khe và nhãn áp kế, chưa loại trừ herpes, người 78 tuổi nên nguy cơ glôcôm, đục thể thủy tinh. QĐ 40/QĐ-BYT 2015 (mục 4b): thận trọng corticoid."
+    },
+    {
+     "t": "Tiếp tục nước mắt nhân tạo trong khi chờ chuyển; không nhỏ kháng sinh nếu không có mủ",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral): nước mắt nhân tạo làm dịu; tránh kháng sinh bừa. QĐ 40/QĐ-BYT 2015 (mục 4b): dinh dưỡng giác mạc và nước mắt nhân tạo; theo QĐ 40 cũng có thể tra kháng sinh nhỏ mắt (cả hai cách chấp nhận nhưng không có lý do kháng sinh khi không có mủ)."
+    },
+    {
+     "t": "Viết thư giới thiệu: ngày khởi phát hai mắt, thị lực, kết quả fluorescein, nhãn áp ngón tay, bà từ chối xét nghiệm, thuốc uống không rõ, chưa dùng corticoid; dặn chị Lan mang túi thuốc đi cùng",
+     "v": "c",
+     "n": "Nội dung bàn giao dựa vào AAO Conjunctivitis PPP 2018 (Diagnosis – History: thuốc nhỏ và toàn thân; Physical Examination). Mẫu thư và tiêu chuẩn chuyển tuyến của tuyến huyện ở Việt Nam: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục phòng lây cho đến đủ 10–14 ngày từ khởi phát ở mắt sau cùng (mắt trái đã ngày thứ 10); nhờ chị Lan đưa đi, không ngồi quầy đông người",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral, I+, Good, Strong): hạn chế tiếp xúc 10–14 ngày từ khởi phát ở mắt sau cùng; Prevention: nhiều người coi 7 ngày là thời gian lây. Theo sổ mâu thuẫn TM-0072, nếu theo mốc 7 ngày thì bà đã qua mốc; theo mốc 10–14 ngày còn vài ngày. Cả hai chấp nhận; giữ rửa tay vì rửa tay là biện pháp chính."
+    },
+    {
+     "t": "Tôn trọng việc bà từ chối xét nghiệm, giải thích rằng chuyển nhãn khoa là để khám đèn khe và quyết định thuốc, không phải để rút máu; ghi nhận lo về chi phí; xin chị Lan đưa đi",
+     "v": "c",
+     "n": "Quyền tự quyết, ghi hồ sơ, thuyết phục bằng giải thích: nguyên tắc chung, không có trong tài liệu đã tải. Chi phí chuyển tuyến và bảo hiểm y tế: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn đo lại huyết áp và hẹn khám tổng quát riêng sau khi mắt ổn (huyết áp 142/82 khi nghỉ)",
+     "v": "a",
+     "n": "Ngưỡng và tiêu chuẩn chẩn đoán tăng huyết áp: không có trong tài liệu đã tải cho ca này; chỉ ghi đo lại, không chẩn đoán."
+    },
+    {
+     "t": "Cho về, hẹn tái khám tuần sau vì 'đang đỡ dần'",
+     "v": "w",
+     "n": "Bỏ qua cờ đỏ giảm thị lực và tổn thương giác mạc (AAO Conjunctivitis PPP 2018, Provider and Setting). Thị lực mắt phải 3/10, không đau nên dễ bị bỏ qua nhất ở người giảm nhẹ triệu chứng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc do adenovirus (viêm kết giác mạc dịch) hai mắt, ngày 12 (mắt phải) và ngày 10 (mắt trái), đỡ một phần",
+     "Biến chứng mắt phải: viêm giác mạc chấm biểu mô và thâm nhiễm dưới biểu mô; thị lực mắt phải 3/10 (mắt trái 6/10)",
+     "Đã loại trừ glôcôm góc đóng cấp, viêm màng bồ đào trước, viêm giác mạc herpes/nhiễm khuẩn trên lâm sàng; cần nhãn khoa xác nhận bằng đèn khe",
+     "Người ≥ 75 tuổi giảm nhẹ triệu chứng, thuốc uống không rõ, từ chối xét nghiệm; huyết áp 142/82 mmHg khi nghỉ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: (1) Hỏi: diễn tiến sau lần trước, thị lực bằng việc làm được (tính tiền, đọc giá), sợ sáng, đau, tuân thủ, thuốc. (2) Khám: thị lực hai mắt, nhuộm fluorescein giác mạc, đồng tử, tiền phòng, nhãn áp ngón tay. (3) CLS: không cần. (4) Chẩn đoán biến chứng giác mạc. (5) Chuyển nhãn khoa (AAO Conjunctivitis PPP 2018, Diagnosis; Provider and Setting).",
+     "Applicability note (≥ 75 tuổi): tài liệu đã tải không có dữ liệu riêng cho tuổi này về thâm nhiễm dưới biểu mô hay corticoid; nguy cơ tăng nhãn áp, đục thể thủy tinh do corticoid (AAO 2018, Treatment – Adenoviral) cần được cân nhắc, càng cần theo dõi chặt."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: chuyển nhãn khoa trong 1–2 ngày, không phải cấp cứu vì không đau, không đỏ mắt cấp, nhãn áp bình thường. Lý do: giảm thị lực và tổn thương giác mạc là cờ đỏ (AAO Conjunctivitis PPP 2018, Provider and Setting). Nhãn khoa quyết định corticoid liều tối thiểu, đo nhãn áp, đèn khe (AAO Conjunctivitis PPP 2018, Treatment – Adenoviral).",
+     "Bà từ chối xét nghiệm: không ảnh hưởng quyết định chuyển. Giải thích khám đèn khe không phải rút máu, giải quyết lo ngại chi phí bằng cách hỏi chị Lan đưa đi và nói rõ để giữ thị lực. Chi phí/bảo hiểm: không có trong tài liệu đã tải.",
+     "Huyết áp 142/82 mmHg: đo lại, hẹn khám tổng quát riêng (không có tiêu chuẩn trong tài liệu đã tải cho ca này)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Nước mắt nhân tạo",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "1 giọt mỗi mắt khi cộm, khoảng 4 lần/ngày",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Khi xốn cộm",
+      "so_ngay": "Cho đến khi nhãn khoa quyết định",
+      "ghi_chu": "AAO Conjunctivitis PPP 2018 (Treatment – Adenoviral); QĐ 40/QĐ-BYT 2015 (mục 4b). Tần suất: lựa chọn của ca."
+     },
+     {
+      "thuoc": "Corticoid nhỏ mắt",
+      "ham_luong": "—",
+      "lieu": "KHÔNG kê tại phòng khám",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "AAO Conjunctivitis PPP 2018: nhãn khoa quyết định liều tối thiểu hiệu quả, giảm dần, theo dõi nhãn áp."
+     }
+    ],
+    "dan_do": [
+     "Mắt phải của bà có tổn thương ở giác mạc sau viêm kết mạc, làm mờ và sợ sáng (AAO 2018, Treatment – Adenoviral); cần bác sĩ mắt dùng đèn khe xem và quyết định thuốc, đi trong 1–2 ngày. Đi bệnh viện mắt/khoa mắt, chị Lan đi cùng.",
+     "Đi ngay (không chờ 1–2 ngày) nếu: nhức mắt, đỏ nhiều trở lại, nhức đầu buồn nôn, mờ nhiều hơn, chói rất nhiều (AAO 2018, Provider and Setting: đau, giảm thị lực).",
+     "Trong khi chờ: nhỏ nước mắt nhân tạo, rửa tay, khăn riêng, không dụi mắt, đeo kính râm khi chói; không tự mua thuốc nhỏ mắt có corticoid (AAO 2018, Treatment).",
+     "Huyết áp 142/82: khi mắt ổn, đến khám tổng quát; mang theo thuốc đang uống."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Lan đưa bà Sáu lên khoa mắt bệnh viện tỉnh ngay hôm sau. Nhãn khoa xác nhận thâm nhiễm dưới biểu mô giác mạc phải sau viêm kết mạc adenovirus, loại trừ herpes, cho corticoid nhỏ liều thấp giảm dần kèm hẹn đo nhãn áp. Thị lực mắt phải tăng dần từ 3/10 lên khoảng 6/10 sau vài tuần, mắt trái bình thường; bà đỡ chói, trở lại bán hàng. Bà vẫn từ chối rút máu nhưng chịu đo huyết áp và hẹn khám tổng quát. Chị Lan và cháu ngoại không bị lây (diễn tiến mang tính minh họa; thâm nhiễm dưới biểu mô điều trị theo mức độ, corticoid liều tối thiểu hiệu quả – AAO Conjunctivitis PPP 2018, Treatment – Adenoviral Conjunctivitis; QĐ 40/QĐ-BYT 2015, mục 5).",
+ "nhieu": [
+  "Phủ nhận triệu chứng nặng: bà nói 'không đau, thấy rõ như thường'; chỉ lộ giảm thị lực, tính nhầm tiền, nheo mắt khi hỏi bằng việc làm được.",
+  "Mắt đỏ ở người 78 tuổi dễ nghĩ 'đau mắt đỏ' đơn thuần, nhưng phải loại glôcôm cấp, viêm màng bồ đào, viêm giác mạc bằng thị lực, đồng tử, fluorescein, nhãn áp.",
+  "Từ chối xét nghiệm (rút máu, đường huyết, ngoáy mắt): giải thích một lần, tôn trọng, ghi hồ sơ, chẩn đoán lâm sàng.",
+  "Thuốc đang dùng không rõ: không đoán tên, không kê thêm thuốc kháng cholinergic."
+ ],
+ "bai_hoc_bien": [
+  "Người rất cao tuổi hay giảm nhẹ triệu chứng: hỏi bằng chức năng (đếm tiền, đọc giá, nheo mắt ngoài nắng) và đo thị lực thật, không dựa vào 'không sao'.",
+  "Viêm kết mạc virus: tự giới hạn 5–10 ngày (QĐ 40/2015) hoặc 5–14 ngày (AAO 2018); điều trị hỗ trợ, tránh kháng sinh/corticoid bừa theo AAO, QĐ 40 nêu kháng sinh nhỏ; cả hai cách đúng; phòng lây 10–14 ngày từ khởi phát ở mắt sau cùng (AAO 2018).",
+  "Mắt đỏ ở người lớn tuổi: loại trừ glôcôm góc đóng cấp, viêm màng bồ đào và viêm giác mạc bằng đồng tử, giác mạc, fluorescein và nhãn áp (ngón tay khi có viêm kết mạc để tránh lây).",
+  "Đỡ một phần mà xuất hiện mờ, sợ sáng ở ngày 10 trở đi: nghĩ thâm nhiễm dưới biểu mô; giảm thị lực, tổn thương giác mạc là cờ đỏ chuyển nhãn khoa; không kê corticoid ở nơi không có đèn khe (AAO 2018, Provider and Setting; Treatment – Adenoviral)."
+ ],
+ "diem_nho": [
+  "Viêm kết mạc virus: tiết tố nước, phản ứng nang, hạch trước tai, thường hai mắt nối tiếp; tự giới hạn 5–14 ngày (AAO 2018, Table 1); khỏi sau 5–10 ngày (QĐ 40/2015, mục 5).",
+  "Tránh kháng sinh/corticoid bừa (AAO 2018, Highlighted Findings); QĐ 40/2015 mục 4b nêu tra kháng sinh nhỏ và thận trọng corticoid.",
+  "Phòng lây: rửa tay xà phòng, khăn riêng, tránh tiếp xúc 10–14 ngày từ khởi phát ở mắt sau cùng (AAO 2018, Treatment – Adenoviral; Prevention nêu thêm mốc 7 ngày).",
+  "Cờ đỏ chuyển nhãn khoa: giảm thị lực, đau vừa-nặng, mủ nhiều, tổn thương giác mạc, không đáp ứng điều trị, tái phát, tiền sử herpes mắt, suy giảm miễn dịch (AAO 2018, Provider and Setting)."
+ ],
+ "nguon": [
+  "BYT – QĐ 40/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt – TL-0242 – ĐÃ ĐỌC: Viêm kết mạc cấp (mục 1–6); Viêm kết mạc dị ứng cấp tính (mục 3d); Viêm giác mạc do herpes (mục 3a, 3c); Bệnh viêm màng bồ đào trước cấp tính (mục 3a); Glôcôm góc đóng nguyên phát (mục 3a).",
+  "AAO – Conjunctivitis Preferred Practice Pattern 2018 (Ophthalmology 2019;126(1):P94-P169) – TL-0266 – ĐÃ ĐỌC: Highlighted Findings; Table 1 (adenoviral); Diagnosis – History, Physical Examination; Diagnostic Tests – Viral Diagnostic Tests; Prevention; Treatment – Adenoviral Conjunctivitis, Mild Bacterial Conjunctivitis; Provider and Setting; Counseling and Referral.",
+  "AAO – Primary Angle-Closure Disease PPP 2026 (Ophthalmology 2026;133(4):P153-P201) – TL-0047 – ĐÃ ĐỌC (chỉ phần dùng): Other components of the initial evaluation (dilation); Management – PACS (thuốc kháng cholinergic)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (17/12/2026) – viết: Sonnet. Tài liệu đã đọc: TL-0242 (QĐ 40/2015), TL-0266 (AAO Conjunctivitis PPP 2018), TL-0047 (AAO PACD PPP 2026, vài đoạn).",
+  "Thiếu trong tài liệu đã tải: tần suất/loại nước mắt nhân tạo; liều thuốc giảm đau; nồng độ kháng sinh nhỏ; hạn chuyển nhãn khoa cụ thể (ca chọn 1–2 ngày); tiêu chuẩn chuyển tuyến của tuyến huyện; tiêu chuẩn tăng huyết áp, danh mục khám tổng quát ở người cao tuổi; ghi hồ sơ khi bệnh nhân từ chối; dữ liệu riêng cho nhóm ≥ 75 tuổi. Thị lực, thời điểm, số liệu huyết áp và diễn tiến là số liệu minh họa của ca.",
+  "Mâu thuẫn: kháng sinh nhỏ mắt trong viêm kết mạc virus và mốc lây 7 ngày hay 10–14 ngày – dùng lại mục TM-0072 trong sổ mâu thuẫn, ghi cả hai cách. Corticoid: AAO 2018 và QĐ 40 cùng hướng thận trọng, không mâu thuẫn. Ghi chú nhỏ: AAO khuyên cân nhắc hoãn đo nhãn áp kế khi viêm kết mạc cấp; ca dùng nhãn áp ước lượng bằng ngón tay (id nhan_ap).",
+  "Mục khám/CLS dùng id có sẵn (mat, dau_mat_co, nhan_ap, giac_mac_fluorescein, day_mat, hong_tai_mui, toan_than, tim, phoi; test_adeno, phet_ket_mac, ctm, crp, glu_mm). Không có đề xuất danh mục mới. Ca không có ảnh da/ảnh mắt (mắt đỏ không phải tổn thương da; ảnh mô tả bằng chữ)."
+ ]
+}
