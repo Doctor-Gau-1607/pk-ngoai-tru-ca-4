@@ -1,0 +1,608 @@
+{
+ "ma_ca": "TT-0303",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-17)",
+ "benh": "TT_nghien_thuoc_la_tu_van_cai",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Nghiện thuốc lá (tư vấn cai)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh phổi/tim do thuốc lá"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Thị Thu",
+  "tuoi": 35,
+  "gioi": "Nữ",
+  "nghe": "Nông dân",
+  "can_nang": 52,
+  "chieu_cao": 154,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, chăm chỉ, nói chậm, hơi ngại nói chuyện mình hút thuốc vì ở quê ít phụ nữ hút. Thương hai con nhỏ. Dễ lo khi nghe tin xấu trong nhà.",
+  "kieu_nhieu": "Hợp tác tốt: trả lời đủ ý khi được hỏi, nhớ tên thuốc và ngày giờ. Chỉ không tự nói ra nỗi sợ ung thư và cảm giác thất bại.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#1d1612",
+   "kieuToc": "bui",
+   "ao": "#8a6f9e",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Ho buổi sáng, tức ngực sau đám giỗ, muốn khám phổi và hỏi cách bỏ thuốc lá",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Nguyễn Thị Thu, 35 tuổi, làm ruộng. Đến vì ho buổi sáng và tức ngực sau đám giỗ, muốn khám phổi, tiện hỏi cách bỏ thuốc lá. Sinh hiệu: HA 112/72 mmHg, mạch 78 l/p, nhiệt độ 36,8 °C, SpO2 98%, cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Chị Thu chỉ được trấn an 'phổi bình thường' rồi cho về, không có kế hoạch cai, không thuốc, không hẹn tái khám. Hai lần tự bỏ ngang trước đây của chị đều thất bại, lần này không có gì khác: chị nhiều khả năng tiếp tục hút khoảng 10 điếu mỗi ngày, ho buổi sáng vẫn còn, nỗi sợ ung thư không được gỡ. Bằng chứng cho thấy phối hợp hỗ trợ hành vi và thuốc mới là cách hiệu quả nhất (WHO 2024 khuyến cáo 8; USPSTF 2021, Grade A).",
+    "chuyen_tuyen": "Chị Thu bị chuyển lên bệnh viện tỉnh để 'chụp CT phổi cho chắc'. Chị mất cả ngày công ngoài ruộng và tiền đi lại, trong khi CT ngực liều thấp chỉ dành cho người 50–80 tuổi có từ 20 gói-năm trở lên, còn chị 35 tuổi, khoảng 7 gói-năm (GOLD 2026, mục Leveraging lung cancer imaging). Chị về vẫn chưa được kê thuốc cai nào, nên nguy cơ hút lại gần như nguyên vẹn.",
+    "nhap_vien": "Chị Thu nhập viện 'để cai thuốc', trong khi chị tỉnh táo, sinh hiệu ổn, phổi bình thường và việc cai chữa được ở ngoại trú (WHO 2024 khuyến cáo 2, 4). Chị nằm viện bỏ dở việc đồng áng, tốn chi phí, rồi về nhà lại gặp đúng những lúc hay hút: nghỉ giải lao ngoài ruộng, uống bia, chồng hút bên cạnh. Việc cần làm là kế hoạch cai và thuốc ngay tại phòng khám."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy bữa nay tôi ho buổi sáng, hôm đám giỗ ăn xong còn tức ngực nữa. Tôi hút thuốc lâu rồi, muốn khám phổi coi có sao không, với lại muốn bỏ thuốc.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "112/72",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chị Thu 35 tuổi, làm ruộng. Ba hôm nay thấy ho buổi sáng và tức ngực sau đám giỗ nhà chồng. Chị muốn bác sĩ khám phổi coi có bệnh gì không, tiện hỏi cách bỏ thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho khạc ít đờm trắng mỗi sáng khoảng 2 năm nay, gần đây ho nhiều hơn. Không khó thở khi gánh lúa, không khò khè, không ho ra máu, không sốt, không đổ mồ hôi đêm, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng hô hấp, loại trừ dấu hiệu báo động"
+    },
+    {
+     "id": "tuc_nguc",
+     "noi_dung": "Bữa giỗ ăn nhiều tôm, nghêu, uống vài ly bia, hút thêm khoảng 15 điếu. Tối đó nóng rát sau xương ức, ợ chua, hết sau chừng 1 giờ. Không đau khi gắng sức, không lan lên cổ hay tay, không nghỉ thì đỡ. Ăn hải sản không ngứa, không nổi mề đay, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau ngực và loại trừ dị ứng hải sản"
+    },
+    {
+     "id": "hut_thuoc",
+     "noi_dung": "Hút thuốc điếu từ năm 21 tuổi, 10 điếu mỗi ngày: khoảng 14 năm, 7 gói-năm. Không hút thuốc lào, không dùng thuốc lá điện tử.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng và thời gian hút"
+    },
+    {
+     "id": "phu_thuoc",
+     "noi_dung": "Điếu đầu hút trong vòng 20 phút sau khi thức dậy. Hay hút lúc nghỉ giải lao ngoài ruộng, sau ăn, khi uống bia, khi bực mình. Có lần bỏ vài ngày thì bực bội, thèm, khó ngủ, ăn nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức phụ thuộc và hội chứng cai"
+    },
+    {
+     "id": "bo_truoc",
+     "noi_dung": "Bỏ hai lần. Lần 1: bỏ trong thai kỳ con út, hút lại khi con 2 tháng tuổi vì stress. Lần 2: bỏ ngang 2 tuần, hút lại sau chầu bia. Chưa dùng thuốc cai nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử cố cai"
+    },
+    {
+     "id": "dong_luc",
+     "noi_dung": "Chị muốn bỏ trong tháng này vì hai con còn nhỏ. Chồng cũng hút, hay hút trong nhà và cạnh con. Chị sợ bị thèm lúc nghỉ ngoài ruộng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sẵn sàng cai, môi trường hút thuốc"
+    },
+    {
+     "id": "thai_kinh",
+     "noi_dung": "Kinh đều, kỳ kinh cuối cách 12 ngày. Đặt vòng tránh thai 3 năm nay. Con út 4 tuổi, đã cai sữa, hiện không cho con bú.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không mang thai, không cho con bú trước khi dùng thuốc cai"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không hen, lao, bệnh tim, động kinh, không rối loạn ăn uống, không bệnh tâm thần, không dùng thuốc nào. Uống bia chỉ dịp giỗ, tết. Phun thuốc trừ sâu 2–3 lần mỗi vụ, có đeo khẩu trang vải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chống chỉ định thuốc cai, tiền sử"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Ngủ được, ăn được, vẫn vui, không buồn chán, không nghĩ đến chuyện tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tâm trạng nền"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật: chú ruột chị cũng hút thuốc lâu năm, mất vì ung thư phổi cách đây 2 tháng, ở tuổi 58. Trong đám giỗ có người nói 'hút như con Thu cũng sẽ như chú'. Chị sợ mình mắc ung thư phổi, mất ngủ vài đêm nhưng không dám nói, sợ nghe kết quả xấu.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo điều gì nhất, vì sao hôm nay quyết định đi khám, trong nhà có ai bệnh phổi, hoặc hỏi sợ bệnh gì.",
+     "y": "Động cơ thật: sợ mắc ung thư"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, BMI 21,9. Da niêm hồng, đầu ngón tay 2–3 bên phải ố vàng, không ngón tay dùi trống, không xanh tím.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng hơi đỏ nhẹ, răng ố vàng, không amiđan to, không khối ở cổ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Lồng ngực cân đối, rì rào phế nang êm hai phế trường, không ran. Không co kéo cơ hô hấp.",
+     "k": 1,
+     "hien": "Thở 18 l/p, đều, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn thượng vị không đau, gan lách không to.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tỉnh táo, hợp tác, khí sắc bình thường, lo lắng nhẹ về chuyện phổi. Không có ý tưởng tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ho_hap_ky": {
+     "v": "u",
+     "r": "FEV1/FVC 0,84; FEV1 94% giá trị dự đoán. Không có rối loạn thông khí tắc nghẽn.",
+     "n": "Ho buổi sáng 2 năm kèm hút thuốc: nên cân nhắc đo hô hấp ký (GOLD 2026 mục Diagnosis); tắc nghẽn khi FEV1/FVC sau giãn phế quản < 0,7. Hữu ích để trấn an và để làm mốc khi chị cai."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim phổi bình thường.",
+     "n": "Chấp nhận để trấn an người đang sợ ung thư. Tài liệu đã tải không có khuyến cáo chụp X-quang thường quy cho người hút thuốc đến cai."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "Chị có vòng, kinh đều nên chưa bắt buộc; chấp nhận vì thuốc cai chỉ dành cho người không mang thai (USPSTF 2021; WHO 2024 Phụ lục 2)."
+    },
+    "ecg": {
+     "n": "Không triệu chứng tim, 35 tuổi; tài liệu đã tải không đòi điện tim trước khi dùng thuốc cai (NRT chỉ thận trọng sau nhồi máu cơ tim, đột quỵ: GOLD 2026 Phụ lục 3)."
+    },
+    "ct_nguc": {
+     "n": "CT ngực liều thấp hằng năm chỉ khuyến cáo cho 50–80 tuổi, từ 20 gói-năm (USPSTF theo GOLD 2026, mục Leveraging lung cancer imaging). Chị 35 tuổi, 7 gói-năm."
+    },
+    "ctm": {
+     "n": "Không có chỉ định: không sốt, không sụt cân, không thiếu máu trên lâm sàng; không liên quan lựa chọn thuốc cai."
+    },
+    "xpert": {
+     "n": "Ho nhiều năm gắn với hút thuốc, không sốt, không sụt cân, không ho máu. Tiêu chuẩn làm Xpert cho trường hợp này không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Lệ thuộc nicotin (nghiện thuốc lá điếu), đang hút 10 điếu/ngày, khoảng 7 gói-năm, có ho buổi sáng do hút thuốc, đã sẵn sàng cai",
+     "ok": 1,
+     "n": "Hút hằng ngày từ năm 21 tuổi, điếu đầu trong 20 phút sau thức dậy, hội chứng cai khi bỏ, hai lần cai thất bại: ICD-11 6C4A.2 (mất kiểm soát, hút ưu tiên hơn việc khác, đặc điểm sinh lý như hội chứng cai; thường kéo dài ≥ 12 tháng: WHO ICD-11 CDDR 2024 tr. 447, 463–464); hút trong 30 phút sau thức dậy là một chỉ dấu phụ thuộc cao (GOLD 2026, mục Smoking cessation)."
+    },
+    {
+     "t": "Bệnh phổi do thuốc lá (COPD, viêm phế quản mạn)",
+     "n": "Ho 2 năm nhưng không khó thở, phổi sạch, FEV1/FVC 0,84 (GOLD 2026: tắc nghẽn khi < 0,7). Chưa đủ cho COPD; ho này là hậu quả của hút thuốc, cải thiện khi bỏ (GOLD 2026, mục Smoking cessation)."
+    },
+    {
+     "t": "Ung thư phổi",
+     "n": "Không ho máu, sụt cân, sốt kéo dài; X-quang bình thường; 35 tuổi, 7 gói-năm, ngoài nhóm tầm soát LDCT (GOLD 2026). Không thay thế được lời dặn quay lại nếu có dấu hiệu mới."
+    },
+    {
+     "t": "Bệnh tim do thuốc lá (bệnh mạch vành mạn)",
+     "n": "Đau nóng rát sau ăn, không liên quan gắng sức, hết không cần nghỉ: điểm triệu chứng 0 theo bảng ESC 2024 CCS (tr. 3439: bóp nghẹt sau xương ức, tăng khi gắng sức, đỡ khi nghỉ). Tim bình thường."
+    },
+    {
+     "t": "Tức ngực do ợ nóng sau bữa tiệc nhiều hải sản, bia",
+     "n": "Nóng rát sau xương ức, ợ chua, sau bữa ăn nhiều, tự hết. Tiêu chuẩn riêng không có trong tài liệu đã tải; không cần điều trị thêm, hẹn nhắc nếu tái diễn."
+    },
+    {
+     "t": "Dị ứng hải sản",
+     "n": "Không ngứa, mề đay, phù môi, khó thở sau ăn."
+    },
+    {
+     "t": "Trầm cảm, lo âu đi kèm",
+     "n": "Ngủ, ăn bình thường, không mất hứng thú; chưa đủ ≥ 2 tuần khí sắc trầm (QĐ 2058/2020 Bài 20 mục 3.1.1, tr. 119). WHO 2024 Phụ lục 2: người có bệnh tâm thần dễ tái nghiện hơn, nên hỏi từ đầu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Khuyên dứt khoát bỏ thuốc, gắn với nỗi lo của chị (sức khỏe phổi, hai con nhỏ)",
+     "v": "c",
+     "n": "Tư vấn ngắn 30 giây–3 phút cho mọi người dùng thuốc lá (WHO 2024 khuyến cáo 1, mạnh); lời khuyên 5A: Hỏi, Khuyên, Đánh giá, Hỗ trợ, Sắp xếp (QĐ 2767/2023 mục 2.1.2a; USPSTF 2021)."
+    },
+    {
+     "t": "Hỗ trợ hành vi chuyên sâu: đặt ngày bỏ trong 1–2 tuần tới, liệt kê tình huống dễ hút (giải lao ngoài ruộng, bia, bực mình), kế hoạch đối phó, nhờ chồng không hút trong nhà; gợi ý nhắn tin hỗ trợ",
+     "v": "c",
+     "n": "Hỗ trợ hành vi chuyên sâu cho mọi người muốn bỏ (WHO 2024 khuyến cáo 2, mạnh); nhắn tin là bổ trợ (khuyến cáo 3, có điều kiện); USPSTF 2021: ≥ 4 buổi, 90–300 phút tiếp xúc. Cách giúp chồng cùng bỏ: không có trong tài liệu đã tải. Mốc 1–2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Dùng thuốc hỗ trợ cai: varenicline HOẶC thuốc thay thế nicotin phối hợp (miếng dán + kẹo nhai 2 mg)",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 4 (mạnh): varenicline, NRT, bupropion đều là đầu tay, NRT phối hợp là một lựa chọn; khuyến cáo 8: phối hợp thuốc và hành vi. Varenicline và NRT phối hợp chưa thấy khác biệt tỉ lệ bỏ (RR 1,02; mục 3.3.3.3). Liều theo QĐ 4235/2012 Bảng 9.4 và QĐ 2767/2023 mục 2.1.2b. Hai cách đều đúng, không dùng chung."
+    },
+    {
+     "t": "Bupropion thay thế (không có chống chỉ định ở chị)",
+     "v": "a",
+     "n": "Đầu tay theo WHO 2024 khuyến cáo 4. Chống chỉ định: động kinh, rối loạn tâm thần, rối loạn ăn uống, dùng IMAO, đang cai rượu, suy gan nặng (QĐ 2767/2023 mục 2.1.2b); chị không có. Chấp nhận, nhưng chọn varenicline hoặc NRT trước."
+    },
+    {
+     "t": "Xác nhận không mang thai, không cho con bú trước khi kê thuốc",
+     "v": "c",
+     "n": "Người mang thai không kê thuốc cai thường quy, chỉ hỗ trợ hành vi (WHO 2024 Phụ lục 2; USPSTF 2021: thuốc ở thai kỳ 'I'). Que thử thai chấp nhận."
+    },
+    {
+     "t": "Trấn an có cơ sở: khám phổi, đo hô hấp ký, X-quang ngực; giải thích vì sao CT ngực không cần",
+     "v": "c",
+     "n": "Gỡ đúng lo lắng thật (ung thư phổi). Hô hấp ký: GOLD 2026 mục Diagnosis. CT liều thấp chỉ cho 50–80 tuổi, ≥ 20 gói-năm (GOLD 2026)."
+    },
+    {
+     "t": "Chụp CT ngực liều thấp tầm soát ung thư phổi",
+     "v": "w",
+     "n": "Ngoài đối tượng khuyến cáo (GOLD 2026, trích USPSTF); tốn kém, không giúp cai thuốc."
+    },
+    {
+     "t": "Khuyên chuyển sang thuốc lá điện tử để cai",
+     "v": "w",
+     "n": "USPSTF 2021: chưa đủ bằng chứng (I); Canadian Task Force 2025: có điều kiện không khuyến cáo; tác hại lâu dài chưa rõ (GOLD 2026 Phụ lục 3)."
+    },
+    {
+     "t": "Châm cứu, thôi miên, thuốc nam để cai",
+     "v": "w",
+     "n": "Canadian Task Force 2025: không khuyến cáo châm cứu, St John's wort; WHO 2024 khuyến cáo 9: chưa đủ bằng chứng; nếu chị vẫn dùng thì vẫn phải kèm hỗ trợ hành vi và thuốc."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần (đúng ngày bắt đầu cai) và dặn gọi sớm nếu thèm dữ dội, tác dụng phụ",
+     "v": "c",
+     "n": "Sắp xếp theo dõi là bước thứ 5 của 5A (QĐ 2767/2023 mục 2.1.2a; USPSTF 2021). Mốc 2 tuần là lựa chọn của ca; mốc cụ thể trong tài liệu đã tải: không có."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Lệ thuộc nicotin (nghiện thuốc lá điếu), mức phụ thuộc trung bình–cao, đang hút, 10 điếu/ngày, 7 gói-năm, sẵn sàng cai",
+     "Ho buổi sáng do hút thuốc, không có tắc nghẽn đường thở (FEV1/FVC 0,84)",
+     "Lo sợ ung thư phổi (động cơ thật), chưa có bằng chứng bệnh phổi hay tim",
+     "Tức ngực nóng rát sau bữa tiệc hải sản, bia: nghĩ ợ nóng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: lý do khám, tính chất ho, triệu chứng báo động, lượng và thời gian hút, mức phụ thuộc, các lần cai trước, sẵn sàng cai, thai kỳ, chống chỉ định thuốc, tâm trạng, rồi hỏi mối lo thật. Hỏi thêm 'chị lo điều gì nhất' mới ra chuyện chú ruột mất vì ung thư phổi.",
+     "Chẩn đoán lệ thuộc nicotin: mất kiểm soát hút, hút ưu tiên hơn các việc khác, có hội chứng cai, kéo dài ≥ 12 tháng (ICD-11 6C4A.2, WHO 2024 CDDR tr. 463–464). Chỉ dấu phụ thuộc: điếu đầu trong 30 phút sau thức dậy (GOLD 2026).",
+     "Khám phổi và tim bình thường, hô hấp ký bình thường, X-quang bình thường: loại trừ COPD (GOLD 2026: FEV1/FVC < 0,7) và dấu hiệu bệnh phổi rõ. CT ngực không cần (GOLD 2026).",
+     "Tức ngực: nóng rát sau ăn, không liên quan gắng sức, nên không phải đau thắt ngực điển hình (ESC 2024 CCS tr. 3439). Phần điều trị ợ nóng: không có trong tài liệu đã tải.",
+     "Bẫy duy nhất: lời khai là ho và tức ngực, mong muốn thật là được trấn an về ung thư. Nếu chỉ kê thuốc cai mà không gỡ nỗi sợ, chị khó giữ động lực."
+    ],
+    "phan_tich_xu_tri": [
+     "Gói hành vi + thuốc, hẹn tái khám: tư vấn ngắn (WHO 2024 khuyến cáo 1), hỗ trợ chuyên sâu (khuyến cáo 2), phối hợp thuốc và hành vi (khuyến cáo 8); USPSTF 2021 Grade A.",
+     "Thuốc đầu tay: varenicline, NRT hoặc bupropion (WHO 2024 khuyến cáo 4); NRT phối hợp ngang varenicline (RR 1,02). Chọn varenicline vì chị chưa dùng thuốc và hút ≥ 10 điếu; NRT phối hợp là cách thay thế khi chị ngại thuốc uống.",
+     "Chống chỉ định bupropion (động kinh, rối loạn tâm thần, rối loạn ăn uống, IMAO, cai rượu, suy gan nặng: QĐ 2767/2023 mục 2.1.2b) đều không có. Varenicline: thận trọng khi thanh thải creatinin < 30 mL/phút (QĐ 2767/2023); chị không có bệnh thận.",
+     "Không thuốc lá điện tử (USPSTF 2021 'I'; Canadian Task Force 2025), không CT, không châm cứu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Lựa chọn 1: varenicline",
+      "ham_luong": "0,5 mg và 1 mg",
+      "lieu": "Ngày 1–3: 0,5 mg × 1 lần/ngày buổi sáng; ngày 4–7: 0,5 mg × 2 lần/ngày; tuần 2–12: 1 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và chiều",
+      "so_ngay": "12 tuần, có thể kéo dài đến 6 tháng",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4 (tr. 62) và QĐ 2767/2023 mục 2.1.2b ghi cùng tổng liều (0,5 mg/ngày, 1 mg/ngày, 2 mg/ngày). Tác dụng phụ: buồn nôn, rối loạn giấc ngủ, ác mộng; trầm cảm, đổi hành vi, ý định tự sát được ghi ở QĐ 4235 (WHO 2024: không thấy tăng nguy cơ trầm cảm, ý tưởng tự sát). Đặt ngày ngừng hút trong tuần đầu dùng thuốc; mốc ngày chính xác: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Lựa chọn 2 (thay cho lựa chọn 1): miếng dán nicotin",
+      "ham_luong": "7, 14, 21 mg/24 giờ",
+      "lieu": "21 mg/ngày × 6 tuần, 14 mg/ngày × 2 tuần, 7 mg/ngày × 2 tuần (QĐ 4235/2012 Bảng 9.4)",
+      "duong": "Dán ngoài da",
+      "thoi_diem": "Dán một miếng mỗi sáng, đổi chỗ dán",
+      "so_ngay": "10 tuần theo QĐ 4235/2012; thông thường 2–4 tháng, có thể dài hơn theo QĐ 2767/2023 mục 2.1.2b",
+      "ghi_chu": "Tác dụng phụ: kích ứng da, đau đầu, mất ngủ, buồn nôn (QĐ 4235 Bảng 9.4; QĐ 2767). Chống chỉ định tương đối: nhồi máu cơ tim mới (QĐ 2767 mục 2.1.2b). Liều theo số điếu/ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Lựa chọn 2 (kèm miếng dán): kẹo nhai nicotin",
+      "ham_luong": "2 mg",
+      "lieu": "2–4 mg mỗi 1–8 giờ khi thèm, rồi giảm dần",
+      "duong": "Nhai chậm, ngậm giữa má và lợi",
+      "thoi_diem": "Khi thèm thuốc mạnh",
+      "so_ngay": "Giảm dần trong thời gian dùng miếng dán",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4; viên nhai 2 mg: QĐ 2131/2026 (mục cai thuốc lá, tr. 41); WHO 2024 khuyến cáo 4 (miếng dán + dạng tác dụng ngắn). Không dùng chung với varenicline."
+     }
+    ],
+    "dan_do": [
+     "Chị có nghe tiếng 'ung thư' mà hoảng, nhưng phổi chị hiện bình thường: đo hơi thở, chụp X-quang đều tốt. Bỏ thuốc sớm lúc này là cách bảo vệ phổi tốt nhất; ho buổi sáng thường đỡ khi ngưng hút (GOLD 2026 mục Smoking cessation).",
+     "Chọn ngày bỏ trong 1–2 tuần tới (mốc của ca, tài liệu đã tải không nêu mốc cụ thể), nói trước với chồng và nhờ anh không hút trong nhà, trước mặt con. Viết ra lúc hay hút (giải lao ngoài ruộng, sau ăn, khi uống bia) và việc thay thế (uống nước, nhai kẹo nicotin).",
+     "Uống thuốc đều theo đơn. Gọi phòng khám nếu buồn nôn nhiều, mất ngủ, ác mộng nhiều, buồn chán hay có ý nghĩ tự làm hại mình (QĐ 4235 Bảng 9.4; WHO 2024).",
+     "Ợ nóng sau bữa tiệc: ăn nhẹ, bớt bia; quay lại nếu đau tái diễn khi gắng sức, lan lên cổ, tay, hay đi kèm khó thở.",
+     "Quay lại sau 2 tuần (mốc của ca; 5A bước Sắp xếp: QĐ 2767/2023 mục 2.1.2a), hoặc sớm hơn nếu ho ra máu, sụt cân, khó thở mới xuất hiện."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Tái khám sau 3 tuần (hẹn 2 tuần, lỡ vì gặt lúa). Chị Thu nói đã hút lại thuốc, ho buổi sáng nhiều hơn. Sinh hiệu: HA 116/74 mmHg, mạch 84 l/p, nhiệt độ 36,8 °C, SpO2 98%, cân nặng 53 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Chị Thu được an ủi 'hút lại là thường' rồi cho về, không đổi thuốc, không đặt ngày cai mới, không hẹn lại. Chị vốn đã nghĩ 'chắc tôi hết cách', nên nhiều khả năng không quay lại và tiếp tục hút 15 điếu mỗi ngày. Bỏ thuốc cần nhiều lần thử và hỗ trợ liên tục (WHO 2024 mục 1, khuyến cáo 2).",
+    "chuyen_tuyen": "Chị Thu bị chuyển sang bệnh viện hoặc khoa tâm thần 'vì buồn và lo sau khi dùng thuốc'. Chị chỉ buồn khoảng 1 tuần, còn hứng thú, không có ý nghĩ tự hại, chưa đủ chẩn đoán trầm cảm (QĐ 2058/2020 Bài 20 mục 3.1.1). Chị mất thêm vài ngày ngoài ruộng giữa lúc gặt gấp, thấy mình bị coi như bệnh nặng, và vẫn chưa có kế hoạch cai thuốc.",
+    "nhap_vien": "Chị Thu nhập viện để 'theo dõi tác dụng phụ thuốc cai', dù chỉ có buồn nôn, ác mộng đã hết sau khi ngưng thuốc, sinh hiệu ổn, không nguy cơ tự hại (WHO 2024 mục 3.3.3.3). Chị tốn kém, bỏ dở việc gặt lúa, rồi về nhà vẫn gặp đúng những tình huống hay hút."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi bỏ được mấy bữa rồi hút lại. Giờ còn hút nhiều hơn, ho buổi sáng cũng nhiều hơn. Tôi ngại quá, chắc thuốc không hợp với tôi.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "116/74",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "trieu_chung2",
+     "noi_dung": "Chị bỏ thuốc được 5 ngày rồi hút lại. Giờ hút khoảng 15 điếu mỗi ngày, nhiều hơn trước. Điếu đầu hút ngay khi thức dậy, trong vòng 5 phút. Ho buổi sáng nhiều hơn, vẫn ít đờm trắng, không sốt, không ho máu, không khó thở.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tái nghiện, hút nhiều hơn, ho nhiều hơn"
+    },
+    {
+     "id": "thuoc_da_dung",
+     "noi_dung": "Chị uống varenicline đều 12 ngày thì tự ngưng. Buồn nôn mỗi sáng, ác mộng, ngủ chập chờn. Còn thuốc nhưng không dám uống tiếp. Không có ý nghĩ tự hại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dùng thuốc, tác dụng phụ, lý do ngưng"
+    },
+    {
+     "id": "tinh_huong",
+     "noi_dung": "Lúa chín sớm, gặt gấp, giá thấp, hai vợ chồng cãi nhau. Chồng vẫn hút trong nhà. Tối đó chị uống bia rồi hút lại. Sau đó hút liên tục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tình huống kích hoạt tái nghiện"
+    },
+    {
+     "id": "tam_trang2",
+     "noi_dung": "Khoảng 1 tuần nay buồn, hay lo, ngủ kém. Vẫn ăn được, vẫn ra ruộng, vẫn thích chơi với con. Không mất hứng thú, không thấy mình vô dụng, không nghĩ đến chuyện tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khí sắc, loại trừ giai đoạn trầm cảm"
+    },
+    {
+     "id": "thai_kinh2",
+     "noi_dung": "Kinh đều, kỳ cuối cách 9 ngày. Vẫn có vòng, không mang thai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không mang thai trước khi đổi thuốc"
+    },
+    {
+     "id": "that_bai",
+     "noi_dung": "Chị thấy xấu hổ vì đã hứa mà không làm được, nghĩ 'thuốc cũng không giúp, chắc tôi hết cách'. Định không quay lại, chỉ đến vì nhớ lời dặn hẹn.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị nghĩ gì về chuyện hút lại, có định tiếp tục cố hay không, hoặc nói điều gì khiến chị khó quay lại.",
+     "y": "Cảm giác thất bại, nguy cơ bỏ cuộc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt, cân nặng 53 kg (tăng 1 kg). Da niêm hồng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm hai phế trường, không ran. Không co kéo.",
+     "k": 1,
+     "hien": "Thở 18 l/p, đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Tỉnh táo, hợp tác, khí sắc hơi trầm, lo lắng về chuyện thất bại, tư duy bình thường. Không có ý tưởng tự hại, không hoảng loạn.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ho_hap_ky": {
+     "n": "Đã đo ở lượt 1: FEV1/FVC 0,84. Ho nặng hơn khi hút nhiều hơn, không có dấu hiệu mới; chưa cần đo lại."
+    },
+    "cxr": {
+     "n": "X-quang ở lượt 1 bình thường, chưa có triệu chứng mới (ho máu, sụt cân, sốt)."
+    },
+    "ctm": {
+     "n": "Không sốt, không dấu hiệu nhiễm trùng, không liên quan lựa chọn thuốc cai."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Lệ thuộc nicotin, tái nghiện sau lần cai thứ ba (dùng varenicline 12 ngày, ngưng vì tác dụng phụ và stress), hút 15 điếu/ngày, ho buổi sáng nặng hơn do hút nhiều hơn",
+     "ok": 1,
+     "n": "Lệ thuộc là bệnh mạn thường cần nhiều lần can thiệp và nhiều lần thử bỏ (WHO 2024 mục 1, Giới thiệu); người có dấu hiệu tâm thần dễ tái nghiện nên cần hỗ trợ lâu và mạnh hơn (WHO 2024 Phụ lục 2). Tái nghiện sau chầu bia, cãi vã, chồng hút trong nhà."
+    },
+    {
+     "t": "Giai đoạn trầm cảm",
+     "n": "Khí sắc hơi trầm khoảng 1 tuần, còn hứng thú, không có ý nghĩ tự hại; chẩn đoán cần ≥ 2 tuần (QĐ 2058/2020 Bài 20 mục 3.1.1, tr. 119). Vẫn theo dõi khí sắc ở lần sau."
+    },
+    {
+     "t": "Tác dụng phụ thần kinh tâm thần nặng của varenicline",
+     "n": "WHO 2024 mục 3.3.3.3: varenicline không liên quan tăng nguy cơ trầm cảm, ý tưởng tự sát hay biến cố tâm thần nặng. Chị chỉ có buồn nôn, ác mộng, mất ngủ (phổ biến: buồn nôn RR 2,61; mất ngủ RR 1,37; mơ bất thường RR 1,82)."
+    },
+    {
+     "t": "Bệnh phổi mới (viêm phổi, COPD, ung thư phổi) hoặc bệnh tim",
+     "n": "Không sốt, ho máu, sụt cân, khó thở; phổi sạch; hô hấp ký, X-quang lượt 1 bình thường (GOLD 2026)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi không phán xét về lần hút lại; nói rõ hút lại là chuyện thường gặp, không phải thất bại; khơi động lực để thử lại",
+     "v": "c",
+     "n": "Lệ thuộc nicotin cần nhiều lần can thiệp, nhiều lần thử (WHO 2024 mục 1); hỗ trợ hành vi chuyên sâu (khuyến cáo 2, mạnh). Cách khơi động lực cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đánh giá lại: tác dụng phụ từng triệu chứng, tâm trạng, ý nghĩ tự hại, thai kỳ, lượng hút, tình huống tái nghiện",
+     "v": "c",
+     "n": "Người có bệnh tâm thần cần theo dõi triệu chứng khi dùng thuốc (WHO 2024 Phụ lục 2); thuốc cai chỉ dùng cho người không mang thai (USPSTF 2021)."
+    },
+    {
+     "t": "Đặt ngày cai mới trong 1–2 tuần; tăng cường hỗ trợ hành vi (nhiều buổi, thêm nhắn tin hoặc điện thoại); nhờ chồng không hút trong nhà",
+     "v": "c",
+     "n": "Hành vi chuyên sâu, nhiều hình thức (WHO 2024 khuyến cáo 2); nhắn tin bổ trợ (khuyến cáo 3, có điều kiện); USPSTF 2021: ≥ 4 buổi, 90–300 phút. Mốc 1–2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Dùng thuốc lại: NRT phối hợp (miếng dán 21 mg + kẹo nhai 2 mg) HOẶC thử lại varenicline nếu chị muốn, chọn theo ý chị",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 4: cả hai đầu tay; không khác biệt rõ giữa varenicline và NRT phối hợp (RR 1,02), NRT phối hợp hơn NRT đơn (RR 1,25; mục 3.3.3.5). Chị ngưng varenicline vì buồn nôn và ác mộng nên NRT phối hợp là lựa chọn dễ chấp nhận hơn. Cách giảm tác dụng phụ varenicline (liều, thời điểm uống): không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm bupropion vào NRT hoặc varenicline",
+     "v": "a",
+     "n": "Có điều kiện khi đáp ứng chưa đủ với thuốc đầu tay (WHO 2024 khuyến cáo 5, độ chắc chắn thấp–vừa). Chị chưa dùng đủ liều đủ thời gian nên chưa cần; chấp nhận nếu sau đó vẫn thất bại."
+    },
+    {
+     "t": "Chụp lại X-quang hoặc CT ngực vì ho nặng hơn",
+     "v": "w",
+     "n": "Ho tăng theo lượng hút, không dấu báo động, X-quang lượt 1 bình thường; CT ngoài đối tượng tầm soát (GOLD 2026)."
+    },
+    {
+     "t": "Chuyển thuốc lá điện tử để 'giảm hại'",
+     "v": "w",
+     "n": "USPSTF 2021 (I), Canadian Task Force 2025: có điều kiện không khuyến cáo."
+    },
+    {
+     "t": "Hẹn tái khám sau 1–2 tuần, giữ liên lạc giữa hai lần khám",
+     "v": "c",
+     "n": "Tăng mức theo dõi khi tái nghiện: bước Sắp xếp của 5A (QĐ 2767/2023 mục 2.1.2a); hỗ trợ lâu hơn cho người có triệu chứng tâm thần (WHO 2024 Phụ lục 2). Mốc cụ thể: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Lệ thuộc nicotin, tái nghiện, đang hút 15 điếu/ngày",
+     "Ho buổi sáng nặng hơn do hút nhiều hơn, không có dấu hiệu bệnh phổi mới",
+     "Buồn, lo, mất ngủ ngắn ngày sau tái nghiện và tác dụng phụ thuốc, chưa đủ giai đoạn trầm cảm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: hút hiện nay, thuốc đã dùng, tác dụng phụ, tình huống tái nghiện, khí sắc, thai kỳ, rồi hỏi chị nghĩ gì về lần thất bại. Câu hỏi này mới lộ ý định bỏ cuộc.",
+     "Ho nặng hơn đi cùng hút nhiều hơn; phổi sạch, không sốt, ho máu, sụt cân, nên không phải bệnh mới (GOLD 2026 mục Smoking cessation: ngừng hút cải thiện triệu chứng).",
+     "Khí sắc hơi trầm 1 tuần, còn hứng thú, không tự hại: chưa đủ giai đoạn trầm cảm (QĐ 2058/2020 Bài 20 mục 3.1.1). Triệu chứng của chị phù hợp tác dụng phụ varenicline phổ biến (WHO 2024 mục 3.3.3.3), không phải biến cố tâm thần nặng."
+    ],
+    "phan_tich_xu_tri": [
+     "Nâng mức chăm sóc nhưng vẫn ở ngoại trú: thêm hỗ trợ hành vi nhiều hình thức, đổi thuốc theo dung nạp, theo dõi sát hơn (WHO 2024 khuyến cáo 2, 3, 4, 8).",
+     "Chọn NRT phối hợp thay varenicline vì chị ngưng thuốc do buồn nôn, ác mộng; hoặc dùng lại varenicline nếu chị muốn (WHO 2024 khuyến cáo 4). Hiệu quả tương đương (RR 1,02).",
+     "Bupropion chỉ thêm khi đáp ứng chưa đủ (WHO 2024 khuyến cáo 5, có điều kiện). Không chuyển viện, không nhập viện: chị ổn định, không có nguy cơ tự hại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Lựa chọn 1: miếng dán nicotin",
+      "ham_luong": "7, 14, 21 mg/24 giờ",
+      "lieu": "21 mg/ngày × 6 tuần, 14 mg/ngày × 2 tuần, 7 mg/ngày × 2 tuần (QĐ 4235/2012 Bảng 9.4)",
+      "duong": "Dán ngoài da",
+      "thoi_diem": "Mỗi sáng, đổi chỗ dán; bắt đầu vào ngày bỏ mới",
+      "so_ngay": "10 tuần theo QĐ 4235/2012; thông thường 2–4 tháng theo QĐ 2767/2023 mục 2.1.2b",
+      "ghi_chu": "Tác dụng phụ: kích ứng da, đau đầu, mất ngủ (QĐ 4235 Bảng 9.4). Chị có vòng, không mang thai, không cho con bú."
+     },
+     {
+      "thuoc": "Lựa chọn 1 (kèm miếng dán): kẹo nhai nicotin",
+      "ham_luong": "2 mg",
+      "lieu": "2–4 mg mỗi 1–8 giờ khi thèm, rồi giảm dần",
+      "duong": "Nhai chậm, ngậm giữa má và lợi",
+      "thoi_diem": "Khi thèm thuốc, nhất là lúc nghỉ giải lao ngoài ruộng",
+      "so_ngay": "Giảm dần trong thời gian dùng miếng dán",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4; QĐ 2131/2026 (kẹo 2 mg). Không dùng chung với varenicline."
+     },
+     {
+      "thuoc": "Lựa chọn 2 (thay cho lựa chọn 1): varenicline dùng lại",
+      "ham_luong": "0,5 mg và 1 mg",
+      "lieu": "Ngày 1–3: 0,5 mg sáng; ngày 4–7: 0,5 mg × 2 lần; tuần 2–12: 1 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và chiều",
+      "so_ngay": "12 tuần, có thể đến 6 tháng",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4; QĐ 2767/2023 mục 2.1.2b. Chị từng buồn nôn, ác mộng; cách giảm tác dụng phụ (hạ liều, uống cùng thức ăn): không có trong tài liệu đã tải. Chỉ dùng nếu chị chọn."
+     }
+    ],
+    "dan_do": [
+     "Hút lại sau 5 ngày không có nghĩa chị yếu đuối: bỏ thuốc thường phải thử nhiều lần mới được, và mỗi lần đều học thêm điều gì dễ làm chị hút lại (WHO 2024 mục 1).",
+     "Đặt ngày bỏ mới trong 1–2 tuần (mốc của ca, tài liệu đã tải không nêu mốc cụ thể). Bia, cãi nhau, thấy chồng hút là ba lúc dễ tái nghiện: chọn trước việc làm thay (rời chỗ đó, nhai kẹo nicotin, gọi phòng khám).",
+     "Nếu buồn kéo dài trên 2 tuần, mất hứng thú, ngủ rất kém, hoặc có ý nghĩ tự làm hại mình thì gọi hoặc đến ngay (QĐ 2058/2020 Bài 20).",
+     "Quay lại sau 1–2 tuần (5A bước Sắp xếp: QĐ 2767/2023 mục 2.1.2a). Ho máu, sụt cân, khó thở, sốt kéo dài thì đến sớm."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Thu đặt ngày bỏ mới, dùng NRT phối hợp, tái khám đều mỗi 1–2 tuần, chồng đồng ý không hút trong nhà. Sau 3 tháng chị không hút điếu nào, ho buổi sáng hết sau khoảng 1 tháng (GOLD 2026 mục Smoking cessation: bỏ thuốc cải thiện triệu chứng hằng ngày). Chị vẫn được dặn quay lại ngay nếu ho ra máu, sụt cân hoặc khó thở.",
+ "nhieu": [
+  "Bệnh nhân hợp tác tốt: không có nhiễu hành vi. Khó nằm ở chỗ động cơ thật (sợ ung thư) nằm dưới lời khai ho, tức ngực.",
+  "Tức ngực sau bữa hải sản và bia là tín hiệu nhiễu: chỉ là ợ nóng, không phải đau thắt ngực, không dị ứng."
+ ],
+ "bai_hoc_bien": [
+  "Người đi khám 'ho, tức ngực' có thể thật sự muốn được trấn an về ung thư: hỏi 'chị lo điều gì nhất' trước khi chỉ kê thuốc (WHO 2024 khuyến cáo 1, 2).",
+  "Cai thuốc lá là gói hành vi cộng thuốc, không phải một lời khuyên đơn thuần; tái nghiện là bước thường gặp, cần đổi kế hoạch chứ không đổ lỗi (WHO 2024 mục 1, khuyến cáo 8).",
+  "Trước khi kê thuốc cai: loại trừ thai kỳ, cho con bú và chống chỉ định bupropion (WHO 2024 Phụ lục 2; QĐ 2767/2023 mục 2.1.2b)."
+ ],
+ "diem_nho": [
+  "Ba nhóm đầu tay: varenicline, NRT (phối hợp miếng dán + dạng tác dụng ngắn), bupropion (WHO 2024 khuyến cáo 4); bupropion thêm vào khi đáp ứng chưa đủ (khuyến cáo 5).",
+  "Varenicline 0,5 mg/ngày × 3 ngày, 1 mg/ngày × 4 ngày, rồi 2 mg/ngày chia 2 lần × 12 tuần (QĐ 4235/2012 Bảng 9.4; QĐ 2767/2023 mục 2.1.2b).",
+  "Miếng dán nicotin 21 mg × 6 tuần, 14 mg × 2 tuần, 7 mg × 2 tuần (QĐ 4235/2012 Bảng 9.4).",
+  "CT ngực liều thấp: 50–80 tuổi, ≥ 20 gói-năm (USPSTF theo GOLD 2026). Thuốc lá điện tử không dùng để cai (USPSTF 2021 'I'; Canadian Task Force 2025)."
+ ],
+ "nguon": [
+  "WHO 2024 – WHO clinical treatment guideline for tobacco cessation in adults (TL-0572) – ĐÃ ĐỌC Tóm tắt khuyến cáo 1–5, 8, 9; mục 3.3.3 (varenicline, NRT, cytisine); Phụ lục 2 (người mang thai, bệnh tâm thần).",
+  "USPSTF 2021 – Interventions for tobacco smoking cessation in adults (TL-0589) – ĐÃ ĐỌC Recommendations (A, I), Implementation, Pharmacotherapy.",
+  "Canadian Task Force 2025 – Tobacco smoking cessation in adults (tltk-10000-ca, 10 Tâm thần cơ bản) – ĐÃ ĐỌC Bảng 1.",
+  "BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp (TL-0131) – ĐÃ ĐỌC bài BPTNMT mục 3.1, Bảng 9.4 (tr. 62).",
+  "BYT – QĐ 2767/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính (TL-0125) – ĐÃ ĐỌC mục 2.1.2 (5A, NRT, bupropion, varenicline).",
+  "BYT – QĐ 2131/QĐ-BYT 2026, Hướng dẫn chẩn đoán và điều trị COPD (tltk-10000-ca, 01 Hô hấp cấp tính) – ĐÃ ĐỌC mục điều trị không dùng thuốc: cai thuốc lá (tr. 41).",
+  "GOLD 2026 – Global Strategy for COPD (TL-0138) – ĐÃ ĐỌC mục Diagnosis, Screening and case-finding, Leveraging lung cancer imaging, Smoking cessation, Phụ lục 3.",
+  "WHO 2024 – ICD-11 CDDR (TL-0571) – ĐÃ ĐỌC 6C4A tr. 447; Substance dependence tr. 463–464.",
+  "ESC 2024 – Chronic coronary syndromes (TL-0304) – ĐÃ ĐỌC bảng điểm triệu chứng RF-CL (tr. 3439).",
+  "BYT – QĐ 2058/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp (tltk-10000-ca, 10 Tâm thần cơ bản) – ĐÃ ĐỌC Bài 20 mục 3.1.1 (tr. 119).",
+  "Không có trong tài liệu đã tải: điều trị ợ nóng, liều NRT theo số điếu/ngày, cách giảm tác dụng phụ varenicline và mốc ngày ngừng hút so với ngày bắt đầu thuốc, cách giúp người nhà cùng bỏ, tiêu chuẩn làm Xpert ở ho mạn của người hút thuốc, cytisine ở Việt Nam, giá thuốc."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-17): viết mới. Tài liệu đã đọc: TL-0572 (khuyến cáo 1–5, 8, 9; mục 3.3.3; Phụ lục 2), TL-0589, Canadian Task Force 2025 Bảng 1, TL-0131 Bảng 9.4, TL-0125 mục 2.1.2, QĐ 2131/2026 tr. 41, GOLD 2026 (TL-0138), TL-0571 6C4A, TL-0304 tr. 3439, QĐ 2058/2020 Bài 20. Thiếu tài liệu: xem mục cuối trường nguon.",
+  "Lệch nguồn về liều: QĐ 4235/2012 và QĐ 2767/2023 cùng tổng liều varenicline; thời gian NRT (10 tuần so với 2–4 tháng) và bupropion (tuần đầu 150 mg, 300 mg từ tuần 2 so với 150 mg 3 ngày rồi 2 lần/ngày) khác nhau. Ca ghi cả hai ở phần đơn thuốc, không chọn một bên; xem TT-0303_mau_thuan.md.",
+  "Ảnh da: không dùng, không có dấu hiệu da là khám then chốt. Âm thanh: tim bình thường AT-TIM-BT-NL-01, phổi AT-PHOI-BT-NL-01."
+ ]
+}
