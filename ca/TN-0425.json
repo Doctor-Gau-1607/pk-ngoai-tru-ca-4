@@ -1,0 +1,773 @@
+{
+ "ma_ca": "TN-0425",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TN_nang_than_don_thuan_tinh_co",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Nang thận đơn thuần / phát hiện tình cờ",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư thận",
+   "Áp xe"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Văn Bảy",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Nội trợ (nấu ăn, đi chợ, chăm vợ đau khớp)",
+  "can_nang": 56,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'ông'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, hay lo, nói nhiều và hay lạc đề; mắc cỡ khi nói chuyện đi tiểu, sợ bị coi là yếu, sợ phải mổ hay đeo ống. Thương vợ, ngại làm phiền con cháu.",
+  "kieu_nhieu": "Kể lể lộn xộn: nhảy từ chuyện đi chợ, bà nhà đau khớp, hàng xóm sang chuyện tờ phiếu siêu âm rồi quay lại. Chỉ nói 'dạo này hơi mệt, ngủ không sâu'. Chuyện tiểu đêm, són tiểu và cú ngã chỉ thú nhận khi được hỏi riêng, nhẹ nhàng.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#e3e0dc",
+   "kieuToc": "ngan",
+   "ao": "#6f8363",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Cầm phiếu siêu âm ghi nang thận, hỏi có phải ung thư không; dạo này hơi mệt",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, sinh hóa nền, tổng phân tích nước tiểu) và điện tim; không có X-quang, siêu âm, CT, nội soi và không làm xét nghiệm chuyên sâu (PSA...)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Nguyễn Văn Bảy, 78 tuổi, nội trợ, đến một mình, cầm tờ phiếu siêu âm bụng làm 10 ngày trước ở phòng siêu âm tư (kết luận ghi 'nang thận trái, theo dõi') và hỏi có phải ung thư không. Kể nhiều chuyện khác, nói dạo này hơi mệt. Sinh hiệu: HA 142/80 mmHg, mạch 72 l/p, nhiệt 36,6 °C, nhịp thở 18 l/p, SpO2 97%, cân nặng 56 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông Bảy bị chuyển lên bệnh viện tỉnh để chụp CT có cản quang 'cho chắc' về cái nang. Nang đã mô tả đơn thuần trên phiếu nên không cần CT hay MRI (Bosniak 2019 Bảng 4 và tr. 481; ACR 2018 mục 5; EAU RCC 2026 mục 3.5.7). Ông mất cả ngày đi lại, bỏ vợ đau khớp ở nhà, tốn tiền, trong khi việc cần làm ngay là đổi giờ uống thuốc lợi tiểu và hỏi chuyện đi tiểu ban đêm thì không ai làm. Tối đó ông vẫn dậy tiểu nhiều lần trong bóng tối.",
+    "nhap_vien": "Ông Bảy được giữ lại nằm viện 'theo dõi sau ngã' dù tỉnh, huyết động ổn, đi lại bình thường, không có chỉ định nhập viện. Ông ngại làm phiền con cháu, lo tốn tiền và bứt rứt vì xa nhà. Nguyên nhân gây tiểu đêm và ngã (giờ uống thuốc lợi tiểu, trà buổi tối) không được chỉnh, nên về nhà vẫn như cũ (EAU 2026 mục 5.1.2; ICOPE 2025 mục 4.2.5).",
+    "theo_doi": "Bác sĩ chỉ trấn an về cái nang rồi cho ông về, không hỏi về đi tiểu và thuốc. Ông thấy nhẹ lòng nhưng vẫn dậy tiểu 3–4 lần mỗi đêm trong bóng tối, tiếp tục giấu chuyện són tiểu. Tiểu đêm là yếu tố nguy cơ ngã ở người cao tuổi nên cú ngã thứ hai có thể xảy ra (ICOPE 2025 mục 4.2.5)."
+   },
+   "loi_mo": "Chào bác sĩ. Hồi sáng tôi đi chợ mua con cá, về nấu cho bà nhà, bà đau khớp đó bác sĩ. Mà con gái tôi bắt đi siêu âm, tờ giấy đây này, ghi cái gì nang thận. Ông hàng xóm nói bướu nước là ung thư, tôi lo quá. Dạo này tôi cũng hơi mệt, ngủ không sâu.",
+   "sinh_hieu": {
+    "mach": 72,
+    "ha": "142/80",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Con gái bắt ông đi siêu âm 'cho biết sức khỏe', phiếu ghi nang thận trái. Hàng xóm nói bướu nước là ung thư nên ông lo, ngủ không sâu, hơi mệt. Ông vừa kể vừa lạc sang chuyện bà đau khớp, chuyện đi chợ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "phieu_sa",
+     "noi_dung": "Phiếu siêu âm bụng (phòng siêu âm tư, 10 ngày trước, bác sĩ chẩn đoán hình ảnh ký): Thận trái cực dưới có nang 46 × 42 mm, tròn, thành mỏng, bờ đều, trống âm hoàn toàn, tăng âm phía sau, không vách, không vôi hóa, không thành phần đặc. Thận phải không có nang. Hai thận kích thước bình thường, nhu mô dày đều, không ứ nước, không sỏi. Bàng quang thành đều. Tuyến tiền liệt thể tích khoảng 42 mL. Không ghi nước tiểu tồn lưu. Kết luận trên phiếu chỉ ghi: 'Nang thận trái, theo dõi'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nội dung phiếu siêu âm bên ngoài"
+    },
+    {
+     "id": "khong_dau_hong",
+     "noi_dung": "Không đau hông lưng bên trái, không tiểu ra máu, nước tiểu không đục, không sốt, không rét run. Ăn uống như thường, không sụt cân (năm ngoái cũng 56–57 kg).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng của nang, loại trừ ung thư, nhiễm trùng, chảy máu nang"
+    },
+    {
+     "id": "dau_lung",
+     "noi_dung": "Đau mỏi lưng dưới 5–6 năm nay khi cúi hoặc đứng lâu, không lan xuống chân, không liên quan đi tiểu. Ông hay xoa lưng khi kể chuyện.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tieu_ngay",
+     "noi_dung": "Ban ngày tiểu khoảng 6–7 lần, dòng yếu hơn trước, phải đợi một lúc mới ra, hơi rặn, tiểu xong còn cảm giác chưa hết. Không buốt, không ra máu. Điền điểm IPSS cùng bác sĩ: tổng 15 điểm (mức vừa), trong đó tiểu đêm 4 điểm; chất lượng sống: 'không vui' (4 điểm).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng đường tiểu dưới và IPSS"
+    },
+    {
+     "id": "tieu_dem",
+     "noi_dung": "Vài tháng nay mỗi đêm dậy tiểu 3–4 lần, lượng nhiều. Hai, ba lần không kịp ra nhà vệ sinh nên són ra quần. Bà nhà ngủ phòng khác nên không biết. Ông xấu hổ 'đàn ông già mà són tiểu', sợ bị bảo phải mổ tuyến tiền liệt hay đeo ống.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng, nhẹ nhàng về đi tiểu ban đêm, số lần dậy tiểu, són hay rỉ nước tiểu, hoặc nói rằng chuyện này ở tuổi ông rất thường gặp. Hỏi chung 'đi tiểu bình thường không' thì ông nói 'bình thường'.",
+     "k": 1,
+     "y": "Tiểu đêm và són tiểu bị giấu"
+    },
+    {
+     "id": "te_nga",
+     "noi_dung": "Khoảng 10 ngày trước, 3 giờ sáng ông dậy đi tiểu vội, trượt ngồi sụp xuống sàn nhà vệ sinh ướt, đập mông và hông phải, bầm tím. Không ngất, không đập đầu, tự đứng dậy được, vẫn đi lại. Không dám kể cho con gái.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có bị ngã, trượt chân, choáng khi đứng dậy, hoặc hỏi vết bầm ở mông hông.",
+     "k": 1,
+     "y": "Té ngã ban đêm khi đi tiểu"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Tăng huyết áp khoảng 10 năm. Đang uống amlodipin 5 mg buổi sáng và indapamid SR 1,5 mg. Sáng lo nấu cơm cho bà nên hay quên, nhớ ra thì uống indapamid sau bữa cơm chiều, khoảng 6–7 giờ tối, đã vài tháng. Không uống thuốc nào khác.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì ông đưa tờ toa, đọc tên hai thuốc. Chỉ nói giờ uống indapamid khi bác sĩ hỏi giờ uống từng thuốc, hoặc thuốc lợi tiểu uống lúc nào.",
+     "k": 1,
+     "y": "Thuốc lợi tiểu uống buổi tối"
+    },
+    {
+     "id": "uong_nuoc",
+     "noi_dung": "Ban ngày ông uống ít nước vì sợ đi tiểu khi đi chợ. Chiều tối uống 2 ly trà đặc, ăn canh, và một ly nước lớn trước khi ngủ 'cho khỏi khát'. Không rượu, không thuốc lá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng và giờ uống nước"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không đái tháo đường, không bệnh tim, không sỏi thận, không đột quỵ, chưa mổ gì. Trong nhà không ai bị bệnh thận hay chạy thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, gia đình (loại trừ thận đa nang)"
+    },
+    {
+     "id": "phu_khac",
+     "noi_dung": "Chiều hơi phù mắt cá chân, sáng hết. Táo bón vài ngày một lần. Không ngáy to, không ngưng thở khi ngủ theo lời bà nhà. Không khát nhiều.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật: ông lấy tờ phiếu làm cớ. Mấy tháng nay khổ nhất là tiểu đêm, són tiểu và cú ngã, nhưng ngại nói, sợ bị coi là yếu, sợ phải mổ hoặc đeo ống, sợ con cái lo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ thú khi bác sĩ hỏi ông còn khó chịu chuyện gì khó nói ngoài tờ phiếu, hoặc nói rõ sẽ giữ kín và chuyện này rất thường gặp.",
+     "k": 1,
+     "y": "Động cơ thật: giấu triệu chứng vì ngại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Gầy vừa, 56 kg, BMI 21,3. Tỉnh, nói lộn xộn nhưng đúng người, thời gian, nơi chốn. Da niêm hồng, không khô, không phù mặt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 72 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 72 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Rì rào phế nang êm hai phổi, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối, gan lách không to, không sờ thấy thận.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đầy, vỗ không đau. Trên xương mu gõ trong, không sờ thấy cầu bàng quang.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Cơ thắt bình thường. Tuyến tiền liệt to nhẹ đến vừa, đối xứng, mật độ đàn hồi đều, mặt nhẵn, còn rãnh giữa, không nhân cứng, không đau. Găng không máu.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 144/80 mmHg, mạch 70. Đứng 1 phút: 140/80. Đứng 3 phút: 138/78. Giảm tối đa 6/2 mmHg, không choáng: không có hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Phù nhẹ ấn lõm mắt cá hai chân, không đau, bắp chân mềm.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cơ cạnh sống thắt lưng đau nhẹ khi cúi, Lasègue âm tính. Mông–hông phải có mảng bầm vàng xanh khoảng 7 × 5 cm đã nhạt, ấn đau nhẹ. Đi lại bình thường, xoay trong–ngoài và nâng thẳng chân hai bên không đau.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi chậm, bước ngắn, quay người ổn, đứng dậy khỏi ghế không cần vịn, nghiệm pháp kéo vững.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu mẫu mới vàng nhạt, trong, không máu.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 6,9 G/L · Hb 134 g/L · TC 226 G/L",
+     "bang": {
+      "wbc": 6.9,
+      "neu_pct": 62,
+      "lym_pct": 28,
+      "hgb": 134,
+      "hct": 40,
+      "plt": 226
+     },
+     "n": "Không thiếu máu, bạch cầu bình thường: không gợi ý nhiễm trùng nang (QĐ 3931/2015 Nang đơn thận mục 3a)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose 5,3 mmol/L",
+     "n": "Loại trừ đái tháo đường gây đa niệu; EAU 2026 mục 4.5 (que nước tiểu tìm đường niệu)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,2 mmol/L · Creatinin 98 µmol/L · eGFR 68 mL/ph/1,73m²",
+     "bang": {
+      "ure": 6.2,
+      "creat": 98,
+      "egfr": 68
+     },
+     "n": "QĐ 3931/2015 Nang đơn thận mục 3b: ure, creatinin; EAU LUTS 2026 mục 4.7: đánh giá chức năng thận khi nghi suy giảm."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 136 · K 3,8 · Cl 100 mmol/L",
+     "bang": {
+      "na": 136,
+      "k": 3.8,
+      "cl": 100
+     },
+     "n": "Đang dùng lợi tiểu ở người già: kiểm natri (AGS Beers 2023 Bảng 4: thuốc lợi tiểu có thể gây hạ natri)."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Tỷ trọng 1,008 · pH 6,0 · không hồng cầu, bạch cầu, nitrit, protein, glucose, ceton",
+     "bang": {
+      "u_sg": 1.008,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "QĐ 3931/2015 mục 3b: tìm hồng cầu, bạch cầu niệu; EAU LUTS 2026 mục 4.5: bắt buộc trong đánh giá LUTS."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 72 l/p, PR bình thường, không block, không thay đổi ST-T.",
+     "n": "Ngã ở người cao tuổi: đánh giá tim mạch (ICOPE 2025 mục 4.2.5); chấp nhận, không bắt buộc vì ngã do đi tiểu vội, không ngất."
+    },
+    "abdus": {
+     "n": "Cơ sở không có siêu âm. Phiếu siêu âm ngoài đã mô tả đủ đặc điểm nang đơn thuần (Bosniak 2019 Bảng 2, chú thích: siêu âm đủ cho Bosniak I). Làm lại cùng tuần không thêm thông tin."
+    },
+    "sa_tlt": {
+     "n": "Cơ sở không có siêu âm nên không đo được tồn lưu sau tiểu (EAU LUTS 2026 mục 4.8 khuyến cáo đo trong đánh giá LUTS). Thay thế: khám cầu bàng quang, hỏi triệu chứng, theo dõi."
+    },
+    "psa": {
+     "n": "Cơ sở không có. EAU LUTS 2026 mục 4.6: đo PSA khi kết quả thay đổi xử trí và sau khi tư vấn; thăm trực tràng lành tính, chưa bắt buộc hôm nay."
+    },
+    "ct_bung": {
+     "n": "Cơ sở không có CT. Nang đã mô tả đơn thuần trên siêu âm: CT, MRI chỉ khi không phải nang đơn thuần (Bosniak 2019 tr. 481) hoặc 'khi cần thiết' (QĐ 3931/2015 mục 3c)."
+    },
+    "cay_nuoc_tieu": {
+     "n": "Không sốt, không buốt, nước tiểu không bạch cầu, nitrit âm tính: chưa có chỉ định cấy (EAU LUTS 2026 mục 4.5)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nang thận đơn thuần (Bosniak I) thận trái 46 mm, phát hiện tình cờ, không triệu chứng",
+     "ok": 1,
+     "n": "Tròn, thành mỏng, trống âm, tăng âm phía sau, không vách, không vôi hóa, không phần đặc: siêu âm đủ xếp Bosniak I (Bosniak 2019 Bảng 2 chú thích, Bảng 3; QĐ 3931/2015 Nang đơn thận mục 3b). Rất thường gặp ở tuổi này: trên 90% người trên 70 tuổi (QĐ 3931/2015 mục 1)."
+    },
+    {
+     "t": "Tiểu đêm do thuốc lợi tiểu uống buổi tối và trà, nước uống nhiều buổi tối (nghi đa niệu về đêm, cần nhật ký tiểu)",
+     "ok": 1,
+     "n": "Indapamid uống 6–7 giờ tối, trà đặc và nước trước ngủ; lợi tiểu là nguyên nhân điều trị được (EAU LUTS 2026 mục 5.5.2; ICS 2019 mục 3.1.7). Xác nhận bằng nhật ký tiểu ≥ 3 ngày (EAU mục 4.3)."
+    },
+    {
+     "t": "Triệu chứng đường tiểu dưới mức vừa (IPSS 15), tuyến tiền liệt to nhẹ–vừa lành tính trên thăm trực tràng, nghi tăng sản lành tính",
+     "ok": 1,
+     "n": "IPSS 8–19 là mức vừa (EAU LUTS 2026 mục 4.2.1). Thăm trực tràng không nhân cứng. Chưa đo được tồn lưu và PSA: ghi nhận, theo dõi."
+    },
+    {
+     "t": "Té ngã ban đêm do đi tiểu vội, chưa có chấn thương nặng",
+     "ok": 1,
+     "n": "Tiểu đêm nằm trong đánh giá nguy cơ ngã (ICOPE 2025 mục 4.2.5). Không hạ huyết áp tư thế (định nghĩa giảm ≥ 20/10 trong 3 phút: ESH 2023 mục 14.9), natri 136, điện tim bình thường; đi lại, xoay háng không đau."
+    },
+    {
+     "t": "Ung thư thận",
+     "n": "Không tiểu máu, đau hông, sụt cân, không khối; nang không có vách hay phần đặc. Bosniak I lành tính, không cần theo dõi (EAU RCC 2026 mục 3.5.7; ACR 2018 mục 5)."
+    },
+    {
+     "t": "Áp xe thận, nang nhiễm trùng hoặc chảy máu nang",
+     "n": "Nhiễm trùng, chảy máu nang gây sốt, đau, rét run (QĐ 3931/2015 mục 3a); ông không sốt, không đau hông, bạch cầu máu và nước tiểu bình thường."
+    },
+    {
+     "t": "Bệnh thận đa nang",
+     "n": "Chỉ một nang, thận bình thường kích thước, không tiền sử gia đình; thận đa nang là nhiều nang cả hai thận, di truyền (QĐ 3931/2015 Bệnh thận đa nang mục 1)."
+    },
+    {
+     "t": "Đái tháo đường, nhiễm khuẩn tiết niệu gây tiểu nhiều",
+     "n": "Glucose 5,3 mmol/L; nước tiểu không glucose, bạch cầu, nitrit (EAU LUTS 2026 mục 4.5)."
+    },
+    {
+     "t": "Hạ huyết áp tư thế hoặc hạ natri do lợi tiểu gây ngã",
+     "n": "Đo nằm–đứng âm tính; natri 136 mmol/L (AGS Beers 2023 Bảng 4: theo dõi natri khi dùng hoặc đổi liều lợi tiểu ở người già)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích nang thận đơn thuần là lành tính, rất thường gặp ở tuổi ông, không phải ung thư; công nhận ông lo là có lý và đã làm đúng khi đi khám; không mổ, không chọc",
+     "v": "c",
+     "n": "QĐ 3931/2015 mục 1, 4a: nang dưới 3 cm không triệu chứng không điều trị; nang 3–6 cm không triệu chứng: không nêu riêng. Bosniak I lành tính (EAU RCC 2026 mục 3.5.7)."
+    },
+    {
+     "t": "Về theo dõi nang: không cần chụp theo dõi, hoặc siêu âm lại cùng nước tiểu, creatinin định kỳ và tránh va chạm mạnh vùng hông lưng",
+     "v": "c",
+     "n": "Hai nguồn (sổ mâu thuẫn, ca TN-0432): Bosniak I, II không cần theo dõi (ACR 2018 mục 5; EAU RCC 2026 mục 3.5.7; Bosniak 2019 Bảng 4) hoặc theo dõi định kỳ bằng siêu âm (QĐ 3931/2015 mục 3c, 4a; khoảng cách không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT, MRI 'cho chắc' về nang",
+     "v": "a",
+     "n": "QĐ 3931/2015 mục 3c: CT, MRI 'khi cần thiết'; Bosniak 2019 tr. 481 chỉ cho nang không đơn thuần. Chấp nhận nhưng không cần, tốn kém và mất công đi lại."
+    },
+    {
+     "t": "Chọc hút xơ hóa cồn hoặc mổ nang 46 mm",
+     "v": "w",
+     "n": "QĐ 3931/2015 mục 4b, 4c: chỉ cho nang trên 6 cm hoặc gây chèn ép, triệu chứng."
+    },
+    {
+     "t": "Hỏi riêng, nhẹ nhàng về đi tiểu ban đêm, són tiểu, ngã; làm IPSS và nhờ ông ghi nhật ký tiểu 3 ngày",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 4.1 (hỏi bệnh, thuốc), 4.2.1 (IPSS), 4.3 (nhật ký tiểu ≥ 3 ngày, mạnh); mục 5.5.1: nhật ký bắt buộc khi tiểu đêm."
+    },
+    {
+     "t": "Đổi giờ uống indapamid sang buổi sáng cùng amlodipin; giữ nguyên liều và thuốc hạ áp",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 5.1.2: xem lại thuốc và tối ưu thời điểm dùng, nhất là lợi tiểu; ICS 2019 mục 3.1.7: thời điểm dùng thuốc ảnh hưởng tiểu đêm; mục 3.2.5: đổi giờ thuốc hạ áp ngoài lợi tiểu không được cho là hữu ích. Giờ cụ thể trong ngày: không có trong tài liệu đã tải. Không ngừng thuốc hạ áp chỉ vì tuổi (ESH 2023 mục 15.3, III B)."
+    },
+    {
+     "t": "Ngừng hết thuốc hạ áp vì chóng mặt và ngã",
+     "v": "w",
+     "n": "Không có hạ huyết áp tư thế; ESH 2023 mục 15.3: không rút thuốc hạ áp chỉ vì tuổi nếu dung nạp tốt (III B), chỉ cân nhắc giảm khi hạ HA tư thế nặng, suy yếu nhiều."
+    },
+    {
+     "t": "Hạn chế trà đặc, nước uống buổi tối (chỉ nhấp ít sau bữa cơm chiều), uống đủ nước ban ngày",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 5.1.2: giảm nước vào giờ bất tiện như ban đêm, hạn chế caffein. Lượng nước cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn an toàn ban đêm: bật đèn, ngồi dậy từ từ, sàn nhà vệ sinh khô, dép chống trượt; báo con gái biết",
+     "v": "c",
+     "n": "ICOPE 2025 mục 4.2.5: cải thiện ánh sáng, điều chỉnh môi trường nhà, rà soát thuốc, đánh giá tiểu đêm khi nguy cơ ngã. Dép chống trượt: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chưa kê thuốc tuyến tiền liệt hôm nay: chữa nguyên nhân đảo ngược trước, hẹn tái khám đánh giá lại",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 5.1.1, 5.1.2: lời khuyên lối sống và theo dõi đi trước hoặc cùng điều trị; mục 5.5.2: chưa đi theo hướng LUTS khi chưa loại nguyên nhân hệ thống."
+    },
+    {
+     "t": "Kê ngay chẹn alpha chọn lọc (tamsulosin) cho tiểu khó, tiểu đêm",
+     "v": "a",
+     "n": "EAU LUTS 2026 mục 5.2.1: hàng đầu cho LUTS có phiền; nhưng nguyên nhân đảo ngược chưa chỉnh, ở nam trên 66 tuổi nguy cơ ngã tăng (OR 1,14) và gãy xương (OR 1,16), tụt huyết áp; không ngăn bí tiểu."
+    },
+    {
+     "t": "Kê doxazosin hoặc terazosin",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2 (tránh làm thuốc hạ áp: hạ huyết áp tư thế nặng) và Bảng 3 (tránh khi có ngất); EAU LUTS 2026 mục 5.2.1: tác dụng giãn mạch nổi bật nhất ở doxazosin, terazosin."
+    },
+    {
+     "t": "Kê thuốc chống co thắt kháng muscarinic hoặc thuốc ngủ, thuốc kháng histamin thế hệ 1 'cho dễ ngủ, bớt tiểu'",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2 (kháng histamin thế hệ 1: tránh), Bảng 3 (hội chứng đường tiểu dưới, tăng sản tiền liệt: tránh thuốc kháng cholin mạnh ở nam, có thể gây bí tiểu); không đo được tồn lưu (EAU LUTS 2026 mục 5.2.3)."
+    },
+    {
+     "t": "Bàn về PSA: chưa cần hôm nay (thăm trực tràng lành, cơ sở không làm được); nếu ông và gia đình muốn thì đo ở nơi có điều kiện",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 4.6: đo PSA khi thay đổi xử trí và phải tư vấn; mục 5.1.2: trấn an không có liên hệ rõ giữa LUTS và ung thư tiền liệt."
+    },
+    {
+     "t": "Chuyển tuyến ngay để siêu âm đo tồn lưu và đo PSA",
+     "v": "a",
+     "n": "EAU LUTS 2026 mục 4.8 khuyến cáo đo tồn lưu (mạnh). Lâm sàng ổn, không bí tiểu, chưa có chỉ định khẩn; có thể làm ở lượt sau nếu không đáp ứng."
+    },
+    {
+     "t": "Hẹn tái khám sau 3 tuần, mang nhật ký tiểu, tờ toa; dặn quay lại sớm nếu bí tiểu, tiểu máu, sốt, ngã lại, đau hông không đi lại được",
+     "v": "c",
+     "n": "Ngày hẹn là chọn thiết kế (đủ 3 ngày nhật ký và thời gian đổi giờ thuốc); khoảng cách tái khám: không có trong tài liệu đã tải. Dấu hiệu nang nhiễm trùng, chảy máu: QĐ 3931/2015 mục 3a."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nang thận đơn thuần (Bosniak I) thận trái 46 mm, phát hiện tình cờ qua siêu âm ngoài, không triệu chứng; eGFR 68 mL/ph/1,73m²",
+     "Tiểu đêm 3–4 lần mỗi đêm, són tiểu: nghi do indapamid uống buổi tối và trà, nước buổi tối (cần nhật ký tiểu xác nhận)",
+     "Triệu chứng đường tiểu dưới mức vừa (IPSS 15, chất lượng sống 4); tuyến tiền liệt to nhẹ–vừa, lành tính trên thăm trực tràng",
+     "Té ngã ban đêm 10 ngày trước do đi tiểu vội; không hạ huyết áp tư thế; bầm mông–hông phải, vận động bình thường",
+     "Tăng huyết áp đang điều trị (142/80 mmHg)"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: ông kể lan man nên cần cấu trúc lại: nhắc tóm tắt, hỏi từng ý ngắn. Hỏi triệu chứng của nang (đau hông, tiểu máu, sốt, sụt cân), rồi hỏi riêng nhẹ nhàng về đi tiểu ban đêm, són, ngã, thuốc và GIỜ uống từng thuốc, nước uống. Tiểu đêm, són, ngã, giờ uống indapamid chỉ lộ khi hỏi đúng.",
+     "Nang: phòng khám không có siêu âm nên phải đọc kỹ phiếu (không chỉ nghe 'nang thận'). Mô tả tròn, thành mỏng, trống âm, tăng âm phía sau, không vách, không vôi hóa, không phần đặc: Bosniak I, siêu âm đủ để xếp loại này (Bosniak 2019 Bảng 2 chú thích, Bảng 3; QĐ 3931/2015 mục 3b).",
+     "Loại trừ: ung thư thận (không tiểu máu, đau hông, sụt cân, không phần đặc; Bosniak I lành tính: EAU RCC 2026 mục 3.5.7), áp xe hoặc nang nhiễm trùng (không sốt, bạch cầu bình thường: QĐ 3931/2015 mục 3a), thận đa nang (một nang, không tiền sử gia đình: QĐ 3931/2015 Bệnh thận đa nang mục 1).",
+     "Tiểu đêm: nguyên nhân gồm hành vi, hệ thống và đường tiểu dưới; lợi tiểu là nguyên nhân điều trị được (EAU LUTS 2026 mục 5.5.1, 5.5.2). Đa niệu về đêm ở người trên 65 tuổi khi nước tiểu đêm vượt 33% lượng 24 giờ (ICS 2019 mục 3.1.1; EAU mục 5.5.2): cần nhật ký để biết, ca này chưa có số liệu lượt 1.",
+     "Ngã: tiểu đêm là yếu tố nguy cơ (ICOPE 2025 mục 4.2.5). Đo nằm–đứng âm tính, natri bình thường, điện tim bình thường, không ngất: nguyên nhân chính là đi tiểu vội ban đêm trên sàn trơn. Áp dụng: người từ 75 tuổi, suy yếu thường ít có trong thử nghiệm; ngưỡng ICS và Beers dùng cho người từ 65 tuổi, không có ngưỡng riêng cho từ 75 tuổi trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng cho về, hẹn lại 3 tuần. Nang: không điều trị (QĐ 3931/2015 mục 4a). Theo dõi nang có hai cách trong tài liệu (không cần: ACR 2018, EAU RCC 2026, Bosniak 2019; siêu âm định kỳ: QĐ 3931/2015). Khác nhau vì Bosniak dựa trên CT, MRI và QĐ 3931 là hướng dẫn trong nước 2015 không dùng Bosniak; ghi cả hai.",
+     "Gốc của vấn đề không phải cái nang mà là giờ uống thuốc lợi tiểu và nước buổi tối: đổi sang buổi sáng (EAU LUTS 2026 mục 5.1.2; ICS 2019 mục 3.1.7). Hội đồng chuyên gia (Delphi) của ICS không thấy cần đổi giờ các thuốc hạ áp khác ngoài lợi tiểu (ICS 2019 mục 3.2.5).",
+     "Chưa kê chẹn alpha vì nguyên nhân đảo ngược chưa chỉnh, ngã mới xảy ra; nhóm không chọn lọc (doxazosin, terazosin) tránh hẳn (AGS Beers 2023 Bảng 2, 3). Chẹn alpha chọn lọc là lựa chọn chấp nhận được nếu còn phiền sau khi chỉnh (EAU LUTS 2026 mục 5.2.1).",
+     "PSA và tồn lưu: EAU khuyến cáo đo tồn lưu, đo PSA khi thay đổi xử trí (mục 4.6, 4.8) nhưng cơ sở không có phương tiện; lâm sàng ổn nên không chuyển ngay, hẹn lại và quyết định theo đáp ứng.",
+     "Không nhập viện, không chuyển tuyến: tỉnh, ổn định, đi lại được, không bí tiểu, nước tiểu không nhiễm trùng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Indapamid SR (thuốc đang dùng)",
+      "ham_luong": "1,5 mg",
+      "lieu": "1 viên mỗi ngày, giữ nguyên liều",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng amlodipin (không uống buổi chiều tối)",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "Liều 1,5 mg theo QĐ 5904/2019 Phần 3 mục G. Đổi giờ theo EAU LUTS 2026 mục 5.1.2, ICS 2019 mục 3.1.7. Giờ cụ thể trong ngày và cách xử lý khi quên liều: không có trong tài liệu đã tải. Theo dõi natri khi đổi liều lợi tiểu ở người già (AGS Beers 2023 Bảng 4)."
+     },
+     {
+      "thuoc": "Amlodipin (thuốc đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên mỗi ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "QĐ 5904/2019 Phần 3 mục G: liều 5–10 mg, tác dụng phụ phù mắt cá. Phù mắt cá nhẹ chiều có thể góp phần tiểu đêm (ICS 2019 mục 3.1.7) nhưng hiện nhẹ: chưa đổi thuốc."
+     }
+    ],
+    "dan_do": [
+     "Nang thận là nang nước lành tính, không cần mổ, không cần chọc; tránh va chạm mạnh vùng hông lưng (QĐ 3931/2015 mục 4a). Quay lại ngay nếu đau hông, tiểu ra máu, sốt hoặc rét run (QĐ 3931/2015 mục 3a).",
+     "Uống indapamid và amlodipin cùng buổi sáng, không bỏ thuốc huyết áp. Sáng quên thì hỏi bác sĩ, dược sĩ cách xử lý, đừng uống bù buổi tối (cách xử lý cụ thể: không có trong tài liệu đã tải).",
+     "Ban ngày uống nước đủ, chiều tối chỉ nhấp ít, bỏ trà đặc và nước trước ngủ (EAU LUTS 2026 mục 5.1.2).",
+     "Ghi nhật ký tiểu 3 ngày: giờ, lượng mỗi lần (ly đong), uống gì; mang theo khi tái khám (EAU LUTS 2026 mục 4.3).",
+     "Ban đêm: bật đèn hành lang và nhà vệ sinh, ngồi dậy từ từ, sàn khô (ICOPE 2025 mục 4.2.5). Nói cho con gái biết để giúp đỡ.",
+     "Tiểu đêm, són tiểu ở tuổi ông là chuyện thường gặp, chữa được, không đồng nghĩa ung thư và không đương nhiên phải mổ (EAU LUTS 2026 mục 4.1). Đừng tự mua thuốc cảm, thuốc dị ứng, thuốc ngủ khi chưa hỏi.",
+     "Hẹn tái khám sau 3 tuần (khoảng cách: không có trong tài liệu đã tải, chọn theo thiết kế). Đến sớm nếu không đi tiểu được hoặc bụng dưới căng đau, tiểu máu, sốt, ngã lại, đau hông không đi lại được."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Tái khám sau 3 tuần như đã hẹn, mang tờ nhật ký tiểu 3 ngày. Ông Bảy nói khỏe hơn, hỏi cái nang có phải chụp lại không và có phải uống thuốc tuyến tiền liệt như ông hàng xóm. Sinh hiệu: HA 134/76 mmHg, mạch 68 l/p, nhiệt 36,6 °C, nhịp thở 18 l/p, SpO2 97%, cân nặng 56,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông Bảy được chuyển lên tuyến trên để siêu âm, đo PSA và khám niệu khoa dù đã hết tiểu đêm, hết són, IPSS chỉ còn 6 điểm và ít phiền (EAU LUTS 2026 mục 4.2.1, 5.1.1). Ông mất một ngày, tốn tiền và lo sẽ bị chỉ định thuốc hoặc thủ thuật tuyến tiền liệt mà ông rất sợ. Việc cần làm ở phòng khám là giữ cách uống thuốc hiện tại và dặn kỹ các thuốc phải tránh thì lại bị bỏ qua.",
+    "nhap_vien": "Ông Bảy nhập viện 'kiểm tra tuyến tiền liệt' dù không có triệu chứng cấp, chỉ số ổn định. Ông xa bà nhà đang đau khớp, không ai nấu ăn, và việc dặn thuốc, dấu hiệu bí tiểu vẫn chưa được nói rõ với ông.",
+    "theo_doi": "Ông được khen 'đã khỏi' rồi bảo cứ uống thuốc như cũ, không hẹn thêm, không dặn thuốc phải tránh hay dấu hiệu cần quay lại. Ông yên tâm quá mức, không biết thuốc nào làm nặng đi tiểu, và không biết khi nào phải đến ngay (AGS Beers 2023 Bảng 2, 3)."
+   },
+   "loi_mo": "Bác sĩ ơi, thuốc uống buổi sáng như bác sĩ dặn, đêm nay tôi dậy có một lần à. Tôi mang cái giấy ghi tiểu đây. Mà cái bướu nước thận tôi có phải chụp lại không? Ông hàng xóm bị tuyến tiền liệt uống thuốc hoài, tôi sợ cũng phải vậy, đàn ông già ai cũng bị hả bác sĩ?",
+   "sinh_hieu": {
+    "mach": 68,
+    "ha": "134/76",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do",
+     "noi_dung": "Đêm nay chỉ dậy 0–1 lần, không són, không choáng, không ngã. Ngủ sâu hơn, bớt mệt. Ông vẫn kể thêm chuyện chợ nhưng gọn hơn lần trước, nói thẳng chuyện đi tiểu mà không còn ngại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến: đỡ hoàn toàn"
+    },
+    {
+     "id": "nhat_ky",
+     "noi_dung": "Nhật ký tiểu 3 ngày (đã đổi giờ thuốc): ban ngày tiểu 6–7 lần, mỗi lần khoảng 150–250 mL; đêm dậy 0–1 lần. Tổng nước tiểu 24 giờ khoảng 1.450–1.500 mL; phần ban đêm khoảng 15–18% tổng lượng (dưới 33%). Uống khoảng 1,3 lít mỗi ngày, hầu hết ban ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhật ký tiểu: không còn đa niệu về đêm"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Ba tuần nay uống indapamid và amlodipin cùng lúc 7 giờ sáng, chỉ quên 1 lần, hôm đó không uống bù buổi tối. Chiều không uống trà, chỉ nhấp ít nước. Không dùng thêm thuốc nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ giờ thuốc, thói quen uống"
+    },
+    {
+     "id": "ipss2",
+     "noi_dung": "Điền lại IPSS: 6 điểm (mức nhẹ; trước đây 15), chất lượng sống 1 điểm ('hài lòng'). Dòng tiểu vẫn hơi yếu, ban ngày 6 lần, không buốt, không máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "IPSS lần hai"
+    },
+    {
+     "id": "khong_trieu_chung2",
+     "noi_dung": "Không đau hông lưng trái, không tiểu máu, không sốt, không rét run. Chỗ bầm ở mông hông phải đã hết, đi lại bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng mới của nang"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Hai hôm nay ông hơi sổ mũi. Ông hàng xóm cho một vỉ 'thuốc cảm viên vàng', ông cất tủ chưa uống, không biết thành phần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có sổ mũi, cảm, được cho hoặc tự mua thuốc cảm, thuốc ho, thuốc dị ứng.",
+     "k": 1,
+     "y": "Thuốc cảm sắp dùng"
+    },
+    {
+     "id": "lo_con",
+     "noi_dung": "Ông sợ phải uống thuốc tuyến tiền liệt cả đời như người hàng xóm, sợ mổ, nay đỡ ngại nên hỏi thẳng. Ông cũng đã kể cho con gái chuyện đi tiểu và cú ngã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mối lo còn lại về tuyến tiền liệt"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói chuyện gọn hơn, vui vẻ. Cân nặng 56,5 kg. Da niêm hồng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 68 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 68 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng không đau. Trên xương mu gõ trong, không sờ thấy cầu bàng quang.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 138/78 mmHg. Đứng 1 phút: 136/78. Đứng 3 phút: 134/76. Không hạ huyết áp tư thế, không choáng.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi hơi sung huyết, chảy dịch trong. Họng không đỏ, amidan không to, không mủ.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Vùng mông–hông phải hết bầm, không đau. Cột sống thắt lưng đau nhẹ khi cúi như trước.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "a",
+     "r": "Na 138 · K 3,9 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 3.9
+     },
+     "n": "Natri bình thường sau khi đổi giờ lợi tiểu; không bắt buộc (AGS Beers 2023 Bảng 4: theo dõi natri khi bắt đầu hoặc đổi liều lợi tiểu, ca này chỉ đổi giờ)."
+    },
+    "sa_tlt": {
+     "n": "Cơ sở không có siêu âm; đã hết triệu chứng, IPSS 6 điểm, cầu bàng quang âm tính: chưa cần tồn lưu (EAU LUTS 2026 mục 5.1.1: theo dõi khi ít phiền)."
+    },
+    "psa": {
+     "n": "Cơ sở không có. EAU LUTS 2026 mục 4.6: chỉ đo khi kết quả thay đổi xử trí và sau tư vấn; ông ít phiền, chọn theo dõi nên chưa cần."
+    },
+    "abdus": {
+     "n": "Cơ sở không có siêu âm. Nang đơn thuần Bosniak I không cần chụp theo dõi (ACR 2018 mục 5; EAU RCC 2026 mục 3.5.7) hoặc siêu âm định kỳ (QĐ 3931/2015 mục 4a)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nang thận đơn thuần (Bosniak I) thận trái 46 mm, không đổi, không triệu chứng",
+     "ok": 1,
+     "n": "Không đau hông, tiểu máu, sốt; hố thắt lưng không đau (QĐ 3931/2015 mục 3a)."
+    },
+    {
+     "t": "Tiểu đêm do lợi tiểu uống buổi tối và nước buổi tối, đã hết sau khi đổi giờ thuốc và bớt trà tối",
+     "ok": 1,
+     "n": "Đêm dậy 0–1 lần, nước tiểu đêm 15–18% lượng 24 giờ, dưới 33% (ICS 2019 mục 3.1.1; EAU LUTS 2026 mục 5.5.2). Đáp ứng với biện pháp không dùng thuốc (EAU mục 5.1.2)."
+    },
+    {
+     "t": "Triệu chứng đường tiểu dưới mức nhẹ (IPSS 6), nghi tăng sản lành tính tuyến tiền liệt, ít phiền: theo dõi",
+     "ok": 1,
+     "n": "IPSS 1–7 là nhẹ (EAU LUTS 2026 mục 4.2.1); theo dõi cho người ít phiền (mục 5.1.1)."
+    },
+    {
+     "t": "Hạ huyết áp tư thế hoặc hạ natri do lợi tiểu",
+     "n": "Đo nằm–đứng âm tính (ESH 2023 mục 14.9), natri 138 mmol/L."
+    },
+    {
+     "t": "Bí tiểu mạn, tồn lưu nhiều",
+     "n": "Không sờ thấy cầu bàng quang, không són, IPSS giảm mạnh; không đo được tồn lưu (không có siêu âm). Tồn lưu lớn không phải chống chỉ định theo dõi nhưng có thể báo trước đáp ứng kém (EAU LUTS 2026 mục 4.8)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã đỡ hoàn toàn bằng nhật ký tiểu (đêm 0–1 lần, nước tiểu đêm dưới 33%), IPSS 15 xuống 6, không són, không ngã; tiếp tục indapamid và amlodipin buổi sáng",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 4.2.1, 4.3, 5.5.2; ICS 2019 mục 3.1.1 (ngưỡng 33% ở người trên 65 tuổi). Tiêu chí 'khỏi' theo thiết kế ca; ngưỡng số lần tiểu đêm 'không còn phiền': không có trong tài liệu đã tải (ICS 2019, phần tóm tắt: không đồng thuận có giới hạn từ 2 lần mỗi đêm hay không)."
+    },
+    {
+     "t": "Chưa cần thuốc tuyến tiền liệt: theo dõi và giữ lối sống đã đổi; trấn an không phải ai cũng phải uống thuốc, không có liên hệ rõ giữa triệu chứng đường tiểu và ung thư tiền liệt",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 5.1.1 (theo dõi cho người ít phiền, mạnh), mục 5.1.2 (trấn an), mục 4.1."
+    },
+    {
+     "t": "Kê ngay tamsulosin cho 'tuyến tiền liệt to'",
+     "v": "a",
+     "n": "EAU LUTS 2026 mục 5.2.1: thuốc hàng đầu khi triệu chứng gây phiền; ông hết phiền; nguy cơ ngã, gãy xương tăng ở nam trên 66 tuổi (OR 1,14; 1,16); không phòng bí tiểu."
+    },
+    {
+     "t": "Về cái nang: không cần chụp hay siêu âm lại, hoặc siêu âm định kỳ cùng nước tiểu, creatinin; nang không đổi, không triệu chứng",
+     "v": "c",
+     "n": "Hai nguồn (sổ mâu thuẫn, ca TN-0432): ACR 2018 mục 5; EAU RCC 2026 mục 3.5.7; Bosniak 2019 Bảng 4 hoặc QĐ 3931/2015 mục 3c, 4a (khoảng cách: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Hỏi thuốc đang có: thuốc cảm 'viên vàng' hàng xóm cho; dặn không dùng thuốc cảm, dị ứng chứa kháng histamin thế hệ 1 (chlorpheniramin...) hoặc thuốc kháng cholin; mang vỉ thuốc đến hỏi trước khi uống",
+     "v": "c",
+     "n": "AGS Beers 2023 Bảng 2 (kháng histamin thế hệ 1: tránh, kháng cholin mạnh) và Bảng 3 (tăng sản tiền liệt, triệu chứng đường tiểu dưới: tránh thuốc kháng cholin mạnh ở nam, có thể gây bí tiểu). Thành phần các thuốc cảm cụ thể trên thị trường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu bí tiểu cấp: không tiểu được, bụng dưới căng đau thì đến cấp cứu ngay; kèm tiểu máu, sốt, đau hông, ngã lại",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 3 (định nghĩa bí tiểu cấp: bàng quang đau, sờ hoặc gõ thấy, không tiểu được); mục 5.1.1 (ít người tiến triển thành bí tiểu); QĐ 3931/2015 mục 3a (nang nhiễm trùng, chảy máu)."
+    },
+    {
+     "t": "Hẹn tái khám 3 tháng (huyết áp, IPSS, hỏi thuốc), tái khám sớm nếu tiểu đêm trở lại",
+     "v": "c",
+     "n": "EAU LUTS 2026 mục 4.2 khuyến cáo đánh giá lại bằng bảng điểm; mục 5.1.2: theo dõi định kỳ. Khoảng cách 3 tháng: không có trong tài liệu đã tải, là chọn thiết kế."
+    },
+    {
+     "t": "Làm lại natri, kali, creatinin",
+     "v": "a",
+     "n": "Natri bình thường lượt trước, chỉ đổi giờ thuốc không đổi liều (AGS Beers 2023 Bảng 4); làm thêm không hại."
+    },
+    {
+     "t": "Chuyển tuyến siêu âm tồn lưu, đo PSA, khám niệu khoa dù đã đỡ hoàn toàn",
+     "v": "a",
+     "n": "EAU LUTS 2026 mục 4.6, 4.8: có khuyến cáo nhưng cho người cần thay đổi xử trí; ông ít phiền, chọn theo dõi."
+    },
+    {
+     "t": "Ngưng cả hai thuốc huyết áp vì 'đã khỏi' hoặc tự uống lại indapamid buổi tối",
+     "v": "w",
+     "n": "ESH 2023 mục 15.3: không rút thuốc hạ áp chỉ vì tuổi (III B); đổi lại giờ chiều tối làm tiểu đêm tái phát (EAU 2026 mục 5.1.2)."
+    },
+    {
+     "t": "Kê chlorpheniramin hoặc thuốc cảm kháng histamin thế hệ 1 cho sổ mũi",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2, 3: tránh ở người già, nam có tăng sản tiền liệt (có thể gây bí tiểu)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nang thận đơn thuần (Bosniak I) thận trái 46 mm, không đổi, không triệu chứng",
+     "Tiểu đêm do lợi tiểu uống buổi tối và nước uống buổi tối: đã hết sau đổi giờ thuốc (nhật ký tiểu: nước tiểu đêm 15–18% lượng 24 giờ)",
+     "Triệu chứng đường tiểu dưới mức nhẹ (IPSS 6), nghi tăng sản lành tính tuyến tiền liệt, ít phiền: theo dõi",
+     "Không hạ huyết áp tư thế, huyết áp 134/76 mmHg; hết ngã",
+     "Sổ mũi nhẹ, có sẵn thuốc cảm chưa rõ thành phần (nguy cơ thuốc kháng cholin)"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: ông nói gọn hơn nên dễ cấu trúc: đêm dậy mấy lần, són, ngã, giờ uống thuốc, nước chiều, rồi hỏi thuốc đang có và triệu chứng mới. Thuốc cảm chỉ lộ khi hỏi có sổ mũi hay được cho thuốc.",
+     "'Đỡ hoàn toàn' cần có số liệu, không chỉ lời kể: nhật ký tiểu 3 ngày (đêm 0–1 lần, 15–18% lượng 24 giờ, dưới ngưỡng 33% của người trên 65 tuổi), IPSS 15 xuống 6, chất lượng sống 4 xuống 1, hết ngã (EAU LUTS 2026 mục 4.2.1, 4.3, 5.5.2; ICS 2019 mục 3.1.1).",
+     "Đáp ứng với việc đổi giờ thuốc và bớt nước buổi tối củng cố nguyên nhân là lợi tiểu và thói quen uống (EAU 2026 mục 5.1.2), không phải bệnh tuyến tiền liệt nặng; còn triệu chứng ban ngày nhẹ nghi tăng sản lành tính, chưa đo được tồn lưu.",
+     "Nang không đổi: lượt này không có đau hông, tiểu máu hay sốt (QĐ 3931/2015 mục 3a), không có gì để làm thêm với nang. Hạ huyết áp tư thế âm tính hai lần liên tiếp (ESH 2023 mục 14.9)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng cho về, hẹn lại. Không có tiêu chí 'ngưng' cho thuốc lợi tiểu và amlodipin: là thuốc hạ áp dài hạn, không ngưng khi hết tiểu đêm (ESH 2023 mục 15.3).",
+     "Không kê thuốc tuyến tiền liệt: ít phiền thì theo dõi và lối sống là lựa chọn mạnh (EAU LUTS 2026 mục 5.1.1, 5.1.2). Chẹn alpha chọn lọc chấp nhận được nhưng không cần; nguy cơ ngã ở nam trên 66 tuổi (mục 5.2.1).",
+     "Chụp hoặc siêu âm lại nang: có hai cách trong tài liệu (không cần: ACR 2018, EAU RCC 2026, Bosniak 2019; siêu âm định kỳ: QĐ 3931/2015). Khi nào quay lại: đau hông, tiểu máu, sốt (QĐ 3931/2015 mục 3a).",
+     "Phần then chốt của lượt này là an toàn cho sau: nói rõ thuốc phải tránh (kháng histamin thế hệ 1, kháng cholin mạnh: AGS Beers 2023 Bảng 2, 3), dấu hiệu bí tiểu, và dặn bằng chữ vì ông hay quên, hay ngại hỏi.",
+     "Không chuyển tuyến, không nhập viện: không có chỉ định khi triệu chứng đã hết và theo dõi được tại phòng khám."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Indapamid SR (thuốc đang dùng)",
+      "ham_luong": "1,5 mg",
+      "lieu": "1 viên mỗi ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng amlodipin",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "QĐ 5904/2019 Phần 3 mục G (liều 1,5 mg). Giữ giờ buổi sáng (EAU LUTS 2026 mục 5.1.2). Không ngưng chỉ vì đã hết tiểu đêm (ESH 2023 mục 15.3)."
+     },
+     {
+      "thuoc": "Amlodipin (thuốc đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên mỗi ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "QĐ 5904/2019 Phần 3 mục G (liều 5–10 mg). Giữ nguyên, không đổi giờ (ICS 2019 mục 3.2.5)."
+     }
+    ],
+    "dan_do": [
+     "Ông đã làm rất tốt: uống đúng giờ, bớt nước tối. Cứ giữ như vậy, không tự bỏ thuốc huyết áp (ESH 2023 mục 15.3).",
+     "Cái nang vẫn lành, không đổi, không cần làm gì thêm. Đến ngay nếu đau hông, tiểu ra máu, sốt hoặc rét run (QĐ 3931/2015 mục 3a).",
+     "Tuyến tiền liệt to nhẹ ở tuổi ông là chuyện thường gặp; triệu chứng nhẹ nên chưa cần thuốc, không có chuyện bị coi là yếu (EAU LUTS 2026 mục 3, 5.1.1).",
+     "Vỉ thuốc cảm hàng xóm cho: đừng uống. Thuốc cảm, thuốc ho, thuốc dị ứng nhóm kháng histamin (như chlorpheniramin) có thể làm khó tiểu, bí tiểu ở đàn ông có tuyến tiền liệt to (AGS Beers 2023 Bảng 3). Mang vỉ thuốc đến hỏi bác sĩ hoặc dược sĩ trước khi uống bất cứ thuốc gì; bác sĩ ghi sẵn lời dặn này vào sổ.",
+     "Không đi tiểu được, bụng dưới căng đau thì đến cấp cứu ngay, không chờ sáng (EAU LUTS 2026 mục 3).",
+     "Hẹn tái khám sau 3 tháng (khoảng cách: không có trong tài liệu đã tải), hoặc sớm hơn nếu tiểu đêm trở lại, ngã, tiểu ra máu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Bảy giữ thuốc buổi sáng, hết tiểu đêm và không ngã lại. Ba tuần sau lượt 2, ông sổ mũi nặng thêm, không nhớ lời dặn và ngại hỏi nên uống vỉ 'thuốc cảm viên vàng' hàng xóm cho (sau mới biết có kháng histamin thế hệ 1). Hai đêm sau ông không tiểu được, bụng dưới căng đau; con gái đưa vào cấp cứu bệnh viện huyện: bí tiểu cấp, đặt thông tiểu ra khoảng 900 mL, cho chẹn alpha, rút thông sau vài ngày thì tiểu được; hẹn niệu khoa siêu âm đo tồn lưu và PSA. Nang thận không đổi. Quyết định ở hai lượt đều đúng và đã dặn thuốc phải tránh, nhưng kết cục vẫn xấu: không đánh giá quyết định theo kết cục, mà rút ra cách dặn (chữ viết, mang vỉ thuốc đến hỏi, nhờ người nhà nhắc).",
+ "nhieu": [
+  "Kể lể lộn xộn: ông lạc từ phiếu siêu âm sang chuyện đi chợ, bà nhà đau khớp, hàng xóm. Cấu trúc hóa bằng cách nhắc lại tóm tắt, hỏi từng ý ngắn, rồi quay về đúng trục (nang, tiểu, thuốc, ngã).",
+  "Tờ phiếu chỉ ghi 'nang thận, theo dõi', ông tin là ung thư: phải đọc phần mô tả để xếp Bosniak, không dựa kết luận một dòng. Chi tiết 'tuyến tiền liệt 42 mL' gây lo sai hướng sang ung thư tiền liệt (EAU LUTS 2026 mục 5.1.2: không có liên hệ rõ giữa triệu chứng và ung thư tiền liệt).",
+  "Đau lưng mạn và phù mắt cá nhẹ là đồ gây nhiễu: đau cột sống thắt lưng, hố thắt lưng không đau; phù do amlodipin (QĐ 5904/2019 Phần 3 mục G)."
+ ],
+ "bai_hoc_bien": [
+  "Người từ 75 tuổi đến khám bằng một lý do 'dễ nói' (tờ phiếu) và giấu lý do thật vì ngại (tiểu đêm, són, ngã). Hỏi riêng, nhẹ nhàng, nói rằng chuyện này thường gặp; tiểu đêm nằm trong đánh giá nguy cơ ngã (ICOPE 2025 mục 4.2.5; EAU LUTS 2026 mục 4.1).",
+  "Tiểu đêm ở người dùng lợi tiểu: hỏi GIỜ uống từng thuốc và giờ uống nước. Chữa nguyên nhân đảo ngược trước khi nghĩ đến thuốc tuyến tiền liệt (EAU LUTS 2026 mục 5.1.2, 5.5.2; ICS 2019 mục 3.1.7).",
+  "Nang đơn thuần Bosniak I: trấn an, không chọc, không mổ; theo dõi có hai cách (ACR, EAU, Bosniak: không cần; QĐ 3931: siêu âm định kỳ). Phòng khám không có siêu âm vẫn kết luận được nhờ đọc kỹ phiếu mô tả.",
+  "Không rút thuốc hạ áp chỉ vì ngã hay vì tuổi khi không có hạ huyết áp tư thế; đo nằm–đứng bắt buộc ở người già (ESH 2023 mục 14.9, 15.3). Tránh chẹn alpha không chọn lọc (AGS Beers 2023 Bảng 2, 3).",
+  "Đỡ hoàn toàn khi tái khám phải có số liệu (nhật ký tiểu, IPSS) và có kế hoạch sau đó: giữ thuốc, không thêm thuốc, dặn thuốc phải tránh và dấu hiệu bí tiểu. Quyết định đúng vẫn có thể gặp kết cục xấu; dặn bằng chữ và nhờ người nhà nhắc, tránh đổ lỗi cho người bệnh hay cho quyết định (chống thiên lệch kết cục)."
+ ],
+ "diem_nho": [
+  "Nang đơn thuần: trên 90% người trên 70 tuổi có (QĐ 3931/2015 mục 1); dưới 3 cm không triệu chứng không điều trị; trên 6 cm hoặc có triệu chứng mới cân nhắc xơ hóa cồn, mổ (mục 4a–4c). Bosniak I, II lành tính, không theo dõi (EAU RCC 2026 mục 3.5.7); Bosniak IV phần lớn là ác tính (83%) và Bosniak III khoảng 50% (EAU RCC 2026 mục 3.5.7; Bosniak 2019).",
+  "IPSS: 1–7 nhẹ, 8–19 vừa, 20–35 nặng (EAU LUTS 2026 mục 4.2.1). Nhật ký tiểu ít nhất 3 ngày, mạnh (mục 4.3). Theo dõi cho người ít phiền, kèm lời khuyên lối sống (mục 5.1.1, 5.1.2).",
+  "Đa niệu về đêm: nước tiểu đêm trên 33% lượng 24 giờ ở người trên 65 tuổi (ICS 2019 mục 3.1.1; EAU LUTS 2026 mục 5.5.2); đa niệu 24 giờ: trên 40 mL/kg.",
+  "Hạ huyết áp tư thế: giảm tâm thu ít nhất 20 hoặc tâm trương ít nhất 10 mmHg trong 3 phút sau đứng (ESH 2023 mục 14.9).",
+  "AGS Beers 2023: tránh kháng histamin thế hệ 1 (Bảng 2); tránh thuốc kháng cholin mạnh ở nam có triệu chứng đường tiểu dưới, tăng sản tiền liệt (Bảng 3); lợi tiểu: theo dõi natri khi bắt đầu hoặc đổi liều (Bảng 4). Chẹn alpha ở nam trên 66 tuổi: ngã OR 1,14, gãy xương OR 1,16 (EAU LUTS 2026 mục 5.2.1).",
+  "Bí tiểu cấp: bàng quang đau, sờ hoặc gõ thấy, không tiểu được (EAU LUTS 2026 mục 3): cần cấp cứu."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 3931/QĐ-BYT 2015 (TL-0285), bài Nang đơn thận: mục 1, 3a–3d, 4a–4c; bài Bệnh thận đa nang mục 1 – ĐÃ ĐỌC.",
+  "Bosniak 2019, Radiology 292:475 (TL-0530): Bảng 2 (chú thích về siêu âm), Bảng 3, Bảng 4, tr. 481; ACR 2018 (TL-0535): mục 5; EAU RCC 2026 (TL-0508): mục 3.5.7 – ĐÃ ĐỌC (theo mục đã có trong sổ mâu thuẫn, đối chiếu lại bản chữ).",
+  "EAU Non-neurogenic Male LUTS 2026 (TL-0504): mục 3, 4.1–4.8, 5.1.1, 5.1.2, 5.2.1, 5.2.3, 5.5.1, 5.5.2 – ĐÃ ĐỌC. ICS Consensus on Nocturia 2019 (TL-0531): mục 3.1.1, 3.1.7, 3.2.5 – ĐÃ ĐỌC.",
+  "AGS Beers 2023 (TL-0022): Bảng 2, 3, 4; ESH 2023 (TL-0312): mục 14.9, 15.3; WHO ICOPE 2025 (TL-0016): mục 4.2.4, 4.2.5; QĐ 5904/QĐ-BYT 2019 (TL-0284) Phần 3 mục G (indapamid SR 1,5 mg, amlodipin 5 mg) – ĐÃ ĐỌC."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-18: viết lần đầu. Đã tra tai-lieu/mau_thuan.md: áp dụng mục 'Theo dõi nang thận đơn thuần (Bosniak I) phát hiện tình cờ' (TN-0432): ghi cả hai cách, nang 46 mm (3–6 cm) QĐ 3931 không nêu riêng; không có mâu thuẫn mới. Đã áp dụng mục 'Hạ huyết áp tư thế…' (MT-0212) ở chỗ giữ thuốc hạ áp vì ca không có hạ HA tư thế.",
+  "Thiết kế: nang là phát hiện tình cờ từ phiếu siêu âm bên ngoài (phòng khám không siêu âm); vấn đề đi kèm (indapamid uống buổi tối gây tiểu đêm, ngã, tuyến tiền liệt to nhẹ) làm 'lý do thật'. Kết cục xấu (bí tiểu cấp do thuốc cảm tự dùng) là tình tiết thiết kế để dạy chống thiên lệch kết cục, không có tỉ lệ nào trong tài liệu.",
+  "Không có trong tài liệu đã tải: giờ cụ thể uống lợi tiểu trong ngày và cách xử lý khi quên liều; lượng nước cần uống; khoảng cách tái khám sau nang hay sau đáp ứng; tiêu chuẩn chụp X-quang sau ngã bầm hông; thành phần thuốc cảm cụ thể ở Việt Nam. Applicability: người từ 75 tuổi, suy yếu thường ít có trong thử nghiệm; ngưỡng ICS 33% và Beers áp cho từ 65 tuổi."
+ ]
+}
