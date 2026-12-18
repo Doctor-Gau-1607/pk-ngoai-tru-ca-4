@@ -1,0 +1,698 @@
+{
+ "ma_ca": "TM-0438",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TM_glocom_goc_dong_cap_phat_hien",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Glôcôm góc đóng cấp (phát hiện)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm kết mạc",
+   "Viêm màng bồ đào"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng (amlodipin 5 mg và hydroclorothiazid 12,5 mg)",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng (sợ bị cho là lẫn, sợ nghe chữ mù, mổ)",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Văn Thọ",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Nội trợ (nghỉ làm tạp vụ từ năm 60 tuổi, ở nhà nấu ăn, đón cháu; vợ còn đi làm)",
+  "can_nang": 56,
+  "chieu_cao": 160,
+  "xung_ho": "Ông 67 tuổi, xưng 'tôi', gọi bác sĩ là 'bác sĩ' hoặc 'cậu' nếu bác sĩ trẻ; gọi vợ là 'bà nhà' hoặc 'bà Lan'. Bà Lan (64 tuổi) xưng 'tôi', gọi ông là 'ông nhà tôi'.",
+  "tinh_cach": "Hiền, hay lo, nói nhiều nhưng ngại 'làm phiền'. Tự thấy mình 'già rồi, nhìn không rõ là bình thường' nên sợ bị cho là lẫn. Sợ nghe chữ 'mù', 'mổ'; sợ con cái bỏ việc đưa đi viện lớn.",
+  "kieu_nhieu": "Kể lể lộn xộn: bác sĩ hỏi một câu thì ông kể sang chuyện cháu, chuyện bữa cơm, chuyện chợ, chuyện thuốc huyết áp, rồi quay lại đau đầu, nhảy thời gian ('hôm kia à không, hôm qua'). Chỉ trả lời gọn khi bác sĩ ngắt lời nhẹ nhàng, hỏi từng ý một và tóm tắt lại; nhắc 'nhìn mờ', 'quầng quanh đèn' chỉ khi được hỏi trực tiếp về nhìn đèn, đọc chữ.",
+  "nguoi_nha": "Vợ, bà Lan, 64 tuổi, công nhân may, đưa ông đi khám lượt 1; ngồi cạnh bổ sung ('ổng nôn hai lần, ổng không chịu nói là mắt mờ'). Lượt 2 ông đi một mình bằng xe buýt.",
+  "ten_nguoi_nha": "Vợ (bà Lan)",
+  "ngoai_hinh": {
+   "da": "#c49a74",
+   "toc": "#8f8f8f",
+   "kieuToc": "ngan",
+   "ao": "#5b6b7a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "dau",
+   "nguoiNha": {
+    "da": "#cfa47e",
+    "toc": "#3a3030",
+    "kieuToc": "dai",
+    "ao": "#8a6a7a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau đầu bên trái, buồn nôn, mắt trái hơi đỏ",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám đa khoa tuyến cơ sở chỉ làm được xét nghiệm cơ bản (công thức máu, đường huyết, sinh hóa nền, tổng phân tích nước tiểu) và điện tim; không có X-quang, siêu âm, CT, không có marker chuyên sâu, không có đèn khe, soi góc tiền phòng hay laser. Còn dùng được: nhãn áp kế Schiøtz (hoặc ước lượng bằng ngón tay), đèn pin, đèn soi đáy mắt cầm tay, fluorescein."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 67 tuổi, ở nhà nội trợ, vợ đưa đến vì đau đầu bên trái và buồn nôn mấy ngày nay, mắt trái hơi đỏ, nôn hai lần. Có tăng huyết áp đang uống thuốc. Sinh hiệu lúc tiếp đón: HA 156/94 mmHg, mạch 88 l/p, nhiệt 36,9 °C, SpO₂ 98%.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Ông Thọ được cho thuốc dạ dày và thuốc đau đầu rồi về, hẹn khám lại 3 ngày; bà Lan không biết mắt trái là chỗ nguy hiểm. Đêm đó mắt trái còn nhức hơn, nôn nhiều; nhãn áp không được hạ nên nhìn mờ thêm theo từng giờ. Cơn cấp không điều trị thì nhãn áp tiếp tục tăng cao kéo dài và dẫn đến mù (QĐ 40/2015 mục 5a); tổn thương thị thần kinh do glôcôm không hồi phục (mục 1). Mắt phải còn nguy cơ lên cơn cấp vì tiền phòng nông (AAO PACD PPP 2026, Fellow-eye management: có thể xảy ra trong vài ngày).",
+    "chuyen_tuyen": "Ông được dặn 'sáng mai lên bệnh viện mắt', không nhỏ hay uống thuốc hạ nhãn áp tại chỗ. Cả đêm nhãn áp mắt trái vẫn ở mức rất cao, ông đau dữ, nôn, không ngủ được; sáng đến nơi giác mạc phù nặng hơn nên khó làm laser ngay. QĐ 40/2015 mục 4a yêu cầu khẩn trương hạ nhãn áp bằng thuốc để chống tổn hại thêm cho thị thần kinh; AAO PACD PPP 2026: nếu giác mạc phù không làm LPI được thì phải làm sạch giác mạc hoặc dùng thủ thuật khác (Acute attack management)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi nấu cơm cho thằng cháu, hôm kia à không hôm qua... hôm kia, đang xào rau thì đầu nó nhức, bà nhà đi chợ về thì tôi nôn. Mà huyết áp tôi uống thuốc đều, cái thuốc đó sáng nào cũng uống, sáu năm rồi, có hôm quên cái hôm... Chắc tại dạ dày, ăn không vô. Mắt thì chỉ hơi đỏ thôi, bà nhà bắt đi khám chứ tôi thấy không sao.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "156/94",
+    "nhiet": "36,9",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau đầu bên trái, buồn nôn, nôn hai lần, mắt trái hơi đỏ, mấy ngày nay; ăn không vô. Ông tưởng do huyết áp hoặc đau dạ dày. Vợ bắt đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám (đau đầu nửa trái, nôn, mắt trái đỏ) – bộ ba của cơn cấp (QĐ 40/2015 mục 3a; AAO PACD PPP 2026, Natural History – AACC)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đau khởi phát đột ngột chiều tối hôm kia, lúc đang soạn cơm tối cho cháu. Không té, không đập đầu, không bị gì ở mắt, không xem tivi trong phòng tối, không nhỏ thuốc lạ vào mắt. Qua đêm đỡ chút rồi chiều hôm qua đau nặng lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát đột ngột chiều tối, không có yếu tố khởi phát rõ (QĐ 40/2015 mục 3a)"
+    },
+    {
+     "id": "dau_mat",
+     "noi_dung": "Đau nhức sâu quanh hốc mắt trái, lan lên nửa đầu bên trái, như bị ai bóp. Đau 7/10 lúc nặng nhất. Không đau mắt phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau nhức quanh hốc mắt lan lên nửa đầu cùng bên (QĐ 40/2015 mục 3a)"
+    },
+    {
+     "id": "nhin_mo",
+     "noi_dung": "Mắt trái nhìn mờ như qua màn sương; nhìn bóng đèn thấy quầng nhiều màu xanh đỏ. Ông ngại nói vì sợ bị cho là lẫn, sợ bác sĩ nói là 'mù'; chỉ kể khi được hỏi riêng về nhìn đèn, nhìn chữ, nhìn mặt người.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nếu bác sĩ chỉ hỏi chung 'mắt có sao không' thì ông gạt 'già rồi nhìn mờ là thường, chỉ hơi đỏ thôi'. Chỉ kể khi hỏi cụ thể: nhìn bóng đèn có quầng không, đọc được chữ báo bằng mắt trái không, che mắt phải thì thấy gì.",
+     "k": 1,
+     "y": "Nhìn mờ như qua màn sương và quầng quanh đèn (QĐ 40/2015 mục 3a; AAO PACD PPP 2026 – blurred vision with halos)"
+    },
+    {
+     "id": "co_ghen",
+     "noi_dung": "Không ghèn dính mi, không ngứa, không cộm như có cát; chảy nước mắt ít. Bà Lan mua thuốc nhỏ mắt chloramphenicol ở nhà thuốc nhỏ 2 ngày, mắt không đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không ghèn, thuốc nhỏ kháng sinh không đỡ – không giống viêm kết mạc (QĐ 40/2015, Viêm màng bồ đào trước mục 3d: viêm kết mạc cấp ra dử nhiều)"
+    },
+    {
+     "id": "con_cu",
+     "noi_dung": "Khoảng 2–3 lần trong vài tháng nay, buổi tối ông thấy mắt trái nhức nhẹ và nhìn đèn có quầng, nằm nghỉ vài chục phút thì hết; ông tưởng mỏi mắt nên không nói với ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi 'trước đây có lần nào nhức mắt, nhìn đèn có quầng rồi tự hết không'.",
+     "k": 1,
+     "y": "Tiền sử các cơn tăng nhãn áp thoáng qua (thể bán cấp, QĐ 40/2015 mục 3a)"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Chị ruột của ông bị 'cườm nước', mổ mắt năm 60 tuổi, sau đó mù một bên. Ông không biết rõ chị bị loại nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình có người bị glôcôm (AAO PACD PPP 2026, History; Risk Factors)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống amlodipin 5 mg buổi sáng và hydroclorothiazid 12,5 mg buổi sáng đã 6 năm, đều. Hai ngày nay nôn nên bỏ một liều. Không uống thuốc cảm, thuốc ho, thuốc dạ dày dạng viên hyoscin, thuốc ngủ, thuốc trầm cảm; không dùng ống hít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dùng thuốc kháng cholinergic/giãn đồng tử làm khởi phát (AAO PACD PPP 2026, History – pharmacologic stress)"
+    },
+    {
+     "id": "mat_kinh",
+     "noi_dung": "Đeo kính lão +2,5 mua ở sạp từ năm 50 tuổi. Hồi trẻ nhìn xa tốt. Chưa bao giờ khám mắt ở bệnh viện, chưa nhỏ thuốc giãn đồng tử.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Viễn thị và tuổi là yếu tố nguy cơ (AAO PACD PPP 2026, Risk Factors)"
+    },
+    {
+     "id": "dau_bung",
+     "noi_dung": "Có hơi nặng thượng vị, ăn không ngon. Không đau bụng quặn, không tiêu chảy, đại tiện bình thường, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nôn do đau mắt, không phải bệnh dạ dày – nhiễu"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không yếu liệt, không nói khó, không tê mặt, không chóng mặt xoay. Không té ngã.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không dấu thần kinh khu trú"
+    },
+    {
+     "id": "ngai",
+     "noi_dung": "Ông sợ bác sĩ nói bị bệnh mắt nặng rồi phải mổ, sợ con cái bỏ việc đưa đi viện lớn, sợ tốn tiền; sợ bị cho là 'lẫn' vì nhìn đèn thấy quầng. Vì vậy chỉ than đau đầu và nôn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ lắng nghe, nói rõ bệnh này chữa được nếu đến sớm, và hỏi 'ông đang lo điều gì nhất'.",
+     "k": 0,
+     "y": "Lý do thật: ngại, sợ mù/mổ, nên giấu triệu chứng mắt"
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Mắt trái: mi sưng nhẹ, cương tụ sâu quanh rìa màu đỏ sẫm hơi tím, không ghèn; giác mạc phù mờ như hơi nước, khó thấy rõ mống mắt; đồng tử giãn nửa vời khoảng 5 mm, hình bầu dục dọc, gần như không co khi chiếu đèn pin; tiền phòng nông (chiếu đèn nghiêng từ thái dương: mống mắt phồng, nửa phía mũi nằm trong bóng). Thị lực mắt trái đếm ngón tay 1 m. Mắt phải: kết mạc trắng, giác mạc trong, đồng tử 3 mm đều, co tốt; thị lực 6/10 (không kính); chiếu đèn nghiêng thấy tiền phòng mắt phải cũng khá nông. Phù hợp cơn cấp mắt trái và mắt lành có góc hẹp (QĐ 40/2015 mục 3a: giác mạc phù mờ, đồng tử giãn méo, giảm phản xạ, tiền phòng nông; mắt còn lại thường tiền phòng nông, góc hẹp).",
+     "k": 1,
+     "hien": "Mắt trái đỏ, mờ như có hơi nước, đồng tử lớn hơn bên phải và không co khi chiếu đèn. Thị lực mắt trái đếm ngón tay 1 m. Mắt phải: không đỏ, thị lực 6/10."
+    },
+    "nhan_ap": {
+     "a": "Mắt trái: ước lượng bằng ngón tay cứng như đá (Tn+3); nhãn áp kế Schiøtz 54 mmHg. Mắt phải: mềm, Schiøtz 17 mmHg. Nhãn áp tăng rất cao là dấu hiệu thực thể của cơn cấp (QĐ 40/2015 mục 3a); đo nhãn áp hai mắt (AAO PACD PPP 2026, Physical Examination – Intraocular pressure).",
+     "k": 1,
+     "hien": "Đo nhãn áp hai mắt (mắt trái cứng hơn rõ rệt)."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein: giác mạc trái phù, mặt biểu mô lấm tấm, không ổ loét, không bắt màu hình cành cây. Giác mạc phải trong, không bắt màu. Có phù giác mạc mà không có tổn thương bề mặt: không phải viêm loét giác mạc (QĐ 40/2015, Viêm màng bồ đào trước mục 3d: viêm loét giác mạc có tổn thương trên giác mạc; AAO PACD PPP 2026 – corneal swelling).",
+     "k": 1,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "toan_than": {
+     "a": "Tỉnh, nhăn mặt vì đau, tay đỡ trán trái, vã mồ hôi nhẹ, nôn khan khi cử động đầu. Môi hơi khô. Không sốt, không vàng da.",
+     "k": 0,
+     "hien": "Dáng mệt, nhăn mặt, tay đỡ trán bên trái."
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 88 l/p."
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn nhẹ thượng vị hơi khó chịu, không phản ứng thành bụng, không điểm đau khu trú, nhu động bình thường. Không phải bụng ngoại khoa; nôn do cơn đau mắt (QĐ 40/2015 mục 3a: có thể buồn nôn, nôn, đau bụng).",
+     "k": 0,
+     "hien": "Bụng mềm, ấn nhẹ thượng vị hơi khó chịu."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ, nói rõ, không liệt mặt, sức cơ tứ chi 5/5, không dấu màng não (cổ mềm), phản xạ gân xương đều.",
+     "k": 0,
+     "hien": "Tỉnh, nói rõ, cổ mềm, không liệt."
+    },
+    "day_mat": {
+     "a": "Mắt trái: giác mạc phù nên không soi rõ đáy mắt. Mắt phải: đĩa thị hồng, bờ rõ, lõm đĩa nhỏ (khoảng 0,3), mạch máu bình thường. Không giãn đồng tử để soi (AAO PACD PPP 2026, Physical Examination: khám có giãn đồng tử có thể không nên làm ở mắt góc hẹp chưa điều trị). Đáy mắt rất khó soi do phù các môi trường trong suốt (QĐ 40/2015 mục 3a).",
+     "k": 0,
+     "hien": "Mắt trái không soi rõ; mắt phải đĩa thị hồng, bờ rõ."
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "u",
+     "r": "Na 138 · K 3,4 · Cl 100 mmol/L",
+     "n": "K hơi thấp (hydroclorothiazid kéo dài và nôn). Acetazolamid cần bổ sung kali (QĐ 40/2015 mục 4b, Toàn thân), nên biết K trước khi dùng. Cơ chế hạ K do thiazid không có trong tài liệu đã tải."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,6 mmol/L · Creatinin 82 µmol/L · eGFR 80 mL/ph/1,73m²",
+     "n": "Chức năng thận chấp nhận được trước khi dùng thuốc uống toàn thân; ngưỡng chỉnh liều acetazolamid theo eGFR không có trong tài liệu đã tải."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 86 l/p, trục trung gian, không biến đổi ST–T, không dày thất",
+     "n": "Không cần để quyết định hướng xử trí: nôn, đau đầu do đau mắt, không đau ngực khó thở."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 135 g/L · BC 7,0 G/L · TC 250 G/L",
+     "n": "Không cần: không sốt, không ghèn, không dấu nhiễm trùng; không đổi hướng xử trí."
+    },
+    "crp": {
+     "v": "n",
+     "r": "3 mg/L",
+     "n": "Không cần: đỏ mắt đau đầu không do viêm nhiễm toàn thân."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Glôcôm góc đóng nguyên phát cơn cấp ở mắt trái (nghẽn đồng tử)",
+     "ok": 1,
+     "n": "Khởi phát đột ngột, đau nhức quanh hốc mắt lan nửa đầu, nhìn mờ, quầng xanh đỏ quanh đèn, buồn nôn, nôn; giác mạc phù, đồng tử giãn méo không co, tiền phòng nông, nhãn áp 54 mmHg (QĐ 40/2015 mục 3a, Chẩn đoán xác định). AAO PACD PPP 2026: triệu chứng và dấu AACC. Góc tiền phòng đóng không đánh giá được tại phòng khám (không có soi góc): chẩn đoán xác định theo lâm sàng và nhãn áp, soi góc ở tuyến trên."
+    },
+    {
+     "t": "Mắt phải: tiền phòng nông, nguy cơ cao lên cơn cấp",
+     "ok": 1,
+     "n": "Mắt còn lại thường tiền phòng nông, góc hẹp (QĐ 40/2015 mục 3a); khoảng một nửa mắt lành bị cơn cấp trong 5 năm (AAO PACD PPP 2026, Fellow-eye management). Cần xử trí dự phòng."
+    },
+    {
+     "t": "Viêm kết mạc cấp",
+     "n": "Loại trừ: viêm kết mạc cấp ra dử nhiều, cương tụ nông, không ảnh hưởng thị lực (QĐ 40/2015, Viêm màng bồ đào trước mục 3d). Ông không ghèn, thị lực mắt trái đếm ngón tay, cương tụ sâu quanh rìa, thuốc nhỏ kháng sinh 2 ngày không đỡ."
+    },
+    {
+     "t": "Viêm màng bồ đào trước tăng nhãn áp",
+     "n": "Loại trừ có điều kiện: viêm màng bồ đào có tủa sau giác mạc, đồng tử dính, co nhỏ; cơn glôcôm cấp thì đồng tử giãn và mắt kia tiền phòng nông, góc hẹp (QĐ 40/2015 mục 3a, Chẩn đoán phân biệt). Ông có đồng tử giãn 5 mm, mắt phải tiền phòng nông. Phản ứng viêm có thể xuất hiện trong cơn cấp (AAO PACD PPP 2026, Slit-lamp biomicroscopy). Tủa sau giác mạc cần đèn khe, soi ở tuyến trên."
+    },
+    {
+     "t": "Viêm loét giác mạc",
+     "n": "Loại trừ: không ổ loét, không bắt màu fluorescein hình cành cây (QĐ 40/2015, Viêm màng bồ đào trước mục 3d: viêm loét giác mạc có tổn thương trên giác mạc)."
+    },
+    {
+     "t": "Đau đầu do tăng huyết áp hoặc bệnh dạ dày",
+     "n": "HA 156/94 mmHg là hệ quả của đau và nôn (đã bỏ một liều thuốc), không giải thích mắt đỏ, đồng tử giãn, nhãn áp 54 mmHg. Không có dấu thần kinh khu trú. Không có dấu thần kinh khu trú; đau đầu này có nguồn từ mắt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhận ra cơn glôcôm góc đóng cấp mắt trái; hạ nhãn áp tại chỗ rồi chuyển cấp cứu tới bệnh viện có chuyên khoa mắt (laser/phẫu thuật cắt mống mắt chu biên) ngay trong hôm nay",
+     "v": "c",
+     "n": "QĐ 40/2015 mục 4a: tích cực, khẩn trương hạ nhãn áp bằng thuốc; mục 4b: điều trị phẫu thuật là bắt buộc với glôcôm góc đóng, cắt mống mắt chu biên bằng laser hoặc phẫu thuật khi nhãn áp đã điều chỉnh. AAO PACD PPP 2026, Acute attack management: dùng thuốc trước, sau đó LPI ngay khi có thể. Tuyến cơ sở không có laser nên chuyển."
+    },
+    {
+     "t": "Acetazolamid 0,25 g uống 2 viên ngay (tiêm tĩnh mạch nếu nôn nhiều)",
+     "v": "c",
+     "n": "QĐ 40/2015 mục 4b Toàn thân: acetazolamid 0,25 g × 2–4 viên/ngày hoặc tiêm tĩnh mạch nếu nôn nhiều; chỉ dùng thời gian chờ phẫu thuật, bổ sung kali. Liều đầu 2 viên là diễn giải (cận dưới); K máu 3,4 mmol/L nên dặn bổ sung kali."
+    },
+    {
+     "t": "Nhỏ mắt trái pilocarpin 1% cứ 15–20 phút một lần đến khi đồng tử co và nhãn áp hạ, kèm chẹn bêta (hoặc ức chế men anhydrase carbonic) nhỏ mắt",
+     "v": "c",
+     "n": "QĐ 40/2015 mục 4b Tại mắt: thuốc co đồng tử 15–20 phút/lần; phối hợp chẹn bêta 2 lần/ngày (thận trọng bệnh phổi, tim, mạch) hoặc ức chế anhydrase carbonic 2–3 lần/ngày. AAO PACD PPP 2026, Acute attack management: thuốc ức chế tiết thủy dịch và thuốc co đồng tử có thể kém hiệu quả lúc nhãn áp rất cao do thiếu máu thể mi và cơ vòng đồng tử, nên không được vì thế mà trì hoãn chuyển tuyến."
+    },
+    {
+     "t": "Mắt phải (mắt lành): nhỏ pilocarpin 1% 1–2 giọt dự phòng, hoặc cắt mống mắt chu biên dự phòng sớm tại tuyến trên",
+     "v": "c",
+     "n": "Hai nguồn khác nhau, cả hai đúng (sổ mâu thuẫn, mục 'Mắt lành trong cơn glôcôm góc đóng cấp'): QĐ 40/2015 mục 4b Tại mắt: tra 1–2 giọt pilocarpin 1% cho mắt thứ hai; AAO PACD PPP 2026, Fellow-eye management: LPI dự phòng sớm nếu góc hẹp, thuốc co đồng tử mạn không thay LPI (khoảng 40% mắt lành dùng thuốc co đồng tử vẫn bị cơn trong 5 năm). QĐ viết cho nơi chưa có laser, AAO cho nơi đủ laser."
+    },
+    {
+     "t": "Giảm đau, an thần, chống nôn trong lúc chờ xe; có người đi cùng",
+     "v": "a",
+     "n": "QĐ 40/2015 mục 4b: thuốc giảm đau, an thần. Hoạt chất và liều không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Mannitol 20% 200 mL truyền tĩnh mạch nhanh hoặc glycerol 50% uống 1 mL/kg khi nhãn áp rất cao và có điều kiện",
+     "v": "a",
+     "n": "QĐ 40/2015 mục 4b Toàn thân; AAO PACD PPP 2026: thuốc thẩm thấu có thể cần để hạ nhanh nhãn áp. Phòng khám cơ sở thường không có nên không bắt buộc."
+    },
+    {
+     "t": "Kiểm tra điện giải và creatinin trước khi dùng acetazolamid; bổ sung kali nếu thấp",
+     "v": "a",
+     "n": "QĐ 40/2015 mục 4b: cần bổ sung thêm kali. Liều kali không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhỏ thuốc giãn đồng tử (soi đáy mắt), tiêm atropin/hyoscin giảm nôn, đau bụng",
+     "v": "w",
+     "n": "AAO PACD PPP 2026, History: thuốc giãn đồng tử nhỏ mắt và thuốc kháng cholinergic là tác nhân gây góc đóng; giãn đồng tử làm đồng tử ở vị trí nửa giãn gây nghẽn đồng tử (QĐ 40/2015 mục 2a)."
+    },
+    {
+     "t": "Điều trị như viêm kết mạc (kháng sinh nhỏ mắt, rửa mắt) rồi cho về",
+     "v": "w",
+     "n": "Bỏ sót cơn cấp: nếu không điều trị, nhãn áp tiếp tục tăng cao kéo dài dẫn đến mù (QĐ 40/2015 mục 5a)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Glôcôm góc đóng nguyên phát cơn cấp ở mắt trái (nghẽn đồng tử), nhãn áp 54 mmHg, thị lực đếm ngón tay 1 m",
+     "Mắt phải: tiền phòng nông, nguy cơ cơn cấp",
+     "Đã có các cơn bán cấp thoáng qua trong vài tháng nay (nhìn đèn có quầng, tự hết)",
+     "Yếu tố nguy cơ: tuổi 67, viễn thị (kính lão +2,5), tiền sử gia đình (chị ruột mổ 'cườm nước')",
+     "Kèm: tăng huyết áp đang điều trị, huyết áp 156/94 do đau; K 3,4 mmol/L",
+     "Không phải viêm kết mạc, không phải viêm màng bồ đào, không phải viêm loét giác mạc; nôn do đau mắt, không phải bệnh dạ dày"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: hỏi một ý một lần và tóm tắt lại để dẫn dắt lại người kể lan man; hỏi triệu chứng chung rồi hỏi riêng về mắt (nhìn đèn, đọc chữ, che từng mắt); hỏi tiền sử cơn thoáng qua, thuốc kháng cholinergic/giãn đồng tử, gia đình, kính đeo; hỏi nỗi lo thật.",
+     "Vì sao là cơn cấp: đau nhức quanh hốc mắt lan lên nửa đầu, nhìn mờ như màn sương, quầng xanh đỏ quanh đèn, buồn nôn, nôn (QĐ 40/2015 mục 3a, triệu chứng cơ năng); khám thấy cương tụ đỏ sẫm, giác mạc phù mờ, đồng tử giãn méo giảm phản xạ, tiền phòng nông, nhãn áp rất cao (mục 3a, dấu hiệu thực thể). Chẩn đoán xác định cần: thị lực giảm nhiều, nhãn áp tăng cao, đồng tử giãn méo, góc tiền phòng đóng; góc đóng tại cơ sở không soi được nên ghi 'góc không đánh giá được' và hoàn tất ở tuyến trên (AAO PACD PPP 2026, Gonioscopy).",
+     "Vì sao không phải viêm kết mạc: không ghèn, không ảnh hưởng thị lực mới là viêm kết mạc cấp; ông giảm thị lực rõ, cương tụ sâu (QĐ 40/2015, Viêm màng bồ đào trước mục 3d).",
+     "Vì sao không phải viêm màng bồ đào: viêm màng bồ đào có tủa sau giác mạc, đồng tử dính co nhỏ; ông đồng tử giãn và mắt kia tiền phòng nông (QĐ 40/2015 mục 3a, Chẩn đoán phân biệt). Cơn cấp cũng có thể kèm phản ứng viêm nên khi nghi ngờ không dựa vào tủa đơn độc.",
+     "Nhiễu: HA 156/94 và nôn không làm đổi chẩn đoán; thuốc nhỏ chloramphenicol tự mua không đỡ là gợi ý ngược với viêm kết mạc nhiễm khuẩn. Cơn bán cấp trước đây bị bỏ qua vì ông ngại nói (QĐ 40/2015 mục 3a, thể bán cấp).",
+     "Yếu tố nguy cơ: tuổi cao, viễn thị, tiền sử gia đình (AAO PACD PPP 2026, Risk Factors; History)."
+    ],
+    "phan_tich_xu_tri": [
+     "Mục tiêu: hạ nhãn áp bằng thuốc ngay để chống tổn hại thêm cho thị thần kinh (QĐ 40/2015 mục 4a); sau đó cắt mống mắt chu biên bằng laser (QĐ 40/2015 mục 4b; AAO PACD PPP 2026, Acute attack management). Phòng khám cơ sở không có đèn khe, soi góc, laser nên chuyển cấp cứu trong ngày.",
+     "Acetazolamid uống (hoặc tiêm tĩnh mạch nếu nôn nhiều), pilocarpin 1% nhỏ mắt, phối hợp chẹn bêta hoặc ức chế anhydrase carbonic nhỏ mắt (QĐ 40/2015 mục 4b); AAO lưu ý hai nhóm thuốc ức chế tiết và thuốc co đồng tử có thể kém hiệu quả khi nhãn áp rất cao, vì vậy không chờ thuốc 'chữa khỏi' mới chuyển.",
+     "Mắt phải: pilocarpin 1% 1–2 giọt (QĐ 40/2015 mục 4b) hoặc LPI dự phòng sớm (AAO PACD PPP 2026, Fellow-eye management); hai nguồn khác nhau do năm và nguồn lực, cả hai đúng. Với ca này ghi cả hai để tuyến trên quyết định.",
+     "Không cho thuốc giãn đồng tử, atropin, hyoscin (kể cả khi ông than nôn, nặng thượng vị) (AAO PACD PPP 2026, History).",
+     "Cận lâm sàng: chỉ cần điện giải/creatinin trước thuốc toàn thân; CTM, CRP, ECG không đổi hướng xử trí."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Acetazolamid",
+      "ham_luong": "viên 250 mg (0,25 g)",
+      "lieu": "2 viên (0,5 g) liều đầu; tổng 2–4 viên/ngày theo tuyến trên",
+      "duong": "Uống (tiêm tĩnh mạch 500 mg nếu nôn nhiều)",
+      "thoi_diem": "Ngay tại phòng khám, trước khi chuyển",
+      "so_ngay": "Chỉ trong thời gian chờ phẫu thuật, không kéo dài",
+      "ghi_chu": "QĐ 40/2015 mục 4b, Toàn thân (bản chữ in nhầm 'Acetazolamide 500g', hiểu là 500 mg). Cần bổ sung kali. Liều đầu 2 viên là diễn giải từ 2–4 viên/ngày."
+     },
+     {
+      "thuoc": "Pilocarpin",
+      "ham_luong": "nhỏ mắt 1%",
+      "lieu": "1–2 giọt mắt trái, cứ 15–20 phút/lần đến khi đồng tử co và nhãn áp hạ; sau đó mỗi giờ",
+      "duong": "Nhỏ mắt trái",
+      "thoi_diem": "Ngay, trong lúc chờ xe",
+      "so_ngay": "Đến khi nhận laser cắt mống mắt chu biên",
+      "ghi_chu": "QĐ 40/2015 mục 4b, Tại mắt. AAO PACD PPP 2026: thuốc co đồng tử có thể không đáp ứng lúc nhãn áp rất cao."
+     },
+     {
+      "thuoc": "Thuốc chẹn bêta nhỏ mắt (ví dụ timolol)",
+      "ham_luong": "Nồng độ không có trong tài liệu đã tải",
+      "lieu": "1 giọt mắt trái, 2 lần/ngày",
+      "duong": "Nhỏ mắt trái",
+      "thoi_diem": "Sau pilocarpin, trước khi chuyển",
+      "so_ngay": "Theo bác sĩ mắt",
+      "ghi_chu": "QĐ 40/2015 mục 4b: chẹn bêta 2 lần/ngày, thận trọng bệnh phổi, tim, mạch (ông không có bệnh phổi, tim). Hoặc nhóm ức chế anhydrase carbonic nhỏ mắt 2–3 lần/ngày."
+     },
+     {
+      "thuoc": "Pilocarpin (mắt phải, phòng ngừa)",
+      "ham_luong": "nhỏ mắt 1%",
+      "lieu": "1–2 giọt mắt phải, một lần",
+      "duong": "Nhỏ mắt phải",
+      "thoi_diem": "Tại phòng khám",
+      "so_ngay": "Một lần, đến khi tuyến trên làm LPI dự phòng",
+      "ghi_chu": "QĐ 40/2015 mục 4b hoặc LPI dự phòng sớm (AAO PACD PPP 2026, Fellow-eye management; thuốc co đồng tử mạn không thay LPI)."
+     },
+     {
+      "thuoc": "Thuốc bổ sung kali",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Không có liều trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Cùng lúc dùng acetazolamid",
+      "so_ngay": "Trong thời gian dùng acetazolamid",
+      "ghi_chu": "QĐ 40/2015 mục 4b: cần bổ sung kali khi dùng acetazolamid; K máu 3,4 mmol/L."
+     },
+     {
+      "thuoc": "Thuốc giảm đau, an thần",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Không có trong tài liệu đã tải",
+      "duong": "Theo bác sĩ",
+      "thoi_diem": "Trước chuyển",
+      "so_ngay": "Một lần",
+      "ghi_chu": "QĐ 40/2015 mục 4b. Tránh atropin, hyoscin (AAO PACD PPP 2026, History)."
+     }
+    ],
+    "dan_do": [
+     "Đây là cơn glôcôm cấp ở mắt trái: nếu để lâu có thể mù vĩnh viễn, nhưng đến sớm thì cứu được thị lực (QĐ 40/2015 mục 5a).",
+     "Đi bệnh viện có khoa mắt ngay hôm nay, có bà Lan đi cùng, không tự lái xe, mang theo toa thuốc huyết áp.",
+     "Không tự mua thuốc nhỏ mắt kháng sinh; không dùng thuốc giãn đồng tử, thuốc kháng cholinergic, thuốc ngủ lạ cho đến khi bác sĩ mắt cho phép (AAO PACD PPP 2026, History).",
+     "Mắt phải cũng dễ lên cơn: nếu đau mắt, nhìn đèn có quầng, nôn thì đến ngay, đừng đợi (AAO PACD PPP 2026, Counseling and Referral).",
+     "Ông đừng ngại nói: nhìn mờ, quầng quanh đèn là triệu chứng cần báo ngay; bệnh này chữa được, không phải do già lẫn.",
+     "Báo gia đình: chị ruột đã mổ 'cườm nước'; người thân cùng huyết thống nên được khám mắt (AAO PACD PPP 2026, Risk Factors)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Ông Phạm Văn Thọ, 67 tuổi, tái khám sau 10 ngày, đi một mình, mang giấy ra viện bệnh viện mắt. Than đầu bên trái còn ê, mắt trái vẫn mờ. Sinh hiệu: HA 138/84 mmHg, mạch 78 l/p, nhiệt 36,7 °C, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Ông Thọ được 'chỉnh lại thuốc' và hẹn khám lại sau 1–2 tuần. Vì sợ mổ, ông mừng và không đi bệnh viện mắt; nhãn áp mắt trái tiếp tục ở mức cao, lõm đĩa sâu thêm và thị trường hẹp dần mà ông không nhận ra do mắt phải còn nhìn tốt. Nhãn áp không điều chỉnh sau LPI với góc đóng nhiều thì cần cân nhắc cắt bè (QĐ 40/2015 mục 4a, sơ đồ); không kiểm soát tốt nhãn áp thì dẫn đến mù vĩnh viễn (mục 5b).",
+    "cap_cuu": "Ông bị gọi xe cấp cứu chở đi bệnh viện giữa đêm dù không có dấu cơn cấp mới (không nôn, giác mạc trong, mắt phải ổn). Ông phải chờ bác sĩ mắt đến sáng mới được soi góc và quyết định có cắt bè hay không (QĐ 40/2015 mục 4a, sơ đồ), tốn thêm tiền xe và viện phí, và càng tin rằng 'đến viện là bị mổ gấp'."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi nằm viện ba ngày, cơm bệnh viện nhạt lắm, mà tiền... Thằng cháu hôm qua cũng... Dạ, mắt tôi bớt đau rồi, mà đầu còn ê, cái mắt bên này vẫn như có màn mỏng. Tôi nhỏ thuốc đàng hoàng. Bác sĩ chỉnh giùm thuốc để khỏi phải mổ nghe.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "138/84",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn, 10 ngày sau lần trước. Ông đỡ nôn và đỡ đau mắt dữ dội, nhưng đầu bên trái vẫn ê, mắt trái vẫn mờ, 'cứ như qua cái kính mờ'. Ông kể dài về hai bữa cơm bệnh viện, tiền viện phí, chuyện thằng cháu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám: đỡ một phần nhưng nhìn mờ và nhức đầu còn (không đỡ như mong đợi)"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện (bệnh viện mắt tỉnh): nhập viện 3 ngày. Điều trị hạ nhãn áp bằng thuốc; cắt mống mắt chu biên bằng laser mắt trái, cắt mống mắt chu biên dự phòng mắt phải. Soi góc mắt trái: góc đóng dính khoảng 3/4 chu vi, mắt phải góc hẹp. Nhãn áp mắt trái lúc ra viện 22 mmHg. Thuốc ra viện: thuốc chẹn bêta nhỏ mắt trái 2 lần/ngày. Hẹn khám mắt lại sau 1 tuần; 'nếu nhãn áp còn cao thì phải bàn chuyện mổ'. Ông chưa đi tái khám hẹn đó vì sợ mổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã LPI hai mắt, góc trái dính >1/2 chu vi; nhãn áp ra viện 22; hẹn 1 tuần chưa đi (QĐ 40/2015 sơ đồ điều trị; AAO PACD PPP 2026, Fellow-eye management, Follow-up)"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Ông tự nhỏ thuốc mắt trái sáng đều; buổi tối bà Lan đi làm ca về muộn, ông quên nhỏ khoảng 3 buổi trong 10 ngày, có hôm nhỏ trượt ra ngoài mi. Ông ngại nói vì sợ bị mắng, sợ bác sĩ bảo mổ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nếu bác sĩ chỉ hỏi 'ông có nhỏ thuốc đều không' thì ông đáp 'đều, đều lắm'. Chỉ kể khi hỏi cụ thể buổi sáng và buổi tối, ai nhỏ cho, có hôm nào quên, nhờ ông làm mẫu cách nhỏ.",
+     "k": 1,
+     "y": "Tuân thủ thuốc nhỏ chưa hoàn hảo (quên khoảng 3 buổi tối), kỹ thuật nhỏ sai"
+    },
+    {
+     "id": "trieu_chung_moi",
+     "noi_dung": "Không còn buồn nôn, không nôn. Không thấy quầng quanh đèn như lần trước. Đau đầu 3–4/10, ê âm ỉ nửa đầu trái, nhìn mờ mắt trái. Mắt phải nhìn rõ, không đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có biểu hiện cơn cấp mới; mắt phải ổn (không phải cấp cứu)"
+    },
+    {
+     "id": "ha_thuoc",
+     "noi_dung": "Vẫn uống amlodipin 5 mg và hydroclorothiazid 12,5 mg mỗi sáng, đều. Không tự mua thuốc nhỏ mắt hay thuốc lạ khác.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không dùng thêm thuốc làm nặng bệnh"
+    },
+    {
+     "id": "ngai_mo",
+     "noi_dung": "Ông nghe bác sĩ ở viện nói 'có thể phải mổ' nên rất sợ; muốn xin bác sĩ ở đây 'chỉnh thuốc cho khỏi mổ'. Ông không dám kể là quên thuốc vì sợ bị cho là lỗi của mình.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi ông đã hiểu bác sĩ viện nói gì, ông đang lo điều gì, và khẳng định đây không phải lỗi của ông.",
+     "k": 0,
+     "y": "Lý do thật: sợ mổ nên giấu việc quên thuốc và bỏ tái khám"
+    },
+    {
+     "id": "viem",
+     "noi_dung": "Mắt trái không đỏ rực như trước, không đau nhói, không sợ ánh sáng, không chảy nước mắt nhiều. Mi không sưng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không giống viêm màng bồ đào/viêm kết mạc"
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Mắt trái: kết mạc hơi cương tụ nhẹ, giác mạc trong, đồng tử 4 mm hơi méo lên phía trên, phản xạ ánh sáng chậm; thấy vết cắt mống mắt chu biên ở phía trên khi chiếu đèn nghiêng; tiền phòng vẫn nông ở nửa phía mũi. Thị lực mắt trái 2/10 (không kính). Mắt phải: không đỏ, giác mạc trong, đồng tử 3 mm co tốt, vết cắt mống mắt phía trên; thị lực 6/10. Không có dấu cơn cấp mới (giác mạc đã trong, không đồng tử giãn nửa vời cố định). Tổn thương đồng tử và nhìn mờ còn lại sau cơn (QĐ 40/2015 mục 3a, 5a; AAO PACD PPP 2026, Pupil examination).",
+     "k": 1,
+     "hien": "Mắt trái ít đỏ, giác mạc trong, đồng tử 4 mm hơi méo, thị lực 2/10. Mắt phải không đỏ, thị lực 6/10."
+    },
+    "nhan_ap": {
+     "a": "Mắt trái: Schiøtz 31 mmHg (ngón tay thấy cứng hơn mắt phải rõ). Mắt phải: 15 mmHg. Nhãn áp mắt trái cao dai dẳng sau cắt mống mắt chu biên, 22 lúc ra viện, nay tăng 31 (AAO PACD PPP 2026, Surgery and Postoperative Care: tăng nhãn áp dai dẳng hoặc tiến triển sau LPI do tổn thương bè hoặc dính góc; QĐ 40/2015 mục 5b: tăng nhãn áp tái phát).",
+     "k": 1,
+     "hien": "Đo nhãn áp hai mắt (mắt trái cứng hơn rõ rệt)."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein: giác mạc hai mắt trong, không bắt màu, không ổ loét. Không phù biểu mô như lượt trước.",
+     "k": 0,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "day_mat": {
+     "a": "Soi đáy mắt không giãn đồng tử bằng đèn cầm tay. Mắt trái: đĩa thị nhợt phía thái dương, lõm đĩa rộng (khoảng 0,7), mạch máu uốn cong qua bờ lõm. Mắt phải: đĩa hồng, lõm khoảng 0,4, bờ rõ. Lõm đĩa ở mắt trái cho thấy đã có tổn thương thị thần kinh kiểu glôcôm (QĐ 40/2015 mục 3a: nếu có lõm đĩa và thu hẹp thị trường thì cơn có thể phát triển từ thể bán cấp hoặc mạn tính; AAO PACD PPP 2026: glaucomatous optic neuropathy).",
+     "k": 1,
+     "hien": "Soi đáy mắt hai mắt (không giãn đồng tử): mắt trái đĩa thị nhợt, lõm rộng; mắt phải đĩa hồng, lõm nhỏ hơn."
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, không nhăn mặt vì đau, không vã mồ hôi. Không nôn.",
+     "k": 0,
+     "hien": "Tỉnh, dáng mệt nhẹ, hơi lo lắng."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ, không liệt mặt, sức cơ 5/5, cổ mềm.",
+     "k": 0,
+     "hien": "Tỉnh, cổ mềm, không liệt."
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,0 · Cl 102 mmol/L",
+     "n": "K đã về bình thường sau khi ngừng acetazolamid. Cần kiểm lại nếu dùng thêm acetazolamid (QĐ 40/2015 mục 4b: bổ sung kali)."
+    },
+    "creat": {
+     "v": "n",
+     "r": "Ure 5,2 mmol/L · Creatinin 80 µmol/L · eGFR 82 mL/ph/1,73m²",
+     "n": "Không cần cho quyết định chuyển tuyến."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Glôcôm góc đóng nguyên phát mắt trái sau cơn cấp, đã cắt mống mắt chu biên nhưng nhãn áp còn cao dai dẳng do dính góc (góc dính khoảng 3/4 chu vi), có lõm đĩa thị",
+     "ok": 1,
+     "n": "Nhãn áp mắt trái 31 mmHg dù đang nhỏ chẹn bêta, giác mạc đã trong, không đau nhói; giấy ra viện: góc dính >1/2 chu vi; đĩa thị lõm rộng. Sơ đồ QĐ 40/2015 mục 4a: góc đóng >1/2 chu vi và nhãn áp không điều chỉnh tốt thì cắt bè. AAO PACD PPP 2026, Surgery and Postoperative Care: sau LPI nhãn áp có thể tăng dai dẳng do dính góc; điều trị như glôcôm góc mở, gồm thuốc hạ nhãn áp, phẫu thuật dẫn lưu, lấy thể thủy tinh."
+    },
+    {
+     "t": "Tái phát cơn cấp mắt trái (tắc lỗ cắt mống mắt hoặc nghẽn đồng tử mới)",
+     "n": "Không nghĩ nhiều: không nôn, không quầng quanh đèn, giác mạc trong, đồng tử 4 mm không giãn nửa vời cố định. Nhưng AAO PACD PPP 2026 (Surgery and Postoperative Care) nêu lỗ LPI có thể tắc làm nghẽn đồng tử tái phát; kiểm tra lỗ LPI cần đèn khe ở tuyến trên."
+    },
+    {
+     "t": "Không tuân thủ thuốc nhỏ mắt (quên liều buổi tối, kỹ thuật nhỏ chưa đúng)",
+     "n": "Có, quên khoảng 3 buổi tối, nhưng không giải thích hết nhãn áp 31 sau khi đã ra viện với 22 mmHg và góc dính >1/2 chu vi; cần củng cố song song chứ không dừng ở đây. Quên thuốc và hết thuốc nhỏ có thể làm giảm hiệu quả điều trị (AAO PACD PPP 2026, Follow-up Evaluation: tuân thủ thuốc)."
+    },
+    {
+     "t": "Viêm màng bồ đào trước hoặc viêm mống mắt sau laser",
+     "n": "Không nghĩ nhiều: không đau nhói, không sợ ánh sáng, không cương tụ rìa rõ (QĐ 40/2015, Viêm màng bồ đào trước mục 3a). Viêm mống mắt là biến chứng có thể gặp sau LPI và đã dùng corticoid nhỏ sau thủ thuật (AAO PACD PPP 2026, Surgery and Postoperative Care); tủa/tế bào tiền phòng cần đèn khe."
+    },
+    {
+     "t": "Viêm kết mạc",
+     "n": "Không: kết mạc chỉ cương tụ nhẹ, không ghèn, thị lực giảm do tổn thương nội nhãn (QĐ 40/2015, Viêm màng bồ đào trước mục 3d)."
+    },
+    {
+     "t": "Mắt phải: đã cắt mống mắt chu biên dự phòng, nhãn áp 15 mmHg",
+     "ok": 1,
+     "n": "Theo giấy ra viện đã LPI dự phòng; vẫn cần theo dõi lâu dài, soi góc, OCT và thị trường (AAO PACD PPP 2026, Follow-up Evaluation)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện mắt trong 1–2 ngày (có giấy giới thiệu và giấy ra viện) để soi góc, đánh giá thị trường/đĩa thị và quyết định phẫu thuật hạ nhãn áp (cắt bè hoặc lựa chọn khác)",
+     "v": "c",
+     "n": "QĐ 40/2015 mục 4a, sơ đồ: góc đóng >1/2 chu vi mà nhãn áp không điều chỉnh tốt thì cắt bè; mục 5a: không kiểm soát nhãn áp thì dẫn đến mù. AAO PACD PPP 2026, Surgery and Postoperative Care: nhãn áp tăng dai dẳng sau LPI, xem xét lấy thể thủy tinh hoặc phẫu thuật dẫn lưu khi laser và thuốc không đủ. Phòng khám không có đèn khe, soi góc, thị trường, OCT, phẫu thuật; tình trạng không cần chuyển cấp cứu ngay trong đêm."
+    },
+    {
+     "t": "Tiếp tục thuốc chẹn bêta nhỏ mắt trái 2 lần/ngày, hướng dẫn lại kỹ thuật nhỏ và lịch nhỏ cố định (báo thức, nhờ bà Lan)",
+     "v": "c",
+     "n": "QĐ 40/2015 mục 4b: chẹn bêta 2 lần/ngày; mục 4a hẹn khám định kỳ nhãn áp. AAO PACD PPP 2026, Follow-up Evaluation: tuân thủ thuốc có thể giảm khi không nhỏ đúng kỹ thuật."
+    },
+    {
+     "t": "Giải thích bệnh và nỗi sợ mổ: không cho ông tự trì hoãn tái khám; phẫu thuật là để giữ thị lực còn lại",
+     "v": "c",
+     "n": "QĐ 40/2015 mục 5a: không kiểm soát nhãn áp thì dẫn đến mù không hồi phục. Chi tiết thái độ người bệnh: không cần nguồn."
+    },
+    {
+     "t": "Thêm acetazolamid 0,25 g uống ngắn ngày trong lúc chờ mổ, kèm kali",
+     "v": "a",
+     "n": "QĐ 40/2015 mục 4b Toàn thân: chỉ dùng thời gian chờ phẫu thuật, không dùng kéo dài, bổ sung kali. Có thể hoặc không, tuyến trên quyết định."
+    },
+    {
+     "t": "Thêm thuốc nhỏ ức chế men anhydrase carbonic nhỏ mắt 2–3 lần/ngày",
+     "v": "a",
+     "n": "QĐ 40/2015 mục 4b Tại mắt (chẹn bêta hoặc ức chế anhydrase carbonic). Phối hợp thêm thuốc nhỏ không được cho là đủ khi góc dính rộng: sơ đồ QĐ 40/2015 mục 4a."
+    },
+    {
+     "t": "Dặn dấu hiệu cơn cấp (đau mắt dữ, nôn, nhìn đèn có quầng, mắt đỏ, mờ nhanh) thì đến ngay bệnh viện mắt, cả hai mắt",
+     "v": "c",
+     "n": "AAO PACD PPP 2026, Counseling and Referral: bệnh nhân cần biết triệu chứng AACC và đến khám ngay. QĐ 40/2015 mục 3a: triệu chứng cơ năng."
+    },
+    {
+     "t": "Chỉ tăng thuốc nhỏ, hẹn lại sau 1 tuần, trì hoãn chuyển tuyến",
+     "v": "w",
+     "n": "Nhãn áp 31 mmHg dai dẳng với góc dính >1/2 chu vi đã cần cân nhắc cắt bè (QĐ 40/2015 mục 4a, sơ đồ); AAO PACD PPP 2026: nhận diện và xử trí nhãn áp tăng kéo dài sau LPI."
+    },
+    {
+     "t": "Nhỏ thuốc giãn đồng tử để soi đáy mắt rõ hơn",
+     "v": "w",
+     "n": "AAO PACD PPP 2026, History và Physical Examination: thuốc giãn đồng tử là tác nhân gây góc đóng; khám giãn đồng tử có thể không nên làm ở mắt góc hẹp chưa điều trị đủ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Glôcôm góc đóng nguyên phát mắt trái sau cơn cấp: đã cắt mống mắt chu biên, nhãn áp còn cao dai dẳng 31 mmHg do dính góc khoảng 3/4 chu vi (theo giấy ra viện)",
+     "Tổn thương thị thần kinh kiểu glôcôm mắt trái (lõm đĩa 0,7, thị lực 2/10)",
+     "Mắt phải: góc hẹp, đã cắt mống mắt chu biên dự phòng, nhãn áp 15 mmHg",
+     "Thất bại điều trị nội khoa tại nhà: tuân thủ chưa tốt (quên khoảng 3 buổi tối, kỹ thuật nhỏ chưa đúng) nhưng không giải thích hết",
+     "Không có biểu hiện cơn cấp mới, không viêm kết mạc, không viêm màng bồ đào rõ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi bệnh: hỏi ý chính (đỡ hay không), xem giấy ra viện, hỏi từng thuốc, từng buổi nhỏ, ai nhỏ, nhờ làm mẫu, hỏi nỗi lo; tóm tắt lại để dẫn dắt người kể lan man.",
+     "Vì sao 'không đỡ' không phải do bệnh sai: giấy ra viện đã xác định cơn cấp mắt trái, LPI hai mắt, góc trái dính >1/2 chu vi. Sau LPI nhãn áp có thể tăng dai dẳng do tổn thương bè hoặc dính góc đã hình thành (AAO PACD PPP 2026, Surgery and Postoperative Care).",
+     "Chạy quy trình thất bại điều trị: (1) chẩn đoán sai? không, có cơn cấp và góc dính; (2) thuốc sai? chẹn bêta nhỏ mắt phù hợp (QĐ 40/2015 mục 4b); (3) không tuân thủ? có, quên khoảng 3 buổi tối, nhưng ông ra viện nhãn áp 22 và nay 31 với góc dính rộng, nên đây chỉ là yếu tố góp phần; (4) biến chứng: dính góc/lỗ LPI tắc (AAO PACD PPP 2026, Surgery and Postoperative Care); (5) kháng thuốc: không có trong tài liệu đã tải.",
+     "Không phải cơn cấp mới: không nôn, không quầng, giác mạc trong, đồng tử 4 mm; không thuộc tiêu chuẩn cấp cứu (QĐ 40/2015 mục 3a).",
+     "Lõm đĩa 0,7 và nhợt đĩa cho thấy tổn thương thị thần kinh đã có; tổn thương này không hồi phục (QĐ 40/2015 mục 1).",
+     "Lý do thật: ông sợ mổ nên giấu việc quên thuốc và bỏ hẹn tái khám (chi tiết hành vi, không cần nguồn)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển bệnh viện mắt trong 1–2 ngày để quyết định cắt bè hoặc lựa chọn khác: nhãn áp không điều chỉnh tốt sau LPI với góc đóng >1/2 chu vi (QĐ 40/2015 mục 4a, sơ đồ); AAO PACD PPP 2026: điều trị tiếp sau LPI giống glôcôm góc mở (thuốc hạ nhãn áp mạn, phẫu thuật, lấy thể thủy tinh).",
+     "Tại chỗ: tiếp tục chẹn bêta nhỏ mắt trái 2 lần/ngày (QĐ 40/2015 mục 4b), sửa kỹ thuật nhỏ, nhờ người nhà nhắc buổi tối; không đổi sang thuốc khác khi chưa có bác sĩ mắt.",
+     "Acetazolamid chỉ ngắn ngày trong lúc chờ mổ, bổ sung kali (QĐ 40/2015 mục 4b).",
+     "Không nhỏ thuốc giãn đồng tử soi đáy mắt (AAO PACD PPP 2026, History).",
+     "Không chuyển cấp cứu giữa đêm: không có dấu hiệu cơn cấp mới, cần bác sĩ mắt soi góc lúc đủ nhân lực."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Thuốc chẹn bêta nhỏ mắt (ví dụ timolol)",
+      "ham_luong": "Nồng độ không có trong tài liệu đã tải; dùng đúng lọ đã được viện cho",
+      "lieu": "1 giọt mắt trái, 2 lần/ngày (sáng, tối)",
+      "duong": "Nhỏ mắt trái",
+      "thoi_diem": "8 giờ sáng và 8 giờ tối, đặt báo thức",
+      "so_ngay": "Đến khi bác sĩ mắt đổi thuốc hoặc mổ",
+      "ghi_chu": "QĐ 40/2015 mục 4b: chẹn bêta 2 lần/ngày, thận trọng bệnh phổi, tim, mạch (ông không có). Nhấn mạnh kỹ thuật nhỏ."
+     },
+     {
+      "thuoc": "Acetazolamid",
+      "ham_luong": "viên 250 mg (0,25 g)",
+      "lieu": "2 viên/ngày, chia 2 lần (trong giới hạn 2–4 viên/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và trưa sau ăn",
+      "so_ngay": "Chỉ trong thời gian chờ phẫu thuật (vài ngày)",
+      "ghi_chu": "Tùy chọn (mức a). QĐ 40/2015 mục 4b: nhiều tác dụng phụ toàn thân, không dùng kéo dài, bổ sung kali. Liều chia 2 lần là diễn giải."
+     },
+     {
+      "thuoc": "Thuốc bổ sung kali",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Không có liều trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Cùng lúc acetazolamid",
+      "so_ngay": "Trong thời gian dùng acetazolamid",
+      "ghi_chu": "QĐ 40/2015 mục 4b. Chỉ khi dùng acetazolamid."
+     },
+     {
+      "thuoc": "Amlodipin + hydroclorothiazid (đang dùng)",
+      "ham_luong": "5 mg và 12,5 mg",
+      "lieu": "Mỗi loại 1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Không có thay đổi; HA 138/84 mmHg. Không có trong tài liệu đã tải: khuyến cáo riêng về thuốc hạ áp này (QĐ 40/2015, AAO PACD PPP 2026)."
+     }
+    ],
+    "dan_do": [
+     "Mắt trái còn tổn thương (nhãn áp cao dai dẳng, lõm đĩa): cần bác sĩ mắt quyết định mổ hạ nhãn áp, đi trong 1–2 ngày tới, mang giấy ra viện (QĐ 40/2015 mục 4a, 5a).",
+     "Nhỏ thuốc mắt trái sáng và tối, đặt báo thức; làm mẫu cách nhỏ cho bác sĩ xem; không nhỏ nhầm mắt phải.",
+     "Ông không có lỗi vì quên thuốc; nói thật để chọn đúng cách chữa. Sợ mổ thì hỏi bác sĩ mắt, đừng bỏ hẹn.",
+     "Cả hai mắt: nếu đau mắt dữ, nôn, nhìn đèn có quầng, đỏ mắt, mờ nhanh thì đến bệnh viện mắt ngay (AAO PACD PPP 2026, Counseling and Referral).",
+     "Không tự dùng thuốc giãn đồng tử, thuốc kháng cholinergic, thuốc ngủ lạ (AAO PACD PPP 2026, History).",
+     "Theo dõi lâu dài: soi góc, OCT thần kinh thị, thị trường (AAO PACD PPP 2026, Follow-up Evaluation)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Thọ đi bệnh viện mắt đúng hẹn, được mổ cắt bè mắt trái; nhãn áp xuống về mức kiểm soát được, thị lực mắt trái giữ ở mức 2/10, không hồi phục phần thị thần kinh đã tổn thương. Bốn tháng sau nhãn áp mắt trái tăng lại do bọng thấm xơ hóa, cần thêm thuốc nhỏ hạ nhãn áp và theo dõi định kỳ (QĐ 40/2015 mục 5b: tăng nhãn áp tái phát, điều trị bằng thuốc tra hạ nhãn áp và theo dõi định kỳ; nếu không điều chỉnh có thể mổ cắt bè lần 2). Mắt phải ổn sau LPI dự phòng. Tỉ lệ tái phát sau cắt bè không có trong tài liệu đã tải.",
+ "nhieu": [
+  "Đau đầu và nôn: dễ nghĩ do tăng huyết áp hoặc dạ dày. HA 156/94 mmHg là do đau và nôn (đã bỏ một liều thuốc); bụng mềm, không bụng ngoại khoa.",
+  "Mắt đỏ: dễ nghĩ viêm kết mạc; ông không ghèn, thị lực giảm, thuốc nhỏ kháng sinh 2 ngày không đỡ.",
+  "Thuốc hạ áp đang dùng (amlodipin, hydroclorothiazid): K máu 3,4 mmol/L, không phải nguyên nhân glôcôm; không có thuốc kháng cholinergic/giãn đồng tử.",
+  "Lượt 2: nhức đầu còn, mắt mờ: dễ nghĩ chỉ do chưa nhỏ thuốc đều; thực ra nhãn áp 31 mmHg kèm dính góc rộng."
+ ],
+ "bai_hoc_bien": [
+  "Kể lể lộn xộn: hỏi từng ý một, tóm tắt lại và hỏi thẳng về nhìn đèn, đọc chữ, che từng mắt; người bệnh ngại nói triệu chứng 'dễ bị cho là lẫn'.",
+  "Chỉ có xét nghiệm cơ bản: không cần xét nghiệm để chẩn đoán cơn cấp; khám mắt, đo nhãn áp và nhận diện lâm sàng quan trọng hơn; điện giải hữu ích trước thuốc toàn thân.",
+  "Lượt 2 không đỡ: chạy quy trình thất bại điều trị trước khi tăng thuốc: chẩn đoán, thuốc, tuân thủ (hỏi từng buổi, nhờ làm mẫu), biến chứng (dính góc).",
+  "Tái phát: nguyên nhân nền (dính góc, tổn thương bè) chưa xử lý bằng thuốc thì phải mổ; tuân thủ chỉ là một phần.",
+  "Không dùng thuốc giãn đồng tử, kháng cholinergic cho người nghi glôcôm góc đóng."
+ ],
+ "diem_nho": [
+  "Cơn cấp: đau nhức hốc mắt lan nửa đầu, nhìn mờ, quầng xanh đỏ quanh đèn, buồn nôn, nôn; mắt đỏ sâu, giác mạc phù, đồng tử giãn méo, tiền phòng nông, nhãn áp rất cao (QĐ 40/2015 mục 3a).",
+  "Điều trị: hạ nhãn áp ngay bằng thuốc rồi cắt mống mắt chu biên bằng laser hoặc phẫu thuật (QĐ 40/2015 mục 4; AAO PACD PPP 2026, Acute attack management).",
+  "Mắt lành: pilocarpin 1% 1–2 giọt (QĐ 40/2015) hoặc LPI dự phòng sớm (AAO PACD PPP 2026): ghi cả hai.",
+  "Sau LPI nhãn áp có thể còn cao do dính góc: theo dõi nhãn áp, soi góc, thị thần kinh; góc đóng >1/2 chu vi và nhãn áp không điều chỉnh thì cắt bè (QĐ 40/2015 sơ đồ mục 4a; AAO PACD PPP 2026, Surgery and Postoperative Care).",
+  "Tránh nhỏ thuốc giãn đồng tử và thuốc kháng cholinergic ở người nghi glôcôm góc đóng (AAO PACD PPP 2026, History)."
+ ],
+ "nguon": [
+  "BYT – QĐ 40/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt – TL-0242 – ĐÃ ĐỌC: Glôcôm góc đóng nguyên phát (mục 1 đại cương; 2a cơ chế; 3a chẩn đoán cơn cấp, bán cấp; 4a nguyên tắc và sơ đồ điều trị; 4b điều trị cụ thể, tr. 81–82; 5 tiến triển, biến chứng, tr. 83); Bệnh viêm màng bồ đào trước cấp tính (mục 3a, 3d chẩn đoán phân biệt); Viêm kết mạc cấp (mục 3). Bản chữ có lỗi in 'Acetazolamide 500g' (hiểu là 500 mg).",
+  "AAO – Primary Angle-Closure Disease Preferred Practice Pattern 2026 (Ophthalmology 2026;133(4):P153-P201) – TL-0047 – ĐÃ ĐỌC: Highlighted Findings; Risk Factors; Natural History (Acute Angle-Closure Crisis); Diagnosis – History, Physical Examination (Pupil, Slit-lamp, IOP, Gonioscopy), Differential Diagnosis; Management – Acute attack management, Fellow-eye management, Surgery and Postoperative Care, Follow-up Evaluation; Counseling and Referral.",
+  "Sổ mâu thuẫn dự án (tai-lieu/mau_thuan.md), mục 'Mắt lành trong cơn glôcôm góc đóng cấp: pilocarpin 1% hay cắt mống mắt chu biên sớm' – ghi cả hai cách theo mục đó."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (18/12/2026): viết theo QĐ 40/2015 (TL-0242: Glôcôm góc đóng nguyên phát mục 1–5; Viêm màng bồ đào trước mục 3a, 3d; Viêm kết mạc cấp mục 3) và AAO PACD PPP 2026 (TL-0047: Natural History, History, Physical Examination, Acute attack management, Fellow-eye management, Surgery and Postoperative Care, Follow-up Evaluation, Counseling and Referral). Mắt lành theo mục sổ mâu thuẫn đã có (ghi cả pilocarpin 1% và LPI dự phòng).",
+  "Thiếu tài liệu: liều acetazolamid chia theo lần, nồng độ timolol, liều kali, thuốc giảm đau/an thần/chống nôn, ngưỡng chỉnh acetazolamid theo eGFR, cơ chế thiazid hạ kali, tỉ lệ tái phát sau cắt bè, quy trình đúng của khám đáy mắt cầm tay; Thiết kế: nội dung giấy ra viện lượt 2 (LPI hai mắt, góc trái dính 3/4 chu vi, NA ra viện 22) là giả định hợp lý theo xử trí đúng lượt 1; Schiøtz 54 mmHg là số thiết kế."
+ ]
+}
