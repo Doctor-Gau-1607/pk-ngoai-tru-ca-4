@@ -1,0 +1,608 @@
+{
+ "ma_ca": "TK-0386",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_dong_kinh_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Động kinh (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "Ngất",
+   "TIA",
+   "Hạ đường huyết"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Học sinh lớp 8, đá bóng cho đội trường",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát (không sốt, không chấn thương, không thiếu ngủ hay nhịn đói được ghi nhận)",
+  "thuoc_dang_dung": "Thuốc hạ áp: amlodipin 5 mg mỗi sáng, do phòng khám tuyến dưới kê cách đây khoảng 2 tháng",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng: sợ bạn chê, sợ bị cấm đá bóng, sợ mình 'bị điên'",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Minh Khôi",
+  "tuoi": 13,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 8",
+  "can_nang": 66,
+  "chieu_cao": 160,
+  "xung_ho": "Khôi gọi bác sĩ là 'bác sĩ', xưng 'con' hoặc 'em'; gọi mẹ là 'mẹ'. Mẹ xưng 'em', gọi bác sĩ là 'bác sĩ' và gọi con là 'thằng Khôi' hoặc 'con'.",
+  "tinh_cach": "Khôi hiền, ngại ngùng, hay cúi đầu và nhìn mẹ trước khi trả lời; thích đá bóng và chơi game. Mẹ nói nhiều, hay lo xa, thương con, vừa kể vừa nhảy sang chuyện khác.",
+  "kieu_nhieu": "Kể lể lộn xộn: cả hai mẹ con nói chen nhau, nhảy từ thuốc huyết áp sang tiền thuốc, sang trận bóng, sang chuyện học thêm, rồi quay lại cơn ở lớp mà không theo thứ tự. Khôi còn giấu các cơn 'đơ', mùi lạ, đái ra quần, cắn lưỡi vì ngại; chỉ nói khi bác sĩ hỏi đúng, hỏi riêng hoặc trấn an.",
+  "nguoi_nha": "Mẹ",
+  "ten_nguoi_nha": "Chị Trần Thị Lan (mẹ Khôi, 40 tuổi, bán hàng tạp hóa; chồng làm xa)",
+  "ngoai_hinh": {
+   "da": "#c99a73",
+   "toc": "#1d1815",
+   "kieuToc": "ngan",
+   "ao": "#2f5d8a",
+   "aoKieu": "dong_phuc",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c39068",
+    "toc": "#2a201a",
+    "kieuToc": "bui",
+    "ao": "#8a6a7a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Học sinh nam 13 tuổi, mẹ đưa đi khám vì 'xây xẩm, xỉu ở lớp' cách đây 11 ngày, đang uống thuốc hạ áp, trường xin giấy khám trước khi cho đá bóng lại",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, đường huyết, điện giải, canxi, ure–creatinin, AST/ALT, tổng phân tích nước tiểu) và điện tim. Không có máy điện não, đo huyết áp lưu động 24 giờ, X-quang, siêu âm, CT, MRI. Bệnh viện Nhi của tỉnh cách khoảng 40 km, có khoa thần kinh nhi, điện não và MRI theo lịch hẹn."
+ },
+ "kham": {
+  "toan_than": {
+   "a": "Khôi tỉnh, hợp tác, cúi đầu và hay liếc mẹ trước khi trả lời. Nặng 66 kg, cao 160 cm (BMI 25,8). Da niêm hồng, không phù, không vết bầm, không biến dạng mặt, không dấu hiệu bất thường khác.",
+   "k": 0,
+   "hien": "Cân 66 kg, cao 160 cm. Tỉnh, hơi ngại, da niêm hồng."
+  },
+  "dau_mat_co": {
+   "a": "Đầu mặt cân đối, không vết thương hay sưng chỗ ngã, không bầm ở da đầu. Cổ mềm, không hạch, tuyến giáp không to.",
+   "k": 0,
+   "hien": "Không vết thương ở đầu. Cổ mềm."
+  },
+  "rang_ham_mat": {
+   "a": "Bên trái bờ lưỡi có vết loét nông khoảng 8 mm, đã khô, bờ hơi cứng, không mủ; niêm mạc má hai bên bình thường; không gãy răng, không rụng răng, không chảy máu lợi. Vị trí vết ở bờ bên lưỡi phù hợp cắn lưỡi trong cơn, khác với cắn đầu lưỡi thường gặp ở ngất (ESC 2018 Bảng 10).",
+   "k": 1,
+   "hien": "Bờ trái lưỡi có vết loét nhỏ, đã khô. Răng nguyên vẹn."
+  },
+  "mat": {
+   "a": "Thị lực đủ đọc bảng gần, đồng tử đều 3 mm, phản xạ ánh sáng tốt, không lác, không rung giật nhãn cầu, kết mạc hồng.",
+   "k": 0,
+   "hien": "Đồng tử đều, phản xạ ánh sáng tốt."
+  },
+  "day_mat": {
+   "a": "Gai thị hồng, bờ rõ, không phù gai, mạch võng mạc bình thường, không xuất huyết hay xuất tiết. Không có dấu hiệu tăng áp lực nội sọ hay tổn thương do tăng huyết áp ở đáy mắt.",
+   "k": 1,
+   "hien": "Gai thị hồng, bờ rõ."
+  },
+  "tim": {
+   "a": "Tim đều khoảng 64 l/p, T1 T2 rõ, không âm thổi, không T3 T4.",
+   "k": 0,
+   "hien": "Tim đều, khoảng 60–64 l/p.",
+   "media": [
+    {
+     "vi_tri": "Mỏm tim",
+     "id": "AT-TIM-BT-NL-01",
+     "chu": "T1, T2 rõ, không âm thổi."
+    }
+   ]
+  },
+  "phoi": {
+   "a": "Lồng ngực cân đối, nhịp thở 18 l/p, rì rào phế nang rõ hai bên, không ran, không dấu hiệu sặc hay viêm phổi hít sau cơn.",
+   "k": 0,
+   "hien": "Nhịp thở 18 l/p, lồng ngực cân đối.",
+   "media": [
+    {
+     "vi_tri": "Đáy phổi phải (phía sau)",
+     "id": "AT-PHOI-BT-NL-01",
+     "chu": "Rì rào phế nang êm, không ran."
+    },
+    {
+     "vi_tri": "Đáy phổi trái (phía sau)",
+     "id": "AT-PHOI-BT-NL-01",
+     "chu": "Rì rào phế nang êm, không ran."
+    }
+   ]
+  },
+  "bung": {
+   "a": "Bụng mềm, không chướng, không khối, gan lách không to, không âm thổi động mạch thận.",
+   "k": 0,
+   "hien": "Bụng mềm, không khối."
+  },
+  "ha_hai_tay": {
+   "a": "Đo thủ công, băng quấn cỡ trẻ em, ngồi nghỉ 5 phút: tay phải 112/68, tay trái 112/70 mmHg. Chẩn đoán tăng huyết áp ở trẻ 0–15 tuổi cần so bách phân vị theo tuổi, giới, chiều cao và đo lặp ≥ 3 lần (ESH 2023 mục 15.1.2); bảng bách phân vị: không có trong tài liệu đã tải.",
+   "k": 0,
+   "hien": "Đo cỡ băng quấn trẻ em: hai tay tương đương nhau."
+  },
+  "ha_tu_the": {
+   "a": "Nằm 5 phút: 114/68 mmHg, mạch 64 l/p. Đứng 1 phút: 112/70, mạch 72. Đứng 3 phút: 112/70, mạch 74. Không tụt huyết áp tư thế, không choáng khi đứng. Loại ngất do hạ huyết áp tư thế liên quan thuốc hạ áp (QĐ 2058/2020 bài 35 mục 3.2).",
+   "k": 1,
+   "hien": "Nằm 114/68, đứng 3 phút 112/70; không choáng."
+  },
+  "mach_ngoai_bien": {
+   "a": "Mạch quay và mạch đùi hai bên bắt rõ, đều, đồng thời, không trễ; mạch mu chân rõ; không âm thổi động mạch.",
+   "k": 0,
+   "hien": "Mạch quay, mạch đùi bắt rõ hai bên."
+  },
+  "than_kinh": {
+   "a": "Tỉnh táo, định hướng đủ, nói rõ, nhớ lại được sự kiện trong ngày (không nhớ phần cơn). Thần kinh sọ bình thường, không liệt mặt, đồng tử đều. Sức cơ 5/5 bốn chi, trương lực bình thường, phản xạ gân xương đều hai bên, Babinski âm tính, cảm giác bình thường, tiểu não và dáng đi bình thường, Romberg âm tính.",
+   "k": 1,
+   "hien": "Ngoài cơn: tỉnh, nói rõ, sức cơ đều, không liệt. Chưa thấy cơn trong lúc khám."
+  },
+  "da": {
+   "a": "Da hồng, không ban, không đốm cà phê sữa, không dát giảm sắc tố hình lá, không u sợi dưới da, không bớt mạch máu ở mặt; không vết bầm hay trầy chỗ ngã.",
+   "k": 0,
+   "hien": "Da hồng, không ban, không bớt."
+  },
+  "tam_than": {
+   "a": "Khí sắc hơi lo lắng, né ánh mắt, trả lời ngắn khi mẹ ngồi cạnh; thoải mái và nói nhiều hơn khi ở riêng với bác sĩ. Không có ý nghĩ tự hại, không hoang tưởng hay ảo giác. Lo nhất là bị cấm đá bóng và bị bạn chê; stigma là chủ đề cần bàn ở mỗi lần khám (NICE NG217 Box 1, mục 2.1.11).",
+   "k": 1,
+   "hien": "Hơi lo, né ánh mắt khi có mẹ."
+  },
+  "dang_di_thang_bang": {
+   "a": "Đi thường, đi nối gót và nhảy một chân bình thường, quay người vững, không loạng choạng.",
+   "k": 0,
+   "hien": "Dáng đi bình thường."
+  }
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 13 tuổi, học sinh lớp 8, nặng 66 kg, mẹ đưa đến phòng khám ngoại trú buổi sáng. Mẹ nói con 'xây xẩm, xỉu ở lớp' cách đây 11 ngày, đang uống thuốc hạ áp; trường xin giấy khám trước khi cho đá bóng lại. Điều dưỡng Linh đo: mạch 64 l/p, huyết áp 112/68 mmHg, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 99%. Cậu bé tỉnh, hơi ngại, hay nhìn mẹ.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Kết luận 'tụt huyết áp do thuốc', cho Khôi về, hẹn tái khám huyết áp sau 1 tháng. Các cơn 'đơ' tiếp diễn, cơn co giật hai bên có thể xảy ra khi bơi, đạp xe hay leo cao mà không ai biết xử trí; bé chưa có điện não, MRI hay bác sĩ chuyên khoa (NICE NG217 mục 1.1.1: khám trong 2 tuần; Box 1: an toàn khi bơi, leo trèo). Gia đình tiếp tục tin nguyên nhân là thuốc, giấu nhà trường, nỗi sợ kỳ thị của Khôi nặng hơn (Box 1); nguy cơ cơn tiếp cao nhất trong 6–12 tháng đầu (mục 1.1.5).",
+    "theo_doi": "Giữ Khôi ở phòng khám vài giờ rồi cho về với lời dặn 'có gì quay lại'. Em tỉnh hoàn toàn, thần kinh bình thường, đã 11 ngày không cơn nên theo dõi tại đây không thêm được gì; phòng khám không có điện não, MRI hay bác sĩ nhi thần kinh, mẹ mất nửa ngày công mà chưa có lịch hẹn nơi chẩn đoán được (NICE NG217 mục 1.1.1, 1.2.5, 1.3.1, 3.1.3). Khôi vẫn không dám kể các cơn đơ và nỗi sợ bị cấm đá bóng.",
+    "nhap_vien": "Nhập Khôi vào khoa nhi nằm vài ngày 'để theo dõi co giật'. Em không có cơn kéo dài, không dấu thần kinh khu trú, xét nghiệm bình thường nên không có chỉ định nằm viện (NICE NG217 mục 1.1.1 chỉ yêu cầu khám chuyên khoa trong 2 tuần). Gia đình tốn tiền, em nghỉ học, càng thấy mình 'bệnh nặng', mà điện não và MRI vẫn phải làm ở tuyến trên.",
+    "cap_cuu": "Gọi 115 chở Khôi đến bệnh viện tỉnh. Cơn đã qua 11 ngày, em tỉnh táo, sinh hiệu ổn; cấp cứu chỉ cần khi cơn kéo dài từ 5 phút hoặc từ 3 cơn trong 24 giờ (NICE NG217 mục 7.1.1, 7.2.1). Em bị đưa đi như người nguy kịch, mẹ hoảng sợ, tốn chi phí xe, mà việc cần làm vẫn là hẹn nhi thần kinh trong 2 tuần (mục 1.1.1)."
+   },
+   "loi_mo": "Dạ chào bác sĩ... con tên Khôi. Dạ con bị chóng mặt thôi, xây xẩm một chút... à mà mẹ con nói con xỉu ở lớp, nhưng con thấy bình thường mà. Con đang uống thuốc huyết áp nữa, chắc tại thuốc. Mà trận bóng thứ Bảy này con phải đá, cô giáo bảo phải có giấy...",
+   "sinh_hieu": {
+    "mach": 64,
+    "ha": "112/68",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ kể: 'Hôm thứ Hai tuần trước cô chủ nhiệm gọi, nói thằng Khôi đang học Toán thì xỉu, ngã khỏi ghế, co giật, rồi ngủ li bì ở phòng y tế; em chạy lên đón về.' Khôi nói: 'Con chỉ bị chóng mặt, xây xẩm thôi, chắc tại thuốc huyết áp.' Cách đây 11 ngày. Từ đó đến nay Khôi không có cơn nào nữa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: một cơn ngã, co giật ở lớp cách 11 ngày; mẹ và con cho là do thuốc hạ áp"
+    },
+    {
+     "id": "lon_xon",
+     "noi_dung": "Hai mẹ con kể không theo thứ tự: mẹ kể chuyện khám sức khỏe học đường, thuốc huyết áp, giá thuốc, chồng làm xa, trận bóng sắp tới, rồi mới quay lại chuyện xỉu; Khôi chen vào 'con khỏe mà' rồi nói sang game. Mốc thời gian lẫn lộn (mẹ 'tuần trước', Khôi 'hôm kia'); hỏi lại từng mốc mới ra 11 ngày.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Nhiễu: kể lể lộn xộn, cần cấu trúc lại bệnh sử"
+    },
+    {
+     "id": "dien_bien_con",
+     "noi_dung": "Cô giáo kể lại cho mẹ: khoảng 9 giờ 30, đang giảng bài thì Khôi ngồi ngây ra, nhai nhai miệng, tay vân vê gấu áo, gọi không trả lời. Khoảng 1–2 phút sau em đổ người khỏi ghế, người cứng đơ rồi giật cả hai tay chân khoảng 1–2 phút, miệng sùi bọt, môi tím, ướt quần. Sau đó em ngủ li bì khoảng 30 phút, tỉnh dậy hỏi 'sao con ở đây' và lặp lại câu hỏi. Khôi không nhớ gì từ lúc 'thấy lạ' đến lúc tỉnh ở phòng y tế.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi cô giáo hoặc bạn kể lại chuyện gì xảy ra, mô tả từng bước của cơn, hoặc hỏi có giật, sùi bọt, ướt quần, ngủ sau cơn không.",
+     "y": "Cơn ở lớp: ngây người, nhai miệng, rồi co cứng–co giật hai bên, ướt quần, lú lẫn sau cơn"
+    },
+    {
+     "id": "con_truoc",
+     "noi_dung": "Khoảng 4 tháng nay, từ đầu năm học, Khôi có chừng 6–8 lần 'đơ' 1–2 phút: ngồi ngây ra, mắt nhìn xa, nhai nhai miệng, mân mê gấu áo, gọi không đáp; xong thì mệt, buồn ngủ. Bạn đặt biệt danh 'Khôi đơ'; cô giáo tưởng em mơ màng nên nhắc chứ không báo mẹ. Khôi không dám kể vì sợ bạn chê và sợ mẹ lo.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng Khôi (hoặc nhờ mẹ ra ngoài), hỏi đã từng có lần nào giống vậy trước đó, bị đơ, nhìn xa, nhai miệng, hay bạn có gọi biệt danh gì không.",
+     "y": "Các cơn 'đơ' trước đó 4 tháng, 6–8 lần: cơn cục bộ có suy giảm ý thức"
+    },
+    {
+     "id": "bao_hieu",
+     "noi_dung": "Trước mỗi lần đơ, Khôi thấy 'lạ', bụng lộn lên như ngồi xe qua dốc, có cảm giác như từng thấy cảnh này rồi, và ngửi thấy mùi khét như cao su cháy dù xung quanh không có gì cháy. Cảm giác kéo dài vài chục giây rồi 'mất luôn'. Khôi nghĩ mình 'bị điên' nên không dám kể.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi trước khi đơ hoặc ngã có cảm giác gì, có mùi lạ, lộn bụng, thấy quen thuộc không, và được trấn an rằng đó là biểu hiện thường gặp.",
+     "y": "Báo hiệu: cảm giác lộn bụng, mùi khét, quen thuộc (aura vùng thái dương)"
+    },
+    {
+     "id": "tiet_nieu_luoi",
+     "noi_dung": "Sau cơn ở lớp Khôi đau bên trái lưỡi, ăn cay thì xót; lưỡi có vết rách nhỏ, nay đã khô. Cách đây khoảng 5 tuần, một đêm Khôi thức dậy thấy ướt giường, lưỡi đau, người ê ẩm như vừa đá bóng; Khôi nói với mẹ 'con ngủ say' và tự giặt đồ. Mẹ nghĩ 'lớn rồi còn đái dầm' nên không hỏi tiếp.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng về cắn lưỡi, đau lưỡi, ướt quần hoặc ướt giường, đau mỏi người sau đêm, hoặc khám miệng và hỏi vết ở lưỡi.",
+     "y": "Cắn lưỡi bên cạnh, ướt quần ở lớp và một đêm ướt giường kèm đau lưỡi (cơn đêm)"
+    },
+    {
+     "id": "sau_con_tinh",
+     "noi_dung": "Khôi không có đánh trống ngực, không đau ngực, không tái xanh hay vã mồ hôi trước khi ngã. Em không đứng dậy đột ngột, không đứng lâu, không nắng nóng, không nhịn ăn (sáng đó ăn một tô bún); cơn ở lớp xảy ra khi đang ngồi. Chưa lần nào ngất khi chạy hoặc đá bóng; trong nhà không ai chết đột ngột hay bị bệnh tim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi cơn xảy ra lúc nào, tư thế gì, có đứng lâu, đói, nóng, đánh trống ngực, đau ngực, hay đang gắng sức không, hoặc hỏi tiền sử tim, chết đột ngột trong gia đình.",
+     "y": "Không giống ngất: xảy ra khi ngồi, không báo hiệu choáng, tim mạch âm tính"
+    },
+    {
+     "id": "khong_khoi_phat",
+     "noi_dung": "Khôi không sốt, không nôn, không đau đầu nhiều, không chấn thương đầu (chỉ ngã ghế trong cơn). Ngủ khoảng 22 giờ đến 6 giờ, không thức khuya hơn thường lệ. Không rượu, không hút thuốc, không chất lạ, không thuốc nào khác ngoài amlodipin; không xem đèn chớp hay màn hình lâu hôm đó. Không tìm được yếu tố khởi phát.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi sốt, chấn thương đầu, thiếu ngủ, rượu, chất kích thích, thuốc khác, ăn uống, đèn chớp hoặc điều gì xảy ra trước cơn.",
+     "y": "Không có yếu tố khởi phát hay nguyên nhân cấp tính"
+    },
+    {
+     "id": "thuoc_ha_ap",
+     "noi_dung": "Khoảng 2 tháng trước, khám sức khỏe học đường ghi huyết áp 138/90; phòng khám gần nhà đo một lần được 140/90 bằng băng quấn người lớn, kê amlodipin 5 mg mỗi sáng, không đo lại, không xét nghiệm, không điện tim. Khôi uống khá đều, quên 2–3 lần; thỉnh thoảng đứng nhanh thì choáng nhẹ 1–2 giây. Sau cơn ở lớp phòng khám đó nói 'tụt huyết áp do thuốc, cứ uống tiếp', không đo huyết áp hay đường huyết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi thuốc đang uống, huyết áp từ đâu ra, bác sĩ trước đó đã làm gì sau cơn.",
+     "nhieu": 1,
+     "y": "Thuốc hạ áp đang dùng, cách khởi trị và cách xử trí cơn trước đó (nhiễu: neo vào thuốc)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khôi sinh đủ tháng, bình thường; chưa từng sốt cao co giật, viêm não hay chấn thương đầu nặng; phát triển và học tập bình thường (học khá). Cha mẹ và anh chị em không ai bị động kinh hoặc co giật. Nặng 66 kg, cao 160 cm; từ vài tháng nay tăng cân, ít vận động ngoài giờ đá bóng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi tiền sử sinh, bệnh cũ, chấn thương đầu, co giật khi sốt, gia đình, cân nặng.",
+     "y": "Tiền sử sinh – phát triển – gia đình: âm tính; thừa cân"
+    },
+    {
+     "id": "so_cuu",
+     "noi_dung": "Lúc co giật bạn lấy thước nhựa nhét vào miệng Khôi, thầy bấm huyệt nhân trung; khi em hơi tỉnh thầy cho uống nước đường. May là thước không gãy, không rụng răng, không sặc. Mẹ nói 'may phước' và không hỏi thêm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi ở lớp mọi người đã làm gì khi em lên cơn, ai sơ cứu, có làm gì trong miệng, có sặc, chấn thương răng, chảy máu đầu không.",
+     "nhieu": 1,
+     "y": "Sơ cứu sai nhưng may mắn không hậu quả (near miss)"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Khôi sợ nhất là bị cấm đá bóng (em là thủ môn đội trường), sợ bạn chê 'thằng điên', sợ giống ông Tư hàng xóm 'bị động kinh' thường sùi bọt giữa đường và bị mọi người tránh. Em đồng ý đi khám vì cô giáo nói không có giấy bác sĩ thì không cho ra sân; em hy vọng bác sĩ chỉ nói 'do thuốc huyết áp'.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng Khôi em lo lắng điều gì nhất, hôm nay muốn hỏi gì, hoặc hỏi về đá bóng, bạn bè, điều em sợ.",
+     "y": "Lý do thật: sợ bị cấm đá bóng và bị kỳ thị, nên giấu triệu chứng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Khôi tỉnh, hợp tác, cúi đầu và hay liếc mẹ trước khi trả lời. Nặng 66 kg, cao 160 cm (BMI 25,8). Da niêm hồng, không phù, không vết bầm, không biến dạng mặt, không dấu hiệu bất thường khác.",
+     "k": 0,
+     "hien": "Cân 66 kg, cao 160 cm. Tỉnh, hơi ngại, da niêm hồng."
+    },
+    "dau_mat_co": {
+     "a": "Đầu mặt cân đối, không vết thương hay sưng chỗ ngã, không bầm ở da đầu. Cổ mềm, không hạch, tuyến giáp không to.",
+     "k": 0,
+     "hien": "Không vết thương ở đầu. Cổ mềm."
+    },
+    "rang_ham_mat": {
+     "a": "Bên trái bờ lưỡi có vết loét nông khoảng 8 mm, đã khô, bờ hơi cứng, không mủ; niêm mạc má hai bên bình thường; không gãy răng, không rụng răng, không chảy máu lợi. Vị trí vết ở bờ bên lưỡi phù hợp cắn lưỡi trong cơn, khác với cắn đầu lưỡi thường gặp ở ngất (ESC 2018 Bảng 10).",
+     "k": 1,
+     "hien": "Bờ trái lưỡi có vết loét nhỏ, đã khô. Răng nguyên vẹn."
+    },
+    "mat": {
+     "a": "Thị lực đủ đọc bảng gần, đồng tử đều 3 mm, phản xạ ánh sáng tốt, không lác, không rung giật nhãn cầu, kết mạc hồng.",
+     "k": 0,
+     "hien": "Đồng tử đều, phản xạ ánh sáng tốt."
+    },
+    "day_mat": {
+     "a": "Gai thị hồng, bờ rõ, không phù gai, mạch võng mạc bình thường, không xuất huyết hay xuất tiết. Không có dấu hiệu tăng áp lực nội sọ hay tổn thương do tăng huyết áp ở đáy mắt.",
+     "k": 1,
+     "hien": "Gai thị hồng, bờ rõ."
+    },
+    "tim": {
+     "a": "Tim đều khoảng 64 l/p, T1 T2 rõ, không âm thổi, không T3 T4.",
+     "k": 0,
+     "hien": "Tim đều, khoảng 60–64 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Lồng ngực cân đối, nhịp thở 18 l/p, rì rào phế nang rõ hai bên, không ran, không dấu hiệu sặc hay viêm phổi hít sau cơn.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không khối, gan lách không to, không âm thổi động mạch thận.",
+     "k": 0,
+     "hien": "Bụng mềm, không khối."
+    },
+    "ha_hai_tay": {
+     "a": "Đo thủ công, băng quấn cỡ trẻ em, ngồi nghỉ 5 phút: tay phải 112/68, tay trái 112/70 mmHg. Chẩn đoán tăng huyết áp ở trẻ 0–15 tuổi cần so bách phân vị theo tuổi, giới, chiều cao và đo lặp ≥ 3 lần (ESH 2023 mục 15.1.2); bảng bách phân vị: không có trong tài liệu đã tải.",
+     "k": 0,
+     "hien": "Đo cỡ băng quấn trẻ em: hai tay tương đương nhau."
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 114/68 mmHg, mạch 64 l/p. Đứng 1 phút: 112/70, mạch 72. Đứng 3 phút: 112/70, mạch 74. Không tụt huyết áp tư thế, không choáng khi đứng. Loại ngất do hạ huyết áp tư thế liên quan thuốc hạ áp (QĐ 2058/2020 bài 35 mục 3.2).",
+     "k": 1,
+     "hien": "Nằm 114/68, đứng 3 phút 112/70; không choáng."
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay và mạch đùi hai bên bắt rõ, đều, đồng thời, không trễ; mạch mu chân rõ; không âm thổi động mạch.",
+     "k": 0,
+     "hien": "Mạch quay, mạch đùi bắt rõ hai bên."
+    },
+    "than_kinh": {
+     "a": "Tỉnh táo, định hướng đủ, nói rõ, nhớ lại được sự kiện trong ngày (không nhớ phần cơn). Thần kinh sọ bình thường, không liệt mặt, đồng tử đều. Sức cơ 5/5 bốn chi, trương lực bình thường, phản xạ gân xương đều hai bên, Babinski âm tính, cảm giác bình thường, tiểu não và dáng đi bình thường, Romberg âm tính.",
+     "k": 1,
+     "hien": "Ngoài cơn: tỉnh, nói rõ, sức cơ đều, không liệt. Chưa thấy cơn trong lúc khám."
+    },
+    "da": {
+     "a": "Da hồng, không ban, không đốm cà phê sữa, không dát giảm sắc tố hình lá, không u sợi dưới da, không bớt mạch máu ở mặt; không vết bầm hay trầy chỗ ngã.",
+     "k": 0,
+     "hien": "Da hồng, không ban, không bớt."
+    },
+    "tam_than": {
+     "a": "Khí sắc hơi lo lắng, né ánh mắt, trả lời ngắn khi mẹ ngồi cạnh; thoải mái và nói nhiều hơn khi ở riêng với bác sĩ. Không có ý nghĩ tự hại, không hoang tưởng hay ảo giác. Lo nhất là bị cấm đá bóng và bị bạn chê; stigma là chủ đề cần bàn ở mỗi lần khám (NICE NG217 Box 1, mục 2.1.11).",
+     "k": 1,
+     "hien": "Hơi lo, né ánh mắt khi có mẹ."
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi thường, đi nối gót và nhảy một chân bình thường, quay người vững, không loạng choạng.",
+     "k": 0,
+     "hien": "Dáng đi bình thường."
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "5,4 mmol/L (khoảng 2 giờ sau bữa sáng)",
+     "n": "Loại hạ đường huyết, nguyên nhân gây co giật cần loại trước (QĐ 2058/2020 bài 35 mục 3.2, tr. 187; NICE NG217 mục 1.2.3). Ngưỡng đường huyết ở trẻ em: không có trong tài liệu đã tải."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 66 l/p, trục bình thường, PR và QRS bình thường, QT/QTc trong giới hạn bình thường, không sóng delta, không block, không biến đổi ST–T, không dày thất.",
+     "n": "NICE NG217 mục 1.2.2: điện tim 12 chuyển đạo sau cơn nghi động kinh để tìm bệnh tim bắt chước cơn (hội chứng QT dài, rối loạn nhịp). Giới hạn QTc ở trẻ: không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 142 g/L · BC 6,8 G/L · TC 268 G/L",
+     "n": "Tìm nhiễm khuẩn, thiếu máu làm cơn co giật; bình thường. NICE NG217 mục 1.2.3 (rối loạn chuyển hóa); QĐ 2058/2020 bài 35 mục 3.1.4b."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 140 · K 4,2 · Cl 103 mmol/L",
+     "bang": {
+      "na": 140,
+      "k": 4.2,
+      "cl": 103
+     },
+     "n": "Loại hạ natri và rối loạn điện giải, nhất là khi đang dùng thuốc hạ áp (NICE NG217 mục 1.2.3; QĐ 2058/2020 bài 35 mục 2)."
+    },
+    "canxi": {
+     "v": "u",
+     "r": "Canxi toàn phần 2,36 mmol/L",
+     "n": "Hạ canxi gây co giật (tetanie) hay gặp ở trẻ nhỏ (QĐ 2058/2020 bài 35 mục 3.2, tr. 187); ở trẻ 13 tuổi khả năng thấp, bình thường. Ngưỡng canxi theo tuổi: không có trong tài liệu đã tải."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,2 mmol/L · Creatinin 62 µmol/L · eGFR > 90 mL/ph/1,73m²",
+     "n": "Tăng huyết áp ở trẻ cần tìm nguyên nhân thứ phát, thường gặp hơn ở người lớn (ESH 2023 mục 15.1.2, tr. 1960); chức năng thận bình thường."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Tỷ trọng 1,018; pH 6; không protein, không hồng cầu, không bạch cầu, không glucose, không ceton",
+     "n": "Tìm bệnh thận trong bối cảnh nghi tăng huyết áp ở trẻ (ESH 2023 mục 15.1.2); bình thường."
+    },
+    "dien_nao": {
+     "v": "u",
+     "r": "Phòng khám không có máy điện não nên không ghi được tại đây. Cần đặt lịch ghi điện não thức (có thở sâu, kích thích ánh sáng) ở bệnh viện Nhi tỉnh khi giới thiệu khẩn.",
+     "n": "NICE NG217 mục 1.2.5–1.2.9: cân nhắc điện não thức, càng sớm càng tốt; điện não bình thường không loại trừ động kinh (mục 1.2.6)."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "Phòng khám không có máy đo huyết áp lưu động 24 giờ; bệnh viện Nhi tỉnh làm theo lịch hẹn.",
+     "n": "ABPM có giá trị bổ sung ở trẻ nghi tăng huyết áp và để đánh giá kiểm soát khi điều trị (ESH 2023 mục 15.1.2, tr. 1960); là việc của nhi khoa, không cần làm hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Động kinh cục bộ ở học sinh nam 13 tuổi: nhiều cơn cục bộ có suy giảm ý thức (aura lộn bụng, mùi khét; ngây người, nhai miệng, vân vê gấu áo, lú lẫn sau cơn), một cơn tiến triển sang co cứng–co giật hai bên cách đây 11 ngày; không yếu tố khởi phát, chưa rõ nguyên nhân, chờ điện não và MRI",
+     "ok": 1,
+     "n": "≥ 2 cơn không có yếu tố khởi phát cách nhau > 24 giờ đủ định nghĩa động kinh (ILAE 2014 Bảng 2 mục 1, tr. 477; QĐ 2058/2020 bài 35 mục 1, tr. 184). ILAE 2025 Bảng 1 (tr. 9): cơn cục bộ có suy giảm ý thức (FIC) và cơn cục bộ tiến triển hai bên (FBTC)."
+    },
+    {
+     "t": "Ngất (kể cả ngất do hạ huyết áp tư thế vì thuốc hạ áp)",
+     "n": "Cơn xảy ra khi đang ngồi, có aura mùi lạ, co giật kéo dài 1–2 phút, cắn bờ bên lưỡi, lú lẫn và ngủ sau cơn nhiều phút; huyết áp nằm–đứng không tụt, điện tim bình thường (ESC 2018 Bảng 10, tr. 1931; NICE NG217 mục 1.2.2)."
+    },
+    {
+     "t": "Cơn thiếu máu não thoáng qua (TIA)",
+     "n": "TIA là thiếu sót thần kinh khu trú thoáng qua do thiếu máu não, thường không mất ý thức (QĐ 5331/2020, mục 6 Đột quỵ thoáng qua; ESC 2018 mục 8.1.3); Khôi có triệu chứng dương tính (nhai miệng, giật), tái diễn, tuổi 13, không có dấu thần kinh khu trú, không có bệnh tim. Tần suất TIA ở trẻ em: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Cơn xảy ra sau bữa sáng, đường huyết mao mạch 5,4 mmol/L, không run, vã mồ hôi, đói (QĐ 2058/2020 bài 35 mục 3.2: hạ đường huyết xảy ra lúc đói, định lượng; NICE NG217 mục 1.2.3)."
+    },
+    {
+     "t": "Co giật do cơn tăng huyết áp (bệnh não tăng huyết áp)",
+     "n": "Huyết áp hôm nay 112/68, không đau đầu nhiều, không nhìn mờ, đáy mắt bình thường. Ngưỡng huyết áp gây co giật ở trẻ em: không có trong tài liệu đã tải; nhi khoa cần xác nhận chẩn đoán tăng huyết áp (ESH 2023 mục 15.1.2)."
+    },
+    {
+     "t": "Tổn thương cấu trúc trong sọ (u, dị dạng mạch, loạn sản vỏ não)",
+     "n": "Khám thần kinh và đáy mắt bình thường chưa loại trừ; cơn cục bộ khởi phát vùng thái dương cần MRI (NICE NG217 mục 1.2.4, 1.3.1; QĐ 2058/2020 bài 35 mục 2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giới thiệu khẩn (hẹn khám trong 2 tuần) tới bác sĩ nhi khoa có chuyên môn chẩn đoán động kinh (bệnh viện Nhi tỉnh), kèm giấy giới thiệu ghi đầy đủ, lời kể nhân chứng và kết quả hôm nay; không cần xe cấp cứu",
+     "v": "c",
+     "n": "NICE NG217 2022 mục 1.1.1: trẻ và thanh thiếu niên nghi cơn đầu hoặc nghi động kinh được giới thiệu khẩn (trong 2 tuần) đến bác sĩ nhi khoa có chuyên môn; mục 3.1.3: cân nhắc tuyến ba nếu chẩn đoán chưa chắc. QĐ 2058/2020 bài 35 mục 4.1: chỉ dùng thuốc khi chắc loại cơn và hội chứng."
+    },
+    {
+     "t": "Hỏi theo chuyên đề: cấu trúc lại bệnh sử, mô tả cơn từ nhân chứng, các lần đơ trước, báo hiệu, cắn lưỡi, ướt quần, thuốc, tiền sử; mời Khôi nói riêng và hỏi em lo nhất điều gì",
+     "v": "c",
+     "n": "NICE NG217 2022 mục 1.2.1 (hỏi bệnh kỹ, dùng lời kể nhân chứng/video), mục 2.1.3 (đưa trẻ vào cuộc thảo luận), mục 2.1.11 và Box 1 (để người bệnh nêu mối lo, kể cả stigma)."
+    },
+    {
+     "t": "Đường huyết mao mạch và điện tim 12 chuyển đạo tại phòng khám",
+     "v": "c",
+     "n": "NICE NG217 2022 mục 1.2.2, 1.2.3; QĐ 2058/2020 bài 35 mục 3.2 (tr. 187)."
+    },
+    {
+     "t": "Đo huyết áp thủ công bằng băng quấn cỡ trẻ em và huyết áp nằm–đứng",
+     "v": "c",
+     "n": "ESH 2023 mục 15.1.1–15.1.2 (tr. 1959–1960): đo bằng máy thủ công, băng quấn phù hợp chu vi cánh tay; ESC 2018 mục 8.1 và Bảng 10 để phân biệt ngất."
+    },
+    {
+     "t": "Xét nghiệm máu cơ bản (công thức máu, điện giải, canxi, ure–creatinin), AST/ALT và tổng phân tích nước tiểu",
+     "v": "a",
+     "n": "NICE NG217 2022 mục 1.2.3 (rối loạn chuyển hóa); ESH 2023 mục 15.1.2 (tìm tăng huyết áp thứ phát); QĐ 2058/2020 bài 35 mục 3.1.4b và 4.1. Không bắt buộc để quyết định chuyển tuyến."
+    },
+    {
+     "t": "Giải thích với Khôi và mẹ: đây là cơn động kinh, không phải 'tụt huyết áp', chẩn đoán xác định và nguyên nhân cần điện não, MRI ở bệnh viện Nhi; nhấn mạnh động kinh điều trị được, không phải bệnh điên, và việc đá bóng do chuyên khoa quyết",
+     "v": "c",
+     "n": "NICE NG217 2022 mục 1.1.7 (thảo luận nguy cơ cơn tiếp theo), mục 2.1.11 và Box 1 (stigma, hoạt động hằng ngày); QĐ 2058/2020 bài 35 mục 2 (tiên lượng tốt khi điều trị đúng chuyên khoa)."
+    },
+    {
+     "t": "Dặn sơ cứu và an toàn: đặt nằm nghiêng, bấm giờ, không nhét gì vào miệng, không giữ chặt, quay phim cơn; gọi 115 khi cơn từ 5 phút hoặc ≥ 3 cơn trong 24 giờ; tránh bơi một mình, leo cao, tắm bồn; có cơn mới thì tự đưa đến sớm",
+     "v": "c",
+     "n": "NICE NG217 2022 mục 1.1.8–1.1.9 (nhận biết cơn, sơ cứu, liên hệ ai), mục 7.1.1 (cơn ≥ 5 phút), mục 7.2.1 (≥ 3 cơn tự cắt/24 giờ), Box 1 (bơi có giám sát, không leo cao, tắm vòi sen thay bồn). Các bước sơ cứu cụ thể: nguồn bổ sung tự tìm, CDC 'First Aid for Seizures' https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html."
+    },
+    {
+     "t": "Không khởi trị thuốc chống động kinh tại phòng khám, để bác sĩ nhi khoa chọn thuốc theo loại cơn, giới và tuổi sau khi chẩn đoán xác định",
+     "v": "c",
+     "n": "QĐ 2058/2020 bài 35 mục 4.1 (chỉ điều trị khi đã chắc loại cơn và hội chứng); NICE NG217 2022 mục 4.1.1, 4.2.1–4.2.2."
+    },
+    {
+     "t": "Giữ nguyên amlodipin 5 mg mỗi sáng đến khi nhi khoa đánh giá lại huyết áp (đo thủ công lặp ≥ 3 lần, có thể HBPM/ABPM) thay vì tự ý ngừng hoặc tăng liều; ghi rõ thuốc này không gây cơn",
+     "v": "a",
+     "n": "ESH 2023 mục 15.1.2 (tr. 1960): chẩn đoán tăng huyết áp trẻ 1–15 tuổi cần ≥ 95 bách phân vị trên ≥ 3 lần đo; khởi thuốc sau thất bại thay đổi lối sống, hoặc tăng huyết áp độ 2, có triệu chứng, tổn thương cơ quan đích. Cách ngừng amlodipin ở trẻ: không có trong tài liệu đã tải; hai hướng (giữ hoặc ngừng) đều chấp nhận được khi chờ chuyên khoa."
+    },
+    {
+     "t": "Chẩn đoán 'ngất do thuốc hạ áp', dặn giảm hoặc ngừng amlodipin, cho về, không giới thiệu chuyên khoa",
+     "v": "w",
+     "n": "Bỏ sót động kinh; cơn xảy ra khi ngồi, aura, cắn bờ bên lưỡi, huyết áp tư thế bình thường (ESC 2018 Bảng 10; NICE NG217 mục 1.1.1, 1.1.2)."
+    },
+    {
+     "t": "Kê ngay một thuốc chống động kinh (ví dụ valproat hoặc carbamazepin) tại phòng khám và hẹn tái khám 1 tháng",
+     "v": "w",
+     "n": "QĐ 2058/2020 bài 35 mục 4.1: chỉ điều trị thuốc khi đã xác định chắc chắn loại cơn và hội chứng; NICE NG217 mục 4.1.1, 4.2.1: chiến lược thuốc cá nhân hóa theo loại cơn, hội chứng, tuổi, giới."
+    },
+    {
+     "t": "Gọi xe cấp cứu 115 chuyển ngay Khôi đến cấp cứu tỉnh",
+     "v": "w",
+     "n": "Không có cơn đang diễn ra, cơn đã qua 11 ngày: chuyển khẩn theo lịch hẹn trong 2 tuần là đủ (NICE NG217 mục 1.1.1; cấp cứu: mục 7.1.1, 7.2.1)."
+    },
+    {
+     "t": "Dặn mẹ và nhà trường khi con lên cơn thì nhét thìa hoặc thước vào miệng để khỏi cắn lưỡi, bấm huyệt nhân trung và giữ chặt chân tay",
+     "v": "h",
+     "n": "Gây tổn thương răng, tắc đường thở và chấn thương; không nên đặt vật vào miệng hay giữ chặt người trong cơn (nguồn bổ sung tự tìm: CDC 'First Aid for Seizures'; NICE NG217 mục 1.1.8 yêu cầu hướng dẫn sơ cứu an toàn)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Động kinh cục bộ ở nam 13 tuổi: nhiều cơn cục bộ có suy giảm ý thức (FIC) với aura lộn bụng và mùi khét, tự động hóa miệng–tay; một cơn tiến triển sang co cứng–co giật hai bên (FBTC) cách đây 11 ngày; không có yếu tố khởi phát; nguyên nhân chưa rõ, chờ điện não và MRI.",
+     "Đã loại tại chỗ: hạ đường huyết (5,4 mmol/L), rối loạn điện giải và canxi, bất thường điện tim, ngất do thuốc hạ áp (huyết áp nằm–đứng không đổi); TIA không phù hợp.",
+     "Bối cảnh: tăng huyết áp mới ghi nhận, đang uống amlodipin nhưng chẩn đoán chưa chắc (đo một lần, cỡ băng không phù hợp); nỗi sợ bị kỳ thị và bị cấm đá bóng khiến em giấu bệnh."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm: (1) hỏi bệnh theo chuyên đề và hỏi riêng Khôi (NICE NG217 mục 1.2.1, 2.1.3); (2) đo huyết áp thủ công, huyết áp nằm–đứng, khám thần kinh, đáy mắt, lưỡi; (3) đường huyết mao mạch, điện tim (mục 1.2.2–1.2.3), xét nghiệm cơ bản; (4) chẩn đoán động kinh; (5) giới thiệu khẩn chuyên khoa trong 2 tuần (mục 1.1.1).",
+     "Vì sao là động kinh: ≥ 2 cơn không có yếu tố khởi phát cách nhau > 24 giờ (ILAE 2014 Bảng 2 mục 1; QĐ 2058/2020 bài 35 mục 1), ở đây có 6–8 cơn đơ và một cơn co giật hai bên. Đặc điểm cơn gợi ý động kinh hơn ngất: aura (lộn bụng, mùi khét, cảm giác quen), nhai miệng, lú lẫn nhiều phút, cắn bờ bên lưỡi, ngủ sau cơn, cơn khi ngồi (ESC 2018 Bảng 10, tr. 1931).",
+     "Vì sao không phải do thuốc hạ áp: cơn xảy ra khi ngồi, không tiền triệu choáng; huyết áp nằm–đứng không tụt (114/68 → 112/70, mạch 64 → 74); các cơn đơ có từ 4 tháng, trước khi uống amlodipin 2 tháng; điện tim bình thường. Nếu dừng ở 'tụt huyết áp' thì bỏ sót động kinh (NICE NG217 mục 1.1.1–1.1.2).",
+     "Tăng huyết áp ở trẻ: chẩn đoán cần ≥ 95 bách phân vị theo tuổi, giới, chiều cao trên ≥ 3 lần đo thủ công bằng băng quấn phù hợp (ESH 2023 mục 15.1.2, tr. 1960); lần khởi trị amlodipin này chưa đủ điều kiện và nên được nhi khoa xem lại, nhưng không liên quan cơn."
+    ],
+    "phan_tich_xu_tri": [
+     "Giới thiệu khẩn nhi khoa trong 2 tuần (NICE NG217 mục 1.1.1); không phải cấp cứu vì em tỉnh, 11 ngày không cơn, xét nghiệm và điện tim bình thường. Gửi kèm tóm tắt cơn, lời kể cô giáo, sinh hiệu, điện tim, xét nghiệm, thuốc đang dùng (amlodipin 5 mg).",
+     "Không kê thuốc chống động kinh tại phòng khám (QĐ 2058/2020 bài 35 mục 4.1; NICE NG217 mục 4.2.1–4.2.2). Liều thuốc chống động kinh và thuốc cắt cơn ở trẻ: để chuyên khoa lập kế hoạch cá nhân (NICE NG217 mục 7.1.12, 7.2.4); không có trong phạm vi hôm nay.",
+     "Điện não thức và MRI sọ não do tuyến trên đặt lịch, MRI trong 6 tuần sau giới thiệu (NICE NG217 mục 1.2.5–1.2.7, 1.3.1); điện não bình thường không loại trừ động kinh (mục 1.2.6). Phòng khám không có điện não, CT, MRI."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc chống động kinh, thuốc cắt cơn hay thuốc an thần tại phòng khám",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không áp dụng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "QĐ 2058/2020 bài 35 mục 4.1: chỉ điều trị thuốc khi đã xác định chắc chắn loại cơn và hội chứng. NICE NG217 mục 4.2.1–4.2.2. Chọn thuốc và liều ở trẻ do bác sĩ nhi khoa quyết định; chi tiết liều theo cân nặng cho Khôi: không có trong phạm vi hôm nay."
+     },
+     {
+      "thuoc": "Amlodipin (thuốc đang dùng, không đổi hôm nay)",
+      "ham_luong": "5 mg/viên (theo đơn đang dùng)",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, mỗi ngày",
+      "so_ngay": "Cho đến khi nhi khoa đánh giá lại huyết áp",
+      "ghi_chu": "Không liên quan gây cơn. ESH 2023 mục 15.1.2 (tr. 1960): chẩn đoán trẻ cần đo lặp ≥ 3 lần; quyết định tiếp tục hay ngừng thuộc nhi khoa. Liều amlodipin chuẩn cho trẻ: không có trong tài liệu đã tải. Cách ngừng thuốc hạ áp ở trẻ: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Hẹn khám nhi khoa/thần kinh nhi ở bệnh viện Nhi tỉnh trong vòng 2 tuần; mang giấy giới thiệu, sổ khám, đơn amlodipin và đoạn kể lại của cô giáo (NICE NG217 mục 1.1.1). Điện não thức và MRI sọ não do tuyến trên đặt lịch (mục 1.2.5, 1.3.1).",
+     "Khi có cơn: đỡ em nằm xuống, nghiêng sang một bên, kê mềm dưới đầu, nới cổ áo, bỏ vật cứng xung quanh, bấm giờ và quay phim nếu có thể; không nhét gì vào miệng, không giữ chặt, không cho uống nước khi chưa tỉnh hẳn (nguồn bổ sung tự tìm: CDC 'First Aid for Seizures').",
+     "Gọi 115 nếu cơn kéo dài từ 5 phút, hoặc có từ 3 cơn trong 24 giờ, hoặc không tỉnh lại, khó thở, bị thương (NICE NG217 mục 7.1.1, 7.2.1). Nếu có thêm một cơn trong lúc chờ hẹn, đưa em đến khám sớm, không chờ ngày hẹn (mục 1.1.9).",
+     "An toàn trong lúc chờ: không bơi, không leo cao, không đạp xe hay đi xe máy một mình; tắm vòi sen thay vì ngâm bồn (NICE NG217 Box 1). Đá bóng, thể dục: chờ chuyên khoa (tài liệu đã tải không có quy định cụ thể).",
+     "Thông báo cô chủ nhiệm và y tế học đường cách sơ cứu đúng; tôn trọng nỗi ngại của Khôi. Ngủ đủ giấc, không rượu bia (NICE NG217 mục 1.1.8)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Mười ngày sau, nhi thần kinh khám: điện não thức–ngủ có sóng nhọn khu trú vùng thái dương trái, MRI sọ não không thấy tổn thương; một thuốc chống động kinh đơn trị được chọn và chỉnh dần ở tuyến trên (tên thuốc, liều: không có trong tài liệu đã tải cho ca này). Huyết áp đo lặp ở nhi khoa bình thường, amlodipin được ngừng theo hướng dẫn nhi khoa. Về sau mới rõ ngày cơn ở lớp, bạn nhét thước vào miệng, thầy bấm nhân trung, phòng khám cũ kết luận 'tụt huyết áp' mà không đo đường huyết, không điện tim; em may mắn không gãy răng, không sặc, không chấn thương đầu, và cơn không xảy ra khi đang bơi hay đạp xe. Kết cục tốt đó không biện minh cho cách xử trí cũ.",
+ "nhieu": [
+  "Kể lể lộn xộn: mẹ và con nói chen, nhảy chủ đề, lẫn mốc thời gian; bác sĩ cần chia bệnh sử theo thời gian (4 tháng đơ → đêm ướt giường 5 tuần → cơn ở lớp 11 ngày) và hỏi lại từng mốc.",
+  "Neo vào thuốc hạ áp: hai mẹ con và phòng khám cũ gán cơn cho 'tụt huyết áp'; cần kiểm bằng huyết áp tư thế, mốc thời gian (các cơn đơ có trước khi uống thuốc) và đặc điểm cơn (ESC 2018 Bảng 10).",
+  "Lý do thật: Khôi giấu các cơn đơ, mùi khét, cắn lưỡi, ướt giường vì sợ bị chê và bị cấm đá bóng; chỉ nói khi được hỏi riêng và được trấn an."
+ ],
+ "bai_hoc_bien": [
+  "Thanh thiếu niên giấu triệu chứng ngại ngùng: luôn mời bệnh nhân nói riêng, hỏi cụ thể từng triệu chứng (mùi lạ, lộn bụng, ướt quần, cắn lưỡi) (NICE NG217 mục 1.2.1, 2.1.3).",
+  "≥ 2 cơn không yếu tố khởi phát cách > 24 giờ là động kinh dù cơn 'đơ' nhẹ (ILAE 2014 Bảng 2 mục 1; QĐ 2058/2020 bài 35 mục 1). Diagnostic timeout: điều gì không được giải thích bởi 'tụt huyết áp'? → aura, cắn bờ bên lưỡi, lú lẫn, cơn khi ngồi, cơn có trước thuốc.",
+  "Nghi cơn động kinh đầu ở trẻ: giới thiệu khẩn trong 2 tuần, không tự khởi trị (NICE NG217 mục 1.1.1, 4.2.1; QĐ 2058/2020 bài 35 mục 4.1).",
+  "Kết cục tốt không hợp thức hóa quy trình sai (near miss): nhét vật vào miệng, kết luận 'tụt huyết áp' không đo đường huyết, điện tim; may mắn không hậu quả nhưng nguy cơ vẫn còn."
+ ],
+ "diem_nho": [
+  "Định nghĩa thực hành động kinh: ≥ 2 cơn không có yếu tố khởi phát cách > 24 giờ (ILAE 2014 Bảng 2 mục 1; QĐ 2058/2020 bài 35 mục 1).",
+  "Phân biệt ngất – cơn động kinh: aura, cắn bờ bên lưỡi, lú lẫn nhiều phút, ngủ sau cơn gợi ý động kinh; ướt quần ít giá trị (ESC 2018 Bảng 10, tr. 1931).",
+  "Cơn ≥ 5 phút hoặc ≥ 3 cơn/24 giờ: gọi 115 (NICE NG217 mục 7.1.1, 7.2.1)."
+ ],
+ "nguon": [
+  "NICE NG217 2022 (TL-0466) – mục 1.1.1–1.1.9, 1.2.1–1.2.9, 1.3.1, 2.1.3, 2.1.11 và Box 1, 3.1.3, 4.1.1, 4.2.1–4.2.2, 7.1.1, 7.1.12, 7.2.1, 7.2.4.",
+  "ILAE 2014 – A practical clinical definition of epilepsy (Epilepsia 2014;55:475; TL-0490) – Bảng 2 (tr. 477).",
+  "ILAE 2025 – Updated classification of epileptic seizures (Epilepsia 2025;66:1804; TL-0456) – tr. 8, Bảng 1 (tr. 9) và ví dụ cơn.",
+  "BYT – QĐ 2058/QĐ-BYT 2020 (TL-0443) – Bài 35 Động kinh: mục 1, 2, 3.1, 3.1.4, 3.2 (tr. 184–187), 4.1 (tr. 188).",
+  "ESC 2018 – Guidelines for the diagnosis and management of syncope (Eur Heart J 2018;39:1883; TL-0090) – Bảng 10 (tr. 1931), mục 8.1.3.",
+  "ESH 2023 – Guidelines for the management of arterial hypertension (J Hypertens 2023;41; TL-0312) – mục 15.1.1–15.1.2 (tr. 1959–1960).",
+  "BYT – QĐ 5331/QĐ-BYT 2020 (TL-0030) – Hướng dẫn chẩn đoán và xử trí đột quỵ não, mục 6 Đột quỵ thoáng qua.",
+  "Nguồn bổ sung tự tìm: CDC – First Aid for Seizures, https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html (truy cập 18/12/2026): không nhét vật vào miệng, không giữ chặt, đặt nằm nghiêng, gọi cấp cứu khi cơn > 5 phút hoặc cơn đầu tiên."
+ ],
+ "ghi_chu_bien_tap": [
+  "18/12/2026 – viết bản 1. Học sinh nam 13 tuổi, 1 lượt; động kinh cục bộ (FIC + FBTC), khởi phát không rõ, thuốc hạ áp amlodipin, lý do thật sợ bị cấm đá bóng, nhiễu kể lể lộn xộn, chỉ có xét nghiệm cơ bản, kết cục 'xử trí ẩu nhưng may mắn không sao' (sơ cứu sai và chẩn đoán 'tụt huyết áp' không hậu quả). ket_luan: chuyen_tuyen (NICE NG217 mục 1.1.1).",
+  "Tài liệu đã đọc: TL-0466, TL-0490 Bảng 2, TL-0456 Bảng 1, TL-0443 bài 35, TL-0090 Bảng 10, TL-0312 mục 15.1, TL-0030 mục 6, CDC (web).",
+  "Chỗ thiếu tài liệu: bảng bách phân vị huyết áp trẻ em; liều amlodipin và cách ngừng ở trẻ; liều thuốc chống động kinh và thuốc cắt cơn ở trẻ; tần suất TIA ở trẻ; ngưỡng đường huyết, canxi, creatinin, QTc theo tuổi; quy định thể thao học đường cho trẻ động kinh. Không có mâu thuẫn thật giữa các nguồn (không thêm mục vào sổ mâu thuẫn)."
+ ]
+}
