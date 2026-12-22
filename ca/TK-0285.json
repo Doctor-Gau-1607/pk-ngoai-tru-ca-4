@@ -1,0 +1,834 @@
+{
+ "ma_ca": "TK-0285",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-23)",
+ "benh": "TK_tien_dinh_ngoai_bien_viem_tk_tien_dinh",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Rối loạn tiền đình ngoại biên (viêm TK tiền đình)",
+  "chan_doan_phai_loai_tru": [
+   "Đột quỵ",
+   "BPPV"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Shipper (giao hàng bằng xe máy cho một bưu cục, có hợp đồng lao động và đóng bảo hiểm xã hội)",
+  "yeu_to_khoi_phat": "Tiếp xúc động vật (hai ngày trước khi khám, chở con mèo của khách đi thú y, mèo sổng lồng, chị bắt và ôm)",
+  "thuoc_dang_dung": "Thuốc đái tháo đường đang dùng (metformin 500 mg × 2 lần/ngày, gliclazide MR 30 mg/ngày)",
+  "ly_do_that_su_den_kham": "Muốn được nghỉ khỏi công việc: cần giấy nghỉ vì đang không dám chạy xe, sợ bị cho là giả bộ"
+ },
+ "benh_nhan": {
+  "ten": "Mai Thị Diệu Hiền",
+  "tuoi": 49,
+  "gioi": "Nữ",
+  "nghe": "Nhân viên giao hàng bằng xe máy",
+  "can_nang": 58,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Con gái là Trâm, gọi chị là 'mẹ'.",
+  "tinh_cach": "Nhanh nhẹn, xởi lởi, quen tự xoay xở, ghét bị coi là làm biếng. Nói chuyện ngắn gọn, hay gạt 'không sao đâu'. Lo giữ việc.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi về cảm giác ('chóng mặt nhiều không', 'khỏe chưa') thì nói 'chút xíu', 'khỏe re'. Chỉ nói thật khi hỏi việc làm được hay không, chuyện cụ thể (chạy xe, đi lại, bỏ bữa, run tay) hoặc hỏi con gái.",
+  "nguoi_nha": "Con gái",
+  "ten_nguoi_nha": "Trâm",
+  "ngoai_hinh": {
+   "da": "#c99370",
+   "toc": "#1f1a17",
+   "kieuToc": "bui",
+   "ao": "#c2703d",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d6a47e",
+    "toc": "#2b211d",
+    "kieuToc": "dai",
+    "ao": "#8aa1b8",
+    "aoKieu": "thun",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đầu lâng lâng từ sáng hôm qua",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am",
+   "tham_do"
+  ],
+  "loi_bao": "Trạm y tế phường không làm được xét nghiệm nào (kể cả đường huyết mao mạch), không có điện tim, đo thính lực, siêu âm, X-quang, CT, MRI. Có ống nghe, huyết áp kế, nhiệt kế, máy đo SpO₂, đèn soi tai, đèn pin, âm thoa. Trạm được cấp giấy nghỉ việc hưởng bảo hiểm xã hội. Bệnh viện quận (có nội tiết, tai mũi họng, thần kinh, MRI) cách 8 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · khám lần đầu",
+   "tiep_don": "Nữ 49 tuổi, đi giao hàng, con gái chở tới trạm lúc 15 giờ. Chị tự bước vào phòng khám, đi sát tường, ngồi giữ đầu khá yên. Than đầu lâng lâng từ sáng hôm qua. Sinh hiệu lúc tiếp đón: mạch 84 l/p, HA 132/82 mmHg, nhiệt 36,7 °C, nhịp thở 18, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị Hiền được chuyển bệnh viện để chụp MRI \"cho chắc\" dù khám vận nhãn, thính lực và thần kinh không có dấu trung ương; khi có người khám được HINTS, MRI không phải bước đầu tay (GRACE-3 2023, khuyến cáo 6), và MRI khuếch tán sớm còn có thể bỏ sót ổ nhỏ (Bárány AUVP 2022, mục 4.5.2). Chị mất thêm buổi và tiền, trong khi phục hồi tiền đình, giấy nghỉ và lời dặn đái tháo đường vẫn chưa ai làm.",
+    "nhap_vien": "Chị Hiền bị giữ nằm viện dù còn tự đi được, ăn uống được, không nôn và không có dấu trung ương. Nằm yên trên giường làm chị ít cử động đầu, chậm tập phục hồi (APTA 2022 khuyến nghị tập ổn định ánh nhìn hằng ngày ngay giai đoạn cấp). Bữa ăn thất thường ở viện còn làm tăng nguy cơ hạ đường huyết khi đang uống gliclazide (QĐ 5481/2020, Phần 6).",
+    "cap_cuu": "Chị Hiền bị chuyển cấp cứu theo quy trình đột quỵ và chụp CT sọ. Với hội chứng tiền đình cấp, GRACE-3 2023 khuyến cáo mạnh không dùng CT để phân biệt ngoại biên với đột quỵ (khuyến cáo 5); một phim CT \"bình thường\" dễ gây yên tâm giả. Chị tốn tiền, hoảng sợ, rồi ra về mà không có kế hoạch phục hồi và không biết có được chạy xe hay chưa."
+   },
+   "loi_mo": "Chào bác sĩ. Từ sáng qua đầu tôi cứ lâng lâng. Chắc tụt đường thôi, hay dính lông con mèo gì đó. Bác sĩ cho tôi ít thuốc uống cho mau hết.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "132/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đầu lâng lâng từ sáng hôm qua, muốn xin thuốc uống cho mau hết. Nghĩ là do tụt đường hoặc do lông mèo.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do nói ra"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "5 giờ 30 sáng hôm qua ngủ dậy, vừa ngồi lên thì thấy chòng chành như đứng trên ghe. Từ đó tới giờ không lúc nào hết hẳn, nằm yên vẫn còn, ngồi dậy hay quay đầu thì nặng hơn. Không thấy nhà quay tít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát cấp, liên tục khoảng 33 giờ, không quay kiểu xoay tròn: hội chứng tiền đình cấp"
+    },
+    {
+     "id": "quay_dau",
+     "noi_dung": "Quay đầu, ngoái cổ thì cảnh vật như trôi theo. Trở mình trên giường có nặng thêm, nằm yên vài phút vẫn còn lâng lâng chứ không tắt hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nặng lên khi cử động đầu nhưng không theo cơn ngắn theo tư thế"
+    },
+    {
+     "id": "tien_trieu",
+     "noi_dung": "Chiều hôm kia chạy xe về, thấy nghiêng ngả chừng hai mươi phút rồi tự hết. Tối ngủ bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đợt ngắn báo trước trong 2 ngày: phải nghĩ cả cơn thiếu máu não thoáng qua"
+    },
+    {
+     "id": "trung_uong_am",
+     "noi_dung": "Không nhìn đôi, nói không đớ, nuốt không sặc, tay chân không yếu không tê, không méo miệng. Không đau đầu, không đau cổ gáy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc triệu chứng trung ương và bóc tách động mạch"
+    },
+    {
+     "id": "tai_am",
+     "noi_dung": "Không ù tai, không nghe kém, không đau tai, không chảy mủ. Nghe điện thoại hai bên như nhau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng ốc tai"
+    },
+    {
+     "id": "buon_non",
+     "noi_dung": "Buồn nôn nhẹ, chưa ói lần nào. Ăn được chừng nửa bữa, uống nước bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Sáng qua ráng chạy giao ba đơn, phải tấp lề hai lần, tay lái cứ lệch sang phải. Ngoái đầu nhìn xe sau thì đường như trôi, suýt quẹt vào xe tải. Hôm nay đi nhà vệ sinh phải vịn tường.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'chóng mặt nhiều không?' thì nói 'chút xíu thôi, không sao'. Chỉ kể khi được hỏi việc gì không làm được, từ hôm qua có chạy xe không, đi lại trong nhà ra sao; hoặc khi hỏi con gái.",
+     "y": "Mức độ thật: không còn lái xe an toàn"
+    },
+    {
+     "id": "nghi_viec",
+     "noi_dung": "Thật ra chị cần giấy nghỉ. Bưu cục trưởng nói nghỉ không giấy thì tính tự ý nghỉ, cắt chuyên cần. Chị sợ chạy xe té, mà cũng sợ bác sĩ nghĩ mình giả bộ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi được hỏi 'chị mong hôm nay được giúp gì', 'công việc của chị sao', 'mai chị có đi làm không' hoặc 'chị lo điều gì nhất'.",
+     "y": "Động cơ thật: muốn được nghỉ việc"
+    },
+    {
+     "id": "meo",
+     "noi_dung": "Chiều hôm kia tôi giao đơn chở con mèo của khách ra phòng khám thú y, mèo sổng lồng, tôi rượt bắt rồi ôm vào lòng, hắt hơi mấy cái. Con gái đọc trên mạng nói lông mèo, ký sinh trùng mèo chạy lên não.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "can_cao",
+     "noi_dung": "Mèo không cắn, không cào, cũng không liếm vào chỗ trầy nào. Tay chân không có vết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có phơi nhiễm dại"
+    },
+    {
+     "id": "uong_duong",
+     "noi_dung": "Sáng qua tưởng tụt đường nên uống ly nước đường, ăn cái bánh, nằm một tiếng vẫn y vậy. Không vã mồ hôi, run tay hay đói cồn cào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống đường không đỡ, không có triệu chứng hạ đường huyết"
+    },
+    {
+     "id": "dtd",
+     "noi_dung": "Đái tháo đường típ 2 năm năm nay. Đang uống metformin 500 mg sáng và tối sau ăn, gliclazide MR 30 mg buổi sáng. HbA1c bốn tháng trước 7,4% ở bệnh viện quận. Ở nhà không có máy đo đường. Lâu nay chưa bị tụt đường lần nào rõ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng; yếu tố nguy cơ mạch máu"
+    },
+    {
+     "id": "benh_khac",
+     "noi_dung": "Không tăng huyết áp, không bệnh tim, chưa ai nói tim đập không đều. Không hút thuốc, không uống rượu. Chưa từng đột quỵ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ đột quỵ khác"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng bị chóng mặt kiểu này. Không bị đau nửa đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đợt đầu tiên"
+    },
+    {
+     "id": "cam",
+     "noi_dung": "Tuần trước sổ mũi, đau họng nhẹ ba ngày, không sốt, tự hết.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "chan_thuong",
+     "noi_dung": "Không té, không đập đầu. Lúc rượt con mèo cũng không va vào đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không chấn thương đầu cổ"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Ngoài thuốc tiểu đường không uống hay tiêm thuốc gì khác gần đây.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Ngồi thẳng, ít cử động đầu, muốn nhìn sang bên thì xoay cả người. Da niêm hồng, môi không khô, không vã mồ hôi, không run tay. Nặng 58 kg, cao 155 cm.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 130/80 mmHg, mạch 82. Đứng 1 phút: 126/80, mạch 90. Đứng 3 phút: 128/80, mạch 88. Đứng lên thì người chao sang phải, chị nói chòng chành, không tối sầm mắt.",
+     "k": 1
+    },
+    "hints_van_nhan": {
+     "a": "Nhìn thẳng, mắt bám đầu bút: chỉ vài nhịp giật ngang rất nhỏ về bên trái, dễ bỏ sót. Nhìn sang trái: giật về trái rõ, ngang kèm xoay (cực trên nhãn cầu giật về trái). Nhìn sang phải: gần như không thấy. Không hướng nhìn nào đổi chiều, không giật dọc. Nhắm mắt, đặt nhẹ ngón tay lên mi: thấy giật nhiều hơn. Đẩy đầu nhanh sang phải: mắt trôi theo đầu rồi giật bù rõ về bên trái để tìm lại mũi bác sĩ. Đẩy đầu nhanh sang trái: mắt giữ nguyên trên mũi. Che mắt luân phiên: không thấy mắt chỉnh lên hay xuống.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Cọ ngón tay và nói thầm từng tai: nghe rõ, hai bên như nhau.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Weber không lệch bên. Rinne hai tai: đường khí lâu hơn đường xương.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Ống tai hai bên sạch, màng nhĩ sáng. Không mụn nước ở vành tai, ống tai. Họng không đỏ.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Đồng tử hai bên đều, phản xạ ánh sáng tốt, không sụp mi. Đọc chữ như mọi ngày.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Nói rõ, không méo miệng, lưỡi giữa, nuốt nước không sặc. Cảm giác đau, sờ ở mặt và tay chân hai bên như nhau, sức cơ 5/5, Babinski âm tính. Ngón tay chỉ mũi, gót chạm gối chính xác hai bên. Âm thoa 128 Hz: ngón chân cái hai bên cảm nhận rung ngắn hơn so với mắt cá; phản xạ gân gót giảm nhẹ đều hai bên.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Ngồi vững. Tự đi được không cần người đỡ, chân hơi dang rộng, đi lệch dần sang phải, quay người phải vịn tường. Đứng chụm chân mở mắt giữ được; nhắm mắt thì chao và đổ về phải, phải đỡ.",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Nằm ngửa ngả đầu lần lượt sang phải rồi sang trái: chị thấy choáng tăng lúc đổi tư thế, không có cơn bùng lên rồi tắt, không xuất hiện thêm giật xoắn hướng lên trán. Mắt vẫn giật nhẹ sang trái như lúc ngồi.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Cổ cử động được, không đau, không điểm đau cột sống cổ, không cứng gáy. Không nghe âm thổi động mạch cảnh.",
+     "k": 1
+    },
+    "da": {
+     "a": "Bàn tay, cẳng tay, mặt: không vết cào, cắn hay trầy xước; không ban, không mụn nước.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "8,2 mmol/L, sau ăn khoảng 2 giờ (kết quả nếu ở nơi có máy).",
+     "n": "Hạ đường huyết dễ nhầm với đột quỵ và chóng mặt, nhất là người đang dùng gliclazide. Trạm không đo được: loại bằng bệnh sử (uống đường không đỡ, không vã mồ hôi, run, đói) và khám có tổn thương tiền đình một bên."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 82 l/p, không rung nhĩ, không bất thường ST–T (kết quả nếu ở nơi có máy).",
+     "n": "Tim đều khi nghe; Bárány mạch máu 2022 (mục 2.1.2) coi rung nhĩ là yếu tố làm tăng khả năng nguyên nhân mạch máu."
+    },
+    "ct_nao": {
+     "n": "GRACE-3 2023, khuyến cáo 5 (mạnh): không dùng CT để phân biệt ngoại biên với đột quỵ trong hội chứng tiền đình cấp."
+    },
+    "mri_so_nao": {
+     "n": "Chỉ khi HINTS trung ương hoặc không rõ, hay có dấu mới (GRACE-3 2023, khuyến cáo 6, 7; Bárány AUVP 2022, mục 4.5.2)."
+    },
+    "thinh_luc_do": {
+     "n": "Chỉ khi bệnh sử hoặc khám có giảm nghe (Bárány AUVP 2022, mục 4.5.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình (bệnh tiền đình ngoại biên một bên cấp) bên phải, ngày thứ 2",
+     "ok": 1,
+     "n": "Chóng chành liên tục > 24 giờ, rung giật ngang–xoay một chiều sang trái tăng khi bỏ cố định, đẩy đầu sang phải có giật bù rõ, không triệu chứng hay dấu trung ương, tai (Bárány AUVP 2022, mục 3.1)."
+    },
+    {
+     "t": "Đái tháo đường típ 2 đang điều trị, nghi bệnh đa dây thần kinh ngoại biên nhẹ",
+     "ok": 1,
+     "n": "Cảm giác rung ngón chân và phản xạ gân gót giảm đối xứng (ADA 2026, khuyến cáo 12.18: khám rung bằng âm thoa 128 Hz)."
+    },
+    {
+     "t": "Đột quỵ tuần hoàn sau (tiểu não PICA, AICA, hành não bên)",
+     "n": "Phải loại: 49 tuổi, có đái tháo đường, có đợt nghiêng ngả ngắn trước đó. Loại khi: không dấu khu trú, nghe bình thường, tự đi được (mất vững độ 1), HINTS ngoại biên, ABCD2 = 3 (< 4) (Bárány mạch máu 2022, mục 2.1.2; ESO 2021 về cách tính ABCD2)."
+    },
+    {
+     "t": "Chóng mặt tư thế kịch phát lành tính (BPPV)",
+     "n": "BPPV là các cơn ngắn < 1 phút khi nằm xuống, trở mình (Bárány BPPV 2015, mục 2.1). Chị chóng chành liên tục cả khi nằm yên, có rung giật tự phát; Dix–Hallpike không ra kiểu BPPV."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Không vã mồ hôi, run, đói; uống nước đường không đỡ; có tổn thương tiền đình một bên khi khám."
+    },
+    {
+     "t": "Hạ huyết áp tư thế",
+     "n": "Đứng 3 phút HA gần như không giảm; chóng chành cả khi nằm."
+    },
+    {
+     "t": "Bệnh Ménière, viêm mê nhĩ, zona tai (Ramsay Hunt)",
+     "n": "Không ù tai, giảm nghe, đau tai, mụn nước (Bárány AUVP 2022, mục 4.6)."
+    },
+    {
+     "t": "Đau nửa đầu tiền đình",
+     "n": "Không tiền sử đau nửa đầu, đợt đầu (Bárány AUVP 2022, mục 4.6.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kết luận tổn thương ngoại biên dựa trên HINTS kèm nghe, khám thần kinh và dáng đi; điều trị ngoại trú, chưa chuyển đi chụp CT hay MRI",
+     "v": "c",
+     "n": "GRACE-3 2023, khuyến cáo 2, 3, 5, 6; Bárány AUVP 2022, mục 4.5.2. HINTS cần người được huấn luyện; nếu không chắc thì chuyển (GRACE-3 2023, khuyến cáo 1, 2)."
+    },
+    {
+     "t": "Hướng dẫn phục hồi tiền đình sớm tại nhà: tập giữ mắt vào một điểm trong khi quay đầu ngang, dọc, ít nhất 3 lần mỗi ngày, tổng ít nhất 12 phút; tập đi có chỗ vịn, tăng dần; gửi vật lý trị liệu nếu được",
+     "v": "c",
+     "n": "APTA 2022 (Hall và cs.), khuyến cáo về liều tập cho tổn thương cấp một bên (bằng chứng yếu); GRACE-3 2023 tr. 444, 472 và TL-0451 HNO 2025 Bảng 3: phục hồi tiền đình dù có dùng corticoid hay không. QĐ 5643/2015 (mục 4.1a) khuyên tránh cử động trong cơn chóng mặt cấp: chỉ áp dụng khi cơn còn dữ; chị đã đi lại được thì tập."
+    },
+    {
+     "t": "Tạm ngừng chạy xe máy, không leo cao cho tới khi hết chóng mặt và được khám lại",
+     "v": "c",
+     "n": "Đang mất thăng bằng, nhìn trôi khi ngoái đầu, đã suýt va chạm. Quy định riêng cho chóng mặt khi lái xe máy: không có trong tài liệu đã tải; đây là quyết định an toàn theo khám."
+    },
+    {
+     "t": "Cấp giấy nghỉ việc hưởng BHXH đúng tình trạng, ngày bắt đầu là ngày khám (khoảng 7 ngày); ghi rõ tạm không lái xe, có thể làm việc không lái xe khi đỡ",
+     "v": "c",
+     "n": "TT 25/2025/TT-BYT, Điều 3, Điều 10 và mẫu số 07 Phụ lục II: phù hợp chuyên môn, ngày bắt đầu nghỉ trùng ngày khám, tối đa 30 ngày mỗi lần cấp. Con số 7 ngày là nhận định lâm sàng."
+    },
+    {
+     "t": "Nói thật tiên lượng: đỡ dần trong nhiều ngày đến vài tuần, choáng khi quay đầu có thể còn lâu hơn; không hứa vài ngày là chạy xe được",
+     "v": "c",
+     "n": "Thiếu hụt tĩnh giảm dần qua nhiều tuần (Bárány AUVP 2022, mục 4.7.1); TL-0451 HNO 2025: nêu tiên lượng và kỳ vọng thực tế."
+    },
+    {
+     "t": "Đái tháo đường: giữ metformin và gliclazide khi còn ăn được; dạy nhận biết và xử trí hạ đường huyết bằng 15–20 g đường; nếu nôn, không ăn được thì tạm ngừng hai thuốc và đi đo đường ngay",
+     "v": "c",
+     "n": "QĐ 5481/2020, Phần 6 mục 1c. Tạm ngừng sulfonylurea, metformin khi bệnh cấp gây mất nước: KDIGO 2024 (sick day rules, viết cho người bệnh thận mạn – suy rộng)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu ngay và hẹn tái khám 2–4 tuần (sớm hơn nếu vài ngày không đỡ hoặc nặng lên)",
+     "v": "c",
+     "n": "Bárány AUVP 2022, ghi chú 13, 16: có dấu thần kinh, tai mới thì đánh giá lại; TL-0451 HNO 2025, Bảng 3: tái khám sau 2–4 tuần."
+    },
+    {
+     "t": "Trả lời nỗi lo lông mèo, tụt đường: không bị cào cắn thì không cần tiêm phòng dại; khám cho thấy tổn thương ở cơ quan thăng bằng một bên",
+     "v": "a",
+     "n": "WHO 2018 (vắc xin dại): chạm, bế, cho ăn, liếm trên da lành là độ I, không cần dự phòng sau phơi nhiễm. Vai trò của mèo với viêm thần kinh tiền đình: không có trong tài liệu đã tải; căn nguyên nghĩ tới virus nhưng chưa chứng minh (Bárány AUVP 2022, mục 4.8)."
+    },
+    {
+     "t": "Bàn với chị lợi và hại của corticoid ngắn ngày, tính tới đái tháo đường không đo được đường; nghiêng về không dùng",
+     "v": "c",
+     "n": "GRACE-3 2023 (TL-0072), khuyến cáo 14 (quyết định chung, người đến trong 3 ngày; bằng chứng rất thấp) và tr. 473: chống chỉ định tương đối gồm đái tháo đường kiểm soát kém; tác hại có tăng đường huyết."
+    },
+    {
+     "t": "Dùng corticoid ngắn ngày nếu chị chọn và có nơi theo dõi đường huyết",
+     "v": "a",
+     "n": "GRACE-3 2023, khuyến cáo 14; TL-0451 Bảng 3: cân nhắc theo bệnh kèm. Liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc chống nôn ngắn ngày (domperidon hoặc ondansetron) nếu buồn nôn làm ăn kém",
+     "v": "a",
+     "n": "TL-0451 HNO 2025: tối đa 2–3 ngày; GRACE-3 2023 tr. 444: không quá 3–5 ngày. Chị 49 tuổi, ăn được nửa bữa và đang uống gliclazide nên dùng khi cần là hợp lý."
+    },
+    {
+     "t": "Cinnarizin (± dimenhydrinat) hoặc acetyl leucin 2–3 ngày giúp chịu được tập",
+     "v": "a",
+     "n": "TL-0451 Bảng 3: cinnarizin ± dimenhydrinat tối đa 2–3 ngày; QĐ 5643/2015 mục 4.1a: tanganil; APTA 2022: kháng histamin liều thấp ngắn hạn có thể giúp tham gia tập. Buồn ngủ, cần nhắc không lái xe."
+    },
+    {
+     "t": "Cao bạch quả EGb 761 hỗ trợ bù trừ",
+     "v": "a",
+     "n": "TL-0451 Bảng 3 nêu có thể dùng; GRACE-3 2023 không đề cập. Liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê thuốc chống chóng mặt uống đều nhiều tuần đến khi hết hẳn",
+     "v": "w",
+     "n": "TL-0451: quá 2–3 ngày cản bù trừ trung ương; GRACE-3 2023 tr. 444, 473; APTA 2022: ức chế tiền đình kéo dài làm chậm hồi phục."
+    },
+    {
+     "t": "Chẩn đoán BPPV vì 'quay đầu là chóng' rồi làm nghiệm pháp Epley",
+     "v": "w",
+     "n": "Đang chóng chành liên tục có rung giật tự phát, không phải BPPV (Bárány BPPV 2015, mục 2.1: BPPV là cơn ngắn theo tư thế; Bárány AUVP 2022, ghi chú 2)."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT sọ hoặc MRI ngay vì có đái tháo đường",
+     "v": "w",
+     "n": "GRACE-3 2023, khuyến cáo 5, 6: HINTS ngoại biên, nghe bình thường, không dấu mới."
+    },
+    {
+     "t": "Cho chị đi giao hàng tiếp, chỉ uống thuốc vì 'chỉ lâng lâng chút xíu'",
+     "v": "h",
+     "n": "Chưa đi vững, nhìn trôi khi ngoái đầu, đã suýt va xe tải: nguy cơ tai nạn cho chị và người khác (nhận định an toàn theo khám)."
+    },
+    {
+     "t": "Cấp giấy nghỉ lùi ngày hoặc dài sẵn một tháng cho chị yên tâm",
+     "v": "w",
+     "n": "Giấy phải phù hợp tình trạng, ngày bắt đầu trùng ngày khám (TT 25/2025/TT-BYT, mẫu số 07); thời hạn dài không theo diễn tiến là không phù hợp (nhận định)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình (tổn thương tiền đình ngoại biên một bên cấp) bên phải, ngày thứ 2, mức độ vừa (đi được, mất thăng bằng độ 1)",
+     "Thể không điển hình: không quay tít, không nôn, rung giật yếu khi nhìn thẳng",
+     "Đái tháo đường típ 2 đang dùng metformin + gliclazide; nghi bệnh đa dây thần kinh ngoại biên nhẹ",
+     "Đã loại trên lâm sàng: đột quỵ tuần hoàn sau, BPPV, hạ đường huyết, hạ huyết áp tư thế",
+     "Hiện không an toàn để lái xe; cần nghỉ việc lái xe"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: xác định kiểu thời gian trước (cấp, liên tục > 24 giờ, không theo cơn) thay vì hỏi 'quay hay lâng lâng'. Tiêu chuẩn chấp nhận cả cảm giác quay lẫn không quay (Bárány AUVP 2022, mục 3.1); chị không quay tít vẫn là viêm thần kinh tiền đình được.",
+     "'Quay đầu là nặng' không đồng nghĩa BPPV. Trong tổn thương một bên cấp, mọi cử động đầu đều làm nặng nhưng nằm yên vẫn còn (Bárány AUVP 2022, ghi chú 2). BPPV là cơn < 1 phút theo tư thế (Bárány BPPV 2015, mục 2.1).",
+     "Cái suýt làm bỏ sót: nhìn thẳng chỉ thấy vài nhịp giật vì mắt cố định được. Phải nhìn sang hai bên và bỏ cố định (không có kính Frenzel thì nhắm mắt, sờ qua mi) (Bárány AUVP 2022, mục 4.3.1). Giật nhanh sang trái, tăng khi nhìn trái, không đổi chiều: kiểu ngoại biên, bên lành là trái.",
+     "Chị tả chòng chành như đứng trên ghe, không quay. Bảng phân biệt của QĐ 5643/2015 (Chóng mặt) mô tả ngoại biên thường là chóng mặt quay, trung ương thường là mất thăng bằng; tiêu chuẩn Bárány 2022 mới hơn chấp nhận cả quay và không quay. Vì vậy không dựa vào kiểu cảm giác để quyết định, mà dựa vào khám (Bárány AUVP 2022, mục 3.1).",
+     "Đẩy đầu dương tính bên phải (giật bù về trái, rõ và tách khỏi nhịp rung giật), lệch người, đổ về phải, che mắt không lệch dọc, nghe đều hai bên: tổn thương bên phải (Bárány AUVP 2022, mục 3.1, 4.3.2, 4.3.6; QĐ 5643/2015, Chóng mặt, mục 3.1e: rung giật về bên đối diện, thăng bằng lệch về bên bệnh).",
+     "Loại đột quỵ tuần hoàn sau phải theo từng kiểu. PICA (nhất là nhánh trong) và nhồi máu nốt tiểu não có thể chỉ chóng mặt, ít hoặc không rối tầm (Bárány mạch máu 2022, phần bàn luận). AICA thường kèm giảm nghe và có thể làm đẩy đầu dương tính giả như ngoại biên; khoảng 5% không giảm nghe (cùng tài liệu, ghi chú 5 mục 2.1). Hành não bên, thân não: tìm sụp mi, đồng tử, tê mặt, nuốt sặc, liệt chéo (QĐ 5331/2020; QĐ 5643/2015, mục 2.3a).",
+     "Chị có đái tháo đường và đợt nghiêng ngả ngắn trước đó, nên không được bỏ qua đột quỵ. Đợt ngắn trong 2 ngày trước gặp ở tới 25% người viêm thần kinh tiền đình (Bárány AUVP 2022, ghi chú 1). ABCD2 = 3: tuổi < 60 (0), HA < 140/90 (0), không yếu liệt hay nói khó (0), kéo dài ≥ 60 phút (2), đái tháo đường (1) (ESO 2021). Điểm này không dùng một mình để loại đột quỵ. TL-0451 Bảng 1 coi nhiều yếu tố nguy cơ mạch máu là cờ đỏ; chị chỉ có đái tháo đường.",
+     "Đái tháo đường: hạ đường huyết là chẩn đoán phải nghĩ ở người đang dùng gliclazide, nhưng không triệu chứng giao cảm, uống đường không đỡ và có dấu tiền đình một bên. Cảm giác rung ở chân giảm là phát hiện kèm, có thể làm bù thăng bằng kém hơn (APTA 2022: bệnh thần kinh ngoại biên có thể làm giảm kết quả phục hồi).",
+     "Câu hỏi chức năng cho biết mức độ thật: 'từ hôm qua chị làm được gì, không làm được gì' lộ ra chuyện suýt va xe và đi vịn tường, trong khi câu 'chóng mặt nhiều không' chỉ nhận được 'chút xíu'."
+    ],
+    "phan_tich_xu_tri": [
+     "Hình ảnh: HINTS ngoại biên kèm nghe bình thường thì không CT, MRI đầu tay (GRACE-3 2023, khuyến cáo 5, 6). Điều kiện là người khám được huấn luyện HINTS; nếu không, chuyển.",
+     "QĐ 5643/2015 (mục 4.1a) còn nêu huyết thanh ngọt ưu trương cho cơn chóng mặt cấp. Chị đái tháo đường, trạm không đo được đường và chị đang uống được nên không truyền (nhận định lâm sàng).",
+     "Phục hồi tiền đình là việc chính. Liều tối thiểu cho giai đoạn cấp: tập ổn định ánh nhìn 3 lần mỗi ngày, tổng 12 phút (APTA 2022). Không tập riêng đảo mắt nhìn đuổi mà không quay đầu (cùng tài liệu).",
+     "Thuốc chỉ để qua vài ngày đầu; với chị đang đỡ ăn, buồn nôn nhẹ, không nôn thì dùng khi cần, không kê cả đợt dài.",
+     "Corticoid: bằng chứng rất thấp, quyết định chung (GRACE-3 2023, khuyến cáo 14). Đái tháo đường không theo dõi được đường ở trạm làm cán cân nghiêng về không dùng.",
+     "Giấy nghỉ là nhu cầu thật và hợp lý ở đây: người giao hàng chạy xe máy không an toàn khi mất thăng bằng. Cấp đúng tình trạng, đúng ngày (TT 25/2025/TT-BYT), nói rõ vì sao, và ghi việc nào làm được."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Domperidon",
+      "ham_luong": "10 mg",
+      "lieu": "1 viên khi buồn nôn, tối đa 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn khi buồn nôn",
+      "so_ngay": "Tối đa 2–3 ngày (TL-0451); không quá 1 tuần (EMA)",
+      "ghi_chu": "Liều, chống chỉ định (suy gan vừa–nặng, rối loạn dẫn truyền tim, thuốc kéo dài QT, ức chế CYP3A4): EMA/PRAC 2014 (nguồn bổ sung tự tìm). Hỏi tiền sử tim trước khi kê vì không có điện tim."
+     },
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên × 2 lần/ngày (đang dùng)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng, tối",
+      "so_ngay": "Tiếp tục; tạm ngừng nếu nôn, không ăn uống được",
+      "ghi_chu": "Thuốc đang dùng, không đổi liều. Ngừng tạm khi mất nước: KDIGO 2024 (suy rộng)."
+     },
+     {
+      "thuoc": "Gliclazide MR",
+      "ham_luong": "30 mg",
+      "lieu": "1 viên/ngày (đang dùng)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng cùng bữa ăn",
+      "so_ngay": "Tiếp tục khi ăn được; bỏ liều nếu không ăn được",
+      "ghi_chu": "Thuốc đang dùng. Hạ đường huyết: uống 15–20 g glucose, ăn nhẹ khi hồi (QĐ 5481/2020, Phần 6)."
+     }
+    ],
+    "dan_do": [
+     "Không chạy xe máy, không leo thang cao, không đứng sát mép đường cho tới khi hết chóng mặt và được khám lại.",
+     "Tập mắt – đầu: nhìn một chữ trên tường, lắc đầu sang hai bên rồi gật lên xuống, giữ chữ rõ; mỗi ngày ít nhất 3 lần, tổng từ 12 phút (APTA 2022). Choáng nhẹ khi tập là bình thường; tập cạnh chỗ vịn, có con ở bên những ngày đầu.",
+     "Đi cấp cứu ngay nếu: nói khó, nhìn đôi, yếu tê mặt hay tay chân, nuốt sặc, đau đầu hoặc đau cổ dữ dội mới, không đứng được, giảm nghe hay ù tai mới (QĐ 5331/2020; Bárány AUVP 2022, ghi chú 13).",
+     "Ăn đủ bữa. Run, vã mồ hôi, đói cồn cào: uống ngay 3–4 muỗng cà phê đường pha nước (khoảng 15–20 g), rồi ăn nhẹ (QĐ 5481/2020). Nôn, không ăn được thì ngừng tạm thuốc đường và quay lại.",
+     "Đỡ dần trong nhiều ngày đến vài tuần. Tái khám sau 2–4 tuần (TL-0451 Bảng 3), sớm hơn nếu sau vài ngày không đỡ hoặc nặng lên."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 4 tuần",
+   "tiep_don": "Tái khám theo hẹn sau 4 tuần. Chị Hiền tự đi xe buýt tới, bước nhanh, quay đầu chào bình thường. Chị nói đã hết và muốn được đi làm lại như cũ. Sinh hiệu lúc tiếp đón: mạch 78 l/p, HA 128/80 mmHg, nhiệt 36,6 °C, nhịp thở 16, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị Hiền được chuyển đi chụp MRI vì \"khỏi lâu quá\". Đến nay chị hết triệu chứng, không có dấu thần kinh hay tai mới; một nhịp giật bù còn lại không phải dấu tiến triển (Bárány AUVP 2022, mục 4.7.2). Chị tốn tiền, mất thêm ngày công, lại nghĩ mình còn bệnh trong não nên chưa dám chạy xe.",
+    "theo_doi": "Chị Hiền bị giữ theo dõi thêm, hẹn nghỉ tiếp và uống thuốc tiền đình \"cho chắc\". Thuốc ức chế tiền đình kéo dài cản bù trừ và gây buồn ngủ khi chạy xe (GRACE-3 2023 tr. 473; APTA 2022). Chị mất thu nhập không lý do, còn chuyện bỏ bữa khi đang uống gliclazide vẫn chưa ai xử lý.",
+    "nhap_vien": "Chị Hiền được cho nhập viện để \"kiểm tra tổng quát\" vì trạm không làm được xét nghiệm. Không có dấu hiệu nào cần nằm viện; HbA1c và khám biến chứng đái tháo đường làm ngoại trú được (QĐ 5481/2020). Chị mất ngày công và chi phí mà không được lợi gì thêm."
+   },
+   "loi_mo": "Bác sĩ, hết rồi đó. Mà lâu quá, tôi cứ tưởng ba bốn bữa là chạy xe lại được. Giờ cho tôi đi làm được chưa, có cần chụp chiếu gì không?",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "128/80",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hết chóng mặt mấy ngày nay, muốn được xác nhận để chạy xe lại; hơi lo vì lâu hơn mình nghĩ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Mấy ngày đầu còn lâng lâng nhiều, sợ nên ít dám quay đầu, có bữa chỉ tập một lần. Từ ngày thứ sáu con gái canh tập đủ ba lần. Sang tuần 2 đi không cần vịn; hết giấy nghỉ thì bưu cục cho đứng chia hàng. Tuần 3 còn choáng khi ngoái đầu, lúc chiều tối và chỗ đông. Khoảng năm ngày nay hết hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Quỹ đạo giảm dần, không nặng lại"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Giờ ngoái đầu nhanh, đi ngoài đường buổi tối, leo cầu thang đều không choáng. Hôm qua thử đạp xe trong hẻm mười lăm phút, ngoái nhìn sau đường không trôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xác nhận hết triệu chứng bằng việc làm được"
+    },
+    {
+     "id": "tu_the_am",
+     "noi_dung": "Nằm xuống, trở mình, ngửa đầu lên không có cơn chóng nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có BPPV thứ phát"
+    },
+    {
+     "id": "canh_bao_am",
+     "noi_dung": "Không nghe kém, ù tai, nhìn đôi, yếu tê, nói khó, đau đầu mới. Không có cơn chóng mặt nào quay lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu cần đánh giá lại"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Tuần trước bận chia hàng, quá một giờ trưa chưa ăn, tay run, vã mồ hôi, hoa mắt; uống chai nước ngọt chừng mười phút thì hết.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'có gì khác không' thì nói 'không, khỏe re'. Chỉ kể khi được hỏi cụ thể run tay, vã mồ hôi, đói, bỏ bữa lúc đi làm, hoặc hỏi về đường huyết.",
+     "y": "Cơn nghi hạ đường huyết khi đang uống gliclazide, bị giấu vì sợ không được chạy xe"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Domperidon uống hai ngày đầu rồi ngưng. Không mua thêm thuốc tiền đình. Metformin, gliclazide uống đều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Lúc đầu sợ bị lại khi đang chạy, giờ yên tâm hơn, ngủ được, không né chỗ đông nữa.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Chia hàng lương thấp hơn chạy đơn; bưu cục cho chạy lại khi có giấy khám nói ổn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nhanh nhẹn, quay đầu trò chuyện tự nhiên.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 128/80 mmHg, mạch 76. Đứng 3 phút: 124/78, mạch 84, không choáng.",
+     "k": 0
+    },
+    "hints_van_nhan": {
+     "a": "Nhìn thẳng, sang trái, sang phải, kể cả nhắm mắt sờ qua mi: không còn rung giật tự phát. Đẩy đầu nhanh sang phải: còn một nhịp giật bù nhỏ về bên trái, nhỏ hơn lần trước. Đẩy đầu nhanh sang trái: mắt giữ nguyên trên mũi. Che mắt luân phiên: không lệch.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Cọ ngón tay và nói thầm từng tai: nghe rõ, hai bên như nhau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu khu trú. Cảm giác rung ở ngón chân cái hai bên vẫn giảm nhẹ như lần trước.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi thẳng, đi nối gót được 10 bước, quay người nhanh không chao. Đứng chụm chân nhắm mắt 30 giây không đổ.",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Ngả đầu sang phải rồi sang trái: không choáng, không rung giật.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "5,9 mmol/L trước ăn trưa (kết quả nếu ở nơi có máy).",
+     "n": "Cần máy đo ở người uống sulfonylurea có cơn nghi hạ đường huyết; trạm không có, khuyên chị đo ở nơi có hoặc sắm máy (QĐ 5481/2020, Phần 6 mục 1b)."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "7,0% (kết quả nếu làm ở nơi có xét nghiệm).",
+     "n": "Đang ổn định: ít nhất 2 lần/năm (QĐ 5481/2020); lần gần nhất khoảng 5 tháng trước, sắp đến hạn. Gửi làm ở bệnh viện quận."
+    },
+    "mri_so_nao": {
+     "n": "Đã hết triệu chứng, không dấu mới: không chỉ định (GRACE-3 2023, khuyến cáo 6, 7; Bárány AUVP 2022, ghi chú 13, 16)."
+    },
+    "ct_nao": {
+     "n": "Không chỉ định (GRACE-3 2023, khuyến cáo 5)."
+    },
+    "thinh_luc_do": {
+     "n": "Không có triệu chứng nghe (Bárány AUVP 2022, mục 4.5.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình bên phải đã hồi phục về lâm sàng (còn giảm phản xạ tiền đình – mắt nhẹ khi đẩy đầu)",
+     "ok": 1,
+     "n": "Hết triệu chứng, hết rung giật tự phát, dáng đi bình thường; giật bù khi đẩy đầu có thể còn khi thiếu hụt ngoại biên tồn tại (Bárány AUVP 2022, mục 4.7.2)."
+    },
+    {
+     "t": "Cơn hạ đường huyết nhẹ (nghi ngờ) do trễ bữa khi đang dùng gliclazide",
+     "ok": 1,
+     "n": "Run, vã mồ hôi khi trễ bữa, hết sau uống ngọt; không đo được đường lúc đó (QĐ 5481/2020, Phần 6)."
+    },
+    {
+     "t": "BPPV thứ phát sau viêm thần kinh tiền đình",
+     "n": "Có thể gặp ở ống bán khuyên sau (Bárány AUVP 2022, mục 4.1); chị không có cơn theo tư thế, Dix–Hallpike âm."
+    },
+    {
+     "t": "Chóng mặt tư thế – tri giác dai dẳng (PPPD)",
+     "n": "Cần triệu chứng hầu hết các ngày từ 3 tháng trở lên (Bárány PPPD 2017); chị đã hết."
+    },
+    {
+     "t": "Tái phát, bệnh Ménière, đau nửa đầu tiền đình",
+     "n": "Không có đợt mới, không triệu chứng nghe (Bárány AUVP 2022, ghi chú 13, mục 4.6)."
+    },
+    {
+     "t": "Đột quỵ",
+     "n": "Diễn tiến giảm dần, không dấu thần kinh mới."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận hồi phục bằng việc làm được và khám (hết rung giật tự phát, đi nối gót vững); giải thích nhịp giật bù còn nhẹ không có nghĩa là còn bệnh; không chụp chiếu",
+     "v": "c",
+     "n": "Thiếu hụt tĩnh giảm dần qua nhiều tuần, thiếu hụt động có thể còn (Bárány AUVP 2022, mục 4.7.1, 4.7.2); GRACE-3 2023, khuyến cáo 6, 7."
+    },
+    {
+     "t": "Cho chạy xe giao hàng trở lại, tăng dần (vài ngày đầu đơn ngắn, ban ngày, đường quen), dừng ngay nếu choáng; ghi vào giấy khám",
+     "v": "c",
+     "n": "Hết triệu chứng, hết dấu mất thăng bằng. Lịch trở lại lái xe: không có trong tài liệu đã tải; APTA 2022 nêu đây là khoảng trống nghiên cứu."
+    },
+    {
+     "t": "Giải thích vì sao chậm hơn chị tưởng và vẫn trong quỹ đạo giảm dần: cần nhiều tuần bù trừ, mấy ngày đầu né cử động, cảm giác ở chân giảm do đái tháo đường",
+     "v": "c",
+     "n": "Bárány AUVP 2022, mục 4.7.1; APTA 2022: lo âu, bệnh thần kinh ngoại biên có thể làm giảm kết quả phục hồi; GRACE-3 2023 tr. 472: trong một nghiên cứu nhỏ (30 người), 73–80% còn triệu chứng lúc 1 tháng ở cả hai nhóm (bằng chứng rất thấp)."
+    },
+    {
+     "t": "Ngừng chương trình tập có chủ đích vì đã đạt mục tiêu, giữ vận động hằng ngày; không kê thuốc chống chóng mặt",
+     "v": "c",
+     "n": "APTA 2022, khuyến cáo 8: ngừng khi đạt mục tiêu, hết triệu chứng."
+    },
+    {
+     "t": "Hạ đường huyết: ăn đúng bữa, mang theo đường khi giao hàng, thấy run, vã mồ hôi thì dừng xe uống đường; gửi khám nội tiết sớm để xem lại gliclazide",
+     "v": "c",
+     "n": "QĐ 5481/2020, Phần 6 mục 1b, 1c và phần thể dục: người dùng thuốc kích thích tiết insulin khi vận động cần ăn thêm chất bột đường hoặc giảm liều."
+    },
+    {
+     "t": "Giảm liều hoặc đổi gliclazide nếu cơn hạ đường huyết lặp lại, theo bác sĩ quản lý đái tháo đường",
+     "v": "a",
+     "n": "QĐ 5481/2020, Phần 6 mục 1e (nhiều cơn thì rà lại phác đồ) và phần thể lực – thuốc (giảm liều thuốc kích thích tiết insulin hoặc ăn thêm chất bột đường)."
+    },
+    {
+     "t": "Hẹn làm HbA1c, khám bàn chân và thần kinh ngoại biên định kỳ ở nơi theo dõi đái tháo đường",
+     "v": "c",
+     "n": "QĐ 5481/2020 (HbA1c ít nhất 2 lần/năm); ADA 2026, khuyến cáo 12.18 (đánh giá đa dây thần kinh, âm thoa 128 Hz), ít nhất hằng năm."
+    },
+    {
+     "t": "Dặn khi nào quay lại: chóng mặt tái phát, cơn ngắn khi trở mình, giảm nghe, ù tai, dấu thần kinh, choáng kéo dài",
+     "v": "c",
+     "n": "Tái phát 1,9–10,7%, BPPV sau viêm (Bárány AUVP 2022, mục 4.1, ghi chú 13)."
+    },
+    {
+     "t": "Làm Dix–Hallpike hai bên trước khi cho chạy xe",
+     "v": "a",
+     "n": "Tìm BPPV thứ phát (Bárány AUVP 2022, mục 4.1); không bắt buộc khi không có cơn theo tư thế (GRACE-3 2023, khuyến cáo 11 dành cho chóng mặt theo cơn do tư thế)."
+    },
+    {
+     "t": "Chuyển chụp MRI vì hồi phục chậm",
+     "v": "w",
+     "n": "Không có dấu mới hay diễn tiến bất thường (Bárány AUVP 2022, ghi chú 13, 16; GRACE-3 2023, khuyến cáo 6)."
+    },
+    {
+     "t": "Kê cinnarizin hoặc betahistin uống dài ngày 'phòng tái phát'",
+     "v": "w",
+     "n": "Ức chế tiền đình kéo dài cản bù trừ, gây buồn ngủ khi lái xe (GRACE-3 2023 tr. 473; APTA 2022; TL-0451). Dùng thuốc để phòng tái phát viêm thần kinh tiền đình: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cấp tiếp giấy nghỉ một đợt nữa dù đã khỏi",
+     "v": "w",
+     "n": "Giấy phải phù hợp tình trạng sức khỏe lúc khám (TT 25/2025/TT-BYT, Điều 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình bên phải đã hồi phục lâm sàng sau khoảng 4 tuần; còn giật bù nhỏ khi đẩy đầu sang phải",
+     "Cơn nghi hạ đường huyết nhẹ do trễ bữa khi đang dùng gliclazide",
+     "Đái tháo đường típ 2, nghi bệnh đa dây thần kinh ngoại biên nhẹ",
+     "Đủ điều kiện lâm sàng để tập chạy xe lại"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí khỏi gồm triệu chứng, việc làm được và khám: hỏi ngoái đầu, đi tối, chỗ đông, đạp xe; không chỉ hỏi 'hết chưa' với người hay nói nhẹ.",
+     "Rung giật tự phát đã hết (thiếu hụt tĩnh đã bù); đẩy đầu sang phải còn giật nhỏ, cùng bên và cùng chiều với lần trước (thiếu hụt động có thể không hồi phục hoàn toàn) (Bárány AUVP 2022, mục 4.7). Đây không phải tái phát.",
+     "Quỹ đạo bình thường là giảm dần, không nặng lại, không thêm triệu chứng. Bất thường cần lo: nặng lên, cơn tái diễn, giảm nghe, dấu thần kinh, hoặc choáng kéo dài nhiều tháng (Bárány AUVP 2022, ghi chú 13; Bárány PPPD 2017).",
+     "Người bệnh vẫn giảm nhẹ điều đáng nói: cơn run, vã mồ hôi lúc trễ bữa chỉ lộ ra khi hỏi đúng. Với người chạy xe, hạ đường huyết nguy hiểm không kém chóng mặt."
+    ],
+    "phan_tich_xu_tri": [
+     "Đã khỏi thì dừng: không thêm thuốc, không chụp chiếu, không cấp thêm giấy nghỉ; trả lời thẳng câu 'có cần chụp không'.",
+     "Trở lại lái xe là quyết định lâm sàng, tăng dần; tài liệu đã tải không có mốc ngày cụ thể.",
+     "Chậm hơn kỳ vọng không tự động là chậm bất thường: thiếu hụt giảm qua nhiều tuần (Bárány AUVP 2022, mục 4.7.1); yếu tố làm chậm ở chị là né cử động những ngày đầu và cảm giác chân giảm (APTA 2022).",
+     "Việc còn lại là đái tháo đường: ăn đúng bữa, mang đường, rà lại gliclazide, hẹn xét nghiệm ở nơi làm được."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên × 2 lần/ngày (đang dùng)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng, tối",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "Thuốc đang dùng, không đổi; theo dõi tại nơi quản lý đái tháo đường (QĐ 5481/2020)."
+     },
+     {
+      "thuoc": "Gliclazide MR",
+      "ham_luong": "30 mg",
+      "lieu": "1 viên/ngày (đang dùng), uống cùng bữa sáng",
+      "duong": "Uống",
+      "thoi_diem": "Sáng",
+      "so_ngay": "Dài hạn; chờ bác sĩ nội tiết xem lại",
+      "ghi_chu": "Giữ liều, sửa bữa ăn; có thêm cơn thì rà lại phác đồ sớm (QĐ 5481/2020, Phần 6 mục 1e)."
+     }
+    ],
+    "dan_do": [
+     "Được chạy xe lại: ngày đầu đơn ngắn, ban ngày; choáng, nhìn trôi khi ngoái đầu thì dừng và quay lại khám.",
+     "Ăn đúng bữa kể cả ngày nhiều đơn; trong túi luôn có đường hoặc nước ngọt; run, vã mồ hôi thì tấp xe, uống 15–20 g đường, chờ hết mới đi (QĐ 5481/2020).",
+     "Đi khám nội tiết sớm, kể lại cơn run vã mồ hôi; làm HbA1c, khám bàn chân và thần kinh.",
+     "Quay lại nếu chóng mặt trở lại, chóng từng cơn ngắn khi trở mình, giảm nghe, ù tai; nói khó, yếu tê, nhìn đôi thì đi cấp cứu ngay.",
+     "Không tự mua thuốc 'tiền đình' uống phòng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Hiền chạy đơn ngắn một tuần rồi trở lại đủ tuyến, không choáng. Chị làm HbA1c và khám nội tiết ở bệnh viện quận, được hướng dẫn chỉnh giờ ăn. Ba tháng sau không tái phát chóng mặt. Từ lúc bệnh đến lúc chạy xe lại mất hơn bốn tuần, lâu hơn nhiều so với ba bốn ngày chị tưởng.",
+ "nhieu": [
+  "Con mèo sổng lồng: trùng thời gian nên chị và con gái nghĩ lông mèo, ký sinh trùng lên não. Không bị cào cắn (độ I, không cần dự phòng dại, WHO 2018); khám chỉ ra tổn thương tiền đình một bên.",
+  "'Tụt đường': người đái tháo đường nghĩ ngay tới hạ đường huyết; uống đường không đỡ, không triệu chứng giao cảm ở đợt này.",
+  "Choáng tăng khi quay đầu, trở mình: dễ gọi là BPPV, trong khi chóng chành còn cả khi nằm yên."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: không quay tít, không nôn, rung giật yếu khi nhìn thẳng. Phải nhìn lệch bên và bỏ cố định thị giác trước khi kết luận 'không có rung giật' (Bárány AUVP 2022, mục 4.3.1).",
+  "Không có xét nghiệm nào: HINTS, nghe, thần kinh, dáng đi trả lời được câu hỏi ngoại biên hay đột quỵ; nhưng chỉ khi người khám được huấn luyện (GRACE-3 2023, khuyến cáo 1–3).",
+  "Phủ nhận triệu chứng nặng: hỏi chức năng ('từ hôm qua chị không làm được gì') thay câu hỏi cảm giác.",
+  "Khỏi chậm hơn dự kiến: nói tiên lượng theo tuần ngay từ đầu; chậm mà giảm dần khác với nặng lại hay thêm dấu mới.",
+  "Muốn được nghỉ không đồng nghĩa giả bộ: khám đúng mức độ rồi cấp giấy đúng tình trạng."
+ ],
+ "diem_nho": [
+  "Viêm thần kinh tiền đình bên phải: rung giật đánh nhanh về trái, đẩy đầu sang phải có giật bù, lệch về phải (Bárány AUVP 2022, mục 3.1, 4.3).",
+  "Trung ương khi: đẩy đầu bình thường dù có rung giật, rung giật đổi chiều hay thuần dọc, lệch dọc rõ, giảm nghe mới (GRACE-3 2023; Bárány AUVP 2022, mục 4.6.1).",
+  "Đột quỵ AICA có thể giả ngoại biên: luôn thử nghe (GRACE-3 2023, khuyến cáo 3; Bárány mạch máu 2022).",
+  "Phục hồi tiền đình sớm; thuốc ức chế tiền đình chỉ vài ngày (GRACE-3 2023; TL-0451; APTA 2022)."
+ ],
+ "nguon": [
+  "Bárány Society 2022 – Strupp M và cs., Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. J Vestib Res 32:389-406 – TL-0465 – mục 3.1, 3.4 (ghi chú 1, 2, 13, 16), 4.1, 4.3, 4.5, 4.6, 4.7, 4.8.",
+  "GRACE-3 2023 – Edlow JA và cs., Acad Emerg Med 30:442-486 – TL-0072 – Box 1 khuyến cáo 1–3, 5–7, 11, 14; Bảng 3 (tr. 458); tr. 444, 473.",
+  "Tarnutzer AA và cs., HNO 2025;73(Suppl 3):357-369 – TL-0451 – Bảng 1, 3; tr. S361–S363.",
+  "Bárány Society 2022 – Vascular vertigo and dizziness: diagnostic criteria – TL-0468 – mục 2.1.2, ghi chú 5; phần bàn luận PICA, nốt tiểu não.",
+  "Bárány Society 2015 – BPPV: diagnostic criteria – TL-0487 – mục 2.1.",
+  "Bárány Society 2017 – Persistent postural-perceptual dizziness: diagnostic criteria – TL-0484.",
+  "ESO 2021 – Guideline on management of TIA – TL-0081 – thành phần điểm ABCD2.",
+  "BYT – QĐ 5643/QĐ-BYT 2015 – TL-0130 – bài Chóng mặt, mục 2.3a, 3.1e, 4.1a.",
+  "BYT – QĐ 5331/QĐ-BYT 2020 – TL-0030 – lâm sàng đột quỵ tuần hoàn sau, tiểu não – thân não; dấu hiệu cần gọi cấp cứu.",
+  "BYT – QĐ 5481/QĐ-BYT 2020, ĐTĐ típ 2 – TL-0031 – theo dõi HbA1c; thể lực và thuốc; Phần 6 Hạ đường huyết.",
+  "ADA 2026 Standards of Care, mục 12 – TL-0446 – khuyến cáo 12.18.",
+  "KDIGO 2024 CKD Guideline – TL-0308 – sick day rules (suy rộng).",
+  "WHO 2018 – Rabies vaccines position paper – TL-0044 – phân độ phơi nhiễm.",
+  "Nguồn bổ sung tự tìm: Hall CD và cs., Vestibular Rehabilitation for Peripheral Vestibular Hypofunction: an updated CPG (APTA 2022). J Neurol Phys Ther 46:118-177. PMID 34864777. https://doi.org/10.1097/NPT.0000000000000382 (tra qua PubMed).",
+  "Nguồn bổ sung tự tìm: TT 25/2025/TT-BYT (Điều 3, Điều 10, mẫu số 07 Phụ lục II) https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/07/01/tt-25-BYT.pdf ; hướng dẫn ghi mẫu số 07 (tối đa 30 ngày, ngày bắt đầu trùng ngày khám) đối chiếu qua https://thuvienphapluat.vn/lao-dong-tien-luong/giay-nghi-om-huong-bhxh-toi-da-bao-nhieu-ngay-58307.html và https://www.meinvoice.vn/tin-tuc/32837/giay-chung-nhan-nghi-viec-huong-bao-hiem-xa-hoi/",
+  "Nguồn bổ sung tự tìm: EMA/PRAC 2014, hạn chế dùng domperidon https://www.ema.europa.eu/de/news/prac-recommends-restricting-use-domperidone"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23. Đã đọc: TL-0465 (mục 3, 4), TL-0072 (Box 1, Bảng 3, tr. 458–460, 472–474), TL-0451 (Bảng 1, 3), TL-0468 (mục 2, bàn luận), TL-0487, TL-0484, TL-0081, TL-0130 bài Chóng mặt, TL-0030, TL-0031 (Phần 6), TL-0446, TL-0308, TL-0044; APTA 2022, TT 25/2025, EMA.",
+  "Thiếu tài liệu: liều corticoid, cinnarizin, acetyl leucin cho viêm thần kinh tiền đình, EGb 761; quy định lái xe máy khi chóng mặt; mốc ngày trở lại lái xe; số ngày nghỉ cho viêm thần kinh tiền đình; mối liên quan tiếp xúc mèo. Mâu thuẫn dùng lại mục cũ (thời gian thuốc ức chế tiền đình; nghỉ yên trong cơn cấp và phục hồi sớm), không có mới."
+ ]
+}
