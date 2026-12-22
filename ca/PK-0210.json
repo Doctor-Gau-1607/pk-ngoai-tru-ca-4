@@ -1,0 +1,589 @@
+{
+ "ma_ca": "PK-0210",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "PK_thai_ngoai_tu_cung",
+ "so_cai": {
+  "chuyen_khoa": "Phụ khoa - thai sớm",
+  "chan_doan_dich": "Thai ngoài tử cung (phát hiện)",
+  "chan_doan_phai_loai_tru": [
+   "Dọa sảy",
+   "Viêm ruột thừa"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Cơ đỏ ngụy trang",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Xe ôm",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ"
+ },
+ "benh_nhan": {
+  "ten": "Phan Thị Kim Ngân",
+  "tuoi": 29,
+  "gioi": "Nữ",
+  "nghe": "Chạy xe ôm công nghệ, kiêm giao hàng, chạy từ 5 giờ sáng tới tối",
+  "can_nang": 50,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi là 'chị Ngân'. Chị tự xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Thẳng tính, nói gọn, quen tự lo mọi chuyện. Đang mệt và đau, sốt ruột vì sợ mất cuốc sân bay sáng mai và sợ tốn tiền. Ở trọ với con gái 5 tuổi, tối nay gửi con bên phòng chị chủ trọ; chồng đi làm công trình ở tỉnh khác.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: mệt mỏi, mất niềm tin, mở đầu bằng 'chỗ nào cũng nói tiêu hóa, bác sĩ khỏi khám nhiều'. Đưa túi thuốc của ba nơi ra như thể đã đủ hết thông tin; khi bị hỏi lại những câu đã hỏi ở nơi trước thì thở dài, trả lời cụt. Coi chuyện ra máu là kinh về, coi mỏi vai là do chạy xe, coi choáng là do bỏ bữa. Hợp tác hơn hẳn khi bác sĩ công nhận chị đã mất công đi nhiều nơi, xem lại từng toa và nói rõ lần này sẽ hỏi khác chỗ nào; bị gạt đi hoặc bị chê nơi trước thì chị chỉ xin thuốc ngủ rồi muốn về.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#1c1714",
+   "kieuToc": "dai",
+   "ao": "#3f7d5a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đau bụng sau ăn ốc, khám ba nơi không khỏi, xin thuốc ngủ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (21 giờ 15 tối thứ Bảy), không còn kỹ thuật viên: phòng khám không chạy được xét nghiệm máu, không có siêu âm (kéo theo không X-quang, CT, nội soi); mẫu gửi đi sáng mai mới có kết quả. Còn dùng được: điện tim, đường huyết mao mạch, que thử nước tiểu, que thử thai, đo huyết áp. Bệnh viện đa khoa khu vực cách 9 km có đủ chuyên khoa, siêu âm và phòng mổ trực."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 29 tuổi, chạy xe ôm công nghệ, tên Phan Thị Kim Ngân, tự chạy xe máy đến phòng khám đa khoa tư nhân lúc 21 giờ 15 tối thứ Bảy. Chị nói đau bụng mấy ngày nay sau bữa ốc vỉa hè, đã đi khám ba nơi không khỏi, vai lưng mỏi vì chạy xe, mấy đêm không ngủ được, muốn xin thuốc ngủ. Tay xách túi ni lông đựng mấy vỉ thuốc và toa cũ. Điều dưỡng ghi thêm: chị vừa chạy xe tới, chiều nay uống cà phê đá. Phòng khám ngoài giờ không còn kỹ thuật viên xét nghiệm, siêu âm; bệnh viện đa khoa khu vực cách 9 km có đủ chuyên khoa và phòng mổ trực. Sinh hiệu lúc tiếp đón: mạch 104 l/p, HA 104/66 mmHg, nhiệt độ 37,0 °C, nhịp thở 22 l/p, SpO₂ 98%.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Chị Ngân được kê thuốc ngủ và giảm đau rồi chạy xe về phòng trọ. Chị ngủ thiếp đi trong lúc máu vẫn chảy, con gái 5 tuổi không biết gọi ai; thuốc làm mờ dấu choáng, lại uống prednisolon lâu nên còn nguy cơ cơn suy thượng thận (ESE/ES 2024, mục 6.3). Vỡ thai ngoài tử cung là nguyên nhân tử vong do chảy máu hàng đầu trong thai kỳ (ACOG PB 193 2018, mục Epidemiology).",
+    "theo_doi": "Chị nằm lại phòng khám chờ kỹ thuật viên sáng mai. Huyết áp tạm ổn nhờ dịch truyền làm mọi người yên tâm, trong khi ổ bụng tiếp tục chảy máu mà không ai siêu âm, không có máu truyền hay phòng mổ. Đến sáng chị có thể đã vào sốc nặng hơn (độ III–IV theo QĐ 1493/2015), phải mổ cấp cứu muộn.",
+    "nhap_vien": "Chị được nhập khoa nội một cơ sở không có sản với chẩn đoán 'viêm dạ dày ruột, choáng do mất nước', truyền dịch và kháng sinh. Không ai thử thai hay siêu âm phần phụ; mạch nhanh được đổ cho sốt ruột. Mổ bị chậm nhiều giờ cho đến khi choáng rõ (NICE NG126 2026, mục 1.4.5, 1.4.7).",
+    "chuyen_tuyen": "Chị cầm giấy chuyển thường, tự chạy xe máy đi bệnh viện sáng mai. Đang choáng khi đứng, chị có thể ngất giữa đường và ngã xe; không đường truyền, không người đi cùng, khoa sản không được báo trước (QĐ 1493/2015, mục 5.2; NICE NG126 2026, mục 1.4.1)."
+   },
+   "loi_mo": "Bác sĩ ơi, em đau bụng từ bữa ăn ốc tới giờ, đi ba chỗ rồi, chỗ nào cũng nói tiêu hóa mà không hết. Em mệt quá. Bác sĩ khỏi khám nhiều, cho em vài viên thuốc ngủ để em ngủ một đêm cho tỉnh, năm giờ sáng mai em còn cuốc ra sân bay.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "104/66",
+    "nhiet": "37,0",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "mach",
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do nêu ra: đau bụng sau ăn ốc, khám ba nơi không khỏi, xin thuốc ngủ",
+     "noi_dung": "Em đau bụng mấy bữa nay, nặng hơn từ sau bữa ốc. Vai lưng thì mỏi muốn chết, chạy xe mà. Mấy đêm rồi em không ngủ được, bác sĩ cho em thuốc ngủ là được."
+    },
+    {
+     "id": "ba_noi",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba lần khám trước và toa: chưa nơi nào thử thai",
+     "noi_dung": "Thứ Sáu tuần trước em ghé phòng mạch gần bến xe vì đau lưng vai, hơi lâm râm bụng: cho paracetamol với thuốc giãn cơ. Thứ Ba em ra trạm y tế vì ra máu, em nói đang tới tháng: họ nói rong kinh do vòng, cho thuốc cầm máu, đo huyết áp 118/76. Thứ Năm em ra phòng khám đa khoa vì đau bụng sau ăn ốc: nói rối loạn tiêu hóa, cho men với thuốc chống co thắt. Không chỗ nào thử thai hay siêu âm, mà em cũng không nghĩ tới."
+    },
+    {
+     "id": "an_oc",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: ốc xào vỉa hè tối thứ Tư, tiêu lỏng hai lần",
+     "noi_dung": "Tối thứ Tư em ăn ốc xào me với gỏi ở vỉa hè, đêm đó đi cầu lỏng hai lần, rồi hết. Bạn chạy xe ngồi ăn chung không sao.",
+     "nhieu": 1
+    },
+    {
+     "id": "dau_bung",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau âm ỉ 8 ngày, 19 giờ tối nay đau nhói dữ dội hạ vị phải rồi dịu lan tỏa",
+     "noi_dung": "Hơn tuần nay em đau lâm râm dưới rốn, lệch bên phải. Bảy giờ tối nay đang chở khách thì nhói một cái ở hông phải dưới, toát mồ hôi, phải tấp vô lề ngồi. Giờ đỡ chói rồi nhưng ê hết bụng dưới, chừng năm sáu trên mười, đi xóc là đau."
+    },
+    {
+     "id": "mot_ran",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Buồn nôn, mót rặn đi cầu khi đau, không tiêu chảy nữa, không sốt, tiểu bình thường",
+     "noi_dung": "Tối nay em buồn đi cầu hoài, ngồi xuống bồn mà không ra gì, hậu môn tức. Hơi buồn ói, ăn không vô. Không sốt, tiểu không buốt, không tiêu chảy từ hôm thứ Năm."
+    },
+    {
+     "id": "choang",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Choáng tối mắt khi đứng dậy lúc 20 giờ, suýt ngã",
+     "noi_dung": "Lúc tám giờ em đứng dậy trong nhà vệ sinh thì tối sầm, phải vịn tường ngồi thụp xuống, chút mới hết. Ngồi chờ ngoài này đứng lên em cũng lâng lâng.",
+     "dieu_kien_lo": "Hỏi chung 'có mệt, chóng mặt không' thì đáp 'chắc tại bỏ bữa, chạy nắng cả ngày'. Chỉ kể khi bác sĩ hỏi cụ thể có lần nào đứng dậy bị tối mắt, muốn xỉu hay suýt ngã, hôm nay hay lúc nào."
+    },
+    {
+     "id": "vai",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Đau nhói đầu vai phải khi nằm ngửa, ngồi dậy đỡ (từ tối nay)",
+     "noi_dung": "Mỏi vai thì lâu rồi, do chạy xe. Nhưng từ tối nay khác: nằm xuống là nhói ngay đầu vai bên phải, ngồi dậy thì đỡ, hít sâu cũng tức. Em không ngủ được là vậy, cứ phải ngồi dựa.",
+     "dieu_kien_lo": "Hỏi chung 'đau vai thế nào' thì nói 'chạy xe nó vậy'. Chỉ nói khi bác sĩ hỏi nằm xuống thì vai thế nào, vì sao đêm không nằm ngủ được, hay đau đầu vai có khác mỏi vai thường ngày không."
+    },
+    {
+     "id": "ra_mau",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Ra máu âm đạo nâu sẫm ít, 5 ngày, chị coi là kinh",
+     "noi_dung": "Từ thứ Ba em ra máu, nâu nâu sẫm, ít một, lúc có lúc không, thay miếng mỏng là đủ. Em coi là tới tháng, mà kỳ này ít hẳn, mấy kỳ trước ra nhiều lắm.",
+     "dieu_kien_lo": "Hỏi 'có bất thường dưới không' thì đáp 'không, em đang tới tháng thôi'. Chỉ tả khi bác sĩ hỏi máu màu gì, nhiều ít ra sao, có giống những kỳ kinh trước không."
+    },
+    {
+     "id": "kinh",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Kỳ kinh bình thường gần nhất cách 6 tuần 4 ngày, trễ hơn 2 tuần",
+     "noi_dung": "Kỳ kinh ra đủ như mọi khi là cách đây sáu tuần mấy, để em coi điện thoại... bốn mươi sáu ngày. Trước đó đều, chừng ba mươi ngày.",
+     "dieu_kien_lo": "Hỏi 'kinh chót ngày nào' thì đáp 'đang ra đây, bắt đầu thứ Ba'. Chỉ tính ra ngày khi bác sĩ hỏi kỳ kinh BÌNH THƯỜNG gần nhất, ra đủ lượng như mọi khi, bắt đầu hôm nào."
+    },
+    {
+     "id": "vong",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặt vòng đồng sau sinh 4 năm trước, không khám lại",
+     "noi_dung": "Em đặt vòng ở trạm hồi con gái được mấy tháng, bốn năm rồi, chưa đi coi lại lần nào. Có vòng thì sao có bầu được bác sĩ."
+    },
+    {
+     "id": "quan_he",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chồng về nhà khoảng 5 tuần trước, không dùng thêm biện pháp",
+     "noi_dung": "Chồng em đi công trình, về nhà một tuần cách đây chừng năm tuần. Có vòng nên tụi em không dùng gì thêm."
+    },
+    {
+     "id": "nghen",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngực căng, buồn nôn buổi sáng hơn 1 tuần",
+     "noi_dung": "Hơn tuần nay sáng em lợm giọng, ngực căng tức. Em tưởng do uống thuốc nhiều."
+    },
+    {
+     "id": "corticoid",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tự mua prednisolon 5 mg, 2 viên mỗi sáng gần 2 tháng; 3 ngày nay uống 4 viên; sáng nay nôn nên bỏ liều",
+     "noi_dung": "Cái viên trắng nhỏ này em mua ở tiệm, ghi prednisolon 5. Đau vai lưng quá nên gần hai tháng nay sáng nào cũng hai viên, uống vô chạy mới nổi. Ba bữa nay đau bụng em uống bốn viên. Sáng nay ói nên em bỏ.",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' thì đưa toa ba nơi và nói 'có nhiêu đó'. Chỉ kể khi bác sĩ hỏi thuốc tự mua ở tiệm, thuốc đau nhức uống lâu ngày, hoặc xin coi hết các vỉ trong túi."
+    },
+    {
+     "id": "tien_su",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sinh thường 1 con, chưa mổ, chưa viêm phụ khoa, chưa thai ngoài tử cung, không hút thuốc, không dị ứng",
+     "noi_dung": "Em sinh thường một đứa, chưa sảy, chưa phá, chưa mổ gì, chưa bị viêm phụ khoa, không hút thuốc, không dị ứng thuốc."
+    },
+    {
+     "id": "mat_ngu",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: lo nợ trả góp xe, ngủ ít",
+     "noi_dung": "Em đang trả góp chiếc xe, tháng này thiếu nên cũng lo, mấy tuần ngủ ít. Mà trước đây mệt là nằm xuống ngủ được.",
+     "nhieu": 1
+    },
+    {
+     "id": "ly_do_that",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Động cơ thật: xin thuốc ngủ để ngủ một đêm, mai chạy cuốc sân bay; đã hỏi mua ở tiệm không được",
+     "noi_dung": "Thiệt ra em chỉ cần ngủ được một đêm. Năm giờ sáng có cuốc ra sân bay khách đặt trước, bỏ là mất mối. Hồi nãy em hỏi mua thuốc ngủ ở tiệm họ không bán, nên em qua đây. Nhập viện thì ai coi con, tiền đâu.",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao cần ngủ đêm nay, chị lo điều gì nhất, hay ngày mai chị phải làm gì."
+    },
+    {
+     "id": "nguoi_coi",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Con 5 tuổi đang gửi chị chủ trọ; chồng ở xa; đến một mình bằng xe máy",
+     "noi_dung": "Con gái em đang ở bên chị chủ trọ. Chị đó gọi là qua liền. Chồng em ở công trình, chưa biết gì. Em tự chạy xe tới."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng, mệt và hơi bồn chồn. Ngồi ghé một bên, không chịu nằm vì nằm là nhói vai. Niêm mạc mắt và lòng bàn tay nhợt nhẹ. Tay chân mát, hơi ẩm mồ hôi, đổ đầy mao mạch khoảng 3 giây (QĐ 1493/2015, Sốc giảm thể tích máu, mục 3.1a: > 2 giây là kéo dài). Mặt hơi tròn, vài mụn ở má và ngực, không rạn da tím, không phù. Cân 50 kg, cao 155 cm.",
+     "k": 1,
+     "hien": "Chị tỉnh, mệt, ngồi ghé một bên, ngại nằm; da hơi tái, tay mát ẩm, đổ đầy mao mạch khoảng 3 giây."
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 102/64 mmHg, mạch 106 l/p; nằm ngửa thì kêu nhói đầu vai phải. Đứng 1 phút (có người đỡ): HA 84/52 mmHg, mạch 130 l/p, choáng, tối mắt, phải cho nằm lại ngay. So với HA 118/76 mmHg ở trạm y tế 4 ngày trước đã tụt. Hạ huyết áp tư thế (tâm thu xuống < 90 mmHg kèm triệu chứng, tâm trương giảm ≥ 10 mmHg; ESC 2018 ngất, mục 4.2.2).",
+     "k": 1,
+     "hien": "Nằm: HA 102/64, mạch 106, chị kêu nhói đầu vai phải. Đứng 1 phút: HA 84/52, mạch 130, choáng tối mắt, phải cho nằm lại."
+    },
+    "bung": {
+     "a": "Bụng hơi chướng, thở bụng giảm nhẹ. Ấn đau hạ vị và hố chậu phải, phản ứng dội nhẹ, chưa co cứng thành bụng. Điểm McBurney đau nhưng không trội hơn hạ vị, Rovsing âm tính. Không sờ thấy khối; nhu động ruột giảm nhẹ. Chú ý: prednisolon có thể làm mờ dấu kích thích phúc mạc (nhãn prednisone, DailyMed, mục 5.4; viết cho thủng tiêu hóa, áp sang đây là suy rộng).",
+     "k": 1,
+     "hien": "Bụng hơi chướng; chị nhăn mặt khi ấn vùng dưới rốn và hố chậu phải, buông tay đột ngột thì đau hơn."
+    },
+    "phu_khoa": {
+     "a": "Âm hộ bình thường. Mỏ vịt: ít máu nâu sẫm như bã cà phê từ lỗ cổ tử cung, thấy dây dụng cụ tử cung đúng chỗ; cổ tử cung tím nhẹ, đóng kín, không thấy mô. Khám hai tay (nhẹ, một lần): tử cung hơi to, mềm, nhỏ hơn tuổi thai tính theo kinh; lắc cổ tử cung đau chói; phần phụ phải rất đau, đầy nề không rõ ranh giới; túi cùng sau hơi đầy, chạm vào chị giật nảy người, gạt tay bác sĩ (QĐ 315/2015, Chửa ngoài tử cung, mục 2.1).",
+     "k": 1,
+     "hien": "Có ít máu nâu sẫm ở cổ tử cung, thấy dây vòng; cổ tử cung đóng. Chị đau chói khi lắc cổ tử cung, giật nảy người khi chạm túi cùng sau."
+    },
+    "co_xuong_khop": {
+     "a": "Cổ và vai phải vận động đủ tầm, không sưng, ấn quanh khớp vai và cơ thang không tìm được điểm đau; xoay vai không làm đau thêm. Cơn nhói đầu vai xuất hiện khi nằm ngửa và giảm khi ngồi dậy: không phải đau cơ khớp do lái xe, gợi ý kích thích cơ hoành (đau đầu vai là triệu chứng của thai ngoài tử cung, NICE NG126 2026, mục 1.4.3).",
+     "k": 1,
+     "hien": "Vai phải cử động đủ tầm, không sưng, ấn không đau; nằm ngửa thì chị nhói đầu vai, ngồi dậy đỡ."
+    },
+    "tim": {
+     "a": "Tim nhanh đều 104 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, rì rào phế nang êm hai bên, không ran; không có nguyên nhân ở phổi cho đau đầu vai.",
+     "k": 0,
+     "hien": "Thở 22 l/p, nông hơn khi nằm, lồng ngực cân đối.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tiet_nieu": {
+     "a": "Gõ hố thắt lưng hai bên không đau, cầu bàng quang không căng.",
+     "k": 0
+    },
+    "vu": {
+     "a": "Hai vú hơi căng, quầng vú sẫm, không khối.",
+     "k": 0,
+     "hien": "Hai vú hơi căng, quầng vú sẫm."
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "ab": 1,
+     "r": "Que thử thai nước tiểu (điều dưỡng Linh làm tại giường, 5 phút): DƯƠNG TÍNH, hai vạch rõ.",
+     "n": "Mọi phụ nữ tuổi sinh đẻ có quan hệ, đau bụng hoặc ra máu đều phải thử thai, dù đang dùng biện pháp tránh thai nào (ACOG PB 193 2018, mục How is an ectopic pregnancy diagnosed?; NICE NG126 2026, mục 1.4.5, 1.4.6). Có vòng không loại trừ có thai."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "5,9 mmol/L",
+     "n": "Loại hạ đường huyết, một bất thường có thể gặp trong cơn suy thượng thận (ESE/ES 2024, Bảng 9). Đường huyết bình thường không loại trừ."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Tỷ trọng 1.028, ceton 1+; hồng cầu, bạch cầu, nitrit, protein, glucose âm tính; pH 6.",
+     "n": "Không gợi ý nhiễm khuẩn hay sỏi tiết niệu. Không được làm chậm việc chuyển."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp nhanh xoang 106 l/p, không ST chênh, không rối loạn nhịp.",
+     "n": "Nhịp nhanh do mất máu, đau; làm được thì làm trong lúc chờ xe, không chờ."
+    },
+    "sa_chau": {
+     "v": "e",
+     "ab": 1,
+     "r": "(Ở bệnh viện) Buồng tử cung không có túi thai, dụng cụ tử cung nằm trong buồng; khối hỗn hợp cạnh buồng trứng phải khoảng 32 mm; dịch tự do nhiều ở Douglas lan lên rãnh gan – thận.",
+     "n": "Chuẩn xác định vị trí thai là siêu âm đầu dò âm đạo (NICE NG126 2026, mục 1.5.1; ACOG PB 193 2018). Phòng khám không làm được: không chờ, chuyển."
+    },
+    "ctm": {
+     "v": "u",
+     "ab": 1,
+     "r": "(Ở bệnh viện) Hb 96 g/L · BC 12,8 G/L · TC 240 G/L",
+     "bang": {
+      "wbc": 12.8,
+      "neu_pct": 82.0,
+      "neu": 10.5,
+      "lym_pct": 12.0,
+      "lym": 1.54,
+      "mono_pct": 5.0,
+      "mono": 0.64,
+      "eos_pct": 0.5,
+      "eos": 0.06,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 3.3,
+      "hgb": 96,
+      "hct": 0.29,
+      "mcv": 87.9,
+      "mch": 29.1,
+      "mchc": 331,
+      "rdw": 13.4,
+      "plt": 240
+     },
+     "n": "Không chờ công thức máu mới chuyển; một trị số Hb không thay được đánh giá huyết động. Bạch cầu ở người đang uống corticoid khó đọc (không có trong tài liệu đã tải)."
+    },
+    "bhcg": {
+     "v": "u",
+     "ab": 1,
+     "r": "(Ở bệnh viện) β-hCG 4.600 mIU/mL.",
+     "n": "Không xác định vị trí thai bằng β-hCG (NICE NG126 2026, mục 1.8.2); không chờ kết quả mới chuyển."
+    },
+    "nhom_mau": {
+     "v": "u",
+     "r": "(Ở bệnh viện) Nhóm O, Rh dương.",
+     "n": "Cần cho phẫu thuật và truyền máu. Anti-D chỉ đặt ra nếu Rh âm (xem phân tích xử trí)."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "(Không làm được tại phòng khám lúc 21 giờ.)",
+     "n": "Không lấy cortisol rồi mới tiêm hydrocortisone: nghi cơn suy thượng thận thì điều trị ngay, không chờ xét nghiệm (ESE/ES 2024, mục 6.3)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "(Ở bệnh viện) Na 137 · K 4,0 · Cl 103 mmol/L.",
+     "n": "Na, K bình thường không loại trừ suy thượng thận do glucocorticoid."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thai ngoài tử cung nghi đã vỡ (khả năng vòi trứng phải), chảy máu trong ổ bụng, sốc mất máu còn bù; đang đặt dụng cụ tử cung đồng; dùng prednisolon tự mua gần 2 tháng, nguy cơ suy thượng thận",
+     "ok": 1,
+     "n": "Thử thai dương tính, trễ kinh hơn 2 tuần, ra máu nâu sẫm dai dẳng, đau bụng dưới phải, đau đầu vai khi nằm, choáng khi đứng, mót rặn, lắc cổ tử cung đau, đau giật túi cùng sau (QĐ 315/2015, Chửa ngoài tử cung, mục 2.1–2.3; NICE NG126 2026, mục 1.4.3, 1.4.4). Vòng không loại trừ: người có vòng ít có thai, nhưng tới 53% số thai xảy ra khi còn vòng là thai ngoài tử cung (ACOG PB 193 2018, mục Risk Factors)."
+    },
+    {
+     "t": "Dọa sảy thai",
+     "n": "Dọa sảy: đau thường nhẹ, tử cung to tương xứng tuổi thai, siêu âm thấy túi thai trong tử cung (QĐ 315/2015, Dọa sẩy thai, mục 2.1.1, 2.2). Chị tử cung nhỏ hơn tuổi thai, phần phụ phải đau, choáng và đau đầu vai. Loại trừ chắc chắn cần siêu âm ở tuyến trên (mục 3 bài Chửa ngoài tử cung); ở đây không được gọi là dọa sảy."
+    },
+    {
+     "t": "Viêm ruột thừa cấp",
+     "n": "Đau hố chậu phải, buồn nôn dễ nhầm. Nhưng không sốt, đau không trội ở McBurney, có đau đầu vai, choáng, ra máu và thử thai dương tính; ruột thừa không có phản ứng thai nghén (QĐ 315/2015, Chửa ngoài tử cung, mục 3). Ở người có thai không chẩn đoán viêm ruột thừa chỉ dựa vào triệu chứng (WSES 2020, Recommendation 1.2.2)."
+    },
+    {
+     "t": "Ngộ độc thức ăn / viêm dạ dày ruột sau ăn ốc",
+     "n": "Tiêu lỏng chỉ hai lần đêm thứ Tư rồi hết, người ăn chung không sao; đau đã có trước đó 5 ngày. Triệu chứng tiêu hóa và mót rặn cũng là của thai ngoài tử cung (NICE NG126 2026, mục 1.4.3, 1.4.5)."
+    },
+    {
+     "t": "Rong kinh rong huyết do dụng cụ tử cung đồng",
+     "n": "Chị vốn kinh đều, ra nhiều; lần này ra ít, sẫm, trễ 2 tuần: khác hẳn kinh thường. Ra máu và đau hạ vị ở người đặt vòng, trễ kinh hoặc có thai, đau khi khám, là dấu hiệu chuyển vì nghi chửa ngoài tử cung (QĐ 1359/2026, Dụng cụ tránh thai trong tử cung, mục 4.3, 4.5)."
+    },
+    {
+     "t": "Cơn suy thượng thận cấp đơn thuần do glucocorticoid",
+     "n": "Hạ huyết áp, đau bụng, buồn nôn ở người đang dùng glucocorticoid phải nghĩ tới (ESE/ES 2024, mục 6.3 và Bảng 9; QĐ 3879/2014, Suy thượng thận cấp, mục II.1 nêu đau bụng dễ nhầm bệnh ngoại khoa). Nhưng nó không giải thích được thử thai dương, ra máu, đau đầu vai: coi là tình trạng đi kèm, điều trị cùng lúc."
+    },
+    {
+     "t": "Đau vai gáy cơ học do chạy xe, mất ngủ do lo nợ",
+     "n": "Đau đầu vai chỉ khi nằm, không đau khi ấn hay cử động vai. Mất ngủ vài đêm do đau chưa đủ tiêu chuẩn rối loạn mất ngủ (ít nhất 3 lần mỗi tuần, kéo dài ≥ 3 tháng; European Insomnia Guideline 2023, mục 3, Bảng 2–3)."
+    },
+    {
+     "t": "Viêm vùng chậu liên quan dụng cụ tử cung",
+     "n": "Không sốt, không khí hư bất thường; không có tiền sử phụ khoa. QĐ 1359/2026 (mục 4.3 phần dụng cụ tử cung) nêu viêm vùng chậu khi sốt > 38 °C, khí hư bất thường, đau di động cổ tử cung. Đau di động cổ tử cung của chị đi cùng thử thai dương và dấu chảy máu trong."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển cấp cứu ngay bằng xe cấp cứu (gọi 115) có nhân viên y tế đi kèm đến bệnh viện có sản phụ khoa, siêu âm và phòng mổ trực; gọi điện báo trước",
+     "v": "c",
+     "n": "Bất ổn huyết động hoặc đau đáng ngại: chuyển thẳng cấp cứu (NICE NG126 2026, mục 1.4.1). Dấu chảy máu trong, huyết động không ổn hoặc đau đang tiến triển: phải mổ (ACOG PB 193 2018, mục How is an ectopic pregnancy diagnosed? và phần phẫu thuật; QĐ 315/2015, mục 4.1, 4.2.1). Không chờ xét nghiệm."
+    },
+    {
+     "t": "Cho nằm đầu bằng ngay, không đứng dậy, không tự đi lại; theo dõi mạch, huyết áp, tri giác liên tục đến khi bàn giao",
+     "v": "c",
+     "n": "QĐ 1493/2015, Sốc giảm thể tích máu, mục 5.2: vận chuyển tư thế nằm đầu bằng. Nhịp đo cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đặt đường truyền tĩnh mạch lớn, truyền NaCl 0,9% ngay trong lúc chờ xe",
+     "v": "c",
+     "n": "QĐ 1493/2015, Sốc giảm thể tích máu, mục 5.2: đường truyền lớn, cố định chắc, bắt đầu NaCl 0,9%, chuyển càng nhanh càng tốt."
+    },
+    {
+     "t": "Tiêm hydrocortisone 100 mg tĩnh mạch hoặc bắp (ESE/ES 2024) hoặc 100 mg bắp kèm 100 mg tĩnh mạch (QĐ 3879/2014) trước khi chuyển, ghi giờ tiêm",
+     "v": "c",
+     "n": "Đang dùng glucocorticoid mà hạ huyết áp, đau bụng cấp: nghi cơn suy thượng thận, tiêm ngay và bù dịch, không chờ xét nghiệm (ESE/ES 2024, khuyến cáo 3.2 và mục 6.3). Chấn thương mất máu nhiều, cần nhập viện, phẫu thuật là stress nặng: 100 mg rồi truyền 200 mg/24 giờ (ESE/ES 2024, Bảng 8; Endocrine Society 2016, Bảng 3)."
+    },
+    {
+     "t": "Không cho ngưng prednisolon đột ngột; ghi tên, liều, thời gian dùng, liều sáng nay bỏ, để gây mê dùng liều stress khi mổ",
+     "v": "c",
+     "n": "Dùng trên 3–4 tuần, liều trên mức sinh lý (khoảng 4–6 mg prednisone): coi như có thể suy thượng thận (ESE/ES 2024, khuyến cáo 2.1, 2.2). Phẫu thuật gây mê: hydrocortisone 100 mg lúc khởi mê rồi truyền 200 mg/24 giờ (ESE/ES 2024, Bảng 8). Đột ngột ngưng là yếu tố khởi phát cơn (Bảng 9)."
+    },
+    {
+     "t": "Viết phiếu chuyển đầy đủ: kỳ kinh bình thường gần nhất, thử thai dương, vòng đồng, đau đầu vai, HA tư thế, khám phụ khoa, prednisolon, thuốc ba nơi, thuốc và giờ đã xử trí; đề nghị định nhóm máu ABO, Rh",
+     "v": "c",
+     "n": "Phiếu chuyển theo mẫu Phụ lục VI, TT 01/2025/TT-BYT (có tình trạng lúc chuyển, thuốc đã dùng, phương tiện, người hộ tống; Điều 12). Không để việc viết giấy làm chậm xe (thiết kế của ca)."
+    },
+    {
+     "t": "Không kê thuốc ngủ; giải thích: chị mất ngủ vì đang chảy máu trong bụng, ngủ đi là nguy hiểm, phải chữa chỗ chảy máu trước",
+     "v": "c",
+     "n": "Đau đầu vai khi nằm là lý do thật của việc mất ngủ. Thuốc an thần làm mờ dấu chóng mặt, tri giác cần theo dõi. ACOG PB 193 2018 (phần tư vấn điều trị methotrexate) khuyên tránh thuốc giảm đau gây nghiện, rượu để không che dấu vỡ; áp cho thuốc ngủ là suy rộng."
+    },
+    {
+     "t": "Giải thích rõ vì sao nghi thai ngoài tử cung đang chảy máu và phải đi ngay; công nhận chị đã vất vả đi ba nơi, không chê đồng nghiệp",
+     "v": "c",
+     "n": "Phải giải thích lý do chuyển và điều chị sẽ gặp khi đến nơi (NICE NG126 2026, mục 1.4.12), đối xử tôn trọng, nhạy cảm (mục 1.1.1). Cách nói về nơi khám trước: thiết kế của ca."
+    },
+    {
+     "t": "Không để chị tự chạy xe; gửi xe lại phòng khám, nhờ chị chủ trọ trông con hoặc đi cùng, hỏi ý chị rồi gọi chồng, giúp hủy cuốc sáng mai",
+     "v": "c",
+     "n": "Đang choáng khi đứng: chạy xe là tai nạn. Vận chuyển nằm đầu bằng có nhân viên y tế (QĐ 1493/2015, mục 5.2). Lo con, lo tiền, lo cuốc là thứ giữ chân chị: gỡ cụ thể thì chị mới đi."
+    },
+    {
+     "t": "Thở oxy kính mũi trong lúc chờ xe",
+     "v": "a",
+     "n": "QĐ 1493/2015, mục 5.1: đảm bảo cung cấp oxy. SpO₂ 98% nên không bắt buộc ở phòng khám."
+    },
+    {
+     "t": "Dặn không ăn, không uống từ bây giờ",
+     "v": "a",
+     "n": "Chuẩn bị gây mê; hướng dẫn cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê thuốc ngủ (benzodiazepin hoặc nhóm Z) kèm giảm đau, cho về, hẹn sáng mai",
+     "v": "h",
+     "n": "Bỏ sót chảy máu trong: vỡ thai ngoài tử cung là nguyên nhân tử vong do chảy máu hàng đầu trong thai kỳ (ACOG PB 193 2018, mục Epidemiology). An thần khiến chị ngủ trong lúc mất máu, không ai theo dõi."
+    },
+    {
+     "t": "Giữ lại phòng khám theo dõi qua đêm, chờ kỹ thuật viên sáng mai siêu âm, xét nghiệm",
+     "v": "h",
+     "n": "Không có siêu âm, máu, phòng mổ; đợi nhiều giờ trong khi đang chảy máu (NICE NG126 2026, mục 1.4.1; ACOG PB 193 2018)."
+    },
+    {
+     "t": "Cho chị tự chạy xe, đi xe ôm hoặc taxi tới bệnh viện, không đường truyền, không người đi cùng",
+     "v": "h",
+     "n": "Có thể ngất dọc đường; mất thời gian xử trí sốc (QĐ 1493/2015, mục 5.2)."
+    },
+    {
+     "t": "Cho ngưng prednisolon ngay, bỏ hẳn từ tối nay",
+     "v": "h",
+     "n": "Ngưng đột ngột khi đang có stress nặng có thể gây cơn suy thượng thận (ESE/ES 2024, Bảng 9)."
+    },
+    {
+     "t": "Tiêm NSAID (diclofenac, ketorolac) giảm đau",
+     "v": "w",
+     "n": "Làm mờ diễn tiến đau đang cần theo dõi và chậm việc chuyển. ACOG PB 193 2018 nêu tránh giảm đau gây nghiện để không che dấu vỡ (viết cho methotrexate); áp cho NSAID là suy rộng. Nguy cơ loét khi cùng corticoid: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kết luận rối loạn tiêu hóa sau ăn ốc, kê kháng sinh, men tiêu hóa, cho về",
+     "v": "w",
+     "n": "Lặp lại đúng chẩn đoán của hai nơi trước mà không thử thai (NICE NG126 2026, mục 1.4.5)."
+    },
+    {
+     "t": "Nghĩ viêm ruột thừa, chuyển ngoại khoa thường, không thử thai, không báo sản",
+     "v": "w",
+     "n": "Bỏ sót thai ngoài tử cung; phải thử thai trước (NICE NG126 2026, mục 1.4.5; ACOG PB 193 2018)."
+    },
+    {
+     "t": "Kết luận dọa sảy, kê progesterone, thuốc giảm co, nằm nghỉ",
+     "v": "w",
+     "n": "Chỉ gọi dọa sảy khi siêu âm thấy túi thai trong tử cung (QĐ 315/2015, Dọa sẩy thai, mục 2.2)."
+    },
+    {
+     "t": "Tiêm methotrexate tại phòng khám",
+     "v": "h",
+     "n": "Vỡ và huyết động không ổn là chống chỉ định tuyệt đối (ACOG PB 193 2018, Box 1); chưa xác định vị trí thai (NICE NG126 2026, mục 1.15.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Thai ngoài tử cung nghi vỡ (khả năng vòi trứng phải), thai khoảng 6–7 tuần theo kinh; thử thai nước tiểu dương tính; có vòng đồng",
+     "Chảy máu trong ổ bụng, sốc mất máu còn bù: mạch 104, HA 104/66 (nền 118/76), đứng HA 84/52 mạch 130, nhịp thở 22, da mát, đổ đầy mao mạch 3 giây (theo số đo khi nằm: độ II, QĐ 1493/2015, bảng phân độ sốc mất máu)",
+     "Đang dùng prednisolon 10–20 mg/ngày tự mua gần 2 tháng: nguy cơ suy thượng thận do glucocorticoid, cần liều stress",
+     "Đã loại trừ (hoặc hạ thấp): dọa sảy, viêm ruột thừa, ngộ độc thức ăn, rong kinh do vòng, rối loạn mất ngủ, đau vai cơ học",
+     "Lý do thật: xin thuốc ngủ để kịp cuốc sáng, sợ tốn tiền và sợ bỏ con; hướng xử trí: chuyển cấp cứu ngay"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm: công nhận ba lần khám, xem toa → đau (giờ bùng phát, vị trí) → vì sao không nằm ngủ được → choáng khi đứng → kỳ kinh BÌNH THƯỜNG gần nhất, máu ra có giống kinh không → vòng, quan hệ → mọi thuốc, kể cả thuốc tiệm → sinh hiệu nằm, đứng → khám bụng, phụ khoa → thử thai → gọi xe.",
+     "Cờ đỏ bị ngụy trang bằng bốn lớp (NICE NG126 2026, mục 1.4.3 liệt kê cả đau đầu vai, ngất, triệu chứng tiêu hóa, mót rặn): (1) đau đầu vai nấp dưới 'mỏi vai do chạy xe' và lời xin thuốc ngủ; (2) choáng nấp dưới 'bỏ bữa, chạy nắng'; (3) ra máu nấp dưới 'đang tới tháng', trễ kinh bị che vì chị tính từ ngày ra máu; (4) đau bụng và mót rặn nấp dưới bữa ốc. Ba toa trước củng cố hướng tiêu hóa (neo chẩn đoán). Đau dịu sau cơn nhói lúc 19 giờ không có nghĩa là đỡ: choáng và đau đầu vai xuất hiện sau đó.",
+     "Điều lẽ ra phải khiến bác sĩ dừng lại: phụ nữ trong tuổi sinh đẻ đau bụng, ra máu phải thử thai dù đang tránh thai (ACOG PB 193 2018; NICE NG126 2026, mục 1.4.5); mạch > 100 và hạ huyết áp tư thế là dấu hiệu của thai ngoài tử cung (NICE mục 1.4.4).",
+     "Vòng tránh thai: làm ít có thai, nhưng nếu đã có thai thì tỉ lệ nằm ngoài tử cung cao (tới 53%, ACOG PB 193 2018). Một nửa (ACOG PB 193 2018) hoặc khoảng một phần ba (NICE NG126 2026, mục 1.4.8) người bệnh không có yếu tố nguy cơ nào; hai nguồn dựa trên nghiên cứu khác nhau, cùng kết luận: thiếu nguy cơ không loại trừ.",
+     "Loại dọa sảy và viêm ruột thừa bằng dữ kiện: dọa sảy có đau nhẹ, tử cung to tương xứng, túi thai trong tử cung (QĐ 315/2015, Dọa sẩy thai, mục 2.1.1, 2.2); ruột thừa không có phản ứng thai nghén (QĐ 315/2015, Chửa ngoài tử cung, mục 3). Bạch cầu đang bị prednisolon làm nhiễu; corticoid có thể làm mờ sốt và dấu kích thích phúc mạc (nhãn prednisone, DailyMed, mục 5.2, 5.4: nói về nhiễm khuẩn và thủng tiêu hóa, áp sang đây là suy rộng), nên bụng 'chưa co cứng' không trấn an được.",
+     "Hạ huyết áp ở người uống glucocorticoid còn phải nghĩ cơn suy thượng thận (ESE/ES 2024, mục 6.3). Hai tình trạng có thể cùng lúc: xử trí cả hai, không để một chẩn đoán che chẩn đoán kia. Hạ huyết áp theo NICE NG126 mục 1.4.4 là < 100/60 mmHg, theo QĐ 1493/2015 (mục 3.1a) là tâm thu < 90 mmHg hoặc giảm quá 40 mmHg so với nền; hai ngưỡng dùng cho hai mục đích khác nhau, chị đã đạt ngưỡng khi đứng."
+    ],
+    "phan_tich_xu_tri": [
+     "Chọn chuyển CẤP CỨU, không phải giấy chuyển thường: choáng, hạ huyết áp tư thế, đau đầu vai, túi cùng đau là dấu chảy máu trong (NICE NG126 2026, mục 1.4.1; ACOG PB 193 2018: huyết động không ổn hoặc bụng cấp phải đánh giá và điều trị khẩn). Ở tuyến trên điều trị là phẫu thuật (QĐ 315/2015, mục 4.2.1; ACOG: có dấu chảy máu trong phải mổ); ưu tiên nội soi nếu được (NICE mục 1.16.1). Methotrexate chống chỉ định khi vỡ (ACOG Box 1).",
+     "Sơ cứu trước xe: nằm đầu bằng, đường truyền lớn, NaCl 0,9%, chuyển nhanh (QĐ 1493/2015, mục 5.2). Tốc độ truyền cho mất máu không được nêu số ở QĐ 1493. Phòng khám không cầm được máu: không giữ lại chờ huyết áp đẹp.",
+     "Corticoid: chị dùng trên mức sinh lý quá 3–4 tuần nên có nguy cơ ức chế trục (ESE/ES 2024, khuyến cáo 2.1, 2.2). Mặt hơi tròn, mụn là dấu Cushing ngoại sinh: coi như đã suy thượng thận (khuyến cáo 2.10). Hạ huyết áp kèm đau bụng là tình huống cần tiêm ngay (khuyến cáo 3.2; mục 6.3): 100 mg tĩnh mạch hoặc bắp rồi bù dịch (ESE/ES 2024; Endocrine Society 2016, Bảng 3 cho 1.000 mL NaCl 0,9% hoặc glucose 5% pha NaCl 0,9% giờ đầu) hoặc 100 mg bắp và 100 mg tĩnh mạch, dịch 1 lít mỗi 4–6 giờ (QĐ 3879/2014, mục IV). Khác nhau do năm biên soạn (2014 so với 2016, 2024): bản mới đơn giản hóa liều. Ở người đang chảy máu, dịch truyền theo tình trạng sốc.",
+     "Ở bệnh viện: báo gây mê về prednisolon; hydrocortisone 100 mg lúc khởi mê, truyền 200 mg/24 giờ, sau mổ giảm về liều cũ rồi giảm dần dưới theo dõi nội tiết (ESE/ES 2024, Bảng 8 và khuyến cáo 2.2). Không tự ngưng.",
+     "Anti-D nếu Rh âm, ghi cả hai: NICE NG126 2026, mục 1.18.1: không dùng cho thai ngoài tử cung đến hết 11+6 tuần; ACOG PB 181 (2017, nguồn bổ sung tự tìm): khuyến cáo cho mọi thai ngoài tử cung ở người Rh(D) âm (một nhóm chuyên gia chỉ đồng ý khi có phẫu thuật, 50 µg). QĐ 1832/2022 chỉ nêu sau sinh, nạo phá thai và truyền chế phẩm; không nói riêng thai ngoài tử cung. Khác nhau do NICE rà soát bằng chứng mới hơn. Tuyến trên quyết định theo nhóm máu (chị Rh dương thì không cần).",
+     "Thuốc ngủ: không kê. Mất ngủ của chị là do đau đầu vai khi nằm, không phải rối loạn mất ngủ (European Insomnia Guideline 2023: cần ≥ 3 đêm mỗi tuần, ≥ 3 tháng). Sau khi khỏi, nếu vẫn mất ngủ thì đánh giá lại và ưu tiên trị liệu nhận thức hành vi cho mất ngủ (CBT-I), thuốc nếu cần không quá 4 tuần.",
+     "Lời xin thuốc ngủ và nỗi lo cuốc sân bay là chỗ quyết định chị có đi không: nói thẳng nguy cơ, đưa cách giải quyết cụ thể (chủ trọ trông con, hủy cuốc, BHYT nếu có, chồng) thay vì chỉ ra lệnh."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "Truyền nhanh ngay, theo huyết áp và mạch; khoảng 1.000 mL giờ đầu (Endocrine Society 2016, Bảng 3, viết cho cơn suy thượng thận: suy rộng) trong khi chuyển",
+      "duong": "Truyền tĩnh mạch, kim lớn",
+      "thoi_diem": "Ngay, trong lúc chờ xe và trên xe",
+      "so_ngay": "Đến khi bàn giao",
+      "ghi_chu": "QĐ 1493/2015, mục 5.2. QĐ 1493 không nêu tốc độ cho mất máu."
+     },
+     {
+      "thuoc": "Hydrocortisone hemisuccinat",
+      "ham_luong": "Lọ 100 mg",
+      "lieu": "100 mg tĩnh mạch hoặc bắp (ESE/ES 2024, mục 6.3; Endocrine Society 2016, Bảng 3) hoặc 100 mg bắp kèm 100 mg tĩnh mạch (QĐ 3879/2014, mục IV)",
+      "duong": "Tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "Trước khi chuyển; ghi giờ",
+      "so_ngay": "Một liều ở phòng khám; tuyến trên tiếp 200 mg/24 giờ (ESE/ES 2024, Bảng 8) hoặc theo QĐ 3879",
+      "ghi_chu": "Nghi suy thượng thận khi đang hạ huyết áp: tiêm ngay, không chờ cortisol (ESE/ES 2024, mục 6.3)."
+     },
+     {
+      "thuoc": "Prednisolon (thuốc chị đang tự uống)",
+      "ham_luong": "5 mg",
+      "lieu": "Không kê thêm, không ngưng; ghi vào phiếu: 10 mg mỗi sáng gần 2 tháng, 20 mg 3 ngày, sáng nay chưa uống",
+      "duong": "Uống (đã thay bằng hydrocortisone tiêm tối nay)",
+      "thoi_diem": "Tuyến trên quyết định sau mổ",
+      "so_ngay": "Giảm dần sau khi ổn, dưới theo dõi nội tiết",
+      "ghi_chu": "Khám nội tiết để đánh giá trục và ngưng an toàn (ESE/ES 2024, khuyến cáo 2.2, 2.7)."
+     }
+    ],
+    "dan_do": [
+     "Chị Ngân ơi, chị đi ba nơi rồi mà chưa ai thử thai, không phải lỗi của chị. Que thử của chị hai vạch: chị đang có thai, và thai rất có thể nằm ngoài tử cung và đang chảy máu trong bụng (QĐ 315/2015, Chửa ngoài tử cung, mục 2.3). Có vòng vẫn có thể có thai.",
+     "Nhói vai khi nằm, choáng khi đứng là dấu máu đang chảy. Vì vậy bác sĩ không cho thuốc ngủ: ngủ đi là nguy hiểm. Chị cần đi bệnh viện ngay bằng xe cấp cứu, rất có thể phải mổ trong đêm.",
+     "Chị nằm yên, không đứng dậy, không ăn uống gì. Gọi ngay điều dưỡng nếu thấy tối mắt, vã mồ hôi lạnh, đau tăng.",
+     "Con chị nhờ chị chủ trọ trông, điều dưỡng Linh gọi giúp; chị đồng ý thì gọi báo chồng. Cuốc sáng mai chị nhắn hủy ngay, sức khỏe là trước. Xe gửi tại phòng khám.",
+     "Nói với bác sĩ bệnh viện: đang uống prednisolon gần 2 tháng. Đưa cả túi thuốc. Đừng tự ngưng viên prednisolon cho tới khi bác sĩ nội tiết bảo cách giảm (ESE/ES 2024, khuyến cáo 2.2).",
+     "Sau này: sau cắt vòi trứng, thử thai nước tiểu sau 3 tuần, dương tính thì quay lại (NICE NG126 2026, mục 1.17.5). Lần có thai sau, đến đơn vị siêu âm thai sớm ngay khi trễ kinh hoặc lo lắng (mục 1.13.2). Nguy cơ tái phát ghi cả hai con số: khoảng 10% sau một lần (ACOG PB 193 2018) hoặc 15% sau mổ (QĐ 315/2015, mục 5), hai nhóm tính khác nhau. Trước khi dùng tiếp vòng hay đổi cách tránh thai, tư vấn lại ở khoa sản."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Ngân nằm đầu bằng, có đường truyền NaCl 0,9%, được tiêm hydrocortisone 100 mg lúc 21 giờ 35; xe cấp cứu 115 đến sau khoảng 15 phút, bác sĩ phòng khám báo trước khoa sản. Tại bệnh viện: mạch 124, HA 92/58; siêu âm thấy buồng tử cung trống, vòng trong buồng, khối cạnh phải 32 mm và nhiều dịch ổ bụng; β-hCG 4.600 mIU/mL, Hb 96 g/L. Chị được mổ nội soi ngay trong đêm: vòi trứng phải vỡ ở đoạn bóng, hút khoảng 1.000 mL máu, cắt vòi trứng phải, truyền 2 đơn vị khối hồng cầu; gây mê cho hydrocortisone liều stress đúng phác đồ. Ra viện ngày thứ tư, Hb 101 g/L. Nội tiết giảm dần prednisolon trong vài tuần; chị ngừng mua thuốc đau nhức ở tiệm, khám cơ xương khớp cho vai lưng. Thử thai sau 3 tuần âm tính. Chị ngủ được đêm thứ hai sau mổ, không cần thuốc ngủ.",
+ "nhieu": [
+  "Bữa ốc vỉa hè và tiêu lỏng hai lần: kéo sang hướng tiêu hóa; đau đã có 5 ngày trước đó.",
+  "Ba lần khám, ba chẩn đoán và túi thuốc: dễ neo vào chẩn đoán cũ.",
+  "'Đang tới tháng' và 'em có vòng': che trễ kinh và thai; chị vốn kinh ra nhiều, lần này ít, sẫm.",
+  "Mỏi vai do chạy xe, lo nợ trả góp, cà phê đá: giải thích sẵn cho đau vai, mất ngủ và mạch nhanh.",
+  "Prednisolon tự mua: che đau, sốt, dấu phúc mạc; thêm nguy cơ suy thượng thận."
+ ],
+ "bai_hoc_bien": [
+  "Cờ đỏ ngụy trang: đau đầu vai nằm sau lời xin thuốc ngủ. Hỏi 'vì sao chị không ngủ được' trước khi nghĩ tới thuốc ngủ.",
+  "Đã khám ba nơi không khỏi là tín hiệu để hỏi khác, không phải để lặp toa: xem toa, hỏi nơi trước đã hỏi gì, hỏi cái chưa ai hỏi (kỳ kinh bình thường, thử thai).",
+  "Ngoài giờ không có kỹ thuật viên: que thử thai, huyết áp tư thế và khám là đủ để quyết định chuyển; đợi siêu âm, máu tại chỗ là sai.",
+  "Corticoid tự mua không chỉ che triệu chứng: nó đổi cả sơ cứu (hydrocortisone) và gây mê.",
+  "Lý do thật là sợ mất cuốc và không có người trông con: giải quyết được thì chị mới chịu đi."
+ ],
+ "diem_nho": [
+  "Phụ nữ tuổi sinh đẻ đau bụng hoặc ra máu: thử thai, dù đang tránh thai, kể cả đặt vòng (ACOG PB 193 2018; NICE NG126 2026, mục 1.4.5).",
+  "Thai ngoài tử cung: trễ kinh (có thể không rõ), ra máu ít sẫm dai dẳng, đau bụng dưới (QĐ 315/2015, Chửa ngoài tử cung, mục 2.1); đau đầu vai, choáng, mót rặn, triệu chứng tiêu hóa (NICE NG126 2026, mục 1.4.3).",
+  "Huyết động không ổn hoặc đau, chảy máu đáng ngại: thẳng cấp cứu (NICE NG126 2026, mục 1.4.1). Vỡ: mổ, không methotrexate (ACOG PB 193 2018, Box 1).",
+  "Sốc mất máu độ II: mạch > 100, HA bình thường hoặc giảm ít, nhịp thở tăng, lo lắng; đường truyền lớn, NaCl 0,9%, nằm đầu bằng, chuyển nhanh (QĐ 1493/2015).",
+  "Đang dùng glucocorticoid kéo dài mà hạ huyết áp, đau bụng: hydrocortisone 100 mg ngay, không chờ xét nghiệm (ESE/ES 2024, mục 6.3)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 315/QĐ-BYT năm 2015, Hướng dẫn chẩn đoán và điều trị các bệnh sản phụ khoa – TL-0036 – bài Chửa ngoài tử cung (mục 2.1–2.3, 3, 4.1, 4.2.1, 5), Dọa sẩy thai (mục 2.1.1, 2.2).",
+  "NICE – NG126 Ectopic pregnancy and miscarriage (2019, cập nhật 2026) – kho cũ tltk-10000-ca, Phụ khoa - thai sớm/Quốc tế – mục 1.1.1, 1.4.1–1.4.8, 1.4.12, 1.5.1, 1.8.2, 1.13.2, 1.15.1, 1.16.1, 1.17.5, 1.18.1.",
+  "ACOG – Practice Bulletin No. 193: Tubal Ectopic Pregnancy, 2018 – TL-0091 – Epidemiology, Risk Factors, How is an ectopic pregnancy diagnosed?, Box 1, phần tư vấn methotrexate và phẫu thuật.",
+  "Bộ Y tế – QĐ 1493/QĐ-BYT năm 2015, Hồi sức tích cực – TL-0034 – Sốc giảm thể tích máu (mục 2.1, 3.1a, bảng phân độ, 5.1, 5.2).",
+  "Bộ Y tế – QĐ 1359/QĐ-BYT ngày 12/05/2026, Kế hoạch hóa gia đình và phá thai an toàn – TL-0604 – Dụng cụ tránh thai trong tử cung, mục 4.3, 4.5.",
+  "ESE/Endocrine Society 2024, Glucocorticoid-induced adrenal insufficiency – kho cũ tltk-10000-ca – khuyến cáo 2.1, 2.2, 2.7, 3.2, mục 6.3, Bảng 8, 9.",
+  "Endocrine Society 2016, Primary adrenal insufficiency – TL-0099 – Bảng 3. Bộ Y tế – QĐ 3879/QĐ-BYT 2014 – TL-0039 – Suy thượng thận cấp, mục II.1, IV.",
+  "WSES 2020 Jerusalem, acute appendicitis – TL-0263 – Recommendation 1.2.2. ESC 2018 Syncope – TL-0090 – mục 4.2.2. European Insomnia Guideline 2023 – TL-0464 – mục 3, Bảng 2–3, khuyến cáo tóm tắt. QĐ 1832/QĐ-BYT 2022 (kho cũ) – globulin miễn dịch anti-D. TT 01/2025/TT-BYT – TL-0003 – Điều 12, Phụ lục VI.",
+  "Nguồn bổ sung tự tìm: ACOG Practice Bulletin No. 181, Prevention of Rh D Alloimmunization, Obstet Gynecol 2017;130:e57–70 (bản lưu: https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2019/08/Practice_Bulletin_No__181__Prevention_of_Rh_D.54.pdf).",
+  "Nguồn bổ sung tự tìm: nhãn thuốc prednisone phóng thích chậm, DailyMed, mục 5.2 và 5.4 (https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=474974ac-9811-c9f5-4050-58e535351d00)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23. Tài liệu đọc: xem nguon; đã đối chiếu PK-0209, PK-0212, PK-0214 để tránh trùng.",
+  "Thiết kế của ca: phòng khám không có kỹ thuật viên ngoài giờ, còn que thử thai, que nước tiểu, đường huyết mao mạch, điện tim; số liệu sau chuyển viện, thời gian đến của xe, liều prednisolon chị tự dùng.",
+  "Chỗ thiếu tài liệu: tốc độ truyền dịch trong sốc mất máu ở người lớn; nhịp đo sinh hiệu; nhịn ăn trước mổ; nguy cơ NSAID cộng corticoid; corticoid làm bạch cầu khó đọc. Che dấu do corticoid, thuốc ngủ là suy rộng.",
+  "Mâu thuẫn: anti-D cho thai ngoài tử cung (NICE NG126 2026 vs ACOG PB 181 2017) là mục mới, xem PK-0210_mau_thuan.md. Mục cũ: hydrocortisone (NT-0103), tỉ lệ không yếu tố nguy cơ, ngưỡng HA (PK-0212), tái phát (PK-0214)."
+ ]
+}
