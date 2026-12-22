@@ -1,0 +1,524 @@
+{
+ "ma_ca": "TK-0391",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_dong_kinh_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Động kinh (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "Ngất",
+   "TIA",
+   "Hạ đường huyết"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau lao động ngoài trời nặng (bé theo bố mẹ hái cà phê: phơi nắng, thiếu ngủ, ăn thất thường)",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua (bố mẹ tự cho uống)",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Ngọc Hân",
+  "tuoi": 4,
+  "gioi": "Nữ",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 16,
+  "chieu_cao": 101,
+  "xung_ho": "Bé 4 tuổi, nói được câu dài, nhát người lạ, gọi bác sĩ là 'bác', xưng 'con'. Mẹ kể bệnh chính: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em', gọi con là 'bé Hân' hoặc 'cháu'.",
+  "tinh_cach": "Bé bám mẹ, thích cái móc chìa khóa. Mẹ 29 tuổi, làm rẫy, ít nói, thật thà, ngại hỏi, hay nhìn đồng hồ vì còn kịp chuyến xe về; tin 'đau bụng, xỉu nắng'.",
+  "kieu_nhieu": "Ở xa, khó tái khám: mẹ nhiều lần nói 'nhà em xa lắm, bác cho thuốc luôn để khỏi lên lại', gạt đi việc hẹn tái khám. Mắng hay hối thì mẹ im và gật cho xong; hỏi cụ thể đường đi, mùa vụ, tiền, rồi cùng tính lịch một chuyến thì mẹ chịu nghe.",
+  "nguoi_nha": "Mẹ bé, chị Lụa, 29 tuổi, đưa bé đi; mẹ trả lời gần hết câu hỏi (nguoi_noi = nguoi_nha), bé nói được vài câu ngắn khi được hỏi nhẹ.",
+  "ten_nguoi_nha": "Mẹ bé (chị Lụa)",
+  "ngoai_hinh": {
+   "da": "#d9a27a",
+   "toc": "#1c1512",
+   "kieuToc": "dai",
+   "ao": "#f2b8c0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#c68f68",
+    "toc": "#221812",
+    "kieuToc": "bui",
+    "ao": "#5f6f52",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 4 tuổi đau bụng rồi xỉu, giật ngoài rẫy hôm qua; mẹ xin thuốc dạ dày",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám đa khoa trung tâm y tế huyện: làm được xét nghiệm máu, nước tiểu, đường huyết mao mạch, điện tim, X-quang; không có máy siêu âm (nên cũng không có CT, nội soi), không có điện não và cộng hưởng từ. Bệnh viện tỉnh có bác sĩ nhi, điện não, MRI, cách hơn 110 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Lụa đưa bé Hân, 4 tuổi, từ xã vùng cao đến phòng khám vì hôm qua bé kêu đau bụng rồi 'xỉu', giật tay chân ngoài rẫy. Điều dưỡng Linh đo: nhiệt 36,7 °C, mạch 104 l/p, nhịp thở 24 l/p, HA 95/60 mmHg, SpO₂ 99%, cân 16 kg. Bé tỉnh, ngồi trong lòng mẹ.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Kê thuốc dạ dày, thuốc bổ rồi cho về thì cơn tiếp tục và không ai gọi đúng tên nó; trẻ đã có cơn không sốt thì nguy cơ có thêm cơn tăng, nhất là trong 6–12 tháng (NICE NG217 mục 1.1.5). Một cơn khi đang rửa chân ở hồ tưới hay ngồi trên võng cao có thể thành đuối nước, ngã đập đầu (NICE NG217 Box 1). Nhà xa nên lần quay lại dễ là khi đã co giật kéo dài.",
+    "theo_doi": "Giữ bé lại phòng khám vài giờ rồi cho về khi vẫn tỉnh thì không làm được điện não hay MRI (NICE NG217 mục 1.2.5, 1.3.1), mẹ mất một ngày công đang vụ và nghĩ 'đã theo dõi rồi, không sao'. Không có lịch chuyên khoa thì không ai quyết định thuốc.",
+    "nhap_vien": "Nhập viện tuyến huyện khi bé tỉnh, không cơn cụm không đem lại điện não hay MRI mà vẫn phải chuyển tỉnh sau đó; gia đình tốn thêm ngày nghỉ và tiền ăn ở, càng ngại đi tiếp. Tiêu chuẩn cấp cứu là cơn từ 5 phút hoặc cụm ≥ 3 cơn/24 giờ (NICE NG217 mục 7.1.1, 7.2.1).",
+    "cap_cuu": "Gọi xe cấp cứu đi 110 km cho một bé đang chơi là quá tay: cơn hôm qua dưới 5 phút, đã tỉnh hẳn, không cụm (NICE NG217 mục 7.1.1, 7.2.1). Mẹ hoảng, nợ thêm tiền xe và có thể né cơ sở y tế ở lần sau."
+   },
+   "loi_mo": "Bác ơi, cháu nhà em đau bụng rồi xỉu ngoài rẫy hôm qua, chắc đau dạ dày với say nắng. Nhà em xa lắm, bác kê cho cháu ít thuốc dạ dày, thuốc bổ, em về còn kịp xe.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "95/60",
+    "nhiet": "36,7",
+    "nhip_tho": 24,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hôm qua ngoài rẫy cà phê, bé kêu đau bụng rồi 'xỉu', tay chân giật. Cả nhà nghĩ do nắng và đau dạ dày. Mẹ xin ít thuốc dạ dày với thuốc bổ cho bé, vì nhà xa, khó đi lại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "con_hom_qua",
+     "noi_dung": "Sáng hôm qua, khoảng 5 giờ rưỡi, bé vừa thức, còn nằm trên võng ở chòi rẫy, chưa ăn. Bé nói 'con đau bụng, nó đi lên', ngồi dậy, mắt nhìn trân trân, gọi không đáp, miệng chép chép, tay phải vân vê vạt áo chừng nửa phút; rồi cả người cứng đờ, hai tay hai chân giật đều chừng 1–2 phút, môi tím nhẹ, nước bọt trào ra, đái ướt quần. Xong bé thở khò khò, ngủ gần nửa tiếng, dậy không nhớ gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn cục bộ suy giảm ý thức lan thành co cứng–co giật hai bên"
+    },
+    {
+     "id": "con_truoc",
+     "noi_dung": "Đây không phải lần đầu. Khoảng 12 ngày trước, ở lớp mẫu giáo, vừa ngủ trưa dậy (đã ăn trưa), bé kêu đau bụng, nhìn đờ đẫn, chép miệng, cô gọi không thưa chừng 1 phút rồi ngủ tiếp. Khoảng 5 tuần trước ở nhà, ngồi xem tivi buổi tối cũng y như vậy, không giật. Mẹ tưởng con đau dạ dày nên 'ngơ ra'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hai cơn trước giống hệt nhau (rập khuôn), lúc nghỉ, ở ngày bình thường"
+    },
+    {
+     "id": "aura",
+     "noi_dung": "Lần nào bé cũng kêu 'đau bụng đi lên' hoặc 'khó chịu trong bụng' ngay trước, rồi mới đờ người. Ngoài lúc đó bé ăn chơi bình thường, không đau bụng, không ợ, không nôn, không đau khi ấn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cảm giác dâng lên từ thượng vị (aura), bị nhầm là đau dạ dày"
+    },
+    {
+     "id": "sau_con",
+     "noi_dung": "Sau cơn hôm qua, tỉnh dậy bé đi lại, nói, cầm nắm hai tay như thường, không yếu nửa người, không méo miệng, không nói khó. Bé kêu mệt, đau đầu nhẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu thần kinh khu trú sau cơn"
+    },
+    {
+     "id": "video",
+     "noi_dung": "Chị họ đi hái cà phê cùng quay được gần hết đoạn giật bằng điện thoại: hai tay hai chân giật đều, đầu quay sang phải, khoảng 1 phút rưỡi.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Video cơn",
+     "dieu_kien_lo": "Chỉ lộ khi bác sĩ hỏi có ai quay phim, chụp lại cơn hoặc ai tận mắt chứng kiến không."
+    },
+    {
+     "id": "luoi",
+     "noi_dung": "Bên lưỡi phải của bé có một vết cắn còn đỏ, mẹ thấy khi bé ăn cơm chiều qua kêu xót.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cắn bên lưỡi"
+    },
+    {
+     "id": "thu_nhat",
+     "noi_dung": "Mùa này cả nhà hái cà phê, bé theo ra rẫy từ 4–5 giờ sáng, phơi nắng cả ngày, tối ngủ muộn ở chòi ồn, hai đêm liền trước cơn hôm qua bé chỉ ngủ chừng 6 tiếng, ăn thất thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố thúc đẩy: thiếu ngủ, nắng nóng, ăn thất thường"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hơn 3 tuần nay, mỗi lần bé kêu đau bụng, mẹ cho uống 'thuốc dạ dày': nửa viên omeprazol 20 mg của mẹ (mở viên nang ra) và nửa gói thuốc sữa dạ dày mua ở hiệu thuốc xã. Không đơn, không ai khám.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Tự cho thuốc dạ dày, làm chậm việc đi khám",
+     "dieu_kien_lo": "Lộ khi hỏi thẳng 'ở nhà đã cho bé uống thuốc gì, kể cả thuốc của người lớn, thuốc mua ở hiệu thuốc'; hỏi chung 'bé có bệnh gì đang uống thuốc không' thì mẹ nói 'không, chỉ có thuốc bổ'."
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Đẻ thường đủ tháng 3,1 kg, biết đi 13 tháng, nói câu dài, đi lớp bình thường. Lúc 18 tháng có một lần co giật khi sốt 39 °C, ngắn chừng 2 phút, khám ở trạm rồi về. Cậu ruột bé bị 'kinh phong' từ nhỏ, đang uống thuốc. Nhà không ai đột tử trẻ tuổi, không ai điếc bẩm sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử co giật do sốt, gia đình có người động kinh, không tiền sử tim"
+    },
+    {
+     "id": "an_toan_doc",
+     "noi_dung": "Không té đập đầu, không sốt, không nôn, không tiêu chảy đợt này. Thuốc trừ sâu, thuốc diệt cỏ cất trong kho khóa, bé không đụng; không ăn lá, quả lạ; không ai cho uống thuốc an thần.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không chấn thương, không ngộ độc"
+    },
+    {
+     "id": "boi",
+     "noi_dung": "Sau rẫy có hồ tưới, trẻ con hay ra rửa chân; bé hay trèo lên võng cao và cây ổi trước sân.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nguy cơ đuối nước, ngã nếu lên cơn"
+    },
+    {
+     "id": "xa",
+     "noi_dung": "Nhà ở xã vùng cao cách trung tâm y tế huyện 45 km đường đèo, lên tỉnh hơn 110 km. Nhà chỉ có một xe máy, sóng điện thoại chập chờn. Đang vụ cà phê, khó nghỉ; chắc không quay lại tái khám được sớm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ở xa, khó tái khám",
+     "nhieu": 1
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Vụ này cà phê mất giá, nhà còn nợ phân bón. Mẹ sợ bác sĩ bắt chụp chiếu, lên tỉnh tốn tiền, nên chỉ xin thuốc dạ dày và nói bé 'xỉu vì nắng' cho nhẹ. Mẹ không biết thẻ BHYT của bé dùng được tới đâu.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Lý do thật: khó khăn tài chính, ngại xét nghiệm",
+     "dieu_kien_lo": "Chỉ lộ khi bác sĩ hỏi mẹ lo nhất điều gì, có khó khăn gì nếu phải làm thêm xét nghiệm, đi tuyến trên, hoặc nói rõ về BHYT trẻ em trước khi khuyên chuyển.",
+     "nhieu": 1
+    },
+    {
+     "id": "so_benh",
+     "noi_dung": "Mẹ sợ con bị 'động kinh như cậu' rồi bị bạn trêu, sau này khó lấy chồng, nên không muốn ai trong làng biết.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Sợ kỳ thị",
+     "dieu_kien_lo": "Lộ khi bác sĩ nhắc đến chữ động kinh hoặc hỏi mẹ nghĩ con bị gì."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 16 kg, cao 101 cm. Tỉnh, chơi được, nói câu đầy đủ. Da rám nắng, môi hồng, niêm mạc ẩm, không mất nước, không xanh. Không sốt, không phù. Một vết xước nhỏ cũ ở khuỷu tay phải.",
+     "k": 0,
+     "hien": "Cân 16 kg. Tỉnh, chơi được. Môi hồng, niêm mạc ẩm, da rám nắng."
+    },
+    "dau_mat_co": {
+     "a": "Đầu không bướu, không dấu chấn thương. Cổ mềm, không hạch to, tuyến giáp không to.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Bờ bên phải lưỡi có vết cắn khoảng 8 mm, còn đỏ, đang lành. Răng không gãy.",
+     "k": 1,
+     "hien": "Bờ bên phải lưỡi có vết trợt khoảng 8 mm, còn đỏ. Răng nguyên vẹn."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng theo tuổi, nói rõ. Đồng tử đều, phản xạ ánh sáng tốt; không lác, không rung giật nhãn cầu; mặt cân đối. Sức cơ tứ chi đối xứng, không rơi tay; phản xạ gân xương đối xứng, không dấu Babinski. Đứng, đi, nhảy lò cò được, không thất điều. Không cổ cứng.",
+     "k": 1,
+     "hien": "Tỉnh, nói rõ. Mặt cân đối, hai tay chân vận động đều, đi và đứng một chân bình thường, cổ mềm."
+    },
+    "da": {
+     "a": "Da rám nắng. Không dát giảm sắc tố, không đốm cà phê sữa, không u sợi, không bớt đỏ vùng mặt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, khoảng 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều, hơi nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p, không rút lõm, rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 24 l/p, không rút lõm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn thượng vị không đau, không phản ứng, gan lách không to, không khối.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn thượng vị bé không kêu đau, không sờ thấy khối."
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 16 kg, cao 101 cm, vòng đầu 50 cm; phát triển đều theo lời mẹ và sổ theo dõi.",
+     "k": 0,
+     "hien": "Cân 16 kg, cao 101 cm, vòng đầu 50 cm."
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "5,2 mmol/L (1 giờ sau ăn sáng)",
+     "n": "NICE NG217 mục 1.2.3: rối loạn chuyển hóa gồm hạ đường huyết có thể gây co giật; QĐ 2058/2020 bài 35 mục 3.2: cơn hạ đường huyết chẩn đoán bằng định lượng đường huyết. Trị số bình thường hôm nay không nói được đường huyết lúc có cơn."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 102 l/p, PR và QRS bình thường, QTc khoảng 420 ms, không sóng delta, không dày thất.",
+     "n": "NICE NG217 mục 1.2.2: điện tim 12 chuyển đạo sau cơn nghi động kinh đầu tiên để phát hiện bệnh tim giả dạng; ESC 2018 mục 6.2.1: hỏi kỹ tiền sử bản thân, gia đình và điện tim là cách quan trọng nhất phân biệt ngất phản xạ lành tính với nguyên nhân khác."
+    },
+    "canxi": {
+     "v": "u",
+     "r": "Canxi toàn phần 2,34 mmol/L",
+     "n": "QĐ 2058/2020 bài 35 mục 3.2 (co giật do hạ canxi); QĐ 3312/2015 Động kinh ở trẻ em mục 5.2."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,2 · Cl 104 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.2,
+      "cl": 104
+     },
+     "n": "QĐ 3312/2015 Động kinh ở trẻ em mục 5.2 và Co giật mục 2.1c."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 8,4 G/L · Neu 42% · Lym 48% · Hb 121 g/L · TC 310 G/L",
+     "bang": {
+      "wbc": 8.4,
+      "neu_pct": 42,
+      "lym_pct": 48,
+      "hgb": 121,
+      "plt": 310
+     },
+     "n": "QĐ 3312/2015 Động kinh ở trẻ em mục 5.2 (công thức máu, chức năng gan, đường, điện giải, canxi); cũng là nền trước khi chuyên khoa kê thuốc."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 31 U/L · ALT 18 U/L",
+     "n": "QĐ 3312/2015 Động kinh ở trẻ em mục 5.2; nền trước dùng thuốc. Chuyên khoa có thể làm cùng đợt để đỡ lấy máu hai lần."
+    },
+    "dien_nao": {
+     "v": "a",
+     "r": "Phòng khám không có máy điện não; điện não (gồm ghi ngủ) phải làm ở bệnh viện tỉnh.",
+     "n": "NICE NG217 mục 1.2.5, 1.2.7 (nên trong 72 giờ sau cơn nếu làm được), 1.2.6 (không dùng điện não để loại trừ), 1.2.9 (ghi thiếu ngủ nếu bản thường quy bình thường); QĐ 2058/2020 bài 35 mục 3.1.4a."
+    },
+    "mri_so_nao": {
+     "v": "a",
+     "r": "Phòng khám không có cộng hưởng từ; bác sĩ nhi ở tỉnh chỉ định.",
+     "n": "NICE NG217 mục 1.3.1: chụp MRI cho người được chẩn đoán động kinh, trừ động kinh toàn thể vô căn và động kinh tự giới hạn có gai trung tâm – thái dương, trong 6 tuần; QĐ 3312/2015 mục 5.2 (MRI tìm nguyên nhân)."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Cơ sở không có siêu âm. Đau bụng chỉ xuất hiện như phần mở đầu của cơn, bụng khám bình thường nên chưa có chỉ định đi siêu âm nơi khác.",
+     "n": "Neo vào dạ dày: cảm giác dâng từ thượng vị là aura thường gặp (ESC 2018, bảng phân biệt ngất – động kinh).",
+     "thay_the": "bung"
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Không làm ở cơ sở này; không có dấu hiệu báo động tiêu hóa cần nội soi (nhận định từ khám và bệnh sử).",
+     "n": "Đau bụng rập khuôn đi trước mất ý thức là triệu chứng thần kinh."
+    },
+    "que_nt": {
+     "v": "n",
+     "r": "Âm tính toàn bộ, không ceton, không glucose.",
+     "n": "Không cần cho quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Động kinh, cơn cục bộ suy giảm ý thức, có lần tiến triển co cứng–co giật hai bên (theo dõi, chưa có điện não và chưa rõ hội chứng)",
+     "ok": 1,
+     "n": "Ba cơn rập khuôn, cách nhau trên 24 giờ, không sốt, không nguyên nhân cấp đã biết (QĐ 2058/2020 bài 35 mục 1; ILAE 2014: ≥ 2 cơn không do yếu tố khởi phát cách > 24 giờ); thuật ngữ cơn theo ILAE 2025 Bảng 1."
+    },
+    {
+     "t": "Ngất (phản xạ hoặc do tim)",
+     "n": "Cơn xảy ra lúc đang nằm, ngồi, không đứng lâu, không đau sợ; aura dâng từ bụng, tự động miệng – tay, cắn bên lưỡi, ngủ sau cơn hàng chục phút nghiêng về động kinh (ESC 2018, bảng phân biệt ngất – động kinh); điện tim bình thường. Đái dầm không giúp phân biệt nhiều (cùng bảng). Cơn khóc lặng ở trẻ nhỏ khởi từ khóc, đau (ESC 2018 mục 6.2.1), không phù hợp."
+    },
+    {
+     "t": "Cơn thiếu máu não thoáng qua (TIA)",
+     "n": "TIA là suy giảm chức năng thần kinh cấp, tạm thời do thiếu máu một vùng não (QĐ 5331/2020, mục Đột quỵ thoáng qua); bé không yếu liệt, méo miệng, nói khó, cơn rập khuôn kèm co giật, khám thần kinh bình thường."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Một cơn xảy ra sau bữa trưa, một cơn buổi tối; đường huyết mao mạch hôm nay 5,2 mmol/L. Cơn sáng qua xảy ra khi chưa ăn nên chưa loại hẳn cho riêng cơn đó: dặn đo đường huyết nếu có cơn khi đang ở trạm (QĐ 2058/2020 bài 35 mục 3.2; NICE NG217 mục 1.2.3)."
+    },
+    {
+     "t": "Say nắng / say nóng",
+     "n": "Hai cơn trước xảy ra ở trong nhà, trong lớp; không sốt cao. Nắng, thiếu ngủ chỉ là yếu tố thúc đẩy, không giải thích cả chuỗi (ngưỡng say nắng: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Đau dạ dày / viêm dạ dày ở trẻ",
+     "n": "Đau bụng chỉ xuất hiện vài giây trước đờ người, bụng khám bình thường, thuốc dạ dày không ngăn được cơn."
+    },
+    {
+     "t": "Co giật do sốt",
+     "n": "Đợt này không sốt; tiền sử một cơn co giật do sốt lúc 18 tháng không giải thích được cơn không sốt."
+    },
+    {
+     "t": "Co giật phân ly",
+     "n": "Cơn ngắn, định hình, có sau cơn lơ mơ, cắn bên lưỡi; QĐ 2058/2020 bài 35 mục 3.2 mô tả cơn phân ly kéo dài, không định hình."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích với mẹ: đây là cơn nghi động kinh, không phải đau dạ dày hay say nắng; chuyển khám bác sĩ nhi có kinh nghiệm động kinh ở bệnh viện tỉnh trong vòng 2 tuần, gộp điện não, MRI và khám vào một đợt, kèm video và giấy chuyển",
+     "v": "c",
+     "n": "NICE NG217 mục 1.1.1 (hẹn trong 2 tuần sau cơn nghi động kinh đầu tiên, trẻ em đến bác sĩ nhi có chuyên môn); mục 3.1.3 (chưa rõ loại cơn/hội chứng thì tuyến ba trong 4 tuần); QĐ 2058/2020 bài 35 mục 4.1 (chỉ điều trị khi đã xác định loại cơn và hội chứng). Gọi điện trước để hẹn một chuyến."
+    },
+    {
+     "t": "Dạy an toàn và sơ cứu cho cả nhà và cô giáo: đặt bé nằm nghiêng, nới áo, dời vật cứng, bấm giờ, quay phim, không cho ăn uống khi chưa tỉnh; gọi 115 hoặc đến trạm ngay nếu co giật từ 5 phút, hơn cơn thường 2 phút, ≥ 3 cơn/24 giờ, không tỉnh lại, khó thở",
+     "v": "c",
+     "n": "NICE NG217 mục 1.1.8, 7.1.1, 7.2.1, 7.3.1; QĐ 3312/2015 Co giật mục 3.2a (nằm nghiêng, đầu ngửa); WHO 2013 Chart 9 (không cho thuốc uống khi chưa kiểm soát được cơn, theo sổ mâu thuẫn mục NH-1344)."
+    },
+    {
+     "t": "Dặn tạm thời: không xuống nước, không trèo cao khi không có người lớn sát bên; không để bé ở một mình gần hồ tưới, bếp lửa; tắm ngồi thay vì ngâm bồn",
+     "v": "c",
+     "n": "NICE NG217 Box 1 (bơi và thể thao dưới nước phải có giám sát, không trèo cao không người trông; tắm vòi thay vì ngâm)."
+    },
+    {
+     "t": "Giảm yếu tố thúc đẩy: ngủ đủ, đúng giờ; ăn đúng bữa; không theo ra rẫy từ 4–5 giờ, không phơi nắng cả ngày",
+     "v": "c",
+     "n": "NICE NG217 mục 1.1.7–1.1.8 (bàn yếu tố nguy cơ và cách thay đổi). Số giờ ngủ cụ thể theo tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngừng omeprazol và thuốc sữa dạ dày; không kê thêm thuốc dạ dày, thuốc bổ thay cho đánh giá",
+     "v": "c",
+     "n": "Không có chỉ định tiêu hóa trên khám và bệnh sử; thuốc dạ dày đã làm chậm việc đi khám."
+    },
+    {
+     "t": "Trấn an chi phí: thẻ BHYT trẻ dưới 6 tuổi được hưởng 100% chi phí khám chữa bệnh trong phạm vi hưởng; làm đủ giấy chuyển; hỏi phòng công tác xã hội bệnh viện về hỗ trợ đi lại",
+     "v": "c",
+     "n": "Luật BHYT sửa đổi 2024 (51/2024/QH15), Điều 12 và 22 (nguồn bổ sung tự tìm, bản tóm tắt của cơ quan tư pháp; chưa đối chiếu toàn văn). Tiền xe đi khám ngoại trú không nằm trong phần vận chuyển được trả (chỉ nội trú/cấp cứu chuyển tuyến)."
+    },
+    {
+     "t": "Đo đường huyết mao mạch, điện tim hôm nay tại phòng khám; làm xét nghiệm máu cơ bản cùng một lần lấy máu để đỡ đi lại",
+     "v": "a",
+     "n": "NICE NG217 mục 1.2.2–1.2.3; QĐ 3312/2015 Động kinh ở trẻ em mục 5.2."
+    },
+    {
+     "t": "Cho số điện thoại phòng khám và trạm y tế xã, hẹn gọi lại sau 1 tuần để kiểm tra đã đi khám chưa; giao trạm xã theo dõi cơn bằng sổ ghi ngày giờ",
+     "v": "c",
+     "n": "NICE NG217 mục 1.1.8 (liên hệ ai nếu có cơn trong lúc chờ); mục 1.1.9 (cha mẹ biết cách tự đưa con đến khẩn nếu có thêm cơn). Người ở xa cần lưới an toàn bằng văn bản."
+    },
+    {
+     "t": "Khởi thuốc chống động kinh (valproat, carbamazepin, levetiracetam…) tại phòng khám trước khi có chuyên khoa",
+     "v": "a",
+     "n": "QĐ 2058/2020 bài 35 mục 4.1 và NICE NG217 mục 4.2.1: bắt đầu khi đã xác định chẩn đoán, loại cơn/hội chứng; QĐ 3312/2015 Động kinh ở trẻ em mục 6.1 (điều trị sớm). Phòng khám chưa có điện não nên để chuyên khoa kê; nếu chậm hẹn thì hội chẩn từ xa trước."
+    },
+    {
+     "t": "Phát thuốc diazepam đặt hậu môn cho mẹ mang về dùng tại nhà ngay hôm nay",
+     "v": "a",
+     "n": "NICE NG217 mục 7.2.4 và 7.3.3: kế hoạch cấp cứu cá nhân sau cơn cụm/kéo dài; bé chưa có cơn kéo dài hay cụm nên chuyên khoa quyết định. NICE 7.1.3 ưu tiên midazolam ngậm má, thay bằng diazepam trực tràng; liều midazolam ngậm má: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê thuốc dạ dày, thuốc bổ, dặn nghỉ nắng rồi cho về, hẹn khi nào lại xỉu thì quay lại",
+     "v": "h",
+     "n": "Bỏ sót động kinh: NICE NG217 mục 1.1.1 và 1.1.5 (cơn không sốt ở trẻ có nguy cơ tái phát tăng, nhất là trong 6–12 tháng)."
+    },
+    {
+     "t": "Gọi cấp cứu 115 chuyển ngay khi bé đang tỉnh, chơi được, không còn cơn",
+     "v": "w",
+     "n": "Chưa có tiêu chuẩn cấp cứu: cơn hôm qua dưới 5 phút, đã tỉnh, không cụm (NICE NG217 mục 7.1.1, 7.2.1)."
+    },
+    {
+     "t": "Kê valproat cho bé gái 'để chắc ăn' không có chuyên khoa",
+     "v": "w",
+     "n": "NICE NG217 (khung khuyến cáo MHRA về valproat; mục 4.3.9): không khởi valproat lần đầu dưới 55 tuổi nếu chưa có 2 chuyên gia độc lập xác nhận; không dùng cho bé gái có thể cần điều trị tới tuổi sinh đẻ trừ khi không còn lựa chọn. QĐ 3312/2015 mục 6.3 xếp valproat cho cơn toàn thể, không phải cơn cục bộ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Động kinh (theo dõi): cơn cục bộ suy giảm ý thức, có lần tiến triển co cứng–co giật hai bên; 3 cơn trong 5 tuần",
+     "Chưa có điện não, MRI: chưa xác định hội chứng và nguyên nhân",
+     "Yếu tố thúc đẩy: thiếu ngủ, nắng nóng, ăn thất thường mùa thu hoạch; tiền sử co giật do sốt và gia đình có người động kinh",
+     "Đã loại ở mức lâm sàng: ngất, TIA, hạ đường huyết (đường máu cơn hôm qua còn để ngỏ)",
+     "Bối cảnh: tự cho thuốc dạ dày, nhà xa, khó khăn tiền bạc"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm: (1) để mẹ kể rồi hỏi từng cơn: đang làm gì, ngay trước, trong, sau, bao lâu; (2) hỏi đã có lần nào tương tự; (3) xin video, người chứng kiến; (4) thuốc tự cho; (5) giấc ngủ, ăn, nắng, tiền sử gia đình, tim; (6) khám thần kinh, lưỡi, tim, bụng; (7) đường huyết, điện tim; (8) chốt chẩn đoán làm việc.",
+     "Bẫy neo nhẹ: chữ 'đau bụng' và 'nắng'. Cảm giác dâng từ bụng lên lặp y hệt rồi nhìn trân trân, chép miệng, vân vê áo là cơn cục bộ suy giảm ý thức (ILAE 2025 Bảng 1); ESC 2018 xếp aura dâng từ bụng, tự động kéo dài, cắn bên lưỡi, lơ mơ lâu vào phía động kinh; QĐ 3312 mô tả cơn thực vật có thể gồm đau bụng.",
+     "Đủ định nghĩa lâm sàng động kinh: ≥ 2 cơn cách > 24 giờ, không do sốt hay nguyên nhân cấp (ILAE 2014; QĐ 2058/2020 bài 35 mục 1). Cơn ở lớp và cơn xem tivi xảy ra ngày bình thường, nên không chỉ do thiếu ngủ ngoài rẫy. 'Theo dõi' vì chưa có điện não; điện não bình thường cũng không loại trừ (NICE NG217 mục 1.2.6).",
+     "Ngất: cơn khi nằm/ngồi, điện tim bình thường, lú lẫn và ngủ lâu sau cơn (ngất thường tỉnh lại trong 10–30 giây, ESC 2018). TIA: không dấu khu trú (QĐ 5331/2020). Hạ đường huyết: hai cơn sau ăn; cơn sáng qua chưa ăn nên nhắc đo đường huyết nếu có cơn mới.",
+     "Dừng lại tự hỏi: điều gì không khớp? Không sốt, không yếu liệt, phát triển bình thường, khám bình thường: không có dấu đòi chuyển cấp cứu, nhưng co giật hai bên mới xuất hiện nên không được để trôi."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển bác sĩ nhi trong 2 tuần (NICE NG217 mục 1.1.1), không cấp cứu vì bé tỉnh, cơn ngắn, không cụm (mục 7.1.1, 7.2.1). Người ở xa: gom lịch một chuyến, gọi trước, ghi giấy.",
+     "Thuốc do chuyên khoa chọn sau điện não. Cơn cục bộ có hai hướng, cả hai dùng được: levetiracetam hoặc lamotrigin là đơn trị đầu tay, carbamazepin/oxcarbazepin/zonisamid bậc hai (NICE NG217 2022 mục 5.2.1–5.2.2; dùng ngoài nhãn ở trẻ nhỏ theo ghi chú NICE); QĐ 3312/2015 mục 6.3 xếp carbamazepin 5–30 mg/kg/ngày, oxcarbazepin 10–30, levetiracetam 10–50, topiramat 0,5–6 mg/kg/ngày cùng nhóm cho động kinh cục bộ; QĐ 2058/2020 bài 35 (bảng liều, tr. 188) ghi carbamazepin trẻ em 10–30 mg/kg, lamotrigin 2–15 mg/kg. Khác nhau vì năm và bằng chứng so sánh trực tiếp mới hơn ở NICE.",
+     "Thời gian dùng và ngừng thuốc: QĐ 3312/2015 mục 6.1 duy trì 2 năm, ngừng ít nhất sau 2 năm hết cơn, giảm trong 3–6 tháng; QĐ 2058/2020: ngừng khi hết cơn 2,5–5 năm; NICE NG217 mục 4.6.2: sau 2 năm hết cơn thì đánh giá cá thể. Không tự ngừng đột ngột.",
+     "Theo dõi của chuyên khoa: xem lại ít nhất mỗi 12 tháng (NICE NG217 mục 4.4.2), hỏi tuân thủ; cơn còn thì xét lại chẩn đoán, liều, bỏ thuốc (QĐ 2058/2020 bài 35 mục 4.1). Bỏ thuốc là yếu tố nguy cơ tử vong đột ngột do động kinh và trạng thái động kinh (NICE mục 10.1.2, 7.1.5): phải nói trước.",
+     "Câu nói gợi ý: 'Chị, cái đau bụng của cháu là báo trước cơn, không phải dạ dày. Thuốc dạ dày không chặn được. Cháu bé dưới 6 tuổi có thẻ BHYT, mình đi một chuyến lên tỉnh làm đủ.'"
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc chống động kinh hôm nay; ngừng omeprazol và thuốc sữa dạ dày",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không áp dụng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Ngay hôm nay",
+      "so_ngay": "Đến khi chuyên khoa quyết định",
+      "ghi_chu": "QĐ 2058/2020 bài 35 mục 4.1; NICE NG217 mục 4.2.1: khởi thuốc khi đã xác định chẩn đoán."
+     },
+     {
+      "thuoc": "Diazepam (chỉ khi cơn co giật từ 5 phút trở lên ngay tại phòng khám hoặc trạm)",
+      "ham_luong": "Dạng tiêm; hàm lượng ống: không có trong tài liệu đã tải",
+      "lieu": "Trực tràng 0,5 mg/kg/lần, bé 16 kg tính ra 8 mg; tối đa 5 mg cho trẻ < 5 tuổi (dùng 5 mg là thận trọng hơn) hoặc 7,5 mg theo bảng tuổi 1–5 của cùng văn bản. Đường tĩnh mạch: 0,2 mg/kg (3,2 mg; bảng ghi 3 mg)",
+      "duong": "Bơm hậu môn hoặc tĩnh mạch chậm",
+      "thoi_diem": "Cơn kéo dài từ 5 phút",
+      "so_ngay": "Một lần; lặp sau 10 phút nếu còn giật, tối đa 3 liều",
+      "ghi_chu": "QĐ 3312/2015 Co giật mục 3.2b (lưu đồ và bảng liều); NICE NG217 mục 7.1.3 ưu tiên midazolam ngậm má khi ở cộng đồng. Có sẵn bóng – mặt nạ vì có thể ngưng thở. Không phải thuốc cho mẹ mang về hôm nay."
+     }
+    ],
+    "dan_do": [
+     "Đi khám bác sĩ nhi ở bệnh viện tỉnh trong 2 tuần, mang giấy chuyển, video cơn, sổ ghi cơn, thẻ BHYT, thuốc đã uống (NICE NG217 mục 1.1.1). Sáng đi nhớ cho bé ăn, ngủ theo hướng dẫn của nơi làm điện não.",
+     "Khi có cơn: nằm nghiêng, nới áo, dời vật cứng, bấm giờ, quay phim; không cho ăn uống khi chưa tỉnh hẳn (NICE NG217 mục 1.1.8; WHO 2013 Chart 9).",
+     "Gọi 115 hoặc đến trạm ngay nếu co giật từ 5 phút, hoặc dài hơn cơn thường 2 phút, hoặc từ 3 cơn trong 24 giờ, tím, khó thở, không tỉnh lại, đập đầu (NICE NG217 mục 7.1.1, 7.2.1, 7.3.1).",
+     "Không xuống hồ tưới, không trèo cây, không nằm võng cao khi không có người trông (NICE NG217 Box 1).",
+     "Ngủ đủ, ăn đúng bữa, tránh nắng gắt; báo cô giáo để cùng theo dõi.",
+     "Sau khi có thuốc: uống đúng giờ mỗi ngày, hết thuốc phải lĩnh trước, không tự ngừng dù hết cơn (QĐ 3312/2015 mục 6.1; NICE NG217 mục 10.2.2).",
+     "Phòng khám sẽ gọi sau 1 tuần; chưa đi được thì gọi lại để cùng tìm cách (NICE NG217 mục 1.1.8)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Hân được khám ở bệnh viện tỉnh ngày thứ sáu: điện não ghi lúc ngủ có phóng điện khu trú, MRI không thấy tổn thương; bác sĩ nhi xác định động kinh cục bộ, kê levetiracetam và lập kế hoạch cấp cứu. Bé hết cơn gần 4 tháng. Đến mùa làm cỏ, thuốc sắp hết, đường đèo mưa, mẹ cho uống thưa dần để 'dành' rồi nghỉ hẳn khi thấy con khỏe; hai tuần sau bé lên cơn co giật toàn thân 6 phút, trạm xã cho diazepam rồi chuyển tỉnh. Cơn tái phát không phải vì chẩn đoán sai mà vì đứt thuốc: khi đó mới sắp được lĩnh thuốc gần nhà, gọi nhắc trước khi hết thuốc và dặn cả bố cùng nghe. Đáng lẽ ngay lượt đầu nên hỏi trước đường đi, tiền, ai giữ thuốc.",
+ "nhieu": [
+  "Ở xa, khó tái khám: mẹ xin thuốc cho xong và không muốn hẹn lại; xử trí bằng một chuyến trọn gói, giấy dặn, số điện thoại, gọi lại sau 1 tuần.",
+  "Lý do thật: khó khăn tài chính nên ngại xét nghiệm và nói nhẹ đi ('đau dạ dày, say nắng'); chỉ lộ khi hỏi nỗi lo, khó khăn, BHYT.",
+  "Đánh lạc hướng: đau bụng và nắng ngoài rẫy; thực chất là aura và yếu tố thúc đẩy.",
+  "Gợi nhầm ngất: 'xỉu'; gợi nhầm hạ đường huyết: cơn sáng qua khi chưa ăn."
+ ],
+ "bai_hoc_bien": [
+  "Đau bụng 'đi lên' lặp y hệt trước khi trẻ đờ người là aura, không phải dạ dày; hỏi trình tự từng cơn và xin video (NICE NG217 mục 1.2.1).",
+  "Hỏi thuốc tự cho bằng câu cụ thể, gồm thuốc của người lớn; thuốc dạ dày làm chậm chẩn đoán.",
+  "Người ở xa: gom chuyển tuyến vào một chuyến, nói chi phí và BHYT trước, để cho gia đình chịu đi.",
+  "Tái phát sau khi đã có thuốc: hỏi đứt thuốc trước khi nghĩ kháng thuốc (NICE NG217 mục 7.1.5; QĐ 2058/2020 bài 35 mục 4.1)."
+ ],
+ "diem_nho": [
+  "Động kinh: ≥ 2 cơn không do yếu tố khởi phát cách > 24 giờ (ILAE 2014; QĐ 2058/2020).",
+  "Trẻ nghi động kinh: bác sĩ nhi trong 2 tuần (NICE NG217 mục 1.1.1); điện não bình thường không loại trừ (mục 1.2.6).",
+  "Cấp cứu: co giật từ 5 phút, ≥ 3 cơn/24 giờ (NICE NG217 mục 7.1.1, 7.2.1).",
+  "Sau cơn nghi động kinh đầu tiên: đo điện tim 12 chuyển đạo (NICE NG217 mục 1.2.2)."
+ ],
+ "nguon": [
+  "NICE NG217 2022 (TL-0466) mục 1.1, 1.2, 1.3.1, 3.1.3–3.1.4, 4.2.1, 4.3 (khuyến cáo MHRA), 4.4.2, 4.6.2, 5.2.1–5.2.2, 7.1–7.3, 10.1.2, 10.2.2, Box 1.",
+  "ILAE 2025 – Updated classification of epileptic seizures (TL-0456), Bảng 1.",
+  "ILAE 2014 – A practical clinical definition of epilepsy (TL-0490).",
+  "Bộ Y tế – QĐ 2058/QĐ-BYT 2020 (TL-0443), bài 35 Động kinh, mục 1, 3.1.4, 3.2, 4.1, 4.2.1, tiên lượng.",
+  "Bộ Y tế – QĐ 3312/QĐ-BYT 2015 (TL-0037), Co giật (mục 2.1, 3.2) và Động kinh ở trẻ em (mục 4.3, 5, 6).",
+  "ESC 2018 – Syncope (TL-0090), bảng phân biệt ngất – động kinh, mục 6.2.1.",
+  "Bộ Y tế – QĐ 5331/QĐ-BYT 2020 (TL-0030), mục Đột quỵ thoáng qua.",
+  "WHO 2013 – Pocket book of hospital care for children (TL-0250), Chart 9 (dùng theo sổ mâu thuẫn mục NH-1344).",
+  "Nguồn bổ sung tự tìm: Luật BHYT sửa đổi 2024 (51/2024/QH15), Điều 12, 21, 22 – https://thads.moj.gov.vn/tuyenquang/noidung/thongbao/Lists/ThongBao/Attachments/2207/1DCLuatsdbdLuatBaohiemYT.pdf"
+ ],
+ "ghi_chu_bien_tap": [
+  "22/12/2026 – viết TK-0391. Bé gái 4 tuổi, 1 lượt, chuyển tuyến; không siêu âm; ở xa; lý do thật khó khăn tiền bạc; kết cục tái phát do đứt thuốc.",
+  "Biến khởi phát 'lao động ngoài trời nặng' chuyển thành bé theo bố mẹ hái cà phê (nắng, thiếu ngủ, ăn thất thường); 'thuốc dạ dày tự mua' thành mẹ tự cho uống vì tưởng đau dạ dày (chính là aura).",
+  "Đọc: TL-0466, TL-0456 (Bảng 1), TL-0490, TL-0443 bài 35, TL-0037 (Co giật; Động kinh ở trẻ em), TL-0090, TL-0030.",
+  "Thiếu trong tài liệu đã tải: liều midazolam ngậm má, giờ ngủ theo tuổi, chuẩn bị điện não thiếu ngủ cho trẻ, liều omeprazol trẻ em (không dùng), ngưỡng say nắng.",
+  "Mâu thuẫn: liều tối đa diazepam trong chính QĐ 3312; khoảng liều carbamazepin trẻ em giữa QĐ 3312 và QĐ 2058 (xem tệp mâu thuẫn)."
+ ]
+}
