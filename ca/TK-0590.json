@@ -1,0 +1,606 @@
+{
+ "ma_ca": "TK-0590",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_chong_mat_chuc_nang_lo_au",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Chóng mặt chức năng do lo âu",
+  "chan_doan_phai_loai_tru": [
+   "Tiền đình thực thể",
+   "Rối loạn nhịp"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Nhân viên bán thuốc",
+  "yeu_to_khoi_phat": "Sau gắng sức nặng",
+  "thuoc_dang_dung": "Thuốc ho thảo dược",
+  "ly_do_that_su_den_kham": "Sợ mắc lao"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thị Lệ Quyên",
+  "tuoi": 45,
+  "gioi": "Nữ",
+  "nghe": "Nhân viên bán thuốc ở một quầy thuốc tư nhân trong thị trấn (đứng quầy, xếp kệ, nhận hàng)",
+  "can_nang": 52,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nói nhỏ, lịch sự, cẩn thận, hay tự đoán bệnh theo thuốc mình bán. Rất sợ người trong thị trấn biết chuyện nhà. Muốn được trấn an nhưng không dễ tin lời trấn an suông.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi 'trước giờ chị có bệnh gì không' thì đáp 'tôi khỏe, không bệnh gì'. Giấu đợt rối loạn hoảng sợ đã điều trị bốn năm trước và giấu em trai đang trị lao. Chỉ kể khi bác sĩ hỏi cụ thể (từng có cơn giống vậy, từng uống thuốc lâu ngày, người chung nhà có ai ho lâu), nói rõ sẽ giữ kín và không phán xét.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#dcae86",
+   "toc": "#241a16",
+   "kieuToc": "bui",
+   "ao": "#8fa8c8",
+   "aoKieu": "somi",
+   "kinh": true,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Chóng mặt lâng lâng hơn 4 tháng, mấy tuần nay ho khan, người mệt",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT, MRI. Xét nghiệm máu, X-quang, siêu âm, điện tim làm tại chỗ; mẫu đờm và IGRA gửi được."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 45 tuổi, nhân viên bán thuốc ở một quầy thuốc trong thị trấn, đến khám vì chóng mặt lâng lâng kéo dài, mấy tuần nay thêm ho khan và mệt. Sinh hiệu lúc tiếp đón: HA 122/78 mmHg, mạch 88 l/p, nhiệt 36,8, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Quyên nằm viện để truyền dịch và dùng thuốc chống chóng mặt dù sinh hiệu ổn, không cờ đỏ (HNO 2025 Bảng 1). Với chóng mặt chức năng, thuốc chống nôn, chống chóng mặt không được khuyến cáo (HNO 2025 Bảng 3), còn người đến vì cơn hoảng sợ thường không cần nằm viện (NICE CG113 1.3.6, viết cho cấp cứu). Chị nghỉ thêm nhiều ngày đúng lúc quầy tính thay người, mà cơn hoảng sợ và nỗi sợ lao vẫn còn nguyên.",
+    "cap_cuu": "Chị bị đưa đi cấp cứu như một cơn nghi đột quỵ hay rối loạn nhịp, trong khi tỉnh táo, không ngất, không dấu thần kinh, mạch và huyết áp ổn (HNO 2025 Bảng 1). Cấp cứu chỉ cần làm tối thiểu để loại bệnh cấp rồi gửi về tuyến đầu (NICE CG113 1.3.6), nên chị mất tiền, thêm tin mình bệnh nặng và người trong thị trấn bắt đầu hỏi han, khiến chị càng giấu.",
+    "chuyen_tuyen": "Chị được chuyển hẳn lên tỉnh để chụp CT/MRI rồi mới tính điều trị. Không có cờ đỏ thì hình ảnh não khó đổi xử trí (HNO 2025 Bảng 1; Bárány 2017 mục 4.3), còn X-quang và xét nghiệm đờm làm được ngay tại đây lại bị chậm, sertraline chưa được khởi và chị phải xin nghỉ thêm. Giới thiệu chuyên khoa không khẩn là một phần của kế hoạch tại chỗ, không thay cho nó."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy tháng nay đầu tôi cứ bồng bềnh, đứng quầy mà như đứng trên ghe. Mấy tuần nay lại thêm ho, người mệt rũ. Bác sĩ xem giúp tôi có bệnh gì nặng không.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "122/78",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hơn bốn tháng nay đầu cứ lâng lâng. Mấy tuần nay thêm ho khan, người mệt rũ, nên tranh thủ buổi nghỉ đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám, thời gian triệu chứng"
+    },
+    {
+     "id": "nghi_thieu_mau",
+     "noi_dung": "Chị tự đoán là tụt huyết áp hay thiếu máu não vì hay bỏ bữa trưa, nên choáng là pha nước đường uống. Đo ở quầy thấy huyết áp bình thường.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "mo_ta",
+     "noi_dung": "Không thấy nhà cửa quay. Đầu bồng bềnh, người chao như đứng trên ghe, đứng không chắc. Gần như ngày nào cũng có, sáng đỡ hơn, chiều nặng hơn, kéo dài hàng giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất và dạng thời gian: không quay, gần như mỗi ngày"
+    },
+    {
+     "id": "yeu_to_nang",
+     "noi_dung": "Nặng hơn khi đứng quầy lâu, đi giữa các kệ, đi chợ đông người, ngồi sau xe máy, lướt điện thoại. Ngồi tựa lưng ở chỗ yên thì đỡ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'khi nào nặng' chị chỉ nói 'lúc mệt'. Chỉ kể khi bác sĩ hỏi cụ thể về đứng, đi lại, ngồi xe, chỗ đông, nhìn kệ hàng hay màn hình.",
+     "k": 1,
+     "y": "Ba yếu tố làm nặng: tư thế đứng, chuyển động, kích thích thị giác"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Một Chủ nhật đầu tháng 8, chị tự khuân gạch, xi măng lên mái giúp em trai xây thêm phòng, trời nắng, chưa ăn trưa. Xế chiều đang đứng thì tim đập thình thịch, hụt hơi, run, tê hai bàn tay, tưởng sắp chết. Ngồi uống nước đường chừng 20 phút thì dịu. Từ hôm sau lâng lâng mãi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau gắng sức nặng bằng một cơn giống cơn hoảng sợ"
+    },
+    {
+     "id": "con_tai_dien",
+     "noi_dung": "Từ đó có thêm ba cơn như vậy, một lần đang nằm nghỉ, một lần đang ở chợ. Cơn lên nhanh trong vài phút, hụt hơi, run, vã mồ hôi, sợ ngất, sợ chết, dịu dần sau 10–20 phút. Giữa các cơn lúc nào cũng nơm nớp sợ bị lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn hoảng sợ tái diễn, lo chờ cơn"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Trong cơn, máy đo ở quầy báo mạch khoảng 112, đập đều, nhanh dần lên rồi chậm dần. Chưa bao giờ ngất, không đau ngực khi leo lầu. Nhà không ai đột tử hay bệnh tim từ trẻ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc rối loạn nhịp: khởi và dứt từ từ, không ngất, không đột tử gia đình"
+    },
+    {
+     "id": "tai_than_kinh_am",
+     "noi_dung": "Không ù tai, không nghe kém, không đau tai. Không nhức đầu dữ, không nhìn đôi, nói khó hay yếu nửa người; tê hai tay chỉ lúc lên cơn. Không té. Quay đầu nhanh không nhòe mắt. Trước giờ không bị đau nửa đầu, trước đợt này không bị chóng mặt quay hay cảm nặng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc tiền đình thực thể và dấu trung ương"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Bốn năm trước, sau khi ly hôn, chị bị nhiều cơn hồi hộp, sợ hãi, mất ngủ. Bác sĩ ở bệnh viện tâm thần tỉnh nói 'rối loạn hoảng sợ', cho sertraline 50 mg. Uống khoảng 8 tháng thì hết, chị tự ngưng, không tái khám. Không dám kể vì sợ người ta nói 'bán thuốc mà bị thần kinh'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có tiền sử bệnh gì không' chị đáp 'không'. Chỉ kể khi bác sĩ hỏi không phán xét, ví dụ 'trước đây chị từng có đợt nào giống vậy, từng phải uống thuốc ngủ, thuốc lo âu lâu ngày chưa?', và nói rõ chuyện này được giữ kín.",
+     "k": 1,
+     "y": "Tiền sử rối loạn hoảng sợ đã đáp ứng sertraline, tự ngưng thuốc"
+    },
+    {
+     "id": "ne_tranh",
+     "noi_dung": "Giờ chị không tự chạy xe máy ra khỏi thị trấn, không đi chợ, ngại đứng quầy lúc đông. Tháng này đã xin nghỉ không lương 10 ngày; chủ quầy nói nghỉ nữa thì phải tuyển người.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chóng mặt làm chị bỏ việc gì, tránh chỗ nào, công việc bị ảnh hưởng ra sao.",
+     "k": 1,
+     "y": "Né tránh, suy giảm chức năng: biến chứng đã có"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Ngủ 4–5 tiếng, hay tỉnh giữa đêm. Buồn, chán, không còn thích xem phim. Không nghĩ đến chết hay tự làm hại mình. Không uống rượu, không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giấc ngủ, khí sắc, ý tưởng tự hại, chất kích thích"
+    },
+    {
+     "id": "kham_truoc",
+     "noi_dung": "Cuối tháng 9 chị đi một phòng mạch tư, được đo huyết áp, nói 'rối loạn tiền đình', cho cinnarizin và thuốc bổ uống hai tuần, không đỡ. Không đo điện tim, không ai hỏi chuyện lo lắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điểm gãy: lần khám trước dán nhãn mà không hỏi tiền sử và cơn"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho khan khoảng 3 tuần, bắt đầu sau một đợt sổ mũi, ngứa cổ, đêm ho nhiều hơn, thỉnh thoảng khạc chút đờm trắng. Không ho ra máu, không sốt, không khó thở. Đêm không đổ mồ hôi (chỉ vã ra lúc lên cơn). Cân vẫn 52 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho trên 2 tuần: triệu chứng nghi lao phải xét"
+    },
+    {
+     "id": "thuoc_ho",
+     "noi_dung": "Đang uống siro ho thảo dược lấy ở quầy (nhãn ghi cao lá thường xuân và vài dược liệu), 10 ml ngày 3 lần, khoảng 3 tuần. Không dùng thuốc nào khác; cinnarizin đã ngưng từ tháng 10.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: siro ho thảo dược"
+    },
+    {
+     "id": "em_trai_lao",
+     "noi_dung": "Em trai chị, Tuấn, ở chung nhà từ tháng 7. Cách đây 5 tuần Tuấn được chẩn đoán lao phổi, đờm có vi khuẩn, còn nhạy rifampicin, đang uống thuốc ở tổ chống lao. Chị chưa đi khám tiếp xúc vì sợ chủ quầy và khách biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi người chung nhà hay người gần gũi có ai ho lâu, đang trị lao, hoặc khi hỏi điều chị lo nhất.",
+     "k": 1,
+     "y": "Tiếp xúc hộ gia đình với lao phổi"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Điều chị sợ nhất là lao đã 'vào người': ho, mệt, choáng đều do lao, rồi lây sang con gái 16 tuổi và mất việc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi 'chị lo nhất điều gì', 'chị nghĩ mình bị gì'.",
+     "k": 1,
+     "y": "Lý do thật đến khám: sợ mắc lao"
+    },
+    {
+     "id": "kinh_nguyet",
+     "noi_dung": "Kinh còn đều, tuần trước vừa sạch. Ly hôn, mấy năm nay không quan hệ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ lo lắng, hay thở dài. Cân nặng 52 kg, cao 155 cm. Da niêm hồng, không phù, không gầy sút.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 122/78 mmHg, mạch 86. Đứng 1 phút: 118/80, mạch 94. Đứng 3 phút: 120/80, mạch 92. Không có hạ huyết áp tư thế (tiêu chuẩn: tâm thu giảm từ 20 hoặc tâm trương giảm từ 10 mmHg; ESC 2018 mục 4.2.2.1), mạch không tăng vọt khi đứng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran. Gõ trong, rung thanh đều. Phổi bình thường không loại được lao.",
+     "k": 1,
+     "hien": "Nhịp thở 18, lồng ngực cân đối, gõ trong hai bên, rung thanh đều.",
+     "media": [
+      {
+       "vi_tri": "Đỉnh phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đỉnh phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Ống tai sạch, màng nhĩ hai bên bình thường. Thành sau họng hơi đỏ, không mủ.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, tuyến giáp không to. Cơ vai gáy hai bên căng.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Thần kinh sọ bình thường, đồng tử đều. Sức cơ 5/5 bốn chi, phản xạ gân xương đều, Babinski âm tính, ngón tay chỉ mũi và gót gối chính xác. Không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "hints_van_nhan": {
+     "a": "Không rung giật nhãn cầu tự phát hay khi liếc; đẩy đầu hai bên không có giật mắt bắt kịp; che mắt luân phiên không lệch dọc. (Chỉ để khám vận nhãn: chị không có hội chứng tiền đình cấp nên bộ HINTS không dùng để phân định ngoại biên – trung ương; HNO 2025 Khuyến cáo 4.)",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Dix–Hallpike và lăn ngang hai bên: không rung giật nhãn cầu, không cơn quay; chị chỉ thấy lâng lâng như thường ngày.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Weber không lệch, Rinne dương tính hai tai.",
+     "k": 0,
+     "hien": "Weber ở giữa, Rinne hai bên dương tính."
+    },
+    "nghe_thi_tham": {
+     "a": "Nghe rõ tiếng thì thầm cả hai tai.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi được, bước hơi dè dặt, quay người không loạng choạng. Romberg không ngã, đi nối gót được. Không thất điều.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Khí sắc lo, hơi trầm; tư duy bận tâm về bệnh và chuyện lây lao; không loạn thần. GAD-7: 13 điểm. PHQ-9: 11 điểm, câu về ý nghĩ tự làm hại: 0 điểm.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 88 l/p · PR 150 ms · QRS 88 ms · QTc 424 ms · Không sóng delta, không block, không ngoại tâm thu, ST-T bình thường",
+     "n": "Điện tim 12 chuyển đạo thuộc đánh giá ban đầu hồi hộp, choáng (ESC 2019 SVT Bảng 7, viết cho nhịp nhanh trên thất, ở đây là suy rộng; QĐ 2058 Bài 22 mục 3.1.2). Điện tim ngoài cơn bình thường không loại hẳn nhịp nhanh kịch phát."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Tim không to · Hai phổi không thấy thâm nhiễm, nốt, hang · Góc sườn hoành hai bên nhọn",
+     "n": "Người tiếp xúc hộ gia đình, ho trên 2 tuần: phải khám phát hiện bệnh lao (QĐ 162 Phần II Bảng 1; Phần IV Sơ đồ 8)."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Xpert MTB/RIF Ultra (đờm khạc sau hướng dẫn): không phát hiện MTB",
+     "n": "Người nghi lao (ho trên 2 tuần) được chỉ định xét nghiệm Xpert chẩn đoán (QĐ 162 Phần I mục 1.3; Phần II Bảng 3)."
+    },
+    "igra": {
+     "v": "e",
+     "r": "IGRA (QuantiFERON): âm tính (mẫu gửi đi, kết quả trả sau)",
+     "n": "Sau khi loại trừ lao hoạt động, người tiếp xúc hộ gia đình từ 5 tuổi làm Mantoux hoặc IGRA; âm tính thì tái khám định kỳ, dương tính thì điều trị lao tiềm ẩn (QĐ 162 Phần IV mục 1.2.2, Sơ đồ 8). Gửi IGRA hay làm Mantoux đều được."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "TSH 1,8 mIU/L · FT4 bình thường",
+     "n": "Hormon giáp: loại cường giáp trước khi quy cho lo âu (QĐ 2058 Bài 22 mục 3.1.2, 3.2; ESC 2019 SVT Bảng 7)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Công thức máu trong giới hạn bình thường",
+     "bang": {
+      "hgb": 128,
+      "wbc": 6.8,
+      "plt": 262,
+      "mcv": 88
+     },
+     "n": "Loại thiếu máu (ESC 2019 SVT Bảng 7; QĐ 2058 Bài 22 mục 3.1.2)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 4,0 · Cl 102 mmol/L",
+     "n": "Sinh hóa máu hữu ích ở một số trường hợp hồi hộp (ESC 2019 SVT mục 8)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,4 mmol/L",
+     "n": "Chị hay bỏ bữa; hạ đường huyết nằm trong phân biệt chóng mặt (HNO 2025 Hình 1)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 4,6 mmol/L · Creatinin 66 µmol/L"
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 22 U/L · ALT 19 U/L",
+     "n": "Không bắt buộc hôm nay; men gan cần khi cân nhắc điều trị lao tiềm ẩn (QĐ 162 Phần IV mục 2.1)."
+    },
+    "holter_ecg": {
+     "v": "a",
+     "r": "Holter 24 giờ: nhịp xoang, không rối loạn nhịp đáng kể",
+     "n": "ESC 2018 mục 4.2.4 (bảng khuyến cáo, tr. 1907, IIa) nên cân nhắc Holter khi ngất hoặc tiền ngất từ 1 lần/tuần; chị mới bốn cơn trong hơn bốn tháng, không ngất. Làm khi cơn đổi kiểu: khởi và dứt đột ngột, ngất."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Siêu âm tim: chức năng và van tim bình thường",
+     "n": "ESC 2019 SVT Bảng 7 xếp siêu âm tim vào đánh giá chuẩn người đã rõ nhịp nhanh trên thất; chị chưa được ghi nhận nhịp nhanh, khám tim bình thường."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính"
+    },
+    "thinh_luc_do": {
+     "v": "n",
+     "r": "Thính lực hai tai bình thường",
+     "n": "Không ù tai, không nghe kém, nghiệm pháp sơ bộ bình thường."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Phòng khám không có CT. Không dấu thần kinh, không cờ đỏ (danh sách HNO 2025 Bảng 1, viết cho chóng mặt cấp) nên không cần gửi đi chụp."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "n": "Không có chỉ định: khám bình thường, không cờ đỏ; PPPD không có hình ảnh đặc hiệu (Bárány 2017 mục 4.3)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "n": "Phòng khám không có CT. Loại lao hoạt động ở người tiếp xúc dựa vào triệu chứng, X-quang ngực và xét nghiệm đờm (QĐ 162 Phần IV mục 1.2.2), không cần gửi đi chụp CT."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Chóng mặt chức năng do lo âu (chóng mặt tư thế – tri giác dai dẳng, PPPD), khởi phát sau cơn hoảng sợ lúc gắng sức nặng",
+     "ok": 1,
+     "n": "Đủ tiêu chuẩn A–E (Bárány 2017 mục 3): lâng lâng không quay gần như mỗi ngày hơn 3 tháng; nặng khi đứng, chuyển động, nhìn phức tạp; khởi phát sau cơn hoảng sợ; làm giảm chức năng; không bệnh khác giải thích tốt hơn."
+    },
+    {
+     "t": "Rối loạn hoảng sợ tái phát (tiền sử đã đáp ứng sertraline), kèm né tránh",
+     "ok": 1,
+     "n": "Cơn sợ đột ngột, đỉnh trong vài phút, nhiều triệu chứng cơ thể, tái diễn (WFSBP 2022 tr. 84), lo chờ cơn và né nơi khó thoát."
+    },
+    {
+     "t": "Tiếp xúc hộ gia đình với người lao phổi, đã loại trừ lao hoạt động",
+     "ok": 1,
+     "n": "Sống cùng nhà với em trai (QĐ 162 Phần I mục 1.5); ho 3 tuần nhưng X-quang bình thường, Xpert không phát hiện MTB."
+    },
+    {
+     "t": "Tiền đình thực thể: chóng mặt tư thế kịch phát lành tính (BPPV)",
+     "n": "Không có cơn quay ngắn khi đổi tư thế; Dix–Hallpike, lăn ngang âm tính."
+    },
+    {
+     "t": "Tiền đình thực thể khác: viêm thần kinh tiền đình, bệnh Ménière, migraine tiền đình, suy tiền đình hai bên",
+     "n": "Không có đợt quay kéo dài, không triệu chứng thính giác, không đau nửa đầu; đẩy đầu bình thường; không mờ mắt khi quay đầu (HNO 2025 tr. S365)."
+    },
+    {
+     "t": "Nguyên nhân trung ương (đột quỵ tuần hoàn sau, u hố sau, bệnh tiểu não)",
+     "n": "Hơn 4 tháng, khám thần kinh, vận nhãn, dáng đi bình thường; không cờ đỏ (HNO 2025 Bảng 1)."
+    },
+    {
+     "t": "Rối loạn nhịp tim (nhịp nhanh trên thất kịch phát, nhịp nhanh khác)",
+     "n": "Cơn nhanh dần rồi chậm dần, không ngất, không xảy ra khi gắng sức sau đợt đầu, điện tim không sóng delta, QTc bình thường. Nhịp nhanh trên thất có thể giống cơn hoảng sợ (ESC 2019 SVT mục 7, tr. 11): dặn ghi điện tim trong cơn."
+    },
+    {
+     "t": "Hạ huyết áp tư thế, hội chứng tim nhanh khi đứng",
+     "n": "Huyết áp không tụt khi đứng; PPPD không gây thay đổi bất thường mạch, huyết áp (Bárány 2017 mục 4.4.3.3)."
+    },
+    {
+     "t": "Cường giáp, thiếu máu, hạ đường huyết",
+     "n": "TSH, công thức máu, đường huyết bình thường."
+    },
+    {
+     "t": "Lao phổi hoạt động",
+     "n": "Đã loại bằng triệu chứng toàn thân âm tính, X-quang, Xpert. Dặn quay lại nếu ho tiếp, sốt, sút cân, ra mồ hôi đêm."
+    },
+    {
+     "t": "Giai đoạn trầm cảm đi kèm",
+     "n": "PHQ-9 11 điểm (từ 10 là sàng lọc dương tính, USPSTF 2023), không ý tưởng tự sát. Trầm xuất hiện theo sau né tránh; đánh giá lại khi tái khám, chưa đủ cơ sở đặt thành chẩn đoán riêng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích chẩn đoán: chóng mặt là thật, do hệ thăng bằng và lo âu 'khuếch đại' nhau, chữa được; không phải do thiếu máu não; tiền sử được giữ kín, không phán xét",
+     "v": "c",
+     "n": "HNO 2025 Bảng 3 (PPPD): giáo dục người bệnh là phần của điều trị đa phương thức; QĐ 2058 Bài 22 mục 4.1: giải thích hợp lý về triệu chứng cơ thể."
+    },
+    {
+     "t": "Giải quyết nỗi sợ lao bằng quy trình: xét triệu chứng, X-quang, Xpert, rồi IGRA/Mantoux; báo kết quả, hẹn theo dõi",
+     "v": "c",
+     "n": "QĐ 162 Phần I mục 1.5, Phần II Bảng 1, Phần IV Sơ đồ 8. Trấn an suông không đủ và không an toàn."
+    },
+    {
+     "t": "Khởi lại SSRI từng đáp ứng (tại phòng khám hoặc cùng chuyên khoa): sertraline 25 mg/ngày, tăng 50 mg/ngày khi dung nạp",
+     "v": "c",
+     "n": "SSRI cho rối loạn hoảng sợ (mhGAP 2023 ANX1; NICE CG113 1.3.25); chọn theo đáp ứng trước (NICE CG113 1.3.22); khởi liều thấp rồi tăng (NICE CG113 1.3.27; QĐ 2058 Bài 22 mục 4.1). Liều 50–200 mg (WFSBP 2022 Bảng 7); khởi nửa liều khuyến cáo hoặc thấp hơn ở người Đông Á (WFSBP 2022 tr. 87, ở đây suy rộng cho người Việt). HNO 2025 Bảng 3 khuyên quyết định thuốc cùng chuyên gia. Mốc tăng khoảng 1 tuần là chọn của ca. Escitalopram hay SSRI khác cũng được (QĐ 2058 liệt kê escitalopram 10–20 mg/ngày)."
+    },
+    {
+     "t": "Dặn trước: vài ngày đầu có thể bồn chồn tăng, thuốc cần vài tuần mới đủ tác dụng, không tự ngưng; duy trì sau khi khỏi rồi giảm dần",
+     "v": "c",
+     "n": "NICE CG113 1.3.23, 1.3.24, 1.3.30–1.3.32 (ngưng đột ngột có thể gây chóng mặt). Thời gian duy trì, ghi cả các nguồn: ít nhất 6 tháng (NICE CG113 1.3.27; mhGAP 2023 ANX1) hoặc 6–12 tháng (WFSBP 2022 tr. 87) hoặc 12–24 tháng (Canada 2014); đã tái phát nên nghiêng về dài hơn."
+    },
+    {
+     "t": "Liệu pháp nhận thức – hành vi hoặc tự trợ giúp có hướng dẫn theo CBT, gồm tập đối mặt dần với chợ, quầy đông, đi xe",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2 (khuyến cáo mạnh), phối hợp với thuốc khi đủ nguồn lực (ANX1, phần thực hiện); NICE CG113 1.3.9, 1.3.12, 1.3.13; QĐ 2058 Bài 22 mục 4.1 (tập đối mặt tình huống gây lo)."
+    },
+    {
+     "t": "Bài tập phục hồi tiền đình tại nhà và đi bộ tăng dần, đứng quầy lại từng chặng",
+     "v": "c",
+     "n": "HNO 2025 Bảng 3 (PPPD): vật lý trị liệu kể cả bài tập tại nhà; mhGAP 2023 ANX5 và NICE CG113 1.3.11: vận động thể lực."
+    },
+    {
+     "t": "Xem chai siro ho thảo dược; ngưng nếu không rõ thành phần, nhất là khi bắt đầu thuốc mới; theo dõi ho",
+     "v": "c",
+     "n": "NICE CG113 1.2.11 (viết cho lo âu lan tỏa, suy rộng): bàn về thuốc không kê đơn, nguy cơ tương tác và thiếu bằng chứng an toàn."
+    },
+    {
+     "t": "Giới thiệu khám chuyên khoa không khẩn (bệnh viện tâm thần tỉnh nơi từng điều trị hoặc phòng khám chóng mặt), vẫn điều trị và hẹn tại chỗ",
+     "v": "c",
+     "n": "HNO 2025 Bảng 3 (PPPD): nên chuyển chuyên khoa thần kinh – tai hoặc phòng khám chóng mặt, quyết định thuốc dự phòng cùng chuyên gia; Khuyến cáo 10: phối hợp chặt."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần, rồi tuần 4, 6, 12; dặn dấu hiệu cần quay lại sớm hoặc đi cấp cứu",
+     "v": "c",
+     "n": "NICE CG113 1.3.41: xem lại hiệu quả, tác dụng phụ trong 2 tuần, rồi tuần 4, 6, 12. Cờ đỏ: HNO 2025 Bảng 1; ESC 2018 Bảng 6."
+    },
+    {
+     "t": "Hướng dẫn phòng lây trong nhà: em Tuấn uống thuốc đủ, che miệng khi ho, đeo khẩu trang, nhà mở cửa thoáng",
+     "v": "c",
+     "n": "QĐ 162 Phần V mục 4.1, 4.2."
+    },
+    {
+     "t": "Thuốc chống chóng mặt, chống nôn ngắn ngày (cinnarizin, tanganil)",
+     "v": "a",
+     "n": "Ghi cả hai: QĐ 5643/2015 bài Chóng mặt mục 4.1 liệt kê để cắt cơn; HNO 2025 Bảng 3 (PPPD): không khuyến cáo. Chị đã uống cinnarizin 2 tuần không đỡ."
+    },
+    {
+     "t": "Holter điện tim 24 giờ",
+     "v": "a",
+     "n": "Chưa đạt mức tiền ngất hằng tuần (ESC 2018 bảng khuyến cáo theo dõi điện tim, tr. 1907); không sai nếu làm."
+    },
+    {
+     "t": "Kê benzodiazepin (diazepam, alprazolam…) dùng hằng ngày cho cơn hoảng sợ và mất ngủ",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6: không khuyến cáo cho hoảng sợ, chỉ cấp cứu lo âu nặng tối đa 3–7 ngày; NICE CG113 1.3.20: không nên kê cho rối loạn hoảng sợ. QĐ 2058 liệt kê benzodiazepin cho lo âu lan tỏa kèm cảnh báo lệ thuộc (bệnh khác)."
+    },
+    {
+     "t": "Truyền dịch, 'thuốc bổ não' rồi cho về vì 'thiếu máu não'",
+     "v": "w",
+     "n": "Không có chỉ định; củng cố nhãn sai, bỏ sót hoảng sợ và tiếp xúc lao. Chỉ định truyền dịch cho chóng mặt chức năng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chỉ trấn an 'do căng thẳng, không sao' rồi cho về, không xét lao, không hẹn",
+     "v": "w",
+     "n": "Ho trên 2 tuần ở người tiếp xúc hộ gia đình phải được khám phát hiện lao (QĐ 162 Sơ đồ 8); lo âu không điều trị có thể biến chứng (QĐ 2058 Bài 22 mục 5)."
+    },
+    {
+     "t": "Cho uống isoniazid dự phòng ngay hôm nay vì nhà có người lao",
+     "v": "w",
+     "n": "Đang ho 3 tuần: phải loại trừ lao hoạt động trước, rồi mới xét lao tiềm ẩn (QĐ 162 Phần IV Sơ đồ 8)."
+    },
+    {
+     "t": "Gửi đi chụp CT/MRI sọ não và CT ngực 'cho chắc' trước khi điều trị",
+     "v": "w",
+     "n": "Không cờ đỏ (HNO 2025 Bảng 1); tốn kém, chậm điều trị, củng cố niềm tin bệnh nặng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Chóng mặt chức năng (PPPD) trên nền lo âu: khởi phát đầu tháng 8 sau cơn hoảng sợ lúc khuân gạch, kéo dài hơn 4 tháng",
+     "Rối loạn hoảng sợ tái phát (đợt trước cách 4 năm, đáp ứng sertraline 50 mg, tự ngưng), kèm né tránh; sàng lọc trầm cảm dương tính (PHQ-9 11), không ý tưởng tự sát",
+     "Tiếp xúc hộ gia đình với lao phổi, ho khan 3 tuần: X-quang và Xpert âm tính, IGRA âm tính; chưa thấy lao hoạt động",
+     "Không thấy bằng chứng tiền đình thực thể hay rối loạn nhịp; không cờ đỏ",
+     "Hướng xử trí: điều trị ngoại trú, hẹn tái khám, giới thiệu chuyên khoa không khẩn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: mô tả triệu chứng, thời gian, yếu tố làm nặng, khởi phát, triệu chứng kèm, thuốc (HNO 2025 Khuyến cáo 2). Đừng dựa vào chữ 'chóng mặt' để loại hay nhận chẩn đoán (Khuyến cáo 3).",
+     "PPPD là chẩn đoán dương tính theo năm tiêu chuẩn A–E, không phải 'loại trừ hết thì gọi là chức năng' (Bárány 2017 mục 3, 4.3). Cơn hoảng sợ hoặc lo âu là một trong các yếu tố khởi phát hay gặp (mục 3, ghi chú 6).",
+     "Giấu tiền sử: câu 'có bệnh gì không' nhận được 'không'. Hỏi theo sự việc (từng có đợt giống vậy, từng uống thuốc nhiều tháng) và hứa giữ kín mới ra đợt rối loạn hoảng sợ và thuốc đã đáp ứng. Tiền sử rối loạn lo âu làm tăng nguy cơ chóng mặt dai dẳng sau yếu tố khởi phát (Bárány 2017 mục 4.6.1); đồng thời câu chuyện stress không đủ để khẳng định chẩn đoán (mục 4.4.3.1).",
+     "Loại tiền đình thực thể: soi tai, nghe sơ bộ, thần kinh (HNO 2025 Khuyến cáo 6), Dix–Hallpike và lăn ngang (Khuyến cáo 5), đẩy đầu, Romberg. Chóng mặt tiền đình ngoại biên thường thành từng cơn (quay hoặc lắc), nhất là khi đổi tư thế đầu, ngoài cơn đi lại được, có thể kèm ù tai, điếc (QĐ 5643/2015 Chóng mặt mục 3.1a): chị thì dai dẳng hằng ngày, tai bình thường.",
+     "Loại rối loạn nhịp: cơn giống hoảng sợ có thể là nhịp nhanh trên thất bị bỏ sót (ESC 2019 SVT mục 7, tr. 11). Hỏi khởi và dứt đột ngột, ngất, ngất khi gắng sức, đột tử gia đình (ESC 2018 Bảng 6); đo điện tim. Kết luận hiện tại không thay cho việc ghi điện tim nếu cơn đổi kiểu.",
+     "Sau gắng sức nặng: dễ quy cho tim hoặc hạ đường huyết. Cơn đầu ở người nắng, nhịn đói có thể là thật về sinh lý, nhưng chóng mặt kéo dài hàng tháng và các cơn lúc nghỉ, ở chợ thì không giải thích được bằng đợt đó.",
+     "Lý do thật: ho và mệt được chị gộp thành 'lao'. Phải hỏi người chung nhà; khi đã có tiếp xúc hộ gia đình và ho trên 2 tuần thì loại lao là việc bắt buộc, không phải để chiều ý người bệnh (QĐ 162 Sơ đồ 8)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không có CT: ca này không cần CT. Quyết định dựa trên bệnh sử, khám thần kinh – tiền đình và điện tim; lao phổi dựa trên triệu chứng, X-quang, xét nghiệm đờm.",
+     "Ba việc song song: điều trị hoảng sợ và chóng mặt chức năng; giải quyết dứt điểm câu hỏi lao; chặn biến chứng (né tránh lan rộng, mất việc, trầm cảm). Không điều trị, phần lớn người bệnh PPPD vẫn còn triệu chứng và nhiều người mắc thêm lo âu hoặc trầm cảm (Bárány 2017 mục 4.5).",
+     "Thuốc: sertraline vì đã đáp ứng và dung nạp (NICE CG113 1.3.22). Đợt trước tự ngưng không tái khám, nên lần này cần kế hoạch duy trì, giảm dần và nhận biết tái phát (NICE CG113 1.2.48, 1.3.30).",
+     "Không chọn benzodiazepin hằng ngày; thuốc chống chóng mặt không phải trụ cột.",
+     "Chuyển tuyến: giới thiệu chuyên khoa là nên làm (HNO 2025 Bảng 3) nhưng không khẩn và không thay cho điều trị tại chỗ. Đã hai can thiệp mà còn triệu chứng đáng kể thì chuyển chuyên khoa tâm thần (NICE CG113 1.3.35). Xuất hiện ý tưởng tự sát thì chuyển ngay (nhận định lâm sàng; biến chứng cần đề phòng theo QĐ 2058 Bài 22 mục 5).",
+     "Giữ kín: hỏi chị muốn ai được biết gì; giấy tờ cho chủ quầy không cần ghi chẩn đoán tâm thần hay chuyện lao trong nhà. Quy định cụ thể về giấy này: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertraline",
+      "ham_luong": "50 mg (bẻ nửa viên khi khởi)",
+      "lieu": "25 mg × 1 lần/ngày, sau khoảng 1 tuần dung nạp thì 50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng sau ăn",
+      "so_ngay": "Cấp đến lần hẹn 2 tuần; duy trì ít nhất 6 tháng (NICE, mhGAP) hoặc 6–12 tháng (WFSBP) hoặc 12–24 tháng (Canada 2014) sau cải thiện, rồi giảm dần",
+      "ghi_chu": "Đã đáp ứng 50 mg năm 2022 (NICE CG113 1.3.22). Liều người lớn 50–200 mg/ngày (WFSBP 2022 Bảng 7; QĐ 2058 Bài 22 mục 4.3). Khởi thấp (WFSBP 2022 tr. 87; NICE CG113 1.3.27). Mốc 1 tuần và giờ uống: chọn của ca. Chưa đỡ sau 12 tuần thì đổi thuốc hoặc liệu pháp (NICE CG113 1.3.28)."
+     },
+     {
+      "thuoc": "Siro ho thảo dược đang uống",
+      "ham_luong": "Theo nhãn",
+      "lieu": "Ngưng nếu nhãn không rõ thành phần",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "NICE CG113 1.2.11 (tương tác, thiếu bằng chứng an toàn). Thuốc ho thay thế: không kê; hiệu quả siro lá thường xuân ở người này không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Cinnarizin, benzodiazepin",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không kê",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "HNO 2025 Bảng 3 (PPPD); mhGAP 2023 ANX6; NICE CG113 1.3.20."
+     }
+    ],
+    "dan_do": [
+     "Uống sertraline mỗi ngày; vài ngày đầu có thể buồn nôn, bồn chồn hơn, báo bác sĩ chứ đừng tự ngưng (NICE CG113 1.3.23, 1.3.31; WFSBP 2022 tr. 87).",
+     "Khi lên cơn: ngồi xuống, thở chậm, nhắc mình cơn sẽ qua. Ghi nhật ký cơn (giờ, việc đang làm, mạch, kéo dài bao lâu). Nếu tim đập nhanh khởi đột ngột hoặc không dịu, đến cơ sở gần nhất đo điện tim ngay trong cơn (ESC 2019 SVT mục 8).",
+     "Đi bộ mỗi ngày, tập bài thăng bằng được hướng dẫn, quay lại chợ và quầy từng bước, không nằm né (HNO 2025 Bảng 3).",
+     "Đi cấp cứu: ngất (nhất là khi gắng sức, khi đang nằm, hoặc ngay sau hồi hộp đột ngột), đau ngực hay khó thở mới (ESC 2018 Bảng 6); cơn quay dữ dội mới, nhìn đôi, nói khó, yếu tê một bên, đau đầu dữ dội mới (HNO 2025 Bảng 1). Có ý nghĩ tự làm hại: đến ngay, nói với người thân.",
+     "Về lao: hôm nay chưa thấy lao, IGRA âm tính. Vẫn quay lại ngay nếu ho không dứt, sốt, sút cân, ra mồ hôi đêm, ho ra máu (QĐ 162 Bảng 1); tái khám định kỳ (QĐ 162 Sơ đồ 8). Con gái và người chung nhà cũng cần được khám tiếp xúc (QĐ 162 Phần I mục 1.5, Phần IV).",
+     "Trong nhà: Tuấn uống thuốc đủ liệu trình, che miệng khi ho, đeo khẩu trang khi ở gần người khác, ngủ phòng riêng nếu được, mở cửa thông gió (QĐ 162 Phần V mục 4).",
+     "Hẹn 2 tuần (NICE CG113 1.3.41), mang theo chai siro và đơn cũ nếu còn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Biến chứng do bỏ sót. Chị Quyên được giải thích, khởi lại sertraline, học thở và tập đối mặt, gặp lại bác sĩ cũ ở bệnh viện tâm thần tỉnh; X-quang, Xpert, IGRA âm tính nên chị ngủ được. Tuần 6 cơn hoảng sợ thưa hẳn, tuần 12 chị đi chợ và đứng quầy được, siro ho đã ngưng và ho đã hết. Nhưng chậm hơn bốn tháng đã để lại hậu quả: ca sáng đã giao cho người khác, chị chỉ còn làm bán thời gian, phải vay thêm tiền đóng học cho con, và còn sợ đi xe đường xa đến tháng thứ sáu. Chuỗi bỏ sót: đợt trước ngưng thuốc không có kế hoạch theo dõi; phòng mạch cuối tháng 9 gọi là 'rối loạn tiền đình' mà không hỏi cơn, tiền sử, không đo điện tim; chị giấu tiền sử và chuyện nhà có người lao nên cũng không ai khám tiếp xúc. (Diễn tiến và mốc thời gian là thiết kế của ca, không phải số liệu từ tài liệu.)",
+ "nhieu": [
+  "Giấu tiền sử: đợt rối loạn hoảng sợ 4 năm trước và chuyện em trai trị lao chỉ lộ khi hỏi cụ thể, riêng tư, không phán xét.",
+  "Người bán thuốc tự đoán 'thiếu máu não, tụt huyết áp', và phòng mạch trước đã gọi là 'rối loạn tiền đình': dễ đi theo nhãn có sẵn.",
+  "Cơn đầu xảy ra sau gắng sức giữa nắng, nhịn đói, và ho kéo dài: kéo suy nghĩ sang tim, hạ đường huyết, bệnh phổi."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: đổi câu hỏi 'có bệnh gì không' thành hỏi sự việc ('từng có đợt nào giống vậy, từng uống thuốc nhiều tháng chưa'), nói trước là giữ kín.",
+  "Không có CT không cản trở ca này: tiền đình thực thể và cờ đỏ được loại bằng bệnh sử, khám vận nhãn, tư thế, thần kinh; lao bằng X-quang và đờm.",
+  "Nỗi sợ thật có căn cứ (nhà có người lao) thì phải xử trí bằng quy trình tiếp xúc, không chỉ trấn an.",
+  "Biến chứng do bỏ sót: truy từng điểm gãy (ngưng thuốc không theo dõi, dán nhãn ở lần khám trước, không hỏi người chung nhà); sửa bằng hẹn mốc và kế hoạch chống tái phát.",
+  "Thuốc 'thảo dược' vẫn là thuốc: hỏi tên, xem chai, nhất là trước khi thêm thuốc mới."
+ ],
+ "diem_nho": [
+  "PPPD: chóng mặt không quay, không vững hầu như mỗi ngày từ 3 tháng; nặng khi đứng, chuyển động, kích thích thị giác; có yếu tố khởi phát; gây suy giảm; không bệnh khác giải thích tốt hơn (Bárány 2017 mục 3).",
+  "Điều trị: giáo dục, liệu pháp hành vi, tập phục hồi; thuốc dự phòng (thường chống trầm cảm) quyết định cùng chuyên gia; không khuyến cáo thuốc chống chóng mặt, chống nôn (HNO 2025 Bảng 3).",
+  "Rối loạn hoảng sợ: SSRI hoặc CBT, không benzodiazepin kéo dài (NICE CG113 1.3.12, 1.3.20, 1.3.25; mhGAP 2023 ANX1, ANX2, ANX6).",
+  "Tiếp xúc lao phổi trong nhà có ho trên 2 tuần: khám phát hiện lao trước, loại trừ rồi mới Mantoux/IGRA (QĐ 162 Sơ đồ 8)."
+ ],
+ "nguon": [
+  "Bárány Society 2017, Diagnostic criteria for persistent postural-perceptual dizziness (PPPD) – TL-0484 – mục 3 (A–E, ghi chú 6), 4.3, 4.4.3.1, 4.4.3.3, 4.5, 4.6.1.",
+  "Tarnutzer và cs. 2025 (HNO 73 Suppl 3), Diagnosis and treatment of vertigo and dizziness – TL-0451 – Khuyến cáo 2–6, 10; Hình 1; Bảng 1; Bảng 3; tr. S365.",
+  "Bộ Y tế 2015, QĐ 5643/QĐ-BYT, Tai Mũi Họng – TL-0130 – bài Chóng mặt mục 3.1a, 4.1.",
+  "Bộ Y tế 2020, QĐ 2058/QĐ-BYT, rối loạn tâm thần thường gặp – TL-0443 – Bài 22 mục 3.1.2, 3.2, 4.1, 4.3, 5.",
+  "NICE 2011 (bản NICE 2026 đã tải), CG113 – TL-0598 – 1.2.11, 1.2.48, 1.3.6, 1.3.9, 1.3.11–1.3.13, 1.3.20, 1.3.22–1.3.32, 1.3.35, 1.3.41.",
+  "WHO 2023, mhGAP guideline – TL-0573 – ANX1 (và phần thực hiện), ANX2, ANX5, ANX6.",
+  "WFSBP 2022, treatment of anxiety disorders (Part I) – TL-0587 – tr. 84, Bảng 7 (tr. 86), tr. 87.",
+  "Canadian clinical practice guidelines for anxiety disorders 2014 – TL-0596 – phần tóm tắt điều trị (thời gian duy trì).",
+  "ESC 2018, ngất – TL-0090 – Bảng 6 (tr. 1897); mục 4.2.2.1; khuyến cáo Holter tr. 1907.",
+  "ESC 2019, nhịp nhanh trên thất – TL-0687 – mục 7 (tr. 11), mục 8, Bảng 7.",
+  "Bộ Y tế 2024, QĐ 162/QĐ-BYT, chẩn đoán, điều trị, dự phòng bệnh lao – TL-0123 – Phần I mục 1.3, 1.5; Phần II Bảng 1, Bảng 3; Phần IV mục 1.2.2, 2.1, Sơ đồ 8; Phần V mục 4.",
+  "USPSTF 2023, sàng lọc trầm cảm và nguy cơ tự sát ở người lớn – TL-0582."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-23 (viết: Sonnet): ca 1 lượt, bản 1. Tài liệu đã đọc: TL-0484, TL-0451 (bảng và trang xem trên PDF), TL-0130 (Chóng mặt), TL-0443 (Bài 22), TL-0598, TL-0573 (ANX), TL-0587, TL-0596, TL-0090, TL-0687, TL-0123 (Sơ đồ 8 xem trên PDF), TL-0582.",
+  "Thiếu tài liệu: bài tập phục hồi tiền đình cụ thể; liều và thời gian SSRI riêng cho PPPD; tiêu chuẩn DSM-5/ICD-11 đầy đủ của rối loạn hoảng sợ; khoảng tái khám người tiếp xúc lao âm tính; giấy tờ cho người sử dụng lao động; hiệu quả siro lá thường xuân.",
+  "Sổ mâu thuẫn áp dụng: thuốc chống chóng mặt trong PPPD (TK-0572, chấm a), benzodiazepin (TT-0177, w), thời gian duy trì SSRI rối loạn hoảng sợ (TT-0192).",
+  "Thiết kế: rối loạn hoảng sợ tái phát là 'lo âu' gây chóng mặt chức năng; khác các ca TK cùng chẩn đoán ở yếu tố tiếp xúc lao hộ gia đình và tiền sử đã điều trị. IGRA âm để ca không kéo sang điều trị lao tiềm ẩn. Âm thanh tim, phổi bình thường; không dùng ảnh."
+ ]
+}
