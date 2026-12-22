@@ -1,0 +1,707 @@
+{
+ "ma_ca": "TN-0319",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-22)",
+ "benh": "TN_dai_mau_danh_gia",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Đái máu (đánh giá)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư bàng quang",
+   "Sỏi",
+   "Viêm cầu thận"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Chủ quán ăn",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ",
+  "ly_do_that_su_den_kham": "Sợ đột quỵ",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thị Kim Loan",
+  "tuoi": 52,
+  "gioi": "Nữ",
+  "nghe": "Chủ quán bún, đứng bếp từ 4 giờ sáng đến trưa",
+  "can_nang": 57,
+  "chieu_cao": 155,
+  "xung_ho": "Chị tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Bác sĩ gọi chị là 'chị Loan'.",
+  "tinh_cach": "Thẳng tính, nói nhanh, quen quyết định ngay như ở quán; đang mệt và nghi ngờ vì ba nơi trước chỉ cho thuốc. Ngại nói chuyện vùng kín và nỗi sợ đột quỵ.",
+  "kieu_nhieu": "Đã khám 3 nơi không khỏi: 'chỗ nào cũng thử rồi cho thuốc, có hết đâu'. Đòi kháng sinh mạnh hơn, dọa bỏ nếu lại chỉ cho thuốc. Dịu lại khi bác sĩ xem giấy cũ, nói rõ ba nơi chưa làm gì và lần này làm khác thế nào.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a57e",
+   "toc": "#241a16",
+   "kieuToc": "bui",
+   "ao": "#6f8a5b",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Thử nước tiểu ra máu ở ba nơi, uống thuốc không hết",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám nhỏ không có xét nghiệm nào (kể cả que thử nước tiểu), không X-quang, không siêu âm, không nội soi. Có huyết áp kế, nhiệt kế, máy SpO₂, giường khám phụ khoa. Bệnh viện quận (có xét nghiệm, siêu âm, khoa tiết niệu) cách khoảng 30 phút."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Phạm Thị Kim Loan, 52 tuổi, chủ quán bún, đến một mình lúc quán vãn khách, cầm theo xấp giấy của ba nơi đã khám. Chị nói thử nước tiểu chỗ nào cũng ra máu, uống thuốc hoài không hết, xin kê kháng sinh loại mạnh hơn. Sinh hiệu: mạch 80 l/p, HA 136/84 mmHg, nhiệt độ 36,7 °C, nhịp thở 16 l/p, SpO₂ 98%, cân nặng 57 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Loan được cho về với thêm một đợt kháng sinh và lời dặn uống nhiều nước. Đây là lần thứ tư cùng một cách làm: que thử đã dương tính ở cả ba nơi, tức đái máu vi thể dai dẳng cần thăm dò bệnh lý ác tính đường tiết niệu (QĐ 2388 mục 3.2.2), còn u và sỏi vẫn chưa ai tìm. Chị dễ bỏ luôn việc đi khám vì cho rằng 'thuốc nào cũng vậy', trong khi nỗi lo đột quỵ không được giải đáp.",
+    "theo_doi": "Chị Loan được giữ lại phòng khám nửa ngày, đo huyết áp nhiều lần và truyền dịch cho 'mát người'. Phòng khám không có que thử, xét nghiệm hay siêu âm nên vài giờ theo dõi không trả lời được máu từ đâu ra; chị lại phải đóng quán một buổi và vẫn phải đi bệnh viện sau đó. Chị không sốt, không bí tiểu, không có dấu hiệu nào cần theo dõi tại chỗ (QĐ 3931, Đái máu mục 3).",
+    "cap_cuu": "Chị Loan bị chuyển cấp cứu với lý do 'đái máu, dọa đột quỵ'. Mạch và huyết áp ổn định, không thấy máu bằng mắt, không máu cục, không dấu thần kinh khu trú nên không có gì phải xử trí cấp cứu, việc cần làm vẫn là đánh giá tiết niệu ngoại trú (QĐ 3931, Đái máu mục 2a); chị mất một đêm, thêm tiền và càng tin mình sắp đột quỵ."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi đi ba chỗ rồi, chỗ nào thử nước tiểu cũng nói có máu, uống thuốc hoài mà không hết. Bác sĩ cho tôi loại kháng sinh nào mạnh hẳn đi cho dứt, chứ tôi bán quán, không có thời giờ đi tới đi lui.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "136/84",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Gần hai tháng nay đi khám ba nơi, thử nước tiểu đều có máu, uống mấy đợt thuốc mà không hết. Còn tiểu hơi rát. Chị xin kháng sinh mạnh hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian gần 2 tháng"
+    },
+    {
+     "id": "giay_cu",
+     "noi_dung": "Ba phiếu que thử: nơi 1 (phòng mạch tư, 7 tuần trước) hồng cầu 2+, bạch cầu âm, nitrit âm, protein âm; nơi 2 (phòng khám đa khoa, 5 tuần trước) hồng cầu 3+, bạch cầu vết, nitrit âm, protein âm; nơi 3 (trạm y tế, 2 tuần trước) hồng cầu 2+, bạch cầu âm, nitrit âm, protein âm. Không nơi nào soi cặn, cấy nước tiểu hay siêu âm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có giấy tờ, kết quả xét nghiệm cũ",
+     "k": 1,
+     "y": "Đái máu vi thể lặp lại 3/3 lần, không protein, không bằng chứng nhiễm khuẩn"
+    },
+    {
+     "id": "thuoc_uong",
+     "noi_dung": "Ba nơi lần lượt kê ba loại kháng sinh khác nhau (chị không nhớ tên, mỗi đợt 5–7 ngày) và một gói 'thuốc bổ thận'. Đợt cuối uống hết cách đây 5 ngày. Uống vào thì đỡ rát chút, thử lại vẫn có máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã dùng nhiều đợt kháng sinh; máu không hết"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 9 tuần trước chị đau họng, sốt nhẹ một ngày, tự mua amoxicillin uống 3 ngày rồi khỏi. Chừng hơn một tuần sau thì ngứa rát vùng kín, đi tiểu rát; chị tưởng 'nóng trong' nên mới đi khám nơi đầu tiên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau tự uống kháng sinh; đau họng trước đó (cần xét viêm cầu thận)"
+    },
+    {
+     "id": "nhin_thay",
+     "noi_dung": "Chị chưa bao giờ thấy nước tiểu đỏ, hồng hay nâu, chưa từng thấy cục máu. Nước tiểu vàng như thường; 'máu' là do giấy thử nói.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có nhìn thấy nước tiểu đỏ, hồng, nâu hay máu cục không",
+     "k": 1,
+     "y": "Đái máu vi thể, chưa từng đại thể (quan trọng để phân tầng nguy cơ)"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Tiểu rát chủ yếu ở bên ngoài, khi nước tiểu chảy qua chỗ ngứa; không tiểu gấp, không tiểu dắt nhiều, không bí tiểu. Không đau quặn từng cơn, không đau hông lưng, không sốt, không sụt cân, ăn ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đau quặn thận, không dấu nhiễm khuẩn hệ tiết niệu trên"
+    },
+    {
+     "id": "than_phu",
+     "noi_dung": "Không phù mặt, phù chân; nước tiểu không bọt, lượng như thường; không đau khớp, không nổi ban, không nghe kém. Huyết áp đo ở tiệm thuốc vài lần khoảng 130–138/80–85. Nhà không ai bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không phù, không thiểu niệu, không tiền sử gia đình bệnh thận"
+    },
+    {
+     "id": "phu_khoa",
+     "noi_dung": "Mãn kinh gần 2 năm, không ra máu âm đạo lại, không ra huyết trắng bất thường. Quan hệ thấy khô rát.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn máu phụ khoa, teo niệu dục sau mãn kinh"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Không hút thuốc; chồng hút trong nhà. Đứng bếp than tổ ong nhiều năm, không làm hóa chất nhuộm, sơn. Không xạ trị, hóa trị vùng chậu. Trong nhà không ai ung thư thận, đường tiết niệu hay ung thư đại tràng, tử cung sớm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ ung thư biểu mô tiết niệu; tiền sử gia đình Lynch/u thận"
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Đang bôi một tuýp kem không nhãn mua ở chợ, người bán nói 'trị ngứa vùng kín', ngày 2–3 lần gần 2 tháng. Thỉnh thoảng bôi luôn chỗ tay nứt do rửa chén. Không dùng thuốc chống đông, aspirin hay thuốc giảm đau thường xuyên.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đang dùng thuốc gì, kể cả thuốc bôi",
+     "k": 1,
+     "y": "Thuốc bôi không rõ; loại thuốc chống đông"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Chưa được chẩn đoán tăng huyết áp, đái tháo đường. Chưa từng sỏi thận, chưa mổ, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "so_dot_quy",
+     "noi_dung": "Lý do thật: mẹ chị bị đột quỵ năm 60 tuổi, nằm liệt ba năm. Bà hàng xóm nói 'đái ra máu là máu nóng, mạch máu yếu, coi chừng đứt mạch trong đầu'. Từ đó chị mất ngủ, đêm cứ nắn tay chân xem có tê không. Chị muốn hết máu cho chắc là không bị đột quỵ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo điều gì nhất, chị nghĩ máu này do đâu, hoặc hỏi nhẹ về tiền sử gia đình và giấc ngủ. Hỏi 'còn gì nữa không' thì đáp 'không'.",
+     "k": 1,
+     "y": "Động cơ thật: sợ đột quỵ"
+    },
+    {
+     "id": "met_moi",
+     "noi_dung": "Chị mệt vì đi mãi: nơi nào cũng thử nước tiểu rồi phát thuốc, không ai nói vì sao. Chị nói thẳng nếu lại chỉ cho thuốc hay thử lại y như cũ thì chị bỏ luôn. Chị chịu đi bệnh viện nếu được nói rõ làm gì khác mấy chỗ kia.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: từng khám 3 nơi, mất niềm tin"
+    },
+    {
+     "id": "quan",
+     "noi_dung": "Quán bún mở sáng sớm tới trưa, chồng phụ được buổi chiều; chị đi khám được vào buổi chiều hoặc ngày quán nghỉ. Có bảo hiểm y tế hộ gia đình.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng đi tuyến trên"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ mệt và lo. Da niêm hồng, không phù mặt, không vàng da. Cao 155 cm, nặng 57 kg.",
+     "k": 1,
+     "hien": "Chị tỉnh, da niêm hồng, mặt không phù."
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu vàng trong, không đỏ, không máu cục, không nhiều bọt. Mắt thường không loại được hồng cầu vi thể.",
+     "k": 1,
+     "hien": "Nước tiểu vàng trong, không thấy cặn hay máu."
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, hạ vị không đau, không cầu bàng quang.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn hạ vị chị không kêu đau."
+    },
+    "tiet_nieu": {
+     "a": "Vỗ hông lưng âm tính hai bên, không sờ thấy thận, không cầu bàng quang.",
+     "k": 1,
+     "hien": "Vỗ nhẹ hai hố thắt lưng chị không đau."
+    },
+    "phu_khoa": {
+     "a": "Môi nhỏ, tiền đình âm đạo đỏ nhạt, khô, mỏng, có vài vết xước do gãi; còn dính lớp kem trắng. Niệu đạo không lòi, không mủ. Mỏ vịt: niêm mạc teo, nhạt, không máu từ cổ tử cung, không khối.",
+     "k": 1,
+     "hien": "Âm hộ đỏ nhạt, khô, có vài vết xước, còn dính kem; không thấy máu trong âm đạo."
+    },
+    "chi_duoi": {
+     "a": "Không phù, ấn lõm âm tính.",
+     "k": 1,
+     "hien": "Hai chân không phù."
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không sưng, không mủ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 bình thường, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, mặt cân đối, sức cơ hai bên 5/5, cảm giác bình thường, đi vững. Không có dấu thần kinh khu trú.",
+     "k": 1,
+     "hien": "Chị nói rõ, mặt cân đối, tay chân cử động đều."
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "e",
+     "r": "Phòng khám không làm được. Cần làm ở bệnh viện quận, có soi cặn để đếm và xem hình dạng hồng cầu.",
+     "ab": 0,
+     "n": "Cần ở tuyến trên: que thử đủ theo QĐ 2388 mục 3.2.2, nhưng KDIGO 2021 mục 1.3 và AUA đòi soi cặn (xem phân tích); soi cặn mới đếm được hồng cầu để phân tầng nguy cơ."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Phòng khám không có que thử nước tiểu.",
+     "n": "Đã có 3 phiếu que thử dương tính; thử lại y như cũ không đổi quyết định."
+    },
+    "cay_nuoc_tieu": {
+     "v": "u",
+     "r": "Phòng khám không lấy, gửi cấy được.",
+     "n": "Cấy trước khi dùng thêm kháng sinh (AUA/CUA/SUFU rUTI 2025, viết cho nhiễm khuẩn tiết niệu tái phát)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Phòng khám không làm được.",
+     "n": "MLCT cần trong đái máu vi thể dai dẳng (QĐ 2388 mục 3.2.2)."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Phòng khám không có siêu âm.",
+     "n": "Siêu âm hệ tiết niệu là bước đầu tìm sỏi, u thận (QĐ 3931 Đái máu mục 2a; EAU Urolithiasis 2026 mục 3.3.1)."
+    },
+    "soi_bang_quang": {
+     "v": "a",
+     "r": "Phòng khám không có. Do bác sĩ tiết niệu quyết định sau khi có soi cặn.",
+     "n": "Chỉ định theo phân tầng nguy cơ (AUA/SUFU Microhematuria 2025, nguồn bổ sung tự tìm)."
+    },
+    "ct_nieu": {
+     "v": "n",
+     "r": "Phòng khám không có CT.",
+     "n": "Chưa đái máu đại thể, chưa biết số hồng cầu: chưa gọi CT nhiều thì trước khi phân tầng."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Phòng khám không có CT.",
+     "n": "Không có dấu thần kinh; CT sọ không giải tỏa được nỗi lo đúng cách."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "Không quyết định hướng đi hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu vi thể dai dẳng (que thử dương tính 3/3 lần) chưa rõ nguyên nhân, cần đánh giá; kèm kích ứng âm hộ trên nền teo niệu dục sau mãn kinh và thuốc bôi không rõ",
+     "ok": 1,
+     "n": "Que thử 1+ trở lên cần đánh giá tiếp; dương tính ít nhất 2/3 lần là đái máu dai dẳng (QĐ 2388 mục 3.2.2). Không protein, không nitrit, không nhìn thấy máu."
+    },
+    {
+     "t": "Ung thư bàng quang (và đường tiết niệu)",
+     "n": "Chưa loại được: đái máu vi thể dai dẳng ở người 52 tuổi cần thăm dò ác tính (QĐ 2388 mục 3.2.2); 'trước hết phải cảnh giác với khối u' (QĐ 3931 Đái máu mục 2c). Không hút thuốc trực tiếp, chưa đái máu đại thể làm giảm nguy cơ nhưng không loại trừ."
+    },
+    {
+     "t": "Sỏi thận – tiết niệu",
+     "n": "Không đau quặn nhưng sỏi có thể không triệu chứng (EAU Urolithiasis 2026 mục 3.3.1); cần siêu âm."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Đau họng 9 tuần trước nên phải hỏi. Không phù, không thiểu niệu, protein que thử âm, HA 136/84: ít nghĩ. Viêm cầu thận sau nhiễm trùng gồm phù, đái máu, THA, protein niệu (QĐ 2388, bài VCT sau nhiễm trùng mục 4.1); cần soi hình dạng hồng cầu và protein niệu mới loại được."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu dai dẳng",
+     "n": "Ít khả năng: nitrit âm cả 3 lần, không sốt, rát chủ yếu bên ngoài; đã 3 đợt kháng sinh mà máu vẫn còn. Chưa có cấy nào."
+    },
+    {
+     "t": "Máu lẫn từ âm hộ, âm đạo (teo niêm mạc, xước do gãi)",
+     "n": "Có thể góp phần (QĐ 3931 Đái máu mục 2b); không được dùng để ngừng tìm nguyên nhân khi chưa thử lại mẫu sạch và đánh giá tiết niệu."
+    },
+    {
+     "t": "Dọa đột quỵ",
+     "n": "Không có dấu thần kinh khu trú; đái máu vi thể không nằm trong các dấu hiệu đột quỵ (QĐ 3312/2024 đột quỵ mục 3.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển có giấy đến bệnh viện quận (khoa tiết niệu) để đánh giá đái máu vi thể dai dẳng: tổng phân tích và soi cặn, cấy nước tiểu, protein niệu, creatinin, siêu âm hệ tiết niệu, soi bàng quang theo phân tầng",
+     "v": "c",
+     "n": "QĐ 2388 mục 3.2.2 (thăm dò ác tính khi đái máu dai dẳng); QĐ 3931 Đái máu mục 2a. Thời hạn chuyển cho đái máu vi thể không có trong tài liệu đã tải; ca hẹn đi trong khoảng 1–2 tuần, đủ xa đợt kháng sinh và kịp không trì hoãn."
+    },
+    {
+     "t": "Xác nhận đái máu bằng que nhúng lặp lại (QĐ 2388) hoặc soi cặn (KDIGO 2021, AUA/SUFU 2025)",
+     "v": "c",
+     "n": "QĐ 2388 mục 3.2.2: que 1+ trở lên, không cần soi để khẳng định. KDIGO 2021 mục 1.3 và AUA/SUFU Microhematuria 2025, nguồn bổ sung tự tìm: xem cặn, hồng cầu trên vi trường. Khác bối cảnh: sàng lọc bệnh thận tuyến ít nguồn lực so với phân tầng ung thư; cả hai đúng, chị đã đủ phần que thử, ở tuyến trên làm soi cặn."
+    },
+    {
+     "t": "Không kê thêm kháng sinh; giải thích vì sao và hẹn cấy trước nếu nghi nhiễm khuẩn",
+     "v": "c",
+     "n": "Ba phiếu nitrit âm, không sốt; kháng sinh khi có dấu hiệu nhiễm trùng (QĐ 3931 Đái máu mục 3); ở người tái phát cần tổng phân tích và cấy trước điều trị (AUA/CUA/SUFU rUTI 2025)."
+    },
+    {
+     "t": "Tóm tắt một trang (3 phiếu, mốc thuốc, khám hôm nay) gửi kèm, nói rõ lần này làm gì khác",
+     "v": "c",
+     "n": "Tái lập niềm tin và tránh lặp xét nghiệm vô ích: mang kết quả cũ đi, tuyến trên làm soi cặn, cấy, siêu âm mà ba nơi chưa làm (QĐ 2388 mục 3.2.2)."
+    },
+    {
+     "t": "Hỏi điều chị lo nhất, giải thích đái máu vi thể không phải dấu đột quỵ; hướng dẫn dấu đột quỵ (méo miệng, yếu tay chân, nói khó, mất thăng bằng, mờ mắt đột ngột) và gọi 115",
+     "v": "c",
+     "n": "Dấu thần kinh khu trú đột ngột (QĐ 3312/2024 đột quỵ mục 3.1); bộ nhớ BE-FAST (ERC First Aid 2025)."
+    },
+    {
+     "t": "Ghi HA 136/84; dặn đo tại nhà, chưa kết luận tăng huyết áp",
+     "v": "c",
+     "n": "HA phòng khám từ 140/90 mmHg mới đạt ngưỡng chẩn đoán (VSH/VNHA 2024, mục đo chẩn đoán); đo ngoài phòng khám từ 135/85 (cùng tài liệu)."
+    },
+    {
+     "t": "Ngừng tuýp kem không nhãn, mang theo cho bác sĩ xem; rửa nước sạch, không thụt rửa",
+     "v": "c",
+     "n": "Không biết thành phần; viêm da âm hộ và teo niệu dục cần được nhận ra khi đánh giá triệu chứng tiểu (AUA/CUA/SUFU rUTI 2025, phần khám). Cách rửa: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn đi khám ngay nếu nước tiểu đỏ, máu cục, bí tiểu, sốt rét run, đau hông lưng, phù, tiểu ít",
+     "v": "c",
+     "n": "Đái máu đại thể, tắc do máu cục (QĐ 3931 Đái máu mục 2a, 3); phù, thiểu niệu gợi ý cầu thận (QĐ 2388 bài VCT sau nhiễm trùng)."
+    },
+    {
+     "t": "Cấp thuốc cầm máu (Transamin) để 'hết máu'",
+     "v": "w",
+     "n": "QĐ 3931 Đái máu mục 3 nêu Transamin như điều trị triệu chứng đái máu; chị không chảy máu thấy được, thuốc không tìm ra nguyên nhân và làm chậm đánh giá (nhận định của ca)."
+    },
+    {
+     "t": "Kê đợt kháng sinh mạnh hơn (quinolon) rồi hẹn thử lại",
+     "v": "h",
+     "n": "Lặp kháng sinh không có bằng chứng nhiễm khuẩn gây hại (tác dụng phụ, kháng thuốc: AUA/CUA/SUFU rUTI 2025, phần mở đầu) và trì hoãn tìm u, sỏi."
+    },
+    {
+     "t": "Trấn an 'viêm đường tiết niệu, uống nhiều nước là hết' và không chuyển",
+     "v": "h",
+     "n": "Bỏ sót yêu cầu thăm dò ác tính khi đái máu dai dẳng (QĐ 2388 mục 3.2.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu vi thể (chưa từng đại thể), dai dẳng: que thử dương 3/3 lần trong gần 2 tháng",
+     "Chưa rõ nguyên nhân: chưa loại được u đường tiết niệu, sỏi, bệnh cầu thận",
+     "Kích ứng âm hộ, teo niệu dục sau mãn kinh, đang bôi kem không rõ",
+     "Không có dấu hiệu cấp cứu, không có dấu đột quỵ; HA phòng khám 136/84",
+     "Bối cảnh: đã khám 3 nơi, mất niềm tin, sợ đột quỵ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: (1) giấy tờ cũ và thuốc đã uống; (2) có nhìn thấy nước tiểu đỏ không; (3) triệu chứng tiết niệu, hông lưng, sốt; (4) dấu cầu thận và đau họng trước đó; (5) kinh nguyệt, phụ khoa; (6) yếu tố nguy cơ ung thư, gia đình; (7) thuốc kể cả bôi; (8) điều chị lo.",
+     "Thứ tự khám: sinh hiệu (HA), tổng trạng và phù, quan sát nước tiểu, bụng – hố thắt lưng, khám phụ khoa, thần kinh ngắn để trả lời nỗi lo.",
+     "Vì sao là đái máu cần đánh giá: QĐ 2388 mục 3.2.2: que ≥1+ đánh giá tiếp, 2/3 lần là dai dẳng, dai dẳng thì thăm dò ác tính ở tuổi phù hợp. QĐ 3931 mục 1 định nghĩa vi thể là > 10.000 hồng cầu/ml.",
+     "Câu hỏi đại thể quan trọng vì tiền sử đái máu đại thể xếp nguy cơ cao (AUA/SUFU Microhematuria 2025, nguồn bổ sung tự tìm; bảng phân tầng 2020 và tóm lược 2025). Hôm nay chưa biết số hồng cầu trên soi nên chưa phân tầng được.",
+     "Cầu thận: đau họng rồi đái máu cần nghĩ viêm cầu thận sau nhiễm trùng (1 đến vài tuần: phù, đái máu, THA, protein niệu – QĐ 2388 mục 4.1) và bệnh thận IgA (đái máu sớm, thường dưới 5 ngày sau viêm họng – mục 4.2). Không phù, protein âm làm ít nghĩ, nhưng đái máu vi thể sau nhiễm trùng có thể kéo dài tới 6 tháng (QĐ 2388 mục 3 lâm sàng) nên cần xét nghiệm.",
+     "Kháng sinh và kem bôi che mất câu hỏi chính: rát là rát ngoài do kích ứng âm hộ, máu trên que vẫn còn sau 3 đợt thuốc."
+    ],
+    "phan_tich_xu_tri": [
+     "Cơ sở không có xét nghiệm, siêu âm, soi: mình không xác nhận cũng không loại trừ được, nên chuyển thay vì 'điều trị thử'. Liệt kê trước điều muốn làm (soi cặn, cấy, protein niệu, creatinin, siêu âm, soi bàng quang theo nguy cơ) rồi mới xét cái làm được.",
+     "Thời điểm cấy nên cách xa đợt kháng sinh cuối (đã 5 ngày); số ngày cần ngừng: không có trong tài liệu đã tải.",
+     "Không kê kháng sinh, thuốc cầm máu, truyền dịch (QĐ 3931 Đái máu mục 3 chỉ dùng khi có dấu hiệu nhiễm trùng hoặc mất máu nhiều).",
+     "Với người đã mất niềm tin: nói rõ ba nơi trước mới làm que thử, lần này sẽ soi cặn, cấy, siêu âm; đưa giấy tóm tắt. Trả lời nỗi lo đột quỵ bằng khám thần kinh và dấu hiệu cụ thể, không gạt đi."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Mang theo 3 phiếu cũ và tuýp kem đến bệnh viện quận trong 1–2 tuần (thời hạn do ca chọn, không có trong tài liệu đã tải).",
+     "Không tự mua thêm kháng sinh trước khi cấy nước tiểu.",
+     "Ngừng kem không nhãn; rửa nước sạch, không gãi, không thụt rửa.",
+     "Đi ngay nếu nước tiểu đỏ, có máu cục, không tiểu được, sốt rét run, đau hông lưng, phù, tiểu ít (QĐ 3931 mục 2a, 3).",
+     "Gọi 115 nếu đột ngột méo miệng, yếu hoặc tê một bên, nói khó, mất thăng bằng, mờ mắt (QĐ 3312/2024 mục 3.1; ERC 2025)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Chị Loan quay lại, mang theo kết quả bệnh viện quận. Chị nói bớt rát nhiều nhưng 'thử vẫn còn máu' và hỏi vậy có phải uống thuốc nữa không. Sinh hiệu: mạch 76 l/p, HA 128/82 mmHg, nhiệt độ 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị Loan được chuyển lên tuyến tỉnh hoặc khoa thận chỉ vì 'còn máu'. Hồng cầu đẳng hình, không protein, creatinin bình thường, vừa soi bàng quang và siêu âm xong nên nơi nhận không có việc mới, chị mất thêm một ngày bán quán và càng tin bệnh mình nặng. Chuyển lại khi có đái máu đại thể, protein niệu, hồng cầu biến dạng, THA hay creatinin tăng (KDIGO 2021 mục 1.3; QĐ 2388 mục 3.2.2).",
+    "nhap_vien": "Chị Loan được cho nhập viện để 'theo dõi cho hết máu'. Không có chỉ định: huyết áp bình thường, không chảy máu thấy được, không tắc nghẽn do máu cục (QĐ 3931 Đái máu mục 3). Chị nằm viện vài ngày, đóng quán, và có thể lại được truyền dịch, kháng sinh không cần thiết.",
+    "theo_doi": "Chị Loan được giữ lại phòng khám đo huyết áp cả buổi và cho thêm đợt kháng sinh vì còn hồng cầu trong nước tiểu. Cấy đã âm và không có dấu nhiễm khuẩn nên thuốc chỉ thêm tác dụng phụ, còn lịch theo dõi dài hạn mà chị cần thì vẫn chưa có."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi đi đủ thứ theo giấy bác sĩ rồi. Bớt rát nhiều rồi, mà tờ này vẫn ghi còn hồng cầu. Vậy tôi có bị gì không, có sắp đột quỵ không?",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/82",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_rat",
+     "noi_dung": "Đã ngừng kem, bôi kem dưỡng ẩm không mùi bác sĩ phụ khoa cho. Rát bên ngoài giảm chừng bảy, tám phần, còn hơi khó chịu cuối bãi vào chiều đứng bếp lâu. Không sốt, không tiểu gấp.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "ket_qua",
+     "noi_dung": "Giấy bệnh viện: soi cặn hai lần cách nhau 1 tuần: hồng cầu 15 rồi 12/quang trường lớn, đẳng hình, không trụ; bạch cầu 2–4; nitrit âm; protein âm. Cấy nước tiểu không mọc. Creatinin 68 µmol/L, eGFR trên 90. Siêu âm: hai thận bình thường, không sỏi, không ứ nước, không khối; bàng quang thành đều. Soi bàng quang: không u, không sỏi, không viêm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi xin xem kết quả",
+     "k": 1,
+     "y": "Đủ dữ kiện phân tầng và loại trừ"
+    },
+    {
+     "id": "khuyen_cua_khoa",
+     "noi_dung": "Bác sĩ tiết niệu dặn 'chưa thấy gì, theo dõi', không hẹn ngày cụ thể; chị không hiểu 'theo dõi' là làm gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cần kế hoạch theo dõi cụ thể"
+    },
+    {
+     "id": "dai_the2",
+     "noi_dung": "Vẫn chưa bao giờ thấy nước tiểu đỏ; không máu cục, không đau hông lưng, không phù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu mới"
+    },
+    {
+     "id": "lo2",
+     "noi_dung": "Chị ngủ được hơn nhưng vẫn lo 'còn máu thì mạch máu yếu'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi lo đột quỵ còn một phần"
+    },
+    {
+     "id": "phu_khoa2",
+     "noi_dung": "Phụ khoa nói 'teo âm đạo sau mãn kinh, kích ứng do kem', hẹn khám lại nếu rát kéo dài. Không ra máu âm đạo.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Đo tại nhà 7 ngày, trung bình 126/80.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm hồng, không phù.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Vàng trong, không đỏ.",
+     "k": 1,
+     "hien": "Nước tiểu vàng trong."
+    },
+    "tiet_nieu": {
+     "a": "Vỗ hông lưng âm tính, không cầu bàng quang.",
+     "k": 1,
+     "hien": "Vỗ hai hố thắt lưng không đau."
+    },
+    "bung": {
+     "a": "Bụng mềm, hạ vị không đau.",
+     "k": 0,
+     "hien": "Bụng mềm, không đau."
+    },
+    "phu_khoa": {
+     "a": "Âm hộ bớt đỏ, còn khô, không còn vết xước; không máu.",
+     "k": 1,
+     "hien": "Âm hộ bớt đỏ, còn khô, không vết xước."
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 1,
+     "hien": "Hai chân không phù."
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 bình thường, không âm thổi."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú.",
+     "k": 0,
+     "hien": "Nói rõ, tay chân cử động đều."
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "a",
+     "r": "Phòng khám không làm được; kết quả bệnh viện 1 tuần trước: hồng cầu 12/quang trường, đẳng hình, protein âm.",
+     "ab": 1,
+     "n": "Đã có kết quả mới, không cần lặp ngay."
+    },
+    "cay_nuoc_tieu": {
+     "v": "n",
+     "r": "Kết quả bệnh viện: không mọc vi khuẩn.",
+     "n": "Không còn dấu hiệu gợi ý nhiễm khuẩn."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Kết quả bệnh viện: creatinin 68 µmol/L, eGFR > 90.",
+     "ab": 0,
+     "n": "Lặp theo lịch năm, không cần hôm nay."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Kết quả bệnh viện: không sỏi, không u, không ứ nước.",
+     "n": "Không lặp khi không có triệu chứng mới; lưu ý siêu âm kém nhạy với sỏi nhỏ (EAU 2026 mục 3.3.1)."
+    },
+    "soi_bang_quang": {
+     "v": "n",
+     "r": "Kết quả bệnh viện: không u, không sỏi.",
+     "n": "Không lặp khi không có triệu chứng mới."
+    },
+    "ct_nieu": {
+     "v": "n",
+     "r": "Phòng khám không có CT.",
+     "n": "Nguy cơ trung bình: siêu âm và soi là đủ (AUA/SUFU Microhematuria 2025, nguồn bổ sung tự tìm); CT nhiều thì dành cho nguy cơ cao."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu vi thể không triệu chứng, chưa rõ nguyên nhân sau đánh giá, nguy cơ trung bình; kích ứng âm hộ, teo niệu dục đã đỡ",
+     "ok": 1,
+     "n": "12–15 hồng cầu/quang trường xếp trung bình (11–25), không đái máu đại thể, không hút thuốc (AUA/SUFU Microhematuria 2025, nguồn bổ sung tự tìm); siêu âm, soi bàng quang bình thường."
+    },
+    {
+     "t": "Ung thư bàng quang",
+     "n": "Soi bàng quang và siêu âm không thấy (nguy cơ còn lại thấp, không bằng 0): theo dõi và đánh giá lại khi đái máu đại thể."
+    },
+    {
+     "t": "Sỏi",
+     "n": "Siêu âm âm tính, không đau; độ nhạy siêu âm với sỏi thận khoảng 45% (EAU 2026 mục 3.3.1) nên không khẳng định tuyệt đối."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Hồng cầu đẳng hình, không trụ, protein âm, creatinin và HA bình thường (QĐ 2388 VCT sau nhiễm trùng mục 4.1; KDIGO 2021 mục 1.3): không có bằng chứng."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu",
+     "n": "Cấy âm, bạch cầu 2–4, nitrit âm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích kết quả trung thực: hôm nay chưa thấy u, sỏi hay dấu bệnh cầu thận, nhưng chưa phải 'hết', cần theo dõi",
+     "v": "c",
+     "n": "Không nói chắc chắn: siêu âm kém nhạy với sỏi (EAU 2026 mục 3.3.1) và đái máu vi thể còn dai dẳng vẫn phải theo dõi (QĐ 2388 mục 3.2.2)."
+    },
+    {
+     "t": "Lịch theo dõi: tổng phân tích nước tiểu, protein hoặc albumin niệu, MLCT và HA hàng năm (QĐ 2388) hoặc quyết định chung có lặp lại tổng phân tích (AUA 2025), thực hiện lại trong 12 tháng (AUA 2020)",
+     "v": "c",
+     "n": "QĐ 2388/2024 mục 3.2.2: đái máu vi thể dai dẳng không protein theo dõi hàng năm. AUA/SUFU 2025 (nguồn bổ sung tự tìm): sau đánh giá âm tính, quyết định chung việc lặp lại; bản 2020 gợi ý thử lại trong 12 tháng (AAFP 2021). Khác vì QĐ viết cho theo dõi thận, AUA cho ung thư; cả hai đúng, ca hẹn lại sau 12 tháng."
+    },
+    {
+     "t": "Đánh giá lại ngay (chuyển tiết niệu) nếu nhìn thấy nước tiểu đỏ, máu cục, triệu chứng tiểu mới hoặc hồng cầu tăng",
+     "v": "c",
+     "n": "Đái máu đại thể chuyển sang nguy cơ cao: soi bàng quang và hình ảnh cắt lớp (AUA/SUFU Microhematuria 2025, nguồn bổ sung tự tìm; phân tầng 2020: AAFP 2021)."
+    },
+    {
+     "t": "Chuyển thận nếu protein niệu, hồng cầu biến dạng hay trụ, THA mới hoặc creatinin tăng",
+     "v": "c",
+     "n": "KDIGO 2021 mục 1.3 (soi cặn tìm hồng cầu biến dạng, trụ); QĐ 2388 mục 3.2.2."
+    },
+    {
+     "t": "Tiếp tục không bôi thuốc không rõ; dưỡng ẩm âm hộ; hẹn phụ khoa nếu còn rát (cân nhắc estrogen tại chỗ do phụ khoa)",
+     "v": "c",
+     "n": "Teo niệu dục và viêm da âm hộ là tình trạng cần được khám, ghi nhận khi đánh giá triệu chứng tiểu (AUA/CUA/SUFU rUTI 2025, phần khám). Chỉ định và liều estrogen tại chỗ cho teo niệu dục đơn thuần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trả lời nỗi lo đột quỵ: HA bình thường, khám không dấu thần kinh, đái máu không báo trước đột quỵ; đo HA định kỳ và nhớ dấu cấp cứu",
+     "v": "c",
+     "n": "HA 128/82, tại nhà 126/80, dưới ngưỡng 140/90 và 135/85 (VSH/VNHA 2024); dấu đột quỵ (QĐ 3312/2024 mục 3.1)."
+    },
+    {
+     "t": "Nếu rát tiểu dai dẳng không giải thích được sau xử trí phụ khoa thì báo tiết niệu (có thể làm tế bào niệu)",
+     "v": "a",
+     "n": "Tế bào niệu cân nhắc cho đái máu vi thể dai dẳng kèm triệu chứng kích thích sau đánh giá âm tính (AUA/SUFU Microhematuria 2025, nguồn bổ sung tự tìm, theo bản tóm lược)."
+    },
+    {
+     "t": "Kê kháng sinh vì còn hồng cầu",
+     "v": "w",
+     "n": "Cấy âm; kháng sinh chỉ khi có dấu hiệu nhiễm trùng (QĐ 3931 mục 3)."
+    },
+    {
+     "t": "Lặp soi bàng quang, siêu âm mỗi vài tháng khi không có triệu chứng",
+     "v": "w",
+     "n": "Không có trong tài liệu đã tải cơ sở nào cho lịch đó; tốn kém, chị đã mất niềm tin."
+    },
+    {
+     "t": "Nói chị 'khỏi rồi, khỏi cần thử lại'",
+     "v": "h",
+     "n": "Bỏ theo dõi khi đái máu vi thể còn dai dẳng (QĐ 2388 mục 3.2.2), dễ bỏ sót lần tái phát."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu vi thể dai dẳng, chưa rõ nguyên nhân sau đánh giá tiết niệu (soi cặn, cấy, creatinin, siêu âm, soi bàng quang)",
+     "Nguy cơ trung bình theo soi cặn 12–15 hồng cầu/quang trường, không đại thể",
+     "Không bằng chứng cầu thận, nhiễm khuẩn",
+     "Kích ứng âm hộ, teo niệu dục đỡ một phần",
+     "Sợ đột quỵ còn lại, HA bình thường"
+    ],
+    "phan_tich_chan_doan": [
+     "Đọc kết quả theo câu hỏi: máu từ cầu thận không (đẳng hình, không trụ, protein âm); có nhiễm khuẩn không (cấy âm); u, sỏi (siêu âm, soi bình thường).",
+     "Phân tầng: nhóm trung bình khi 11–25 hồng cầu/quang trường; phụ nữ dưới 60 tuổi không bị xếp cao chỉ vì tuổi (AUA/SUFU 2025, nguồn bổ sung tự tìm, theo bản tóm lược). Siêu âm và soi bàng quang là đúng mức cho nhóm này.",
+     "'Đỡ một phần' gồm hai dòng khác nhau: rát đỡ do bỏ kem và chăm sóc âm hộ; hồng cầu trên soi còn, chưa được giải thích. Không để triệu chứng đỡ đóng hồ sơ đái máu.",
+     "Âm tính không có nghĩa là không có nguyên nhân: siêu âm kém nhạy với sỏi nhỏ; cần kế hoạch và ngưỡng mở lại hồ sơ."
+    ],
+    "phan_tich_xu_tri": [
+     "Không thuốc là quyết định chủ động: không nhiễm khuẩn, không chảy máu nhiều, chưa có nguyên nhân để điều trị.",
+     "Phòng khám không có xét nghiệm nên lịch theo dõi phải ghi rõ nơi làm, thời điểm và người xem kết quả; đưa chị một tờ giấy ghi 'khi nào đi ngay'.",
+     "Lịch hằng năm: QĐ 2388 mục 3.2.2; AUA 2025 để người bệnh cùng quyết. Chị lo nhiều nên ca hẹn 12 tháng.",
+     "Nguyên nhân chưa rõ có thể tái hiện sau nhiều tháng; dặn rõ để chị quay lại thay vì sang nơi thứ tư."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Kết quả đợt này chưa thấy u, sỏi hay bệnh cầu thận; chưa phải là hết, mỗi năm thử nước tiểu, protein niệu, chức năng thận, đo huyết áp (QĐ 2388 mục 3.2.2).",
+     "Nhìn thấy nước tiểu đỏ hoặc nâu, dù một lần rồi hết, hãy đến ngay, mang theo kết quả cũ.",
+     "Đi khám sớm nếu phù, tiểu bọt, tiểu ít, đau hông lưng, sốt, tiểu khó.",
+     "Không bôi thuốc không rõ; còn rát thì khám phụ khoa.",
+     "Đo huyết áp tại nhà thỉnh thoảng; méo miệng, yếu tê một bên, nói khó đột ngột thì gọi 115."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Loan giữ lịch và thử lại, hồng cầu vẫn lác đác. Tám tháng sau, một buổi sáng chị thấy nước tiểu hồng một lần rồi hết; nhờ đã được dặn nên chị không tự mua thuốc mà quay lại ngay, được chuyển tiết niệu. Vì đã có đái máu đại thể, chị được xếp nguy cơ cao, làm CT hệ tiết niệu nhiều thì và soi bàng quang lại: chưa thấy u hay sỏi, cấy âm. Đái máu tái phát chưa rõ nguyên nhân; chị tiếp tục theo dõi, có thể hội chẩn thận nếu xuất hiện protein niệu. Kết cục là hư cấu của ca.",
+ "nhieu": [
+  "Ba nơi trước chỉ dùng que thử rồi cho kháng sinh: chị mệt, mất niềm tin. Xem lại giấy cũ, không phê phán đồng nghiệp, nói rõ lần này làm gì khác.",
+  "Tiền sử đau họng, tự uống amoxicillin, ngứa rát sau đó, kem không nhãn: dễ quy hết cho 'viêm đường tiết niệu' hoặc 'viêm phụ khoa' và dừng tìm nguyên nhân máu.",
+  "Triệu chứng đỡ ở lượt 2 dễ làm đóng hồ sơ trong khi hồng cầu trên soi vẫn còn."
+ ],
+ "bai_hoc_bien": [
+  "Que thử dương lặp lại là đái máu dai dẳng cần thăm dò ác tính, kể cả khi không nhìn thấy máu (QĐ 2388 mục 3.2.2).",
+  "Không xét nghiệm thì quyết định bằng lâm sàng: liệt kê điều cần làm, nhận giới hạn, chuyển có thông tin đủ.",
+  "Điều trị lặp kháng sinh không bằng chứng nhiễm khuẩn là trì hoãn chẩn đoán.",
+  "Đỡ triệu chứng không đồng nghĩa hết đái máu; âm tính một lần vẫn cần ngưỡng mở lại hồ sơ.",
+  "Nỗi lo thật (đột quỵ) phải được hỏi ra và trả lời cụ thể."
+ ],
+ "diem_nho": [
+  "Đái máu vi thể: > 10.000 hồng cầu/ml (QĐ 3931 Đái máu mục 1); que ≥1+ cần đánh giá, 2/3 lần là dai dẳng (QĐ 2388 mục 3.2.2).",
+  "Nguyên nhân: sỏi, u thận, u biểu mô tiết niệu, u bàng quang, nhiễm trùng, chấn thương, viêm cầu thận, viêm kẽ (QĐ 3931 mục 2c).",
+  "Nước tiểu đỏ không do máu và máu phụ khoa phải loại (QĐ 3931 mục 2b).",
+  "Nguy cơ theo AUA (nguồn bổ sung): trung bình 11–25 HC/quang trường; cao khi > 25, > 30 gói-năm hoặc từng đái máu đại thể.",
+  "Bộ dấu đột quỵ: mặt, tay chân, lời nói, thăng bằng, mắt, gọi 115 (ERC 2025)."
+ ],
+ "nguon": [
+  "TL-0280 · BYT – QĐ 2388/QĐ-BYT 2024 – mục 3.2.2 (tìm hồng cầu nước tiểu, thăm dò hình ảnh); Viêm cầu thận sau nhiễm trùng mục 3, 4.1, 4.2.",
+  "TL-0285 · BYT – QĐ 3931/QĐ-BYT 2015 – Đái máu mục 1, 2a, 2b, 2c, 3.",
+  "TL-0680 · KDIGO 2021 Glomerular Diseases – mục 1.3.",
+  "TL-0511 · EAU Guidelines on Urolithiasis 2026 – mục 3.3.1.",
+  "TL-0522 · AUA/CUA/SUFU Recurrent UTI 2025 – khuyến cáo cấy trước điều trị, phần khám (viết cho nhiễm khuẩn tiết niệu tái phát).",
+  "QĐ 3312/QĐ-BYT 2024 (đột quỵ não) mục 3.1; ERC Guidelines 2025 First Aid (BE-FAST); TL-0288 VSH/VNHA 2024 (ngưỡng huyết áp).",
+  "AUA/SUFU Microhematuria Guideline 2025 (Barocas DA et al., J Urol 2025;213(5):547-557, doi:10.1097/JU.0000000000004490) – nguồn bổ sung tự tìm, chưa đọc bản đầy đủ; dùng tóm lược https://www.aafp.org/afp/2026/0800/practice-guidelines-microhematuria và https://www.guidelinecentral.com/insights/microhematuria-guidelines-timeline/",
+  "AAFP 2021 (tóm tắt AUA/SUFU 2020), nguồn bổ sung tự tìm: https://www.aafp.org/afp/2021/1200/p655.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: 2026-12-22. Đã đọc: TL-0280 (3.2.2; VCT sau nhiễm trùng), TL-0285 (Đái máu 1–3), TL-0680 (1.3), TL-0511 (3.3.1), TL-0522, TL-0288, QĐ 3312 đột quỵ (3.1), ERC 2025 First Aid; tóm lược web AUA 2025/2020.",
+  "Thiếu tài liệu: bản AUA/SUFU Microhematuria 2025 đầy đủ (TL-0520 trong kho là tài liệu rUTI); thời hạn chuyển đái máu vi thể; số ngày ngừng kháng sinh trước cấy; lịch lặp hình ảnh sau đánh giá âm tính; cách chăm sóc vùng âm hộ.",
+  "Thiết kế: lượt 1 chuyen_tuyen (không cấp cứu), lượt 2 ve_hen. Không cờ đỏ: chưa từng đái máu đại thể. Kết quả cận lâm sàng tuyến trên, ket_cuc và nhân vật là hư cấu. Không kê đơn ở cả hai lượt. Không dùng ảnh da."
+ ]
+}
