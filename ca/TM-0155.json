@@ -1,0 +1,814 @@
+{
+ "ma_ca": "TM-0155",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-22)",
+ "benh": "TM_viem_xoang_man_rat_cao_tuoi_noi_tro_khong_do_sau_du_lich_doi_thuoc_ngu",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm xoang mạn",
+  "chan_doan_phai_loai_tru": [
+   "U hốc mũi",
+   "Nấm xoang"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Sau du lịch vùng đang có dịch",
+  "thuoc_dang_dung": "Thuốc ho long đờm",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ"
+ },
+ "benh_nhan": {
+  "ten": "Đỗ Thị Nhạn",
+  "tuoi": 79,
+  "gioi": "Nữ",
+  "nghe": "Nội trợ, ở nhà nấu ăn, trông cháu",
+  "can_nang": 48,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà' hoặc 'bà Nhạn'. Bà xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ'. Con gái gọi bà là 'mẹ', xưng 'con' hoặc 'em' với bác sĩ.",
+  "tinh_cach": "Hiền, kín đáo, ít nói, quen để con quyết. Sợ làm phiền con. Kể bệnh bằng chuyện sinh hoạt ('ăn không thấy ngon', 'nằm không yên'). Muốn ngủ được hơn mọi thứ.",
+  "kieu_nhieu": "Thân nhân trả lời thay: chị Oanh trả lời gần hết, nói chắc nhưng sai về mũi ('mẹ không nghẹt') và lạc quan về tuân thủ. Bà chỉ nói rõ khi bác sĩ hỏi thẳng bà, gọi tên bà, hoặc mời con ra ngoài. Bà không nói chuyện thuốc ngủ trước mặt con. Khi bác sĩ hỏi chung, người nhà trả lời.",
+  "nguoi_nha": "Con gái Oanh, 50 tuổi, bán hàng online, sốt sắng, hay cắt lời mẹ; trả lời thay các câu về ăn ngủ, thuốc men (nguoi_noi = nguoi_nha) trừ khi bác sĩ yêu cầu hỏi riêng.",
+  "ten_nguoi_nha": "Oanh (con gái)",
+  "ngoai_hinh": {
+   "da": "#c99a76",
+   "toc": "#d8d4cd",
+   "kieuToc": "bui",
+   "ao": "#8c6d8f",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 5,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a984",
+    "toc": "#231c18",
+    "kieuToc": "dai",
+    "ao": "#3f7f8c",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho đờm về đêm, mất ngủ, ăn kém mấy tháng nay; con gái đưa đi khám, xin thuốc long đờm mạnh hơn",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm; cũng không có CT và máy nội soi mũi."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đỗ Thị Nhạn, 79 tuổi, nội trợ, con gái là chị Oanh đưa đến. Chị Oanh đăng ký thay: mẹ ho đờm, mất ngủ, ăn kém mấy tháng nay. Bà ngồi yên, thỉnh thoảng khịt mũi, đằng hắng. Sinh hiệu: nhiệt độ 36,7 °C, mạch 80 l/p, HA 136/76 mmHg, nhịp thở 18 l/p, SpO₂ 96%, cân nặng 48 kg, cao 1,50 m.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Nhạn bị giữ lại truyền dịch, tiêm kháng sinh vì 'già yếu, ho đờm, ăn kém', dù không sốt, SpO₂ 96%, không có dấu hiệu biến chứng mắt hay nội sọ (EPOS 2020, Hình 1.6.1, tr. 13). Ở giường lạ bà càng mất ngủ, dễ bị cho thêm thuốc ngủ, mà ở người cao tuổi thuốc ngủ làm tăng lú lẫn, té ngã (AGS Beers 2023, Bảng 2). Ra viện hai mẹ con vẫn chưa được dạy rửa mũi và xịt thuốc.",
+    "chuyen_tuyen": "Chị Oanh phải nghỉ việc đưa mẹ lên bệnh viện tỉnh chờ cả buổi, khi bà chưa được thử điều trị nền và chưa có dấu hiệu cảnh báo; EPOS 2020 (Hình 1.6.1, tr. 13) chỉ chuyển chuyên khoa khi điều trị ở tuyến đầu 6–12 tuần không đỡ hoặc có dấu hiệu cảnh báo. Bà mệt, ngại đi lại, có thể bỏ khám và tiếp tục mua thuốc long đờm uống."
+   },
+   "loi_mo": "Dạ thưa bác sĩ, mẹ con ho đờm hoài, đêm không ngủ được, ăn uống kém mấy tháng nay. Uống thuốc long đờm cả mấy chục gói mà không hết, bác sĩ cho mẹ con loại mạnh hơn.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "136/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Con gái kể: mẹ ho có đờm, nhất là đêm, mất ngủ, ăn ít, người mệt mấy tháng nay; xin thuốc long đờm mạnh hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khai ra: ho đờm, mất ngủ, ăn kém (không kêu mũi)"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Chị Oanh nói 'mẹ không nghẹt mũi, không sổ mũi gì đâu'. Hỏi thẳng bà: đờm đặc từ sau mũi chảy xuống cổ phải khạc; nằm xuống nghẹt cả hai bên, phải há miệng thở; thỉnh thoảng hỉ ra mủ vàng đục; nặng hai má và trán; ăn gì cũng nhạt, không còn nghe mùi cơm, mùi nước mắm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy mũi sau, nghẹt mũi hai bên, giảm ngửi, tức mặt: đủ triệu chứng viêm mũi xoang mạn; người nhà phủ nhận thay",
+     "dieu_kien_lo": "Hỏi trực tiếp bà từng triệu chứng mũi; hỏi qua chị Oanh thì chỉ nhận được 'không'."
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 5 tháng trước bà đi chơi Đà Lạt với con cháu đúng lúc ở đó đang có dịch cúm, cả xe mấy người sốt. Bà sốt 3 ngày, sổ mũi, ho; hết sốt nhưng đờm và nghẹt không bao giờ hết hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau du lịch vùng dịch; đã hơn 12 tuần, không có quãng hết"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hai tháng nay chị Oanh mua ở tiệm thuốc: gói acetylcystein 200 mg, ngày 3 gói, và một chai siro long đờm không nhớ tên. Đờm loãng hơn chút rồi đâu vào đó. Chưa dùng kháng sinh, chưa xịt gì vào mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: thuốc ho long đờm, không giải quyết gốc ở mũi xoang"
+    },
+    {
+     "id": "ho_toan_than",
+     "noi_dung": "Ho và đằng hắng nhiều khi mới nằm và sáng dậy; đờm trắng đục đến vàng, không có máu. Không sốt chiều, không đổ mồ hôi đêm, cân gần như cũ (trước đi chơi 49 kg). Không khó thở, không phù chân, không phải ngồi dậy để thở. Không ợ chua, không nuốt vướng. Trong nhà không ai bị lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho hơn 2 tuần ở người cao tuổi: phải nghĩ lao; chưa gợi ý suy tim, trào ngược"
+    },
+    {
+     "id": "co_do_am",
+     "noi_dung": "Không chảy máu mũi, không đóng vảy, không nghe mùi thối. Hai bên mũi như nhau. Không nhìn đôi, mắt không sưng, không mờ thêm, má không tê, răng giả không lỏng, không đau đầu dữ dội, không lú lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu cảnh báo và triệu chứng một bên đều âm tính"
+    },
+    {
+     "id": "giac_ngu",
+     "noi_dung": "Nằm cả tiếng mới ngủ, đêm thức 2–3 lần vì đờm và khô họng, thức rồi nằm lo chuyện con trai làm ăn xa. Trưa ngủ bù gần 2 tiếng, tối uống trà. Hơn 3 tháng nay đêm nào cũng vậy. Không chán sống, vẫn thích trông cháu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ: do nghẹt, đờm và thói quen (ngủ trưa dài, trà tối, lo); cần sàng lọc khí sắc"
+    },
+    {
+     "id": "ngu_ngay",
+     "noi_dung": "Chị Oanh nói đêm bà ngáy nhẹ từ ngày nghẹt mũi; không thấy bà ngưng thở; ban ngày không ngủ gật khi đang nói chuyện.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ít gợi ý ngưng thở khi ngủ"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không tiểu đường (khám sức khỏe đầu năm đường bình thường), không hen, không dị ứng thuốc, không mổ mũi, không hút thuốc, không dùng thuốc giảm đau thường xuyên, không uống thuốc huyết áp. Chưa dùng thuốc ngủ bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có yếu tố suy giảm miễn dịch cho nấm thể xâm lấn"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không hắt hơi từng tràng, không ngứa mũi, không ngứa mắt, không chảy nước mũi trong.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ít gợi ý viêm mũi dị ứng"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Điều bà mong nhất hôm nay là được cho thuốc ngủ để ngủ một giấc tới sáng; bà hàng xóm có viên uống vào ngủ ngon. Bà không dám nói trước mặt con vì chị Oanh bảo thuốc ngủ uống vào lú.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: muốn được cho thuốc ngủ",
+     "dieu_kien_lo": "Mời chị Oanh ra ngoài hoặc hỏi riêng bà 'bà mong bác sĩ giúp gì nhất'; hoặc hỏi kỹ về giấc ngủ rồi hỏi bà có muốn dùng gì để ngủ không."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Người cao tuổi nhỏ người, 48 kg, cao 150 cm (BMI 21,3), tỉnh, tiếp xúc tốt, trả lời chậm nhưng đúng. Thở bằng miệng khi ngồi lâu, môi khô nhẹ, giọng mũi. Không phù, không hạch.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Soi mũi trước (đèn trán, mỏ vịt mũi): niêm mạc hai bên phù, sung huyết nhẹ, cuốn dưới to vừa; dịch nhầy mủ vàng đục ở sàn mũi và khe giữa cả hai bên; không thấy polyp, khối, loét, vảy, máu, mảng nâu đen. Họng: dịch nhầy đục chảy dọc thành sau, thành sau họng lổn nhổn hạt. Tai: màng nhĩ hai bên bình thường. Soi trước chỉ thấy phần trước hốc mũi.",
+     "k": 1
+    },
+    "noi_soi_mui": {
+     "a": "Phòng khám không có ống nội soi mũi xoang; chỉ soi được mũi trước.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Ấn tức nhẹ hai má, hai bên như nhau; không sưng, đỏ; không hạch cổ, không khối vùng mặt.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Hàm trên mang răng giả tháo lắp, lợi và khẩu cái không loét, không phồng, không đau.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Không sưng đỏ quanh mắt, không lồi mắt, vận nhãn đủ các hướng, không nhìn đôi; đếm ngón tay rõ hai mắt.",
+     "k": 1
+    },
+    "thu_khuu_giac": {
+     "a": "Từng bên, ba mùi quen (nước mắm, cà phê, dầu gió): mỗi bên chỉ nhận đúng 1/3. Giảm ngửi hai bên.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, tần số 80 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, tiếp xúc tốt; khí sắc hơi lo, không trầm buồn rõ, còn thích trông cháu; không ý tưởng tự hại; nhớ ngày, nơi chốn đúng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "e",
+     "r": "Không thấy đông đặc, hang hay nốt nghi lao; bóng tim không to; cung động mạch chủ vôi hóa nhẹ.",
+     "n": "Ho có đờm trên 2 tuần là triệu chứng nghi lao quan trọng nhất, cần chụp X-quang ngực (BYT 2024, Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao, mục 1.1, Bảng 1–2)."
+    },
+    "xpert": {
+     "v": "u",
+     "r": "Xpert MTB/RIF: không phát hiện vi khuẩn lao. Soi AFB 2 mẫu đờm âm tính.",
+     "n": "Hữu ích vì ho đờm kéo dài ở người cao tuổi; chẩn đoán xác định lao dựa vào bằng chứng vi khuẩn (BYT 2024 bệnh lao, mục 3.2.2). Nếu nơi khám không làm tại chỗ thì gửi mẫu đờm."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 5,8 mmol/L (ăn sáng cách 2 giờ).",
+     "bang": {
+      "glu": 5.8
+     },
+     "ghi_chu_mau": "Mao mạch ngẫu nhiên.",
+     "n": "Đái tháo đường là yếu tố thuận lợi của nấm xoang xâm lấn (QĐ 5643/2015, Viêm mũi xoang do nấm, mục 2 và 3.1.2). Một lần đo không chẩn đoán hay loại trừ đái tháo đường."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Bạch cầu, hồng cầu, tiểu cầu trong giới hạn bình thường; không tăng bạch cầu ái toan.",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 60,
+      "lym_pct": 30,
+      "eos_pct": 3,
+      "hgb": 122,
+      "plt": 238
+     },
+     "n": "Không cần để chẩn đoán CRS; không làm không trừ điểm."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 3 mg/L.",
+     "bang": {
+      "crp": 3
+     },
+     "n": "CRP là dấu hiệu dùng trong viêm xoang cấp nghi vi khuẩn (EPOS 2020, mục 2.3.1.3), không đổi xử trí ở bệnh 5 tháng."
+    },
+    "xq_xoang": {
+     "v": "n",
+     "r": "Mờ nhẹ hai xoang hàm, không kết luận được.",
+     "n": "QĐ 5643/2015 (Viêm mũi xoang mạn tính, mục 3.1.2): X-quang thường cho hình không rõ, ít dùng; EPOS 2020 dùng nội soi hoặc CT (mục 2.1.2.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang mạn hai bên, chưa thấy polyp, biểu hiện không điển hình ở người 79 tuổi (viêm xoang mạn)",
+     "ok": 1,
+     "n": "Trên 12 tuần (khoảng 5 tháng), có nghẹt mũi và chảy mũi sau, kèm giảm ngửi, tức mặt (EPOS 2020, mục 2.1.3.3, tr. 32; QĐ 5643/2015, Viêm mũi xoang mạn tính, mục 1 và 3.1.1: ho, khịt khạc đờm, mệt, soi có mủ khe giữa). Bằng chứng khách quan bằng soi mũi trước được AAO-HNSF 2025 (KAS 7b) chấp nhận; EPOS 2020 (mục 2.1.2.1, tr. 31) đòi nội soi hoặc CT ở định nghĩa lâm sàng đầy đủ, còn ở tuyến đầu định nghĩa theo triệu chứng (mục 2.1.3). Muốn biết chắc có polyp nhỏ hay không cần nội soi (AAO-HNSF 2025, KAS 10)."
+    },
+    {
+     "t": "U hốc mũi, xoang",
+     "n": "Chưa nghĩ: hai bên như nhau, không chảy máu, vảy, hôi, tê má, dấu hiệu mắt; soi trước không thấy khối. Triệu chứng một bên, chảy máu là dấu hiệu chuyển ngay (EPOS 2020, Hình 1.6.1, tr. 13); u ác mũi xoang có thể giả viêm xoang mạn (QĐ 5643/2015, U ác tính mũi xoang, mục 3, tr. 123). Phần sau hốc mũi chưa nhìn được nên phải theo dõi và chuyển nếu không đỡ."
+    },
+    {
+     "t": "Nấm xoang",
+     "n": "Chưa nghĩ: hai bên (nấm thường một bên, QĐ 5643/2015, Viêm mũi xoang do nấm, mục 3.2), không mảng nâu đen, không đau dữ dội, sốt, chảy mũi lẫn máu; không đái tháo đường, không suy giảm miễn dịch đã biết (mục 3.1.2–3.1.3). Không đỡ thì cần CT, nội soi."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Phải loại vì ho đờm trên 2 tuần ở người cao tuổi (BYT 2024 bệnh lao, Bảng 1). Không sốt chiều, mồ hôi đêm, sụt cân rõ; X-quang và đờm không gợi ý."
+    },
+    {
+     "t": "Suy tim gây ho đêm",
+     "n": "Ít khả năng: không khó thở, không phải ngồi dậy, không phù, phổi không ran, bóng tim không to; ho đi kèm triệu chứng mũi."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Không phải: kéo dài hơn 12 tuần, không sốt, không đau một bên dữ dội (EPOS 2020, mục 2.3.1.3)."
+    },
+    {
+     "t": "Viêm mũi dị ứng",
+     "n": "Ít khả năng: không hắt hơi, ngứa, nước mũi trong; có mủ khe giữa (QĐ 5643/2015, Viêm mũi xoang mạn tính, mục 3.2)."
+    },
+    {
+     "t": "Mất ngủ mạn đi kèm (triệu chứng mũi, thói quen ngủ, lo lắng)",
+     "n": "Trên 3 tháng, đêm nào cũng khó ngủ: cần xử trí song song chứ không chỉ chờ hết nghẹt; trị nguyên nhân mũi xoang và CBT-I (ESRS 2023, mục 1.4)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về điều trị ngoại trú, hẹn tái khám đánh giá sau khoảng 8 tuần (quay lại sớm nếu nặng hơn), không chuyển tuyến lượt này",
+     "v": "c",
+     "n": "EPOS 2020 (Hình 1.6.1, tr. 13): tuyến đầu dùng rửa mũi và corticoid xịt, đánh giá ở 6–12 tuần, không đỡ mới chuyển. Mốc 8 tuần do biên tập chọn trong khoảng đó."
+    },
+    {
+     "t": "Rửa mũi nước muối đẳng trương hằng ngày (nước đun sôi để nguội, nước cất hoặc nước đóng chai), hướng dẫn cả bà và con làm mẫu",
+     "v": "c",
+     "n": "EPOS 2020, Bảng 1.6.1: nước muối đẳng trương hoặc Ringer lactat có hiệu quả; AAO-HNSF 2025, KAS 11 (không dùng nước giếng); QĐ 5643/2015, mục 4.3.1."
+    },
+    {
+     "t": "Corticoid xịt mũi hằng ngày, dạy kỹ thuật, dặn dùng đều nhiều tuần",
+     "v": "c",
+     "n": "EPOS 2020, Bảng 1.6.1 (bằng chứng 1a, dùng dài hạn hiệu quả, an toàn) và Hình 1.6.1 (dạy tuân thủ, kỹ thuật); AAO-HNSF 2025, KAS 11; QĐ 5643/2015, mục 4.3.1."
+    },
+    {
+     "t": "Kháng sinh: không kê thường quy cho viêm xoang mạn, hoặc kháng sinh uống khoảng 2–3 tuần theo hướng dẫn trong nước",
+     "v": "c",
+     "n": "Hai nguồn khác nhau: QĐ 5643/2015 (Viêm mũi xoang mạn tính, mục 4.3.1, tr. 99) kháng sinh thường 2–3 tuần; EPOS 2020 (Hình 1.6.1; Bảng 1.6.1: kháng sinh ngắn chưa rõ lợi ích) và AAO-HNSF 2025 (KAS 14) không dùng theo kinh nghiệm, trừ thể thứ phát hoặc biến chứng. Khác vì mô hình bệnh cũ (nhiễm khuẩn) so với mới (viêm mạn)."
+    },
+    {
+     "t": "Chưa kê thuốc ngủ: trị nghẹt mũi, đờm và dạy CBT-I dạng ngắn (giờ dậy cố định, chỉ lên giường khi buồn ngủ, bớt ngủ trưa, bỏ trà tối, thư giãn); hoặc nếu vẫn không đủ, bàn chung rồi dùng thuốc ngắn hạn tối đa 4 tuần",
+     "v": "c",
+     "n": "CBT-I là điều trị đầu tay (ESRS 2023, mục 1.4; AASM 2021, khuyến cáo 1–2); QĐ 2058/2020 (Bài 27, mục 4) dùng cả vệ sinh giấc ngủ và thuốc; ESRS 2023: thuốc ngắn hạn tối đa 4 tuần khi CBT-I chưa đủ. AGS Beers 2023 (Bảng 2) tránh benzodiazepin, thuốc nhóm Z ở người cao tuổi nên không chọn hai nhóm này."
+    },
+    {
+     "t": "Tầm soát lao vì ho đờm trên 2 tuần (X-quang ngực, xét nghiệm đờm)",
+     "v": "c",
+     "n": "BYT 2024, Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao, mục 1.1–1.2 và 3.2.2."
+    },
+    {
+     "t": "Hỏi riêng bà khi con ra ngoài, rồi (được bà đồng ý) giải thích chung cho hai mẹ con; để bà tự nói triệu chứng",
+     "v": "c",
+     "n": "Người nhà trả lời thay làm mất triệu chứng mũi và mong muốn thuốc ngủ. Kỹ thuật giao tiếp, không lấy từ tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi viện ngay: sưng đỏ quanh mắt, lồi mắt, nhìn đôi, giảm thị lực, đau đầu dữ dội, sưng trán, sốt cao, cứng cổ, lú lẫn, triệu chứng một bên, chảy máu, đóng vảy, mùi hôi",
+     "v": "c",
+     "n": "EPOS 2020, Hình 1.6.1, tr. 13 (dấu hiệu cảnh báo, chuyển ngay)."
+    },
+    {
+     "t": "Acetylcystein đang uống: ngưng dần khi đã rửa mũi, hoặc tiếp tục thêm ít ngày; không tăng liều, không mua thêm siro",
+     "v": "a",
+     "n": "EPOS 2020 (mục 6.1.18): dữ liệu về thuốc tiêu nhầy trong viêm xoang mạn rất ít; QĐ 5643/2015 không nêu thuốc long đờm trong bài CRS."
+    },
+    {
+     "t": "Melatonin giải phóng chậm ngắn hạn cho mất ngủ",
+     "v": "a",
+     "n": "ESRS 2023 (mục 4.2.6): melatonin giải phóng chậm cho người trên 55 tuổi tối đa 3 tháng; AASM 2017 (khuyến cáo 12) gợi ý không dùng melatonin. Liều, chế phẩm lưu hành: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Corticoid uống ngắn ngày",
+     "v": "a",
+     "n": "QĐ 5643/2015 (mục 4.3.1) có corticoid uống; EPOS 2020 (Bảng 1.6.1): đợt ngắn chủ yếu cho CRS có polyp, có tác dụng phụ. Bà 79 tuổi, không polyp, không phải bước đầu."
+    },
+    {
+     "t": "Kê benzodiazepin (diazepam…) hoặc thuốc nhóm Z để bà ngủ",
+     "v": "w",
+     "n": "AGS Beers 2023, Bảng 2: tránh ở người cao tuổi (lú lẫn, sảng, té ngã, gãy xương). Bà chưa được trị nguyên nhân và chưa thử CBT-I."
+    },
+    {
+     "t": "Kê kháng histamin thế hệ 1 (chlorpheniramin, diphenhydramin) hoặc thuốc cảm để 'khô đờm, dễ ngủ'",
+     "v": "w",
+     "n": "AGS Beers 2023, Bảng 2: tránh ở người cao tuổi (kháng cholin, lú lẫn, té ngã); ESRS 2023: không khuyến cáo kháng histamin trị mất ngủ."
+    },
+    {
+     "t": "Xịt co mạch (oxymetazolin, xylometazolin) dùng kéo dài để hết nghẹt",
+     "v": "w",
+     "n": "QĐ 5643/2015 (Viêm mũi xoang cấp, mục 4.2.1): xịt kéo dài làm bệnh nặng hơn; EPOS 2020 (Bảng 1.6.1): nói chung không dùng co mạch trong CRS."
+    },
+    {
+     "t": "Kê thuốc kháng nấm (uống hoặc xịt)",
+     "v": "w",
+     "n": "EPOS 2020 (Bảng 1.6.1) và AAO-HNSF 2025 (KAS 12): khuyến cáo không dùng trong CRS."
+    },
+    {
+     "t": "Nhập viện truyền kháng sinh hoặc chuyển ngay tuyến trên khi chưa có dấu hiệu cảnh báo và chưa thử điều trị nền",
+     "v": "w",
+     "n": "EPOS 2020, Hình 1.6.1: chuyển ngay chỉ khi có dấu hiệu cảnh báo; chuyển chuyên khoa sau 6–12 tuần không đỡ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang mạn hai bên, chưa thấy polyp qua soi mũi trước, khoảng 5 tháng, khởi phát sau nhiễm trùng hô hấp khi đi vùng dịch",
+     "Biểu hiện không điển hình ở người 79 tuổi: ho đờm đêm, mất ngủ, ăn kém, mệt; triệu chứng mũi bị người nhà phủ nhận",
+     "Mất ngủ mạn đi kèm; đã tầm soát lao âm tính; không có dấu hiệu cảnh báo"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đừng dừng ở 'ho đờm'. Hỏi thẳng người bệnh: đờm từ đâu xuống, nghẹt bên nào, ngửi được không, từ bao giờ, sau chuyện gì. Sau đó hỏi thuốc đang uống, dấu hiệu lao, dấu hiệu cảnh báo từng bên, giấc ngủ, và hỏi riêng bà mong gì.",
+     "Khám: soi mũi trước thấy mủ khe giữa hai bên và phù nề, đủ làm bằng chứng khách quan theo AAO-HNSF 2025 (KAS 7b); nội soi giúp thấy phần sau và polyp nhỏ (KAS 10) nhưng phòng khám không có. Khám thêm mắt, khứu giác, răng miệng, tim phổi.",
+     "Cận lâm sàng: X-quang ngực và đờm để loại lao (BYT 2024, Bảng 1); không cần X-quang xoang (QĐ 5643/2015, mục 3.1.2).",
+     "Vì sao dễ bỏ sót: người cao tuổi kể ho, mất ngủ, ăn kém chứ không kể mũi; người nhà trả lời thay; đã được gắn nhãn 'ho đờm' và uống long đờm. Lưu ý áp dụng: tài liệu đã tải không có khuyến cáo riêng cho CRS ở người từ 75 tuổi; EPOS 2020 (mục 5.1.1) chỉ nêu CRS tuổi già ít liên quan dị ứng, ít eosinophil hơn."
+    ],
+    "phan_tich_xu_tri": [
+     "Nền: rửa mũi nước muối đẳng trương và corticoid xịt, dạy kỹ thuật cho cả hai mẹ con, đánh giá ở 6–12 tuần (EPOS 2020, Hình 1.6.1; AAO-HNSF 2025, KAS 11; QĐ 5643/2015, mục 4.3.1).",
+     "Kháng sinh: không kê (EPOS 2020; AAO-HNSF 2025, KAS 14) hoặc 2–3 tuần (QĐ 5643/2015, mục 4.3.1); ca chọn không kê vì không có thể thứ phát, biến chứng và bà ăn kém.",
+     "Thuốc ngủ: không chiều theo yêu cầu bằng benzodiazepin, nhóm Z hay kháng histamin (AGS Beers 2023, Bảng 2). Nói rõ: thông mũi trước, dạy ngủ, hẹn xem lại (ESRS 2023, mục 1.4; AASM 2021, khuyến cáo 1–2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi (bình/túi rửa mũi)",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa mỗi bên mũi 2 lần/ngày, sáng và tối (thể tích, số lần tối ưu: không có trong tài liệu đã tải)",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Trước khi xịt thuốc",
+      "so_ngay": "Hằng ngày, đến lần tái khám",
+      "ghi_chu": "EPOS 2020, Bảng 1.6.1; AAO-HNSF 2025, KAS 11; QĐ 5643/2015, mục 4.3.1."
+     },
+     {
+      "thuoc": "Mometason furoat xịt mũi",
+      "ham_luong": "50 µg/nhát (hàm lượng theo nhãn; không có trong tài liệu đã tải)",
+      "lieu": "200 µg/ngày: 2 nhát mỗi bên mũi, 1 lần/ngày",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Buổi sáng, sau khi rửa mũi",
+      "so_ngay": "Đều đến lần đánh giá ở tuần 8",
+      "ghi_chu": "Thử nghiệm mometason ở CRS dùng 200 µg 1–2 lần/ngày (EPOS 2020, mục 6.1.5); EPOS 2020 (mục 6.1.5) không đủ cơ sở khuyên liều cao hơn, nên chọn 200 µg/ngày. Đầu xịt hướng ra phía ngoài, tránh vách ngăn: chi tiết kỹ thuật không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol 500 mg (khi nặng đầu)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần, cách ít nhất 6 giờ, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục NSAID mục 3.3: người cao tuổi, gầy yếu dưới 3 g/ngày; chọn 2 g vì bà 48 kg. Tránh NSAID."
+     },
+     {
+      "thuoc": "Kháng sinh uống (tùy chọn theo QĐ 5643/2015)",
+      "ham_luong": "Tên, liều: không có trong tài liệu đã tải",
+      "lieu": "Ca chọn không kê; nếu kê theo QĐ 5643/2015: thường 2–3 tuần",
+      "duong": "Uống",
+      "thoi_diem": "Theo thuốc chọn",
+      "so_ngay": "Không kê / 2–3 tuần",
+      "ghi_chu": "QĐ 5643/2015, mục 4.3.1 so với EPOS 2020 (Bảng 1.6.1) và AAO-HNSF 2025, KAS 14."
+     },
+     {
+      "thuoc": "Siro long đờm không rõ tên",
+      "ham_luong": "Không rõ",
+      "lieu": "Ngừng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngừng",
+      "ghi_chu": "Không rõ thành phần (có thể chứa kháng histamin): dặn mang chai đến xem; nguồn: AGS Beers 2023, Bảng 2."
+     }
+    ],
+    "dan_do": [
+     "Nói bằng lời dễ hiểu: xoang của bà bị viêm lâu ngày, đờm chảy từ mũi xuống nên ho và mất ngủ; chữa ở mũi thì đờm mới bớt, uống thêm long đờm không hết.",
+     "Chị Oanh tập cho mẹ rửa mũi: đầu cúi nhẹ, miệng há, dùng nước đun sôi để nguội hoặc nước đóng chai, rửa bình sạch (AAO-HNSF 2025, KAS 11); tư thế cụ thể không có trong tài liệu đã tải. Xịt thuốc sau khi rửa, đều mỗi ngày dù chưa thấy đỡ ngay.",
+     "Ngủ: dậy đúng một giờ, ngủ trưa không quá 30 phút, không trà sau trưa, không nằm trằn trọc lâu (ESRS 2023, mục 1.4; mốc 30 phút do biên tập chọn). Không uống thuốc ngủ của người khác.",
+     "Đi viện ngay nếu sưng quanh mắt, nhìn đôi, giảm thị lực, đau đầu dữ dội, sốt cao, cứng cổ, lú lẫn, chảy máu mũi, nghẹt hay chảy mũi một bên (EPOS 2020, Hình 1.6.1).",
+     "Tái khám sau khoảng 8 tuần, mang theo lọ xịt và các thuốc đang dùng; nếu lúc đó chưa đỡ thì sẽ đi khám tai mũi họng soi mũi (EPOS 2020, Hình 1.6.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Bà Nhạn tái khám sau 8 tuần, chị Oanh đưa đi, mang theo bình rửa mũi và lọ xịt gần cạn (lọ thứ hai). Chị Oanh trả lời trước khi bà kịp nói: mẹ xịt đều, rửa đều, đỡ hơn chút. Bà ngồi im, hơi lừ đừ. Sinh hiệu: nhiệt độ 36,6 °C, mạch 76 l/p, HA 132/74 mmHg, nhịp thở 18 l/p, SpO₂ 96%, cân nặng 47 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Nhạn được đổi thêm thuốc rồi hẹn lại sau vài tuần. Phần sau hốc mũi vẫn chưa ai nhìn thấy, nên polyp nhỏ, nấm xoang hay khối u khu trú không được loại trừ trong khi 8 tuần điều trị không đỡ; EPOS 2020 (Hình 1.6.1) khuyên chuyển chuyên khoa ở mốc này. Mất ngủ kéo dài, bà dễ tìm cách tự xoay thuốc ngủ và té ngã ban đêm (AGS Beers 2023, Bảng 2).",
+    "nhap_vien": "Bà bị nhập viện nội để truyền kháng sinh vì 'uống xịt mãi không hết', trong khi không sốt, không biến chứng và vẫn chưa được nội soi mũi hay chụp CT mũi xoang. Người 79 tuổi nằm viện dễ lú lẫn đêm, thêm thuốc ngủ, thêm tác dụng phụ kháng sinh mà câu hỏi 'vì sao không đỡ' vẫn chưa trả lời (EPOS 2020, Hình 1.6.1).",
+    "cap_cuu": "Bà bị đưa thẳng vào cấp cứu tuyến tỉnh, nằm chờ nhiều giờ rồi được cho về vì không có sốt, dấu hiệu mắt, màng não hay thần kinh, tức không có tiêu chuẩn chuyển ngay (EPOS 2020, Hình 1.6.1). Hai mẹ con mệt, không có giấy chuyển đúng chuyên khoa và có thể bỏ lịch tai mũi họng."
+   },
+   "loi_mo": "Dạ mẹ con xịt đều lắm bác sĩ, cũng đỡ đỡ rồi. Chắc bác sĩ cho thêm ít thuốc là được.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "132/74",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chị Oanh nói mẹ xịt, rửa đều, đỡ hơn chút, xin thêm thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Người nhà trả lời thay, đánh giá lạc quan hơn thực tế"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hỏi riêng bà: không đỡ. Vẫn nghẹt cả hai bên khi nằm, đờm vàng chảy xuống cổ, ho đêm, ngửi vẫn nhạt, nặng hai má như cũ. Đờm bớt đặc chút trong tuần đầu rồi y như trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đỡ sau 8 tuần điều trị nền",
+     "dieu_kien_lo": "Hỏi riêng bà, từng triệu chứng, so với lần trước."
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Xịt mỗi sáng gần như đủ (chị Oanh xịt giúp, đúng 2 nhát mỗi bên), lọ cạn đúng tiến độ. Rửa mũi mỗi sáng được khoảng 5 trong 7 ngày, tối thường bỏ vì sợ sặc. Cho xem cách xịt: chị ngửa cổ mẹ ra sau, chĩa đầu xịt vào vách ngăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ khá, kỹ thuật xịt sai; vẫn phải xem lại cả hai trước khi kết luận thất bại"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Đã ngưng siro long đờm; acetylcystein còn uống khi đờm nhiều. Không xịt co mạch, không kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không thêm thuốc gây nghẹt"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "Hai tuần nay bà xin của bà hàng xóm một vỉ diazepam 5 mg, đêm nào khó ngủ thì uống nửa viên, khoảng 6–7 đêm. Sáng dậy lừ đừ; một đêm đi tiểu loạng choạng phải vịn tường, không ngã. Chị Oanh không biết.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật vẫn là muốn ngủ: đang tự dùng benzodiazepin của người khác",
+     "nhieu": 1,
+     "dieu_kien_lo": "Hỏi riêng: 'dạo này bà ngủ thế nào, có uống gì của người khác cho dễ ngủ không?' Hỏi trước mặt con thì bà lắc đầu."
+    },
+    {
+     "id": "co_do_am",
+     "noi_dung": "Không chảy máu mũi, không đóng vảy, không mùi hôi, hai bên như nhau; không sưng mắt, nhìn đôi, giảm thị lực, tê má, đau đầu dữ dội, sốt, lú lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu cảnh báo: chuyển thường, không phải cấp cứu"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Không sốt chiều, không mồ hôi đêm, không ho ra máu; cân 47 kg (giảm 1 kg do ăn nhạt miệng).",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Theo dõi lao, toàn thân"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "47 kg (giảm 1 kg), tỉnh, hơi lừ đừ, trả lời đúng. Không sốt, không phù, không dấu mất nước rõ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Soi mũi trước: niêm mạc hai bên còn phù, mủ vàng đục ở khe giữa hai bên như lần trước; không thấy khối, máu, vảy, mảng nâu đen ở phần nhìn được. Đầu vách ngăn hai bên hơi đỏ, không chảy máu. Họng: dịch mủ chảy thành sau.",
+     "k": 1
+    },
+    "noi_soi_mui": {
+     "a": "Phòng khám không có ống nội soi mũi xoang.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Không sưng đỏ quanh mắt, không lồi mắt, vận nhãn đủ, không nhìn đôi.",
+     "k": 1
+    },
+    "thu_khuu_giac": {
+     "a": "Mỗi bên vẫn chỉ nhận 1/3 mùi.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh, định hướng đúng, không thay đổi cấp theo con gái.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi chậm, quay người hơi mất thăng bằng, vịn bàn một lần; không yếu liệt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, tần số 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ct_xoang": {
+     "v": "u",
+     "r": "Dày niêm mạc hai xoang hàm và xoang sàng hai bên, tắc phức hợp lỗ ngách; không vôi hóa, không tiêu xương, không khối.",
+     "n": "Phòng khám không có CT: chỉ định ở tuyến chuyên khoa khi điều trị nội khoa không đỡ (EPOS 2020, Hình 1.6.2: CT kèm xem lại tuân thủ; QĐ 5643/2015, mục 3.1.2). Không tự gửi đi chụp rời rạc trước khi bác sĩ tai mũi họng soi."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,6 mmol/L.",
+     "bang": {
+      "glu": 5.6
+     },
+     "ghi_chu_mau": "Mao mạch ngẫu nhiên.",
+     "n": "Đã kiểm ở lượt trước; làm lại cũng được."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Không khác lần trước.",
+     "n": "Đã chụp 8 tuần trước, không có triệu chứng mới."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Công thức máu trong giới hạn bình thường.",
+     "bang": {
+      "wbc": 6.5,
+      "neu_pct": 58,
+      "lym_pct": 31,
+      "eos_pct": 3,
+      "hgb": 121,
+      "plt": 230
+     },
+     "n": "Không đổi quyết định chuyển."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang mạn hai bên chưa kiểm soát sau 8 tuần rửa mũi và corticoid xịt (kỹ thuật xịt sai, rửa chưa đều)",
+     "ok": 1,
+     "n": "Đúng triệu chứng và mủ khe giữa vẫn còn (EPOS 2020, mục 2.1.3.3; AAO-HNSF 2025, KAS 7b). Đủ mốc 6–12 tuần không đỡ để chuyển chuyên khoa (EPOS 2020, Hình 1.6.1), đồng thời phải sửa kỹ thuật và tuân thủ."
+    },
+    {
+     "t": "U hốc mũi, xoang",
+     "n": "Chưa loại trừ hết: không dấu hiệu một bên, chảy máu, mắt, nhưng phần sau hốc mũi chưa ai nhìn; triệu chứng mũi từ 3 tuần cần khám tai mũi họng có nội soi (ESMO-EURACAN 2025, Clinical diagnosis). QĐ 5643/2015 (U ác tính mũi xoang, mục 3): dễ nhầm viêm xoang mạn."
+    },
+    {
+     "t": "Nấm xoang",
+     "n": "Ít khả năng (hai bên, không đau dữ dội, không mảng nâu đen, đường huyết bình thường) nhưng chỉ loại được bằng nội soi và CT (QĐ 5643/2015, Viêm mũi xoang do nấm, mục 3.1.1: nốt đậm đặc trong xoang mờ)."
+    },
+    {
+     "t": "Polyp mũi nhỏ ở khe giữa",
+     "n": "Cần nội soi để xác định (AAO-HNSF 2025, KAS 10)."
+    },
+    {
+     "t": "Lừ đừ, loạng choạng do diazepam (benzodiazepin) tự dùng",
+     "n": "Xuất hiện cùng lúc uống diazepam; 4AT 0. Người cao tuổi dùng benzodiazepin dễ té, sảng (AGS Beers 2023, Bảng 2). Nếu lú lẫn thay đổi cấp thì phải đánh giá lại ngay."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Không nghĩ: X-quang và đờm 8 tuần trước âm tính, không triệu chứng mới; ho đi với chảy mũi sau."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển chuyên khoa tai mũi họng (lịch sớm, không cấp cứu) để nội soi mũi xoang và CT, kèm giấy tóm tắt điều trị đã dùng",
+     "v": "c",
+     "n": "EPOS 2020 (Hình 1.6.1, tr. 13): không đỡ sau 6–12 tuần thì chuyển tuyến chuyên khoa khám tai mũi họng đầy đủ, nội soi; EPOS 2020 (Hình 1.6.2) thêm CT khi không đỡ. QĐ 5643/2015 (mục 4.3.2): phẫu thuật xét khi nội khoa tối đa không kết quả. Thủ tục giấy chuyển: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trong lúc chờ: tiếp tục rửa mũi và corticoid xịt, sửa kỹ thuật (đầu cúi nhẹ, đầu xịt hướng ra ngoài, không chĩa vách ngăn), rửa cả tối, quan sát hai mẹ con làm lại",
+     "v": "c",
+     "n": "EPOS 2020 (Hình 1.6.1–1.6.2): xem lại tuân thủ và kỹ thuật; AAO-HNSF 2025, KAS 11. Chi tiết tư thế xịt: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kháng sinh: không tự kê thêm trước khi soi, hoặc đợt kháng sinh 2–3 tuần theo QĐ 5643/2015 trong lúc chờ khám",
+     "v": "c",
+     "n": "QĐ 5643/2015 (mục 4.3.1, tr. 99): kháng sinh 2–3 tuần; EPOS 2020 (Bảng 1.6.1) và AAO-HNSF 2025 (KAS 14) không dùng theo kinh nghiệm. Bác sĩ tai mũi họng quyết định sau nội soi."
+    },
+    {
+     "t": "Hỏi riêng và ngưng diazepam xin của người khác; vì mới dùng ngắt quãng khoảng 2 tuần thì dừng, dặn theo dõi; không kê benzodiazepin hay nhóm Z thay thế",
+     "v": "c",
+     "n": "AGS Beers 2023, Bảng 2: tránh ở người cao tuổi. Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025: người có khả năng lệ thuộc thể chất không ngưng đột ngột, giảm dần; bà dùng ít, ngắn, ít khả năng lệ thuộc (đánh giá của biên tập), nếu dùng nhiều hơn khai thì giảm dần."
+    },
+    {
+     "t": "Xử trí mất ngủ: CBT-I (làm thật, có con hỗ trợ), hoặc thuốc ngắn hạn tối đa 4 tuần sau quyết định chung; chưa ưu tiên thuốc",
+     "v": "c",
+     "n": "ESRS 2023 (mục 1.4): CBT-I đầu tay, thuốc khi chưa đủ, tối đa 4 tuần; AASM 2021 (khuyến cáo 1–2); QĐ 2058/2020 (Bài 27, mục 4). Beers 2023 loại benzodiazepin, nhóm Z."
+    },
+    {
+     "t": "Phòng té ngã ban đêm: đèn ngủ, dậy từ từ, có người đỡ; dặn con báo ngay khi lú lẫn, ngã",
+     "v": "c",
+     "n": "AGS Beers 2023, Bảng 2 (benzodiazepin: té ngã, gãy xương, sảng); biện pháp cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn lại dấu hiệu đi viện ngay (mắt, đau đầu dữ dội, sốt, cứng cổ, lú lẫn, một bên, chảy máu) và hẹn quay lại phòng khám sau khi khám tai mũi họng",
+     "v": "c",
+     "n": "EPOS 2020, Hình 1.6.1."
+    },
+    {
+     "t": "Chỉ kê thêm thuốc rồi hẹn lại, không chuyển",
+     "v": "w",
+     "n": "EPOS 2020, Hình 1.6.1: đã 8 tuần không đỡ; phòng khám không nội soi, không CT nên u, nấm, polyp chưa loại được."
+    },
+    {
+     "t": "Kê diazepam, thuốc nhóm Z hoặc kháng histamin thế hệ 1 để bà ngủ",
+     "v": "w",
+     "n": "AGS Beers 2023, Bảng 2: tránh ở người cao tuổi; bà đã loạng choạng."
+    },
+    {
+     "t": "Cho xịt co mạch kéo dài hoặc thuốc kháng nấm vì 'không đỡ'",
+     "v": "w",
+     "n": "QĐ 5643/2015 (Viêm mũi xoang cấp, mục 4.2.1); EPOS 2020 (Bảng 1.6.1); AAO-HNSF 2025 (KAS 12)."
+    },
+    {
+     "t": "Chuyển cấp cứu ngay",
+     "v": "w",
+     "n": "Không có dấu hiệu cảnh báo (EPOS 2020, Hình 1.6.1); chuyển thường là đủ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang mạn hai bên chưa kiểm soát sau 8 tuần điều trị nền; kỹ thuật xịt sai, rửa mũi chưa đủ",
+     "Đang tự dùng diazepam của người khác, lừ đừ, loạng choạng nhẹ; mất ngủ mạn chưa giải quyết",
+     "Không dấu hiệu cảnh báo; u hốc mũi, nấm xoang, polyp chưa loại trừ hoàn toàn vì chưa nội soi, CT"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: đừng nhận câu 'đỡ hơn' của người nhà; hỏi riêng bà từng triệu chứng, so với lần trước. Rồi chạy đủ câu hỏi thất bại điều trị: chẩn đoán đúng chưa, dùng đúng thuốc và đúng cách chưa, có biến chứng không, có gì gây mất ngủ.",
+     "Khám: nhìn bà làm lại động tác xịt, rửa; soi trước lại, khám mắt, dáng đi, sàng lọc sảng. Mủ còn nguyên, không có khối ở phần thấy được.",
+     "Vì sao chuyển: không đỡ sau 6–12 tuần ở tuyến đầu (EPOS 2020, Hình 1.6.1) và phòng khám không có nội soi, không CT, không siêu âm; U hốc mũi, nấm xoang cần nhìn bên trong mới loại được."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tai mũi họng theo lịch sớm, không cấp cứu; gửi kèm: thuốc và thời gian đã dùng, tuân thủ, kỹ thuật, X-quang và đờm đã làm, diazepam.",
+     "Vẫn giữ nền rửa mũi + corticoid xịt, sửa kỹ thuật (EPOS 2020, Hình 1.6.2). Kháng sinh: không kê thêm (EPOS 2020; AAO-HNSF 2025, KAS 14) hoặc 2–3 tuần (QĐ 5643/2015, mục 4.3.1).",
+     "Ngưng thuốc ngủ tự xin (AGS Beers 2023, Bảng 2), giữ lòng tin: công nhận bà khổ vì mất ngủ, có kế hoạch ngủ cụ thể; CBT-I trước (ESRS 2023, mục 1.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa mỗi bên mũi 2 lần/ngày, sáng và tối",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Trước khi xịt thuốc",
+      "so_ngay": "Đến lúc khám tai mũi họng và theo chỉ định tiếp",
+      "ghi_chu": "EPOS 2020, Bảng 1.6.1; AAO-HNSF 2025, KAS 11; QĐ 5643/2015, mục 4.3.1."
+     },
+     {
+      "thuoc": "Mometason furoat xịt mũi",
+      "ham_luong": "50 µg/nhát (theo nhãn; không có trong tài liệu đã tải)",
+      "lieu": "200 µg/ngày: 2 nhát mỗi bên, 1 lần/ngày, đúng kỹ thuật",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Buổi sáng sau rửa mũi",
+      "so_ngay": "Liên tục, không ngắt khi chờ khám",
+      "ghi_chu": "EPOS 2020, mục 6.1.5 (thử nghiệm CRS dùng 200 µg 1–2 lần/ngày; không khuyên liều cao hơn)."
+     },
+     {
+      "thuoc": "Paracetamol 500 mg (khi nặng đầu)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi cần, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục NSAID mục 3.3 (người cao tuổi, gầy yếu dưới 3 g/ngày); chọn 2 g."
+     },
+     {
+      "thuoc": "Kháng sinh uống (tùy chọn theo QĐ 5643/2015)",
+      "ham_luong": "Tên, liều: không có trong tài liệu đã tải",
+      "lieu": "Ca chọn không tự kê, chờ tai mũi họng; nếu kê theo QĐ 5643/2015: 2–3 tuần",
+      "duong": "Uống",
+      "thoi_diem": "Theo thuốc chọn",
+      "so_ngay": "Không kê / 2–3 tuần",
+      "ghi_chu": "QĐ 5643/2015, mục 4.3.1 so với EPOS 2020 (Bảng 1.6.1) và AAO-HNSF 2025, KAS 14."
+     },
+     {
+      "thuoc": "Diazepam 5 mg (xin của người khác)",
+      "ham_luong": "5 mg",
+      "lieu": "Ngừng; nếu khai đã dùng nhiều, lâu hơn thì giảm dần có theo dõi",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngừng",
+      "ghi_chu": "Theo nguồn: AGS Beers 2023, Bảng 2; Joint Guideline on Benzodiazepine Tapering 2025."
+     }
+    ],
+    "dan_do": [
+     "Nói với bà: mũi chưa đỡ sau hai tháng, cần bác sĩ tai mũi họng nhìn sâu bằng ống soi và chụp phim để chữa đúng; không phải vì bác sĩ nghĩ bà bị bệnh nặng.",
+     "Với chị Oanh: để mẹ tự trả lời; hỗ trợ xịt đúng, rửa cả tối, cất thuốc của người khác, đèn ngủ, đỡ mẹ đi tiểu đêm.",
+     "Đi viện ngay nếu sưng quanh mắt, nhìn đôi, giảm thị lực, đau đầu dữ dội, sốt, cứng cổ, lú lẫn, ngã, chảy máu mũi, triệu chứng một bên (EPOS 2020, Hình 1.6.1; AGS Beers 2023, Bảng 2).",
+     "Đem giấy chuyển, lọ xịt, tên thuốc đã dùng đến tai mũi họng; sau đó quay lại phòng khám xem lại giấc ngủ và cách dùng thuốc."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ở tuyến tỉnh, nội soi thấy mủ nhầy khe giữa hai bên, không polyp, không khối, không nấm; CT dày niêm mạc xoang hàm, sàng hai bên, không vôi hóa, không tiêu xương. Bác sĩ tai mũi họng giữ rửa mũi thể tích lớn và corticoid xịt đúng kỹ thuật, thêm một đợt kháng sinh theo đánh giá tại chỗ. Sau khoảng 4 tháng bà hết nghẹt, bớt đờm, ngủ 6 tiếng không thuốc ngủ, ăn ngon lại; không phải mổ. Kết cục là thiết kế của ca, không phải số liệu tiên lượng.",
+ "nhieu": [
+  "Thân nhân trả lời thay: con gái phủ nhận nghẹt mũi và báo tuân thủ tốt, phải hỏi riêng bà.",
+  "Lý do thật: muốn được cho thuốc ngủ, không nói trước mặt con; lượt 2 đã tự dùng diazepam của hàng xóm.",
+  "Thuốc long đờm và nhãn 'ho đờm' kéo sự chú ý về phổi; khởi phát sau du lịch vùng có dịch cúm.",
+  "Lượt 2: không đỡ – vừa kỹ thuật xịt sai, rửa chưa đủ, vừa chưa loại được bệnh bên trong vì không có nội soi, CT."
+ ],
+ "bai_hoc_bien": [
+  "Viêm mũi xoang mạn ở người rất cao tuổi có thể đến bằng ho đờm, mất ngủ, ăn kém: hỏi thẳng triệu chứng mũi, ngửi, chảy mũi sau, soi mũi (EPOS 2020, mục 2.1.3.3; QĐ 5643/2015, mục 3.1.1).",
+  "Người nhà trả lời thay: hỏi riêng người bệnh để lấy triệu chứng và mong muốn thật.",
+  "Thuốc ngủ ở người cao tuổi: trị nguyên nhân và CBT-I trước; tránh benzodiazepin, nhóm Z, kháng histamin thế hệ 1 (AGS Beers 2023, Bảng 2).",
+  "Không đỡ sau 6–12 tuần: xem tuân thủ, kỹ thuật và chuyển chuyên khoa nội soi, CT khi nơi khám không có (EPOS 2020, Hình 1.6.1)."
+ ],
+ "diem_nho": [
+  "CRS người lớn: ≥ 12 tuần, ≥ 2 triệu chứng, một là nghẹt mũi hoặc chảy mũi trước/sau; ± tức mặt, ± giảm ngửi (EPOS 2020, mục 2.1.3.3).",
+  "Tuyến đầu: rửa mũi đẳng trương + corticoid xịt, đánh giá 6–12 tuần; không kháng nấm; kháng sinh thường quy còn khác nhau giữa QĐ 5643/2015 và EPOS 2020/AAO-HNSF 2025.",
+  "Một bên, chảy máu, đóng vảy, hôi, dấu mắt – thần kinh: chuyển ngay."
+ ],
+ "nguon": [
+  "BYT – QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng (TL-0130): Viêm mũi xoang mạn tính (tr. 98–101), Viêm mũi xoang cấp (mục 4.2.1), Viêm mũi xoang do nấm (tr. 119–122), U ác tính mũi xoang (tr. 123–124).",
+  "EPOS 2020 (Rhinology 2020;58 Suppl S29; TL-0087): mục 1.6, Hình 1.6.1–1.6.2, Bảng 1.6.1, mục 2.1.2.1, 2.1.3.3, 2.3.1.3, 5.1.1, 6.1.5–6.1.6, 6.1.18.",
+  "AAO-HNSF – Clinical Practice Guideline: Adult Sinusitis Update 2025 (TL-0547; bản chữ là bản tóm tắt tiếng Thái): KAS 7b, 10, 11, 12, 14.",
+  "ESMO-EURACAN 2025 – Sinonasal malignancy (TL-0550), Clinical diagnosis.",
+  "AGS Beers 2023 (TL-0022), Bảng 2. ESRS – European Insomnia Guideline 2023 (TL-0464). AASM 2021 (TL-0470), AASM 2017 (TL-0482). BYT – QĐ 2058/QĐ-BYT 2020 (TL-0443), Bài 27. Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025 (TL-0575).",
+  "BYT – Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao 2024 (TL-0123). BYT – QĐ 361/QĐ-BYT 2014 (TL-0286), Phụ lục NSAID mục 3.3."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-22). Đã đọc: TL-0130 (bài CRS, nấm, u ác), TL-0087 (Hình 1.6.1–1.6.2, mục 1.6, Bảng 1.6.1, 2.1, 6.1.18, 6.1.19), TL-0547 (bản tóm tắt tiếng Thái), TL-0550 (Clinical diagnosis), TL-0022 (Bảng 2), TL-0464 (mục 1.4, 4.2.6), TL-0470, TL-0482, TL-0575, TL-0123 (mục 1.1–1.2, 3.2.2), TL-0286.",
+  "Thiếu trong tài liệu đã tải: khuyến cáo riêng CRS ≥ 75 tuổi; hàm lượng/nhát mometason; kỹ thuật tư thế xịt, thể tích rửa mũi; thuốc, liều kháng sinh CRS trong QĐ 5643; thủ tục giấy chuyển; liều melatonin và chế phẩm lưu hành; toàn văn AAO-HNSF 2025.",
+  "Mâu thuẫn: không mới; áp dụng mục sổ 'Kháng sinh, corticoid uống và co mạch trong viêm xoang mạn' (TM-0162), 'Bằng chứng khách quan tối thiểu' (TM-0150), 'Thuốc ngủ benzodiazepin và nhóm Z' và 'Melatonin' (TT-0161).",
+  "Thiết kế: khoa_cls = sieu_am (app kéo theo CT, nội soi); nội soi mũi là khám, ghi không có. Mốc 8 tuần, tuân thủ, diazepam, kết cục do biên tập chọn. Không dùng ảnh da. Âm thanh AT-TIM-BT-NL-01, AT-PHOI-BT-NL-01."
+ ]
+}
