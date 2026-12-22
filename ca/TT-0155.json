@@ -1,0 +1,732 @@
+{
+ "ma_ca": "TT-0155",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-22)",
+ "benh": "TT_mat_ngu_man",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn giấc ngủ (mất ngủ mạn)",
+  "chan_doan_phai_loai_tru": [
+   "Trầm cảm",
+   "Ngưng thở khi ngủ"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Pha chế",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Tấn Phát",
+  "tuoi": 27,
+  "gioi": "Nam",
+  "nghe": "Pha chế ở quầy bar khu du lịch Nha Trang, ca 17 giờ đến 1 giờ, sáu ngày một tuần; chạy xe máy đi về",
+  "can_nang": 66,
+  "chieu_cao": 170,
+  "xung_ho": "Bác sĩ gọi là 'anh' hoặc 'em'. Phát xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Nhanh miệng, hay cười cho qua, khéo né chuyện riêng như quen tiếp khách; sĩ diện, sợ bị coi là 'có vấn đề thần kinh' hay 'nghiện'. Tính tiền kỹ, hỏi giá trước khi làm gì.",
+  "kieu_nhieu": "Giấu tiền sử: nói giảm chuyện uống rượu và giấu đợt mất ngủ điều trị hồi 22 tuổi. Chỉ nói thật khi bác sĩ hỏi cụ thể, không phán xét, nói rõ giữ kín.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": "",
+  "ngoai_hinh": {
+   "da": "#c99470",
+   "toc": "#1f1b18",
+   "kieuToc": "ngan",
+   "ao": "#2f2f35",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Mất ngủ mấy tháng, bắt đầu sau bữa hải sản",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Lâm Tấn Phát, 27 tuổi, pha chế ở một quầy bar khu du lịch Nha Trang, đi khám một mình lúc đầu giờ chiều trước ca làm. Đến vì mất ngủ kéo dài, anh nói bắt đầu sau một bữa hải sản. Sinh hiệu: mạch 76 l/p, HA 118/74 mmHg, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 98%, cân nặng 66 kg, cao 170 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi anh Phát lên khoa dị ứng hay làm đa ký giấc ngủ ngay là quá tay: mề đay đã hết từ lâu, không ngáy to, không buồn ngủ gục; đa ký không cần để chẩn đoán mất ngủ, chỉ làm khi nghi rối loạn giấc ngủ khác hoặc mất ngủ kháng trị (ESRS 2023, mục 3.4). Anh đang ngại tốn tiền nên nhiều khả năng bỏ cả hai nơi, mất một ca lương mà vẫn chưa được hướng dẫn điều trị đầu tay là CBT-I (ESRS 2023, Bảng 16).",
+    "nhap_vien": "Anh Phát tỉnh táo, sinh hiệu bình thường, không có ý nghĩ tự hại, nên không có lý do nằm viện vì mất ngủ. Nhập viện làm anh mất thu nhập, tốn viện phí và tin rằng mình \"nhiễm độc hải sản\"; về nhà thì giờ giấc, cà phê, điện thoại trên giường vẫn nguyên, trong khi điều trị có hiệu quả bền là liệu pháp hành vi làm ngoại trú (AASM 2021, khuyến cáo 1)."
+   },
+   "loi_mo": "Chào bác sĩ. Em mất ngủ mấy tháng nay rồi, từ cái bữa đi ăn hải sản với mấy đứa ở quán, về nổi mề đay ngứa quá trời. Ngứa hết từ lâu mà ngủ thì không lại được. Em sợ nó độc trong người… Mà bác sĩ coi giùm em, có cần xét nghiệm gì nhiều không, em hỏi trước.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "118/74",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khó vào giấc và hay thức giấc khoảng 5 tháng nay, ban ngày uể oải. Anh tin là do bữa hải sản.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 5 tháng trước, ăn ghẹ và tôm hùm đất sau ca; 1–2 giờ sau nổi mề đay khắp người, đau bụng đi cầu hai lần, ngứa thức trắng đêm. Không khó thở, không sưng môi lưỡi, không ngất. Mề đay hết sau 2 ngày và chưa tái lại; từ đó anh kiêng tôm cua. Nhưng mấy đêm sau anh cứ nằm chờ xem ngứa có lên không, rồi sợ luôn chuyện không ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát và vòng luẩn quẩn lo mất ngủ"
+    },
+    {
+     "id": "kieu_ngu",
+     "noi_dung": "Ca làm 17 giờ đến 1 giờ, sáu ngày một tuần, giờ này cố định hai năm nay và trước kia ngủ tốt. Về nhà khoảng 1 giờ 30, lên giường 2 giờ 30 xem điện thoại, khoảng 4 giờ 30 mới ngủ, thức 1–2 lần, tỉnh hẳn khoảng 9 giờ nhưng nằm ráng tới 11 giờ 30. Ước ngủ được khoảng 5 giờ trong 9 giờ nằm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cấu trúc đêm ngủ: khó vào giấc, thức giữa đêm, nằm giường quá lâu"
+    },
+    {
+     "id": "ngay_nghi",
+     "noi_dung": "Ngày nghỉ không phải đi làm, được ngủ giờ nào cũng được, anh vẫn trằn trọc 1–2 giờ mới ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không chỉ do lệch giờ làm ca"
+    },
+    {
+     "id": "tan_suat",
+     "noi_dung": "Ít nhất 4–5 đêm mỗi tuần, khoảng 5 tháng. Ban ngày mệt, pha nhầm công thức, quên đơn, dễ cáu với khách. Không ngủ gật khi ngồi yên hay chạy xe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tần suất, thời gian, hậu quả ban ngày"
+    },
+    {
+     "id": "chat_kich_thich",
+     "noi_dung": "Cà phê hai ly và một đến hai lon nước tăng lực trong ca, ly cuối khoảng 22 giờ. Không hút thuốc, không dùng ma túy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Caffeine duy trì mất ngủ"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Chỉ nói nhỏ: \"nghề em mà, nếm đồ pha với khách mời một hai ly thôi, không nhiều\". Đổi sang chuyện khác.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể về rượu bia, uống để làm gì; vẫn trả lời giảm nhẹ.",
+     "k": 0
+    },
+    {
+     "id": "truoc_day",
+     "noi_dung": "\"Hồi đi học cũng có lúc ngủ không ngon, chuyện buồn vậy thôi, rồi tự hết.\" Không kể thêm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi trước đây từng mất ngủ kéo dài hay đi khám tâm lý chưa; trả lời lấp lửng.",
+     "k": 0
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không uống thuốc gì: không thuốc ngủ, thuốc dị ứng, thuốc bổ hay thuốc nam. Đêm nổi mề đay không đi viện, không tiêm thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có thuốc đang dùng"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Không buồn kéo dài, vẫn thích chơi đá banh ngày nghỉ, ăn uống như cũ, không sụt cân, không thấy mình vô dụng, không nghĩ đến chết hay tự hại. Lo nhất là đêm nào cũng không ngủ được. Chưa từng có đợt ngủ rất ít mà không mệt, hưng phấn, tiêu xài bốc đồng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc trầm cảm, tự hại, hưng cảm"
+    },
+    {
+     "id": "ngay_ngung_tho",
+     "noi_dung": "Bạn cùng phòng không than anh ngáy, chưa thấy ngưng thở. Không nghẹt thở khi ngủ, không đau đầu buổi sáng. Không có cảm giác khó chịu ở chân buộc phải cử động.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại ngưng thở khi ngủ, chân không yên"
+    },
+    {
+     "id": "benh_khac",
+     "noi_dung": "Không run tay, không sợ nóng, không sụt cân, không hồi hộp. Không đau mạn, không trào ngược, không tiểu đêm. Chưa có bệnh nền.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_tien",
+     "noi_dung": "Em gửi tiền về cho mẹ trả nợ, không có bảo hiểm y tế. Nghe bạn nói mất ngủ phải \"đo giấc ngủ cả đêm\" với thử dị ứng tốn vài triệu nên lần lữa mấy tháng mới đi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi em lo điều gì nhất, sao giờ mới đi khám, hoặc chuyện chi phí.",
+     "k": 1,
+     "y": "Lý do thật: khó khăn tài chính, ngại xét nghiệm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mắt hơi thâm, vẻ mệt. BMI 22,8 kg/m². Da niêm hồng, không vàng da, không vã mồ hôi.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, hợp tác. Nói mạch lạc, khí sắc hơi lo, cảm xúc phù hợp. Lo nhiều về giấc ngủ (\"cứ tới giờ lên giường là căng\"). Không hoang tưởng, ảo giác; không ý tưởng tự sát. PHQ-9 6/27 (chủ yếu mục giấc ngủ, mệt mỏi); mục 9 = 0.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vòng cổ 37 cm. Tuyến giáp không to, không hạch.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không to, khẩu hầu thông thoáng, không lệch vách ngăn rõ.",
+     "k": 0,
+     "hien": "Họng gọn, không to amidan."
+    },
+    "da": {
+     "a": "Da không sẩn phù, không vết cào, không tổn thương đang hoạt động.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran, không rít.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "psg": {
+     "v": "n",
+     "n": "Không cần: đa ký không cần để chẩn đoán mất ngủ, chỉ khi nghi rối loạn giấc ngủ khác hoặc kháng trị (ESRS 2023, mục 3.4)."
+    },
+    "test_lay_da": {
+     "v": "n",
+     "n": "Mề đay đã hết 5 tháng, không tái; xét nghiệm dị ứng không giải thích được mất ngủ hiện tại. Chỉ định xét nghiệm dị ứng thức ăn: không có trong tài liệu đã tải."
+    },
+    "ige_tong": {
+     "v": "n",
+     "n": "IgE toàn phần không giúp chẩn đoán mất ngủ và tốn tiền; vai trò trong đợt mề đay đã hết: không có trong tài liệu đã tải."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,8 mUI/L · FT4 15 pmol/L (bình thường)",
+     "n": "Xét nghiệm khi có chỉ định (ESRS 2023, Bảng 4). Không có dấu cường giáp nên không bắt buộc; người bệnh ngại chi phí."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 6.8 G/L · Hb 148 g/L · TC 246 G/L",
+     "n": "ESRS 2023 Bảng 4: chỉ khi có chỉ định; không bắt buộc.",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 58.0,
+      "neu": 3.94,
+      "lym_pct": 32.0,
+      "lym": 2.18,
+      "mono_pct": 6.5,
+      "mono": 0.44,
+      "eos_pct": 3.0,
+      "eos": 0.2,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.9,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 89.8,
+      "mch": 30.2,
+      "mchc": 336,
+      "rdw": 12.8,
+      "plt": 246
+     }
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 24 · ALT 28 U/L",
+     "n": "ESRS 2023 Bảng 4: khi có chỉ định. Không phải xét nghiệm \"độc hải sản\"."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 74 l/p, QTc 405 ms, không bất thường.",
+     "n": "Không bắt buộc (ESRS 2023, Bảng 4: khi có chỉ định)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn giấc ngủ: mất ngủ mạn (khó vào giấc, thức giữa đêm), khởi phát sau đợt mề đay do ăn hải sản, duy trì bởi lo sợ không ngủ được, nằm giường quá lâu, điện thoại, cà phê và nước tăng lực",
+     "ok": 1,
+     "n": "Ít nhất 3 đêm/tuần, khoảng 5 tháng, có hậu quả ban ngày dù đủ cơ hội ngủ: đạt ICD-10 (≥ 1 tháng; QĐ 2058/2020 Bài 27 mục 3.1.1) và tiêu chuẩn mạn ≥ 3 tháng (ESRS 2023, mục 3.1, Bảng 2). Ngày nghỉ vẫn khó ngủ nên không chỉ là lệch giờ do làm ca."
+    },
+    {
+     "t": "Trầm cảm (giai đoạn trầm cảm)",
+     "n": "Chưa đủ: không khí sắc trầm kéo dài, không mất hứng thú; chỉ mệt và mất ngủ. Thể nhẹ cần 2/3 triệu chứng đặc trưng và 2 triệu chứng phổ biến, ≥ 2 tuần (QĐ 2058/2020 Bài 20 mục 3.1.1). PHQ-9 6 ở mức nhẹ, dưới ngưỡng 10 (Kroenke 2001, PHQ-9). Hỏi lại khi tái khám."
+    },
+    {
+     "t": "Ngưng thở khi ngủ",
+     "n": "Ít khả năng: trẻ, BMI 22,8, vòng cổ 37 cm, không ngáy, không ngưng thở, không buồn ngủ gục. Vẫn sàng lọc vì OSA hay đi kèm mất ngủ (ESRS 2023, mục 3.5, gợi ý STOP-Bang)."
+    },
+    {
+     "t": "Rối loạn nhịp thức – ngủ do làm việc ca",
+     "n": "Giờ ca cố định hai năm, trước đây ngủ tốt, ngày nghỉ vẫn khó ngủ. Giờ giấc làm ca vẫn là yếu tố phải tính khi lập lịch ngủ (ESRS 2023, mục 3, Bảng 4)."
+    },
+    {
+     "t": "Mất ngủ do dị ứng hoặc \"nhiễm độc\" hải sản",
+     "n": "Mề đay chỉ 2 ngày, không tái; ngứa đã hết mà mất ngủ còn 5 tháng: hải sản là yếu tố khởi phát, không phải nguyên nhân đang duy trì."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "CBT-I dạng ngắn: giải thích vòng luẩn quẩn mất ngủ; giờ dậy cố định cả ngày nghỉ; chỉ lên giường khi buồn ngủ, không ngủ được thì rời giường; không điện thoại trên giường; thu hẹp thời gian nằm theo nhật ký (khởi đầu khoảng 3 giờ 30–9 giờ 30); thư giãn trước ngủ",
+     "v": "c",
+     "n": "CBT-I đa thành phần khuyến cáo mạnh (AASM 2021, khuyến cáo 1); dạng ngắn 1–4 buổi và kiểm soát kích thích, hạn chế giấc ngủ, thư giãn là khuyến cáo có điều kiện (khuyến cáo 2–5). Cửa sổ tối thiểu được mô tả 4,5–6 giờ, chỉnh theo hiệu suất ngủ (ESRS 2023, mục 4.1.1). QĐ 2058/2020 Bài 27 mục 4.3 chỉ nêu vệ sinh giấc ngủ và thư giãn; AASM 2021 (khuyến cáo 6) và ESRS 2023 gợi ý không dùng vệ sinh giấc ngủ đơn thuần."
+    },
+    {
+     "t": "Ghi nhật ký giấc ngủ 1–2 tuần (giờ lên giường, giờ ngủ, thức giấc, cà phê, nước tăng lực, rượu bia) bằng sổ hoặc điện thoại, không tốn tiền",
+     "v": "c",
+     "n": "ESRS 2023, mục 3.2: nên có nhật ký ít nhất 7–14 ngày."
+    },
+    {
+     "t": "Cắt nước tăng lực, cà phê chỉ đầu ca; không dùng rượu để dễ ngủ",
+     "v": "c",
+     "n": "QĐ 2058/2020 Bài 27 mục 4.3: không dùng cà phê nhất là buổi tối, không uống rượu vì phá nhịp ngủ. Giờ cắt caffeine cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích bữa hải sản là yếu tố khởi phát chứ không còn \"độc trong người\"; tạm tránh món đã gây mề đay; dặn dấu hiệu phản vệ cần cấp cứu ngay",
+     "v": "c",
+     "n": "Phản vệ nghĩ tới khi có mày đay/phù mạch nhanh, khó thở, đau bụng, nôn, tụt huyết áp, rối loạn ý thức (TT 51/2017/TT-BYT, Phụ lục I, Triệu chứng gợi ý)."
+    },
+    {
+     "t": "Nói rõ lần này không cần đa ký, không cần xét nghiệm dị ứng; chẩn đoán bằng hỏi bệnh và nhật ký, chỉ làm thêm khi có chỉ định",
+     "v": "c",
+     "n": "ESRS 2023, mục 3.1, 3.4, Bảng 4. Giải quyết đúng nỗi lo chi phí."
+    },
+    {
+     "t": "Chưa kê thuốc ngủ, ưu tiên CBT-I; hoặc nếu cùng quyết định dùng thuốc thì chỉ ngắn hạn tối đa 4 tuần kèm CBT-I",
+     "v": "c",
+     "n": "ESRS 2023, mục 4.2.1, Bảng 16: CBT-I đầu tay, thuốc khi CBT-I không hiệu quả; BZ/BZRA ngắn hạn ≤ 4 tuần. AASM 2017 (khuyến cáo 2, 4–6, yếu) và QĐ 2058/2020 Bài 27 mục 4.3 cho dùng thuốc ngủ; AASM 2026 (khuyến cáo 1, 2): phối hợp hơn thuốc đơn thuần nhưng không hơn CBT-I đơn thuần. Nguồn khác nhau về năm và cách so sánh."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần, mang nhật ký; đến sớm hơn nếu buồn chán, có ý nghĩ tự hại hoặc ngủ gật khi chạy xe",
+     "v": "c",
+     "n": "Mốc 2 tuần khớp thời gian ghi nhật ký (ESRS 2023, mục 3.2); khoảng tái khám cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc chống trầm cảm an thần liều thấp ngắn hạn",
+     "v": "a",
+     "n": "ESRS 2023, mục 4.2.2, Bảng 16 (B): có thể cân nhắc; AASM 2017 khuyến cáo 9 gợi ý không dùng trazodon, khuyến cáo 8 gợi ý doxepin cho khó duy trì giấc ngủ; QĐ 2058/2020 Bài 27 mục 4.3 có nêu nhóm chống trầm cảm. Người trẻ chưa thử CBT-I nên chưa cần."
+    },
+    {
+     "t": "Kê kháng histamin uống mỗi tối để vừa \"ngừa dị ứng\" vừa dễ ngủ",
+     "v": "w",
+     "n": "Kháng histamin không khuyến cáo trị mất ngủ (ESRS 2023, Bảng 16; AASM 2017, khuyến cáo 11 với diphenhydramin); mề đay đã hết."
+    },
+    {
+     "t": "Kê benzodiazepin hoặc nhóm Z uống hằng đêm, kéo dài",
+     "v": "w",
+     "n": "Vượt giới hạn 4 tuần, nguy cơ dung nạp, phụ thuộc, mất ngủ bật lại, ảnh hưởng lái xe (ESRS 2023, mục 4.2.1)."
+    },
+    {
+     "t": "Khuyên ngủ bù: nằm đến trưa, ngủ thêm buổi chiều",
+     "v": "w",
+     "n": "Kéo dài thời gian nằm giường làm duy trì mất ngủ (ESRS 2023, mục 4.1.1); trái hướng dẫn kiểm soát kích thích (AASM 2021)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Mất ngủ mạn (khó vào giấc, thức giữa đêm), khoảng 5 tháng, ≥ 3 đêm/tuần, có hậu quả ban ngày",
+     "Yếu tố khởi phát: đợt mề đay sau ăn hải sản (đã hết); yếu tố duy trì: lo mất ngủ, nằm giường lâu, điện thoại, caffeine",
+     "Chưa đủ tiêu chuẩn trầm cảm; ít nghĩ ngưng thở khi ngủ",
+     "Còn chỗ chưa chắc: câu trả lời lấp lửng về rượu và các đợt trước, cần hỏi lại"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: lý do và nỗi lo → đợt hải sản (mề đay, dấu phản vệ, đã hết chưa) → giờ giấc từng mốc trong ca và ngày nghỉ → tần suất, thời gian, ban ngày → caffeine, rượu, thuốc, chất khác → đợt mất ngủ hay khám tâm lý trước đây → tâm trạng, ý nghĩ tự hại, hưng cảm → ngáy, ngưng thở, chân.",
+     "Khám: tổng trạng, tâm thần (có hỏi ý nghĩ tự hại), vòng cổ, tuyến giáp, họng. Da chỉ để xác nhận mề đay đã hết.",
+     "Cận lâm sàng: không bắt buộc. Mất ngủ chẩn đoán bằng bệnh sử (ESRS 2023, mục 3.1); xét nghiệm và đa ký chỉ khi có chỉ định (mục 3.4, Bảng 4).",
+     "Vì sao là mất ngủ mạn: đủ tần suất, thời gian, hậu quả ban ngày, có cơ hội ngủ (ESRS 2023, mục 3.1; QĐ 2058/2020 Bài 27 mục 3.1.1). Hải sản chỉ châm ngòi; lo lắng và thói quen giữ cho mất ngủ tiếp diễn (ESRS 2023, mục 3.5).",
+     "Tránh neo vào \"trẻ, mất ngủ sau dị ứng, chắc tự hết\": ghi lại hai điểm còn mờ (rượu, đợt trước) và hẹn đánh giá lại."
+    ],
+    "phan_tich_xu_tri": [
+     "CBT-I là đầu tay (AASM 2021, khuyến cáo 1; ESRS 2023, Bảng 16). Ở phòng khám làm bản ngắn: giáo dục, kiểm soát kích thích, lịch ngủ theo nhật ký, thư giãn; không chỉ dặn vệ sinh giấc ngủ.",
+     "Lịch ngủ theo giờ làm ca: giờ dậy cố định 9 giờ 30, lên giường khoảng 3 giờ 30, giữ cả ngày nghỉ. Anh chạy xe máy về đêm nên không siết cửa sổ dưới 6 giờ và theo dõi buồn ngủ (AASM 2021: thận trọng hạn chế giấc ngủ ở nghề, hoạt động nguy cơ cao).",
+     "Thuốc ngủ: chưa cần. Nguồn cho phép thuốc ngắn hạn (AASM 2017; QĐ 2058/2020; ESRS 2023 ≤ 4 tuần) khi cùng quyết định, nhưng không nên là bước đầu ở đây.",
+     "Về chi phí: nói rõ kế hoạch này hầu như không tốn tiền, chỉ cần nhật ký và một lần tái khám."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc ngủ",
+      "ham_luong": "—",
+      "lieu": "Điều trị bằng CBT-I dạng ngắn",
+      "duong": "Không dùng thuốc",
+      "thoi_diem": "Hằng ngày theo lịch ngủ",
+      "so_ngay": "Đánh giá lại sau 2 tuần",
+      "ghi_chu": "ESRS 2023, Bảng 16; AASM 2021, khuyến cáo 1."
+     }
+    ],
+    "dan_do": [
+     "Thức dậy 9 giờ 30 mỗi ngày, kể cả ngày nghỉ; khoảng 3 giờ 30 mới lên giường và chỉ khi buồn ngủ (lịch khởi đầu, chỉnh theo nhật ký; ESRS 2023, mục 4.1.1).",
+     "Nằm lâu không ngủ được thì dậy, sang chỗ khác làm việc nhẹ, ánh sáng dịu, buồn ngủ mới quay lại; không xem điện thoại trên giường.",
+     "Bỏ nước tăng lực, cà phê chỉ đầu ca; không uống rượu để ngủ (QĐ 2058/2020 Bài 27 mục 4.3).",
+     "Ghi nhật ký ngủ mỗi ngày, mang theo sau 2 tuần (ESRS 2023, mục 3.2).",
+     "Buồn ngủ khi chạy xe thì dừng lại nghỉ; báo ngay nếu buồn chán kéo dài hoặc có ý nghĩ tự hại.",
+     "Nếu ăn phải hải sản mà nổi mề đay nhanh, sưng môi lưỡi, khó thở, đau bụng nôn, choáng: đi cấp cứu ngay (TT 51/2017, Phụ lục I)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 6 tuần",
+   "tiep_don": "Anh Phát quay lại sau 6 tuần (trễ hẹn 4 tuần vì bận mùa khách và ngại tốn tiền). Lượt trước được hướng dẫn CBT-I dạng ngắn, không kê thuốc. Lần này anh nói ngủ còn tệ hơn trước. Sinh hiệu: mạch 88 l/p, HA 128/82 mmHg, nhiệt 36,7 °C, nhịp thở 17 l/p, SpO₂ 98%, cân 65 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh Phát nặng hơn sau một đợt đáp ứng ngắn, đang dựa vào rượu để ngủ và từng phải điều trị ở cơ sở tâm thần: chỉ dặn lại CBT-I rồi hẹn một tháng là bỏ qua cả ba dấu hiệu cần nâng mức chăm sóc. Rượu làm giấc ngủ vỡ và thức sớm (QĐ 2058/2020 Bài 27 mục 4.3); khí sắc chưa được chuyên khoa đánh giá có thể xấu đi mà không ai theo dõi.",
+    "nhap_vien": "Anh không có ý nghĩ tự hại, không loạn thần, không có dấu cai rượu nặng nên không cần nằm viện; đánh giá nguy cơ cai nặng dựa vào tiền sử co giật, sảng rượu và thang PAWSS (CRISM 2023, khuyến cáo 5). Nhập viện khiến anh mất việc đúng mùa cao điểm, thêm nợ, và có thể bỏ theo dõi sau khi ra viện.",
+    "cap_cuu": "Gọi cấp cứu cho một người tỉnh táo, sinh hiệu ổn, mất ngủ nặng hơn là quá mức: không có ý định tự sát, không co giật, không run cai. Anh tốn tiền, được cho liều an thần qua đêm rồi về, nguyên nhân duy trì vẫn còn và càng ngại đi khám."
+   },
+   "loi_mo": "Bác sĩ ơi, tuần đầu làm theo thấy đỡ, rồi tới mùa khách đông là hỏng hết. Giờ ngủ còn tệ hơn hồi đầu, mới chợp mắt là tỉnh, tim đập. Hay bác sĩ cho em ít thuốc ngủ mạnh mạnh, chứ xét nghiệm nữa thì em không có tiền.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "128/82",
+    "nhiet": "36,7",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "nang_hon",
+     "noi_dung": "Hai tuần đầu làm theo lịch, ngủ được khoảng 6 giờ. Bốn tuần nay tăng ca tới 2–3 giờ, bỏ lịch và nhật ký. Giờ gần như đêm nào cũng trằn trọc, tỉnh lúc 6 giờ rồi thức luôn, ngủ khoảng 3–4 giờ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến nặng hơn: mốc buộc mở lại hồ sơ"
+    },
+    {
+     "id": "ruou_that",
+     "noi_dung": "Khoảng 4 tuần nay gần như đêm nào tan ca cũng uống 3–4 ly rượu mạnh (ly đong 30 ml) cho \"dễ ngủ\", ngày nghỉ uống bia; khoảng mỗi tháng vài bữa uống từ 6 ly trở lên. Dễ ngủ lúc đầu nhưng 2–3 tiếng sau tỉnh, tim đập.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể đủ khi bác sĩ hỏi không phán xét, ví dụ: nhiều người làm quầy uống để dễ ngủ, em thì sao, mấy ly, bao nhiêu đêm.",
+     "k": 1,
+     "y": "Lịch sử giấu: rượu tự điều trị"
+    },
+    {
+     "id": "tien_su_that",
+     "noi_dung": "Năm 22 tuổi từng mất ngủ khoảng 6 tháng, đi phòng khám tâm thần tư, được nói \"rối loạn lo âu – trầm cảm\", uống thuốc (không nhớ tên) khoảng 2 tháng, ngủ lại thì bỏ, không tái khám. Giấu vì sợ chủ quán biết sẽ cho nghỉ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ nói rõ thông tin được giữ kín và hỏi trước đây từng được chẩn đoán hay uống thuốc gì về tâm lý, giấc ngủ chưa.",
+     "k": 1,
+     "y": "Lịch sử giấu: đợt mất ngủ và điều trị trước"
+    },
+    {
+     "id": "cai_ruou",
+     "noi_dung": "Ngày không uống không run, không vã mồ hôi nhiều, không co giật, chưa từng sảng. Không uống buổi sáng. Chưa bỏ việc, chưa đánh nhau hay bị phạt vì rượu; có lần định uống ít mà uống quá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ cai rượu và mức độ rối loạn do rượu"
+    },
+    {
+     "id": "tam_trang2",
+     "noi_dung": "Mệt, hơi nản vì ngủ không được, vẫn đi đá banh khi có sức, vẫn thích gọi về cho mẹ. Ăn hơi ít. Không buồn suốt ngày, không thấy có lỗi nặng. Hỏi thẳng: không nghĩ đến chết, không kế hoạch tự hại. Không có đợt hưng phấn ít ngủ mà không mệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá lại trầm cảm, tự sát, hưng cảm"
+    },
+    {
+     "id": "ngay2",
+     "noi_dung": "Bạn cùng phòng nói đêm nào uống nhiều thì ngáy nhẹ, không thấy ngưng thở. Không uống thì không ngáy. Không buồn ngủ gục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá lại ngưng thở khi ngủ"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Không mua thuốc ngủ, không dùng thuốc dị ứng, thuốc nam, chất cấm. Uống lại 2 lon nước tăng lực mỗi ca.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có thuốc khác; caffeine tăng lại"
+    },
+    {
+     "id": "di_ung2",
+     "noi_dung": "Không ăn lại tôm cua, không nổi mề đay.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tai_chinh2",
+     "noi_dung": "Lương chủ yếu theo ca và tiền boa; không có bảo hiểm y tế. Đồng ý đi khám chuyên khoa nếu biết trước giá, không phải xét nghiệm nhiều và xếp được vào ngày nghỉ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rào cản tài chính khi chuyển tuyến"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, mắt thâm. BMI 22,5 kg/m². Không vàng da, không vã mồ hôi, không mùi rượu lúc khám.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Hợp tác nhưng né mắt khi hỏi về uống rượu. Khí sắc lo, hơi nản, còn phản ứng cảm xúc. Tư duy mạch lạc, không loạn thần, không ý tưởng tự sát. PHQ-9 8/27 (giấc ngủ 3, mệt 2, tập trung 2, khí sắc 1; mục 9 = 0). AUDIT-C 7/12.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Không run khi nghỉ, giữ tư thế hay làm động tác.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vòng cổ 37 cm. Tuyến giáp không to, không hạch.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran, không rít.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không sờ thấy.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "tsh": {
+     "v": "u",
+     "r": "TSH 1,6 mUI/L · FT4 15 pmol/L (bình thường)",
+     "n": "Hồi hộp, mất ngủ nặng hơn: loại nguyên nhân tuyến giáp (ESRS 2023, Bảng 4; QĐ 2058/2020 Bài 27 mục 3.2)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 38 · ALT 34 U/L",
+     "n": "Có uống rượu đều: xét khi có chỉ định (ESRS 2023, Bảng 4). Bình thường cũng không loại trừ uống nguy cơ; không bắt buộc vì ngại chi phí."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 7.1 G/L · Hb 146 g/L · TC 238 G/L",
+     "n": "ESRS 2023 Bảng 4: khi có chỉ định; không bắt buộc.",
+     "bang": {
+      "wbc": 7.1,
+      "neu_pct": 58.0,
+      "neu": 4.12,
+      "lym_pct": 32.0,
+      "lym": 2.27,
+      "mono_pct": 6.5,
+      "mono": 0.46,
+      "eos_pct": 3.0,
+      "eos": 0.21,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.9,
+      "hgb": 146,
+      "hct": 0.44,
+      "mcv": 89.8,
+      "mch": 29.8,
+      "mchc": 332,
+      "rdw": 12.8,
+      "plt": 238
+     }
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 86 l/p, không rối loạn nhịp.",
+     "n": "Đánh giá hồi hộp khi có chỉ định (ESRS 2023, Bảng 4)."
+    },
+    "psg": {
+     "v": "n",
+     "n": "Ngáy chỉ khi uống rượu, không ngưng thở, không buồn ngủ gục: chưa nghi OSA. Đa ký khi nghi rối loạn khác hoặc kháng trị sau điều trị đủ (ESRS 2023, mục 3.4)."
+    },
+    "ma_tuy_nt": {
+     "v": "a",
+     "r": "Âm tính",
+     "n": "QĐ 2058/2020 Bài 27 mục 3.1.2 có nêu; người bệnh không khai dùng chất, không bắt buộc; cần đồng ý trước."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn giấc ngủ: mất ngủ mạn tái phát và nặng lên, duy trì bởi uống rượu tự điều trị (mức nguy cơ vừa), tăng caffeine và bỏ lịch ngủ; tiền sử một đợt mất ngủ đã điều trị ở cơ sở tâm thần lúc 22 tuổi",
+     "ok": 1,
+     "n": "Đã mất ngủ từ trước khi uống nhiều, ngày nghỉ và đêm không uống vẫn khó ngủ: mất ngủ là rối loạn cần điều trị riêng, đi kèm việc uống (ESRS 2023, mục 3.5, Bảng 5). Đợt tương tự trước đây hợp với diễn tiến từng đợt tái lại (ESRS 2023, Bảng 2). QĐ 2058/2020 Bài 27 mục 3.1.1 yêu cầu không có rối loạn sử dụng chất; AUDIT-C dương tính chưa phải chẩn đoán rối loạn sử dụng rượu (CRISM 2023, khuyến cáo 3)."
+    },
+    {
+     "t": "Trầm cảm (tái diễn)",
+     "n": "Phải mở lại vì tiền sử, thức sớm, nản: hiện chỉ có mệt và nản nhẹ, không khí sắc trầm kéo dài, còn hứng thú; chưa đủ 2/3 triệu chứng đặc trưng (QĐ 2058/2020 Bài 20 mục 3.1.1), PHQ-9 8 < 10 (Kroenke 2001, PHQ-9). Đang uống rượu nên chưa loại trừ hẳn; chuyên khoa đánh giá lại."
+    },
+    {
+     "t": "Ngưng thở khi ngủ",
+     "n": "Ngáy nhẹ chỉ khi uống rượu, không ngưng thở, không buồn ngủ gục, BMI 22,5: ít khả năng. Hỏi lại khi đã ngưng rượu (ESRS 2023, mục 3.5)."
+    },
+    {
+     "t": "Rối loạn sử dụng rượu",
+     "n": "Chưa xác lập: mới thấy uống nhiều hơn dự định; rối loạn mức nhẹ cần 2–3 tiêu chí DSM-5-TR (CRISM 2023, Bảng định nghĩa Box 1). Chuyên khoa phỏng vấn đầy đủ."
+    },
+    {
+     "t": "Hội chứng cai rượu",
+     "n": "Không run, không vã mồ hôi, không co giật hay sảng; hồi hộp lúc gần sáng hợp với rượu phá giấc (QĐ 2058/2020 Bài 27 mục 4.3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khám chuyên khoa Tâm thần ngoại trú, không cấp cứu (giấy chuyển ghi đợt trước, rượu, CBT-I đã làm, PHQ-9, AUDIT-C) để đánh giá khí sắc, việc uống rượu và làm CBT-I đầy đủ",
+     "v": "c",
+     "n": "Đợt tái phát, từng điều trị tâm thần, tự dùng rượu, bản CBT-I ngắn chưa đủ: cần CBT-I 4–8 buổi do người được đào tạo (AASM 2021; ESRS 2023, mục 4.1.1) và phỏng vấn chẩn đoán (CRISM 2023, khuyến cáo 3). Tiêu chí chuyển tuyến riêng cho mất ngủ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Can thiệp ngắn về rượu không phán xét: phản hồi AUDIT-C, giải thích rượu làm vỡ giấc, cùng đặt mục tiêu ngưng uống để ngủ",
+     "v": "c",
+     "n": "CRISM 2023, khuyến cáo 4: can thiệp ngắn cho người sàng lọc dương tính mức nguy cơ cao (ở đây mức vừa nhưng đang dùng rượu để ngủ nên áp dụng); QĐ 2058/2020 Bài 27 mục 4.3: không rượu."
+    },
+    {
+     "t": "Khởi động lại CBT-I trong lúc chờ: giờ dậy cố định, lịch ngủ theo ca mùa cao điểm, rời giường khi không ngủ được, bỏ nước tăng lực, nhật ký ngủ",
+     "v": "c",
+     "n": "AASM 2021, khuyến cáo 1–5; ESRS 2023, mục 4.1.1. Lịch phải khớp giờ tan ca thực tế, nếu không anh lại bỏ."
+    },
+    {
+     "t": "Không kê thuốc ngủ lúc này, nói rõ lý do và chuyên khoa sẽ xét lại",
+     "v": "c",
+     "n": "Đang uống rượu hằng đêm: BZ/BZRA thêm nguy cơ phụ thuộc, lú lẫn, tai nạn; CBT-I chưa được thực hiện đủ (ESRS 2023, mục 4.2.1, Bảng 16)."
+    },
+    {
+     "t": "Hỏi và ghi nguy cơ tự sát, lập kế hoạch an toàn: khi nào đến ngay, gọi ai",
+     "v": "c",
+     "n": "QĐ 2058/2020 Bài 20 mục 3.1.1 (ý tưởng tự sát là triệu chứng cần hỏi). Tiền sử lo âu – trầm cảm cộng rượu."
+    },
+    {
+     "t": "Hẹn lại phòng khám sau 1–2 tuần, giữ kín thông tin, báo trước chi phí và gợi ý mua bảo hiểm y tế hộ gia đình",
+     "v": "c",
+     "n": "Theo dõi việc đi chuyển tuyến và rào cản tiền bạc. Mốc hẹn không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc chống trầm cảm liều thấp do phòng khám kê ngay",
+     "v": "w",
+     "n": "Chưa có chẩn đoán trầm cảm; đang uống rượu: ở người rối loạn do rượu, thuốc tác động serotonin và trazodon có thể làm uống nhiều hơn (CRISM 2023, phần thảo luận SSRI, trazodon); AASM 2017 khuyến cáo 9 gợi ý không dùng trazodon. ESRS 2023 mục 4.2.2 cho cân nhắc ở mất ngủ không kèm chống chỉ định."
+    },
+    {
+     "t": "Kê diazepam hoặc nhóm Z theo yêu cầu \"thuốc mạnh\"",
+     "v": "w",
+     "n": "Đang uống rượu, chạy xe máy đêm; hại gồm phụ thuộc, ngã, lú lẫn, mất ngủ bật lại (ESRS 2023, mục 4.2.1)."
+    },
+    {
+     "t": "Kháng histamin gây ngủ",
+     "v": "w",
+     "n": "Không khuyến cáo cho mất ngủ (ESRS 2023, Bảng 16; AASM 2017, khuyến cáo 11)."
+    },
+    {
+     "t": "Khuyên uống một ly rượu nhỏ cho dễ ngủ",
+     "v": "h",
+     "n": "Rượu phá vỡ nhịp thức ngủ (QĐ 2058/2020 Bài 27 mục 4.3); đang là yếu tố duy trì và có nguy cơ tiến triển."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Mất ngủ mạn tái phát, nặng lên",
+     "Yếu tố duy trì mới: rượu tự điều trị (AUDIT-C 7), caffeine, bỏ lịch ngủ mùa cao điểm",
+     "Tiền sử một đợt mất ngủ kèm chẩn đoán lo âu – trầm cảm lúc 22 tuổi",
+     "Hiện chưa đủ tiêu chuẩn trầm cảm, không ý tưởng tự sát; ít nghĩ OSA; không dấu cai rượu",
+     "Cần chuyển chuyên khoa Tâm thần (không cấp cứu)"
+    ],
+    "phan_tich_chan_doan": [
+     "Mốc mở lại hồ sơ: đáp ứng đợt đầu rồi nặng hơn, thức sớm, hồi hộp lúc gần sáng, xin thuốc mạnh. Đừng chỉ tăng liều kế hoạch cũ.",
+     "Thứ tự hỏi: đã làm được gì của CBT-I → rượu (hỏi bình thường hóa, rồi số ly, số đêm) → tiền sử tâm lý, thuốc (nói rõ giữ kín) → khí sắc, tự sát, hưng cảm → ngáy, ngưng thở → cai rượu.",
+     "Khám: tâm thần có PHQ-9, AUDIT-C; run; tuyến giáp; tim. CLS: TSH có ích; còn lại tùy chi phí; không đa ký.",
+     "Vì sao vẫn là mất ngủ: có trước khi uống nhiều, không có tiêu chuẩn trầm cảm, OSA, cai rượu. ESRS 2023 mục 3.5 bỏ cách chia mất ngủ nguyên phát, thứ phát và cho phép đi kèm; QĐ 2058/2020 (ICD-10) đòi loại rối loạn sử dụng chất: ở đây chưa có rối loạn được xác lập.",
+     "Vì sao lượt trước chưa thấy: người bệnh giấu do sợ bị đánh giá và mất việc. Hỏi lại không trách móc là kỹ thuật chính; câu lấp lửng lần trước nên được ghi để hỏi lại."
+    ],
+    "phan_tich_xu_tri": [
+     "Nâng mức chăm sóc: chuyển Tâm thần ngoại trú. Đây là lựa chọn của ca vì tài liệu đã tải không nêu tiêu chí chuyển cho mất ngủ: tái phát, tiền sử điều trị tâm thần, rượu, cần CBT-I đủ buổi.",
+     "Giữ chân bằng cách hạ rào cản: nói trước chi phí, hỏi giá, chọn ngày nghỉ, không xét nghiệm thừa, giữ kín.",
+     "Rượu: can thiệp ngắn (CRISM 2023, khuyến cáo 4); nguy cơ cai nặng thấp qua hỏi tiền sử (khuyến cáo 5). Nếu run, co giật, lú lẫn khi ngưng thì cấp cứu.",
+     "Thuốc: không kê ở phòng khám lúc này; trazodon và thuốc serotonin có thể làm uống nhiều hơn ở người rối loạn do rượu (CRISM 2023)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc ngủ hay an thần",
+      "ham_luong": "—",
+      "lieu": "CBT-I và giảm rượu",
+      "duong": "Không dùng thuốc",
+      "thoi_diem": "Hằng ngày",
+      "so_ngay": "Đến khi chuyên khoa đánh giá, tái khám 1–2 tuần",
+      "ghi_chu": "ESRS 2023, mục 4.2.1, Bảng 16; QĐ 2058/2020 Bài 27 mục 4.3."
+     }
+    ],
+    "dan_do": [
+     "Ngưng dùng rượu để ngủ; nếu khó tự ngưng thì nói thật, không ai trách. Ngưng mà run nhiều, vã mồ hôi, lú lẫn, co giật: đi cấp cứu ngay (CRISM 2023, khuyến cáo 5).",
+     "Giữ giờ dậy cố định kể cả mùa đông khách; bỏ nước tăng lực; ghi nhật ký ngủ.",
+     "Đi khám Tâm thần theo giấy chuyển, mang theo nhật ký và nhớ lại tên thuốc đã uống năm 22 tuổi (hỏi lại phòng khám cũ nếu được).",
+     "Đến ngay cơ sở y tế hoặc gọi người thân nếu có ý nghĩ tự hại, nhiều đêm không ngủ mà hưng phấn bất thường.",
+     "Buồn ngủ, còn hơi men thì không chạy xe.",
+     "Hẹn lại sau 1–2 tuần (mốc này không có trong tài liệu đã tải); thông tin được giữ kín."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Phát đi khám Tâm thần sau 10 ngày, vào ngày nghỉ. Chuyên khoa kết luận mất ngủ mạn tái diễn, chưa có giai đoạn trầm cảm, uống rượu mức nguy cơ, và cho CBT-I nhiều buổi; anh ngưng uống để ngủ, sau 8 tuần ngủ khoảng 6 giờ, không cần thuốc ngủ. Bốn tháng sau, mùa lễ đông khách, mất ngủ tái lại một tuần; lần này anh nhận ra sớm, giữ giờ dậy, ghi nhật ký, không uống rượu và quay lại khám ngay.",
+ "nhieu": [
+  "Chuyện hải sản, \"nhiễm độc\": yếu tố khởi phát thật nhưng không phải nguyên nhân đang duy trì.",
+  "Lịch làm ca đêm muộn dễ làm nghĩ ngay đến rối loạn nhịp ngủ; ngày nghỉ vẫn khó ngủ nên không đủ giải thích.",
+  "Xin \"thuốc mạnh\" và từ chối xét nghiệm vì tiền: đáp ứng bằng kế hoạch rẻ, không phải bằng đơn thuốc ngủ."
+ ],
+ "bai_hoc_bien": [
+  "Pha chế: rượu sẵn trong tầm tay, giờ ca muộn; hỏi rượu và chất kích thích bằng câu cụ thể, không phán xét.",
+  "Khởi phát sau ăn hải sản: sự kiện gây một đêm không ngủ có thể châm ngòi mất ngủ mạn qua lo sợ và thói quen.",
+  "Giấu tiền sử: câu trả lời lấp lửng là lời hẹn hỏi lại.",
+  "Ngại chi phí: mất ngủ chẩn đoán bằng hỏi bệnh và nhật ký, nói rõ điều này sớm.",
+  "Tái phát: lập sẵn kế hoạch nhận biết sớm."
+ ],
+ "diem_nho": [
+  "Mất ngủ mạn: ≥ 3 đêm/tuần, ≥ 3 tháng, có hậu quả ban ngày (ESRS 2023, mục 3.1); ICD-10 cần ≥ 1 tháng (QĐ 2058/2020 Bài 27 mục 3.1.1).",
+  "CBT-I là đầu tay; vệ sinh giấc ngủ đơn thuần không đủ (AASM 2021, khuyến cáo 1, 6).",
+  "Diễn tiến không như kế hoạch thì mở lại hồ sơ: rượu, chất, trầm cảm, tự sát, OSA, tuyến giáp.",
+  "Đa ký chỉ khi nghi rối loạn giấc ngủ khác hoặc kháng trị (ESRS 2023, mục 3.4).",
+  "Thuốc ngủ BZ/BZRA chỉ ngắn hạn ≤ 4 tuần (ESRS 2023, Bảng 16); tránh khi đang uống rượu."
+ ],
+ "nguon": [
+  "BYT – QĐ 2058/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp – TL-0443 – Bài 27 (mục 3.1–4.3); Bài 20 (mục 3.1.1).",
+  "ESRS 2023 – The European Insomnia Guideline – TL-0464 – mục 3.1, 3.2, 3.4, 3.5, 4.1.1, 4.2.1, 4.2.2; Bảng 2, 4, 5, 16.",
+  "AASM 2021 – Behavioral and psychological treatments for chronic insomnia – TL-0470 – khuyến cáo 1–6 và ghi chú.",
+  "AASM 2017 – Pharmacologic treatment of chronic insomnia – TL-0482 – khuyến cáo 2, 4–6, 8, 9, 11.",
+  "AASM 2026 – Combination treatment for chronic insomnia – TL-0448 – khuyến cáo 1, 2.",
+  "CRISM 2023 – Canadian guideline for high-risk drinking and alcohol use disorder, CMAJ – TL-0579 – Box 1; khuyến cáo 3, 4, 5; thảo luận thuốc serotonin.",
+  "Kroenke 2001 – The PHQ-9 – TL-0600.",
+  "BYT – Thông tư 51/2017/TT-BYT phòng, chẩn đoán và xử trí phản vệ – TL-0014 – Phụ lục I."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 22/12/2026. Đã đọc: TL-0443 (Bài 27, Bài 20 mục 3.1.1); TL-0464 (mục 3.1–3.5, 4.1.1, 4.2.1, 4.2.2, Bảng 16); TL-0470 (khuyến cáo 1–6, ghi chú); TL-0482 (khuyến cáo); TL-0579 (Box 1, khuyến cáo 1–5, thảo luận SSRI/trazodon); TL-0600; TL-0014. TL-0448 theo sổ mâu thuẫn (TT-0161).",
+  "Không có trong tài liệu đã tải: tiêu chí chuyển tuyến cho mất ngủ; khoảng tái khám; giờ cắt caffeine; xét nghiệm dị ứng sau mề đay thức ăn; bài gốc AUDIT-C (TL-0602 không có toàn văn, dùng ngưỡng phân tầng của CRISM 2023); bảng câu hỏi STOP-Bang không chấm điểm trong ca.",
+  "Lựa chọn thiết kế: lượt 2 đáp án chuyển Tâm thần ngoại trú (không cấp cứu) theo diễn tiến 'Nặng hơn'; cửa sổ ngủ 6 giờ vì chạy xe máy đêm."
+ ]
+}
