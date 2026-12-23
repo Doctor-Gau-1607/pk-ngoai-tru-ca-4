@@ -1,0 +1,884 @@
+{
+ "ma_ca": "TT-0324",
+ "phien_ban_kho": "0.3",
+ "benh": "Rối loạn lo âu bệnh tật",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn lo âu bệnh tật",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh thực thể"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Đào Thị Mùi",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ: bán quán nước chè, trầu cau, kẹo lạc đầu ngõ, cách phòng khám khoảng 2 km",
+  "can_nang": 47,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà' hoặc 'bà Mùi'. Bà xưng 'tôi', khi thân thì xưng 'bà', gọi bác sĩ là 'bác sĩ'. Con dâu gọi bà là 'mẹ', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Cứng cỏi, quen tự lo, không muốn phiền con cháu, tiếc tiền. Học hết lớp 4, đọc được chữ to. Hay cười xòa 'tôi khỏe re', nhưng hỏi sang chuyện người quen ốm đau thì chú ý hẳn. Tỉnh táo, nhớ rõ nợ khách quán, trả lời đúng.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi kiểu cảm giác ('bà có lo không, có mất ngủ không, có mệt không') thì đáp 'không, tôi khỏe, vẫn bán hàng', gạt lời con dâu. Chỉ lộ khi hỏi việc cụ thể (tuần này mở quán mấy buổi, đêm dậy mấy lần, một ngày cặp nhiệt độ mấy lần) hoặc khi được phép hỏi con dâu. Nghe từ 'xét nghiệm', 'chụp' là xua tay, đòi về.",
+  "nguoi_nha": "Con dâu là chị Duyên, 52 tuổi, ở cùng nhà, phụ bà bán quán. Thương mẹ chồng nhưng ngại nói trái ý trước mặt bà; được bác sĩ hỏi và bà đồng ý thì kể rõ số buổi đóng quán, số lần đêm bà dậy, chuyện cặp nhiệt độ. Biết mẹ uống thuốc gì ở ngăn tủ nào; hôm nay vơ cả túi thuốc mang theo nhưng chờ bác sĩ hỏi mới đưa.",
+  "ten_nguoi_nha": "Chị Duyên (con dâu)",
+  "ngoai_hinh": {
+   "da": "#c4936c",
+   "toc": "#d6d2cb",
+   "kieuToc": "bui",
+   "ao": "#7a5c46",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#cb9a72",
+    "toc": "#231812",
+    "kieuToc": "bui",
+    "ao": "#5f7d8c",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Xin khám tổng quát sau đợt rét, không muốn lấy máu, chụp chiếu",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đào Thị Mùi, 78 tuổi, bán quán nước chè đầu ngõ, đi cùng con dâu. Bà xin khám tổng quát, dặn luôn ở bàn tiếp đón: không lấy máu, không chụp chiếu. Con dâu cầm một phong bì giấy khám cũ. Điều dưỡng Linh đo: mạch 84 l/p, HA 136/78 mmHg, nhiệt độ 36,6 °C, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Viết giấy gửi bà lên bệnh viện tỉnh để nội soi, chụp CT, thử dấu ấn ung thư: bà cất giấy đi, nghĩ 'bác sĩ cũng ngờ mình có u nên mới đẩy đi' và càng mất ngủ. Nếu con cái ép đi, thăm dò thêm chỉ trấn an được ngắn; khám xét lặp lại không cần thiết còn làm xấu quan hệ thầy thuốc – người bệnh và kéo theo đi khám nhiều nơi (ICD-11 6B23, tr. 319). Bà không có dấu báo động, việc cần là giữ bà lại với một bác sĩ và một kế hoạch.",
+    "nhap_vien": "Cho bà nằm viện theo dõi 'cho chắc' khi sinh hiệu ổn, không có dấu cấp tính: bà phải đóng quán, xa nhà, nằm cạnh người bệnh nặng càng tin mình bệnh nặng. Nếu lạ chỗ mất ngủ rồi được cho thuốc an thần thì thêm hại: benzodiazepin nên tránh từ 65 tuổi vì lú lẫn, té ngã, gãy xương (AGS Beers 2023, Bảng 2). Không vấn đề nào hôm nay cần giường bệnh."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi khỏe re thôi, vẫn bán hàng. Nhân trời vừa rét một đợt, bác sĩ nghe, nắn, đo cho tôi một lượt xem trong người có gì không. Còn lấy máu, chụp chiếu là tôi không làm đâu đấy.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "136/78",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Muốn được 'kiểm tra tổng quát' bằng nghe, nắn, đo; không lấy máu, không chụp. Nói mình khỏe.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám: kiểm tra tổng quát, từ chối xét nghiệm"
+    },
+    {
+     "id": "noi_lo",
+     "noi_dung": "Sợ trong người có bệnh nặng 'ăn ngầm' (u, hoặc lạnh ngấm vào phổi, vào tim), đến lúc phát ra là chết không kịp. Gần như cả ngày nghĩ đến, kể cả lúc bán hàng. Lúc bình tĩnh bà cũng nhận 'chắc tôi lo quá', nhưng tối đến lại tin là có bệnh.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi bà lo nhất điều gì, sợ bệnh gì, một ngày nghĩ đến bao lâu; hỏi nhẹ nhàng, không phán xét.",
+     "y": "Nỗi sợ mắc bệnh nặng dai dẳng, nhận thức còn khá"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Gần mười tháng nay, từ khi bà Tơ bán bánh đúc cạnh quán phát hiện ung thư, gần như ngày nào cũng nghĩ tới bệnh; đợt rét vừa rồi thì nặng hẳn. Từ hồi ngoài bốn mươi đã có những đợt lo vài tuần (ho sợ lao, sờ thấy hạch sợ u) rồi tự qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kéo dài khoảng 10 tháng, có nền lo bệnh từ trung niên"
+    },
+    {
+     "id": "vi_sao_tu_choi",
+     "noi_dung": "Bà Tơ đang bán hàng khỏe, đi xét nghiệm ra ung thư gan, ba tháng sau mất. Bà tin 'không lấy máu thì không sao, lấy máu là lôi bệnh ra', và sợ phải nghe kết quả.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi vì sao bà không muốn xét nghiệm, chụp chiếu; lắng nghe mà không ép, không chê.",
+     "y": "Từ chối xét nghiệm vì sợ kết quả (né tránh)"
+    },
+    {
+     "id": "giay_cu",
+     "noi_dung": "Sáu tháng trước con trai ép đi bệnh viện huyện khám tổng quát: công thức máu, đường máu, creatinin, men gan, X-quang ngực, siêu âm bụng, điện tim đều trong giới hạn bình thường; cân 47 kg. Bà yên được chừng một tuần rồi lại lo, từ đó nhất định không xét nghiệm nữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã được đánh giá y khoa và trấn an nhưng nỗi lo vẫn tiếp diễn"
+    },
+    {
+     "id": "dot_ret",
+     "noi_dung": "Đợt không khí lạnh bốn tuần trước, bà ho, sổ mũi khoảng một tuần rồi hết. Cùng tuần đó cụ Bảng trong làng đổ bệnh trong đêm rét, sáng hôm sau mất. Từ đó bà sợ lạnh ngấm vào phổi, vào tim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát đợt nặng: sau đợt không khí lạnh"
+    },
+    {
+     "id": "bao_dong_am",
+     "noi_dung": "Không sụt cân, ăn được. Hết ho từ ba tuần nay, không ho ra máu, không sốt, không khó thở khi đi bộ hay khi nằm, không đau ngực khi gắng sức, không ngất, không nuốt nghẹn, không đi ngoài ra máu hay phân đen, không tự sờ thấy cục mới, không yếu liệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu báo động bệnh thực thể: âm tính"
+    },
+    {
+     "id": "trieu_chung_nhe",
+     "noi_dung": "Khoảng ba tuần nay khô miệng, hơi táo (hai ngày đi một lần), ban ngày hay gật gù. Thỉnh thoảng tức nhẹ ngực, hồi hộp lúc đang nghĩ tới bệnh, bận bán hàng thì hết. Bà tự cho là 'tiểu đường hoặc u trong ruột'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng cơ thể nhẹ, mới có từ khi uống thuốc cảm"
+    },
+    {
+     "id": "thuoc_hoi_chung",
+     "noi_dung": "Bà nói uống 'thuốc huyết áp của trạm, với ít thuốc cảm viên vàng viên trắng', không biết tên, không nhớ liều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không rõ loại thuốc đang dùng"
+    },
+    {
+     "id": "tui_thuoc",
+     "noi_dung": "Trong túi của chị Duyên: vỉ amlodipin 5 mg (trạm y tế cấp, uống 1 viên sáng từ 5 năm nay); vỉ chlorpheniramin 4 mg uống dở (bà uống 2 viên mỗi tối cho khỏi sổ mũi và 'dễ ngủ', vẫn uống dù đã hết sổ mũi); hai gói 'thuốc liều' không nhãn mua ở hiệu thuốc đầu chợ, thấy ớn lạnh là uống. Chị khẳng định không có thuốc ngủ, thuốc an thần nào khác.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Đề nghị được xem tận tay tất cả vỉ, gói, lọ thuốc đang uống (hỏi con dâu có mang theo không).",
+     "y": "Nhận diện thuốc: amlodipin, chlorpheniramin, thuốc liều không nhãn"
+    },
+    {
+     "id": "hanh_vi",
+     "noi_dung": "Sáng nào cũng sờ cổ, nách, bụng tìm cục; cặp nhiệt độ 4–5 lần mỗi ngày; vài hôm lại nhờ cô y tá ghé quán nghe phổi, đo huyết áp; hỏi con dâu 'mặt mẹ có vàng không'. Đài nói chuyện bệnh thì tắt, đi vòng để khỏi qua cổng bệnh viện.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi cụ thể bà làm gì khi thấy lo, một ngày mấy lần; hoặc hỏi con dâu.",
+     "y": "Hành vi kiểm tra, tìm trấn an và né tránh"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Chị Duyên: ba tuần nay mẹ đóng quán mười buổi vì sợ ra gió, bỏ tập dưỡng sinh và đi chùa, mặc ba lớp áo ngồi trong buồng; đêm dậy 2–3 lần, chừng 2 giờ sáng còn lục tìm cặp nhiệt độ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi việc cụ thể (tuần này mở quán mấy buổi, đêm dậy mấy lần, còn đi tập, đi chùa không) hoặc xin phép bà rồi hỏi con dâu.",
+     "y": "Ảnh hưởng chức năng rõ, bà phủ nhận"
+    },
+    {
+     "id": "phu_nhan",
+     "noi_dung": "Hỏi 'bà có lo không, có buồn không, ngủ được không' thì bà đáp 'lo gì đâu, ngủ khỏe, con bé nó nói quá'.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Không buồn chán, vẫn thích chuyện trò với khách, cháu về thì vui, ăn ngon. Hỏi theo PHQ-9 được 5 điểm (ngủ, mệt, khó tập trung). Không có ý nghĩ muốn chết hay tự làm hại mình: 'tôi sợ chết chứ có muốn chết đâu'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc trầm cảm và ý nghĩ tự sát: âm tính"
+    },
+    {
+     "id": "nhan_thuc",
+     "noi_dung": "Chị Duyên: mẹ vẫn tính tiền đúng, nhớ ai nợ mấy nghìn, tự nấu cơm, không đi lạc, không nói nhảm, không lú lẫn về đêm; tính tình không đổi đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu suy giảm nhận thức hay sảng"
+    },
+    {
+     "id": "lo_khac",
+     "noi_dung": "Không lo lan sang chuyện tiền nong, con cháu, quán xá; không có cơn hồi hộp dữ dội tự dưng ập đến; không thấy, không nghe điều người khác không thấy; không uống rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý lo âu lan tỏa, hoảng sợ, loạn thần, rượu"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, ăn mặc gọn. Cân 47 kg (bằng phiếu 6 tháng trước), BMI 20,9. Da niêm hồng, không vàng, không phù, không sờ thấy hạch ngoại vi.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, hạch thượng đòn; tuyến giáp không to. Niêm mạc miệng hơi khô.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1, T2 rõ, không âm thổi, không T3. Tĩnh mạch cổ không nổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 84 l/p. Tĩnh mạch cổ không nổi.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ đều hai bên, không ran nổ, ran rít.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không sờ thấy khối, gan lách không to, không có cầu bàng quang; sờ được ít phân cứng dọc đại tràng trái.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Gọn gàng, hợp tác khi được tôn trọng ý không xét nghiệm. Khí sắc lo, không trầm. Tư duy bận tâm mắc bệnh nặng; khi được giải thích vẫn chấp nhận được là mình 'có thể lo quá' (không phải hoang tưởng). Không ảo giác. Định hướng đúng. Không có ý tưởng tự sát.",
+     "k": 1
+    },
+    "nhan_thuc_moca": {
+     "a": "Bà học hết lớp 4 nên dùng bản ngắn Mini-Cog: nhắc lại được đủ 3/3 từ, vẽ đồng hồ đúng giờ yêu cầu.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT: 0 điểm.",
+     "k": 0
+    },
+    "vu": {
+     "a": "Hai vú mềm, không u cục; hố nách không hạch.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, dáng đi vững, không run.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 136/78 mmHg, mạch 82 l/p; đứng 3 phút 130/76 mmHg, mạch 88 l/p, không choáng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "u",
+     "r": "(Bà đồng ý vì không phải lấy máu.) Nhịp xoang 82 l/p, trục trung gian, không sóng Q, không ST–T bất thường, QT bình thường.",
+     "n": "Không xâm lấn, kiểm tra hồi hộp, tức ngực ở tuổi 78. Người già mới lo nhiều phải tìm bệnh cơ thể và thuốc (Canada 2014, tr. 43)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu. Phiếu 6 tháng trước: Hb 124 g/L, bạch cầu 6,4 G/L, tiểu cầu 238 G/L.",
+     "n": "Được đề nghị và giải thích, không được ép (Luật 15/2023/QH15, Điều 10 khoản 4). Hôm nay không có dấu báo động nên chấp nhận việc từ chối, ghi hồ sơ."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Bà từ chối. Phiếu 6 tháng trước: glucose đói 5,4 mmol/L.",
+     "n": "Khô miệng ở đây có nguyên nhân rõ hơn là đường huyết (chlorpheniramin); phiếu cũ bình thường."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Bà từ chối chích ngón tay.",
+     "n": "Như glucose máu."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Bà từ chối. Phiếu 6 tháng trước: creatinin 78 µmol/L, eGFR 67 mL/ph/1,73m².",
+     "n": "Người tăng huyết áp làm lại xét nghiệm cơ bản mỗi 6–12 tháng (QĐ 5904/2019, Phần 1, Bước 2): sẽ đến hạn trong vài tháng tới."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Bà từ chối. Giấy cũ không có natri, kali.",
+     "n": "Cần có natri nếu định kê SSRI cho người già (AGS Beers 2023, Bảng 4)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu.",
+     "n": "Không sụt cân, không run, mạch 84: chưa gợi ý cường giáp."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bà từ chối ('xét nghiệm gì cũng thôi').",
+     "n": "Không triệu chứng tiết niệu."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Bà từ chối. Phim 6 tháng trước: tim không to, phổi không tổn thương.",
+     "n": "Đã hết ho, không sốt, phổi không ran, phim gần đây bình thường."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Bà từ chối (siêu âm cũng là 'soi ra bệnh'). Siêu âm 6 tháng trước: chưa thấy bất thường.",
+     "n": "Bụng không khối, không sụt cân."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Bà từ chối.",
+     "n": "Không có chỉ định; thăm dò chỉ để trấn an làm nỗi lo dai dẳng thêm (ICD-11 6B23, tr. 319)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Bà từ chối.",
+     "n": "Không dấu thần kinh, không suy giảm nhận thức."
+    },
+    "afp": {
+     "v": "n",
+     "r": "Bà từ chối.",
+     "n": "Thử dấu ấn ung thư để trấn an không có chỉ định ở bà."
+    },
+    "ca125": {
+     "v": "n",
+     "r": "Bà từ chối.",
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lo âu bệnh tật (ICD-11 6B23.0; ICD-10 F45.2), vừa kiểm tra, tìm trấn an vừa né tránh xét nghiệm, đợt nặng sau đợt rét; kèm tác dụng kháng cholinergic của chlorpheniramin; tăng huyết áp đang kiểm soát",
+     "ok": 1,
+     "n": "Sợ mắc bệnh nặng dai dẳng khoảng 10 tháng, không nguôi dù khám và xét nghiệm 6 tháng trước bình thường; kiểm tra cơ thể, xin trấn an, né xét nghiệm; bỏ buổi bán hàng, mất ngủ. Triệu chứng cơ thể nhẹ."
+    },
+    {
+     "t": "Bệnh thực thể giải thích được nỗi lo (ung thư, lao, viêm phổi sau đợt rét, suy tim, bệnh mạch vành, cường giáp, đái tháo đường, thiếu máu)",
+     "n": "Không dấu báo động, cân ổn định, khám tim, phổi, bụng, hạch, vú không phát hiện gì, điện tim bình thường, phiếu 6 tháng trước bình thường. Chưa loại trừ tuyệt đối vì không có xét nghiệm mới: cần theo dõi theo hẹn."
+    },
+    {
+     "t": "Tác dụng phụ thuốc (chlorpheniramin, thuốc liều không rõ) là toàn bộ vấn đề",
+     "n": "Giải thích được khô miệng, táo, buồn ngủ, nhưng nỗi sợ có từ nhiều tháng trước khi uống thuốc."
+    },
+    {
+     "t": "Giai đoạn trầm cảm khởi phát muộn biểu hiện bằng lo bệnh",
+     "n": "Phải nghĩ tới ở người già (ICD-11, tr. 319, 321), nhưng khí sắc và hứng thú còn, PHQ-9 5 điểm (dưới ngưỡng 10), không tự ti, tội lỗi, không ý nghĩ tự sát; nghỉ tập, nghỉ chùa là do sợ lạnh."
+    },
+    {
+     "t": "Sa sút trí tuệ hoặc sảng",
+     "n": "Mini-Cog 3/3 từ và đồng hồ đúng, sinh hoạt, tính tiền bình thường, không dao động ý thức, 4AT 0 điểm. Điểm bình thường không loại trừ hẳn (NICE NG97, khuyến cáo 1.2.4), theo dõi tiếp."
+    },
+    {
+     "t": "Rối loạn lo âu lan tỏa hoặc rối loạn hoảng sợ",
+     "n": "Lo chỉ xoay quanh bệnh, không có cơn hoảng bất ngờ (ICD-11 6B23, tr. 321)."
+    },
+    {
+     "t": "Rối loạn đau khổ cơ thể (cơ thể hóa)",
+     "n": "Bận tâm chính là 'có bệnh nặng', không phải bản thân triệu chứng cơ thể (ICD-11, tr. 321)."
+    },
+    {
+     "t": "Rối loạn hoang tưởng nghi bệnh hoặc loạn thần",
+     "n": "Còn chấp nhận cách giải thích khác lúc bình tĩnh, không ảo giác, không ý nghĩ kỳ quái (ICD-11, tr. 321)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ghi nhận triệu chứng là thật, khám kỹ, cùng bà và con dâu xem lại phiếu cũ, rồi gọi tên vấn đề bằng lời dễ hiểu: 'bà đang lo bệnh quá mức, lo đến mức khổ và bỏ cả việc', không nói bà 'tưởng tượng'",
+     "v": "c",
+     "n": "Người già hay kể thành mối 'bận tâm' chứ không nói 'lo', và quy cho bệnh cơ thể; nên hỏi thêm người nhà và hỏi theo việc làm hằng ngày (Canada 2014, tr. 43). Mối quan hệ tin cậy, ổn định với một bác sĩ là nền điều trị (MSD Manual 2026, nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Tôn trọng việc từ chối xét nghiệm: giải thích lợi, hại, ghi vào hồ sơ; nói rõ dấu hiệu nào sẽ khiến bác sĩ khuyên xét nghiệm lại và phương án thay thế (khám lại theo hẹn, cân, đo huyết áp, điện tim)",
+     "v": "c",
+     "n": "Người bệnh không bị ép khám, chữa bệnh và được chọn phương pháp sau khi được giải thích (Luật 15/2023/QH15, Điều 10 khoản 4, Điều 11); từ chối thì cam kết tự chịu trách nhiệm bằng văn bản sau khi được tư vấn (Điều 13 khoản 1)."
+    },
+    {
+     "t": "Rà thuốc: ngừng chlorpheniramin và thuốc liều không nhãn, không mua thêm; giữ amlodipin; để con dâu giữ thuốc, mang mọi vỉ gói đến lần hẹn sau",
+     "v": "c",
+     "n": "Kháng histamin thế hệ 1 nên tránh ở người già: kháng cholinergic mạnh, lú lẫn, khô miệng, táo bón, tăng nguy cơ té ngã, sa sút (AGS Beers 2023, Bảng 2; độ mạnh: mạnh)."
+    },
+    {
+     "t": "Liệu pháp tâm lý theo hướng nhận thức – hành vi, điều chỉnh cho người già: giải thích vòng lo – kiểm tra – lo thêm, tập thở và thư giãn, giảm dần cặp nhiệt độ, sờ nắn, hỏi trấn an; mở quán, tập dưỡng sinh trở lại; tờ ghi nhớ chữ to, con dâu nhắc",
+     "v": "c",
+     "n": "QĐ 2058/2020, Bài 25 mục 4.3 (rối loạn cơ thể hóa): tâm lý là chủ đạo, thư giãn luyện tập tốt. CBT có hiệu quả với lo âu bệnh tật (Cooper 2017, phân tích gộp, nguồn bổ sung tự tìm); mhGAP 2023 ANX2 khuyến cáo mạnh CBT ngắn cho lo âu lan tỏa, hoảng sợ (ngoại suy). Người già: thư giãn, CBT, nâng đỡ đều có bằng chứng, nên thêm công cụ hỗ trợ trí nhớ; CBT có thể kém hơn người trẻ (Canada 2014, tr. 43–44)."
+    },
+    {
+     "t": "Giấc ngủ: thức dậy giờ cố định, chỉ lên giường khi buồn ngủ, không dùng chất kích thích (cà phê, chè đặc) buổi tối, tập thể dục hằng ngày, thư giãn",
+     "v": "a",
+     "n": "QĐ 2058/2020, Bài 27 mục 4.3 (vệ sinh giấc ngủ)."
+    },
+    {
+     "t": "Chưa kê thuốc hướng thần hôm nay, ưu tiên tâm lý; hoặc, nếu lo còn nặng sau vài tuần và bà đồng ý thử natri, SSRI khởi liều thấp, tăng chậm, theo dõi natri",
+     "v": "c",
+     "n": "Một trong hai đều đúng. QĐ 2058/2020, Bài 25 mục 4.1, 4.3 (khởi liều thấp; có SSRI); MSD 2026: SSRI hoặc CBT có thể giúp; AGS Beers 2023, Bảng 4: SSRI dùng thận trọng, theo dõi natri. mhGAP 2023 ANX1 khuyến cáo SSRI có điều kiện cho lo âu lan tỏa, hoảng sợ (ngoại suy)."
+    },
+    {
+     "t": "Hẹn lịch cố định với cùng một bác sĩ (khoảng 2 tuần một lần trong 6 tuần đầu, rồi hằng tháng), không đợi đến khi lo; dặn cô y tá không ghé đo thêm ngoài lịch",
+     "v": "c",
+     "n": "Lịch theo dõi 2 tuần/lần trong 6 tuần đầu rồi hằng tháng là của điều trị bằng thuốc (Canada 2014, tr. 8); áp cho liệu pháp ngắn ở đây là ngoại suy."
+    },
+    {
+     "t": "Tiếp tục amlodipin, đo huyết áp theo lịch hẹn, không chỉnh theo một lần đo; mục tiêu 130 đến dưới 140, hoặc dưới 130/80, hoặc tâm thu 120–129 nếu dung nạp",
+     "v": "c",
+     "n": "Ba mức của QĐ 5904/2019 (Phần 1, Bước 5, người từ 65 tuổi), VSH/VNHA 2024 (Bảng 4) và ESC 2024 (Bảng KC 18); khác nhau vì năm và bối cảnh trạm y tế."
+    },
+    {
+     "t": "Dặn đến ngay, không đợi hẹn: sụt cân, ho ra máu, sốt, khó thở, đau ngực khi gắng sức hoặc kéo dài, ngất, phân đen, yếu liệt, lú lẫn đột ngột, có ý nghĩ muốn chết",
+     "v": "a",
+     "n": "Phương án an toàn khi chưa có xét nghiệm mới. Danh sách dấu hiệu là kiến thức lâm sàng chung, không có văn bản riêng cho lo âu bệnh tật trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuyết phục bằng được, hoặc không khám tiếp nếu bà không chịu lấy máu, chụp",
+     "v": "w",
+     "n": "Trái quyền không bị ép buộc (Luật 15/2023/QH15, Điều 10 khoản 4); bà sẽ bỏ khám."
+    },
+    {
+     "t": "Bảo 'bà chẳng có bệnh gì, đừng nghĩ linh tinh' rồi cho về, không hẹn",
+     "v": "w",
+     "n": "Trấn an suông không giải quyết được nỗi lo (ICD-11 6B23: dai dẳng dù đã trấn an, tr. 319)."
+    },
+    {
+     "t": "Chiều ý: giới thiệu gói tầm soát ung thư, chụp CT toàn thân, chuyển tuyến tỉnh cho yên tâm",
+     "v": "w",
+     "n": "Thăm khám, xét nghiệm lặp lại không cần thiết là vòng xoáy của bệnh (ICD-11 6B23, tr. 319)."
+    },
+    {
+     "t": "Kê benzodiazepin hoặc thuốc ngủ nhóm Z buổi tối để bà ngủ và bớt lo",
+     "v": "w",
+     "n": "Nên tránh ở người già: lú lẫn, sảng, té ngã, gãy xương (AGS Beers 2023, Bảng 2); QĐ 2058 Bài 25 mục 4.3 cũng cảnh báo lệ thuộc."
+    },
+    {
+     "t": "Kê amitriptylin hoặc thuốc an thần kinh (sulpirid, olanzapin, quetiapin)",
+     "v": "w",
+     "n": "QĐ 2058/2020 Bài 25 có liệt kê, nhưng AGS Beers 2023 (Bảng 2) khuyên tránh ba vòng kháng cholinergic và thuốc chống loạn thần ở người già khi không có chỉ định loạn thần."
+    },
+    {
+     "t": "Đề nghị chuyên viên tâm lý hoặc chuyên khoa tâm thần cùng theo dõi ngay từ đầu",
+     "v": "a",
+     "n": "MSD 2026: chuyển tâm thần khi triệu chứng dai dẳng, phòng khám vẫn theo dõi. Chưa bắt buộc ở lần đầu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn lo âu bệnh tật (ICD-11 6B23, nhận thức khá đến tốt; ICD-10 F45.2 rối loạn nghi bệnh)",
+     "Kiểu hành vi hỗn hợp: kiểm tra, xin trấn an và né tránh xét nghiệm",
+     "Kéo dài khoảng 10 tháng, đợt nặng sau đợt không khí lạnh",
+     "Ảnh hưởng chức năng: bỏ buổi bán hàng, mất ngủ, thôi sinh hoạt",
+     "Tác dụng kháng cholinergic do chlorpheniramin; thuốc liều không rõ",
+     "Bệnh thực thể: chưa thấy bằng chứng; trầm cảm, sa sút trí tuệ: chưa gợi ý; tăng huyết áp đang kiểm soát"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: nghe hết lời bà xin → hỏi nỗi sợ và lý do từ chối → hỏi theo việc làm cụ thể, xin phép hỏi con dâu → xem tận tay thuốc và phiếu cũ → khám toàn diện, sàng lọc khí sắc, nhận thức → điện tim → kết luận.",
+     "Tiêu chuẩn ICD-11 (tr. 317–319): bận tâm, sợ dai dẳng mình có bệnh nặng; kèm hành vi quá mức (kiểm tra cơ thể, xin trấn an) hoặc né tránh (xét nghiệm, cơ sở y tế); gây đau khổ, giảm chức năng; không nguôi dù đã được đánh giá và trấn an. DSM-5-TR (trích theo MSD Manual 2026) thêm: ít nhất 6 tháng, triệu chứng cơ thể không có hoặc nhẹ, chia thể tìm chăm sóc và thể né tránh. Bà mang nét của cả hai.",
+     "Từ chối xét nghiệm không có nghĩa là không lo bệnh: né tránh vì sợ kết quả là một biểu hiện của chính rối loạn này (ICD-11, tr. 319). Muốn được 'khám tổng quát' bằng nghe, nắn là xin trấn an mà không phải đối mặt con số.",
+     "Ở người 78 tuổi phải cẩn trọng: lo bệnh mới xuất hiện ở tuổi già có thể là trầm cảm, bệnh cơ thể hoặc thuốc (ICD-11, tr. 319–320; Canada 2014, tr. 43). Ở bà có nền lo bệnh từ trung niên, trầm cảm và nhận thức sàng lọc âm tính, khám và phiếu cũ không gợi ý bệnh cơ thể.",
+     "Khô miệng, táo bón, gật gù mới ba tuần trùng với chlorpheniramin (AGS Beers 2023, Bảng 2): ngừng thuốc rồi đánh giá lại, không vội gán cho u hay tiểu đường.",
+     "Áp dụng cho người rất cao tuổi: bằng chứng điều trị lo âu bệnh tật chủ yếu ở người trẻ hơn; tài liệu đã tải không có khuyến cáo riêng cho người từ 75 tuổi. Cần cá thể hóa, dễ hiểu, có người nhà hỗ trợ."
+    ],
+    "phan_tich_xu_tri": [
+     "Điều trị tại phòng khám: công nhận triệu chứng thật, giải thích một mô hình dễ hiểu (sợ → sờ, đo, hỏi → yên chốc lát → sợ hơn; né xét nghiệm thì nỗi sợ không bao giờ được thử). Đặt mục tiêu nhỏ theo việc làm: mở quán, ngủ, số lần cặp nhiệt.",
+     "Từ chối xét nghiệm: tôn trọng, ghi hồ sơ, không mặc cả sự chăm sóc. Phương án B là khám lại theo hẹn, theo dõi cân, huyết áp, dấu báo động; để ngỏ cửa: khi nào bà sẵn sàng thì làm xét nghiệm định kỳ của tăng huyết áp.",
+     "Thuốc: việc quan trọng nhất hôm nay là bớt thuốc. SSRI không sai nhưng chưa cần vội ở người 78 tuổi chưa có natri, chưa thử điều trị tâm lý; benzodiazepin, thuốc ngủ, ba vòng, an thần kinh đều nên tránh.",
+     "Diagnostic timeout: trước khi để bà về, tự hỏi còn dữ kiện nào chưa giải thích được (khô miệng, táo, tức ngực) và điều gì sẽ buộc mở lại hồ sơ (không đỡ sau khi ngừng thuốc, sụt cân, triệu chứng mới, trầm cảm, lú lẫn).",
+     "Không có tiêu chuẩn nhập viện hay chuyển tuyến riêng cho rối loạn này trong tài liệu đã tải; chuyển khi có nguy cơ tự sát, loạn thần, trầm cảm nặng hoặc không đáp ứng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Chlorpheniramin (bà đang tự uống)",
+      "ham_luong": "4 mg",
+      "lieu": "NGỪNG",
+      "duong": "Uống",
+      "thoi_diem": "Từ tối nay",
+      "so_ngay": "Ngừng hẳn",
+      "ghi_chu": "Kháng cholinergic mạnh, nên tránh ở người từ 65 tuổi; nguồn: AGS Beers 2023, Bảng 2."
+     },
+     {
+      "thuoc": "'Thuốc liều' không nhãn",
+      "ham_luong": "Không rõ",
+      "lieu": "NGỪNG, không mua thêm",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngừng hẳn",
+      "ghi_chu": "Gói không rõ thành phần thì không dùng tiếp; nguồn: AGS Beers 2023, Bảng 2 (rà tổng gánh nặng kháng cholinergic khi xem lại thuốc)."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên × 1 lần/ngày như đơn trạm y tế",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Không đổi; HA 136/78 đạt mức 130 đến dưới 140 của QĐ 5904/2019 (Phần 1, Bước 5)."
+     },
+     {
+      "thuoc": "Thuốc hướng thần, thuốc ngủ, 'thuốc bổ'",
+      "ham_luong": "—",
+      "lieu": "Không kê hôm nay",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "Chỉ cân nhắc SSRI liều thấp nếu lo còn nặng và có natri máu (AGS Beers 2023, Bảng 4; QĐ 2058/2020, Bài 25 mục 4.1)."
+     }
+    ],
+    "dan_do": [
+     "Tối nay bỏ viên sổ mũi và thuốc gói; chỉ uống viên huyết áp buổi sáng. Con dâu giữ thuốc.",
+     "Cặp nhiệt độ chỉ khi thấy người nóng sốt thật; mỗi tuần giảm dần việc sờ nắn và hỏi 'có sao không'.",
+     "Mỗi ngày tập thở chậm vài lần, mở lại quán từng buổi, trời rét mặc đủ ấm vẫn đi tập dưỡng sinh.",
+     "Chỉ vào giường khi buồn ngủ, sáng dậy đúng giờ dù đêm ngủ ít, tối không uống chè đặc (QĐ 2058/2020, Bài 27 mục 4.3); thức giấc thì không cặp nhiệt độ.",
+     "Hẹn lại sau 2 tuần (Canada 2014, tr. 8), mang theo mọi thuốc và giấy khám. Đến ngay nếu sụt cân, ho ra máu, sốt, khó thở, đau ngực, ngất, phân đen, yếu liệt, lú lẫn hoặc nghĩ đến chuyện chết."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 12 tuần",
+   "tiep_don": "Tái khám đúng lịch sau 12 tuần (đã đến đủ các hẹn 2 tuần rồi hằng tháng), đi cùng chị Duyên. Đã bỏ chlorpheniramin và thuốc gói từ lần đầu, được hướng dẫn thư giãn và giảm dần việc kiểm tra. Điều dưỡng Linh đo: mạch 76 l/p, HA 132/76 mmHg, nhiệt độ 36,5 °C, nhịp thở 17 l/p, SpO₂ 98%, cân 47,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chuyên khoa tâm thần khi bà đã hết triệu chứng là không có lý do: chuyển khi triệu chứng dai dẳng (MSD Manual 2026) hoặc có nguy cơ tự sát, loạn thần. Bà mất một ngày đi xa, tốn tiền, dễ hiểu là 'bác sĩ bảo mình điên' và bỏ các hẹn phòng tái phát, trong khi bệnh này hay tái phát (ICD-11 6B23, tr. 319).",
+    "nhap_vien": "Cho bà nằm viện làm trọn gói 'để chứng nhận đã khỏi': không có dấu hiệu nào cần, lại dạy bà rằng muốn yên tâm phải xét nghiệm thật nhiều. Nỗi lo có thể quay lại dù kết quả bình thường (ICD-11 6B23, tr. 319). Xét nghiệm định kỳ của tăng huyết áp làm ngoại trú được (QĐ 5904/2019, Phần 1, Bước 2)."
+   },
+   "loi_mo": "Chào bác sĩ, tôi khỏe, hàng họ như cũ rồi. Sắp tới xã gọi người già đi khám, có lấy máu. Bác sĩ thấy tôi nên làm thì tôi làm, không thì thôi.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "132/76",
+    "nhiet": "36,5",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "tinh_hinh",
+     "noi_dung": "Khỏe, ngủ được, mở quán đủ cả tuần. Muốn hỏi có nên lấy máu ở đợt khám người cao tuổi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ hoàn toàn; chủ động hỏi về xét nghiệm"
+    },
+    {
+     "id": "so_sanh",
+     "noi_dung": "Chuyện bệnh thỉnh thoảng thoáng qua rồi thôi, không còn nghĩ cả ngày. Bốn tuần nay không cặp nhiệt độ, không sờ nắn tìm cục, không hỏi con dâu 'có sao không', không nhờ y tá ghé ngoài lịch, không né đi qua bệnh viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết bận tâm, kiểm tra, xin trấn an và né tránh"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ngủ liền 6–7 tiếng, chỉ dậy một lần đi tiểu. Tập dưỡng sinh và đi chùa lại, trời lạnh vẫn ra quán. Chị Duyên xác nhận: 'mẹ em như trước rồi'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng trở lại mức trước bệnh"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Bỏ viên sổ mũi và thuốc gói từ tối hôm khám đầu; hai tuần sau hết khô miệng, hết táo, không còn gật gù. Uống amlodipin đều, không mua thuốc gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết triệu chứng kháng cholinergic sau ngừng thuốc"
+    },
+    {
+     "id": "thu_thach",
+     "noi_dung": "Tuần thứ bảy có người cùng phố nằm viện, bà lo hai ngày, muốn lấy cặp nhiệt độ; đọc lại tờ ghi nhớ, tập thở, đợi đến hẹn, rồi tự qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã vượt qua một lần có tác nhân gợi lo"
+    },
+    {
+     "id": "bao_dong2",
+     "noi_dung": "Không sụt cân, không ho, không khó thở, không đau ngực, không ngất, không phân đen, không cục u mới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu báo động mới"
+    },
+    {
+     "id": "tam_trang2",
+     "noi_dung": "Vui, ăn ngon, không buồn chán; PHQ-9 2 điểm; không có ý nghĩ muốn chết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không trầm cảm, không ý nghĩ tự sát"
+    },
+    {
+     "id": "vi_sao_lam",
+     "noi_dung": "Bác sĩ từng nói xét nghiệm là để theo huyết áp, không phải để lùng bệnh. Giờ bà thấy làm cũng được, chờ kết quả vài hôm không sao, không cần làm thêm gói nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đồng ý xét nghiệm định kỳ, không phải để tìm trấn an"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh táo, vui vẻ. Cân 47,5 kg. Da niêm hồng, không phù, không hạch.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1, T2 rõ, không âm thổi, không T3. Tĩnh mạch cổ không nổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p. Tĩnh mạch cổ không nổi.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ đều hai bên, không ran nổ, ran rít.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, không co kéo, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, không còn sờ thấy phân cứng.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không hạch, tuyến giáp không to, niêm mạc miệng ẩm.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc bình thường. Không còn bận tâm mắc bệnh nặng; nói được về bệnh của người quen mà không hoảng. Định hướng đúng, không ý tưởng tự sát.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,4 mmol/L · creatinin 80 µmol/L · eGFR 65 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.4,
+      "creat": 80,
+      "egfr": 65
+     },
+     "n": "Xét nghiệm định kỳ của tăng huyết áp mỗi 6–12 tháng (QĐ 5904/2019, Phần 1, Bước 2); phiếu trước đã khoảng 9 tháng."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,1 · Cl 103 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.1,
+      "cl": 103
+     },
+     "n": "Điện giải nằm trong bộ xét nghiệm định kỳ (QĐ 5904/2019)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose đói 5,3 mmol/L",
+     "n": "Trong bộ định kỳ."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol TP 4,6 · LDL-C 2,4 · HDL-C 1,4 · Triglycerid 1,4 mmol/L",
+     "n": "Trong bộ định kỳ."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 123 g/L · bạch cầu 6,1 G/L · tiểu cầu 231 G/L",
+     "n": "Bộ định kỳ gồm Hb/Hct."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 24 · ALT 18 U/L",
+     "n": "Trong bộ định kỳ."
+    },
+    "acid_uric": {
+     "v": "u",
+     "r": "Acid uric 300 µmol/L",
+     "n": "Trong bộ định kỳ."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Protein âm tính, glucose âm tính, bạch cầu, hồng cầu âm tính.",
+     "n": "Trong bộ định kỳ."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 76 l/p, không thay đổi so với lần trước.",
+     "n": "Trong bộ định kỳ."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phổi không tổn thương, tim không to.",
+     "n": "Không có triệu chứng hô hấp; không chụp để 'xác nhận khỏi'."
+    },
+    "afp": {
+     "v": "n",
+     "r": "Trong giới hạn bình thường.",
+     "n": "Không tầm soát dấu ấn ung thư để trấn an."
+    },
+    "ca125": {
+     "v": "n",
+     "r": "Trong giới hạn bình thường.",
+     "n": "Không có chỉ định."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, thận chưa thấy bất thường.",
+     "n": "Không cần cho bệnh lo âu."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Không thấy tổn thương.",
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lo âu bệnh tật đã thuyên giảm hoàn toàn (hiện không còn đủ tiêu chuẩn), theo dõi phòng tái phát; tăng huyết áp đang kiểm soát",
+     "ok": 1,
+     "n": "Hết bận tâm, hết kiểm tra và né tránh, chức năng trở lại, đã qua một lần có tác nhân gợi lo."
+    },
+    {
+     "t": "Còn nguyên rối loạn, chỉ đang né tránh khéo hơn",
+     "n": "Không: bà chấp nhận xét nghiệm, chờ kết quả được, nói chuyện bệnh tật không hoảng."
+    },
+    {
+     "t": "Bệnh thực thể bỏ sót",
+     "n": "12 tuần không triệu chứng mới, cân ổn, triệu chứng cũ hết sau ngừng thuốc."
+    },
+    {
+     "t": "Giai đoạn trầm cảm xuất hiện sau",
+     "n": "PHQ-9 2 điểm, hứng thú còn, không ý nghĩ tự sát."
+    },
+    {
+     "t": "Suy giảm nhận thức tiến triển",
+     "n": "Sinh hoạt, buôn bán bình thường, không than phiền mới từ người nhà."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã hồi phục bằng tiêu chí cụ thể (không còn chiếm trí, hết kiểm tra và né tránh, ngủ, bán hàng, sinh hoạt như trước) và khen việc bà tự vượt qua đợt lo ở tuần bảy",
+     "v": "c",
+     "n": "Đích tối ưu là hết triệu chứng và trở lại chức năng trước bệnh (Canada 2014, tr. 8)."
+    },
+    {
+     "t": "Lập kế hoạch phòng tái phát chữ to cùng con dâu: dấu hiệu sớm (cặp nhiệt nhiều lần, đóng quán, xin trấn an, tắt đài), việc cần làm (thở, thư giãn, giữ nếp sinh hoạt), khi nào đến; lường trước mùa rét, tin người quen bệnh",
+     "v": "c",
+     "n": "Bệnh thường mạn tính, hay tái phát; dễ bùng khi người quen ốm, đọc nghe về bệnh, căng thẳng (ICD-11 6B23, tr. 319)."
+    },
+    {
+     "t": "Giãn lịch: hẹn sau 1 tháng, rồi mỗi 2–3 tháng cùng bác sĩ này, kết hợp đo huyết áp",
+     "v": "c",
+     "n": "Sau liệu pháp tâm lý: hẹn lại sau 4 tuần rồi mỗi 2–3 tháng thường là đủ (Canada 2014, tr. 8)."
+    },
+    {
+     "t": "Ủng hộ bà làm xét nghiệm định kỳ của tăng huyết áp nếu bà muốn; nói rõ mục đích, chỉ làm đúng bộ cần thiết, không thêm gói 'cho chắc', hẹn trước ngày đọc kết quả",
+     "v": "c",
+     "n": "QĐ 5904/2019, Phần 1, Bước 2: xét nghiệm cơ bản nhắc lại mỗi 6–12 tháng. Đây là chỉ định của bệnh nền, không phải trấn an; bà vẫn có quyền từ chối (Luật 15/2023/QH15, Điều 11, 13)."
+    },
+    {
+     "t": "Tiếp tục amlodipin 5 mg; tiếp tục không dùng thuốc liều, thuốc sổ mũi thế hệ cũ; khi ốm hỏi bác sĩ trước khi mua",
+     "v": "c",
+     "n": "AGS Beers 2023, Bảng 2 (kháng histamin thế hệ 1)."
+    },
+    {
+     "t": "Cho bà thôi hẹn, 'khỏi rồi khỏi đến'",
+     "v": "w",
+     "n": "Bệnh hay tái phát (ICD-11 6B23, tr. 319); tăng huyết áp vẫn cần theo dõi (QĐ 5904/2019)."
+    },
+    {
+     "t": "Kê SSRI hoặc thuốc an thần 'phòng tái phát' lúc này",
+     "v": "w",
+     "n": "Đã hết triệu chứng nên không còn chỉ định; thuốc an thần (benzodiazepin) nên tránh ở người già, SSRI phải theo dõi natri (AGS Beers 2023, Bảng 2, 4). Khuyến cáo khởi SSRI để dự phòng cho người đã khỏi không dùng thuốc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đề nghị gói tầm soát toàn thân, dấu ấn ung thư, CT để 'chứng minh đã khỏi'",
+     "v": "w",
+     "n": "Thuyên giảm là không còn đủ tiêu chuẩn chẩn đoán, điểm thấp trên thang, không giảm chức năng (Canada 2014, tr. 8–9); xét nghiệm lặp lại không cần thiết thuộc vòng xoáy bệnh (ICD-11 6B23, tr. 319)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn lo âu bệnh tật đã thuyên giảm hoàn toàn, còn nguy cơ tái phát",
+     "Triệu chứng kháng cholinergic đã hết sau ngừng chlorpheniramin",
+     "Tăng huyết áp đang kiểm soát, đến hạn xét nghiệm định kỳ",
+     "Không trầm cảm, không dấu báo động bệnh thực thể"
+    ],
+    "phan_tich_chan_doan": [
+     "So sánh hai lượt bằng việc làm, không bằng câu 'bà khỏe' (lượt đầu bà cũng nói khỏe): số buổi mở quán, giấc ngủ, số lần cặp nhiệt, việc hỏi trấn an, lời xác nhận của con dâu.",
+     "Dấu hiệu hồi phục thật: chấp nhận được sự không chắc chắn (làm hay không làm xét nghiệm đều được), qua một lần có tác nhân mà không quay lại vòng cũ.",
+     "Khô miệng, táo, gật gù hết sau ngừng thuốc: củng cố nguyên nhân do thuốc (AGS Beers 2023, Bảng 2); theo dõi đủ lâu mà không có triệu chứng mới thì bệnh cơ thể nghiêm trọng càng ít khả năng."
+    ],
+    "phan_tich_xu_tri": [
+     "Đỡ hoàn toàn không có nghĩa dừng chăm sóc: bệnh này thường mạn tính, hay tái phát (ICD-11, tr. 319), nên giữ lịch thưa và kế hoạch viết.",
+     "Xét nghiệm khi đã khỏi: làm khi có chỉ định của bệnh nền hoặc khi có triệu chứng mới, không làm để xác nhận khỏi hay để yên tâm. Nói trước lịch đọc kết quả và chỉ số nào mới đáng lo.",
+     "Không có thuốc hướng thần để ngưng. Nếu sau này lo tái phát, dai dẳng dù đã làm liệu pháp tâm lý, bàn lại SSRI liều thấp (kèm natri) hoặc chuyển chuyên khoa tâm thần."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên × 1 lần/ngày như đơn đang dùng",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp, tái khám theo lịch",
+      "ghi_chu": "HA 132/76; xét nghiệm định kỳ theo QĐ 5904/2019."
+     },
+     {
+      "thuoc": "Thuốc hướng thần, thuốc ngủ",
+      "ham_luong": "—",
+      "lieu": "Không kê",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "Đã hết triệu chứng nhờ can thiệp không dùng thuốc; nguồn: AGS Beers 2023, Bảng 2 (tránh benzodiazepin, thuốc Z)."
+     }
+    ],
+    "dan_do": [
+     "Giữ tờ kế hoạch ở quán: thấy cặp nhiệt độ lại nhiều lần, đóng quán, hỏi 'có sao không' liên tục trên một tuần thì đến sớm hơn hẹn.",
+     "Trời rét mặc ấm, vẫn mở quán, tập dưỡng sinh, đi chùa.",
+     "Đi khám người cao tuổi nếu muốn; mang kết quả về phòng khám đọc cùng, không tự đoán.",
+     "Đừng mua thuốc gói; ốm thì hỏi bác sĩ. Đến ngay nếu sụt cân, ho ra máu, khó thở, đau ngực, ngất, phân đen, yếu liệt hoặc nghĩ đến chuyện chết."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sáu tháng sau lần khám đầu, bà vẫn mở quán đều. Kết quả xét nghiệm định kỳ không có gì đáng lo, bà nghe đọc một lần rồi cất. Đến mùa rét năm sau, bà lo lại vài ngày, tự làm theo tờ kế hoạch và đến đúng hẹn, không đóng quán, không tự mua thuốc. 'Khỏi' ở đây là hết triệu chứng trong thời gian theo dõi; rối loạn này thường mạn tính, hay tái phát nên vẫn giữ lịch hẹn thưa.",
+ "nhieu": [
+  "Đợt rét, mấy ngày ho sổ mũi và cái chết của cụ Bảng: dễ kéo bác sĩ đi tìm viêm phổi, bệnh tim mà bỏ qua nỗi lo đã có từ mười tháng.",
+  "Khô miệng, táo bón, gật gù: do chlorpheniramin, không phải 'u ruột' hay tiểu đường.",
+  "'Tôi khỏe re, vẫn bán hàng': lời phủ nhận; hỏi số buổi mở quán mới thấy bỏ mười buổi trong ba tuần.",
+  "Từ chối xét nghiệm dễ bị hiểu là người không lo bệnh, thật ra là sợ bệnh tới mức không dám biết."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi: chỉ chẩn đoán lo âu bệnh tật sau khi đã tìm trầm cảm, suy giảm nhận thức, bệnh cơ thể và thuốc; lo mới xuất hiện ở tuổi già phải dè chừng.",
+  "Phủ nhận triệu chứng nặng: hỏi bằng việc làm (mấy buổi, mấy lần, mấy giờ) và hỏi người nhà khi người bệnh đồng ý.",
+  "Từ chối xét nghiệm: tôn trọng, giải thích, ghi hồ sơ, đặt phương án B và để ngỏ; đừng đổi sự chăm sóc lấy ống máu.",
+  "Đợt không khí lạnh và tin người quen mất là tác nhân làm bùng nỗi lo đã có sẵn; đưa vào kế hoạch phòng tái phát.",
+  "Không rõ thuốc đang dùng: xem tận tay mọi vỉ, gói; thuốc cảm cũ có thể là nguồn triệu chứng mới.",
+  "Xin 'khám tổng quát' là cửa vào: khám kỹ thật, rồi từ đó mới nói đến nỗi sợ.",
+  "Buôn bán nhỏ: số buổi mở quán là thước đo chức năng dễ đếm và là mục tiêu điều trị.",
+  "Đỡ hoàn toàn khi tái khám: xác nhận bằng chức năng và hành vi, không bằng xét nghiệm; giãn hẹn chứ không bỏ hẹn."
+ ],
+ "diem_nho": [
+  "ICD-11 6B23: sợ mắc bệnh nặng dai dẳng, kèm kiểm tra, tìm trấn an hoặc né tránh, gây khổ sở, giảm chức năng.",
+  "DSM-5-TR: từ 6 tháng, triệu chứng cơ thể không có hoặc nhẹ; có thể tìm chăm sóc hoặc né tránh chăm sóc (MSD Manual 2026).",
+  "Người già: nghĩ đến trầm cảm, bệnh cơ thể, thuốc trước khi gán cho lo âu (ICD-11 tr. 319; Canada 2014 tr. 43).",
+  "AGS Beers 2023: tránh kháng histamin thế hệ 1, benzodiazepin, thuốc Z ở người từ 65 tuổi.",
+  "Từ chối khám chữa bệnh: được quyền, ghi cam kết sau tư vấn (Luật 15/2023/QH15, Điều 13)."
+ ],
+ "nguon": [
+  "WHO – Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders (CDDR), 2024 – TL-0571 – 6B23 Hypochondriasis, tr. 317–321.",
+  "BYT – Thông tư mã hóa bệnh tật theo ICD-10, 2026 – TL-0001 – F45.2 Rối loạn nghi bệnh.",
+  "BYT – QĐ 2058/QĐ-BYT 2020 – TL-0443 – Bài 25 (mục 4.1, 4.3, 5), Bài 27 (mục 4.3).",
+  "Katzman MA et al. Canadian clinical practice guidelines for anxiety, PTSD and OCD, BMC Psychiatry 2014;14(Suppl 1):S1 (Canada 2014) – TL-0596/kho cũ – tr. 8, tr. 43–44.",
+  "WHO – mhGAP guideline 2023 – TL-0573 – ANX1, ANX2 (viết cho lo âu lan tỏa, hoảng sợ; ngoại suy).",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2, Bảng 4.",
+  "NICE NG97 2018 – Dementia: assessment, management and support – TL-0479 – khuyến cáo 1.2.3, 1.2.4.",
+  "Kroenke K, Spitzer RL, Williams JBW. The PHQ-9, J Gen Intern Med 2001 – TL-0600.",
+  "Luật Khám bệnh, chữa bệnh số 15/2023/QH15 – TL-0007 – Điều 10, 11, 13.",
+  "BYT – QĐ 5904/QĐ-BYT 2019 – TL-0284 – Phần 1, Bước 2, Bước 5.",
+  "VSH/VNHA 2024 – TL-0288 – Bảng 4. ESC 2024 Guidelines for elevated blood pressure and hypertension – TL-0305 – Bảng khuyến cáo 18.",
+  "Nguồn bổ sung tự tìm: MSD Manual Professional – Illness Anxiety Disorder (Dimsdale JE, rà soát 6/2026) – https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/illness-anxiety-disorder",
+  "Nguồn bổ sung tự tìm: Cooper K et al. Cognitive Behaviour Therapy for Health Anxiety: a systematic review and meta-analysis. Behav Cogn Psychother 2017;45(2):110-123. PubMed 28229805 – https://doi.org/10.1017/S1352465816000527",
+  "Không có trong tài liệu đã tải: khuyến cáo điều trị lo âu bệnh tật riêng cho người từ 75 tuổi; liều SSRI khởi đầu cho lo bệnh ở người già; tiêu chuẩn nhập viện, chuyển tuyến riêng cho bệnh này."
+ ],
+ "phien_ban_ca": "1",
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23 (bản 1). Đã đọc: TL-0571 6B23 (tr. 317–321); TL-0443 Bài 25, Bài 27 mục 4; Canada 2014 mục theo dõi (tr. 8), Elderly (tr. 43–44); TL-0573 ANX1, ANX2; TL-0022 Bảng 2, 4; TL-0479 1.2.1–1.2.6; TL-0007 Điều 9–13; TL-0284 Phần 1; TL-0288 Bảng 4; TL-0600.",
+  "Thiết kế: bệnh nhân né tránh xét nghiệm (sợ kết quả) nhưng xin khám tổng quát; khoa_cls để null, CLS ghi việc từ chối. Mini-Cog ghi dưới mục khám sàng lọc nhận thức (danh mục chỉ có MoCA). Lịch hẹn 2 tuần rồi hằng tháng là ngoại suy từ lịch dùng thuốc.",
+  "Thiếu tài liệu: bản gốc DSM-5-TR không có trong kho (dùng MSD Manual); bằng chứng điều trị riêng cho người rất cao tuổi."
+ ]
+}
