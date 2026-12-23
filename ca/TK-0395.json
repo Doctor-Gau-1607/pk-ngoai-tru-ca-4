@@ -1,0 +1,940 @@
+{
+ "ma_ca": "TK-0395",
+ "phien_ban_kho": "0.3",
+ "benh": "TK_dong_kinh_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Động kinh (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "Ngất",
+   "TIA",
+   "Hạ đường huyết"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Công nhân cao su",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình"
+ },
+ "benh_nhan": {
+  "ten": "Vũ Thị Kim Xoàn",
+  "tuoi": 24,
+  "gioi": "Nữ",
+  "nghe": "Công nhân cạo mủ cao su",
+  "can_nang": 47,
+  "chieu_cao": 156,
+  "xung_ho": "Chị xưng ‘em’, gọi bác sĩ là ‘bác sĩ’; bác sĩ gọi ‘chị’. Chồng gọi vợ là ‘Xoàn’ hoặc ‘vợ em’, xưng ‘em’ với bác sĩ.",
+  "tinh_cach": "Hiền, thật thà, chịu khó, học hết lớp chín. Trả lời rõ khi được hỏi; cúi mặt khi nhắc mẹ chồng; sợ bị coi là đoảng, làm bộ, sợ mang tiếng có bệnh.",
+  "kieu_nhieu": "Hợp tác tốt: trả lời thẳng đúng câu hỏi, không vòng vo. Thật lòng nghĩ mọi chuyện do nước dơ nên chỉ kể theo hướng đó; chuyện riêng (tránh thai, mẹ chồng, tâm trạng) chỉ nói khi được hỏi riêng.",
+  "nguoi_nha": "Chồng, anh Kha, 28 tuổi, cũng cạo mủ, chở chị đến; ngồi ngoài, vào khi bác sĩ mời và chị đồng ý. Anh chứng kiến cơn lớn 10 ngày trước.",
+  "ten_nguoi_nha": "Anh Kha (chồng)",
+  "ngoai_hinh": {
+   "da": "#c9976f",
+   "toc": "#1b1310",
+   "kieuToc": "duoi_ngua",
+   "ao": "#5b7a5a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#b5825c",
+    "toc": "#17110d",
+    "kieuToc": "ngan",
+    "ao": "#54606e",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Uống nước dơ ngoài lô rồi xỉu, người bải hoải, xin truyền nước để đi cạo",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 24 tuổi, công nhân cạo mủ cao su, chồng chở đến. Chị nói mười ngày trước uống nước dơ ngoài lô, đau bụng rồi xỉu; đã truyền mấy chai ở nhà mà người vẫn mệt, xin truyền thêm. Cân nặng 47 kg, cao 156 cm. Sinh hiệu: mạch 78 l/p, HA 108/68 mmHg, nhiệt 36,7 °C, nhịp thở 16, SpO₂ 99%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Xoàn được truyền nước rồi về, hẹn khi nào mệt thì tới. Chị vẫn chạy xe máy lúc nửa đêm, cạo mủ một mình bên mương nước, nên một cơn nữa có thể gây chấn thương, ngạt nước hoặc tai nạn; đã có hai cơn không yếu tố khởi phát thì nguy cơ tái phát cao (ILAE 2014: khoảng 73% trong 4 năm). Cả nhà tiếp tục tin là ‘trúng nước’, ‘làm bộ’, và chị không được chuyên khoa đánh giá trong 2 tuần như khuyến cáo (NICE NG217 mục 1.1.1).",
+    "theo_doi": "Giữ chị lại vài giờ truyền dịch và theo dõi không trả lời được câu hỏi nào: cơn đã qua 10 ngày, sinh hiệu và khám đang bình thường. Chị mất buổi, thêm một lần tiêm truyền có nguy cơ phản vệ (TT 51/2017 Điều 5), ra về với niềm tin truyền là khỏi và vẫn chưa được giới thiệu chuyên khoa (NICE NG217 mục 1.1.1).",
+    "nhap_vien": "Nhập viện một người tỉnh táo, khám thần kinh bình thường, cơn đã qua 10 ngày là quá tay: chưa cần gì ngoài đánh giá chuyên khoa theo hẹn sớm trong 2 tuần (NICE NG217 mục 1.1.1). Chị tốn tiền, mất ngày công, mẹ chồng thêm cớ trách, và nằm phòng đông người dễ mất ngủ, mà thiếu ngủ làm tăng nguy cơ lên cơn (WHO mhGAP 2023 EPI5, phần triển khai).",
+    "cap_cuu": "Chuyển cấp cứu khi hiện không co giật, không lơ mơ, không dấu khu trú là không cần; cấp cứu dành cho cơn co giật từ 5 phút trở lên hoặc các tình huống đe dọa (NICE NG217 mục 7.1.1). Chị chờ nhiều giờ, có thể bị cho về vì ‘không có gì cấp’, rồi ngại đi khám lần nữa."
+   },
+   "loi_mo": "Bác sĩ ơi, bữa em uống nước dơ ngoài lô, đau bụng rồi xỉu một cái. Về nhà truyền nước mà người vẫn bải hoải. Bác sĩ truyền thêm cho em chai nữa, mai em phải đi cạo.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "108/68",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mười ngày trước uống nước trong lu ngoài lô, tối đau bụng đi cầu; đến khuya thì ‘xỉu’. Từ đó mệt, đã truyền ở nhà mà chưa khỏe, muốn truyền thêm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám theo lời người bệnh"
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "Nước mưa hứng trong lu ở chòi, không đun. Đau bụng quặn nhẹ, đi cầu lỏng 3 lần trong đêm, không máu, không nôn, không sốt; hôm sau hết. Anh Kha uống chung lu đó không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chảy nhẹ, tự hết"
+    },
+    {
+     "id": "con_lon",
+     "noi_dung": "Khoảng 1 giờ 20 khuya, mới dậy sửa soạn đi cạo. Em không nhớ gì, tỉnh ra thấy nằm dưới nền, đầu óc mù mờ cả buổi sáng, mình mẩy mỏi rã, lưỡi đau một bên, quần ướt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ý thức, lú lẫn sau cơn, cắn lưỡi, tiểu không tự chủ"
+    },
+    {
+     "id": "chung_kien",
+     "noi_dung": "Anh Kha: vợ đang ngồi mang ủng, hai tay giật mạnh mấy cái làm văng đèn pin, rồi kêu một tiếng, cứng người, té ngửa, giật đều hai bên chừng 2 phút (anh nhìn đồng hồ điện thoại), môi tím, sùi bọt. Xong thở khò khè, lay gọi không biết gì gần 10 phút, rồi cứ hỏi ‘mấy giờ rồi’ thêm khoảng 20 phút.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi có ai thấy cơn không, hoặc xin phép mời anh Kha vào kể.",
+     "y": "Lời người chứng kiến: cơn giật cơ rồi co cứng – co giật"
+    },
+    {
+     "id": "giat_tay",
+     "noi_dung": "Sáng mới dậy hay bị giật hai tay một cái như điện, làm rớt chén, rớt bàn chải, có lần rớt dao cạo; lúc giật vẫn biết hết. Hồi 18, 19 tuổi lâu lâu mới bị; hai năm nay đi cạo đêm thì tuần 3–4 buổi.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể giật tay chân, làm rớt đồ, ‘vụng tay’ buổi sáng. Hỏi chung ‘trước giờ có bệnh gì’ thì nói ‘dạ không’.",
+     "y": "Giật cơ lúc mới thức, bị coi là vụng về"
+    },
+    {
+     "id": "con_cu",
+     "noi_dung": "Năm 20 tuổi, sáng mùng 2 Tết sau đêm thức trắng đi chơi, cũng xỉu một lần; chị họ kể người cứng đơ rồi giật, tỉnh dậy lơ mơ lâu. Nhà nói do đói nên không đi khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã có một cơn trước đó"
+    },
+    {
+     "id": "tien_trieu",
+     "noi_dung": "Trước khi xỉu không chóng mặt, không tối sầm mắt, không hồi hộp, không vã mồ hôi, không đau ngực. Không phải vừa đứng dậy lâu hay sợ hãi gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không tiền triệu ngất"
+    },
+    {
+     "id": "khu_tru",
+     "noi_dung": "Không yếu hay tê một bên, không méo miệng, không nói khó, không nhìn đôi, không đau đầu dữ dội; sau cơn chỉ nặng đầu, đau mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không thiếu sót thần kinh khu trú"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Tối đó ăn cơm lúc 7 giờ; không bị tiểu đường, không dùng thuốc hạ đường. Mấy cái giật buổi sáng có hôm ăn rồi vẫn bị, ăn đường cũng không hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ít gợi ý hạ đường huyết"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Dậy 1 giờ khuya đi cạo, khoảng 9 giờ trút mủ xong về còn cơm nước, giặt giũ cho cả nhà chồng; ngủ cộng lại chừng 4 tiếng, đứt quãng. Đêm trước cơn lớn đi cầu mấy lần nên chỉ chợp mắt gần 2 tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thiếu ngủ kéo dài, nặng hơn đêm trước cơn"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Sau cơn, cô Út hàng xóm (trước bán thuốc tây) tới nhà truyền hai lần, mỗi lần một chai đường 5% và một chai đạm, không thử gì. Lần sau em bị ớn lạnh một chút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự truyền dịch tại nhà"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ngoài ra không uống thuốc gì đều, chỉ mấy viên thuốc bổ mẹ chồng mua. Không thuốc nam, không rượu, không thuốc ngủ. Chưa dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tranh_thai",
+     "noi_dung": "Em uống thuốc ngừa thai hằng ngày (viên phối hợp) được một năm nay, mua ở tiệm, giấu cả mẹ chồng và anh Kha vì nhà trông cháu mà em chưa dám (còn nợ, cạo đêm). Uống đều, kinh đều, kỳ cuối cách đây 3 tuần.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng (chồng không ngồi cạnh) về tránh thai, dự định có con hoặc thuốc ngừa thai.",
+     "y": "Phụ nữ tuổi sinh đẻ: thai, tương tác thuốc; chuyện giấu gia đình"
+    },
+    {
+     "id": "gia_dinh_ts",
+     "noi_dung": "Cậu ruột hồi trẻ cũng hay ‘lên cơn’, phải uống thuốc nhiều năm. Ba má khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình nghi động kinh"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Nhỏ không co giật do sốt, không chấn thương đầu, không viêm não. Chưa mổ, chưa nằm viện.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "mau_thuan",
+     "noi_dung": "Mẹ chồng mắng làm bể chén là đoảng, làm bộ; bữa em xỉu thì nói trúng gió, ‘ma nhập’, rồi nói cưới hai năm chưa đẻ mà còn sinh bệnh. Hôm kia bà biểu anh Kha đưa em về bên má ruột. Em muốn bác sĩ ghi giấy là em chỉ trúng nước dơ, yếu người, truyền vài chai là khỏe.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng chuyện nhà, chị lo nhất điều gì, hoặc vì sao hôm nay đi khám.",
+     "y": "Lý do thật: mâu thuẫn gia đình, cần một tờ giấy ‘không bệnh’"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Nghe nói rút máu thì lắc đầu: ‘Tốn tiền, mà tiền mẹ chồng giữ. Lỡ trong giấy có bệnh gì bà bắt anh Kha bỏ em’. Chịu đo điện tim, thử nước tiểu, chích một giọt đầu ngón tay.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Từ chối xét nghiệm máu tĩnh mạch"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Mỗi đêm tự chạy xe máy vào lô, cạo một mình một phần cây, đèn đội đầu, dao cạo; gần chòi có mương nước và mấy can axit đánh đông mủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ tai nạn khi lên cơn: xe, dao, nước, hóa chất"
+    },
+    {
+     "id": "lung",
+     "noi_dung": "Đau mỏi lưng, vai mấy năm nay do khom cạo và gánh mủ, nghỉ thì đỡ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "cao_gio",
+     "noi_dung": "Mẹ chồng cạo gió cho, thấy đỏ bầm lưng nên bà chắc chắn là trúng gió.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, hơi mệt. BMI 19,3. Da niêm hồng, không dấu mất nước, không sốt. Mu tay còn hai vết kim truyền, không sưng đỏ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói rõ. Dây sọ bình thường, không méo miệng. Sức cơ 5/5 bốn chi, phản xạ gân xương đều hai bên, da gan chân gập hai bên. Không thất điều, không dấu màng não. Lúc khám không thấy giật.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Bờ bên phải lưỡi có vết trợt dài khoảng 1 cm đang lành. Không gãy răng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1, T2 rõ, không âm thổi, không T3. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "k": 1,
+     "hien": "Tim đều, tần số 78 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 108/68 mmHg, mạch 76; đứng 3 phút 104/66 mmHg, mạch 86. Không choáng.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Đồng tử đều, phản xạ ánh sáng tốt, vận nhãn đủ, không rung giật nhãn cầu.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Gai thị bờ rõ, không phù, không xuất huyết.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc hơi trầm, lo lắng khi nhắc nhà chồng. Tư duy mạch lạc, không hoang tưởng, không ảo giác, không ý nghĩ tự hại.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, nhu động bình thường.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Đau mỏi cơ cạnh sống và cơ thang hai bên. Hai vai vận động đủ, không biến dạng.",
+     "k": 0
+    },
+    "da": {
+     "a": "Lưng có vài vệt bầm đỏ do cạo gió. Không ban.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 4,9 mmol/L (khoảng 3 giờ sau ăn sáng).",
+     "n": "Chị đồng ý chích đầu ngón tay. Rối loạn chuyển hóa như hạ đường huyết có thể gây co giật (NICE NG217 mục 1.2.3); 4,9 mmol/L trên ngưỡng 3,9 mmol/L (ADA 2026 Bảng 6.4, ngưỡng đặt cho người đái tháo đường). Một lần đo ngoài cơn không loại được hạ đường huyết lúc lên cơn."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p, đều, trục bình thường, PR 150 ms, QRS 84 ms, QTc 410 ms. Không sóng delta, không hình ảnh Brugada, không block, không ST–T bất thường.",
+     "n": "Bắt buộc sau cơn nghi động kinh đầu tiên để tìm nguyên nhân tim giống động kinh (NICE NG217 mục 1.2.2). Không đau, không lấy máu nên chị đồng ý."
+    },
+    "test_thai": {
+     "v": "u",
+     "r": "Que thử thai nước tiểu: âm tính.",
+     "n": "Phải tính khả năng có thai trước khi bàn thuốc chống động kinh (NICE NG217 mục 4.1.1). Nước tiểu nên chị đồng ý."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Tỷ trọng 1,015 · bạch cầu, nitrit, protein, glucose, ceton, hồng cầu đều âm tính.",
+     "n": "Phần phương án thay thế khi chị từ chối lấy máu; không thay được điện giải đồ.",
+     "bang": {
+      "u_sg": 1.015,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     }
+    },
+    "lyte": {
+     "v": "u",
+     "r": "(Chị không đồng ý rút máu: ‘Dạ thôi, tốn tiền, tiền mẹ chồng giữ’. Đã giải thích lợi ích, chị tự quyết; ghi nhận từ chối vào hồ sơ.)",
+     "n": "Nên làm: rối loạn chuyển hóa có thể gây co giật (NICE NG217 mục 1.2.3), lại vừa tiêu chảy và truyền dịch không theo dõi. Ghi ‘chưa loại trừ’ vào giấy giới thiệu."
+    },
+    "glu": {
+     "v": "a",
+     "r": "(Chị không đồng ý rút máu: ‘Dạ thôi, tốn tiền, tiền mẹ chồng giữ’. Đã giải thích lợi ích, chị tự quyết; ghi nhận từ chối vào hồ sơ.)",
+     "n": "Đã có đường huyết mao mạch."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Chị không đồng ý rút máu: ‘Dạ thôi, tốn tiền, tiền mẹ chồng giữ’. Đã giải thích lợi ích, chị tự quyết; ghi nhận từ chối vào hồ sơ.)",
+     "n": "QĐ 2058/2020 Bài 35 mục 3.1.4 (tr. 187): xét nghiệm huyết học, sinh hóa gan thận; cũng là mức nền trước điều trị."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Chị không đồng ý rút máu: ‘Dạ thôi, tốn tiền, tiền mẹ chồng giữ’. Đã giải thích lợi ích, chị tự quyết; ghi nhận từ chối vào hồ sơ.)",
+     "n": "QĐ 2058/2020 Bài 35 mục 3.1.4 và 4.1: chức năng gan, thận trước và trong khi dùng thuốc."
+    },
+    "liver": {
+     "v": "u",
+     "r": "(Chị không đồng ý rút máu: ‘Dạ thôi, tốn tiền, tiền mẹ chồng giữ’. Đã giải thích lợi ích, chị tự quyết; ghi nhận từ chối vào hồ sơ.)",
+     "n": "Như trên."
+    },
+    "canxi": {
+     "v": "a",
+     "r": "(Chị không đồng ý rút máu: ‘Dạ thôi, tốn tiền, tiền mẹ chồng giữ’. Đã giải thích lợi ích, chị tự quyết; ghi nhận từ chối vào hồ sơ.)",
+     "n": "Phân biệt co giật do hạ canxi (QĐ 2058/2020 Bài 35 mục 3.2); không có cơn co cứng bàn tay gợi ý."
+    },
+    "dien_nao": {
+     "v": "u",
+     "r": "Phòng khám không có máy điện não; ghi vào giấy giới thiệu để chuyên khoa làm.",
+     "n": "NICE NG217 mục 1.2.5: điện não khi bệnh sử gợi ý cơn động kinh; 1.2.6: không dùng điện não bình thường để loại trừ."
+    },
+    "mri_so_nao": {
+     "v": "a",
+     "r": "Phòng khám không làm được; chuyên khoa quyết định.",
+     "n": "NICE NG217 mục 1.3.1: MRI khi đã chẩn đoán động kinh, trừ động kinh toàn thể vô căn."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Không chấn thương đầu, khám thần kinh bình thường, cơn đã 10 ngày: không có chỉ định cấp. Hình ảnh khi nghi nguyên nhân cấu trúc (NICE NG217 mục 1.2.4)."
+    },
+    "soi_phan": {
+     "v": "n",
+     "n": "Tiêu chảy 3 lần đã hết từ hôm sau, không sốt, không máu: không đổi xử trí."
+    },
+    "prl": {
+     "v": "n",
+     "n": "Cơn đã 10 ngày; không dùng để chẩn đoán lúc này."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Theo dõi động kinh toàn thể vô căn, nghĩ nhiều động kinh giật cơ thiếu niên (giật cơ lúc mới thức, hai cơn co cứng – co giật)",
+     "n": "Hai cơn không yếu tố khởi phát cấp cách nhau nhiều năm và giật cơ nhiều lần đã đạt định nghĩa thực hành (ILAE 2014 Bảng 2; QĐ 2058/2020 Bài 35 mục 1). Vẫn ghi ‘theo dõi’ vì cơn cũ chỉ nghe kể, chưa có điện não và chưa qua chuyên khoa.",
+     "ok": 1
+    },
+    {
+     "t": "Ngất (phản xạ, hạ huyết áp tư thế, do tim)",
+     "n": "Không tiền triệu, không hoàn cảnh ngất; giật đều 2 phút, cắn cạnh lưỡi, lú lẫn nhiều phút hợp cơn động kinh (ESC 2018 Bảng 10). Điện tim và huyết áp tư thế bình thường."
+    },
+    {
+     "t": "Cơn thiếu máu não thoáng qua (TIA)",
+     "n": "TIA là thiếu sót thần kinh khu trú thoáng qua (QĐ 5331/2020, mục 6); chị không có dấu khu trú, 24 tuổi, biểu hiện là cơn co giật toàn thể."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Không đái tháo đường, không thuốc hạ đường; giật buổi sáng không liên quan đói; đường huyết mao mạch 4,9 mmol/L (ADA 2026 Bảng 6.4; QĐ 2058/2020 Bài 35 mục 3.2)."
+    },
+    {
+     "t": "Cơn co giật triệu chứng cấp do nước không sạch (rối loạn điện giải, nhiễm độc)",
+     "n": "Tiêu chảy nhẹ, chồng uống cùng nguồn không sao; giật cơ và cơn lớn đã có từ nhiều năm trước. Điện giải chưa đo được, để mở cho chuyên khoa."
+    },
+    {
+     "t": "Cơn co giật phân ly do căng thẳng gia đình",
+     "n": "QĐ 2058/2020 Bài 35 mục 3.2: thường không mất ý thức, cơn kéo dài, không định hình. Ở đây cơn rập khuôn, cắn cạnh lưỡi, lú lẫn sau cơn, giật cơ có trước mâu thuẫn."
+    },
+    {
+     "t": "Suy nhược, rối loạn tiêu hóa do uống nước bẩn",
+     "n": "Là cách người bệnh giải thích; không giải thích được mất ý thức, co giật và giật cơ buổi sáng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giới thiệu khám chuyên khoa thần kinh (người có kinh nghiệm động kinh) trong vòng 2 tuần, giấy ghi rõ hai cơn, giật cơ buổi sáng, lời người chứng kiến, điện tim, đường huyết, xét nghiệm chị chưa làm, thuốc ngừa thai đang dùng",
+     "v": "c",
+     "n": "NICE NG217 mục 1.1.1: sau cơn nghi động kinh đầu tiên, hẹn chuyên khoa trong 2 tuần; chị đã hơn một cơn."
+    },
+    {
+     "t": "Giải thích bằng lời dễ hiểu: nhiều khả năng là động kinh, một bệnh của não chữa được; không phải ma nhập, làm bộ hay do nước dơ",
+     "v": "c",
+     "n": "NICE NG217 mục 2.1.6 (thông tin để tự quản lý), 9.2.1 (mặc cảm, kỳ thị)."
+    },
+    {
+     "t": "Hỏi riêng và giữ kín chuyện tránh thai, chuyện nhà; chỉ giải thích cho chồng phần chị đồng ý",
+     "v": "c",
+     "n": "Luật Khám bệnh, chữa bệnh 2023 Điều 10 khoản 2: giữ bí mật thông tin đời tư người bệnh cung cấp."
+    },
+    {
+     "t": "Dặn an toàn ngay: chưa tự chạy xe máy, chưa cạo một mình ban đêm, không cầm dao khi tay còn giật, không tắm hay lấy nước ở mương, giếng một mình, tắm dội thay vì ngâm",
+     "v": "c",
+     "n": "NICE NG217 mục 2.1.6 (ảnh hưởng sinh hoạt, lái xe), Box 1 (tắm vòi, việc trên cao, nấu nướng); WHO mhGAP 2023 (EPI5, phần triển khai: thận trọng để tránh chấn thương khi lên cơn)."
+    },
+    {
+     "t": "Ngủ đủ, không thức trắng; cùng chị tính cách xin đổi giờ hoặc việc ở nông trường trong lúc chờ chuyên khoa",
+     "v": "c",
+     "n": "WHO mhGAP 2023 (EPI5, phần triển khai): tránh thiếu ngủ để giảm nguy cơ lên cơn; NICE NG217 Box 1 (việc làm)."
+    },
+    {
+     "t": "Dặn chồng sơ cứu: nằm nghiêng, không đè giữ, không nhét bất cứ thứ gì vào miệng, xem giờ; cơn từ 5 phút, cơn lặp lại liền hoặc không tỉnh thì gọi 115",
+     "v": "c",
+     "n": "NICE NG217 mục 7.1.1 (co giật từ 5 phút là trạng thái động kinh); CDC First aid for seizures (nguồn bổ sung tự tìm): nghiêng người, không cho gì vào miệng, gọi cấp cứu khi trên 5 phút hoặc cơn nối cơn."
+    },
+    {
+     "t": "Khuyên ngừng truyền dịch ở nhà; giải thích truyền không chữa và không ngừa cơn, có thể gây phản vệ",
+     "v": "c",
+     "n": "TT 51/2017/TT-BYT Điều 5: nơi dùng thuốc tiêm phải sẵn hộp cấp cứu phản vệ. Chỉ định truyền cho bệnh cảnh này: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Acid folic uống hằng ngày: 0,4 mg hoặc 5 mg",
+     "v": "c",
+     "n": "Hai cách: AAN/AES/SMFM 2024: ít nhất 0,4 mg/ngày trước và trong thai kỳ cho người dùng thuốc chống động kinh; RCOG Green-top 68 (2016): 5 mg/ngày (nguồn bổ sung tự tìm). Cho ngay vì chị sắp được điều trị; NICE NG217 mục 4.3.6: tư vấn acid folic."
+    },
+    {
+     "t": "Tôn trọng việc từ chối rút máu: nói rõ lợi ích và rủi ro khi không làm, ghi hồ sơ, xin cam kết bằng văn bản, làm những gì chị đồng ý, hẹn hỏi lại",
+     "v": "c",
+     "n": "Luật Khám bệnh, chữa bệnh 2023 Điều 10 khoản 4, Điều 13 khoản 1."
+    },
+    {
+     "t": "Nhờ chồng quay video nếu còn cơn, ghi sổ: ngày giờ, số giờ ngủ, giật tay, cơn lớn",
+     "v": "c",
+     "n": "NICE NG217 mục 1.2.1: dùng lời người chứng kiến và video."
+    },
+    {
+     "t": "Khởi levetiracetam ngay tại phòng khám trước khi gặp chuyên khoa",
+     "v": "a",
+     "n": "NICE NG217 mục 4.2.1 và QĐ 2058/2020 mục 4.1 (tr. 188): dùng thuốc khi chẩn đoán và loại cơn đã xác định; hẹn chuyên khoa đến sớm được nên không cần vội."
+    },
+    {
+     "t": "Truyền thêm dịch, đạm theo yêu cầu",
+     "v": "w",
+     "n": "Không tài liệu đã tải nào chỉ định; ăn uống được, không mất nước; củng cố niềm tin truyền là khỏi."
+    },
+    {
+     "t": "Ghi giấy ‘suy nhược do nhiễm nước bẩn’ để chị yên chuyện nhà, không nhắc đến cơn",
+     "v": "w",
+     "n": "Sai sự thật, làm mất cơ hội điều trị và bảo đảm an toàn. Thay bằng: chỉ cấp thông tin cho gia đình khi chị đồng ý (Luật KCB 2023 Điều 10 khoản 2)."
+    },
+    {
+     "t": "Kết luận cơn do căng thẳng, trấn an rồi cho về",
+     "v": "w",
+     "n": "Bỏ qua giật cơ, cắn lưỡi, lú lẫn (QĐ 2058/2020 Bài 35 mục 3.2; NICE NG217 mục 1.1.1)."
+    },
+    {
+     "t": "Kê carbamazepin, oxcarbazepin, phenytoin (hoặc gabapentin, pregabalin)",
+     "v": "h",
+     "n": "NICE NG217 mục 5.4.5: không dùng khi có giật cơ vì có thể làm nặng cơn."
+    },
+    {
+     "t": "Kê valproat",
+     "v": "h",
+     "n": "NICE NG217 Box 2: không khởi valproat cho người dưới 55 tuổi nếu chưa có 2 chuyên gia đồng thuận; WHO mhGAP 2023 EPI4: không khuyến cáo cho phụ nữ có thể mang thai. Bảng thuốc QĐ 2058/2020 (tr. 188) liệt kê valproat mà không nêu hạn chế này."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Theo dõi động kinh toàn thể vô căn, nghĩ nhiều động kinh giật cơ thiếu niên",
+     "Cơn: giật cơ toàn thể lúc mới thức (từ khoảng 18 tuổi); cơn co cứng – co giật toàn thể lúc 20 tuổi và 10 ngày trước, cơn sau mở đầu bằng giật cơ (ILAE 2025 Bảng 1: GM, GTC)",
+     "Yếu tố thúc đẩy: thiếu ngủ do cạo đêm, thêm một đêm mất ngủ vì tiêu chảy",
+     "Đã loại trên lâm sàng: ngất, TIA, hạ đường huyết; điện giải chưa đo vì từ chối",
+     "Đi kèm: phụ nữ 24 tuổi đang giấu gia đình uống thuốc ngừa thai; tự truyền dịch ở nhà; mâu thuẫn mẹ chồng – nàng dâu; làm đêm một mình"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đừng dừng ở ‘uống nước dơ rồi xỉu’. Dựng lại cơn theo trước – trong – sau, mời người chứng kiến; hỏi riêng các lần xỉu cũ và giật tay, rớt đồ buổi sáng. Giật cơ thường không được kể vì người nhà gọi là vụng về.",
+     "Khám: thần kinh, lưỡi, tim, huyết áp tư thế, tâm thần. Khám bình thường không loại động kinh. Cắn cạnh lưỡi và lú lẫn nhiều phút nghiêng về động kinh hơn ngất (ESC 2018 Bảng 10).",
+     "Cận lâm sàng trong phạm vi chị đồng ý: điện tim, đường huyết mao mạch, nước tiểu, thử thai (NICE NG217 mục 1.2.2, 1.2.3). Điện não làm ở chuyên khoa; điện não bình thường không loại trừ (mục 1.2.6).",
+     "Vì sao là động kinh: ≥ 2 cơn không yếu tố khởi phát cách > 24 giờ (ILAE 2014 Bảng 2; QĐ 2058/2020 Bài 35 mục 1); thiếu ngủ chỉ là yếu tố thúc đẩy. Kiểu giật cơ lúc thức kèm cơn lớn, khởi phát tuổi thiếu niên gợi ý hội chứng giật cơ thiếu niên (NICE NG217 mục 5.6, phần lý do: động kinh toàn thể vô căn hay khởi phát tuổi thiếu niên; QĐ 2058 mục 3.1.2 có hội chứng này). Tiêu chuẩn đầy đủ của ILAE 2022 cho hội chứng này không có trong tài liệu đã tải.",
+     "Dừng lại tự hỏi: ‘trẻ, khỏe, có lý do nhiễm nước’ rất dễ khiến ta neo vào suy nhược. Nước lu không giải thích được cơn ở mùng 2 Tết và giật tay mấy năm nay."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc chính hôm nay: hẹn chuyên khoa trong 2 tuần (NICE NG217 mục 1.1.1), không phải truyền dịch. Không cấp cứu: hết cơn 10 ngày, khám bình thường (mục 7.1.1 dành cơn kéo dài).",
+     "Không tự kê thuốc chống động kinh trước chuyên khoa (mục 4.2.1; QĐ 2058 mục 4.1, tr. 188). Chọn nhầm thuốc có thể làm nặng giật cơ (mục 5.4.5). Thuốc đầu tay cho chị sẽ là levetiracetam (mục 5.4.2) hoặc lamotrigin với động kinh toàn thể vô căn (mục 5.6.1; WHO mhGAP 2023 EPI3), nhưng lamotrigin đôi khi làm nặng giật cơ (mục 5.4.4) và giảm tác dụng khi dùng chung viên có estrogen (mục 4.3.11).",
+     "Từ chối xét nghiệm: tìm lý do (tiền, sợ tờ giấy có bệnh), giải thích, ghi hồ sơ và xin cam kết (Luật KCB 2023 Điều 13 khoản 1), làm phương án thay thế chị chấp nhận, không ép và không giận.",
+     "Tuổi sinh đẻ: acid folic ngay; giữ viên ngừa thai đang uống; báo chuyên khoa vì một số thuốc chống động kinh làm giảm hiệu quả viên uống (NICE NG217 mục 4.3.10; QĐ 1359/QĐ-BYT 2026, chống chỉ định tương đối viên phối hợp).",
+     "An toàn và gia đình là một phần điều trị: xe, dao cạo, mương nước, giờ ngủ; hỏi chị muốn ai biết gì. Lái xe: TT 36/2024/TT-BYT nêu ‘động kinh còn cơn trong 24 tháng’ cho hạng A, không liệt kê ở hạng A1 (nguồn bổ sung tự tìm); vẫn khuyên chưa tự chạy xe khi còn cơn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Acid folic",
+      "ham_luong": "0,4 mg (hoặc viên 5 mg)",
+      "lieu": "1 viên/ngày: 0,4 mg hoặc 5 mg",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định, sáng",
+      "so_ngay": "Liên tục khi còn khả năng mang thai; cấp đủ đến lần khám chuyên khoa",
+      "ghi_chu": "AAN/AES/SMFM 2024: ít nhất 0,4 mg/ngày; RCOG Green-top 68: 5 mg/ngày (nguồn bổ sung tự tìm). Chưa kê thuốc chống động kinh."
+     },
+     {
+      "thuoc": "Viên tránh thai phối hợp chị đang uống",
+      "ham_luong": "Theo vỉ đang dùng",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng giờ mỗi ngày",
+      "so_ngay": "Tiếp tục đến khi bàn lại với chuyên khoa",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên; lưu ý tương tác (NICE NG217 mục 4.3.10–4.3.11)."
+     }
+    ],
+    "dan_do": [
+     "Đi khám thần kinh đúng hẹn trong 2 tuần (NICE NG217 mục 1.1.1), mang giấy giới thiệu, sổ ghi cơn và vỉ thuốc ngừa thai.",
+     "Chưa tự chạy xe máy, chưa cạo một mình ban đêm; nhờ người chở và cạo gần người khác. Tắm dội, không xuống mương, giếng một mình.",
+     "Ngủ bù cho đủ, đừng thức trắng. Sáng mới dậy tay còn giật thì ngồi yên một lúc, chưa cầm dao, nước sôi.",
+     "Nếu lên cơn: người bên cạnh cho nằm nghiêng, không đè, không nhét gì vào miệng; quá 5 phút hoặc cơn nối cơn thì gọi 115 (NICE NG217 mục 7.1.1; CDC, nguồn bổ sung tự tìm).",
+     "Đừng truyền dịch ở nhà nữa. Nước uống ngoài lô thì đun sôi, nhưng nước không phải nguyên nhân giải thích được các cơn.",
+     "Muốn chồng hay mẹ chồng nghe giải thích thì hẹn đi cùng, bác sĩ nói đúng phần chị cho phép."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 6 tuần",
+   "tiep_don": "Chị Xoàn trở lại sau 6 tuần, chồng chở đi. Chị đã khám thần kinh ở bệnh viện tỉnh và được kê thuốc, mang theo giấy khám. Chị nói ‘không đỡ’, xin truyền nước hoặc đổi thuốc mạnh hơn. Cân nặng 47 kg. Sinh hiệu: mạch 84 l/p, HA 110/70 mmHg, nhiệt 36,6 °C, nhịp thở 18, SpO₂ 99%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Tăng thuốc rồi hẹn một tháng sau, không hỏi kỹ: chị Xoàn vẫn uống bữa có bữa không nên liều mới cũng không vào người, cơn lớn có thể đến lúc đang cầm dao giữa lô. Cáu gắt do levetiracetam có thể nặng thêm và ý nghĩ chết không ai biết (SmPC Keppra mục 4.4). Bỏ thuốc và cơn chưa kiểm soát là yếu tố nguy cơ đột tử trong động kinh (NICE NG217 mục 10.1.2).",
+    "theo_doi": "Giữ lại truyền nước và theo dõi vài giờ không làm bớt cơn nào: vấn đề là thuốc, giấc ngủ, tâm trạng và chuyện nhà. Chị về lại đúng hoàn cảnh cũ, còn bác sĩ chuyên khoa đang điều trị không hay biết thuốc đang gây khó chịu và chưa được uống đủ (NICE NG217 mục 3.1.3).",
+    "nhap_vien": "Nhập viện tuyến huyện khi hiện không co giật, không lơ mơ, không ý định hay kế hoạch tự sát không giải quyết được việc chỉnh thuốc chống động kinh, lại tốn tiền và làm mẹ chồng thêm cớ. Việc cần là chuyên khoa thần kinh xem lại sớm và một kế hoạch an toàn tại nhà (NICE NG217 mục 3.1.3, 9.2.4).",
+    "cap_cuu": "Gọi cấp cứu cho người đang tỉnh, cơn gần nhất cách 5 ngày, chỉ có ý nghĩ chết thoáng qua không kế hoạch là quá mức; chị dễ thấy mình bị coi như ‘người điên’ và thôi không kể nữa. Cấp cứu khi cơn từ 5 phút (NICE NG217 mục 7.1.1) hoặc khi có ý định, kế hoạch tự sát."
+   },
+   "loi_mo": "Bác sĩ ơi, em uống thuốc trên tỉnh rồi mà không đỡ. Sáng vẫn giật, bữa trước còn xỉu một lần. Hay bác sĩ đổi cho em thuốc mạnh hơn, truyền thêm chai nước nghen.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "110/70",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đã khám chuyên khoa, có uống thuốc mà sáng vẫn giật và mới xỉu thêm một lần.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau điều trị"
+    },
+    {
+     "id": "giay_kham",
+     "noi_dung": "Đưa giấy bệnh viện tỉnh (khám 9 ngày sau lần đầu ở đây): điện não có phức bộ đa nhọn – sóng toàn thể 4–5 Hz, tăng khi kích thích ánh sáng; chẩn đoán động kinh giật cơ thiếu niên; chưa chỉ định MRI. Đơn: levetiracetam viên 250 mg, 1 viên × 2 lần/ngày trong 2 tuần rồi 2 viên × 2; acid folic; hẹn lại sau 3 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chẩn đoán chuyên khoa và đơn đang dùng"
+    },
+    {
+     "id": "giat_sang",
+     "noi_dung": "Tay vẫn giật buổi sáng chừng 3–4 ngày mỗi tuần, nhất là hôm ngủ ít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giật cơ chưa đỡ"
+    },
+    {
+     "id": "con_moi",
+     "noi_dung": "Năm ngày trước, chừng 4 giờ sáng ở lô, đang cạo thì giật tay rồi té. Chị cạo phần bên thấy cứng người, giật chừng 2 phút, lấy cán muỗng nhét ngang miệng; tỉnh lại lơ mơ nửa tiếng. Trầy đầu gối, không đập đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn lớn tái phát; sơ cứu sai"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Vỉ thuốc để trong túi đồ nghề ngoài chòi vì sợ mẹ chồng thấy. Viên sáng uống khá đều, viên tối gần như bỏ vì bà ngồi ngay đó; vẫn uống mỗi lần 1 viên, chưa lên 2 viên vì sợ uống nhiều thì lừ đừ khó cạo. Tuần rồi uống chừng 6 trên 14 lần; đêm trước cơn không uống.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ lộ khi hỏi cụ thể từng buổi sáng – tối, tuần rồi quên mấy lần, đang uống mấy miligam, cất thuốc đâu. Hỏi ‘có uống đều không’ thì nói ‘dạ có uống’.",
+     "y": "Không tuân thủ và chưa đạt liều"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Cuối mùa đang chạy sản lượng, vẫn dậy 1 giờ, ngủ 3–4 tiếng; chưa dám xin đổi việc vì sợ mất chuyên cần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thiếu ngủ còn nguyên"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Từ khi uống thuốc hay bực, gắt với chồng, khóc vô cớ, ngủ chập chờn. Nhiều đêm nghĩ ‘ngủ luôn khỏi dậy cho rảnh nợ’; chưa nghĩ cách nào, chưa làm gì, nghĩ tới má ruột thì thôi.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng về tâm trạng, cáu gắt và hỏi thẳng có nghĩ đến cái chết hay tự làm hại mình không.",
+     "y": "Tác dụng phụ tâm thần và ý nghĩ chết thụ động"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Mẹ chồng lục túi thấy vỉ thuốc, gọi là ‘thuốc điên’, biểu anh Kha trả em về má. Anh đứng giữa, hai vợ chồng cãi nhau mấy bữa.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng chuyện nhà hoặc ai biết chị đang uống thuốc.",
+     "y": "Mâu thuẫn gia đình là rào cản tuân thủ"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Từ khi phải giấu thêm thuốc trên tỉnh, lộn xộn nên quên viên ngừa thai 3 bữa liền hồi đầu vỉ; nay trễ kinh chừng 1 tuần, em lo lắm. Anh Kha vẫn chưa biết chuyện ngừa thai.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng về kinh nguyệt, khả năng có thai hoặc viên ngừa thai.",
+     "y": "Trễ kinh, khả năng có thai"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Tuần rồi mệt, cô Út lại truyền cho một chai đạm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Vẫn tự truyền dịch"
+    },
+    {
+     "id": "phu",
+     "noi_dung": "Không nổi ban, không vàng da, không đau đầu tăng dần, không yếu tay chân. Mấy ngày đầu hơi buồn ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu thần kinh mới, không phản ứng da"
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "Em bỏ uống nước lu, đem nước đun ở nhà theo, mà vẫn bị.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nước uống không phải nguyên nhân",
+     "nhieu": 1
+    },
+    {
+     "id": "lo_luong",
+     "noi_dung": "Em sợ uống thuốc này rồi sau không đẻ được, hoặc đẻ con bị tật.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lo về sinh sản"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Hỏi rút máu: ‘Trên tỉnh cũng chưa rút, thôi để bác sĩ trên đó biểu thì em làm’.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ. Dây sọ bình thường, sức cơ 5/5, phản xạ đều, không thất điều, không rung giật nhãn cầu. Không dấu khu trú.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Dáng mệt, mắt trũng, khóc khi nhắc mẹ chồng, khí sắc trầm, dễ cáu. Tư duy mạch lạc, không loạn thần. Có ý nghĩ chết thụ động từng lúc; hiện không ý định, không kế hoạch, chưa từng tự hại.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, không sốt, da niêm hồng, BMI 19,3. Đầu gối trái trầy nông đang đóng vảy.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc môi, má bên trái trầy nhẹ, một răng cửa dưới sứt cạnh nhỏ. Lưỡi có dấu răng ở cạnh phải.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1, T2 rõ, không âm thổi, không T3. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "k": 1,
+     "hien": "Tim đều, tần số 84 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "mat": {
+     "a": "Đồng tử đều, phản xạ ánh sáng tốt, không rung giật nhãn cầu.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Vai, khuỷu, cổ tay vận động đủ. Gối trái ấn đau nhẹ phần mềm, đi lại bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Que thử thai nước tiểu: âm tính.",
+     "n": "Trễ kinh, quên viên: phải thử (QĐ 1359/QĐ-BYT 2026, viên tránh thai: không chắc uống đều thì thử thai). Nếu có thai phải chuyển chuyên khoa động kinh và sản (NICE NG217 mục 4.5.2)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,4 mmol/L.",
+     "n": "Lượt trước đã kiểm; cơn này không gợi ý hạ đường."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 82 l/p, QTc 412 ms, không đổi so với lần trước.",
+     "n": "Không bắt buộc làm lại."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "(Chị chưa đồng ý rút máu: ‘Trên tỉnh cũng chưa rút, để bác sĩ trên đó biểu thì em làm’. Ghi nhận vào hồ sơ.)",
+     "n": "Có thể giúp tìm nguyên nhân nhưng không đổi quyết định hôm nay."
+    },
+    "creat": {
+     "v": "a",
+     "r": "(Chị chưa đồng ý rút máu: ‘Trên tỉnh cũng chưa rút, để bác sĩ trên đó biểu thì em làm’. Ghi nhận vào hồ sơ.)",
+     "n": "Nên có mức nền cho thuốc thải qua thận; chuyên khoa quyết định."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "(Chị chưa đồng ý rút máu: ‘Trên tỉnh cũng chưa rút, để bác sĩ trên đó biểu thì em làm’. Ghi nhận vào hồ sơ.)",
+     "n": "Không đổi quyết định hôm nay."
+    },
+    "dien_nao": {
+     "v": "n",
+     "n": "Đã có kết quả ở chuyên khoa; không chỉ định lặp lại tại đây."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "n": "Động kinh toàn thể vô căn không cần MRI thường quy (NICE NG217 mục 1.3.1)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Không đập đầu, khám thần kinh bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Động kinh giật cơ thiếu niên chưa kiểm soát do uống thuốc không đều, chưa đủ liều và thiếu ngủ; tác dụng phụ tâm thần nghi do levetiracetam, có ý nghĩ chết thụ động",
+     "n": "Uống khoảng 6/14 lần, đang 250 mg chứ chưa 500 mg, ngủ 3–4 giờ; khí sắc đổi từ khi dùng thuốc (SmPC Keppra mục 4.4). Chẩn đoán đã có điện não ủng hộ.",
+     "ok": 1
+    },
+    {
+     "t": "Động kinh kháng thuốc",
+     "n": "Chưa: uống không đều, chưa đủ liều, mới một thuốc. Hai cách định nghĩa: thất bại 2 phác đồ chọn đúng, dung nạp được (ILAE 2010, Kwan, nguồn bổ sung tự tìm) hoặc đã dùng 3 loại mà chưa cắt cơn (QĐ 2058/2020 Bài 35 mục 4.1, tr. 188); chị chưa đạt cách nào."
+    },
+    {
+     "t": "Chẩn đoán sai: ngất hoặc cơn phân ly",
+     "n": "Điện não có phóng lực toàn thể, giật cơ lúc thức và lời người chứng kiến đều ủng hộ động kinh (ESC 2018 Bảng 10; QĐ 2058 mục 3.2)."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Cơn mới cùng kiểu các cơn trước (giật tay rồi co cứng – co giật), không thuốc hạ đường; đường huyết mao mạch hôm nay 5,4 mmol/L."
+    },
+    {
+     "t": "Cơn thiếu máu não thoáng qua (TIA)",
+     "n": "Không thiếu sót khu trú (QĐ 5331/2020, mục 6)."
+    },
+    {
+     "t": "Có thai làm cơn nặng lên",
+     "n": "Que thử âm tính; cơn chưa đỡ đã giải thích được bằng thuốc và giấc ngủ. Cần thử lại nếu vẫn chưa có kinh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển lại bác sĩ thần kinh đang điều trị sớm, trong vài ngày, không chờ hẹn 3 tháng; gọi trao đổi trong ngày và gửi giấy ghi cơn, số lần bỏ thuốc, khí sắc",
+     "v": "c",
+     "n": "NICE NG217 mục 3.1.3 (tác dụng phụ không chịu nổi: chuyển trung tâm động kinh tuyến sâu, gặp trong 4 tuần); WHO mhGAP 2023 EPI3 (đơn trị không thành công: chuyển chuyên gia sớm); SmPC Keppra mục 4.4 (đổi cách điều trị khi có rối loạn hành vi). Chọn ‘trong vài ngày’ vì có ý nghĩ chết: nhận định lâm sàng."
+    },
+    {
+     "t": "Hỏi riêng, hỏi thẳng ý nghĩ tự sát: ý định, kế hoạch, phương tiện, lần tự hại trước; có ý định hoặc kế hoạch thì chuyển cấp cứu ngay, có người đi cùng",
+     "v": "c",
+     "n": "NICE NG217 mục 9.2.4; SmPC Keppra mục 4.4: theo dõi trầm cảm, ý nghĩ tự sát."
+    },
+    {
+     "t": "Lập kế hoạch an toàn với chị và chồng: không để chị một mình lúc buồn nhiều, cất axit đánh đông, thuốc diệt cỏ; ghi số người gọi và nơi đến khi ý nghĩ nặng lên",
+     "v": "c",
+     "n": "WHO ICOPE 2025 (phần triệu chứng trầm cảm; viết cho người cao tuổi, áp dụng tương tự): huy động người thân theo sát, loại bỏ phương tiện tự hại."
+    },
+    {
+     "t": "Đối chiếu từng buổi uống; thống nhất chỗ cất chị chọn, hộp chia liều, chuông điện thoại; quên thì không uống gấp đôi",
+     "v": "c",
+     "n": "NICE NG217 mục 2.1.6, 10.2.2; tờ hướng dẫn Keppra (EMA, nguồn bổ sung tự tìm): không uống liều gấp đôi để bù."
+    },
+    {
+     "t": "Không tự ngừng thuốc; uống đều sáng – tối liều đang dùng cho đến khi chuyên khoa quyết định tăng hay đổi",
+     "v": "c",
+     "n": "QĐ 2058/2020 Bài 35 mục 3 (tr. 190): không dừng đột ngột; SmPC Keppra mục 4.2: ngừng phải giảm dần."
+    },
+    {
+     "t": "Xử trí trễ kinh và tránh thai: dùng thêm bao cao su, thử lại nếu một tuần nữa chưa có kinh, giữ acid folic, đưa việc chọn biện pháp tránh thai vào giấy chuyển",
+     "v": "c",
+     "n": "QĐ 1359/QĐ-BYT 2026 (quên từ 2–3 viên: dùng biện pháp hỗ trợ 7 ngày; không chắc uống đều thì thử thai); NICE NG217 mục 4.3.6. Mốc thử lại 1 tuần: nhận định lâm sàng."
+    },
+    {
+     "t": "Ngừng cạo đêm một mình và tự chạy xe; xin nông trường đổi giờ hoặc việc để ngủ đủ (cấp giấy xác nhận bệnh nếu chị đồng ý)",
+     "v": "c",
+     "n": "WHO mhGAP 2023 (EPI5, phần triển khai: tránh thiếu ngủ, phòng chấn thương); NICE NG217 Box 1; mục 10.1.2."
+    },
+    {
+     "t": "Dặn lại sơ cứu cho cả người cạo cùng: nằm nghiêng, không nhét muỗng, que vào miệng; quá 5 phút gọi 115",
+     "v": "c",
+     "n": "NICE NG217 mục 7.1.1; CDC First aid for seizures (nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Khi chị đồng ý, gặp chồng (và mẹ chồng ở lần sau): giải thích không phải bệnh ‘điên’, nhờ hỗ trợ uống thuốc, ngủ; giới thiệu tư vấn tâm lý",
+     "v": "c",
+     "n": "NICE NG217 mục 9.2.1–9.2.4; Luật KCB 2023 Điều 10 khoản 2."
+    },
+    {
+     "t": "Tự dặn tăng lên 500 mg × 2 lần/ngày theo đơn cũ tại phòng khám",
+     "v": "a",
+     "n": "Đúng đơn chuyên khoa (SmPC Keppra mục 4.2, nguồn bổ sung tự tìm), nhưng đang có cáu gắt và ý nghĩ chết (mục 4.4) nên hỏi người kê trước."
+    },
+    {
+     "t": "Truyền dịch, đạm cho khỏe",
+     "v": "w",
+     "n": "Không tài liệu đã tải nào chỉ định; không chữa cơn, thêm nguy cơ (TT 51/2017 Điều 5)."
+    },
+    {
+     "t": "Thêm lamotrigin tại phòng khám",
+     "v": "w",
+     "n": "Cần chuyên khoa: có thể làm nặng giật cơ (NICE NG217 mục 5.4.4) và viên phối hợp làm giảm tác dụng (mục 4.3.11)."
+    },
+    {
+     "t": "Kê thuốc ngủ hoặc benzodiazepin để chị ngủ được",
+     "v": "w",
+     "n": "Đưa thêm phương tiện cho người đang có ý nghĩ chết và che mất vấn đề giờ làm. Không tài liệu đã tải nào chỉ định trong tình huống này."
+    },
+    {
+     "t": "Ngừng ngay levetiracetam vì chị cáu gắt",
+     "v": "h",
+     "n": "Ngừng đột ngột dễ tái phát cơn (QĐ 2058/2020 Bài 35 mục 3, tr. 190); SmPC Keppra mục 4.4: điều chỉnh hoặc giảm dần."
+    },
+    {
+     "t": "Đổi hoặc thêm carbamazepin, oxcarbazepin, phenytoin",
+     "v": "h",
+     "n": "NICE NG217 mục 5.4.5: làm nặng giật cơ; còn giảm hiệu quả viên tránh thai (mục 4.3.10)."
+    },
+    {
+     "t": "Đổi sang valproat tại phòng khám",
+     "v": "h",
+     "n": "NICE NG217 Box 2; WHO mhGAP 2023 EPI4; đang trễ kinh."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Động kinh toàn thể vô căn – động kinh giật cơ thiếu niên (chuyên khoa, có điện não)",
+     "Chưa kiểm soát: giật cơ 3–4 ngày/tuần, một cơn co cứng – co giật 5 ngày trước",
+     "Nguyên nhân: bỏ liều tối, chưa lên đủ liều, thiếu ngủ; gốc là giấu thuốc vì mâu thuẫn gia đình",
+     "Tác dụng phụ tâm thần nghi do levetiracetam; ý nghĩ chết thụ động, chưa có ý định, kế hoạch",
+     "Trễ kinh chừng 1 tuần sau quên viên tránh thai, thử thai âm tính"
+    ],
+    "phan_tich_chan_doan": [
+     "‘Không đỡ’ thì chạy lần lượt: đúng chẩn đoán? đúng thuốc? đủ liều? uống thật không? còn yếu tố thúc đẩy? tác dụng phụ? có thai? (QĐ 2058/2020 Bài 35 mục 4.1; NICE NG217 mục 4.1.4).",
+     "Chẩn đoán đứng vững: điện não phóng lực đa nhọn – sóng toàn thể. Thuốc đúng hàng đầu cho giật cơ ở phụ nữ có thể mang thai (NICE NG217 mục 5.4.2). Chỗ hỏng là tuân thủ, liều, giấc ngủ; vì vậy chưa gọi là kháng thuốc.",
+     "Tuân thủ chỉ lộ khi hỏi từng buổi và nơi cất thuốc. Câu trả lời ‘dạ có uống’ không phải dữ liệu.",
+     "Cáu gắt, khóc, nghĩ đến cái chết xuất hiện từ khi dùng thuốc: levetiracetam có thể gây (SmPC Keppra mục 4.4), đồng thời nhà đang căng. Cả hai đều phải xử trí; người động kinh có nguy cơ tự sát cao hơn (NICE NG217 mục 9.2.4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển lại chuyên khoa sớm là kịp thời: cơn lớn tái phát, tác dụng phụ tâm thần, có thể phải đổi thuốc mà phòng khám không tự làm (NICE NG217 mục 3.1.3; WHO mhGAP 2023 EPI3). Chuẩn bị trước chuyển: thư tóm tắt, sổ cơn, đơn và số viên còn, kết quả thử thai, đánh giá tự sát, người đi cùng.",
+     "Không cấp cứu khi chưa có ý định, kế hoạch và không co giật kéo dài; nhưng kế hoạch an toàn phải xong trước khi chị ra khỏi phòng.",
+     "Trong khi chờ: giữ thuốc đều, không ngừng (QĐ 2058 mục 3), không tự thêm thuốc. Nguy cơ đột tử liên quan bỏ thuốc và cơn co cứng – co giật chưa kiểm soát (NICE NG217 mục 10.1.2, 10.1.5): nói thẳng nhưng không dọa; ban đêm có người ngủ cùng (NICE NG217 mục 10.1.2; WHO mhGAP 2023 EPI5).",
+     "Tránh thai: levetiracetam liều 1.000 mg/ngày không đổi dược động học viên uống (SmPC Keppra mục 4.5); nếu chuyển sang lamotrigin thì viên có estrogen làm giảm tác dụng (NICE NG217 mục 4.3.11; QĐ 1359/QĐ-BYT 2026 xếp lamotrigin vào chống chỉ định tương đối của viên phối hợp).",
+     "Muốn có con: chuyển chuyên khoa động kinh trước khi ngừng tránh thai (NICE NG217 mục 4.5.2), không tự bỏ thuốc (mục 4.5.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Levetiracetam (đơn chuyên khoa, chờ chỉnh)",
+      "ham_luong": "Viên 250 mg",
+      "lieu": "1 viên (250 mg) × 2 lần/ngày, không bỏ buổi tối; liều đích đơn chuyên khoa 2 viên (500 mg) × 2",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối cùng giờ",
+      "so_ngay": "Đến lần khám chuyên khoa trong vài ngày tới",
+      "ghi_chu": "Đơn đang dùng, không tự đổi. SmPC Keppra mục 4.2 (EMA): khởi 250–500 mg × 2, đổi mỗi 2–4 tuần, tối đa 1.500 mg × 2; QĐ 2058/2020 (tr. 189): 1.000–3.000 mg/ngày."
+     },
+     {
+      "thuoc": "Acid folic",
+      "ham_luong": "0,4 mg (hoặc 5 mg)",
+      "lieu": "0,4 mg hoặc 5 mg mỗi ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng",
+      "so_ngay": "Liên tục",
+      "ghi_chu": "AAN/AES/SMFM 2024 (ít nhất 0,4 mg); RCOG Green-top 68 (5 mg), nguồn bổ sung tự tìm."
+     },
+     {
+      "thuoc": "Viên tránh thai phối hợp đang uống + bao cao su",
+      "ham_luong": "Theo vỉ",
+      "lieu": "1 viên/ngày; thêm bao cao su",
+      "duong": "Uống",
+      "thoi_diem": "Cùng giờ",
+      "so_ngay": "Bao cao su ít nhất 7 ngày và đến khi loại được thai",
+      "ghi_chu": "QĐ 1359/QĐ-BYT 2026, xử trí quên viên; giữ nguyên thuốc đang dùng đến khi chuyên khoa và chị chọn biện pháp khác."
+     }
+    ],
+    "dan_do": [
+     "Đi khám lại thần kinh trong vài ngày tới, có anh Kha đi cùng; mang thuốc còn lại, giấy của phòng khám.",
+     "Uống đủ sáng và tối; quên thì không uống gấp đôi (tờ hướng dẫn Keppra, EMA); không tự bỏ thuốc.",
+     "Nếu thấy muốn chết hơn, nghĩ ra cách làm hoặc không tự giữ được: nói ngay với người bên cạnh và đến cấp cứu, gọi 115. Đừng ở một mình.",
+     "Tạm không cạo một mình ban đêm, không chạy xe, không để dao và can axit cạnh chỗ nằm nghỉ; ngủ đủ.",
+     "Lên cơn: nằm nghiêng, không nhét gì vào miệng; quá 5 phút gọi 115 (NICE NG217 mục 7.1.1).",
+     "Dùng thêm bao cao su; một tuần nữa chưa có kinh thì thử thai lại và báo bác sĩ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Cả hai lượt xử trí đúng. Ba ngày sau lượt 2, chị khám lại thần kinh ở tỉnh: chưa có ý định tự sát; bác sĩ tăng rất chậm lamotrigin rồi giảm dần levetiracetam, theo dõi sát giật cơ vì lamotrigin đôi khi làm nặng; kinh về, không có thai; chị chọn đặt dụng cụ tử cung chứa đồng để không còn estrogen làm giảm lamotrigin. Chị đồng ý cho chồng và mẹ chồng nghe giải thích; nông trường xếp chị sang vườn ươm làm ca ngày. Ba tháng sau không còn cơn lớn, giật cơ thưa hẳn, ngủ gần 7 tiếng, hết nghĩ quẩn. Mẹ chồng thôi nói ‘thuốc điên’, chuyện có cháu vẫn còn căng; chị hẹn sẽ hỏi chuyên khoa trước khi tính có thai.",
+ "nhieu": [
+  "Uống nước lu rồi đau bụng, xỉu: tiêu chảy nhẹ chỉ làm mất thêm ngủ; chồng uống cùng không sao; cơn và giật tay đã có từ trước.",
+  "Truyền đường, đạm ở nhà và cạo gió: tạo cảm giác ‘yếu người, trúng gió’, không chữa cơn.",
+  "Đau mỏi lưng vai do nghề; vết cạo gió trên lưng không liên quan.",
+  "Mẫu người hợp tác, trả lời gọn dễ làm bác sĩ tin là đã hỏi đủ; điều quan trọng nằm ở câu chưa ai hỏi."
+ ],
+ "bai_hoc_bien": [
+  "Điển hình nhưng dễ bỏ sót: giật cơ buổi sáng bị gọi là vụng về. Hỏi ‘có làm rớt đồ lúc mới dậy không’ trong mọi cơn mất ý thức ở người trẻ.",
+  "Từ chối xét nghiệm: tìm lý do thật, giải thích, ghi hồ sơ, xin cam kết (Luật KCB 2023 Điều 13), làm phương án thay thế.",
+  "Không đỡ sau điều trị đúng: hỏi uống thật bao nhiêu, liều thực, giấc ngủ, tác dụng phụ, thai; chưa vội đổi thuốc hay gọi kháng thuốc.",
+  "Mâu thuẫn gia đình vừa là lý do đến khám vừa là lý do bỏ thuốc; giữ bí mật và mời người nhà đúng lúc, đúng mức.",
+  "Phụ nữ tuổi sinh đẻ: tránh thai, acid folic, tránh valproat, tương tác hai chiều giữa thuốc và viên uống."
+ ],
+ "diem_nho": [
+  "Động kinh: ≥ 2 cơn không yếu tố khởi phát cách > 24 giờ, hoặc 1 cơn kèm nguy cơ tái phát ≥ 60%, hoặc hội chứng động kinh (ILAE 2014 Bảng 2).",
+  "Cơn nghi động kinh đầu tiên: chuyên khoa trong 2 tuần, điện tim 12 chuyển đạo; không dùng điện não để loại trừ (NICE NG217 mục 1.1.1, 1.2.2, 1.2.6).",
+  "Có giật cơ: levetiracetam hoặc valproat đầu tay (valproat theo điều kiện chặt); không dùng carbamazepin, oxcarbazepin, phenytoin, gabapentin, pregabalin (NICE NG217 mục 5.4.2, 5.4.5, Box 2).",
+  "Viên tránh thai có estrogen làm giảm lamotrigin; carbamazepin, phenytoin, oxcarbazepin, topiramat làm giảm hiệu quả tránh thai nội tiết (NICE NG217 mục 4.3.10–4.3.11).",
+  "Co giật từ 5 phút: cấp cứu (NICE NG217 mục 7.1.1). Không nhét gì vào miệng."
+ ],
+ "nguon": [
+  "BYT – QĐ 2058/QĐ-BYT 2020 (TL-0443), Bài 35 Động kinh, tr. 186–190.",
+  "NICE NG217 2022, cập nhật 2025 (TL-0466); ILAE 2014 (TL-0490) Bảng 2; ILAE 2025 (TL-0456) Bảng 1; ESC 2018 ngất (TL-0090) Bảng 10.",
+  "WHO mhGAP 2023 (TL-0573) EPI3–EPI5; WHO ICOPE 2025 (TL-0016); ADA 2026 Bảng 6.4; BYT – QĐ 5331/2020 (TL-0030).",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007) Điều 10, 13; TT 51/2017/TT-BYT (TL-0014) Điều 5; QĐ 1359/QĐ-BYT 2026 Kế hoạch hóa gia đình (TL-0604).",
+  "Nguồn bổ sung tự tìm: SmPC và tờ hướng dẫn Keppra (EMA) https://www.ema.europa.eu/en/documents/product-information/keppra-epar-product-information_en.pdf ; AAN/AES/SMFM 2024 https://doi.org/10.1212/WNL.0000000000209279 ; RCOG Green-top 68 https://www.rcog.org.uk/media/rzldnacf/gtg68_epilepsy.pdf ; ILAE 2010 (Kwan) https://doi.org/10.1111/j.1528-1167.2009.02397.x ; CDC First aid for seizures https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html ; TT 36/2024/TT-BYT (tóm lược) https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/75480/tieu-chuan-suc-khoe-de-cap-giay-phep-lai-xe-hang-a-tu-ngay-01-01-2025"
+ ],
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-23)",
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23. Đã đọc: TL-0443 bài 35; TL-0466; TL-0490; TL-0456; TL-0090 Bảng 10; TL-0573 EPI3–5; TL-0030; ADA 2026 S6; TL-0007; TL-0014; TL-0016; TL-0604.",
+  "Thiếu tài liệu: tiêu chuẩn ILAE 2022 của động kinh giật cơ thiếu niên; liều levetiracetam (dùng SmPC EMA); liều acid folic; sơ cứu cơn (CDC); văn bản gốc TT 36/2024. Ngày khám chuyên khoa, kết quả điện não, mốc ‘trong vài ngày’: tình tiết/nhận định tự đặt."
+ ]
+}
