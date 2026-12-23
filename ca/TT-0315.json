@@ -1,0 +1,963 @@
+{
+ "ma_ca": "TT-0315",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 (2026-12-23)",
+ "benh": "TT_nghien_thuoc_la_tu_van_cai",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Nghiện thuốc lá (tư vấn cai)",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh phổi/tim do thuốc lá"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Chủ quán ăn",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Mỹ Duyên",
+  "tuoi": 36,
+  "gioi": "Nữ",
+  "nghe": "Chủ quán cơm bình dân",
+  "can_nang": 48,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi là 'chị'. Chị tự xưng 'em', gọi bác sĩ là 'bác sĩ'. Chồng gọi chị là 'vợ tôi', 'mẹ Thóc', tự xưng 'tôi'.",
+  "tinh_cach": "Buôn bán giỏi, vui vẻ với khách, nhưng ở phòng khám thì dè dặt, hay liếc chồng. Rất sợ bị đánh giá 'đàn bà mà hút thuốc'. Thương con, lo xa, hay tra mạng.",
+  "kieu_nhieu": "Thân nhân trả lời thay: khi chồng còn trong phòng, bác sĩ hỏi gì anh cũng đáp trước, chị chỉ gật hoặc nói theo, tuyệt đối không nhắc chuyện hút thuốc. Khi bác sĩ mời anh ra ngoài (hoặc hỏi riêng lúc khám, kéo rèm) và nói rõ sẽ giữ kín, chị mới kể thật, ban đầu nói bớt ('vài điếu thôi'), hỏi cụ thể từng việc mới ra con số.",
+  "nguoi_nha": "Chồng, anh Trịnh Văn Hậu, 40 tuổi, tài xế xe tải đường dài, vừa về nhà được vài ngày. Thương vợ, nóng tính, hay nói thay. Anh tin chắc vợ không hút thuốc (chị bỏ hẳn từ trước khi cưới theo anh biết), cho là chị mệt vì quán đông, ngủ ít. Anh biết: cơn ho hồi hộp tối hôm kia, chị hay đau đầu, uống Panadol nhiều. Anh KHÔNG biết chuyện thuốc lá và thuốc cảm buổi sáng. Được bác sĩ mời ra thì ra ghế chờ, không cự.",
+  "ten_nguoi_nha": "Anh Hậu (chồng)",
+  "ngoai_hinh": {
+   "da": "#e6b48f",
+   "toc": "#2a1c15",
+   "kieuToc": "buoc",
+   "ao": "#c4756b",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c99572",
+    "toc": "#1d1511",
+    "kieuToc": "ngan",
+    "ao": "#4f6d7a",
+    "aoKieu": "polo",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Một cơn ho, hồi hộp, hụt hơi sau lúc gần gũi vợ chồng; hay đau đầu",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, sinh hóa máu gồm men gan, đường huyết, mỡ máu, tổng phân tích nước tiểu), que thử thai, điện tim và đo SpO₂. Không có X-quang, siêu âm, CT, nội soi, hô hấp ký, troponin hay xét nghiệm chuyên sâu."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 36 tuổi, chủ quán cơm bình dân, chồng đưa đi. Tối hôm kia sau lúc gần gũi vợ chồng bị một cơn ho, hồi hộp, hụt hơi chừng 10 phút; còn ho khan ít; hay đau đầu. Sinh hiệu: mạch 86 l/p, HA 112/72 mmHg, nhiệt độ 36,7 °C, nhịp thở 16, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị Duyên được gửi lên chuyên khoa tim mạch – hô hấp: phải đóng quán một ngày, anh Hậu đi theo nên chị tiếp tục giấu thuốc lá, và nguyên nhân thật vẫn còn nguyên. Khám, ECG, SpO₂ ở phòng khám đều ổn, khả năng bệnh mạch vành rất thấp (ESC 2024 Hình 4), trong khi cai thuốc làm được ngay tại chỗ (WHO 2024 khuyến cáo 1, 8).",
+    "nhap_vien": "Chị Duyên nằm viện theo dõi tim vài ngày, mất tiền, mất buổi bán, mà không có chỉ định: hết triệu chứng sau 10 phút, ECG bình thường. Trong bệnh phòng chị lén ra cầu thang hút, không ai tư vấn cai, còn anh Hậu càng tin vợ mắc bệnh tim phổi.",
+    "cap_cuu": "Chị bị chuyển cấp cứu như cơn tim hay cơn hen dù SpO₂ 98%, mạch 86, phổi trong, ECG bình thường. Chị tốn xe và viện phí, càng tin mình mắc bệnh nặng sẽ lây cho con, rồi ra về với toa thuốc ho, vẫn hút 12 điếu và uống 4 g paracetamol mỗi ngày."
+   },
+   "loi_mo": "Dạ chào bác sĩ. Bữa hổm tự nhiên em ho một trận, tim đập dữ lắm, thở không kịp. Bác sĩ coi giùm em phổi với tim có sao không.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "112/72",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tối hôm kia, sau khi vợ chồng gần gũi, chị ho một tràng dài, tim đập nhanh, hụt hơi khoảng 10 phút rồi tự hết. Hai ngày nay còn ho khan vài tiếng. Hay đau đầu. Chồng bắt đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, hoàn cảnh khởi phát"
+    },
+    {
+     "id": "chong_noi",
+     "noi_dung": "(Anh Hậu trả lời) 'Vợ tôi không hút thuốc, không rượu bia gì đâu bác sĩ, chỉ tại bán quán cực, ngủ ít.' Chị gật theo.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc_la",
+     "noi_dung": "Em có hút thuốc lá điếu, từ hồi 24 tuổi làm phục vụ ở quán nhậu đêm. Giờ khoảng 12 điếu một ngày. Chồng không biết, em hút trong nhà vệ sinh, sau bếp, ngoài ban công.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ đã mời chồng ra ngoài (hoặc hỏi riêng) và hỏi không phán xét, hứa giữ kín. Còn chồng trong phòng thì nói 'em không có'. Hỏi riêng lần đầu nói 'vài điếu', hỏi mỗi ngày mấy điếu, mua mấy ngày hết một gói thì ra 12 điếu.",
+     "k": 1,
+     "y": "Hút thuốc lá giấu gia đình, khoảng 12 điếu/ngày; từ 24 tuổi, có nghỉ gần một năm rưỡi (khoảng 6 bao-năm)"
+    },
+    {
+     "id": "toi_do",
+     "noi_dung": "Tối đó xong chuyện em vô nhà tắm hút liền hai điếu, rít gấp vì sợ ảnh biết. Ra tới giường thì sặc ho, tim đập rầm rầm, hơi buồn nôn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói sau khi đã thừa nhận hút thuốc và được hỏi ngay trước cơn ho chị làm gì, có hút điếu nào không.",
+     "k": 1,
+     "y": "Cơn ho, hồi hộp xảy ra ngay sau hút liền hai điếu"
+    },
+    {
+     "id": "dieu_dau",
+     "noi_dung": "Mở mắt ra là em phải hút, chưa tới 5 phút, đi vệ sinh là châm liền. Điếu khó bỏ nhất là điếu đầu tiên đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điếu đầu trong 5 phút sau thức dậy; điếu khó bỏ nhất là điếu sáng"
+    },
+    {
+     "id": "noi_cam",
+     "noi_dung": "Lúc quán đông hay ngồi với khách không hút được thì bứt rứt khó chịu lắm. Sáng bận đi chợ nên hút ít, nhiều nhất là tối dọn quán xong. Bị cảm nằm bẹp em vẫn ráng hút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Câu hỏi Fagerström: khó nhịn nơi không được hút; không hút dồn buổi sáng; ốm vẫn hút"
+    },
+    {
+     "id": "hc_cai",
+     "noi_dung": "Giờ cơm trưa, cơm tối không ra hút được thì em cáu với nhân viên, bồn chồn, khó tập trung tính tiền, chỉ nghĩ tới điếu thuốc. Hút xong là êm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hội chứng cai, thèm thuốc, mất kiểm soát"
+    },
+    {
+     "id": "cai_cu",
+     "noi_dung": "Có bầu với cho bú thì em ráng bỏ được gần một năm rưỡi, mở quán lúc con gần tuổi là hút lại. Năm ngoái mua thuốc lá điện tử để bỏ, hai tháng thành ra hút cả hai, ho quá nên quăng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từng cai, tái nghiện khi căng thẳng; từng dùng thuốc lá điện tử"
+    },
+    {
+     "id": "muon_bo",
+     "noi_dung": "Em muốn bỏ thiệt, bỏ hẳn luôn. Mà sợ làm không nổi vì quán căng. Ảnh ghét mùi thuốc, hồi cưới em hứa bỏ rồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sẵn sàng cai, rào cản"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Em sợ mình bị lao hay bệnh phổi rồi lây cho bé Thóc. Con em 5 tuổi hay ho, em cứ nghĩ tại em lây cho nó. Tối đó ho sặc lên là em hoảng, tra mạng thấy toàn lao với ung thư.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng điều gì làm chị lo nhất, chị sợ mình bị gì, hay vì sao hôm nay chị đồng ý đi khám.",
+     "k": 1,
+     "y": "Lý do thật: sợ lây bệnh cho con"
+    },
+    {
+     "id": "con",
+     "noi_dung": "Bé Thóc mỗi lần cảm là khò khè, bác sĩ nhi dặn đừng cho bé hít khói. Ban công em hay đứng hút sát cửa phòng nó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Con nhỏ khò khè, phơi nhiễm khói thụ động"
+    },
+    {
+     "id": "ho_hap",
+     "noi_dung": "Trước tối đó em không ho lâu ngày, không khạc đờm, không khò khè. Leo lầu, bưng nồi không mệt. Không sốt, không đổ mồ hôi đêm, không sụt cân, trong nhà và quán không ai bị lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng phổi mạn, không triệu chứng nghi lao"
+    },
+    {
+     "id": "tim_mach",
+     "noi_dung": "Không đau ngực khi gắng sức, chưa ngất, chân không sưng. Lâu lâu hút dồn vài điếu thì tim đập nhanh chút. Nhà không ai bệnh tim sớm hay đột tử.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng gợi ý bệnh tim"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Đau hai bên thái dương với gáy, như đội nón chật, chiều tối nặng hơn, không ói, không sợ ánh sáng. Hồi trước một tháng vài lần, chừng 4 tháng nay gần như ngày nào cũng đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau đầu kiểu căng thẳng, nay gần như hằng ngày"
+    },
+    {
+     "id": "panadol",
+     "noi_dung": "Em uống Panadol 500, mỗi lần 2 viên, trưa, chiều, tối. Uống vậy cũng khoảng 4 tháng rồi, ngày nào cũng uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Paracetamol hằng ngày khoảng 4 tháng"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Sáng em uống thêm 2 viên thuốc cảm mua ở tiệm cho tỉnh. Trên vỉ có ghi paracetamol 500 mg mà em không để ý.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi còn thuốc nào khác, thuốc cảm, thuốc mua ở tiệm, hoặc bảo đưa xem hết vỉ thuốc trong túi.",
+     "k": 1,
+     "y": "Paracetamol ẩn trong thuốc cảm: tổng 4 g/ngày"
+    },
+    {
+     "id": "san_phu",
+     "noi_dung": "Kinh cuối cách nay 34 ngày, bình thường 30 ngày. Vợ chồng lúc dùng bao lúc không. Em đang tính ra tiệm mua thuốc ngừa thai uống hằng ngày vì chưa muốn sinh thêm. Không cho bú.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng (không có chồng) về kinh cuối, khả năng có thai, cách tránh thai.",
+     "k": 1,
+     "y": "Trễ kinh 4 ngày; định dùng thuốc tránh thai hằng ngày"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không động kinh, không bệnh thận, gan, tim, huyết áp; chưa từng đi khám tâm thần; không nhịn ăn hay móc ói. Không dùng thuốc nào khác, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chống chỉ định thuốc cai"
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Ngủ chừng 5 tiếng vì dậy sớm đi chợ. Lo nhiều nhưng vẫn vui được, không buồn chán kéo dài, chưa bao giờ nghĩ tới chuyện làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc trầm cảm, tự hại"
+    },
+    {
+     "id": "ruou_cf",
+     "noi_dung": "Rượu bia hầu như không. Cà phê đá ngày 2–3 ly.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, hơi bồn chồn. BMI 19,7. Người thoảng mùi dầu gió, miệng ngậm kẹo bạc hà; kẽ ngón trỏ – giữa tay phải ám vàng: gợi ý hút thuốc đang được che mùi. Không xanh, không vàng da, không sụt cân rõ.",
+     "k": 1,
+     "hien": "Tỉnh, hơi bồn chồn. BMI 19,7. Người thoảng mùi dầu gió, đang ngậm kẹo bạc hà. Kẽ ngón trỏ và ngón giữa tay phải hơi ám vàng. Da niêm hồng."
+    },
+    "rang_ham_mat": {
+     "a": "Mặt trong răng cửa bám màu nâu nhạt, lợi không viêm.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không giả mạc.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Nhịp đều 86 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, 86 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, thở êm, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "di_bo_spo2": {
+     "a": "Đi nhanh 3 phút: SpO₂ 98% trước và sau, không khó thở.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch cổ. Ấn đau nhẹ cơ vùng gáy và thái dương hai bên.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, không cứng gáy, dáng đi bình thường.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Gai thị hồng, bờ rõ.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc lo lắng, ngượng khi nói chuyện hút thuốc; tư duy mạch lạc; không trầm cảm rõ, không ý tưởng tự sát, không loạn thần.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không to, không đau hạ sườn phải.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "hCG nước tiểu: âm tính",
+     "n": "Trễ kinh 4 ngày, bao cao su không đều, sắp kê thuốc cai. WHO 2024 Phụ lục 2: không kê thường quy thuốc cai (kể cả nicotin thay thế) cho người mang thai."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 84 l/p, trục trung gian, PR 150 ms, QRS 84 ms, QTc 420 ms. Không sóng delta, không ST chênh, không sóng Q, không ngoại tâm thu.",
+     "n": "Công cụ tim mạch duy nhất tại chỗ cho cơn hồi hộp, hụt hơi ở người hút thuốc. ECG ngoài cơn không loại trừ rối loạn nhịp kịch phát."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 31 U/L · ALT 42 U/L (tham chiếu phòng xét nghiệm < 40)",
+     "ab": 1,
+     "n": "Uống 4 g paracetamol/ngày khoảng 4 tháng: cần xem men gan. QĐ 3610/2015 (ngộ độc paracetamol) đánh giá nguy cơ bằng AST, ALT; < 50 U/L là tiên lượng tốt. Chị chưa vượt 4 g/ngày nên chưa tới ngưỡng quá liều dùng lặp lại."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 142 g/L · BC 8,4 G/L · TC 265 G/L",
+     "bang": {
+      "wbc": 8.4,
+      "neu_pct": 58,
+      "neu": 4.87,
+      "lym_pct": 32,
+      "lym": 2.69,
+      "mono_pct": 6,
+      "mono": 0.5,
+      "eos_pct": 3,
+      "eos": 0.25,
+      "baso_pct": 1,
+      "baso": 0.08,
+      "rbc": 4.7,
+      "hgb": 142,
+      "hct": 0.43,
+      "mcv": 91.5,
+      "mch": 30.2,
+      "mchc": 330,
+      "rdw": 12.8,
+      "plt": 265
+     }
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose đói 5,0 mmol/L",
+     "bang": {
+      "glu": 5.0
+     }
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol TP 4,9 · HDL-C 1,2 · TG 1,4 · LDL-C 3,1 mmol/L"
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 3,9 mmol/L · Creatinin 62 µmol/L · eGFR 115",
+     "bang": {
+      "ure": 3.9,
+      "creat": 62,
+      "egfr": 115
+     },
+     "n": "Varenicline chống chỉ định tương đối khi thanh thải creatinin < 30 mL/phút (QĐ 2767/2023 mục 2.1.2b)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 140 · K 4,0 · Cl 103 mmol/L",
+     "bang": {
+      "na": 140,
+      "k": 4.0,
+      "cl": 103
+     }
+    },
+    "ua": {
+     "v": "a",
+     "r": "Không protein · Không glucose · Không hồng cầu"
+    },
+    "pef": {
+     "v": "a",
+     "r": "PEF 410 L/phút, ba lần thổi tương đương",
+     "n": "Một lần đo lưu lượng đỉnh không loại trừ được hen hay COPD."
+    },
+    "ho_hap_ky": {
+     "v": "n",
+     "r": "Phòng khám không có máy đo hô hấp ký.",
+     "n": "Chưa cần: không ho đờm, khó thở mạn, khoảng 6 bao-năm. QĐ 2131/2026 (sàng lọc) hỏi bộ câu hỏi ở người có triệu chứng kèm nguy cơ (vd hút > 20 bao-năm); từ 3 câu 'có' mới giới thiệu đo hô hấp ký, chị chỉ có 1."
+    },
+    "cxr": {
+     "n": "Ho mới 2 ngày sau hút dồn, phổi bình thường, không triệu chứng nghi lao (QĐ 162/2024 mục 1.1): chưa cần chuyển đi chụp phim."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Phòng khám không làm được troponin.",
+     "n": "Không đau ngực gắng sức, ECG bình thường. Nữ 30–39 tuổi, một yếu tố nguy cơ (hút thuốc): dù tính điểm triệu chứng 0–1 hay 2 (khó thở) thì khả năng bệnh mạch vành tắc nghẽn vẫn rất thấp (ESC 2024 Hình 4)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Phòng khám không làm được TSH, FT4 (phải gửi ngoài).",
+     "n": "Mạch 86, giáp không to, cơn hồi hộp có hoàn cảnh rõ. Hồi hộp còn tái diễn sau khi cai thì gửi làm."
+    },
+    "paracetamol_mau": {
+     "v": "n",
+     "r": "Phòng khám không định lượng được paracetamol máu.",
+     "n": "Không uống quá liều một lần, không quá 4 g/ngày, không triệu chứng ngộ độc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Phụ thuộc nicotin (nghiện thuốc lá điếu), mức độ cao, đang sử dụng",
+     "ok": 1,
+     "n": "Mất kiểm soát, hội chứng cai, điếu đầu trong 5 phút, hút giấu dù con khò khè; kéo dài nhiều năm (ICD-11 6C4A.2: ≥ 2 nhóm đặc trưng, thường ≥ 12 tháng). ICD-10 F17.2."
+    },
+    {
+     "t": "Đau đầu do lạm dụng thuốc giảm đau (paracetamol), trên nền đau đầu kiểu căng thẳng (nghi)",
+     "ok": 1,
+     "n": "Đau đầu gần như hằng ngày, uống hằng ngày khoảng 4 tháng (ICHD-3 trong EAN 2020 Box 1: đau ≥ 15 ngày/tháng, dùng quá mức thường xuyên > 3 tháng)."
+    },
+    {
+     "t": "Bệnh phổi do thuốc lá (COPD)",
+     "n": "36 tuổi, khoảng 6 bao-năm, không ho đờm, khó thở mạn, phổi và SpO₂ bình thường. Chưa loại hẳn được vì không có hô hấp ký; có triệu chứng mạn thì chuyển đo."
+    },
+    {
+     "t": "Hen phế quản",
+     "n": "Không khò khè, khó thở tái diễn hay về đêm; một cơn ho ngay sau hít khói dồn dập."
+    },
+    {
+     "t": "Bệnh tim do thuốc lá (bệnh mạch vành, rối loạn nhịp)",
+     "n": "Không đau ngực gắng sức, không ngất, khám và ECG bình thường; khả năng mạch vành rất thấp (ESC 2024 Hình 4). Cơn tái phát thì ghi ECG trong cơn."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Ho mới 2 ngày, không sốt, sụt cân, mồ hôi đêm, không nguồn lây; chưa đủ biểu hiện người nghi lao (QĐ 162/2024 mục 1.1: ho trên 2 tuần là triệu chứng quan trọng nhất)."
+    },
+    {
+     "t": "Rối loạn hoảng sợ",
+     "n": "Một cơn duy nhất, có tác nhân rõ (gắng sức, khói dồn), không sợ tái phát kiểu né tránh."
+    },
+    {
+     "t": "Tổn thương gan do paracetamol",
+     "n": "4 g/ngày chạm trần, chưa vượt; ALT 42 chỉ trên tham chiếu chút ít, không triệu chứng. Ngừng uống hằng ngày và thử lại."
+    },
+    {
+     "t": "Có thai",
+     "n": "hCG âm tính; nhắc thử lại nếu vẫn chưa có kinh sau 1 tuần."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Mời chồng ra ngoài, hỏi riêng chị, hứa giữ kín, hỏi không phán xét",
+     "v": "c",
+     "n": "Anh Hậu trả lời thay và không biết sự thật; hỏi chung trong phòng thì không bao giờ ra chuyện hút thuốc, thuốc cảm, tránh thai."
+    },
+    {
+     "t": "Khuyên bỏ thuốc rõ ràng, gắn với bé Thóc và nỗi lo của chị (5A)",
+     "v": "c",
+     "n": "Hỏi, khuyên, đánh giá, hỗ trợ, sắp xếp theo dõi (QĐ 2767/2023 mục 2.1.2a; WHO 2024 khuyến cáo 1; USPSTF 2021, mức A)."
+    },
+    {
+     "t": "Dùng một thuốc cai đầu tay kèm tư vấn, sau khi thử thai âm: varenicline, hoặc nicotin thay thế phối hợp miếng dán + kẹo nhai, hoặc bupropion",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 4 và 8: varenicline, NRT, bupropion là lựa chọn đầu tay; thuốc kèm can thiệp hành vi. USPSTF 2021 (A). WHO 2024 mục 3.3.4: varenicline và nicotin phối hợp hiệu quả hơn nicotin đơn hoặc bupropion. Chị không có chống chỉ định bupropion nêu ở QĐ 2767/2023. Liều: QĐ 4235/2012 Bảng 9.4; QĐ 2767/2023 mục 2.1.2b."
+    },
+    {
+     "t": "Chốt ngày bỏ thuốc, lập kế hoạch cho lúc thèm (dậy sáng, sau ăn, sau gần gũi, giờ đông khách)",
+     "v": "c",
+     "n": "Hỗ trợ hành vi là phần bắt buộc (WHO 2024 khuyến cáo 2, 8)."
+    },
+    {
+     "t": "Hẹn theo dõi nhiều buổi (gọi ngày bỏ thuốc, khám 2–4 tuần một lần tới tuần 12) và giới thiệu tổng đài cai thuốc 1800 6606",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 2 và mục 3.8: tư vấn cá nhân, nhóm hoặc điện thoại, tới 5 buổi, mỗi buổi ≥ 10 phút càng hiệu quả; USPSTF 2021: ít nhất 4 buổi, tổng 90–300 phút. Khoảng cách hẹn là lựa chọn của ca. Tổng đài Bệnh viện Bạch Mai (nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Không hút trong nhà, trong phòng, gần bé Thóc ngay từ hôm nay",
+     "v": "c",
+     "n": "GINA 2026: trẻ không nên phơi nhiễm khói thuốc; ở người hen, khói thụ động làm tăng nguy cơ nhập viện và kiểm soát kém. Bé khò khè khi cảm."
+    },
+    {
+     "t": "Ngừng paracetamol hằng ngày, bỏ thuốc cảm có paracetamol; xem lại men gan lần tái khám",
+     "v": "c",
+     "n": "Đang 4 g/ngày (tối đa theo QĐ 361/2014). Ngừng hẳn thuốc lạm dụng cải thiện đau đầu (EAN 2020)."
+    },
+    {
+     "t": "Giải thích: chưa có dấu hiệu lao hay bệnh phổi lây; thứ ảnh hưởng tới con là khói thuốc; ho trên 2 tuần, sốt, sụt cân thì khám lại",
+     "v": "c",
+     "n": "Trả lời đúng lý do thật. Ngưỡng ho trên 2 tuần: QĐ 162/2024 mục 1.1."
+    },
+    {
+     "t": "Khuyên không dùng viên tránh thai kết hợp; chọn bao cao su, vòng, que cấy hoặc viên chỉ có progestin",
+     "v": "c",
+     "n": "36 tuổi, hút < 15 điếu/ngày: viên kết hợp nhóm 3; vòng, que cấy, viên progestin nhóm 1 (US MEC 2024; WHO MEC 2025)."
+    },
+    {
+     "t": "Giới thiệu thêm tin nhắn, ứng dụng hỗ trợ cai",
+     "v": "a",
+     "n": "Chỉ là phần bổ trợ (WHO 2024 khuyến cáo 3, có điều kiện)."
+    },
+    {
+     "t": "Chỉ dặn 'bỏ thuốc đi' rồi cho về",
+     "v": "w",
+     "n": "Người muốn bỏ cần tư vấn chuyên sâu hơn và thuốc (WHO 2024 khuyến cáo 2, 4, 8)."
+    },
+    {
+     "t": "Khuyên đổi sang thuốc lá điện tử để bỏ dần",
+     "v": "w",
+     "n": "USPSTF 2021: chưa đủ bằng chứng; Canadian Task Force 2025: gợi ý không dùng (chỉ cân nhắc khi đã thất bại cách khác); chị đã từng dùng song song. Ở Việt Nam thuốc lá điện tử bị cấm sử dụng từ 2025 (NQ 173/2024/QH15)."
+    },
+    {
+     "t": "Kê viên tránh thai kết hợp hằng ngày theo ý chị định mua",
+     "v": "w",
+     "n": "≥ 35 tuổi, hút < 15 điếu/ngày: nhóm 3, thường không khuyến cáo khi còn cách khác; người hút thuốc dùng viên kết hợp tăng nguy cơ tim mạch, nhất là nhồi máu cơ tim (US MEC 2024)."
+    },
+    {
+     "t": "Chuyển chuyên khoa tim mạch hoặc hô hấp vì hồi hộp, hụt hơi",
+     "v": "w",
+     "n": "Một cơn có hoàn cảnh rõ, khám, ECG, SpO₂ bình thường, không triệu chứng mạn."
+    },
+    {
+     "t": "Đổi sang thuốc giảm đau mạnh hơn hoặc NSAID uống hằng ngày cho đau đầu",
+     "v": "w",
+     "n": "Đổi thuốc mà vẫn dùng hằng ngày không giải quyết đau đầu do lạm dụng thuốc (EAN 2020)."
+    },
+    {
+     "t": "Cho tiếp tục paracetamol 1 g × 4 lần/ngày và thuốc cảm buổi sáng",
+     "v": "h",
+     "n": "Thành 5 g/ngày; > 4 g/ngày dùng lặp lại là quá liều (QĐ 3610/2015)."
+    },
+    {
+     "t": "Nói cho chồng biết chị hút thuốc khi chị chưa đồng ý",
+     "v": "h",
+     "n": "Lộ bí mật làm mất lòng tin, chị dễ bỏ điều trị. Để chị tự quyết thời điểm nói."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Phụ thuộc nicotin do thuốc lá điếu (ICD-10 F17.2), đang sử dụng, mức độ cao: Fagerström 7/10, khoảng 12 điếu/ngày, khoảng 6 bao-năm, hút giấu",
+     "Sẵn sàng cai ngay; từng cai gần một năm rưỡi rồi tái nghiện; từng dùng thuốc lá điện tử",
+     "Cơn ho, hồi hộp, hụt hơi sau gắng sức và hút liền hai điếu; chưa thấy bệnh phổi hay tim",
+     "Đau đầu do lạm dụng paracetamol (nghi), tổng 4 g/ngày khoảng 4 tháng, ALT tăng rất nhẹ",
+     "Không có thai (hCG âm); hút thuốc ở tuổi 36: tránh viên tránh thai kết hợp",
+     "Con 5 tuổi khò khè bị phơi nhiễm khói thụ động; lý do khám thật: sợ lây bệnh cho con"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: nghe lý do khám, mời chồng ra, hỏi riêng thuốc lá (bao nhiêu điếu, điếu đầu lúc nào), chuyện ngay trước cơn, lần cai trước, rồi thuốc đang uống, kinh và tránh thai, điều chị sợ nhất.",
+     "Vì sao dễ bỏ sót: phụ nữ trẻ, ít điếu, chồng khẳng định không hút, người đến vì ho và hồi hộp. Manh mối: dầu gió, kẹo bạc hà, ngón tay ám vàng.",
+     "Fagerström (nguồn bổ sung tự tìm): điếu đầu trong 5 phút = 3; khó nhịn nơi không được hút = 1; khó bỏ nhất điếu đầu ngày = 1; 11–20 điếu = 1; hút dồn buổi sáng = 0; ốm vẫn hút = 1. Tổng 7. GOLD 2026: 7–10 là phụ thuộc cao; hút trong 30 phút sau thức dậy cũng là chỉ dấu. Số điếu không cao nhưng mức lệ thuộc cao.",
+     "ICD-11 6C4A.2: mất kiểm soát, ưu tiên thuốc lá hơn sức khỏe, có dấu hiệu thích nghi thần kinh (thèm, cáu, bồn chồn khi nhịn); cần ≥ 2 nhóm.",
+     "Cơn tối hôm đó đến ngay sau khi gắng sức rồi rít liền hai điếu. ICD-11 nêu hồi hộp, buồn nôn trong ngộ độc nicotin (thường gặp hơn ở người chưa quen). Đây chỉ là giải thích khả dĩ sau khi đã loại trừ, không phải chẩn đoán chắc chắn.",
+     "Loại trừ bệnh tim phổi do thuốc lá bằng cái đang có: bệnh sử chức năng, nghe tim phổi, SpO₂ khi đi bộ, ECG. ESC 2024 Hình 4: khả năng bệnh mạch vành tắc nghẽn rất thấp. Không có hô hấp ký nên nói rõ: chưa có triệu chứng mạn để nghĩ COPD, sau này có ho đờm, khó thở thì chuyển đo (QĐ 2131/2026).",
+     "Paracetamol: 6 viên Panadol (3 g) cộng 2 viên thuốc cảm (1 g) = 4 g/ngày, khoảng 83 mg/kg. QĐ 361/2014: tối đa 4000 mg/ngày. QĐ 3610/2015: dùng lặp lại > 4 g/ngày là quá liều; ALT < 50 U/L tiên lượng tốt. Chưa cần N-acetylcystein.",
+     "Đau đầu: hai bên, siết chặt, không nôn, khám thần kinh và đáy mắt bình thường; tăng dần thành hằng ngày cùng lúc uống thuốc hằng ngày."
+    ],
+    "phan_tich_xu_tri": [
+     "Ở cơ sở này cai thuốc làm được trọn vẹn, không cần chuyển: tư vấn 5A, thuốc, ngày bỏ, theo dõi. Kết hợp thuốc và hành vi hiệu quả hơn từng thứ riêng (WHO 2024 khuyến cáo 8).",
+     "Chọn thuốc: WHO 2024 xếp varenicline, nicotin thay thế, bupropion là đầu tay; varenicline và nicotin phối hợp hiệu quả hơn nicotin đơn hoặc bupropion. Chọn một thuốc theo ý chị, giá và nguồn thuốc tại chỗ; bupropion cũng được (đơn dưới ghi hai cách hay dùng hơn về hiệu quả).",
+     "Hai văn bản Bộ Y tế ghi khác nhau, đều dùng được: nicotin thay thế 10 tuần (QĐ 4235/2012 Bảng 9.4) so với thường 2–4 tháng, có thể dài hơn (QĐ 2767/2023 mục 2.1.2b). Bupropion: 150 mg × 3 ngày rồi 2 lần/ngày, 7–12 tuần (QĐ 4235/2012) so với 150 mg/ngày tuần đầu, 300 mg/ngày từ tuần 2–9, có thể 6 tháng (QĐ 2767/2023). Khác năm (2012, 2023) và khác phạm vi (bảng thuốc trong sách hô hấp chung so với hướng dẫn BPTNMT).",
+     "Đau đầu: giải thích rồi ngừng hẳn thuốc giảm đau hằng ngày (cắt đột ngột ngoại trú thường hiệu quả ở thể đơn giản). Triệu chứng khi rút thường kéo dài 2–10 ngày (người lạm dụng thuốc giảm đau khoảng 10 ngày). Về sau dùng khi thật cần, dưới 10 ngày/tháng (mốc thành công trong EAN 2020).",
+     "Tránh thai: 36 tuổi có hút thuốc, viên kết hợp là nhóm 3 khi < 15 điếu/ngày, nhóm 4 khi ≥ 15 điếu/ngày (US MEC 2024; WHO MEC 2025). Cấy que, đặt vòng, viên progestin: nhóm 1."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Varenicline (lựa chọn A)",
+      "ham_luong": "0,5 mg và 1 mg",
+      "lieu": "Ngày 1–3: 0,5 mg × 1; ngày 4–7: 0,5 mg × 2; tuần 2–12: 1 mg × 2",
+      "duong": "Uống",
+      "thoi_diem": "Sáng (3 ngày đầu), sau đó sáng và chiều",
+      "so_ngay": "12 tuần, có thể kéo dài đến 6 tháng",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4; QĐ 2767/2023 mục 2.1.2b. Bắt đầu liều thấp, tăng liều rồi mới ngừng hút (WHO 2024 Phụ lục 2); ca chọn ngày bỏ là ngày thứ 8 (khi đã đủ liều). Tác dụng phụ: buồn nôn, mất ngủ, ác mộng, trầm cảm, thay đổi hành vi, ý định tự sát, ảnh hưởng lái xe: thấy đổi tính khí thì báo ngay để xem xét ngừng. Chống chỉ định tương đối khi thanh thải creatinin < 30 mL/phút (QĐ 2767/2023). Có thai: không kê thường quy (WHO 2024 Phụ lục 2)."
+     },
+     {
+      "thuoc": "Miếng dán nicotin (lựa chọn B, thay varenicline)",
+      "ham_luong": "21, 14, 7 mg/24 giờ",
+      "lieu": "21 mg/ngày × 6 tuần, 14 mg × 2 tuần, 7 mg × 2 tuần",
+      "duong": "Dán ngoài da",
+      "thoi_diem": "Bắt đầu từ ngày bỏ thuốc (lựa chọn của ca)",
+      "so_ngay": "10 tuần; hoặc 2–4 tháng, có thể dài hơn",
+      "ghi_chu": "10 tuần theo QĐ 4235/2012 Bảng 9.4; 2–4 tháng theo QĐ 2767/2023. Tác dụng phụ: kích ứng da, đau đầu, mất ngủ. Chống chỉ định tương đối khi mới nhồi máu cơ tim (QĐ 2767/2023)."
+     },
+     {
+      "thuoc": "Kẹo nhai nicotin (đi kèm miếng dán trong lựa chọn B)",
+      "ham_luong": "2 mg hoặc 4 mg",
+      "lieu": "1 viên (ưu tiên 4 mg vì lệ thuộc cao) khi thèm, cách nhau 1–8 giờ, giảm dần",
+      "duong": "Ngậm – nhai trong miệng",
+      "thoi_diem": "Lúc thèm thuốc",
+      "so_ngay": "Theo đợt miếng dán",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4 (2–4 mg mỗi 1–8 giờ); WHO 2024 mục 3.3.3: 4 mg có thể lợi hơn ở người lệ thuộc nặng; QĐ 2131/2026 nêu ví dụ viên 2 mg. Không nhai liên tục vì nuốt nước bọt thì ít hấp thu, dễ buồn nôn (GOLD 2026)."
+     },
+     {
+      "thuoc": "Ngừng paracetamol hằng ngày và thuốc cảm chứa paracetamol",
+      "ham_luong": "Paracetamol 500 mg",
+      "lieu": "Ngừng; sau giai đoạn rút, chỉ uống 500 mg – 1 g khi đau thật, dưới 10 ngày/tháng, không quá 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Đánh giá lại ở mỗi lần tái khám",
+      "ghi_chu": "QĐ 361/2014 (Hội chứng đau thắt lưng, mục 4.2.1: tối đa 4000 mg/ngày); EAN 2020 (rút thuốc lạm dụng, mục tiêu dùng thuốc cắt cơn < 10 ngày/tháng)."
+     }
+    ],
+    "dan_do": [
+     "Chọn ngày bỏ (ngày thứ 8 sau khi uống thuốc); trước ngày đó bỏ hết thuốc, bật lửa ở quán và nhà.",
+     "Lúc thèm: đợi vài phút, uống nước, đánh răng, đi lại, đổi việc; sau gần gũi chồng, sau ăn, lúc đóng quán là giờ dễ hút nhất.",
+     "Những tuần đầu có thể cáu, mất ngủ, thèm ăn, khó tập trung, ho tăng; thường đỡ dần (WHO 2024, ICD-11 CDDR: triệu chứng cai bắt đầu sau 6–24 giờ, thường kéo dài tới 10 ngày; ho, loét miệng 2–3 tuần).",
+     "Lỡ hút một điếu không phải là thất bại: quay lại kế hoạch ngay và báo bác sĩ (GOLD 2026: tái nghiện thường gặp, là bản chất bệnh mạn).",
+     "Không hút trong nhà, gần con. Gọi tổng đài miễn phí 1800 6606 khi cần.",
+     "Ngừng Panadol uống hằng ngày và thuốc cảm; những ngày đầu (thường 2–10 ngày) có thể khó chịu, đau đầu hơn rồi đỡ (EAN 2020).",
+     "Đi khám ngay nếu buồn chán nặng, đổi tính, nghĩ tới tự làm hại mình; đau ngực, ngất, khó thở khi nghỉ; đau đầu dữ dội đột ngột, yếu tay chân. Ho trên 2 tuần, sốt, sụt cân thì khám lao (QĐ 162/2024).",
+     "Chưa có kinh sau 1 tuần thì thử thai lại (mốc hẹn của ca); trong lúc chờ dùng bao cao su. Gọi điện ngày bỏ thuốc, tái khám sau 2 tuần, rồi 2–4 tuần một lần tới tuần 12 (lịch của ca; WHO 2024: nhiều buổi, tới 5 buổi càng hiệu quả)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 12 tuần",
+   "tiep_don": "Tái khám tuần thứ 12 của đợt cai thuốc, chồng đi cùng. Chị báo hết ho, hết hồi hộp, ít đau đầu. Sinh hiệu: mạch 74 l/p, HA 110/70 mmHg, nhiệt độ 36,6 °C, nhịp thở 16, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Chị Duyên bị giữ lại theo dõi thêm, đo ECG và làm xét nghiệm lặp lại dù đã hết triệu chứng, khám bình thường. Chị phải đóng quán nửa ngày, mà điều chị cần là biết khi nào ngưng thuốc và làm gì khi thèm; lần sau dễ bỏ hẹn.",
+    "chuyen_tuyen": "Chị bị chuyển tuyến kiểm tra phổi trước khi ngừng thuốc: tốn một ngày và tiền chụp chiếu dù không ho, không khó thở (QĐ 2131/2026 sàng lọc theo triệu chứng và nguy cơ cao). Toa thuốc cai hết trong lúc chờ, không có kế hoạch phòng tái nghiện, đúng lúc nguy cơ hút lại còn đáng kể (WHO 2024 mục 1)."
+   },
+   "loi_mo": "Dạ em chào bác sĩ, em tới đúng hẹn nè. Đợt này em khỏe re, thuốc cũng gần hết rồi.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "110/70",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "tong_quat",
+     "noi_dung": "(Anh Hậu nói trước) 'Hết ho, hết hồi hộp, đỡ hẳn rồi bác sĩ.' Chị cười gật: lần này em khỏe thiệt.",
+     "che_do": "tu_ke",
+     "k": 0
+    },
+    {
+     "id": "bo_thuoc",
+     "noi_dung": "Em bỏ đúng ngày thứ 8. Tuần thứ ba đi đám giỗ có hút một điếu, từ đó tới giờ hơn hai tháng không điếu nào, cũng không điện tử.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Trước mặt chồng chỉ nói 'em bỏ rồi' (sợ anh thất vọng). Kể điếu lỡ khi hỏi riêng hoặc hỏi cụ thể có lần nào hút lại, dù một hơi, trong 7 ngày, 30 ngày và từ ngày bỏ.",
+     "k": 1,
+     "y": "Không hút 7 ngày và 30 ngày; một lần lỡ ở tuần 3"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Thuốc cai em uống đều, còn vài ngày là hết toa 12 tuần. Hai tuần đầu buồn nôn, nằm mơ nhiều, giờ hết. Không buồn chán, không nghĩ bậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, tác dụng phụ, an toàn tâm thần"
+    },
+    {
+     "id": "them",
+     "noi_dung": "Thỉnh thoảng còn thèm lúc đóng quán, lúc cãi nhau, sau ăn. Em uống nước, đi bộ, nhai kẹo là qua. Cuối tuần có khách ngồi hút là khó nhất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tình huống nguy cơ tái nghiện"
+    },
+    {
+     "id": "dau_dau2",
+     "noi_dung": "Tuần đầu ngưng Panadol đau nhiều, rồi giảm. Tháng này đau có 2 ngày, uống 2 lần thuốc, không uống thuốc cảm nữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau đầu đã hồi phục"
+    },
+    {
+     "id": "tim_phoi2",
+     "noi_dung": "Không còn cơn ho, hồi hộp, gần gũi chồng cũng không sao. Lên lầu nhẹ, không ho đờm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết triệu chứng"
+    },
+    {
+     "id": "kinh2",
+     "noi_dung": "Sau hôm khám 3 ngày thì có kinh, từ đó đều. Em ra trạm y tế cấy que rồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không thai, đã tránh thai phù hợp"
+    },
+    {
+     "id": "can",
+     "noi_dung": "Em ăn ngon hơn, lên 2 ký. Hơi ngại mập.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng cân, lý do có thể hút lại"
+    },
+    {
+     "id": "chong_biet",
+     "noi_dung": "Sau một tháng không hút, em tự nói thiệt với ảnh. Ảnh giận một bữa rồi phụ em, không cho khách hút trong quán.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "con2",
+     "noi_dung": "Bé Thóc đợt này ít khò khè hơn, nhà không còn mùi khói.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hoi_ngung",
+     "noi_dung": "Thuốc sắp hết, em ngưng được chưa hay uống thêm cho chắc? Với lại em khỏi hẳn chưa bác sĩ?",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Câu hỏi về ngừng thuốc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn. Nặng 50 kg, BMI 20,5. Không còn mùi dầu gió che mùi; ngón tay nhạt màu vàng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Nhịp đều 74 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, thở êm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc ổn, ngủ được, không trầm cảm, không ý tưởng tự hại.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "u",
+     "r": "AST 22 U/L · ALT 19 U/L",
+     "n": "Kiểm lại ALT 42 lần trước sau khi đã ngừng paracetamol hằng ngày: về bình thường."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 72 l/p, không bất thường",
+     "n": "Hết triệu chứng, khám bình thường."
+    },
+    "test_thai": {
+     "v": "n",
+     "r": "hCG nước tiểu: âm tính",
+     "n": "Kinh đều, đã cấy que."
+    },
+    "cxr": {
+     "n": "Không triệu chứng hô hấp; hết thuốc không phải lý do chụp kiểm tra."
+    },
+    "ho_hap_ky": {
+     "v": "n",
+     "r": "Phòng khám không có máy đo hô hấp ký.",
+     "n": "Không triệu chứng: chưa chỉ định chuyển đo (QĐ 2131/2026)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Phụ thuộc nicotin, thuyên giảm hoàn toàn giai đoạn sớm (đã cai được, khoảng 2 tháng không hút)",
+     "ok": 1,
+     "n": "ICD-11 6C4x.21: kiêng 1–12 tháng là thuyên giảm hoàn toàn sớm; ≥ 12 tháng mới là thuyên giảm duy trì."
+    },
+    {
+     "t": "Đau đầu do lạm dụng paracetamol đã hồi phục",
+     "ok": 1,
+     "n": "Đau đầu trở lại thưa sau khi ngừng thuốc hằng ngày (EAN 2020)."
+    },
+    {
+     "t": "Tái nghiện thuốc lá",
+     "n": "Chỉ một điếu lỡ ở tuần 3, sau đó không hút; 7 ngày và 30 ngày gần nhất không hút."
+    },
+    {
+     "t": "Trầm cảm hoặc đổi hành vi do varenicline",
+     "n": "Khí sắc, giấc ngủ ổn, không ý tưởng tự hại."
+    },
+    {
+     "t": "Bệnh phổi/tim do thuốc lá",
+     "n": "Hết triệu chứng, khám bình thường; vẫn là người từng hút, có triệu chứng mới thì đánh giá lại."
+    },
+    {
+     "t": "Tổn thương gan do paracetamol",
+     "n": "ALT 19 U/L, bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng để xác nhận đã cai: không hút và không dùng sản phẩm nicotin trong 7 ngày, 30 ngày, và từ ngày bỏ",
+     "v": "c",
+     "n": "Kiêng thuốc tính theo thời điểm (7 hoặc 30 ngày) hoặc liên tục từ ngày bỏ; định nghĩa chặt nhất là ≥ 6 tháng (WHO 2024, Glossary). Lời chồng không thay được lời chị."
+    },
+    {
+     "t": "Ngừng varenicline khi đủ 12 tuần, hoặc kéo dài đến 6 tháng nếu chị thấy còn nguy cơ tái nghiện cao",
+     "v": "c",
+     "n": "QĐ 4235/2012 Bảng 9.4 (tuần 2 đến 12); QĐ 2767/2023 mục 2.1.2b (12 tuần, có thể đến 6 tháng). Cả hai cách đều đúng, chọn cùng người bệnh."
+    },
+    {
+     "t": "Lập kế hoạch phòng tái nghiện cho tối đông khách, sau ăn, lúc cãi nhau; lỡ một điếu thì quay lại ngay",
+     "v": "c",
+     "n": "Nghiện thuốc là bệnh mạn, tái nghiện thường gặp, không phải thất bại (WHO 2024 mục 1; GOLD 2026)."
+    },
+    {
+     "t": "Vẫn hẹn theo dõi (khoảng tháng 6 và tháng 12), mở đường gọi lại và tổng đài 1800 6606",
+     "v": "c",
+     "n": "Trên 12 tháng kiêng mới là thuyên giảm duy trì (ICD-11); người cai cần hỗ trợ lặp lại (WHO 2024 mục 1). Mốc 6 và 12 tháng là lựa chọn của ca."
+    },
+    {
+     "t": "Giữ nhà, quán không khói thuốc",
+     "v": "c",
+     "n": "GINA 2026: trẻ không nên phơi nhiễm khói thuốc."
+    },
+    {
+     "t": "Đau đầu: tiếp tục chỉ uống thuốc khi cần, dưới 10 ngày/tháng",
+     "v": "c",
+     "n": "EAN 2020: theo dõi sát để tránh lạm dụng lại."
+    },
+    {
+     "t": "Tư vấn ăn uống, vận động vì tăng 2 kg",
+     "v": "a",
+     "n": "Thèm ăn là triệu chứng cai (WHO 2024, ICD-11 CDDR); không để thành lý do hút lại."
+    },
+    {
+     "t": "Bảo đã khỏi hẳn, không cần gặp lại",
+     "v": "w",
+     "n": "Mới khoảng 2 tháng: thuyên giảm sớm, nguy cơ tái nghiện còn (ICD-11; WHO 2024 mục 1)."
+    },
+    {
+     "t": "Dặn lâu lâu hút một điếu cho đỡ thèm cũng được",
+     "v": "w",
+     "n": "Mục tiêu là ngừng hoàn toàn (WHO 2024, Glossary: cai là ngừng dùng mọi sản phẩm thuốc lá)."
+    },
+    {
+     "t": "Cho chụp phim, gửi đo hô hấp ký, làm xét nghiệm hàng loạt trước khi ngừng thuốc",
+     "v": "w",
+     "n": "Không triệu chứng, khám bình thường; không phải điều kiện để ngừng thuốc cai (QĐ 2131/2026 sàng lọc theo triệu chứng, nguy cơ cao)."
+    },
+    {
+     "t": "Kê varenicline uống không thời hạn cho chắc",
+     "v": "w",
+     "n": "QĐ 2767/2023: 12 tuần, kéo dài nhất đến 6 tháng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Phụ thuộc nicotin, thuyên giảm hoàn toàn giai đoạn sớm: không hút hơn 2 tháng, một lần lỡ ở tuần 3",
+     "Đau đầu do lạm dụng thuốc đã hồi phục; men gan về bình thường",
+     "Hết ho, hồi hộp; không có dấu hiệu bệnh tim phổi",
+     "Không mang thai, đã cấy que; tăng 2 kg"
+    ],
+    "phan_tich_chan_doan": [
+     "Xác nhận cai dựa vào lời khai hỏi riêng: 7 ngày, 30 ngày và liên tục từ ngày bỏ (WHO 2024, Glossary). Tài liệu đã tải không nêu ngưỡng CO hơi thở hay cotinin để xác nhận ở phòng khám.",
+     "Một điếu ở tuần 3 là lỡ, không phải tái nghiện; phải hỏi ra để lên kế hoạch cho đám tiệc.",
+     "Khoảng 2 tháng kiêng: thuyên giảm hoàn toàn giai đoạn sớm; đủ 12 tháng mới gọi là duy trì (WHO 2024, ICD-11 CDDR 6C4x.21 và 6C4x.23).",
+     "Cơn ho, hồi hộp, đau đầu hết khi đã bỏ thuốc và ngừng paracetamol hằng ngày; không cần thêm thăm dò."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngừng thuốc khi đủ 12 tuần là hợp lý ở người đã kiêng vững; kéo dài đến 6 tháng cũng đúng nếu chị lo tối đông khách, khách hút quanh (QĐ 2767/2023). Tài liệu đã tải không nêu cần giảm liều dần trước khi ngừng.",
+     "Phòng tái nghiện: nhận ra tình huống kích thích, có việc thay thế, nhờ chồng và quán hỗ trợ, gọi tổng đài; nếu hút lại thì quay lại thuốc và tư vấn sớm, không đổ lỗi.",
+     "Sau khi ngừng thuốc vẫn gặp lại ở tháng 6 và 12; có ho kéo dài, khó thở gắng sức, đau ngực thì đánh giá lại tim phổi dù đã bỏ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Varenicline",
+      "ham_luong": "1 mg",
+      "lieu": "1 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, chiều",
+      "so_ngay": "Hết đợt 12 tuần thì ngừng; hoặc tiếp đến tối đa 6 tháng nếu nguy cơ tái nghiện cao",
+      "ghi_chu": "QĐ 4235/2012 Bảng 9.4; QĐ 2767/2023 mục 2.1.2b. Đang dung nạp tốt. Nếu chọn miếng dán từ đầu thì kết thúc theo lịch miếng dán (10 tuần theo QĐ 4235/2012 hoặc 2–4 tháng theo QĐ 2767/2023)."
+     },
+     {
+      "thuoc": "Paracetamol (chỉ khi đau đầu)",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg – 1 g mỗi lần, không quá 4 g/ngày, dưới 10 ngày/tháng",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014 mục 4.2.1; EAN 2020. Không uống kèm thuốc cảm cũng chứa paracetamol."
+     }
+    ],
+    "dan_do": [
+     "Coi mình là 'người không hút thuốc', không thử lại dù một hơi; không để thuốc trong nhà, quán.",
+     "Tối đông khách: ra sau rửa mặt, uống nước, nhờ chồng hoặc nhân viên đứng quầy vài phút.",
+     "Lỡ hút thì gọi bác sĩ hoặc tổng đài 1800 6606 ngay, không đợi tới hẹn.",
+     "Ăn đủ bữa, đi bộ; cân mỗi tuần, đừng hút lại để giữ cân.",
+     "Đau đầu nhiều ngày trong tuần hoặc phải uống thuốc thường xuyên thì khám lại, đừng tự mua.",
+     "Tái khám khoảng tháng 6 và tháng 12; khám sớm nếu ho trên 2 tuần, khó thở, đau ngực (QĐ 162/2024; ICD-11 cho mốc 12 tháng)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Duyên ngừng varenicline sau 12 tuần. Tối giỗ đầu năm có khách mời thuốc, chị gọi tổng đài rồi ra về sớm, không hút. Tháng thứ 6 vẫn không hút; lần khám khi đã hơn 12 tháng kể từ điếu lỡ cũng vậy: thuyên giảm duy trì. Đau đầu còn thỉnh thoảng, không dùng thuốc hằng ngày. Bé Thóc ít khò khè hơn, quán cơm treo bảng không hút thuốc.",
+ "nhieu": [
+  "Chồng trả lời thay và khẳng định vợ không hút thuốc: tách riêng mới có bệnh sử thật.",
+  "Cơn ho, hồi hộp, hụt hơi sau gần gũi: dễ lái sang bệnh tim phổi hoặc lo âu; khám và ECG bình thường.",
+  "Đau đầu hằng ngày và hộp Panadol: dễ chỉ đổi thuốc giảm đau mà quên paracetamol ẩn trong thuốc cảm.",
+  "Dầu gió, kẹo bạc hà che mùi thuốc."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: phụ nữ trẻ, không đến vì thuốc lá, số điếu vừa phải nhưng điếu đầu trong 5 phút: vẫn phải hỏi thuốc lá ở mọi người bệnh (WHO 2024 khuyến cáo 1).",
+  "Thân nhân trả lời thay: mời ra ngoài lịch sự, hỏi riêng cả ở lượt tái khám.",
+  "Khởi phát sau quan hệ: hỏi ngay trước đó đã làm gì, rồi nhân đó hỏi kinh, thai và tránh thai.",
+  "Paracetamol kéo dài: cộng tổng liều mọi thuốc, xem vỉ, thử men gan.",
+  "Chỉ có xét nghiệm cơ bản: loại trừ bệnh tim phổi bằng bệnh sử, khám, SpO₂ khi đi bộ, ECG; nói rõ giới hạn khi không có hô hấp ký.",
+  "Lý do thật (sợ lây cho con) là đòn bẩy cai thuốc: trả lời đúng nỗi sợ và chỉ ra khói thuốc mới là thứ ảnh hưởng con.",
+  "Tái khám đỡ hoàn toàn: xác nhận cai, quyết định ngừng thuốc, phòng tái nghiện, vẫn hẹn xa."
+ ],
+ "diem_nho": [
+  "Phụ thuộc cao: Fagerström 7–10, hút trong 30 phút sau thức dậy, hút đêm, ≥ 20 điếu/ngày (GOLD 2026).",
+  "Thuốc đầu tay: varenicline, nicotin thay thế (đơn hoặc miếng dán + dạng nhanh), bupropion; luôn kèm tư vấn (WHO 2024 khuyến cáo 4, 8).",
+  "Varenicline: 0,5 mg × 1 (ngày 1–3), 0,5 mg × 2 (ngày 4–7), 1 mg × 2 đến tuần 12; có thể đến 6 tháng (QĐ 4235/2012; QĐ 2767/2023).",
+  "Người hút thuốc ≥ 35 tuổi: viên tránh thai kết hợp nhóm 3 (< 15 điếu) hoặc 4 (≥ 15 điếu) (US MEC 2024).",
+  "Paracetamol người lớn tối đa 4 g/ngày; dùng lặp lại > 4 g/ngày là quá liều (QĐ 361/2014; QĐ 3610/2015)."
+ ],
+ "nguon": [
+  "WHO 2024 – WHO clinical treatment guideline for tobacco cessation in adults – TL-0572 – khuyến cáo 1–4, 8; mục 1, 3.3.3, 3.3.4, 3.8; Glossary; Phụ lục 2.",
+  "USPSTF 2021 – Interventions for tobacco smoking cessation in adults – TL-0589 – khuyến cáo A, I; Clinician summary.",
+  "Canadian Task Force 2025 – Tobacco smoking cessation in adults – tltk-10000-ca (10 Tâm thần cơ bản) – Bảng 1, khuyến cáo thuốc lá điện tử.",
+  "BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp – TL-0131 – Bảng 9.4.",
+  "BYT – QĐ 2767/QĐ-BYT 2023, Hướng dẫn chẩn đoán và điều trị BPTNMT – TL-0125 – mục 2.1.2.",
+  "BYT – QĐ 2131/QĐ-BYT 2026, Hướng dẫn chẩn đoán và điều trị COPD – tltk-10000-ca (01 Hô hấp cấp tính) – mục sàng lọc, Bảng 0.1; điều trị không dùng thuốc.",
+  "GOLD 2026 – Global strategy for COPD – TL-0138 – mục đánh giá lệ thuộc nicotin, tư vấn, thuốc cai.",
+  "GINA 2026 – Global strategy for asthma management – TL-0137 – mục Cessation of smoking and environmental tobacco smoke.",
+  "WHO 2024 – ICD-11 CDDR – TL-0571 – 6C4A, đặc trưng lệ thuộc chất, 6C4x.21–23, hội chứng cai và ngộ độc nicotin.",
+  "BYT – Thông tư ICD-10 2026 – TL-0001 – mã F17.2.",
+  "US MEC 2024 – TL-0620 – Smoking (CHC, Cu-IUD, LNG-IUD, implant, POP); WHO MEC 2025 lần 6 – TL-0610.",
+  "BYT – QĐ 3610/QĐ-BYT 2015, Chẩn đoán và xử trí ngộ độc – TL-0035 – Ngộ độc paracetamol.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – TL-0286 – Hội chứng đau thắt lưng, mục 4.2.1.",
+  "EAN 2020 – Guideline on the management of medication overuse headache – TL-0473 – Box 1, khuyến cáo rút thuốc.",
+  "ESC 2024 – Chronic coronary syndromes – TL-0304 – Hình 4.",
+  "BYT 2024 – Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao (QĐ 162/2024) – TL-0123 – mục 1.1.",
+  "Nguồn bổ sung tự tìm: Fagerström Test for Nicotine Dependence (nội dung 6 câu trong SAP nghiên cứu NCT05206370) – https://cdn.clinicaltrials.gov/large-docs/70/NCT05206370/SAP_001.pdf",
+  "Nguồn bổ sung tự tìm: tổng đài tư vấn cai thuốc 1800 6606, Bệnh viện Bạch Mai – https://daibieunhandan.vn/tu-tong-dai-tu-van-den-hanh-trinh-ho-tro-nguoi-nghien-thuoc-la-10385560.html",
+  "Nguồn bổ sung tự tìm: Nghị quyết 173/2024/QH15 cấm thuốc lá điện tử, thuốc lá nung nóng từ 2025 – https://daibieunhandan.vn/cam-nhap-khau-su-dung-thuoc-la-dien-tu-thuoc-la-nung-nong-tu-nam-2025-10355796.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-23): viết mới theo đặc tả TT-0315. Đã đọc: TL-0572, TL-0589, Canadian Task Force 2025, TL-0131 Bảng 9.4, TL-0125 mục 2.1.2, QĐ 2131/2026, TL-0138, TL-0137, TL-0571, TL-0620, TL-0610, TL-0035, TL-0286, TL-0473, TL-0304 Hình 4, TL-0123 mục 1.1, TL-0001.",
+  "Lệch nguồn: thời gian nicotin thay thế và liều bupropion giữa QĐ 4235/2012 và QĐ 2767/2023, ghi cả hai theo mục sổ mâu thuẫn từ TT-0303. Kẹo nhai 2 mg hoặc 4 mg theo cùng mục sổ.",
+  "Thiếu trong tài liệu đã tải: xác nhận cai bằng CO/cotinin; liều nicotin chọn theo số điếu; cách giảm liều khi ngừng varenicline; lịch tái khám cụ thể (ca tự chọn 2–4 tuần tới tuần 12, rồi 6 và 12 tháng); giá và nguồn thuốc cai ở Việt Nam.",
+  "Sinh hiệu, xét nghiệm, điếu lỡ ở tuần 3 là chi tiết giả định của ca. Âm thanh: AT-TIM-BT-NL-01 (mạch 86 và 74), AT-PHOI-BT-NL-01. Không dùng ảnh da."
+ ]
+}
