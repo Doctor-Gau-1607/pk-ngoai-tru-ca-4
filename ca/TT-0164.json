@@ -1,0 +1,889 @@
+{
+ "ma_ca": "TT-0164",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-23)",
+ "benh": "TT_roi_loan_hoang_so",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn hoảng sợ",
+  "chan_doan_phai_loai_tru": [
+   "Hội chứng vành cấp",
+   "Cường giáp",
+   "Loạn nhịp"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Điều dưỡng",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi co mạch dùng kéo dài",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Thanh Nhàn",
+  "tuoi": 46,
+  "gioi": "Nữ",
+  "nghe": "Điều dưỡng khoa Thận nhân tạo của một bệnh viện tư, làm ca 5–13 giờ hoặc 13–21 giờ",
+  "can_nang": 55,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi 'chị Nhàn'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Gọn gàng, nói ngắn, hay xem giờ vì còn ca chiều. Quen tự xử lý, hay tự đoán bệnh bằng kiến thức nghề ('chắc huyết áp', 'chắc tiền mãn kinh'). Không muốn đồng nghiệp biết mình đi khám vì sợ bị coi là 'yếu bóng vía'. Được giải thích có lý lẽ thì hợp tác tốt.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: hỏi giá từng món, nói 'trong ví em còn chừng sáu trăm ngàn, còn phải sống tới ngày lãnh lương'; món vượt số đó thì xin bỏ hoặc để lần sau. Chỉ kể lý do thiếu tiền khi được hỏi nhẹ nhàng. Nghe giải thích xét nghiệm nào đổi quyết định thì đồng ý ngay.",
+  "nguoi_nha": "Chồng, anh Hậu, không đi cùng.",
+  "ten_nguoi_nha": "Anh Hậu (chồng)",
+  "ngoai_hinh": {
+   "da": "#e0ae8a",
+   "toc": "#201815",
+   "kieuToc": "buoc",
+   "ao": "#5f8fb0",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Tái khám theo giấy hẹn: đo lại huyết áp sau đợt chóng mặt",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (tim, giáp, tĩnh mạch đều phải gửi nơi khác)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 46 tuổi, điều dưỡng khoa Thận nhân tạo một bệnh viện tư, đến theo giấy hẹn. Phiếu khám 3 tuần trước tại phòng khám: chóng mặt, buồn nôn sau chuyến xe đường dài; HA 146/92, mạch 102; cho thuốc chống chóng mặt 5 ngày, hẹn đo lại huyết áp. Sinh hiệu hôm nay: mạch 92 l/p, HA 136/86 mmHg, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho chị Nhàn nằm viện theo dõi tim. ECG bình thường, hs-troponin rất thấp sau nặng ngực hơn 3 giờ (ESC 2023 ACS Hình 6) và người đến vì cơn hoảng sợ thường không cần nhập giường (NICE CG113 1.3.6). Chị nghỉ ca, tốn viện phí giữa lúc chỉ còn vài trăm nghìn, lộ chuyện với đồng nghiệp, ra viện vẫn chưa có tên bệnh và điều trị.",
+    "chuyen_tuyen": "Chuyển chị lên tim mạch hoặc nội tiết tuyến trên để làm siêu âm tim, Holter, siêu âm giáp. TSH bình thường đã loại nhiễm độc giáp (ATA 2016 mục B2), cơn khởi và dứt từ từ không gợi nhịp vào lại (ESC 2019 SVT mục 8). Chị mất ngày công và tiền, chưa được bỏ thuốc co mạch hay điều trị cơn, càng tin mình bị bệnh tim.",
+    "cap_cuu": "Gọi cấp cứu chuyển chị đi như một hội chứng vành cấp hoặc thuyên tắc phổi. Lúc khám chị ổn định, ECG bình thường, xác suất thuyên tắc phổi thấp và đạt đủ PERC nên không cần làm thêm (AHA/ACC 2026 PE Bảng 3). Chi phí cấp cứu và CT vượt xa khả năng, chị có thể bỏ về và không quay lại."
+   },
+   "loi_mo": "Dạ em chào bác sĩ. Em tới tái khám theo giấy hẹn, đo lại huyết áp thôi. Chiều em còn ca, bác sĩ coi giúp em lẹ lẹ, có cái gì tốn tiền thì nói giá trước giùm em nha.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "136/86",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Em tới theo giấy hẹn đo lại huyết áp. Ba tuần trước em đi khám vì chóng mặt, buồn nôn từ sau chuyến đi xe, đo được 146/92; uống thuốc chóng mặt 5 ngày chỉ đỡ chút.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến: tái khám theo hẹn"
+    },
+    {
+     "id": "con_dau",
+     "noi_dung": "Cơn đầu cách đây 6 tuần, trên xe giường nằm từ Quảng Trị vào lại Đồng Nai sau đám giỗ, khoảng 2 giờ sáng: tự nhiên nóng bừng, vã mồ hôi, buồn nôn, chỉ muốn đòi xuống xe. Em tưởng say xe, trúng gió, nhờ người ta cạo gió.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi chóng mặt bắt đầu từ lúc nào, trong hoàn cảnh nào, tả lại lần đầu.",
+     "k": 1,
+     "y": "Cơn đầu không báo trước, sau đi xa ngồi lâu"
+    },
+    {
+     "id": "cac_con",
+     "noi_dung": "Từ đó mỗi tuần 2–3 lần, chắc hơn chục lần: nóng bừng, vã mồ hôi, buồn nôn, lâng lâng, tê quanh miệng và hai bàn tay, nhìn mọi thứ xa xa như không thật, nặng nhẹ giữa ngực, tim nhanh hơn chút. Vài phút là lên đỉnh, 15–20 phút thì hết. Có khi đang ngồi ghi hồ sơ, có khi đang ngủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'còn chóng mặt không' thì đáp 'thỉnh thoảng'. Kể đủ khi được hỏi từng lúc bị thì trong người thấy gì, mấy lần, kéo dài bao lâu.",
+     "k": 1,
+     "y": "Đặc điểm cơn: thành cơn, nhiều triệu chứng, cả lúc nghỉ và ngủ"
+    },
+    {
+     "id": "cam_giac",
+     "noi_dung": "Lúc đó em không sợ chết gì hết, nhưng bứt rứt ghê lắm, như sắp có chuyện không ổn, phải bật dậy mở cửa, đi ra ngoài.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'chị có sợ không' thì đáp 'không, em có sợ gì đâu'. Chỉ tả khi hỏi lúc đó chị muốn làm gì, có thấy sắp xảy ra chuyện gì không.",
+     "k": 1,
+     "y": "Lo sợ, bất an trong cơn (không nêu sợ chết)"
+    },
+    {
+     "id": "ne_tranh",
+     "noi_dung": "Ngày nào em cũng canh coi có bị lại không, sợ nhất đang chạy máy cho bệnh nhân. Em nhờ bạn đứng máy chung, xin khỏi nhận ca lọc máu cấp cứu ban đêm, từ chối đi tập huấn TP.HCM vì phải ngồi xe, đi đâu cũng thủ chai dầu gió.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi từ khi bị đến giờ chị có thay đổi gì trong công việc, đi lại, có lo bị lại không.",
+     "k": 1,
+     "y": "Lo cơn tái phát và đổi hành vi hơn 1 tháng"
+    },
+    {
+     "id": "sang_nay",
+     "noi_dung": "Sáng nay khoảng 5 giờ đang ngủ bị một cơn, nặng ngực cỡ 20 phút rồi hết.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi lần gần nhất bị khi nào.",
+     "k": 1,
+     "y": "Thời điểm cơn gần nhất (quyết định cách dùng troponin)"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Leo ba tầng lầu, đỡ bệnh nhân lên giường không đau ngực, không mệt hơn. Ngủ đầu bằng được, không phù chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không liên quan gắng sức"
+    },
+    {
+     "id": "nhip",
+     "noi_dung": "Tim nhanh lên từ từ rồi chậm từ từ, đều, không kiểu 'cái bụp' chạy rồi tắt. Có lần đang trong khoa bạn gắn monitor: nhịp xoang 112, có sóng P đàng hoàng, huyết áp 158/96. Chưa ngất lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi và dứt từ từ, có ghi nhịp trong cơn"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Không sụt cân, không run tay, ngoài cơn không sợ nóng, không tiêu chảy, cổ không to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc cường giáp"
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "Xe đi mỗi chiều chừng 18 tiếng. Bắp chân không sưng đau, không ho ra máu, không mới mổ hay té ngã, chưa từng bị cục máu đông, không ung thư.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc thuyên tắc phổi (PERC)"
+    },
+    {
+     "id": "phu_khoa",
+     "noi_dung": "Kinh đều 28–30 ngày, không rong, kỳ cuối cách đây 10 ngày. Em đặt vòng đồng, không uống thuốc tránh thai hay nội tiết gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dùng estrogen, chưa mãn kinh"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Em viêm mũi dị ứng, phòng lạnh là nghẹt. Năm tháng nay em xịt xylometazolin 0,1% ngày năm sáu lần, nửa đêm cũng xịt, một lọ chừng một tuần.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' thì đáp 'em không uống gì'. Chỉ nói khi hỏi thuốc nhỏ, thuốc xịt, hoặc nghẹt mũi.",
+     "k": 1,
+     "y": "Thuốc co mạch mũi dùng kéo dài"
+    },
+    {
+     "id": "mui_ngung",
+     "noi_dung": "Chục ngày trước hết lọ, bận quá em chỉ rửa nước muối ba ngày, vẫn bị một cơn lúc đang ngủ. Nghẹt chịu không nổi nên mua lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi có lúc nào ngưng thuốc xịt chưa, lúc đó cơn có còn không.",
+     "k": 1,
+     "y": "Đã ngưng thử mà cơn vẫn xảy ra: thuốc không giải thích hết"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Thuốc chóng mặt hôm trước hết rồi. Đau lưng thì uống paracetamol, không thuốc nam, không thuốc cảm. Nhỏ bạn cùng khoa biểu uống nửa viên seduxen, em chưa uống; bác sĩ kê cho em ít viên được không?",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà thuốc; đề nghị xin benzodiazepin"
+    },
+    {
+     "id": "caphe",
+     "noi_dung": "Ca sáng em uống hai ly cà phê sữa đá lớn. Không rượu, không thuốc lá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Caffeine"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ngủ chừng 4–5 tiếng, ca đổi theo tuần; giờ hơi sợ đi ngủ vì bị lúc nửa đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thiếu ngủ, sợ ngủ vì cơn đêm"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Em vẫn đi làm, vẫn vui khi nói chuyện với con, chỉ mệt và khó chịu vì mấy cơn đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc trầm cảm"
+    },
+    {
+     "id": "tu_hai",
+     "noi_dung": "Không, em chưa bao giờ nghĩ tới chuyện chết hay tự làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hỏi an toàn: không có ý nghĩ tự hại"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Trước giờ chưa bị vậy. Mẹ em cao huyết áp; nhà không ai đột tử hay bệnh mạch vành sớm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Trong ví còn chừng 600 nghìn, mười ngày nữa mới có lương, còn phải chừa tiền mua thuốc. Ông xã đóng tiệm sửa xe hai tháng nay, em vừa đóng học phí cho con.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi được hỏi nhẹ nhàng về chi phí, hoặc khi bác sĩ đề nghị nhiều xét nghiệm.",
+     "k": 1,
+     "y": "Giới hạn chi phí: phải xếp ưu tiên"
+    },
+    {
+     "id": "nghi",
+     "noi_dung": "Em nghĩ do huyết áp hoặc tiền mãn kinh. Em không khám chỗ em làm vì không muốn khoa biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chị nghĩ mình bị gì.",
+     "k": 0,
+     "y": "Cách người bệnh tự giải thích"
+    },
+    {
+     "id": "dau_lung",
+     "noi_dung": "Dạo này đứng ca nhiều nên mỏi lưng, mỏi vai.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, ngồi mép ghế, hay nhìn đồng hồ. 55 kg, 156 cm, BMI 22,6. Da niêm hồng, không phù, không vã mồ hôi lúc khám.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi, không T3, không tiếng cọ.",
+     "k": 1,
+     "hien": "Mỏm tim khoang liên sườn V đường trung đòn trái. Tim đều, 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 136/86, tay trái 134/84 mmHg.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/84, mạch 88. Đứng 1 và 3 phút: 130/86, mạch 98. Không tụt huyết áp tư thế.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không âm thổi vùng giáp, không lồi mắt, tĩnh mạch cổ không nổi.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi hai bên đỏ sậm, phù nề, cuốn dưới to, ít dịch trong, không mủ. Họng không viêm.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Hai cẳng chân cân đối, không sưng, không đau khi bóp bắp chân, không nóng đỏ, không phù.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, không rung giật nhãn cầu, phối hợp vận động bình thường.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Định hướng tốt, khí sắc lo âu nhẹ, bận tâm sợ cơn tái phát; không hoang tưởng, ảo giác; không ý nghĩ tự sát.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 90 l/p, trục trung gian, PR 150 ms, QRS 86 ms, QTc 412 ms. Không sóng delta, không ST chênh, không sóng T bất thường, không sóng Q bệnh lý.",
+     "n": "ECG 12 chuyển đạo là thăm dò đầu tiên khi nghi hội chứng vành cấp, đọc trong 10 phút (ESC 2023 ACS mục 3.2, Hình 5) và là đánh giá chuẩn khi nghi nhịp nhanh trên thất, vốn có thể bị nhầm với rối loạn hoảng sợ (ESC 2019 SVT mục 8, Bảng 7)."
+    },
+    "trop": {
+     "v": "e",
+     "r": "Troponin T hs 3 ng/L (bách phân vị 99 < 14).",
+     "n": "Sáng nay có nặng ngực, cách lúc lấy máu hơn 3 giờ: một mẫu hs-cTn rất thấp đủ loại trừ theo nhánh rule-out; nếu đau mới dưới 3 giờ phải lấy mẫu thứ hai (ESC 2023 ACS mục 3.3, Hình 6). Ngưỡng 'rất thấp' tùy bộ thử, bảng ngưỡng không có trong tài liệu đã tải. Phụ nữ trung niên, triệu chứng ít điển hình không được bỏ bước này."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "TSH 1,4 mUI/L · FT4 14 pmol/L (bình thường).",
+     "n": "TSH là xét nghiệm sàng lọc đầu tiên; TSH bình thường loại trừ nhiễm độc giáp, trừ u tuyến yên tiết TSH hoặc kháng hormon (ATA 2016 mục B2)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 132 g/L, bạch cầu và tiểu cầu bình thường.",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 58,
+      "neu": 3.9,
+      "lym_pct": 33,
+      "lym": 2.2,
+      "mono_pct": 6,
+      "mono": 0.4,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.5,
+      "hgb": 132,
+      "hct": 0.4,
+      "mcv": 89,
+      "mch": 29.3,
+      "mchc": 330,
+      "rdw": 13.0,
+      "plt": 268
+     },
+     "n": "Thiếu máu là một nguyên nhân nhịp nhanh xoang; công thức máu nằm trong đánh giá chuẩn (ESC 2019 SVT Bảng 7, Bảng 10). Vẫn vừa số tiền chị có."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,4 mmol/L",
+     "n": "Hạ đường huyết có thể gây triệu chứng giống hoảng sợ (Canada 2014, chẩn đoán panic)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 4,0 · Cl 103 mmol/L",
+     "n": "Sinh hóa có trong đánh giá nhịp nhanh (ESC 2019 SVT Bảng 7); ở đây ECG bình thường, có thể để sau."
+    },
+    "ddimer": {
+     "v": "a",
+     "r": "D-dimer 290 µg/L FEU (ngưỡng < 500).",
+     "n": "Không cần: xác suất lâm sàng thấp và đạt đủ 8 tiêu chí PERC thì không làm thêm gì (AHA/ACC 2026 PE Bảng 3). ESC 2019 PE mục 4.3 lưu ý các nghiên cứu PERC có tỉ lệ PE thấp nên khó khái quát, vì vậy làm không bị trừ điểm; nhưng 250 nghìn này sẽ chiếm chỗ của xét nghiệm cần hơn."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Tim phổi bình thường.",
+     "n": "SpO₂ 98%, phổi nghe bình thường, đau không theo nhịp thở: phim ít đổi quyết định, tốn thêm 100 nghìn."
+    },
+    "echo": {
+     "v": "a",
+     "r": "(Nếu gửi nơi khác) EF 65%, van tim và thất bình thường.",
+     "thay_the": "ecg",
+     "n": "Phòng khám không có siêu âm. ESC 2019 SVT Bảng 7 xếp siêu âm tim vào đánh giá chuẩn khi nghi nhịp nhanh trên thất; hiện chưa có dữ kiện nghi SVT nên chỉ gửi khi có cơn vào lại, ECG hoặc khám bất thường."
+    },
+    "holter_ecg": {
+     "v": "a",
+     "r": "Nhịp xoang, tần số tăng và giảm từ từ, không rối loạn nhịp.",
+     "n": "Holter là tùy chọn (ESC 2019 SVT Bảng 7). Cơn khởi và dứt từ từ, đã thấy nhịp xoang trong cơn: để dành, làm khi có cơn tim đều nhanh bắt đầu và dừng đột ngột."
+    },
+    "holter_ha": {
+     "v": "n",
+     "r": "HA trung bình 24 giờ 126/80 mmHg.",
+     "n": "Không cần lúc này: ngưng thuốc co mạch rồi đo HA tại nhà trước, rẻ hơn (ngưỡng tại nhà ≥ 135/85, ESH 2023 Bảng 4)."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 4,8 · LDL-C 2,8 · HDL-C 1,3 · TG 1,5 mmol/L",
+     "n": "Có ích cho nguy cơ tim mạch lâu dài, không đổi quyết định hôm nay; để khi đủ tiền hoặc dùng BHYT."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "Đặt vòng, kinh đều, kỳ cuối 10 ngày trước; thử cũng được trước khi dùng thuốc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ thể không điển hình (không nêu sợ chết, nổi triệu chứng cơ thể, giống say xe, trúng gió, bốc hỏa)",
+     "ok": 1,
+     "n": "Cơn hoảng sợ: đợt sợ hoặc khó chịu dữ dội lên đỉnh trong vài phút với ≥ 4/13 triệu chứng; rối loạn cần cơn không báo trước tái diễn và ≥ 1 tháng lo cơn tái phát hoặc đổi hành vi (Canada 2014 Bảng 11, 12; ICD-11 6B01). Chị có 8 triệu chứng, cơn lúc ngủ, né tránh 6 tuần. ICD-10 mã F41.0."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Không liên quan gắng sức, ECG bình thường, hs-troponin rất thấp; HEART = 1 (chỉ điểm tuổi), nhóm thấp 0–3 (Backus 2013). Phụ nữ trung niên vẫn phải loại trừ thật; khó thở, đau thượng vị, tay, cổ, hàm là triệu chứng tương đương (ESC 2023 ACS mục 3.1.1)."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Không sụt cân, run, bướu giáp; TSH, FT4 bình thường (ATA 2016 mục B2)."
+    },
+    {
+     "t": "Loạn nhịp (nhịp nhanh trên thất, rung nhĩ)",
+     "n": "Khởi và dứt từ từ, đều; monitor trong cơn thấy nhịp xoang; ECG không sóng delta, không PR ngắn. Cơn đột ngột bật – tắt mới gợi nhịp vào lại (ESC 2019 SVT mục 8)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Cơn đầu sau 18 giờ ngồi/nằm xe (bất động khi đi xe là yếu tố nguy cơ yếu, ESC 2019 PE). Geneva sửa đổi 3 điểm do mạch 75–94 (thấp), Wells 0; đạt đủ PERC: tuổi < 50, mạch < 100, SpO₂ ≥ 95%, không ho máu, không estrogen, chưa từng huyết khối, không sưng một chân, không mổ/chấn thương (AHA/ACC 2026 PE Bảng 3). Cơn tái diễn 6 tuần, giữa cơn bình thường cũng không hợp."
+    },
+    {
+     "t": "Rối loạn lo âu do thuốc/chất (xylometazolin, caffeine) đơn thuần",
+     "n": "Thuốc thông mũi, caffeine có thể liên quan cơn hoảng sợ (Canada 2014), nhưng ngưng xịt 3 ngày vẫn có cơn và đã thành vòng lo sợ – né tránh. Là yếu tố làm nặng, phải bỏ, rồi đánh giá lại."
+    },
+    {
+     "t": "Tăng huyết áp",
+     "n": "146/92 lần trước, 136/86 hôm nay khi đang xịt co mạch; chưa đủ để kết luận. Đo HA tại nhà sau ngưng thuốc (ESH 2023 Bảng 4, Bảng 20)."
+    },
+    {
+     "t": "Trầm cảm đi kèm",
+     "n": "Gặp 35–40% người rối loạn hoảng sợ (Canada 2014); chị không giảm khí sắc hay mất hứng thú, không ý nghĩ tự hại, vẫn theo dõi."
+    },
+    {
+     "t": "Cơn bốc hỏa tiền mãn kinh",
+     "n": "Kinh còn đều, không bốc hỏa ngoài cơn; tiêu chuẩn tiền mãn kinh không có trong tài liệu dùng cho ca này."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi kỹ cơn: lần đầu, tần số, thời gian lên đỉnh, triệu chứng đi kèm, gắng sức, khởi – dứt, lo cơn tái phát, né tránh; rà thuốc xịt, thuốc tự dùng, cà phê",
+     "v": "c",
+     "n": "NICE CG113 1.3.2 (tiền sử, tự dùng thuốc); Canada 2014 đánh giá ban đầu gồm thuốc không kê đơn, rượu, caffeine."
+    },
+    {
+     "t": "Hỏi thẳng, kín về trầm cảm và ý nghĩ chết, tự hại",
+     "v": "c",
+     "n": "Người rối loạn lo âu cần được đánh giá nguy cơ tự sát rõ ràng, kể cả khi không trầm cảm (Canada 2014, Comorbidity); kiểm trầm cảm đi kèm (NICE 1.3.4)."
+    },
+    {
+     "t": "Giải thích: triệu chứng là thật, do hệ thần kinh tự chủ bị kích hoạt thành cơn; tim, giáp đã kiểm; nói tên 'rối loạn hoảng sợ', đưa tờ thông tin; hứa giữ riêng tư",
+     "v": "c",
+     "n": "Giải thích cơ chế triệu chứng và lo âu trước khi điều trị, đưa tài liệu (WFSBP 2022, General principles; NICE 1.3.6)."
+    },
+    {
+     "t": "Ngưng xylometazolin; rửa mũi nước muối sinh lý; điều trị viêm mũi dị ứng bằng corticoid xịt mũi",
+     "v": "c",
+     "n": "Co mạch mũi chỉ dùng ngắn: ví dụ 3 ngày (QĐ 5643/2015, Viêm mũi xoang mục 4.2.1), không quá 5 ngày (ARIA-EAACI 2024–2025), 3–5 ngày (AAO-HNS 2015); dùng kéo dài gây viêm mũi do thuốc (EPOS 2020 mục 6.1.10). Gây co mạch, tăng HA phụ thuộc liều (ESH 2023 Bảng 20); thận trọng khi HA cao, bệnh tim (AAO-HNS Chảy máu cam 2020). Thay bằng nước muối, corticoid xịt (AHA/ACC 2025 Bảng 11; ARIA). Bỏ ngay hay giảm dần: không có quy trình trong tài liệu; ARIA chấp nhận dùng ngắn khi mới bắt đầu corticoid xịt."
+    },
+    {
+     "t": "Sertralin 25 mg mỗi sáng 7 ngày, rồi 50 mg/ngày (hoặc SSRI khác)",
+     "v": "c",
+     "n": "SSRI đầu tay (mhGAP 2023 ANX1; WFSBP 2022 Bảng 9; NICE 1.3.25). Khởi liều thấp, tăng chậm (NICE 1.3.27); một số người, gồm người Đông Á, khởi nửa liều hoặc ít hơn (WFSBP tr. 86). Mốc 25 mg × 7 ngày là quyết định biên tập."
+    },
+    {
+     "t": "Dặn về thuốc: vài ngày đầu có thể bồn chồn hơn, buồn nôn; vài tuần mới có tác dụng; uống đều, không tự ngưng; giảm ham muốn thì báo",
+     "v": "c",
+     "n": "NICE CG113 1.3.23, 1.3.24, 1.3.30; WFSBP 2022 (SSRIs)."
+    },
+    {
+     "t": "Liệu pháp nhận thức hành vi ngắn: tự học có hướng dẫn hoặc trực tuyến hợp ca kíp và túi tiền, kèm đối mặt dần với việc đang né",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2 (khuyến cáo mạnh), ANX3 (nhiều hình thức); NICE 1.3.9, 1.3.12; Canada 2014: CBT 6–7 buổi hiệu quả như 12–14, phơi nhiễm cảm giác cơ thể có ích."
+    },
+    {
+     "t": "Trả lời đề nghị xin seduxen: không kê benzodiazepin, hoặc chỉ ghép ngắn tối đa 3–7 ngày lúc khởi SSRI khi cơn quá nặng; không dùng đều, không xin thuốc tủ khoa",
+     "v": "c",
+     "n": "mhGAP ANX6: không khuyến cáo, cấp cứu lo âu nặng chỉ 3–7 ngày; NICE 1.3.20 không kê. WFSBP 2022 Bảng 9 và Canada 2014 cho phép ghép vài tuần đầu. Hai cách đều đúng ở mức ngắn hạn; không kê thận trọng hơn vì chị chạy máy lọc máu cần tỉnh táo, thuốc gây an thần, lệ thuộc (Canada 2014)."
+    },
+    {
+     "t": "Hẹn tái khám tuần 2, 4, 6, 12; đi cấp cứu khi đau ngực khi gắng sức hoặc kéo dài, ngất, khó thở liên tục, ho ra máu, sưng đau một chân, tim đều nhanh bật – tắt, có ý nghĩ tự hại",
+     "v": "c",
+     "n": "Lịch xem lại 2, 4, 6, 12 tuần (NICE 1.3.41). Dấu hiệu báo động theo nhóm bệnh đã loại trừ (ESC 2023 ACS; ESC 2019 SVT mục 8; AHA/ACC 2026 PE mục 3.1.1)."
+    },
+    {
+     "t": "Đo HA tại nhà/tại khoa lúc nghỉ sau khi ngưng thuốc xịt, mang sổ khi tái khám",
+     "v": "a",
+     "n": "Ngưỡng HA tại nhà ≥ 135/85 mmHg (ESH 2023 Bảng 4)."
+    },
+    {
+     "t": "Thư giãn/chánh niệm, vận động đều, giảm cà phê, ngủ bù hợp ca",
+     "v": "a",
+     "n": "mhGAP 2023 ANX4, ANX5; NICE 1.3.11. Mức giảm caffeine cụ thể không có trong tài liệu."
+    },
+    {
+     "t": "Chỉ CBT, chưa dùng SSRI",
+     "v": "a",
+     "n": "Chấp nhận nếu chị chọn (NICE 1.3.12; mhGAP ANX2); phối hợp với thuốc hơn CBT đơn thuần (WFSBP 2022 Bảng 9)."
+    },
+    {
+     "t": "Kê benzodiazepin uống đều hằng ngày nhiều tuần",
+     "v": "w",
+     "n": "Kết quả dài hạn kém (NICE 1.3.20; mhGAP ANX6), nguy cơ lệ thuộc (Canada 2014)."
+    },
+    {
+     "t": "Kê propranolol để 'trị hồi hộp' thay điều trị",
+     "v": "w",
+     "n": "WFSBP 2022 Bảng 9: propranolol không hiệu quả trong rối loạn hoảng sợ. QĐ 2058/2020 Bài 22 nêu cho lo âu lan tỏa, bệnh khác."
+    },
+    {
+     "t": "Cho thuốc hạ áp ngay",
+     "v": "w",
+     "n": "HA 136/86 dưới ngưỡng phòng khám 140/90 và đang chịu thuốc co mạch (ESH 2023 Bảng 4, Bảng 20)."
+    },
+    {
+     "t": "Bảo 'không có bệnh gì, do yếu bóng vía', cho về",
+     "v": "w",
+     "n": "Bỏ sót bệnh điều trị được; chẩn đoán phải được nêu và giải thích (NICE 1.3.6; WFSBP General principles)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ (F41.0; ICD-11 6B01), biểu hiện không điển hình, mức vừa (đánh giá lâm sàng), khởi phát sau chuyến xe dài",
+     "Yếu tố làm nặng: xylometazolin xịt kéo dài (kèm viêm mũi dị ứng, nghi viêm mũi do thuốc), cà phê, thiếu ngủ do ca kíp",
+     "Đã loại trừ: hội chứng vành cấp, cường giáp, loạn nhịp, thuyên tắc phổi; không trầm cảm kèm, không ý nghĩ tự hại",
+     "Huyết áp cao-bình thường cần theo dõi sau ngưng thuốc co mạch"
+    ],
+    "phan_tich_chan_doan": [
+     "Người bệnh chỉ đến 'đo huyết áp theo hẹn'. Phải hỏi ngược từ chẩn đoán cũ: chóng mặt đó từng cơn hay liên tục, lần đầu lúc nào, trong cơn còn gì, từ đó thay đổi gì. Sau đó mới đến thuốc (hỏi riêng thuốc nhỏ, xịt), cà phê, ngủ, khí sắc, an toàn.",
+     "Vì sao không điển hình: không sợ chết, không than hồi hộp đầu tiên; cơn mang vỏ say xe, trúng gió, bốc hỏa. 'Trúng gió' là cách gọi văn hóa của người Việt cho cơn kiểu hoảng sợ (ICD-11, Culture-related features). Sợ chết chỉ là 1 trong 13 triệu chứng; bất an, phải bật dậy là phần 'sợ' cần hỏi ra.",
+     "Thuốc xịt co mạch góp phần thế nào: tài liệu đã tải không có bằng chứng trực tiếp xylometazolin xịt mũi gây hồi hộp; chỉ có thuốc thông mũi có thể liên quan cơn hoảng sợ (Canada 2014, Panic disorder) và làm tăng huyết áp phụ thuộc liều (ESH 2023 Bảng 20). Vì vậy coi là yếu tố làm nặng cần bỏ, không coi là nguyên nhân đủ.",
+     "Loại trừ theo thứ tự nguy hiểm: ECG + hs-troponin (vành cấp), Geneva/Wells + PERC (thuyên tắc phổi, không tốn tiền), ECG + kiểu khởi – dứt (loạn nhịp), TSH (giáp).",
+     "Chỉ có 600 nghìn và còn phải mua thuốc: ECG 50 + troponin 150 + TSH 180 = 380 nghìn là ba món đổi quyết định; thêm công thức máu 50 nghìn còn chừa được tiền thuốc. D-dimer (250 nghìn) thay được bằng PERC; Holter, mỡ máu, phim phổi để sau; không có siêu âm thì dựa vào khám và ECG."
+    ],
+    "phan_tich_xu_tri": [
+     "Cơn tái diễn 6 tuần, đã ảnh hưởng việc làm: khởi SSRI kèm CBT ngắn (mhGAP 2023 ANX1, ANX2; WFSBP 2022 Bảng 9). Chọn sertralin vì mhGAP ghi nhận sertralin, escitalopram có thể hiệu quả nhất, ít tác dụng phụ.",
+     "Bỏ thuốc co mạch là điều trị thật, không phải lời dặn phụ: giảm tải giao cảm và huyết áp; corticoid xịt mũi giải quyết lý do phải xịt.",
+     "Về nhà, tái khám: không cần nhập viện hay chuyên khoa cho cơn hoảng sợ (NICE 1.3.6); chuyển khi đã hai can thiệp mà còn triệu chứng đáng kể (NICE 1.3.35) hoặc có nguy cơ tự hại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "25 mg (½ viên) × 1 lần/ngày trong 7 ngày, sau đó 50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn",
+      "so_ngay": "14 ngày (đến hẹn tuần 2)",
+      "ghi_chu": "SSRI đầu tay (mhGAP 2023 ANX1; NICE CG113 1.3.25); khoảng liều 50–200 mg (WFSBP 2022 Bảng 7; QĐ 2058 Bài 22 mục 4.3, bài lo âu lan tỏa vì QĐ không có bài hoảng sợ). Khởi nửa liều (WFSBP tr. 86)."
+     },
+     {
+      "thuoc": "Fluticasone propionat xịt mũi",
+      "ham_luong": "50 µg/nhát",
+      "lieu": "2 nhát mỗi bên mũi × 1 lần/ngày (200 µg/ngày); đỡ thì giảm còn 1 nhát mỗi bên",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Mỗi sáng",
+      "so_ngay": "30 ngày",
+      "ghi_chu": "ARIA-EAACI 2024–2025 khuyên corticoid xịt, ưu tiên fluticasone. Liều người lớn không có trong tài liệu đã tải; nguồn bổ sung tự tìm: nhãn thuốc trên DailyMed (NLM, Hoa Kỳ), mục 2.1."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "Dung dịch đẳng trương",
+      "lieu": "Rửa mỗi bên",
+      "duong": "Rửa mũi",
+      "thoi_diem": "2 lần/ngày và khi nghẹt",
+      "so_ngay": "30 ngày",
+      "ghi_chu": "Thay thuốc co mạch (AHA/ACC 2025 Bảng 11; QĐ 5643/2015, Viêm mũi xoang mục 4.2.1 và Ngạt mũi mục 5). Số lần là quyết định biên tập."
+     }
+    ],
+    "dan_do": [
+     "Ngưng xịt xylometazolin; vài ngày đầu nghẹt hơn, rửa muối, xịt corticoid đều.",
+     "Khi lên cơn: ngồi xuống, nhớ đây là cơn hoảng sợ đã được kiểm tra, thở chậm, chờ qua đỉnh; đừng chạy tránh.",
+     "Uống sertralin đều; khó chịu vài ngày đầu thì gọi, đừng tự bỏ.",
+     "Bớt cà phê, giữ giờ ngủ theo ca; không uống seduxen xin của bạn.",
+     "Đi cấp cứu ngay nếu: đau ngực khi gắng sức hoặc không hết, ngất, khó thở liên tục, ho ra máu, sưng đau một chân, tim nhanh đều bật – tắt, có ý nghĩ tự làm hại mình.",
+     "Tái khám sau 2 tuần, rồi tuần 4, 6, 12 (NICE CG113 2011 mục 1.3.41)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tái khám tuần 12 sau khi khởi điều trị (đã đến đúng hẹn tuần 2, 4, 6; sertralin 50 mg/ngày từ ngày thứ 8). Sinh hiệu: mạch 74 l/p, HA 118/76 mmHg, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chị lên chuyên khoa tâm thần và tim mạch để 'xác nhận đã khỏi'. NICE CG113 (1.3.35) đề nghị chuyển khi đã hai can thiệp mà còn triệu chứng đáng kể, còn chị đã hết cơn. Chị mất ngày công, tốn thêm xét nghiệm, lo mình còn bệnh nặng và có thể bỏ theo dõi, bỏ thuốc.",
+    "nhap_vien": "Cho chị nhập viện để làm bộ kiểm tra tim và giáp trước khi ngưng thuốc. Chị không có triệu chứng, mạch 74, HA 118/76; các tài liệu về rối loạn hoảng sợ dùng cho ca không yêu cầu xét nghiệm này để xác nhận khỏi. Chị tốn viện phí, nghỉ ca và nỗi sợ bệnh tim có cớ quay lại."
+   },
+   "loi_mo": "Chào bác sĩ, em khỏe lại rồi. Hơn tháng nay không bị cơn nào hết. Em tính xin ngưng thuốc luôn, được không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "118/76",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "tong",
+     "noi_dung": "Từ tuần thứ 6 tới nay em không bị cơn nào. Ngủ được 6–7 tiếng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không còn cơn 6 tuần"
+    },
+    {
+     "id": "hanh_vi",
+     "noi_dung": "Em nhận lại ca cấp cứu, đứng máy một mình được, tháng trước ngồi xe khách đi TP.HCM tập huấn, không cần dầu gió nữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết né tránh, phục hồi chức năng"
+    },
+    {
+     "id": "cbt",
+     "noi_dung": "Em làm đủ bài tự học 6 buổi; giờ thấy tim nhanh một chút thì biết là gì, không canh nữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hoàn thành CBT, hết lo chờ đợi"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Sertralin 50 mg uống mỗi sáng, lỡ quên đúng một lần. Tuần đầu buồn nôn, hết rồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ và dung nạp"
+    },
+    {
+     "id": "ham_muon",
+     "noi_dung": "Chuyện vợ chồng thì có hơi giảm hứng, cũng chịu được.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng, không phán xét, về tác dụng phụ kể cả chuyện vợ chồng.",
+     "k": 1,
+     "y": "Tác dụng phụ tình dục"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Bỏ xylometazolin từ tuần đầu, giờ mũi thoáng; phòng lạnh quá thì em xịt corticoid vài hôm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã bỏ thuốc co mạch"
+    },
+    {
+     "id": "ha",
+     "noi_dung": "Ở khoa em đo lúc nghỉ toàn 115–120 trên 75–78.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "HA tại nơi làm bình thường"
+    },
+    {
+     "id": "muon_ngung",
+     "noi_dung": "Em khỏi rồi, ngưng thuốc luôn cho đỡ tốn được không bác sĩ?",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Muốn ngưng sớm vì chi phí"
+    },
+    {
+     "id": "xet_nghiem",
+     "noi_dung": "Có cần làm lại điện tim, tuyến giáp, hay đi siêu âm tim cho chắc là khỏi không?",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ hỏi còn băn khoăn gì.",
+     "k": 0,
+     "y": "Hỏi về xét nghiệm lại"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Không, em không buồn chán, không hề có ý nghĩ làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hỏi lại an toàn: không có"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Ông xã chạy xe công nghệ rồi, đỡ hơn chút.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, thoải mái, không còn nhìn đồng hồ liên tục. 55 kg.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi hồng, cuốn dưới không phù, thông thoáng hai bên.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Khí sắc bình thường, không lo chờ cơn, không né tránh, không ý nghĩ tự sát.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 74 l/p, bình thường.",
+     "n": "Hết cơn, không triệu chứng mới, ECG trước bình thường: làm lại không đổi quyết định."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH 1,5 mUI/L · FT4 14 pmol/L",
+     "n": "TSH bình thường 12 tuần trước đã loại nhiễm độc giáp (ATA 2016 mục B2); không có triệu chứng mới."
+    },
+    "trop": {
+     "v": "n",
+     "r": "3 ng/L",
+     "n": "Không đau ngực: không có chỉ định (ESC 2023 ACS chỉ đo khi nghi hội chứng vành cấp)."
+    },
+    "echo": {
+     "v": "a",
+     "r": "(Nếu gửi nơi khác) Bình thường.",
+     "thay_the": "ecg",
+     "n": "Không cần để xác nhận khỏi; chỉ làm khi có dấu hiệu tim mới."
+    },
+    "holter_ecg": {
+     "v": "n",
+     "r": "Bình thường.",
+     "n": "Không có cơn để ghi, không gợi nhịp vào lại (ESC 2019 SVT mục 8)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ đã thuyên giảm hoàn toàn khi đang điều trị (tuần 12)",
+     "ok": 1,
+     "n": "Không cơn 6 tuần, hết lo chờ cơn và né tránh, làm việc, đi lại như cũ; tức là các thành phần chẩn đoán (Canada 2014 Bảng 12) đều đã hết. Đây là thuyên giảm đang dùng thuốc, chưa phải ngưng được."
+    },
+    {
+     "t": "Cần mở lại đánh giá tim, giáp, loạn nhịp",
+     "n": "Không: không triệu chứng mới, khám bình thường, mạch 74. Chỉ mở lại khi có đau ngực gắng sức, ngất, cơn bật – tắt, sụt cân, run (ESC 2023 ACS; ESC 2019 SVT mục 8; ATA 2016)."
+    },
+    {
+     "t": "Tăng huyết áp",
+     "n": "118/76 và số đo tại nơi làm bình thường sau bỏ thuốc co mạch: không đủ chẩn đoán (ESH 2023 Bảng 4)."
+    },
+    {
+     "t": "Trầm cảm đi kèm",
+     "n": "Không; vẫn hỏi lại mỗi lần khám khi còn dùng thuốc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận thuyên giảm bằng tiêu chí: số cơn, lo chờ cơn, né tránh, làm việc – đi lại, mạch HA, khí sắc và ý nghĩ tự hại",
+     "v": "c",
+     "n": "Đánh giá ở cuối tuần 12 rồi quyết định tiếp tục hay đổi (NICE CG113 1.3.42); theo dõi kết quả bằng thang tự điền nếu có (1.3.45)."
+    },
+    {
+     "t": "Tiếp tục sertralin 50 mg, chưa ngưng: ít nhất 6 tháng (NICE, mhGAP) hoặc 6–12 tháng (WFSBP) hoặc 12–24 tháng (Canada 2014), rồi mới giảm dần",
+     "v": "c",
+     "n": "NICE 1.3.27: ≥ 6 tháng sau đạt liều tối ưu; mhGAP ANX1: ≥ 6 tháng sau thuyên giảm; WFSBP tr. 86: 6–12 tháng; Canada: 12–24 tháng. Khác nhau do mốc tính, năm, bối cảnh; ngưng sớm dễ tái phát."
+    },
+    {
+     "t": "Dặn kế hoạch ngưng sau này: giảm từ từ dưới theo dõi, không bỏ ngang; biết triệu chứng ngưng thuốc (chóng mặt, tê, buồn nôn, mất ngủ)",
+     "v": "c",
+     "n": "NICE 1.3.30–1.3.33; CBT quanh lúc giảm thuốc giúp giảm tái phát (Canada 2014)."
+    },
+    {
+     "t": "Giải thích không cần làm lại ECG, TSH, troponin, siêu âm để 'chứng minh khỏi'; nêu khi nào cần khám và xét nghiệm lại",
+     "v": "c",
+     "n": "Khỏi được xác định bằng lâm sàng; TSH bình thường đã loại nhiễm độc giáp (ATA 2016 mục B2); ECG ghi lại khi có triệu chứng mới (ESC 2023 ACS; ESC 2019 SVT mục 8). Các tài liệu hoảng sợ dùng cho ca không nêu xét nghiệm lại định kỳ."
+    },
+    {
+     "t": "Kế hoạch phòng tái phát: giữ bài CBT, tiếp tục đối mặt, giữ ngủ, bớt cà phê; cơn trở lại thì tái khám sớm, không tự uống thuốc",
+     "v": "c",
+     "n": "Lợi ích CBT duy trì lâu (Canada 2014); mhGAP ANX4, ANX5."
+    },
+    {
+     "t": "Không dùng lại thuốc co mạch mũi kéo dài; nghẹt mũi thì rửa muối, corticoid xịt",
+     "v": "c",
+     "n": "QĐ 5643/2015 mục 4.2.1; ARIA-EAACI 2024–2025 (≤ 5 ngày); AHA/ACC 2025 Bảng 11."
+    },
+    {
+     "t": "Hỏi riêng tác dụng phụ (kể cả tình dục), bàn cách xử trí nếu gây khó chịu, tránh tự bỏ thuốc",
+     "v": "c",
+     "n": "Rối loạn tình dục là tác dụng phụ gây bỏ thuốc (WFSBP 2022, SSRIs; Canada 2014). Cách xử trí cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tái khám mỗi 8–12 tuần khi còn dùng thuốc; kê thuốc generic, dùng BHYT để đỡ chi phí",
+     "v": "c",
+     "n": "NICE 1.3.43. BHYT tùy nơi đăng ký, không dẫn nguồn."
+    },
+    {
+     "t": "Đo HA thỉnh thoảng; làm mỡ máu, đường máu theo khám sức khỏe của cơ quan",
+     "v": "a",
+     "n": "Chăm sóc chung; lịch cụ thể không có trong tài liệu dùng cho ca."
+    },
+    {
+     "t": "Ngưng sertralin ngay vì đã hết cơn",
+     "v": "w",
+     "n": "Trái mọi mốc duy trì nêu trên; nguy cơ triệu chứng ngưng thuốc và tái phát (NICE 1.3.27, 1.3.30)."
+    },
+    {
+     "t": "Kê benzodiazepin để dành dùng khi cần",
+     "v": "w",
+     "n": "NICE 1.3.20 không kê; mhGAP ANX6 chỉ cho cấp cứu lo âu nặng, 3–7 ngày; người đã hết cơn không có chỉ định."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ (F41.0) thuyên giảm hoàn toàn ở tuần 12, đang dùng sertralin 50 mg và đã xong CBT",
+     "Đã bỏ được thuốc co mạch mũi; viêm mũi dị ứng ổn",
+     "Huyết áp bình thường; không dấu hiệu bệnh tim, giáp; không ý nghĩ tự hại"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo đúng những gì đã hỏng ở lượt đầu: số cơn, nỗi canh chờ, việc đang né (ca đêm, đứng máy một mình, xe khách), giấc ngủ. 'Hết cơn' mà còn né tránh thì chưa phải khỏi.",
+     "Xét nghiệm lại không làm chẩn đoán khỏi chắc hơn; chỉ tốn tiền và nuôi nỗi sợ bệnh tim.",
+     "Huyết áp 146/92 → 136/86 → 118/76 đi cùng việc bỏ thuốc co mạch và hết cơn: không dán nhãn tăng huyết áp từ số đo lúc bị kích hoạt."
+    ],
+    "phan_tich_xu_tri": [
+     "Khỏi triệu chứng không đồng nghĩa ngưng thuốc ngay: nêu các mốc duy trì của bốn nguồn, thống nhất với chị mốc đánh giá ngưng sớm nhất sau 6 tháng ổn định.",
+     "Đáp lại chuyện tiền bằng cách rẻ mà đúng: một thuốc, không xét nghiệm thừa, tái khám thưa dần."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn",
+      "so_ngay": "Cấp theo đợt 8–12 tuần; tổng thời gian xem ghi chú (ít nhất 6 tháng)",
+      "ghi_chu": "Thời gian: ≥ 6 tháng (NICE CG113 2011 mục 1.3.27; mhGAP 2023 ANX1) hoặc 6–12 tháng (WFSBP 2022 tr. 86) hoặc 12–24 tháng (Canada 2014). Giảm dần khi ngưng (NICE CG113 2011 mục 1.3.30)."
+     },
+     {
+      "thuoc": "Fluticasone propionat xịt mũi",
+      "ham_luong": "50 µg/nhát",
+      "lieu": "1–2 nhát mỗi bên mũi × 1 lần/ngày (tối đa 200 µg/ngày)",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Đợt nghẹt mũi",
+      "so_ngay": "Theo đợt",
+      "ghi_chu": "Thay thuốc co mạch (ARIA-EAACI 2024–2025; AHA/ACC 2025 Bảng 11). Liều duy trì và tối đa: nhãn thuốc DailyMed mục 2.1 (nguồn bổ sung tự tìm)."
+     }
+    ],
+    "dan_do": [
+     "Uống đều, không tự ngưng dù đã khỏe; muốn ngưng thì cùng bác sĩ giảm dần.",
+     "Một cơn lẻ không có nghĩa là thất bại: dùng bài đã tập; cơn tái diễn hoặc lại né tránh thì tái khám sớm.",
+     "Không xịt thuốc co mạch quá vài ngày.",
+     "Đi cấp cứu nếu đau ngực khi gắng sức, ngất, khó thở, tim nhanh bật – tắt, hoặc có ý nghĩ tự làm hại mình.",
+     "Tái khám sau 8–12 tuần (NICE CG113 2011 mục 1.3.43)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị bỏ thuốc xịt co mạch ngay tuần đầu, uống sertralin đều; tuần 6 hết cơn, tuần 12 đứng ca cấp cứu và đi xe khách bình thường. Chị uống tiếp thêm 9 tháng, giảm dần trong 6 tuần, không tái phát khi theo dõi 3 tháng sau ngưng.",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm: dễ bỏ luôn troponin hoặc ngược lại chỉ định cả bộ. Xếp theo 'kết quả nào đổi quyết định': ECG, troponin, TSH; PERC thay D-dimer.",
+  "Đến 'đo huyết áp theo hẹn': dễ đo xong, chỉnh huyết áp rồi cho về, bỏ sót cơn hoảng sợ.",
+  "Điều dưỡng tự chẩn đoán (huyết áp, tiền mãn kinh) và xin seduxen: dễ xuôi theo vì 'người trong nghề'."
+ ],
+ "bai_hoc_bien": [
+  "Hẹn tái khám là dịp mở lại chẩn đoán cũ, không chỉ đo lại con số.",
+  "Không sợ chết vẫn có thể là hoảng sợ: hỏi cảm giác bất an, việc phải làm lúc lên cơn, hành vi né tránh.",
+  "Thuốc nhỏ mũi là thuốc: phải hỏi riêng; là yếu tố làm nặng chứ chưa chắc là nguyên nhân.",
+  "Sau chuyến xe dài: chấm xác suất và PERC trước khi nghĩ đến D-dimer.",
+  "Khỏi rồi vẫn cần đủ thời gian duy trì; không cần xét nghiệm lại để chứng minh khỏi."
+ ],
+ "diem_nho": [
+  "Rối loạn hoảng sợ: cơn không báo trước tái diễn + ≥ 1 tháng lo tái phát hoặc đổi hành vi (Canada 2014 Bảng 12).",
+  "Đầu tay: SSRI và CBT ngắn (mhGAP 2023 ANX1, ANX2); không benzodiazepin đều đặn (ANX6; NICE 1.3.20).",
+  "Xem lại tuần 2, 4, 6, 12 (NICE 1.3.41).",
+  "PERC: chỉ dùng khi xác suất thuyên tắc phổi đã thấp (AHA/ACC 2026 PE Bảng 3)."
+ ],
+ "nguon": [
+  "ICD-11 CDDR, WHO 2024 (TL-0571) – 6B01 Panic disorder, gồm Culture-related features.",
+  "Thông tư mã hóa ICD-10 2026 (TL-0001) – F41.0.",
+  "NICE CG113 2011, bản cập nhật (TL-0598) – 1.3.2, 1.3.4, 1.3.6, 1.3.9–1.3.12, 1.3.20, 1.3.23–1.3.33, 1.3.35, 1.3.41–1.3.45.",
+  "mhGAP guideline, WHO 2023 (TL-0573) – ANX1–ANX6.",
+  "WFSBP 2022 phần I (TL-0587) – General principles, Bảng 7, Dosing/Duration tr. 86, SSRIs, Bảng 9.",
+  "Canada 2014 Anxiety guidelines (TL-0596) – Baseline assessment, Comorbidity, Bảng 11, 12, phần Panic disorder.",
+  "QĐ 2058/QĐ-BYT 2020 (TL-0443) – Bài 22 mục 4.3 (không có bài riêng rối loạn hoảng sợ).",
+  "ESC 2023 ACS (TL-0069) – mục 3.1.1, 3.2, 3.3, Hình 5, Hình 6.",
+  "HEART score, Backus 2013 (TL-0110) – Bảng 1.",
+  "ESC 2019 SVT (TL-0687) – mục 8, Bảng 7, Bảng 10.",
+  "ATA 2016 Hyperthyroidism (TL-0324) – mục B2.",
+  "AHA/ACC 2026 Acute PE (TL-0045) – mục 3.1.1, Bảng 3.",
+  "ESC 2019 Acute PE (TL-0089) – yếu tố nguy cơ, mục 4.3, Bảng 5.",
+  "ESH 2023 (TL-0312) – Bảng 4, Bảng 20; AHA/ACC 2025 Hypertension (TL-0297) – Bảng 11.",
+  "QĐ 5643/QĐ-BYT 2015 Tai mũi họng – Viêm mũi xoang mục 4.2.1, Ngạt mũi mục 5.",
+  "Nguồn bổ sung tự tìm: nhãn Fluticasone propionate nasal spray, DailyMed (NLM) mục 2.1 – https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d9a521b-8314-437c-8c9f-f6188f1134fe",
+  "ARIA-EAACI 2024–2025 phần I (TL-0546); EPOS 2020 (TL-0087) mục 6.1.10; AAO-HNS Adult Sinusitis 2015 (TL-0157); AAO-HNS Nosebleed 2020 (TL-0562)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23. Đã đọc: TL-0571 6B01; TL-0598 1.3; TL-0573 ANX1–ANX6; TL-0587 Bảng 7, 9, Dosing; TL-0596 Baseline, Bảng 11–13, Panic; TL-0443 Bài 22; TL-0069 mục 3, Hình 5–6; TL-0110; TL-0687 mục 8, Bảng 7, 10; TL-0324 B2; TL-0045 3.1, Bảng 3; TL-0089; TL-0312; TL-0297; QĐ 5643; TL-0546; TL-0087; TL-0157; TL-0562.",
+  "Không có trong tài liệu đã tải: tác dụng gây hồi hộp trực tiếp của xylometazolin (chỉ có: thuốc thông mũi liên quan cơn hoảng sợ, tăng HA); quy trình cai thuốc co mạch; mốc liều 25 mg × 7 ngày; liều fluticasone cho viêm mũi dị ứng (đã bổ sung từ nhãn DailyMed); ngưỡng hs-cTn 'rất thấp' theo bộ thử; tiêu chuẩn tiền mãn kinh.",
+  "Theo sổ mâu thuẫn: benzodiazepin trong hoảng sợ, SSRI/CBT (TT-0177), thời gian dùng SSRI (TT-0192), thuốc co mạch mũi."
+ ]
+}
