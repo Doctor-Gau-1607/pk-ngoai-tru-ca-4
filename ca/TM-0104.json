@@ -1,0 +1,488 @@
+{
+ "ma_ca": "TM-0104",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TM_viem_tai_giua_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm tai giữa cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm xương chũm",
+   "Zona tai"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu",
+  "thuoc_dang_dung": "NSAID tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Tô Ngọc Khuê",
+  "tuoi": 0.83,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 9,
+  "chieu_cao": 73,
+  "xung_ho": "Bé gái 10 tháng, mới bập bẹ, chưa nói được; khóc khi bị đặt nằm và khi soi tai, nín khi được bế đứng. Mẹ (chị Trang, 30 tuổi, kế toán công ty may) bế bé, xưng 'em', gọi con là 'bé Khuê' hoặc 'con', gọi bác sĩ là 'bác sĩ'; bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Chị Trang nói rành mạch, hay mở điện thoại xem giờ và tin nhắn công ty. Công ty đang khóa sổ cuối năm, ba tối liền chị thức khuya làm trên máy tính. Thương con nhưng sốt ruột, muốn một cách 'cho mau hết'. Được giải thích bằng con số, dấu hiệu cụ thể thì chịu nghe.",
+  "kieu_nhieu": "Đòi truyền dịch: chị xin truyền ngay câu đầu và nhắc lại khi khám xong ('truyền một chai cho mai bé khỏe'). Đổ cho 'em ngồi máy tính khuya, ôm bé coi màn hình nên bé bị nóng'. Chuyện gác bình cho bé nằm bú lúc chị làm việc và chuyện cần giấy nghỉ chăm con ốm chị không tự kể. Hỏi liều thuốc đã cho thì trả lời ngay, không giấu.",
+  "nguoi_nha": "Mẹ bé, chị Trang, đi một mình; bố đi làm ca, bà ngoại ở nhà đang bị zona. Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bé chỉ ê a, khóc.",
+  "ten_nguoi_nha": "Mẹ bé (chị Trang)",
+  "ngoai_hinh": {
+   "da": "#f4d0b0",
+   "toc": "#23170f",
+   "kieuToc": "tre",
+   "ao": "#f3d27a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "khoc",
+   "nguoiNha": {
+    "da": "#e9bb95",
+    "toc": "#1e140e",
+    "kieuToc": "buoc",
+    "ao": "#5f8f7a",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "met"
+   }
+  }
+ },
+ "ly_do_kham": "Sốt, quấy khóc đêm, bú ít",
+ "khoa_cls": {
+  "nhom": [
+   "xn"
+  ],
+  "loi_bao": "Cơ sở không có xét nghiệm nào (máu, nước tiểu, vi sinh) nên cũng không có X-quang, CT, nội soi."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Tô Ngọc Khuê, gái, 10 tháng, 9 kg, mẹ bế đến lúc 8 giờ sáng vì sốt từ sáng hôm qua, đêm quấy khóc, bú ít. Sinh hiệu: nhiệt nách 38,2 °C, mạch 132 l/p, nhịp thở 36 l/p, SpO₂ 98% khí trời, chưa đo huyết áp. Bé tỉnh, đang được mẹ bế đứng.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Giữ bé Khuê nằm lại phòng khám chờ hết sốt không thêm được gì: soi tai đã đủ chẩn đoán (AAP 2013 KAS 1A, tr. e969) và hạ sốt sau thuốc không cho biết bệnh nặng hay nhẹ (NICE NG143 mục 1.4.8). Theo dõi của viêm tai không nặng là theo dõi tại nhà có hẹn 48–72 giờ (AAP KAS 3C, tr. e975). Mẹ sốt ruột chờ, càng tin phải truyền mới khỏi, còn chuyện liều ibuprofen, bú nằm và giấy nghỉ vẫn chưa được giải quyết.",
+    "nhap_vien": "Nhập viện để truyền dịch: bé còn bú, ướt 5 tã, khóc có nước mắt, trong khi đường tĩnh mạch dành cho mất nước nặng (WHO 2013 mục 5.2.1, tr. 129) và truyền không chữa viêm tai. Bé chịu đau do đặt kim, ngủ chung phòng trẻ bệnh khác, mẹ tốn thêm tiền và ngày công. Bé lại đang phơi nhiễm VZV từ bà, nằm viện nhiều ngày có thể mang thủy đậu vào khoa nhi nếu phát bệnh (ủ bệnh 10–23 ngày theo QĐ 4416, 10–21 ngày theo CDC 2024).",
+    "chuyen_tuyen": "Chuyển tuyến khi bé chỉ viêm tai một bên không nặng là quá mức: chỉ chuyển khi nhiễm trùng toàn thân nặng hoặc nghi biến chứng như viêm xương chũm, viêm màng não, liệt mặt (NICE NG91 khuyến cáo 1.1.14). Mẹ bế con sốt đi xa, chờ đông, mất cả ngày; bé chậm được giảm đau đúng liều và ở nhà dễ tiếp tục uống ibuprofen dồn liều."
+   },
+   "loi_mo": "Bác sĩ ơi, bé nhà em sốt từ hôm qua, đêm khóc hoài, bú ít hẳn. Bác sĩ truyền cho bé chai nước cho mau hạ sốt đi ạ.",
+   "sinh_hieu": {
+    "mach": 132,
+    "ha": "Không đo",
+    "nhiet": "38,2",
+    "nhip_tho": 36,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé sốt từ sáng hôm qua, tối qua quấy khóc nhiều, bú ít. Mẹ muốn bác sĩ truyền nước cho mau khỏi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sáng qua đo nách 38,3 °C, cao nhất 38,6 °C lúc chiều tối (đo trước khi cho thuốc). Chưa lần nào tới 39 °C. Nhà đo bằng nhiệt kế điện tử.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi sốt từ bao giờ, cao nhất bao nhiêu, đo cách nào, đo trước hay sau thuốc.",
+     "k": 1,
+     "y": "Sốt đỉnh dưới 39 °C"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Sổ mũi trong, nghẹt mũi 4 ngày nay, sáng ho vài tiếng. Anh trai 4 tuổi đi mẫu giáo đang sổ mũi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ho, sổ mũi, nghẹt mũi, trong nhà ai đang bệnh.",
+     "k": 1,
+     "y": "Nhiễm hô hấp trên đi trước"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Từ khoảng 10 giờ đêm qua bé hay đưa tay kéo, dụi tai PHẢI, đặt nằm thì khóc, thức dậy 2 lần, bế đứng lên thì nín và ngủ lại. Không thấy chảy nước hay mủ tai.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bé có kéo, dụi tai, khóc khi nằm, đêm ngủ thế nào, có chảy tai không.",
+     "k": 1,
+     "y": "Đau tai mới (khoảng 10 giờ), còn dỗ được, chưa chảy tai"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bé vẫn tỉnh, hạ sốt thì chơi, cười, bò lấy đồ chơi. Không co giật, không nôn, không tiêu chảy, không nổi ban, không sưng đỏ sau tai, không méo miệng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bé có li bì, co giật, nôn, nổi ban, sưng sau tai, méo miệng không.",
+     "k": 1,
+     "y": "Không có dấu biến chứng"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú sữa công thức được khoảng hai phần ba mọi ngày, ăn được nửa chén cháo. 24 giờ qua ướt 5 tã, khóc có nước mắt.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bú, ăn, số tã ướt, khóc có nước mắt không.",
+     "k": 1,
+     "y": "Bú giảm nhưng chưa mất nước"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Sáng qua mẹ mua chai ibuprofen siro 100 mg/5 mL ở nhà thuốc. Mỗi lần cho 5 mL (100 mg), thấy nóng là cho, cách khoảng 4–5 giờ, 24 giờ qua 5 lần; lần cuối lúc 3 giờ sáng. Chưa uống kháng sinh, chưa nhỏ gì vào tai, không thuốc nào khác.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đã cho uống thuốc gì, mỗi lần bao nhiêu mL, mấy giờ một lần, lần cuối khi nào, hoặc bảo mẹ đưa chai thuốc.",
+     "k": 1,
+     "y": "Ibuprofen tự mua, quá liều"
+    },
+    {
+     "id": "may_tinh",
+     "noi_dung": "Ba tối nay mẹ ngồi máy tính tới 1–2 giờ sáng để quyết toán, bé thức theo, mẹ ôm cho coi màn hình. Mẹ đoán 'chắc ngồi máy tính lâu, bé ở cạnh bị nóng nên sốt'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi trước khi bệnh có gì khác thường, mấy hôm nay sinh hoạt ra sao.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Mẹ gán nguyên nhân cho ngồi máy tính lâu"
+    },
+    {
+     "id": "gac_binh",
+     "noi_dung": "Mấy tối đó, để rảnh tay gõ máy, mẹ đặt bé nằm ngửa cạnh bàn, gác bình sữa lên khăn cuộn cho bé tự bú tới khi ngủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bé bú ở tư thế nào, ai cầm bình, hoặc hỏi kỹ lúc mẹ làm việc thì bé bú, ngủ ra sao.",
+     "k": 0,
+     "y": "Bú bình nằm ngửa – yếu tố nguy cơ"
+    },
+    {
+     "id": "ba_zona",
+     "noi_dung": "Ban ngày bà ngoại trông bé. Bà nổi zona một vệt ở hông trái 5 ngày nay, còn mụn nước chưa đóng vảy hết, vẫn bế bé.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ai chăm bé, trong nhà có ai đang bệnh, nổi mụn nước, hoặc hỏi về thủy đậu, zona.",
+     "k": 1,
+     "y": "Bé phơi nhiễm VZV từ zona của bà"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng 3 kg; từ 4 tháng chủ yếu bú sữa công thức; tiêm chủng mở rộng đúng lịch, chưa tiêm phế cầu, cúm. Chưa viêm tai lần nào, chưa mắc và chưa tiêm thủy đậu, không dị ứng thuốc, 30 ngày qua không dùng kháng sinh, mắt không đỏ ghèn.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi tiền sử sinh, tiêm chủng, viêm tai, thủy đậu, dị ứng, kháng sinh gần đây.",
+     "k": 1,
+     "y": "Lần đầu viêm tai, không dùng amoxicillin gần đây, chưa từng thủy đậu"
+    },
+    {
+     "id": "khoi_thuoc",
+     "noi_dung": "Bố hút thuốc, thường hút ngoài hiên, trời mưa thì hút trong phòng khách.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi trong nhà có ai hút thuốc.",
+     "k": 0,
+     "y": "Khói thuốc thụ động"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Công ty đang khóa sổ, bà ngoại bị zona nên không trông được bé. Mẹ phải nghỉ chăm con và cần giấy chứng nhận nghỉ việc hưởng BHXH nộp phòng nhân sự. Mẹ xin truyền nước vì nghĩ truyền xong mai bé khỏe để đi làm lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự nói. Chỉ lộ khi bác sĩ hỏi chị lo nhất điều gì, mong gì ở buổi khám, hoặc hỏi chuyện đi làm và ai trông bé.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật: xin giấy nghỉ chăm con ốm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, được bế đứng thì nín, nhìn theo đèn, cười khi được trêu, với lấy đồ chơi. Da hồng, niêm mạc ẩm, khóc có nước mắt, mắt không trũng, nếp véo da mất nhanh, mao mạch đổ đầy dưới 2 giây, chi ấm. Không vẻ nhiễm độc. Cân nặng 9 kg.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Tai phải: ống tai sạch, không phù nề, không mụn nước; màng nhĩ đỏ, đục, phồng mức vừa, mất tam giác sáng, kém di động khi soi có bơm hơi, không thủng, không chảy dịch. Tai trái: màng nhĩ xám hồng, còn tam giác sáng, di động tốt. Hai vành tai không đỏ, không mụn nước, không vết trợt; kéo vành tai, ấn nắp tai không làm bé đau tăng. Mũi nhiều dịch nhầy trong đục, niêm mạc sung huyết. Họng hơi đỏ, không mụn nước, không giả mạc.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Rãnh sau tai hai bên còn nguyên, không sưng, đỏ, phập phều; vành tai không bị đẩy ra trước; ấn vùng xương chũm bé không khóc thêm. Khi khóc mặt cân đối, hai mắt nhắm kín, miệng không méo. Vài hạch cổ nhỏ, mềm, di động. Cổ mềm.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nhìn theo, quay đầu theo tiếng gọi. Thóp trước phẳng, không phồng, không trũng. Trương lực cơ bình thường, tay chân cử động đều.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không mụn nước, không chấm xuất huyết ở mặt, da đầu, thân mình, tay chân.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt không đỏ, không ghèn mủ.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 9 kg, chiều dài 73 cm.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 132 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 132 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 36 l/p, không co lõm lồng ngực, không phập phồng cánh mũi, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 36 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không to, ấn không khóc thêm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "nhi_luong": {
+     "v": "a",
+     "r": "Tai phải: đồ thị phẳng, không có đỉnh. Tai trái: có đỉnh bình thường.",
+     "n": "Không bắt buộc: soi tai có bơm hơi đã thấy màng nhĩ phồng, kém di động, đủ chẩn đoán (AAP 2013 KAS 1A, 1C, tr. e969–e970). Đo nhĩ lượng chỉ là cách khác để xác nhận có dịch tai giữa."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tai giữa cấp tai phải, không nặng, chưa biến chứng, ở nhũ nhi 10 tháng",
+     "ok": 1,
+     "n": "Màng nhĩ phải phồng vừa, đỏ, kém di động (AAP 2013 KAS 1A, 1C, tr. e969–e970; QĐ 5643/2015, Viêm tai giữa cấp trẻ em mục 3.1.1, tr. 210–211). Không nặng: sốt dưới 39 °C, đau nhẹ còn dỗ được, mới khoảng 10 giờ (dưới 48 giờ), một bên, không chảy mủ (AAP 2013 KAS 3A, 3C và Table 4, tr. e974–e976)."
+    },
+    {
+     "t": "Viêm xương chũm cấp",
+     "n": "Rãnh sau tai nguyên, không sưng đỏ, không phập phều, vành tai không bị đẩy ra trước (QĐ 5643, Viêm xương chũm cấp tính trẻ em mục 3.1.1, tr. 195; WHO 2013 Pocket book mục 6.7.1, tr. 182). Vẫn dặn quay lại ngay nếu sưng sau tai."
+    },
+    {
+     "t": "Zona tai (hội chứng Ramsay Hunt)",
+     "n": "Không mụn nước ở vành tai, ống tai, màng nhĩ, không liệt mặt (QĐ 5643, Viêm tai giữa cấp mục 3.2, tr. 212; QĐ 4416/2023, Bệnh Zona mục 2.4, zona tai và zona hạch gối). Zona là VZV tiềm ẩn tái hoạt ở người đã nhiễm (QĐ 4416, Bệnh Zona mục 1.1, 1.3); bé chưa từng thủy đậu nên zona của bà gây nguy cơ lây THỦY ĐẬU, không phải giải thích cho đau tai này."
+    },
+    {
+     "t": "Viêm ống tai ngoài hoặc nhọt ống tai",
+     "n": "Ống tai sạch, không phù nề; kéo vành tai, ấn nắp tai không đau tăng (QĐ 5643, Viêm xương chũm mục 3.2c, tr. 196; Viêm tai giữa cấp mục 3.2, tr. 212) và nhìn rõ màng nhĩ phồng."
+    },
+    {
+     "t": "Viêm tai giữa ứ dịch",
+     "n": "Ứ dịch là có dịch tai giữa nhưng KHÔNG có dấu hiệu nhiễm cấp (AAP 2013, phần định nghĩa, tr. e966). Bé sốt, đau tai, màng nhĩ đỏ phồng nên là viêm cấp."
+    },
+    {
+     "t": "Viêm màng não",
+     "n": "Tỉnh, cười, thóp phẳng, cổ mềm, không ban xuất huyết, không co giật, mao mạch dưới 2 giây (NICE NG143 2021 mục 1.2.18–1.2.19). Ở nhũ nhi dấu kinh điển có thể vắng (mục 1.2.20) nên phải hẹn khám lại và dặn dấu nguy hiểm."
+    },
+    {
+     "t": "Viêm mũi họng – V.A do virus đơn thuần (sốt siêu vi)",
+     "n": "Có sổ mũi trước đó, nhưng màng nhĩ phải phồng đỏ cho thấy đã có viêm tai giữa cấp đi kèm, không thể dừng ở 'cảm'."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Theo dõi chờ 48–72 giờ: chỉ giảm đau, hạ sốt, hẹn khám lại chắc chắn (có thể kèm đơn kháng sinh dự phòng) HOẶC cho uống amoxicillin ngay",
+     "v": "c",
+     "n": "Trẻ 6–23 tháng, một bên, không nặng: kê kháng sinh hoặc theo dõi sát đều được, cùng gia đình quyết (AAP 2013 KAS 3C và Table 4, tr. e975–e976; Italian Consensus 2025 khuyến cáo 1.3, 1.5: theo dõi chờ khi một bên, nhẹ và khám lại được trong 72 giờ; NICE NG91 2018 khuyến cáo 1.1.8–1.1.10: không kê hoặc kê đơn dự phòng dùng nếu sau 3 ngày không đỡ; WHO AWaRe 2022 tr. 42). QĐ 5643 mục 4.1, 4.3.3 (tr. 212–214) dùng kháng sinh cho viêm tai giữa cấp. Hai cách đều đúng; khác nhau vì QĐ 5643 (2015) không phân mức nặng, còn các hướng dẫn kia dựa trên bằng chứng nhiều trẻ không nặng tự khỏi. Nếu cho uống ngay: 80–90 mg/kg/ngày (AAP, Italian, AWaRe) hoặc NICE Table 1 liều thấp hơn."
+    },
+    {
+     "t": "Giảm đau, hạ sốt bằng MỘT thuốc đúng liều theo cân nặng: paracetamol 10–15 mg/kg/lần hoặc ibuprofen 5–10 mg/kg/lần",
+     "v": "c",
+     "n": "Giảm đau phải làm dù có hay không dùng kháng sinh (AAP 2013 KAS 2 và Table 3, tr. e973; NICE NG91 khuyến cáo 1.1.4). 9 kg: paracetamol 90–135 mg, AWaRe 2022 (tr. 39) dải 6–<10 kg là 100 mg mỗi 6 giờ, không quá 60 mg/kg/24 giờ = 540 mg (QĐ 3312/2015, Co giật do sốt mục 4.1); hoặc ibuprofen 45–90 mg (bé trên 3 tháng), AWaRe 50 mg mỗi 8 giờ, tối đa 40 mg/kg/ngày = 360 mg (WHO 2013, Phụ lục 2, tr. 365)."
+    },
+    {
+     "t": "Chỉnh ngay cách dùng ibuprofen tự mua: giải thích đang quá liều, ngưng cách cho 'thấy nóng là cho', ghi giờ từng liều",
+     "v": "c",
+     "n": "100 mg/lần = 11,1 mg/kg; 5 lần/24 giờ = 500 mg ≈ 56 mg/kg/ngày, vượt tối đa 40 mg/kg/ngày (WHO 2013, Phụ lục 2, tr. 365). Ibuprofen có thể gây viêm dạ dày như các NSAID khác (WHO 2013 mục 10.3, tr. 305). Không dùng đồng thời hai thuốc hạ sốt (NICE NG143 mục 1.6.6)."
+    },
+    {
+     "t": "Không truyền dịch; cho bú và uống thường xuyên, chia nhỏ cữ; dạy mẹ nhận dấu mất nước",
+     "v": "c",
+     "n": "Bé còn bú hai phần ba, ướt 5 tã, khóc có nước mắt, mao mạch dưới 2 giây: không mất nước. Đường tĩnh mạch dành cho mất nước nặng (WHO 2013 mục 5.2.1, tr. 129); tại nhà cho uống, bú thường xuyên và theo dõi dấu mất nước (NICE NG143 mục 1.2.16, 1.7.2)."
+    },
+    {
+     "t": "Cấp giấy chứng nhận nghỉ việc hưởng BHXH (chăm con ốm) cho mẹ sau khi khám con, ghi đúng sự thật",
+     "v": "c",
+     "n": "Mẫu số 07 Phụ lục II, do cơ sở khám bệnh nơi khám cấp (TT 25/2025/TT-BYT Điều 10 khoản 1, 3), phù hợp phạm vi chuyên môn và tình trạng người bệnh (Điều 3 khoản 1). Ngày bắt đầu là ngày khám (nguồn bổ sung tự tìm về cách ghi mẫu), tối đa 30 ngày một lần cấp. Con dưới 3 tuổi: mỗi cha, mẹ hưởng tối đa 20 ngày làm việc/con/năm (Luật BHXH 2024, Điều 44). Số ngày ghi theo tình trạng bé, ví dụ tới ngày hẹn khám lại; con số cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bảo vệ bé khỏi nguồn lây VZV từ bà: che kín vùng zona, bà không bế bé tới khi mụn nước đóng vảy hết; theo dõi thủy đậu tới 23 ngày sau lần tiếp xúc cuối",
+     "v": "c",
+     "n": "VZV lây qua nước bọt, lây trực tiếp từ tổn thương da (QĐ 4416, Bệnh Zona mục 1.3). Sau phơi nhiễm với ban thủy đậu hoặc zona, thủy đậu xuất hiện sau 10–21 ngày, thường 14–16 ngày (CDC 2024, Clinical overview of chickenpox); QĐ 4416 (Bệnh Thủy đậu mục 2.1) ghi khoảng 14 ngày (10–23 ngày). Dặn theo dõi theo mốc dài hơn là 23 ngày."
+    },
+    {
+     "t": "Dừng gác bình cho bé nằm bú (bế đầu cao khi bú), rửa mũi nước muối sinh lý, không hút thuốc gần bé, bàn tiêm phế cầu và cúm",
+     "v": "c",
+     "n": "Tránh bú bình nằm ngửa có thể giảm viêm tai (AAP 2013, tr. e989, chưa thành khuyến cáo chính thức vì bằng chứng hạn chế), tránh khói thuốc (KAS 6D, tr. e988), tiêm phế cầu và cúm (KAS 6A, 6B, tr. e987); làm loãng dịch mũi bằng nước muối sinh lý (QĐ 5643, Viêm mũi xoang trẻ em mục 4.2.1). Lịch tiêm ở Việt Nam: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn khám lại sau 48–72 giờ (sớm hơn nếu nặng lên), dặn rõ dấu hiệu phải quay lại ngay",
+     "v": "c",
+     "n": "Theo dõi sát phải có cơ chế khám lại và bắt đầu kháng sinh nếu nặng lên hoặc không đỡ trong 48–72 giờ (AAP 2013 KAS 3C, 4C, tr. e975, e980); quay lại ngay nếu nặng nhanh, mệt nhiều (NICE NG91 khuyến cáo 1.1.9–1.1.12)."
+    },
+    {
+     "t": "Amoxicillin liều thấp theo NICE (125 mg × 3 lần/ngày, 5–7 ngày)",
+     "v": "a",
+     "n": "NICE NG91 2018 Table 1 (tr. 9) cho 1–11 tháng; 375 mg/ngày ≈ 42 mg/kg/ngày, thấp hơn 80–90 mg/kg/ngày mà AAP 2013 (tr. e983), Italian 2025 (khuyến cáo 3.2) và AWaRe 2022 (tr. 39) dùng làm đầu tay để bao phủ phế cầu giảm nhạy cảm. Chấp nhận, không phải lựa chọn ưu tiên."
+    },
+    {
+     "t": "Không để mẹ tự mua thuốc nhỏ tai: không nhỏ gì, hoặc bác sĩ tự kê thuốc nhỏ tai tại chỗ khi đã thấy màng nhĩ chưa thủng",
+     "v": "c",
+     "n": "QĐ 5643/2015 mục 4.3.1 (tr. 213): thuốc nhỏ tai giảm sung huyết tại chỗ khi màng nhĩ chưa thủng. NICE NG91 2018 khuyến cáo 1.1.5 chỉ cân nhắc thuốc nhỏ tai tê – giảm đau khi chưa kê kháng sinh uống ngay; AAP 2013 (Table 3, tr. e973) ghi thuốc tê chỉ thêm lợi ích ngắn ở trẻ trên 5 tuổi. Hai cách đều đúng; khác nhau vì hướng dẫn quốc tế đòi bằng chứng cao hơn. Không thay được thuốc giảm đau đường uống."
+    },
+    {
+     "t": "Chích rạch màng nhĩ hoặc thêm corticoid kháng viêm ngay lượt này",
+     "v": "a",
+     "n": "QĐ 5643 mục 4.3.1 (tr. 213) nêu chích rạch cho trẻ nhỏ viêm tai có sốt, nôn, tiêu chảy hoặc màng nhĩ căng phồng; mục 4.3.3 (tr. 214) nêu corticoid. AAP 2013 (Table 3, tr. e973) coi chích rạch là thủ thuật cần kỹ năng, có nguy cơ. Bé mới đau, phồng vừa, không nặng nên không cần."
+    },
+    {
+     "t": "Truyền dịch theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Không mất nước, không có chỉ định đường tĩnh mạch (WHO 2013 mục 5.2.1); truyền không chữa viêm tai, bé chịu đau, mẹ tốn tiền và tin rằng lần sau sốt phải truyền."
+    },
+    {
+     "t": "Kê kháng histamin, thuốc co mạch mũi, thuốc ho",
+     "v": "w",
+     "n": "Kháng histamin, thuốc thông mũi không giúp viêm tai giữa (NICE NG91 khuyến cáo 1.1.6); thận trọng ở trẻ dưới 2 tuổi (QĐ 5643, Viêm mũi xoang trẻ em mục 4.2.1)."
+    },
+    {
+     "t": "Cho về theo dõi mà không hẹn khám lại, không dặn dấu hiệu nguy hiểm",
+     "v": "w",
+     "n": "Không kháng sinh chỉ an toàn khi có cơ chế theo dõi và khám lại (AAP 2013 KAS 3C, tr. e975; Italian 2025 khuyến cáo 1.5)."
+    },
+    {
+     "t": "Cứ cho tiếp ibuprofen như mẹ đang cho, hoặc cho thêm paracetamol uống cùng lúc",
+     "v": "w",
+     "n": "Liều đang cho vượt 40 mg/kg/ngày (WHO 2013, tr. 365); không dùng đồng thời hai thuốc hạ sốt (NICE NG143 mục 1.6.6)."
+    },
+    {
+     "t": "Amoxicillin–clavulanat hoặc kháng sinh tiêm ngay từ đầu",
+     "v": "w",
+     "n": "Không dùng amoxicillin trong 30 ngày, không viêm kết mạc mủ: amoxicillin là thuốc đầu tay (AAP 2013 KAS 4A, 4B, tr. e980; AWaRe 2022 tr. 39 xếp amoxicillin–clavulanat là lựa chọn hai). Đường tiêm không hơn đường uống (Italian 2025 khuyến cáo 9)."
+    },
+    {
+     "t": "Cho aspirin để hạ sốt",
+     "v": "h",
+     "n": "Aspirin liên quan hội chứng Reye, phải tránh ở trẻ nhỏ, nhất là khi có nguy cơ thủy đậu (WHO 2013 mục 10.3, tr. 306)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tai giữa cấp tai phải, không nặng (sốt dưới 39 °C, đau nhẹ, dưới 48 giờ, không chảy mủ), chưa biến chứng, bé 10 tháng",
+     "Sau nhiễm hô hấp trên lây từ anh; yếu tố thêm: bú bình nằm ngửa, khói thuốc, tuổi nhỏ",
+     "Đã loại: viêm xương chũm, zona tai; chưa dấu màng não; chưa mất nước",
+     "Vấn đề đi kèm: ibuprofen tự mua quá liều; phơi nhiễm VZV từ bà; mẹ cần giấy nghỉ chăm con"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm: (1) sốt: đỉnh, giờ, thuốc đã cho (đòi xem chai); (2) hô hấp, đau tai (bé kéo tai, khóc khi nằm, đêm thức); (3) dấu nguy hiểm, bú, tã ướt; (4) ai chăm bé, trong nhà ai bệnh; (5) khám toàn trạng, soi CẢ HAI tai, sờ sau tai, mặt, cổ, thóp; (6) hỏi mẹ lo gì, cần gì.",
+     "Vì sao là viêm tai giữa cấp: màng nhĩ phồng vừa là đủ tiêu chuẩn (AAP 2013 KAS 1A, tr. e969), kèm kém di động chứng tỏ có dịch tai giữa (KAS 1C). Ở trẻ chưa nói, đau tai biểu hiện bằng kéo, dụi tai, quấy, đổi giấc ngủ (AAP 2013, tr. e970). Đừng dừng ở sổ mũi: sốt ở nhũ nhi mà chưa soi tai là khám chưa xong.",
+     "Vì sao xếp không nặng: nặng khi đau tai vừa–nặng, đau từ 48 giờ hoặc sốt từ 39 °C (AAP 2013 KAS 3A, tr. e974). Bé 38,6 °C đỉnh, đau khoảng 10 giờ, dỗ được. Nhiệt 38,2 °C lúc khám đo sau ibuprofen; đáp ứng với hạ sốt không giúp phân biệt nặng – nhẹ (NICE NG143 mục 1.4.8) nên phải hỏi nhiệt đỉnh.",
+     "Vì sao không phải viêm xương chũm: rãnh sau tai nguyên, không sưng, vành tai không đẩy ra trước (QĐ 5643, Viêm xương chũm mục 3.1.1, tr. 195). Vì sao không phải zona tai: không mụn nước, không liệt mặt (QĐ 5643 mục 3.2, tr. 212); bé chưa từng thủy đậu.",
+     "Lời mẹ 'ngồi máy tính lâu nên bé nóng' không giải thích được màng nhĩ phồng. Điều đáng hỏi là lúc mẹ ngồi máy thì bé làm gì: gác bình nằm bú là yếu tố nguy cơ sửa được (AAP 2013, tr. e989)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ca này bác sĩ được quyền chọn: theo dõi chờ 48–72 giờ hoặc amoxicillin ngay (AAP 2013 Table 4, tr. e976). Mẹ sẽ nghỉ ở nhà nên theo dõi được; nếu chọn theo dõi phải hẹn ngày giờ cụ thể và nói khi nào bắt đầu kháng sinh. QĐ 5643 (mục 4.1) hướng tới dùng kháng sinh: cũng đúng.",
+     "Nếu dùng kháng sinh, thời gian cũng khác nhau giữa nguồn: 10 ngày cho trẻ dưới 2 tuổi (AAP 2013, tr. e985); ít nhất 5 ngày (WHO 2013 mục 6.7.2, tr. 183) hoặc 5 ngày (WHO AWaRe 2022 mục 5); 5–7 ngày (NICE NG91 Table 1). Italian 2025 (khuyến cáo 4.2) chỉ gợi ý 5 ngày cho trẻ không có yếu tố nguy cơ, ví dụ trên 2 tuổi; một thử nghiệm ở trẻ dưới 2 tuổi (dùng amoxicillin–clavulanat) thấy 5 ngày thất bại nhiều hơn 10 ngày (34% so với 16%, Italian 2025, mục bàn luận thời gian điều trị).",
+     "Ibuprofen mẹ tự mua là chỗ dễ sót: phải hỏi mL và số lần rồi tự tính theo cân. Sửa bằng con số cụ thể, không chỉ dặn 'uống đúng liều'.",
+     "Đòi truyền dịch: trả lời bằng dấu hiệu đang thấy (còn bú, tã ướt, có nước mắt, thóp phẳng) rồi hỏi 'chị lo nhất điều gì'. Lúc đó mới lộ nhu cầu thật là giấy nghỉ. Giấy chăm con ốm là quyền chính đáng khi ghi đúng; nó gỡ luôn lý do xin truyền và giúp mẹ theo dõi bé.",
+     "Zona của bà: hỏi người chăm bé mới lộ. Bé 10 tháng chưa mắc thủy đậu có thể bị lây (QĐ 4416, Bệnh Zona mục 1.3; CDC 2024), cần dặn che tổn thương, tránh tiếp xúc, theo dõi ban tới 23 ngày sau lần tiếp xúc cuối (mốc dài hơn trong hai nguồn)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Siro hoặc gói bột trẻ em (hàm lượng theo biệt dược, đọc kỹ nhãn)",
+      "lieu": "100 mg/lần (≈ 11 mg/kg; khoảng cho phép 90–135 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau hoặc sốt làm bé khó chịu, cách nhau ít nhất 6 giờ, tối đa 4 lần/24 giờ",
+      "so_ngay": "2–3 ngày, theo triệu chứng",
+      "ghi_chu": "WHO AWaRe 2022 (tr. 39): 10–15 mg/kg, dải 6–<10 kg 100 mg mỗi 6 giờ; không quá 60 mg/kg/24 giờ (QĐ 3312/2015, Co giật do sốt mục 4.1). Thay thế được bằng ibuprofen 50 mg mỗi 8 giờ (AWaRe) hoặc 45–90 mg mỗi 6–8 giờ, tối đa 360 mg/24 giờ (WHO 2013, tr. 365; QĐ 3312 ghi 10 mg/kg mỗi 6 giờ), chỉ khi bé còn bú, uống được; không dùng cả hai cùng lúc (NICE NG143 mục 1.6.6). Hạ sốt theo mức khó chịu (NICE NG143 mục 1.6.4–1.6.5); QĐ 3312/2015 dùng ngưỡng nhiệt (trên 38 °C ở bài Co giật do sốt, từ 38,5 °C ở bài Viêm phổi trẻ em) – ở bé này đau tai nên cứ cho khi đau hoặc khó chịu."
+     },
+     {
+      "thuoc": "Amoxicillin (bột pha hỗn dịch) – dùng ngay nếu chọn kháng sinh, hoặc chỉ khi nặng lên/không đỡ sau 48–72 giờ",
+      "ham_luong": "Ví dụ 250 mg/5 mL; kiểm tra nhãn chai (biệt dược cụ thể không có trong tài liệu đã tải)",
+      "lieu": "400 mg × 2 lần/ngày (≈ 89 mg/kg/ngày) hoặc 250 mg × 3 lần/ngày (≈ 83 mg/kg/ngày); AWaRe: 375 mg × 2 lần/ngày; NICE: 125 mg × 3 lần/ngày (liều thấp hơn)",
+      "duong": "Uống",
+      "thoi_diem": "Cách đều 12 giờ (chia 2) hoặc 8 giờ (chia 3)",
+      "so_ngay": "10 ngày (AAP 2013; Italian 2025: 7 hoặc 10 ngày nếu nguy cơ cao) hoặc 5 ngày (WHO AWaRe 2022; WHO 2013 ít nhất 5 ngày)",
+      "ghi_chu": "AAP 2013 KAS 4A, Table 5 (tr. e980, e983): 80–90 mg/kg/ngày chia 2; Italian 2025 khuyến cáo 3.2–3.3: ưu tiên 3 lần; AWaRe 2022 (tr. 39); WHO 2013 mục 6.7.2 (40 mg/kg × 2); NICE NG91 Table 1. Với chai 250 mg/5 mL: 400 mg = 8 mL, 250 mg = 5 mL. Pha xong để ngăn mát (AWaRe tr. 39)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "Dung dịch 0,9%",
+      "lieu": "Đủ làm ẩm, loãng dịch mỗi bên mũi rồi hút/lau sạch (số giọt cụ thể không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi, trước cữ bú",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "QĐ 5643/2015, Viêm mũi xoang trẻ em mục 4.2.1 (nước muối sinh lý làm loãng dịch mũi, rửa/hút mũi)."
+     }
+    ],
+    "dan_do": [
+     "Bé bị viêm tai giữa bên phải, chưa biến chứng. Phần lớn trẻ đỡ sau khoảng 3 ngày, có thể tới 1 tuần (NICE NG91 khuyến cáo 1.1.1, 1.1.3).",
+     "Không cần truyền nước vì bé còn bú và đi tiểu được. Cho bú, uống thường xuyên; đưa đi khám nếu thóp trũng, miệng khô, mắt trũng, không nước mắt, vẻ mệt lả (NICE NG143 mục 1.7.2).",
+     "Ngưng cách cho ibuprofen đang làm. Chỉ dùng MỘT thuốc hạ sốt, đúng số mL bác sĩ ghi, ghi lại giờ uống. Không tự mua thuốc nhỏ vào tai bé. Không ủ kín; không cần lau mát (NICE NG143 mục 1.6.2–1.6.3). QĐ 3312/2015 có khuyên chườm ấm 32–35 °C ở trán, nách, bẹn: nếu làm thì chỉ dùng nước ấm, dừng khi bé khó chịu.",
+     "Nếu có đơn kháng sinh dự phòng: chỉ mua và cho uống khi bé nặng lên hoặc sau 48–72 giờ chưa đỡ; đã uống thì đủ số ngày ghi trên đơn (AAP 2013 KAS 3C, tr. e975).",
+     "Đến ngay nếu: li bì, bỏ bú, nôn nhiều, co giật, thóp phồng, ban không mất khi ấn, sưng đỏ sau tai, vành tai đẩy ra trước, méo miệng, chảy mủ tai, mụn nước ở tai, sốt từ 39 °C (WHO 2013 mục 6.7.1; NICE NG143 mục 1.2.18–1.2.19; NICE NG91 khuyến cáo 1.1.9, 1.1.14).",
+     "Tái khám sau 48–72 giờ dù đã đỡ, để soi lại tai (AAP 2013 KAS 4C, tr. e980).",
+     "Bà che kín chỗ zona, chưa bế bé tới khi đóng vảy hết. Trong vòng 23 ngày sau lần tiếp xúc cuối, nếu bé nổi mụn nước thì gọi trước khi đến để tránh lây cho trẻ khác; tuyệt đối không cho uống aspirin (CDC 2024; WHO 2013 tr. 306).",
+     "Cho bú ở tư thế đầu cao, có người bế, không gác bình khi bé nằm; không hút thuốc trong nhà (AAP 2013 tr. e989; KAS 6D, tr. e988)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Được xử trí đúng, mẹ thôi cho ibuprofen dồn liều và nghỉ ở nhà chăm bé; sau 48 giờ bé hết sốt, ngủ yên, bú lại như cũ, không phải dùng tới đơn dự phòng (nếu uống amoxicillin ngay thì diễn tiến cũng tốt tương tự). Bà tránh bế bé, theo dõi hết 23 ngày bé không nổi mụn nước. Khoảng 6 tuần sau, trong một đợt sổ mũi mới, mẹ lại gác bình cho bé nằm bú lúc làm khuya và bố hút thuốc trong nhà; bé sốt, kéo tai TRÁI, soi thấy viêm tai giữa cấp mới. Đây là tái phát, chưa đủ gọi là viêm tai giữa tái diễn (3 đợt trong 6 tháng, hoặc 4 đợt trong 12 tháng có 1 đợt trong 6 tháng gần nhất – AAP 2013, tr. e985–e986). Khoảng một nửa trẻ dưới 2 tuổi đã điều trị viêm tai giữa bị lại trong 6 tháng (AAP 2013, tr. e986). Đợt này dù trước đó có uống amoxicillin thì cũng đã quá 30 ngày, amoxicillin vẫn là lựa chọn đầu (KAS 4A, 4B); đồng thời sửa lại tư thế bú và khói thuốc.",
+ "nhieu": [
+  "Đòi truyền dịch: mẹ xin truyền từ câu đầu; gỡ bằng dấu hiệu cụ thể (còn bú, 5 tã ướt, có nước mắt, thóp phẳng) rồi tìm điều mẹ thật sự lo.",
+  "'Ngồi máy tính lâu' là lời quy nguyên nhân của mẹ, không giải thích được màng nhĩ phồng; nhưng hỏi kỹ lúc mẹ làm việc thì lộ chuyện gác bình cho bé nằm bú.",
+  "Lý do thật: cần giấy chứng nhận nghỉ việc hưởng BHXH để chăm con, vì bà ngoại (người trông bé) đang bị zona.",
+  "Ibuprofen tự mua: mỗi lần và mỗi ngày đều quá liều; làm nhiệt lúc khám thấp hơn nhiệt đỉnh."
+ ],
+ "bai_hoc_bien": [
+  "Nhũ nhi sốt, quấy, khóc khi nằm: soi cả hai tai. Trẻ chưa nói biểu hiện đau tai bằng kéo, dụi tai, đổi giấc ngủ (AAP 2013, tr. e970).",
+  "Trẻ 6–23 tháng viêm tai một bên không nặng: kháng sinh ngay hoặc theo dõi chờ 48–72 giờ đều đúng (AAP 2013 Table 4, tr. e976; Italian 2025 khuyến cáo 1.3); hai tai, sốt từ 39 °C, đau nhiều, đau từ 48 giờ hoặc chảy mủ thì kháng sinh ngay.",
+  "Thuốc hạ sốt tự mua: hỏi hàm lượng, số mL, số lần trong 24 giờ rồi tính mg/kg; ibuprofen tối đa 40 mg/kg/ngày (WHO 2013, tr. 365).",
+  "Trong nhà có người zona, trẻ chưa mắc thủy đậu vẫn bị lây được (QĐ 4416; CDC 2024): hỏi ai chăm trẻ.",
+  "Mẹ đòi truyền dịch thường có nỗi lo phía sau; ở ca này là ngày công và giấy nghỉ chăm con (TT 25/2025/TT-BYT; Luật BHXH 2024, Điều 44)."
+ ],
+ "diem_nho": [
+  "Chẩn đoán: màng nhĩ phồng vừa–nặng hoặc chảy mủ mới; phồng nhẹ thì cần đau tai dưới 48 giờ hoặc đỏ rực; phải có dịch tai giữa (AAP 2013 KAS 1A–1C, tr. e969–e970).",
+  "Bé 9 kg: paracetamol 100 mg mỗi 6 giờ hoặc ibuprofen 50 mg mỗi 8 giờ (WHO AWaRe 2022, tr. 39), chỉ một thuốc.",
+  "Amoxicillin khi cần: 80–90 mg/kg/ngày; 10 ngày (AAP, dưới 2 tuổi) hoặc 5 ngày (WHO AWaRe 2022).",
+  "Sờ sau tai, nhìn mặt, tìm mụn nước ở tai trước khi kết luận chưa biến chứng và không phải zona tai."
+ ],
+ "nguon": [
+  "QĐ 5643/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – TL-0130 – đã đọc: Viêm tai giữa cấp tính trẻ em (mục 3–6, tr. 210–214); Viêm xương chũm cấp tính trẻ em (mục 3–4, tr. 195–197); Viêm tai ứ dịch (mục 1, tr. 24); Viêm mũi xoang trẻ em (mục 4.2.1)",
+  "AAP 2013 – The diagnosis and management of acute otitis media. Pediatrics 2013;131(3):e964–99 – TL-0271 – đã đọc: định nghĩa (tr. e966), KAS 1A–1C, 2, 3A–3C, 4A–4C, 6A–6D; Table 3, 4, 5; tr. e970, e985–e989",
+  "NICE NG91 2018 – Otitis media (acute): antimicrobial prescribing – khuyến cáo 1.1.1–1.1.14, Table 1 (tr. 5–9)",
+  "Italian Consensus 2025 – Antibiotic treatment of acute and recurrent otitis media in children, Ital J Pediatr 2025 (PMC11844117) – khuyến cáo 1.3, 1.5, 3.2, 3.3, 4.1, 4.2, 9 và bàn luận thời gian điều trị",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book – TL-0018 – mục 5 Acute otitis media (tr. 36–43)",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – mục 5.2.1, 6.7.1–6.7.2, 10.3, Phụ lục 2",
+  "NICE NG143 2021 – Fever in under 5s – TL-0262 – mục 1.2.16, 1.2.18–1.2.20, 1.4.8, 1.6.1–1.6.6, 1.7.2",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em – TL-0037 – Co giật do sốt mục 4.1 (ngưỡng hạ sốt, paracetamol tối đa 60 mg/kg/24 giờ, ibuprofen 10 mg/kg, chườm ấm); Viêm phổi do vi khuẩn ở trẻ em (hạ sốt từ 38,5 °C)",
+  "QĐ 4416/QĐ-BYT 2023 – Bệnh da liễu – Bệnh Zona (mục 1.1–1.3, 2.4), Bệnh Thủy đậu (mục 1.3, 2.1)",
+  "CDC 2024 – Clinical overview of chickenpox (varicella) – TL-0255 – thời gian ủ bệnh, đường lây",
+  "Thông tư 25/2025/TT-BYT (Điều 3, Điều 10) – nguồn bổ sung tự tìm: https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/07/01/tt-25-BYT.pdf",
+  "Mẫu số 07 Phụ lục II TT 25/2025: cách ghi, tối đa 30 ngày/lần – nguồn bổ sung tự tìm: https://thuvienphapluat.vn/lao-dong-tien-luong/giay-nghi-om-huong-bhxh-toi-da-bao-nhieu-ngay-58307.html ; https://hoatieu.vn/bieu-mau/cach-viet-giay-chung-nhan-nghi-viec-huong-bao-hiem-xa-hoi-2162",
+  "Luật BHXH 2024 (41/2024/QH15) Điều 44, thời gian hưởng khi con ốm – nguồn bổ sung tự tìm (bài tổng hợp): https://thuvienphapluat.vn/lao-dong-tien-luong/thoi-gian-huong-che-do-con-om-moi-nhat-nam-2026-63248.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23 (Sonnet), theo đặc tả sổ cái TM-0104. Tài liệu đã đọc: TL-0130, TL-0271, NICE NG91 2018, Italian Consensus 2025, TL-0018, TL-0250, TL-0262, TL-0037, QĐ 4416/2023, TL-0255.",
+  "Thiết kế: một tai, không nặng, để khác các ca nhũ nhi viêm tai đã có (nhiều ca hai tai/nặng); theo dõi chờ và kháng sinh ngay gộp một mục c. 'Ngồi máy tính lâu' gắn với mẹ (bối cảnh gác bình); giấy nghỉ ốm là giấy chăm con ốm của mẹ.",
+  "Mâu thuẫn dùng lại: NH-0355 (mục 1, 2, 4), NH-0232 (thời gian ở trẻ dưới 2 tuổi), NH-0365, NH-0317, NH-0136 (liều ibuprofen), NH-0199 mục 3 (hạ sốt, lau ấm), NH-0369 (thuốc nhỏ tai tại chỗ), DL-0744 (ủ bệnh thủy đậu). Không có mâu thuẫn mới.",
+  "Không có trong tài liệu đã tải: lịch tiêm phế cầu, cúm ở Việt Nam; biệt dược và hàm lượng siro; số ngày cụ thể ghi trên giấy nghỉ; bản đầy đủ Phụ lục TT 25/2025 và nguyên văn Luật BHXH 2024 (dùng nguồn bổ sung tự tìm, nên đối chiếu bản gốc). Ảnh màng nhĩ: không dùng; điều dưỡng/bác sĩ soi mô tả bằng chữ."
+ ]
+}
