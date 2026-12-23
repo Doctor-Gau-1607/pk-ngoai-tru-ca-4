@@ -1,0 +1,661 @@
+{
+ "ma_ca": "TM-0347",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TM_nghe_kem_danh_gia",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Nghe kém (đánh giá)",
+  "chan_doan_phai_loai_tru": [
+   "U góc cầu tiểu não",
+   "Nút ráy tai"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Kỹ sư cơ khí",
+  "yeu_to_khoi_phat": "Sau lao động ngoài trời nắng",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm"
+ },
+ "benh_nhan": {
+  "ten": "Lê Thị Thu Vân",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Kỹ sư cơ khí ở xưởng chế tạo máy nông nghiệp: vẽ thiết kế, đi giám sát lắp máy sấy, gàu tải tại nơi khách",
+  "can_nang": 56,
+  "chieu_cao": 158,
+  "xung_ho": "Chị xưng 'em', gọi 'bác sĩ'. Bác sĩ gọi 'chị'.",
+  "tinh_cach": "Gọn, thực tế, thích con số, hay tự phân tích như tìm lỗi máy. Sợ tốn tiền nhưng ngại nói ra. Được giải thích có logic thì nghe.",
+  "kieu_nhieu": "Ở xa, khó tái khám: câu nào cũng kéo về chuyến xe, công trình sắp đi, xin giải quyết một lần cho xong; đưa sẵn chẩn đoán 'ráy tai'. Chỉ nói chuyện tiền khi được hỏi trúng và không bị vội.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98a68",
+   "toc": "#1d1712",
+   "kieuToc": "bui",
+   "ao": "#5b6b7a",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Tai trái bí, nghe kém ba tuần, xin lấy ráy tai",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám không có siêu âm, cũng không có cắt lớp vi tính, cộng hưởng từ, nội soi, máy đo thính lực hay nhĩ lượng. Muốn làm phải lên bệnh viện tỉnh, cách nhà người bệnh gần 70 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Lê Thị Thu Vân, 47 tuổi, kỹ sư cơ khí, đến vì tai trái bí và nghe kém khoảng ba tuần, xin lấy ráy tai. Chị đi một mình, muốn khám nhanh cho kịp chuyến xe về. Sinh hiệu: HA 126/80 mmHg, mạch 76 l/p, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Lấy ít ráy rồi cho chị về: tai vẫn nghe như cũ, mà chị ở xa, hay đi công trình nên rất dễ không quay lại, và nguyên nhân phía sau ốc tai (nếu có) tiếp tục âm thầm. U dây thần kinh tiền đình tuy lành tính nhưng có thể làm mất dần thính lực, mất thăng bằng, cuối cùng chèn ép thân não; phát hiện khi u còn nhỏ thì thuận lợi hơn (AAO-HNSF 2019 điếc đột ngột, KAS 6 và Bảng 9). Chị còn tin 'đã lấy ráy là xong' nên càng khó đi khám lần sau.",
+    "theo_doi": "Giữ chị lại theo dõi sau khi lấy ráy không trả lời được câu hỏi nào: phòng khám không đo được thính lực, không chụp được cộng hưởng từ. Nghe kém không đối xứng cần được đánh giá thêm ở nơi đo và chụp được (AAO-HNSF 2024 nghe kém tuổi già, KAS 5). Chị mất nửa ngày công, lỡ xe mà vẫn chưa biết vì sao tai kém.",
+    "cap_cuu": "Gọi xe cấp cứu chuyển ngay là quá mức: chị nghe kém từ từ, hơn một năm, không chóng mặt, không dấu thần kinh khu trú, sinh hiệu ổn. Đang lo tiền, chị phải trả thêm tiền xe, hoảng vì nghĩ mình bệnh nặng sắp chết và có thể từ chối luôn việc đi khám đúng chỗ."
+   },
+   "loi_mo": "Chào bác sĩ. Tai trái em bí mấy tuần nay, từ đợt đi lắp máy ngoài nắng. Bác sĩ lấy ráy giùm em là được, em còn kịp chuyến xe.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "126/80",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng ba tuần trước em đi giám sát lắp máy sấy lúa ngoài trời ba ngày, nắng gắt. Tắm xong thấy tai trái bí bí, nghe kém. Em nghĩ mồ hôi với bụi làm ráy trương lên, bít đường dẫn âm như lọc gió bị nghẹt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Khởi phát được gắn với đợt lao động ngoài nắng"
+    },
+    {
+     "id": "tu_truoc",
+     "noi_dung": "Thật ra hơn một năm nay nghe điện thoại bên trái đã khó rõ chữ, em chuyển hẳn sang tai phải. Đồng nghiệp đứng bên trái gọi hay không quay lại, họp ở xưởng thì câu được câu mất. Em tưởng tại xưởng ồn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi trước đợt nắng chị nghe điện thoại bên nào, có ai nói chị hay hỏi lại, tai trái kém từ bao giờ",
+     "k": 1,
+     "y": "Nghe kém có từ lâu, tăng từ từ"
+    },
+    {
+     "id": "khong_dot_ngot",
+     "noi_dung": "Không có lúc nào đang nghe bình thường rồi bỗng mất. Mấy ngày nắng đó em chỉ để ý thấy bí; từ đó tới giờ mức nghe không khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không phải mất thính lực đột ngột"
+    },
+    {
+     "id": "u_tai",
+     "noi_dung": "Trong tai trái có tiếng ve kêu cao, khoảng tám tháng nay, ban đêm rõ. Không đập theo mạch. Tai phải không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ù tai một bên"
+    },
+    {
+     "id": "tien_dinh",
+     "noi_dung": "Không chóng mặt, không quay cuồng. Em vẫn leo giàn máy bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng tiền đình"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không tê mặt, không méo miệng, không nhìn đôi, không yếu tay chân, không nhức đầu kéo dài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu thần kinh khu trú"
+    },
+    {
+     "id": "tai_khac",
+     "noi_dung": "Không đau tai, không chảy nước hay mủ, không sốt. Không bị té đập đầu, không đi lặn, đi máy bay, không có tiếng nổ lớn sát tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ viêm, chấn thương, chấn thương âm"
+    },
+    {
+     "id": "tu_xu_tri",
+     "noi_dung": "Em có ngoáy tăm bông mấy lần. Tuần trước ra tiệm hớt tóc lấy ráy, ra được chút xíu, nghe vẫn y vậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lấy ráy rồi mà triệu chứng không đổi"
+    },
+    {
+     "id": "tieng_on",
+     "noi_dung": "Em làm ở xưởng cắt, mài, gò sắt 20 năm, nút tai lúc đeo lúc không. Tiếng ồn thì hai tai nghe như nhau, em không đứng cạnh máy lệch một bên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếng ồn nghề nghiệp, không lệch bên"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Em tự mua omeprazol 20 mg uống khi xót ruột, tuần ba bốn bữa, hơn một năm rồi, thỉnh thoảng thêm gói thuốc sữa bọc dạ dày. Không thuốc nào khác, không nhỏ tai, không tiêm kháng sinh dài ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc dạ dày tự mua; không thấy thuốc độc tai được khai"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Hay nóng rát trên rốn khi bỏ bữa ở công trình. Không đi cầu phân đen, không nôn ra máu, không sụt cân, chưa soi dạ dày lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không cao huyết áp, không tiểu đường, không hút thuốc, không uống rượu. Trong nhà không ai bị u dây thần kinh hay điếc sớm; mẹ em ngoài 70 mới nặng tai.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Nhà em cách đây 30 cây, lên bệnh viện tỉnh gần 70 cây, ngày hai chuyến xe. Tuần sau nữa em phải đi lắp máy ở tỉnh khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ở xa, khó tái khám"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Xưởng nợ lương hai tháng nay, con trai đang đại học, con gái sắp thi. Nghe nói chụp chiếu trong đầu mấy triệu bạc, em sợ lắm, nên mong chỉ là ráy tai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi điều gì làm chị ngại đi khám thêm, hoặc hỏi thẳng về chi phí, công việc",
+     "k": 1,
+     "y": "Lý do thật: khó khăn tài chính, ngại xét nghiệm"
+    },
+    {
+     "id": "bhyt",
+     "noi_dung": "Em có thẻ bảo hiểm y tế còn hạn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "hong_tai_mui": {
+     "a": "Đèn soi tai: tai phải ống tai sạch, màng nhĩ nguyên vẹn, xám bóng, nón sáng rõ. Tai trái: ít ráy nâu vàng dính thành dưới ống tai, choán chừng một phần tư lòng ống, không bít; thấy được toàn bộ màng nhĩ: nguyên vẹn, xám bóng, nón sáng rõ, không dịch, không túi co kéo. Ống tai không đỏ, kéo vành tai không đau, không mụn nước. Mũi họng không viêm.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Âm thoa 512 Hz. Weber (đặt giữa trán): chị nghe lệch rõ sang tai PHẢI. Rinne: tai phải đường khí to và lâu hơn đường xương; tai trái đường khí cũng hơn đường xương, nhưng cả hai đường đều nghe ngắn hơn so với bên phải.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Đứng sau lưng, bịt tai bên kia, thì thầm số – chữ – số cách 60 cm. Tai phải: lặp đúng cả ba. Tai trái: lặp đúng một trong ba. Cọ ngón tay: bên trái phải đưa sát mới nghe.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng. Mặt cân đối, nhắm mắt chặt hai bên. Cảm giác mặt hai bên đều. Vận nhãn đủ, không rung giật nhãn cầu. Ngón tay chỉ mũi chính xác, đi nối gót được, Romberg vững.",
+     "k": 1
+    },
+    "day_v": {
+     "a": "Cảm giác ba nhánh hai bên đều; phản xạ giác mạc hai bên nhanh, đều.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, không khối vùng mang tai; khớp thái dương hàm không đau, không lục cục.",
+     "k": 0
+    },
+    "dix_hallpike": {
+     "a": "Không chóng mặt, không rung giật nhãn cầu khi nghiêng đầu nằm ngửa cả hai bên.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "thinh_luc_do": {
+     "v": "e",
+     "r": "Phòng khám không có máy đo thính lực và buồng cách âm; phải đo ở khoa Tai Mũi Họng bệnh viện tỉnh.",
+     "n": "Xét nghiệm quyết định: xác định loại và mức nghe kém, so hai tai, đo nhận biết lời (AAO-HNSF 2024 nghe kém tuổi già, KAS 4; AAO-HNSF 2019 điếc đột ngột, KAS 4). Đưa vào Phiếu chuyển."
+    },
+    "nhi_luong": {
+     "v": "u",
+     "r": "Phòng khám không có; làm cùng thính lực đồ ở tuyến trên.",
+     "n": "Đánh giá tai giữa, bổ sung cho soi tai (AAO-HNSF 2019 điếc đột ngột, KAS 1, Supporting Text)."
+    },
+    "mri_so_nao": {
+     "v": "u",
+     "r": "Phòng khám không có cộng hưởng từ; bệnh viện tỉnh chỉ định sau khi đo thính lực.",
+     "n": "Nghe kém tiếp nhận không đối xứng thường cần cộng hưởng từ ống tai trong để loại u dây VIII, u màng não (AAO-HNSF 2024 nghe kém tuổi già, KAS 5); phải ghi câu hỏi này vào Phiếu chuyển."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Phòng khám không có.",
+     "n": "Cắt lớp sọ không thay được cộng hưởng từ ống tai trong khi tìm u góc cầu (AAO-HNSF 2019 điếc đột ngột, KAS 3 và phần hình ảnh – viết cho điếc đột ngột, áp dụng tương tự)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 132 g/L · BC 6,8 G/L · TC 260 G/L",
+     "n": "Xét nghiệm huyết thanh chỉ làm khi bệnh sử gợi ý một bệnh cụ thể (AAO-HNSF 2024 nghe kém tuổi già, KAS 5, Supporting Text)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghe kém tiếp nhận tai trái, không đối xứng, tiến triển từ từ hơn một năm, kèm ù tai một bên – cần thính lực đồ và loại trừ bệnh lý sau ốc tai",
+     "ok": 1,
+     "n": "Weber lệch sang tai phải, Rinne hai bên dương: kiểu tiếp nhận ở tai trái; một bên, không đối xứng, ù một bên."
+    },
+    {
+     "t": "Nút ráy tai trái",
+     "n": "Ráy ít, không bít, thấy hết màng nhĩ; lấy ráy ở tiệm không đổi; Weber lệch khỏi tai bí. Không giải thích được nghe kém tiếp nhận (AAO-HNSF 2019 điếc đột ngột, KAS 1)."
+    },
+    {
+     "t": "U góc cầu tiểu não (u dây thần kinh tiền đình, u màng não)",
+     "n": "Chưa loại trừ được bằng khám: thần kinh và dây V bình thường không đủ; cần cộng hưởng từ."
+    },
+    {
+     "t": "Điếc đột ngột tiếp nhận",
+     "n": "Không phù hợp: nghe kém từ hơn một năm, không có đợt tụt trong 72 giờ; đợt nắng chỉ làm chị để ý."
+    },
+    {
+     "t": "Nghe kém do tiếng ồn nghề nghiệp đơn thuần",
+     "n": "Có phơi nhiễm, có thể góp phần, nhưng phơi nhiễm hai tai như nhau, không giải thích được lệch bên."
+    },
+    {
+     "t": "Nghe kém liên quan tuổi",
+     "n": "Điển hình đối xứng hai tai (AAO-HNSF 2024 nghe kém tuổi già, KAS 5); chị mới 47 tuổi."
+    },
+    {
+     "t": "Viêm tai giữa ứ dịch hoặc rối loạn vòi nhĩ",
+     "n": "Màng nhĩ bình thường, không dịch; âm thoa không ủng hộ dẫn truyền."
+    },
+    {
+     "t": "Bệnh Ménière",
+     "n": "Không có cơn chóng mặt 20 phút đến 24 giờ (QĐ 5643/2015, Bệnh Ménière, mục 3.1.3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khoa Tai Mũi Họng bệnh viện tỉnh trong 1–2 tuần (không phải cấp cứu): đo thính lực đơn âm, nhận biết lời, nhĩ lượng và xét cộng hưởng từ ống tai trong – góc cầu tiểu não",
+     "v": "c",
+     "n": "Nghe kém không đối xứng đáng kể thì đánh giá hoặc chuyển người đánh giá được (AAO-HNSF 2024 nghe kém tuổi già, KAS 4, 5 – viết cho người từ 50 tuổi, áp dụng tương tự). Vượt khả năng cơ sở thì phải chuyển (Luật KBCB 2023, Điều 60 khoản 10a). Thời hạn cho nghe kém tiến triển chậm không có trong tài liệu đã tải; mốc 1–2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Lập Phiếu chuyển bảo hiểm y tế đủ nội dung, không viết tắt: diễn tiến, soi tai, Weber – Rinne – thì thầm, thuốc đang dùng, câu hỏi cần trả lời (loại u góc cầu tiểu não); dặn phiếu có giá trị 10 ngày làm việc; gọi báo trước lịch đến",
+     "v": "c",
+     "n": "Phiếu chuyển theo mẫu Phụ lục VI, giá trị 10 ngày làm việc (TT 01/2025/TT-BYT, Điều 12 khoản 1); tài liệu bàn giao không dùng chữ viết tắt (TT 32/2023/TT-BYT, Điều 52). Gọi báo trước là cách làm của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích bằng lời dễ hiểu: tai có ít ráy nhưng không bít; thử âm thoa cho thấy kém ở phần nghe phía trong; vì sao kém một bên phải đo và chụp, phần lớn không tìm ra u nhưng không được bỏ qua",
+     "v": "c",
+     "n": "Người nghe kém cần được tư vấn về ảnh hưởng tới giao tiếp, an toàn, công việc (AAO-HNSF 2024 nghe kém tuổi già, KAS 6); phần lớn nghe kém không đối xứng không tìm được nguyên nhân (KAS 5, phần bàn luận). Người bệnh được giải thích đầy đủ rồi mới chọn (Luật KBCB 2023, Điều 11 khoản 1)."
+    },
+    {
+     "t": "Hỏi thẳng chuyện tiền và đường xa, gỡ từng việc: mang thẻ bảo hiểm y tế và Phiếu chuyển; xin đo và khám cùng một ngày; nếu vướng tiền chụp thì bàn với bác sĩ Tai Mũi Họng phương án cộng hưởng từ độ phân giải cao không tiêm thuốc (rẻ hơn, không phải nơi nào cũng làm được) hoặc đo đáp ứng thân não (kém nhạy hơn), đừng tự bỏ",
+     "v": "c",
+     "n": "AAO-HNSF 2019 điếc đột ngột, KAS 6: cộng hưởng từ T2 không thuốc là lựa chọn rẻ hơn; đáp ứng thân não bỏ sót trung bình 20% u trong ống tai (viết cho điếc đột ngột, áp dụng tương tự). Sắp xếp một chuyến là cách làm của ca; mức chi trả tùy thẻ."
+    },
+    {
+     "t": "Dặn bằng giấy, có số điện thoại: nghe tụt hẳn đột ngột, chóng mặt, loạng choạng, méo miệng, tê mặt, nhìn đôi, nói khó, yếu tay chân, đau đầu dữ dội mới thì đi cấp cứu bệnh viện ngay, không chờ lịch",
+     "v": "c",
+     "n": "Điếc đột ngột là cấp cứu tai mũi họng (QĐ 5643/2015, Điếc đột ngột, mục 1); kèm dấu thần kinh khu trú là gợi ý tổn thương trung ương (AAO-HNSF 2019 điếc đột ngột, KAS 2). Người ở xa cần dặn bằng văn bản."
+    },
+    {
+     "t": "Bảo vệ tai: đeo nút hoặc chụp tai ở xưởng và công trường; không để tiệm hớt tóc lấy ráy; không đưa vật gì vào ống tai HOẶC chỉ dùng tăm bông sạch lau khô sau tắm, bỏ hẳn vật sắc nhọn",
+     "v": "c",
+     "n": "Giảm nghe kém bằng cách bảo vệ tai khỏi tiếng ồn quá mức: ý của Ủy ban Lancet được dẫn lại (AAO-HNSF 2024 nghe kém tuổi già, phần bàn luận KAS 6); có ráy thì đến cơ sở y tế lấy (QĐ 5643/2015, Viêm tai ngoài, mục 2.5). Hai cách về tăm bông đều ghi: AAO-HNSF 2017 ráy tai, Bảng tư vấn người bệnh (Don't 1–2) không đưa vật nhỏ hơn khuỷu tay vào tai; QĐ 5643/2015, Viêm tai ngoài mục 2.1.5 cho lau khô bằng tăm bông sạch. Khác phạm vi và năm."
+    },
+    {
+     "t": "Chỉ cách nghe tạm thời: nghe điện thoại tai phải, ngồi để người nói ở bên phải và nhìn mặt, nhắc đồng nghiệp ra hiệu bằng tay khi vận hành máy",
+     "v": "a",
+     "n": "Chiến lược giao tiếp và an toàn (AAO-HNSF 2024 nghe kém tuổi già, KAS 7)."
+    },
+    {
+     "t": "Lấy bớt ráy bằng dụng cụ tại phòng khám sau khi đã thử âm thoa, không vì thế mà hoãn chuyển",
+     "v": "a",
+     "n": "Lấy ráy bằng dụng cụ là một lựa chọn khi có triệu chứng (AAO-HNSF 2017 ráy tai, KAS 5A, 8); thấy hết màng nhĩ rồi nên không bắt buộc."
+    },
+    {
+     "t": "Khuyên đi soi dạ dày (ghép cùng chuyến lên tỉnh nếu được), không tự mua omeprazol kéo dài",
+     "v": "a",
+     "n": "Khó tiêu từ 40 tuổi nên nội soi đường tiêu hóa trên (VNAGE 2024 khó tiêu chức năng, khuyến cáo 1)."
+    },
+    {
+     "t": "Kết luận nút ráy tai, bơm rửa hoặc lấy ráy rồi cho về, hẹn khi nào không đỡ thì quay lại",
+     "v": "h",
+     "n": "Nghe kém kèm đầy tai không được mặc nhiên coi là dẫn truyền; chậm chẩn đoán xảy ra khi bỏ qua nghe kém tiếp nhận (AAO-HNSF 2019 điếc đột ngột, KAS 1 – viết cho điếc đột ngột, áp dụng tương tự)."
+    },
+    {
+     "t": "Kê corticoid, thuốc tăng tuần hoàn não, ginkgo rồi hẹn một tháng xem lại",
+     "v": "w",
+     "n": "Không phải điếc đột ngột; ngay cả điếc đột ngột cũng không dùng thường quy thuốc giãn mạch, hoạt mạch (AAO-HNSF 2019 điếc đột ngột, KAS 11). Làm chị hoãn việc đo và chụp."
+    },
+    {
+     "t": "Bảo chị tự mua máy trợ thính ở tiệm cho bên trái, khỏi đo",
+     "v": "w",
+     "n": "Phải đo thính lực và loại nguyên nhân gây không đối xứng trước (AAO-HNSF 2024 nghe kém tuổi già, KAS 4, 5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghe kém tai trái, kiểu tiếp nhận (Weber sang phải, Rinne hai bên dương, thì thầm kém bên trái)",
+     "Không đối xứng, tiến triển từ từ hơn một năm, kèm ù tai trái – chưa rõ nguyên nhân",
+     "Cần loại trừ tổn thương sau ốc tai (u góc cầu tiểu não)",
+     "Ráy tai trái ít, không phải nút ráy; phơi nhiễm ồn nghề nghiệp là yếu tố góp phần",
+     "Bối cảnh: khó khăn tài chính, ở xa; nóng rát thượng vị tự dùng omeprazol"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: đừng dừng ở câu 'từ đợt đi nắng'. Hỏi trước đó nghe ra sao, điện thoại bên nào, có tụt đột ngột không, ù một hay hai bên, theo mạch không, chóng mặt, chảy tai, chấn thương, ồn, thuốc (QĐ 5643/2015, Ù tai, mục lâm sàng).",
+     "Khám theo thứ tự soi tai → âm thoa → thì thầm → thần kinh. Âm thoa đặt đúng cách giúp tách dẫn truyền và tiếp nhận trước khi có thính lực đồ, nhưng không thay được thính lực đồ (AAO-HNSF 2019 điếc đột ngột, KAS 1 và Bảng 5): Weber lệch khỏi tai than phiền là tín hiệu không phải tắc ống tai.",
+     "Cái bẫy: người bệnh đưa sẵn chẩn đoán (kỹ sư, giải thích rất 'cơ khí'), có mốc khởi phát nghe hợp lý, soi tai lại thấy ráy thật. Ba thứ đó dễ khiến bác sĩ neo vào ráy và đóng ca sớm. Câu tự hỏi: chừng này ráy, còn thấy hết màng nhĩ, có giải thích được kết quả âm thoa không?",
+     "Cận lâm sàng: cần thính lực đồ, nhĩ lượng rồi cộng hưởng từ, đều không có tại chỗ. Định nghĩa không đối xứng khi đã đo, ví dụ chênh ≥ 15 dB ở ≥ 2 tần số hoặc chênh nhận biết lời ≥ 15%; tài liệu nêu nhiều định nghĩa (AAO-HNSF 2024 nghe kém tuổi già, KAS 5, Bảng 6).",
+     "Không nhầm với nghe kém do ồn hay do tuổi: cả hai thường đối xứng. Khám thần kinh bình thường không loại được u nhỏ."
+    ],
+    "phan_tich_xu_tri": [
+     "Đáp án là chuyển tuyến chuyên khoa theo hẹn gần, không phải xử trí tại chỗ và không phải cấp cứu.",
+     "Tiêu chí chuyển: nghe kém không đối xứng đáng kể, dẫn truyền hoặc hỗn hợp, nhận biết lời kém (AAO-HNSF 2024 nghe kém tuổi già, KAS 5); nghe kém đột ngột thì gấp, đo trong 14 ngày (AAO-HNSF 2019 điếc đột ngột, KAS 4); kèm dấu thần kinh khu trú thì nghĩ trung ương (KAS 2). Ở ca này: tiếp nhận một bên kèm ù một bên, cơ sở không đo, không chụp được.",
+     "Trước khi chuyển: khám đủ tai và thần kinh, ghi lại kết quả làm mốc so sánh; rà thuốc; hỏi rào cản tiền và đường; dặn dấu hiệu nguy hiểm.",
+     "Bàn giao: Phiếu chuyển BHYT mẫu Phụ lục VI, giá trị 10 ngày làm việc (TT 01/2025/TT-BYT, Điều 12), không viết tắt (TT 32/2023/TT-BYT, Điều 52). Ghi câu hỏi cụ thể: 'Nghe kém tiếp nhận tai trái không đối xứng – đề nghị đo thính lực và loại u góc cầu tiểu não'.",
+     "Nếu chị từ chối đi: giải thích lại rủi ro, ghi hồ sơ và đề nghị cam kết bằng văn bản (Luật KBCB 2023, Điều 13 khoản 1); hẹn mốc gọi lại, không đóng cửa.",
+     "Không kê thuốc nào cho tai ở lượt này."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Đi khoa Tai Mũi Họng bệnh viện tỉnh trong 1–2 tuần, mang thẻ BHYT và Phiếu chuyển; phiếu có giá trị 10 ngày làm việc (TT 01/2025/TT-BYT, Điều 12).",
+     "Đi cấp cứu ngay nếu nghe tụt đột ngột, chóng mặt, loạng choạng, méo miệng, tê mặt, nhìn đôi, nói khó, yếu tay chân, đau đầu dữ dội mới (AAO-HNSF 2019 điếc đột ngột, KAS 2; QĐ 5643/2015, Điếc đột ngột).",
+     "Chưa lo được tiền chụp thì nói với bác sĩ Tai Mũi Họng hoặc gọi phòng khám, đừng tự bỏ hẹn.",
+     "Đeo nút tai khi làm ở chỗ ồn; không ra tiệm lấy ráy."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 19 ngày",
+   "tiep_don": "8 giờ 10 sáng. Chị Vân đi xe ôm tới một mình: khoảng 5 giờ ngủ dậy thấy tai trái gần như không nghe, ù rít to, chóng mặt, nôn một lần. Chị mang theo phiếu đo thính lực ở bệnh viện tỉnh 11 ngày trước. Sinh hiệu: HA 142/88 mmHg, mạch 96 l/p, nhiệt 36,8 °C, nhịp thở 20 l/p, SpO₂ 98%.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Cho chị về chờ lịch chụp: nếu đây là nhồi máu vùng tiểu não – cầu não thì mất thời gian điều trị đột quỵ và có thể nặng lên ngay trên đường hoặc ở nhà xa. Nếu là điếc đột ngột thì mất những ngày quý nhất: điều trị dưới 7 ngày nhiều khả năng hồi phục hơn (QĐ 5643/2015, Điếc đột ngột, mục 5), để muộn dễ điếc vĩnh viễn.",
+    "theo_doi": "Giữ lại truyền dịch, cho thuốc chống chóng mặt rồi theo dõi vài giờ: triệu chứng bớt làm yên tâm giả trong khi phòng khám không chụp được não, không đo được thính lực. Chóng mặt cấp kèm mất nghe mới một bên là cờ đỏ cần đến đơn vị đột quỵ, chụp cộng hưởng từ (Đồng thuận chóng mặt Thụy Sĩ 2025 (Tarnutzer), Bảng 1).",
+    "chuyen_tuyen": "Viết phiếu rồi để chị tự đón xe đò đi khám Tai Mũi Họng theo đường thường, hoặc đợi đúng lịch chụp, là quá chậm: chưa loại được đột quỵ, chị đang chóng mặt, đi một mình. Người nghi đột quỵ cần được vận chuyển nhanh, an toàn đến nơi điều trị được (QĐ 3312/2024, Nhồi máu não cấp, mục 4.1)."
+   },
+   "loi_mo": "Bác sĩ ơi, sáng nay tai trái em im re luôn, còn quay quay nữa. Chắc hôm qua đứng nắng cả ngày bị trúng gió. Còn ba ngày nữa tới hẹn chụp rồi, bác sĩ truyền cho em chai nước với cho thuốc bổ tuần hoàn để em chờ được không?",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "142/88",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "moi",
+     "noi_dung": "Sáng ngủ dậy tai trái gần như không nghe gì, tiếng ve thành tiếng rít to hẳn, nhà cửa quay, em nôn một lần.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới: mất nghe đột ngột và chóng mặt"
+    },
+    {
+     "id": "gio",
+     "noi_dung": "Tối qua 10 giờ đi ngủ tai vẫn nghe như mọi ngày, không chóng mặt. 5 giờ sáng dậy đã vậy rồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lần cuối còn bình thường và lúc phát hiện"
+    },
+    {
+     "id": "chong_mat",
+     "noi_dung": "Quay liên tục từ sáng tới giờ, cử động đầu thì nặng hơn, không hết hẳn lúc nằm yên. Đi được nhưng chao, phải nhìn đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chóng mặt cấp, liên tục"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không nhìn đôi, không nói đớ, không nuốt nghẹn, không tê mặt, không méo miệng, tay chân không yếu. Không đau đầu, không đau cổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa thấy triệu chứng khu trú khác"
+    },
+    {
+     "id": "kem_theo",
+     "noi_dung": "Không đau tai, không chảy tai, không sốt, không cảm cúm, không té, không lặn, không tiếng nổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có nguyên nhân tại tai giữa, chấn thương"
+    },
+    {
+     "id": "lich_truoc",
+     "noi_dung": "Hôm lên tỉnh đo tai, bác sĩ nói bên trái kém hơn bên phải rõ, cần chụp cộng hưởng từ; hẹn chụp còn ba ngày nữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã có thính lực đồ nền, chưa chụp"
+    },
+    {
+     "id": "o_tien",
+     "noi_dung": "Em định chờ đúng hẹn để khỏi đi hai chuyến. Tiền đóng thêm chưa xoay xong; chồng em đang ở nhà, cách đây 30 cây.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi vì sao chị không đi thẳng bệnh viện tỉnh, hoặc khi báo phải chuyển cấp cứu",
+     "k": 1,
+     "y": "Rào cản tiền và đường xa"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Mấy hôm ăn cơm công trường nên xót ruột nhiều, em uống omeprazol mỗi ngày. Không phân đen, không nôn ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thông tin cần cho quyết định corticoid"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Em không cao huyết áp, tiểu đường hay bệnh tim từ trước; chưa bao giờ thử mỡ máu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng. Đồng tử đều, không sụp mi, không lác, không nhìn đôi. Mặt cân đối, nhắm mắt chặt. Cảm giác mặt hai bên đều. Nói rõ, uống nước không sặc. Sức cơ 5/5; ngón tay chỉ mũi và gót – gối đúng hai bên. Tự đi được không cần vịn nhưng chao đảo; Romberg ngả nhẹ sang trái.",
+     "k": 1
+    },
+    "hints_van_nhan": {
+     "a": "Rung giật nhãn cầu ngang nhẹ, pha nhanh về bên phải, không đổi hướng khi liếc hai bên. Đẩy đầu nhanh sang trái: mắt trượt theo đầu rồi giật bắt lại; sang phải bình thường. Che mắt luân phiên: không lệch dọc.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Tai trái không nghe được lời thầm lẫn tiếng cọ ngón tay sát tai. Tai phải lặp đúng.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Weber lệch hẳn sang tai phải. Rinne tai trái: đưa cạnh ống tai hầu như không nghe; áp cán vào xương chũm trái thì nghe, nhưng chị chỉ tiếng ở bên phải. Tai phải đường khí hơn đường xương.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Ống tai trái khô, thông, không còn ráy đáng kể; màng nhĩ nguyên vẹn, nón sáng rõ, không dịch. Không mụn nước vành tai, ống tai. Tai phải bình thường. Họng không viêm.",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Không làm: đang chóng mặt liên tục, có rung giật nhãn cầu tự phát, làm chỉ thêm nôn.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "5,9 mmol/L",
+     "n": "Loại hạ đường huyết khi nghi đột quỵ (QĐ 3312/2024, Nhồi máu não cấp, mục 3.3); cũng là mốc trước khi tuyến trên dùng corticoid."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 96 l/p, đều, không rung nhĩ.",
+     "n": "Tìm rung nhĩ; chỉ làm trong lúc chờ xe, không được làm chậm chuyển."
+    },
+    "thinh_luc_do": {
+     "v": "e",
+     "r": "Phiếu chị mang theo (đo 11 ngày trước ở bệnh viện tỉnh), tại 500/1.000/2.000/4.000 Hz – tai phải 15/15/20/30 dB, nhận biết lời 96%; tai trái 35/45/50/65 dB, nhận biết lời 64%; không có khoảng khí – xương. Phòng khám không đo lại được.",
+     "ab": 1,
+     "n": "Mốc nền để tuyến trên biết hôm nay tụt bao nhiêu: điếc đột ngột thường lấy ngưỡng giảm ≥ 30 dB ở ≥ 3 tần số liên tiếp trong 72 giờ (AAO-HNSF 2019 điếc đột ngột, KAS 4). Gửi kèm khi chuyển."
+    },
+    "nhi_luong": {
+     "v": "a",
+     "r": "Phiếu cũ: nhĩ lượng dạng A hai bên. Phòng khám không đo được.",
+     "n": "Tai giữa bình thường ở lần đo trước."
+    },
+    "mri_so_nao": {
+     "v": "u",
+     "r": "Phòng khám không có; làm ở bệnh viện tuyến nhận, gồm chuỗi khuếch tán và ống tai trong.",
+     "n": "Một lần chụp trả lời cả đột quỵ lẫn u góc cầu (Đồng thuận chóng mặt Thụy Sĩ 2025 (Tarnutzer), Bảng 1; AAO-HNSF 2019 điếc đột ngột, KAS 6)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không làm tại phòng khám trước chuyển.",
+     "n": "Không xét nghiệm thường quy cho điếc đột ngột (AAO-HNSF 2019 điếc đột ngột, KAS 5); không làm chậm chuyển."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Mất thính lực tiếp nhận tai trái đột ngột (nghĩ điếc đột ngột) trên nền nghe kém không đối xứng, kèm hội chứng tiền đình cấp – CHƯA loại trừ đột quỵ vùng động mạch tiểu não trước dưới",
+     "ok": 1,
+     "n": "Tụt trong một đêm, kèm chóng mặt liên tục và rung giật nhãn cầu. Nghe kém mới một bên là dấu 'cộng thêm' gợi ý đột quỵ dù HINTS kiểu ngoại biên (GRACE-3 2023, khuyến cáo 3)."
+    },
+    {
+     "t": "Viêm mê đạo hoặc viêm dây thần kinh tiền đình",
+     "n": "HINTS kiểu ngoại biên nhưng có nghe kém mới; không được kết luận ngoại biên lành tính (GRACE-3 2023, khuyến cáo 3)."
+    },
+    {
+     "t": "U góc cầu tiểu não",
+     "n": "Vẫn chưa loại trừ; u dây VIII có thể khởi đầu bằng điếc đột ngột (QĐ 5643/2015, Điếc đột ngột, mục 2; AAO-HNSF 2019 điếc đột ngột, KAS 6). Cần cộng hưởng từ sớm."
+    },
+    {
+     "t": "Nút ráy tai",
+     "n": "Ống tai thông, màng nhĩ bình thường; âm thoa kiểu tiếp nhận."
+    },
+    {
+     "t": "Bệnh Ménière",
+     "n": "Cơn đầu chưa thể khẳng định; tiêu chuẩn cần chóng mặt từng cơn và phải loại trừ nguyên nhân khác (QĐ 5643/2015, Bệnh Ménière, mục 3.1.2–3.1.3)."
+    },
+    {
+     "t": "Kiệt sức do nắng nóng, 'trúng gió'",
+     "n": "Không giải thích được mất nghe một bên và rung giật nhãn cầu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Gọi xe cấp cứu chuyển ngay, có người theo, không tự đi xe máy hay đón xe đò, đến bệnh viện có đơn vị đột quỵ, cộng hưởng từ và khoa Tai Mũi Họng; gọi điện báo trước",
+     "v": "c",
+     "n": "Nghi đột quỵ: vận chuyển nhanh, an toàn đến nơi điều trị được (QĐ 3312/2024, Nhồi máu não cấp, mục 4.1); chóng mặt cấp kèm mất nghe mới: đến đơn vị đột quỵ (Đồng thuận chóng mặt Thụy Sĩ 2025 (Tarnutzer), Bảng 1). Chuyển người bệnh cấp cứu đến cơ sở phù hợp (Luật KBCB 2023, Điều 61 khoản 3d)."
+    },
+    {
+     "t": "Ghi và báo rõ giờ còn bình thường (22 giờ tối qua) và giờ phát hiện (5 giờ sáng)",
+     "v": "c",
+     "n": "Thời điểm cuối cùng còn bình thường quyết định điều trị tái tưới máu; ngủ dậy đã có triệu chứng là không rõ giờ khởi phát (QĐ 3312/2024, Nhồi máu não cấp, mục 3.1)."
+    },
+    {
+     "t": "Khám thần kinh, sinh hiệu, đường huyết mao mạch trong lúc chờ xe; khám lại nếu có dấu mới",
+     "v": "c",
+     "n": "Tìm dấu khu trú (nhìn đôi, nói khó, nuốt khó, quá tầm, tê, không đứng được) (GRACE-3 2023, phần bàn luận về khuyến cáo 2–4; Đồng thuận chóng mặt Thụy Sĩ 2025 (Tarnutzer), Bảng 1); loại hạ đường huyết (QĐ 3312/2024, Nhồi máu não cấp, mục 3.3)."
+    },
+    {
+     "t": "Bàn giao bằng Phiếu chuyển và gọi điện: giờ khởi phát, HINTS, âm thoa, sinh hiệu, đường huyết, phiếu thính lực cũ, omeprazol và nóng rát thượng vị, hai câu hỏi cần trả lời (đột quỵ? u góc cầu?) và đề nghị đo thính lực sớm",
+     "v": "c",
+     "n": "Phiếu chuyển theo TT 01/2025/TT-BYT Phụ lục VI; bệnh dạ dày – tá tràng (loét) là điều phải cân nhắc khi dùng corticoid toàn thân, có thể thay bằng tiêm hòm nhĩ (AAO-HNSF 2019 điếc đột ngột, KAS 8). Đo thính lực sớm, muộn nhất trong 14 ngày (KAS 4)."
+    },
+    {
+     "t": "Nói thẳng với chị và gọi chồng: không chờ lịch hẹn; hai khả năng nguy hiểm cần loại ngay trong hôm nay; mang thẻ BHYT, chuyện tiền bàn sau với bệnh viện, không vì thế mà hoãn",
+     "v": "c",
+     "n": "Người điếc đột ngột cần được giải thích diễn tiến, lợi hại, giới hạn điều trị (AAO-HNSF 2019 điếc đột ngột, KAS 7); điều trị trong 2 tuần đầu (KAS 8), sớm dưới 7 ngày càng tốt (QĐ 5643/2015, Điếc đột ngột, mục 5)."
+    },
+    {
+     "t": "Hỏi bác sĩ tuyến nhận qua điện thoại có cho liều corticoid đầu trước khi đi hay không",
+     "v": "a",
+     "n": "Chưa có thính lực đồ không cấm bàn và khởi trị (AAO-HNSF 2019 điếc đột ngột, KAS 4), nhưng ở đây còn phải loại đột quỵ và đường đi không dài; không tự quyết nếu làm chậm chuyến."
+    },
+    {
+     "t": "Cho về chờ đúng lịch chụp ba ngày nữa hoặc hẹn mai khám lại",
+     "v": "h",
+     "n": "Bỏ sót đột quỵ và lỡ thời gian vàng của điếc đột ngột (QĐ 5643/2015, Điếc đột ngột, mục 5; Đồng thuận chóng mặt Thụy Sĩ 2025 (Tarnutzer), Bảng 1)."
+    },
+    {
+     "t": "Truyền dịch, piracetam, ginkgo (Tanakan), betahistin tại phòng khám rồi cho về",
+     "v": "h",
+     "n": "Trì hoãn chẩn đoán. Các thuốc này có trong phác đồ QĐ 5643/2015 (Điếc đột ngột, mục 4) dành cho nơi điều trị sau khi xác định; AAO-HNSF 2019 điếc đột ngột, KAS 11 khuyến cáo không dùng thường quy thuốc hoạt mạch."
+    },
+    {
+     "t": "Uống aspirin ngay vì nghĩ đột quỵ, trước khi chụp não",
+     "v": "w",
+     "n": "Chẩn đoán nhồi máu não cần hình ảnh loại trừ chảy máu trước (QĐ 3312/2024, Nhồi máu não cấp, mục 3.3)."
+    },
+    {
+     "t": "Yên tâm vì HINTS kiểu ngoại biên, kê thuốc chống chóng mặt và hẹn tái khám",
+     "v": "h",
+     "n": "Có nghe kém mới thì HINTS ngoại biên không loại được đột quỵ (GRACE-3 2023, khuyến cáo 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Mất nghe tiếp nhận tai trái đột ngột (qua đêm), nghĩ điếc đột ngột, trên nền nghe kém không đối xứng đã đo",
+     "Hội chứng tiền đình cấp: chóng mặt liên tục, rung giật nhãn cầu, dáng đi chao",
+     "Chưa loại trừ: nhồi máu vùng động mạch tiểu não trước dưới; u góc cầu tiểu não",
+     "Đã loại: nút ráy tai",
+     "Bối cảnh: nóng rát thượng vị đang tự uống omeprazol; ở xa, khó khăn tiền"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi trước hết: bắt đầu lúc nào, lần cuối bình thường, chóng mặt liên tục hay từng cơn, có dấu khu trú không. Triệu chứng mới là dữ kiện đắt nhất, không phải 'bệnh cũ nặng thêm'.",
+     "Khám: thần kinh và dáng đi → vận nhãn → nghe → soi tai. Âm thoa đổi so với lần trước ở mức độ: tai trái giờ hầu như không nghe đường khí, tiếng đường xương chạy sang tai đối diện.",
+     "Vì sao HINTS 'lành' không đủ: nhồi máu nhánh tai trong của động mạch tiểu não trước dưới làm tổn thương cả cơ quan ngoại biên nên đầu đẩy bất thường như viêm tiền đình. Thêm nghiệm nghe ('HINTS cộng') giúp bắt ca này (GRACE-3 2023, khuyến cáo 3 và phần HINTS plus). Cộng hưởng từ khuếch tán trong 48 giờ đầu cũng chỉ nhạy khoảng 80–90% (GRACE-3 2023, phần thời điểm chụp).",
+     "Cái bẫy của lượt này: đã có 'hồ sơ' nghe kém và lịch chụp, nên dễ xem hôm nay là phần tiếp theo của chuyện cũ; chị lại quy cho nắng và trúng gió.",
+     "Chóng mặt gặp ở 20–40% người điếc đột ngột (QĐ 5643/2015, Điếc đột ngột, mục 3.1), nên vẫn có thể chỉ là điếc đột ngột – nhưng đó là chẩn đoán sau khi loại trừ."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển cấp cứu, không phải chuyển hẹn. Trong lúc chờ xe: an toàn (nằm, chống ngã), sinh hiệu, đường huyết, khám thần kinh lặp lại, viết bàn giao, gọi người nhà và nơi nhận.",
+     "Bàn giao có giờ, dấu khám, thính lực đồ cũ, thuốc và bệnh dạ dày, câu hỏi cần trả lời.",
+     "Tại tuyến nhận, sau khi loại trung ương, hai cách điều trị điếc đột ngột đều được ghi: (1) corticoid toàn thân trong 2 tuần đầu (tùy chọn – AAO-HNSF 2019 điếc đột ngột, KAS 8), prednison 1 mg/kg/ngày, tối đa 60 mg, đủ liều 7–14 ngày rồi giảm dần (Bảng 10), không dùng thường quy giãn mạch, hoạt mạch (KAS 11); hoặc (2) phác đồ QĐ 5643/2015, mục 4 (7–10 ngày: methylprednisolon 40 mg tĩnh mạch kèm piracetam, Tanakan, betahistin…). Khác nhau do văn bản 2015 theo kinh nghiệm điều trị, khuyến cáo 2019 dựa trên thử nghiệm và tổng quan.",
+     "Hồi phục không hoàn toàn thì tiêm corticoid hòm nhĩ trong 2–6 tuần (AAO-HNSF 2019 điếc đột ngột, KAS 10); đo lại thính lực khi hết đợt và trong 6 tháng (KAS 12).",
+     "Không kê đơn tại phòng khám."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Đi ngay bằng xe cấp cứu, mang thẻ BHYT, phiếu thính lực và vỉ thuốc dạ dày; không chờ lịch hẹn.",
+     "Trên đường nằm nghiêng an toàn, chưa ăn uống tới khi bệnh viện cho phép; báo ngay nếu nói khó, yếu liệt, lơ mơ.",
+     "Sau khi ra viện: đo lại thính lực khi hết đợt điều trị và trong 6 tháng (AAO-HNSF 2019 điếc đột ngột, KAS 12); hỏi về máy trợ thính, thiết bị chuyển tín hiệu nếu còn nghe kém (KAS 13)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị đến bệnh viện tỉnh lúc 10 giờ. Cộng hưởng từ sọ não có chuỗi khuếch tán và ống tai trong không thấy nhồi máu, không thấy u ống tai trong hay góc cầu tiểu não; theo dõi thần kinh hai ngày không có dấu mới. Thính lực đồ tai trái 70/80/85/90 dB, tụt trên 30 dB ở ba tần số liền so với lần đo trước: điếc đột ngột tiếp nhận trên nền nghe kém không đối xứng, chưa tìm thấy nguyên nhân. Chị được dùng corticoid ngay ngày đầu, có theo dõi dạ dày; hết chóng mặt sau một tuần, thính lực hồi một phần (50/55/60/75 dB), còn ù. Chị được hẹn đo lại trong 6 tháng, tư vấn máy trợ thính, đeo bảo vệ tai phải – tai còn tốt. Nhờ có thính lực đồ nền từ lần chuyển đầu, mức tụt được xác định ngay.",
+ "nhieu": [
+  "Đợt nắng gắt ngoài công trường và thuyết 'ráy trương vì mồ hôi' – mốc để ý, không phải nguyên nhân được chứng minh.",
+  "Ráy tai có thật trong ống tai trái nhưng ít, không bít.",
+  "Nóng rát thượng vị và omeprazol tự mua: không giải thích nghe kém, nhưng phải bàn giao vì liên quan quyết định corticoid."
+ ],
+ "bai_hoc_bien": [
+  "Đáp án là chuyển tuyến: giá trị của lượt khám là nhận ra giới hạn (không đo, không chụp được) và chuyển đúng lúc, đúng câu hỏi, đúng giấy tờ – không phải làm một thủ thuật cho người bệnh vui.",
+  "Bẫy neo vào chẩn đoán người bệnh đưa sẵn: có mốc khởi phát, có ráy thật, có lời giải thích hợp lý. Gỡ bằng một nghiệm có thể phản bác chẩn đoán đó: âm thoa.",
+  "Đóng ca sớm khi tìm được một bất thường (ráy) mà chưa hỏi nó có giải thích đủ mọi dữ kiện hay không.",
+  "'Mới ba tuần' thường là lúc để ý, không phải lúc bắt đầu: hỏi tai nghe điện thoại, người khác nhận xét gì.",
+  "Người ở xa, ngại tiền: hỏi thẳng, sắp một chuyến nhiều việc, nêu phương án rẻ hơn và giới hạn của nó, đưa giấy dặn dấu hiệu nguy hiểm.",
+  "Triệu chứng mới phải mở lại hồ sơ: lịch hẹn chụp đang có không làm cấp cứu thành không cấp cứu.",
+  "HINTS kiểu ngoại biên kèm mất nghe mới: chưa được yên tâm.",
+  "Soi tai gần như bình thường không có nghĩa là bệnh nhẹ: phần cần lo nằm sau màng nhĩ."
+ ],
+ "diem_nho": [
+  "Nghe kém + đầy tai chưa chắc là dẫn truyền; dùng âm thoa trước khi đổ cho ráy (AAO-HNSF 2019 điếc đột ngột, KAS 1).",
+  "Nghe kém không đối xứng: đo thính lực và đánh giá thêm, thường là cộng hưởng từ ống tai trong (AAO-HNSF 2024 nghe kém tuổi già, KAS 4–5).",
+  "Điếc đột ngột: giảm ≥ 30 dB ở ≥ 3 tần số liên tiếp trong 72 giờ; thính lực đồ sớm, trong 14 ngày (AAO-HNSF 2019 điếc đột ngột, KAS 4); là cấp cứu tai mũi họng (QĐ 5643/2015).",
+  "Chóng mặt cấp + mất nghe mới một bên: nghĩ đột quỵ tiểu não trước dưới (GRACE-3 2023, khuyến cáo 3; Đồng thuận chóng mặt Thụy Sĩ 2025 (Tarnutzer), Bảng 1).",
+  "Phiếu chuyển BHYT mẫu Phụ lục VI, giá trị 10 ngày làm việc (TT 01/2025/TT-BYT, Điều 12)."
+ ],
+ "nguon": [
+  "AAO-HNSF 2024, Clinical Practice Guideline: Age-Related Hearing Loss (Otolaryngol Head Neck Surg 170(S2)): KAS 4, 5 (Bảng 6), 6, 7.",
+  "AAO-HNSF 2019, Clinical Practice Guideline: Sudden Hearing Loss (Update) (161(1S)): KAS 1 (Bảng 5), 2–8 (Bảng 9, 10), 10–13.",
+  "AAO-HNSF 2017, Clinical Practice Guideline (Update): Earwax (156(1S)): định nghĩa nút ráy, KAS 5A, 8, bảng lời dặn Do/Don't.",
+  "Bộ Y tế, QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng: Điếc đột ngột; Ù tai; Bệnh Ménière mục 3; Viêm tai ngoài.",
+  "GRACE-3 2023 (Acute dizziness and vertigo in the emergency department, Acad Emerg Med): khuyến cáo 2–4, HINTS plus, thời điểm chụp.",
+  "Tarnutzer 2025, Diagnosis and treatment of vertigo and dizziness – Swiss interdisciplinary guidance (HNO 73 Suppl 3): Bảng 1.",
+  "Bộ Y tế, QĐ 3312/QĐ-BYT 2024, Hướng dẫn chẩn đoán và điều trị đột quỵ não: Nhồi máu não cấp, mục 3.1, 3.3, 4.1.",
+  "VNAGE 2024, đồng thuận chẩn đoán và điều trị khó tiêu chức năng: khuyến cáo 1.",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15: Điều 11, 13, 60, 61. TT 01/2025/TT-BYT: Điều 12, Phụ lục VI. TT 32/2023/TT-BYT: Điều 52."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-24. Tài liệu đã đọc: TL-0553 (KAS 4–7, Bảng 6), TL-0563 (KAS 1–13, Bảng 5, 9, 10), TL-0567 (định nghĩa, KAS 2–10, bảng lời dặn), TL-0130 (Điếc đột ngột tr. 55–57, Ménière, Ù tai, Viêm tai ngoài), TL-0072 (khuyến cáo 2–4, HINTS plus), TL-0451 (Bảng 1), QĐ 3312/2024 (mục 3.1, 3.3, 4.1), TL-0178, TL-0007, TL-0003, TL-0669.",
+  "Không có trong tài liệu đã tải: thời hạn chuyển cho nghe kém không đối xứng tiến triển chậm; tư thế vận chuyển và nhịn ăn (lời dặn an toàn chung của người viết).",
+  "Cặp tương phản P-0611 vai A (ca đối TM-0377 chưa viết)."
+ ]
+}
