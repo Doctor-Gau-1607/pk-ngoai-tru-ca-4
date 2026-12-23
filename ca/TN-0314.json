@@ -1,0 +1,824 @@
+{
+ "ma_ca": "TN-0314",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TN_dai_mau_danh_gia",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Đái máu (đánh giá)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư bàng quang",
+   "Sỏi",
+   "Viêm cầu thận"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Văn Đước",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Nông dân làm lúa, mùa gặt tự khiêng bao lúa xuống ghe",
+  "can_nang": 58,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'chú'. Ông xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Bà Lài (vợ) xưng 'tôi', gọi chồng là 'ổng'.",
+  "tinh_cach": "Hiền, ít đi khám, quen mua thuốc ở tiệm. Đang rất sợ: nói nhanh, run tay, hỏi đi hỏi lại 'tôi có sao không', tin là khiêng nặng làm 'bể mạch máu trong bụng'. Tiếc tiền, đang mùa gặt nên ngại đi tỉnh.",
+  "kieu_nhieu": "Sợ hãi quá mức: trả lời lạc sang nỗi sợ, chen ngang 'chết không bác sĩ', giảm nhẹ chuyện thuốc lá, chối đợt đổi màu trước vì sợ nghe là bệnh lâu. Chỉ bình tĩnh kể rõ khi bác sĩ gọi đúng tên nỗi sợ, nói rõ hiện chưa thấy dấu hiệu nguy cấp và hỏi từng câu ngắn. Được trấn an suông ('không sao đâu') thì không tin, lại đòi kháng sinh.",
+  "nguoi_nha": "Vợ (bà Lài, 63 tuổi) chở đến, ít nói, hay nhắc chuyện ổng hút thuốc.",
+  "ten_nguoi_nha": "Phạm Thị Lài",
+  "ngoai_hinh": {
+   "da": "#b98a62",
+   "toc": "#8a8580",
+   "kieuToc": "ngan",
+   "ao": "#6f7f5a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c99a74",
+    "toc": "#2b2420",
+    "kieuToc": "bui",
+    "ao": "#8a6f9e",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 3,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đi tiểu ra nước đỏ từ chiều nay, sợ bể mạch máu vì khiêng lúa",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Buổi tối, ngoài giờ, không có kỹ thuật viên: phòng khám không làm được xét nghiệm máu, soi cặn nước tiểu, siêu âm, X-quang; mẫu gửi đi tối nay đến hôm sau mới có kết quả. Còn dùng được: khám lâm sàng, thăm trực tràng, que thử nước tiểu, máy đo huyết áp, SpO₂, điện tim, lưu lượng đỉnh kế. Khoa Tiết niệu bệnh viện tỉnh (soi bàng quang, CT) cách 28 km, khám giờ hành chính."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "18 giờ 40, chú Lâm Văn Đước, 67 tuổi, nông dân, được vợ chở đến: chiều nay đi tiểu ra nước đỏ. Chú run, nói nhanh, hỏi liên tục 'có chết không'. Điều dưỡng Linh: HA 152/88 mmHg, mạch 96 l/p đều, thở 20 l/p, SpO₂ 97%, nhiệt độ 36,8 °C. Phòng xét nghiệm và siêu âm đã đóng.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chú Đước ra về với lời 'do khiêng nặng, nghỉ là hết' hoặc hẹn 'bữa nào rảnh ghé thử nước tiểu'. Đang mùa gặt, lại sợ nghe tin xấu, nếu nước tiểu trong lại chú rất dễ coi là khỏi và không đi soi nữa. Nam từ 60 tuổi, hút thuốc nhiều năm, có đái máu đại thể thuộc nhóm nguy cơ cao cần soi bàng quang và chụp đường tiết niệu trên dù máu đã hết (AUA/SUFU Microhematuria 2025, Bảng 4, phát biểu 15; NICE NG12 mục 1.6.4). Bỏ lỡ lúc này là có thể bỏ lỡ một khối u khi còn sớm.",
+    "theo_doi": "Chú nằm lại phòng khám tối nay nhưng không có soi cặn, siêu âm hay soi bàng quang, nên sáng ra vẫn không biết máu từ đâu. Nước tiểu nhạt dần dễ làm cả chú lẫn người khám yên tâm và quên giấy chuyển. Chú không có máu cục gây tắc hay dấu mất máu nhiều, là những tình huống cần can thiệp tại chỗ (QĐ 3931/2015, Đái máu mục 3); việc cần là hẹn đúng nơi soi (AUA/SUFU Microhematuria 2025, phát biểu 15). Một đêm nằm chờ còn làm chú sợ thêm.",
+    "cap_cuu": "Xe cấp cứu đưa chú lên tỉnh trong đêm, chú càng tin mình sắp chết. Chú huyết động ổn, vẫn tiểu được, không sốt, chưa có chỉ định truyền máu hay dẫn lưu khẩn (QĐ 3931/2015, Đái máu mục 3). Cấp cứu nhiều khả năng cho về trong đêm vì soi bàng quang, CT niệu là việc làm theo hẹn; chú tốn tiền, mất công gặt và có thể không quay lại.",
+    "nhap_vien": "Chú bị xếp giường nội khoa 'cầm máu, truyền dịch, kháng sinh' trong khi chưa có dấu nhiễm trùng hay mất máu nhiều (QĐ 3931/2015, Đái máu mục 3). Nằm viện không thay được soi bàng quang và chụp đường tiết niệu trên; nếu ra viện khi nước tiểu đã trong mà chưa soi thì nguy cơ bỏ sót u còn nguyên (AUA/SUFU Microhematuria 2025, phát biểu 15). Đang mùa gặt, chú dễ xin về giữa chừng."
+   },
+   "loi_mo": "Bác sĩ ơi, coi giùm tôi với! Chiều nay tôi đi tiểu ra đỏ lòm. Sáng khiêng lúa nặng quá, chắc tôi bể mạch máu trong bụng rồi. Tôi có chết không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "152/88",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ trưa đến giờ đi tiểu 3 lần, nước tiểu đỏ. Sợ 'bể mạch máu', sợ chết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: đái ra máu nhìn thấy được"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Lần đầu khoảng 2 giờ chiều đỏ sẫm nhất, đỏ từ đầu tới cuối bãi, có 2 sợi máu đông nhỏ như đầu tăm. Lần gần nhất chỉ còn hồng nhạt. Không nhỏ máu ra quần giữa các lần tiểu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đái máu: cả bãi, có máu cục nhỏ, đang nhạt dần"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Sáng nay khiêng hơn hai chục bao lúa, mỗi bao cỡ 50 kg, xuống ghe. Gần trưa mỏi lưng, đầu giờ chiều đi tiểu thì thấy đỏ. Không té, không bị va đập vào lưng hay bụng dưới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau khiêng nặng, không chấn thương"
+    },
+    {
+     "id": "dau_lung",
+     "noi_dung": "Mỏi đau hai bên thắt lưng, tăng khi cúi và xoay người, nằm nghỉ thì đỡ. Không đau quặn từng cơn, không lan xuống bẹn hay bìu, không buồn nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau kiểu cơ, không giống cơn đau quặn thận"
+    },
+    {
+     "id": "kich_thich",
+     "noi_dung": "Không tiểu buốt, không rát, không mắc tiểu liên tục, không sốt, không ớn lạnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng nhiễm khuẩn tiết niệu"
+    },
+    {
+     "id": "bi_tieu",
+     "noi_dung": "Vẫn tiểu được ra hết, không bí, không đau căng bụng dưới, không chóng mặt, không xỉu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không bí tiểu, không dấu mất máu"
+    },
+    {
+     "id": "tieu_duoi",
+     "noi_dung": "Vài năm nay đêm dậy tiểu 2 lần, tia tiểu yếu hơn hồi trẻ, rặn một chút mới ra. Chưa khám bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng đường tiểu dưới có sẵn"
+    },
+    {
+     "id": "dot_truoc",
+     "noi_dung": "Khoảng 3 tuần trước có một buổi sáng nước tiểu hồng như nước rửa thịt, không đau, qua trưa hết. Hôm đó không khiêng gì nặng. Chú nghĩ do uống ít nước nên bỏ qua.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ đã trấn an cụ thể (chưa thấy dấu hiệu nguy cấp) rồi hỏi rõ: trước đây có lần nào nước tiểu đổi màu, hồng hay đỏ không. Hỏi 'trước giờ có bệnh gì không' thì chỉ kể hen.",
+     "k": 1,
+     "y": "Đã có một đợt đái máu không đau, không liên quan khiêng nặng"
+    },
+    {
+     "id": "thuoc_la",
+     "noi_dung": "Hút thuốc từ hồi 20 tuổi tới giờ, ngày gần một gói, có khi quấn thuốc rê. Chưa bỏ lần nào lâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hút thuốc hơn 30 gói-năm"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Bệnh hen hơn 10 năm. Xịt 'bình xanh' salbutamol mỗi khi nặng ngực, khò khè, tuần chừng 4–5 lần; hồi trước có 'bình nâu' xịt ngừa mỗi ngày nhưng bỏ hai năm nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc xịt hen đang dùng"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống aspirin, thuốc loãng máu, thuốc giảm đau hay thuốc nam. Chiều nay chưa uống thuốc gì. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dùng kháng đông, kháng kết tập; chưa tự uống kháng sinh"
+    },
+    {
+     "id": "nuoc_do_khac",
+     "noi_dung": "Mấy hôm nay không ăn thanh long ruột đỏ, củ dền; không uống thuốc lao hay thuốc gì làm đỏ nước tiểu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Loại nguyên nhân làm đỏ nước tiểu không do máu"
+    },
+    {
+     "id": "than",
+     "noi_dung": "Gần đây không đau họng, không lở ngứa ngoài da. Không phù mặt, phù chân, nước tiểu không ít đi, không nổi bọt. Chưa ai nói có bệnh thận hay cao huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý viêm cầu thận"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng bị sỏi, chưa mổ xẻ hay xạ trị. Nhà không ai ung thư đường tiểu hay sỏi thận. Làm ruộng, phun thuốc sâu bằng bình đeo vai từ trẻ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, gia đình, phơi nhiễm nghề"
+    },
+    {
+     "id": "noi_so",
+     "noi_dung": "Ông Tư cùng xóm đi tiểu ra máu, ít tháng sau nghe nói ung thư rồi mất. Chú sợ mình giống vậy, sợ bỏ lại bà vợ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi sợ cụ thể: ung thư như người cùng xóm"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chú muốn được kê 'kháng sinh loại mạnh' uống cho hết máu: nghĩ trong bụng bị 'viêm', lần lên cơn hen nào tiệm thuốc bán kháng sinh cũng đỡ. Có thuốc uống thì khỏi phải đi tỉnh giữa mùa gặt và khỏi phải nghe tin xấu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chú mong được giúp gì nhất, hỏi vì sao ngại đi bệnh viện tỉnh, hoặc khi bác sĩ nói chưa cần thuốc.",
+     "k": 1,
+     "y": "Lý do thật: muốn được kê kháng sinh để khỏi phải đi tỉnh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, lo lắng, vã mồ hôi nhẹ lòng bàn tay. Thể trạng trung bình (BMI 21,8). Da niêm hồng. Không phù mi mắt, không phù chân. Không chấm, mảng xuất huyết.",
+     "k": 1
+    },
+    "nuoc_tieu_mau": {
+     "a": "Mẫu vừa lấy màu hồng đỏ nhạt, hơi đục, đáy cốc có một sợi máu đông nhỏ.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Không thấy cầu bàng quang. Rung thận hai bên không đau, chạm thận và bập bềnh thận âm tính.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Tuyến tiền liệt to đều hai thùy, mất nhẹ rãnh giữa, mật độ chắc đàn hồi, mặt nhẵn, không nhân cứng, không đau. Găng không dính máu.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau cơ cạnh sống thắt lưng hai bên, đau tăng khi cúi. Không đau mấu gai, Lasègue âm tính.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Nghỉ 10 phút, đo lại: tay phải 142/84, tay trái 140/84 mmHg; mạch 86 l/p.",
+     "k": 0
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Miệng sáo không chảy máu, không dịch, không tổn thương.",
+     "k": 0
+    },
+    "bui_tinh_hoan": {
+     "a": "Bìu, tinh hoàn, mào tinh hai bên bình thường, không đau, không thoát vị bẹn.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng sạch, amiđan không sưng.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da sạm nắng, không ban, không vết lở hay chốc, không bầm máu.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "e",
+     "r": "Máu 3+ · Bạch cầu âm tính · Nitrit âm tính · Protein vết · Glucose âm tính · Ceton âm tính",
+     "ab": 1,
+     "n": "Làm được tối nay. Máu 3+, nitrit và bạch cầu âm: không ủng hộ nhiễm khuẩn. Que không phân biệt chắc hồng cầu với myoglobin, hemoglobin (KDIGO 2021 mục 1.3; QĐ 3931/2015, Đái máu mục 2b); có sợi máu đông là máu thật."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Phòng xét nghiệm đã đóng.",
+     "n": "Soi cặn xác nhận hồng cầu và tìm hồng cầu biến dạng, trụ (KDIGO 2021 mục 1.3; AUA/SUFU Microhematuria 2025, phát biểu 1–2). Làm ở tuyến trên.",
+     "thay_the": "que_nt"
+    },
+    "soi_bang_quang": {
+     "v": "e",
+     "r": "Phòng khám không có.",
+     "n": "Bắt buộc ở người nguy cơ cao (AUA/SUFU Microhematuria 2025, phát biểu 15; EAU male LUTS 2026 mục 4.11). QĐ 3931/2015 khuyên soi khi đang đái máu: thêm lý do đi sớm."
+    },
+    "ct_nieu": {
+     "v": "e",
+     "r": "Phòng khám không có.",
+     "n": "Hình ảnh cắt lớp đường tiết niệu trên, ưu tiên CT niệu nhiều thì (AUA/SUFU Microhematuria 2025, phát biểu 15); QĐ 3931/2015 mục 2c: chụp cắt lớp, chụp ngược dòng khi đái máu từ một bên niệu quản."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Phòng xét nghiệm đã đóng.",
+     "n": "Creatinin máu là thành phần đánh giá ban đầu (AUA/SUFU Microhematuria 2025, phát biểu 3), cần trước khi tiêm cản quang."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Siêu âm đã đóng.",
+     "n": "QĐ 3931/2015 mục 2a: siêu âm hệ thận – tiết niệu. Độ nhạy với sỏi thận chỉ khoảng 45% (EAU Urolithiasis 2026 mục 3.3.1) và không loại được u đường niệu trên (EAU NMIBC 2026, chương Chẩn đoán)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Phòng xét nghiệm đã đóng.",
+     "n": "Đánh giá mất máu; làm khi đến tuyến trên. Tối nay dựa vào mạch, huyết áp, da niêm."
+    },
+    "psa": {
+     "v": "a",
+     "r": "Phòng xét nghiệm đã đóng.",
+     "n": "NICE NG12 mục 1.6.2: cân nhắc PSA kèm thăm trực tràng khi đái máu đại thể; bàn ở tuyến trên."
+    },
+    "cay_nuoc_tieu": {
+     "v": "a",
+     "r": "Chỉ gửi đi được.",
+     "n": "QĐ 3931/2015 mục 2a: cấy vi khuẩn tùy lâm sàng. Không buốt, sốt, nitrit âm nên không bắt buộc."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang, 94 l/p, không bất thường.",
+     "n": "Không cần cho đái máu; làm để trấn an khi người bệnh hồi hộp thì chấp nhận."
+    },
+    "xq_bung": {
+     "n": "Không thay được CT niệu; phòng khám cũng không chụp được tối nay."
+    },
+    "ct_bung": {
+     "n": "Nếu chụp cắt lớp thì là CT hệ tiết niệu nhiều thì, không phải CT bụng thường (AUA/SUFU Microhematuria 2025, phát biểu 15)."
+    },
+    "crp": {
+     "n": "Không sốt, không dấu nhiễm khuẩn."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu đại thể không đau, chưa rõ nguyên nhân, ở nam 67 tuổi hút thuốc nhiều – nguy cơ cao, cần loại trừ u đường tiết niệu",
+     "ok": 1,
+     "n": "Nước tiểu đỏ có sợi máu đông, que máu 3+, không buốt sốt; đã có một đợt 3 tuần trước; nam ≥ 60, hơn 30 gói-năm (AUA/SUFU Microhematuria 2025, Bảng 4)."
+    },
+    {
+     "t": "Ung thư bàng quang (hoặc u đường niệu khác)",
+     "n": "Chưa loại trừ được và là điều phải loại đầu tiên: QĐ 3931/2015 mục 2c 'trước hết phải cảnh giác với khối u'; hút thuốc là yếu tố nguy cơ quan trọng nhất (EAU NMIBC 2026, chương Dịch tễ). Chỉ soi bàng quang mới trả lời được (EAU NMIBC 2026, chương Chẩn đoán)."
+    },
+    {
+     "t": "Sỏi tiết niệu",
+     "n": "Không cơn đau quặn, không lan bẹn, rung thận không đau; đau lưng kiểu cơ. Sỏi vẫn có thể không triệu chứng (EAU Urolithiasis 2026 mục 3.3.1) nên phải chụp."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Ít nghĩ: không phù, không thiểu niệu, không nhiễm trùng trước đó, protein vết; đái máu do viêm cầu thận không có máu cục và thường không kèm triệu chứng đường tiểu (KDIGO 2021 mục 1.3). Cần soi cặn, protein niệu, creatinin để loại."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu (viêm bàng quang, viêm tuyến tiền liệt)",
+     "n": "Không buốt, rắt, sốt; nitrit, bạch cầu âm; tuyến tiền liệt không đau."
+    },
+    {
+     "t": "Chấn thương do khiêng nặng làm vỡ mạch, vỡ thận",
+     "n": "Không té, va đập; mạch, huyết áp ổn; bụng mềm. Không tài liệu đã tải nào cho thấy khiêng nặng đủ giải thích đái máu, nhất là khi đã có một đợt trước đó."
+    },
+    {
+     "t": "Nước tiểu đỏ không do máu (thức ăn, thuốc, myoglobin, hemoglobin)",
+     "n": "QĐ 3931/2015 mục 2b. Không ăn thức ăn nhuộm màu, không thuốc; có sợi máu đông."
+    },
+    {
+     "t": "Chảy máu từ tuyến tiền liệt phì đại lành tính",
+     "n": "Có triệu chứng đường tiểu dưới, tuyến to đều. Chỉ được kết luận sau khi đã loại u, sỏi (AUA/SUFU Microhematuria 2025, phát biểu 5–6 và bàn luận nguyên nhân lành tính)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khoa Tiết niệu bệnh viện tỉnh, đi trong vài ngày (không quá 2 tuần), để soi bàng quang, chụp CT niệu (hoặc siêu âm trước), soi cặn, creatinin, công thức máu; giấy chuyển ghi đái máu đại thể, hai đợt, hút thuốc hơn 30 gói-năm, hen, thuốc đang dùng",
+     "v": "c",
+     "n": "Nguy cơ cao: soi bàng quang + hình ảnh cắt lớp đường niệu trên (AUA/SUFU Microhematuria 2025, Bảng 4, phát biểu 15); đường chuyển nghi ung thư khi ≥ 45 tuổi đái máu đại thể không do nhiễm khuẩn (NICE NG12 mục 1.6.4). QĐ 3931/2015 mục 2a, 2c: siêu âm, soi bàng quang, chụp cắt lớp. Mốc '2 tuần' là lựa chọn của ca; số ngày cụ thể không có trong đoạn đã đọc."
+    },
+    {
+     "t": "Trấn an có cấu trúc: gọi đúng tên nỗi sợ; nói rõ tối nay chưa thấy dấu hiệu nguy cấp; máu trong nước tiểu có nhiều nguyên nhân; chưa thể nói chắc không phải u, nên phải soi; hẹn rõ bước tiếp theo và hỏi lại chú đã hiểu gì",
+     "v": "c",
+     "n": "Không hứa 'không sao' vì chưa loại được u (QĐ 3931/2015 mục 2c). Chia sẻ thông tin, cùng quyết định: NICE NG197 (nguyên tắc chung)."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích vì sao và nói kháng sinh không thay được việc soi",
+     "v": "c",
+     "n": "Không buốt, sốt, nitrit và bạch cầu âm: QĐ 3931/2015 Đái máu mục 3 chỉ dùng kháng sinh khi có dấu hiệu nhiễm trùng. Niềm tin 'hen lên cơn uống kháng sinh mới đỡ' cũng không đúng: không kê thường quy cho đợt cấp hen (GINA 2026, mục Xử trí đợt cấp)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay nếu: bí tiểu hoặc ra máu cục gây tắc, nước tiểu đỏ sẫm kéo dài hay nhiều hơn, chóng mặt, xỉu, sốt, đau dữ dội hông lưng",
+     "v": "c",
+     "n": "Máu cục gây tắc cần dẫn lưu, mất máu nhiều cần truyền (QĐ 3931/2015 Đái máu mục 3); đau quặn kèm sốt cần đánh giá ngay (EAU Urolithiasis 2026 mục 3.3)."
+    },
+    {
+     "t": "Uống đủ nước, tạm nghỉ khiêng nặng vài ngày cho đỡ đau lưng, giữ lịch đi tỉnh dù nước tiểu đã trong",
+     "v": "a",
+     "n": "Lượng nước và thời gian nghỉ cho đái máu không có trong tài liệu đã tải; đây là lời dặn thận trọng."
+    },
+    {
+     "t": "Paracetamol 500 mg khi đau lưng, tối đa dưới 3 g/ngày (thận trọng hơn) hoặc không quá 4 g/ngày",
+     "v": "a",
+     "n": "Dưới 3 g/ngày ở người cao tuổi (QĐ 361/2014, Phụ lục NSAID mục 3.3); mức chung không quá 4 g/24 giờ (cùng văn bản, Phụ lục thuốc giảm đau mục 3.1)."
+    },
+    {
+     "t": "Tư vấn ngắn bỏ thuốc lá ngay trong buổi này",
+     "v": "a",
+     "n": "Khuyên ngắn mọi người hút thuốc ở mọi lần tiếp xúc (WHO 2024 cai thuốc lá, khuyến cáo 1). Tối nay ông đang sợ: nói ngắn, làm kỹ ở lần sau."
+    },
+    {
+     "t": "Chỉnh thuốc hen ngay tối nay: ICS–formoterol thay cho salbutamol đơn độc",
+     "v": "a",
+     "n": "Không dùng SABA đơn thuần (QĐ 1851/2020 Bảng 5; GINA 2026). Phổi hiện thông: làm tối nay hoặc khi tái khám đều được."
+    },
+    {
+     "t": "Thuốc cầm máu tranexamic acid uống trong khi chờ đi tỉnh",
+     "v": "a",
+     "n": "QĐ 3931/2015 mục 3 có nêu Transamin là điều trị triệu chứng. Máu đang nhạt, nguồn chảy chưa rõ: không bắt buộc. Nhãn thuốc (SmPC tranexamic acid dạng tiêm, Tillomed, Anh, 2026, mục 4.4) dặn theo dõi sát vì máu từ đường tiết niệu trên có thể đông gây tắc."
+    },
+    {
+     "t": "Kê kháng sinh 'cho chắc' (amoxicillin, ciprofloxacin…) theo yêu cầu",
+     "v": "w",
+     "n": "Không có dấu nhiễm khuẩn (QĐ 3931/2015 mục 3); tạo cảm giác đã chữa xong, làm trễ việc tìm u (nhận định của ca)."
+    },
+    {
+     "t": "Giảm đau lưng bằng NSAID (diclofenac, ibuprofen, meloxicam)",
+     "v": "w",
+     "n": "Đang chảy máu chưa rõ nguồn, hen, cao tuổi: QĐ 361/2014 Phụ lục NSAID mục 3.2 (chảy máu chưa kiểm soát; thận trọng khi hen) và 3.3 (người cao tuổi tránh nếu có thể). GINA 2026: hen đơn thuần không phải chống chỉ định trừ khi từng phản ứng; lý do chính ở đây là chảy máu và tuổi."
+    },
+    {
+     "t": "Kết luận 'do khiêng nặng, nghỉ là hết', không cần đi đâu",
+     "v": "h",
+     "n": "Bỏ sót u đường niệu ở người nguy cơ cao (AUA/SUFU Microhematuria 2025, Bảng 4; NICE NG12 mục 1.6.4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu đại thể không đau, toàn bãi, có sợi máu đông nhỏ, huyết động ổn, không bí tiểu",
+     "Đợt thứ hai (đợt trước khoảng 3 tuần, không liên quan gắng sức)",
+     "Nguy cơ cao ung thư đường tiết niệu: nam 67 tuổi, hút thuốc hơn 30 gói-năm",
+     "Chưa rõ nguyên nhân: cần loại u bàng quang, u đường niệu trên, sỏi, bệnh cầu thận",
+     "Kèm theo: đau cơ thắt lưng sau khiêng nặng; triệu chứng đường tiểu dưới, tuyến tiền liệt to đều; hen đang chỉ dùng salbutamol; hút thuốc lá"
+    ],
+    "phan_tich_chan_doan": [
+     "Xác nhận đái máu: thấy tận mắt, que máu 3+, có sợi máu đông. Vẫn cần soi cặn ở tuyến trên để loại nước tiểu đỏ không do hồng cầu (QĐ 3931/2015, Đái máu mục 2a, 2b). Xác nhận đái máu vi thể: que ≥ 1+ đủ để đánh giá tiếp (QĐ 2388/2024 mục 3.2.2) hoặc phải soi cặn ≥ 3 hồng cầu/quang trường (AUA/SUFU Microhematuria 2025, phát biểu 1–2; KDIGO 2021 mục 1.3) – cả hai cách, khác nhau do QĐ 2388 viết cho sàng lọc ở tuyến ít nguồn lực.",
+     "Thứ tự nghĩ: cầu thận hay ngoài cầu thận, rồi ở đâu. Máu cục, protein vết, không phù, không nhiễm trùng trước đó: nghiêng ngoài cầu thận (KDIGO 2021 mục 1.3; QĐ 2388/2024, bài viêm cầu thận sau nhiễm trùng).",
+     "Sỏi: không điển hình nhưng sỏi có thể không triệu chứng; đau lưng ở đây tăng khi cúi, ấn đau cơ, rung thận âm tính.",
+     "Nhiễm khuẩn: không buốt, rắt, sốt; nitrit, bạch cầu âm. Không có cơ sở gọi là 'viêm'.",
+     "Khiêng nặng là thứ chú và người khám dễ bám vào nhất. Dừng lại hỏi: nếu không có chuyện khiêng lúa, người đàn ông 67 tuổi hút thuốc, đái máu không đau sẽ được nghĩ gì? Câu trả lời là phải tìm u trước (AUA/SUFU Microhematuria 2025, Bảng 4); đợt 3 tuần trước, lúc không khiêng gì, càng củng cố điều đó.",
+     "Ung thư bàng quang: không có dấu khám nào loại được; thăm trực tràng và bụng bình thường không nói gì về niêm mạc bàng quang (EAU NMIBC 2026, chương Chẩn đoán)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoài giờ, không có kết quả xét nghiệm nhưng quyết định không phụ thuộc kết quả đó: người này đã đủ tiêu chuẩn đánh giá niệu khoa dựa vào tuổi, giới, thuốc lá và đái máu đại thể (AUA/SUFU Microhematuria 2025, Bảng 4; NICE NG12 mục 1.6.4).",
+     "Không cấp cứu: mạch 96 xuống 86 sau nghỉ, huyết áp ổn, tiểu được, máu nhạt dần (QĐ 3931/2015 mục 3). Chuyển có hẹn, có giấy, có số điện thoại để phòng khám gọi nhắc.",
+     "Hình ảnh đường tiết niệu trên: siêu âm và thăm dò theo lâm sàng (QĐ 3931/2015 mục 2a, viết cho tuyến có siêu âm) hoặc CT niệu kèm soi bàng quang cho nhóm nguy cơ cao (AUA/SUFU Microhematuria 2025, phát biểu 15). Ghi cả hai vào giấy chuyển; khoa Tiết niệu chọn thứ tự.",
+     "Thời điểm soi: QĐ 3931/2015 (mục 2a, 2c) khuyên soi khi đang đái máu để thấy nguồn; máu đã hết thì vẫn phải soi vì tiền sử đái máu đại thể đủ xếp nguy cơ cao (AUA/SUFU Microhematuria 2025, Bảng 4). Vì vậy đi sớm, và không hủy hẹn khi nước tiểu trong.",
+     "Hen cần báo trong giấy chuyển: hen là yếu tố nguy cơ phản ứng với thuốc cản quang (Merck Manual Professional, bài Radiographic Contrast Agents).",
+     "Trấn an đúng cách: nói điều đã biết (tối nay ổn), điều chưa biết (nguồn chảy), việc sẽ làm và khi nào; không chiều bằng thuốc hay xét nghiệm thừa. Sau đó mới đáp yêu cầu kháng sinh."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (chỉ khi đau lưng)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần, cách ít nhất 6 giờ, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "3–5 ngày",
+      "ghi_chu": "Trong ngưỡng dưới 3 g/ngày cho người cao tuổi (QĐ 361/2014, Phụ lục NSAID mục 3.3); mỗi lần 500–1.000 mg, cách 6–8 giờ (Phụ lục thuốc giảm đau mục 3.1). Số ngày là lựa chọn của ca."
+     },
+     {
+      "thuoc": "Salbutamol xịt định liều (đang dùng, không đổi tối nay)",
+      "ham_luong": "100 mcg/nhát",
+      "lieu": "Như đang dùng khi khò khè",
+      "duong": "Hít",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Đến lần tái khám",
+      "ghi_chu": "Giữ nguyên tạm thời; không chấp nhận lâu dài salbutamol đơn độc (QĐ 1851/2020 Bảng 5), chỉnh ở lần tái khám. Hàm lượng theo bình người bệnh mang theo."
+     }
+    ],
+    "dan_do": [
+     "Đi khám Khoa Tiết niệu bệnh viện tỉnh trong vài ngày tới, muộn nhất 2 tuần, kể cả khi nước tiểu đã trong (NICE NG12 mục 1.6.4; mốc 2 tuần là lựa chọn của ca). Mang giấy chuyển, bình xịt hen; nói với nơi chụp mình bị hen.",
+     "Đi cấp cứu ngay nếu không tiểu được, ra máu cục nhiều, nước tiểu đỏ sẫm không dứt, chóng mặt, xỉu, sốt hoặc đau hông lưng dữ dội (QĐ 3931/2015 Đái máu mục 3).",
+     "Không tự mua kháng sinh, thuốc giảm đau 'liều' hay thuốc nam.",
+     "Uống đủ nước; vài ngày này nhờ người khiêng thay cho đỡ đau lưng.",
+     "Giảm và bỏ thuốc lá: lần tái khám mình làm kế hoạch cụ thể (WHO 2024, khuyến cáo 1–2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Ba tuần sau, lại buổi tối sau giờ làm đồng. Chú Đước đến đúng hẹn, mang tập giấy của bệnh viện tỉnh và bình xịt xanh. Nước tiểu trong, nhưng chú vẫn hỏi 'còn sót gì không' và 'có cần uống kháng sinh cho dứt'. HA 132/80 mmHg, mạch 78 l/p, SpO₂ 97%, 36,6 °C.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chú bị gửi lên tỉnh lần nữa 'soi lại cho chắc' dù giấy ra đã ghi rõ không cần tái khám niệu nếu không tái phát. Lặp đánh giá khi tình trạng không đổi hiếm khi tìm thêm được gì (AUA/SUFU Microhematuria 2025, bàn luận phát biểu 22–25). Chú mất thêm ngày gặt, chịu thêm một lần soi và càng tin mình có bệnh mà bác sĩ giấu.",
+    "nhap_vien": "Chú nhập viện 'theo dõi cho yên tâm' khi nước tiểu đã trong ba tuần, sinh hiệu bình thường, không có chỉ định truyền máu hay can thiệp (QĐ 3931/2015 Đái máu mục 3). Tốn kém, nghỉ việc, và những việc thật sự còn lại (hen, thuốc lá, lịch theo dõi) lại không được làm ở giường bệnh.",
+    "theo_doi": "Giữ chú lại phòng khám theo dõi không thêm được thông tin: không còn đái máu, mạch và huyết áp bình thường, việc đánh giá đã xong ở tuyến tỉnh. Chú sợ thêm vì nghĩ còn gì đó nguy hiểm; điều cần là giải thích kết quả, dặn khi nào quay lại và lịch kiểm tra (AUA/SUFU Microhematuria 2025, phát biểu 22, 25)."
+   },
+   "loi_mo": "Bác sĩ ơi, ngoài tỉnh soi, chụp đủ hết rồi, mấy tuần nay tiểu trong veo. Mà tôi vẫn run, lỡ còn sót gì thì sao? Hay bác sĩ cho tôi một đợt kháng sinh cho nó dứt hẳn.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "132/80",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_mau",
+     "noi_dung": "Từ hôm sau lần khám đến nay nước tiểu trong, không lần nào hồng hay đỏ, không máu cục, tiểu được bình thường. Lưng hết đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xác nhận đã hết đái máu trên lâm sàng"
+    },
+    {
+     "id": "giay_tinh",
+     "noi_dung": "Giấy bệnh viện tỉnh, làm sau lần khám đầu 8 ngày. Soi bàng quang: niêm mạc và hai lỗ niệu quản bình thường, không u, không sỏi; tuyến tiền liệt hai thùy phì đại, mạch máu nổi trên bề mặt ở cổ bàng quang, chạm vào rỉ máu nhẹ. CT niệu có cản quang (không phản ứng): thận, niệu quản không sỏi, không khối; tuyến tiền liệt khoảng 38 mL.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả soi bàng quang và CT niệu"
+    },
+    {
+     "id": "giay_xn",
+     "noi_dung": "Xét nghiệm cùng ngày ở tỉnh: soi cặn 0–1 hồng cầu/quang trường, không trụ; protein âm, UACR 12 mg/g; cấy nước tiểu âm; Hb 141 g/L; creatinin 92 µmol/L, eGFR 78; PSA 2,1 ng/mL.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Soi cặn, thận, PSA bình thường"
+    },
+    {
+     "id": "loi_tinh",
+     "noi_dung": "Bác sĩ tiết niệu ghi: chưa thấy u, sỏi; nhiều khả năng máu từ mạch bề mặt tuyến tiền liệt phì đại lành tính; không cần thuốc; không cần tái khám niệu nếu không đái máu lại hay có triệu chứng mới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết luận và lời dặn của tuyến trên"
+    },
+    {
+     "id": "sau_soi",
+     "noi_dung": "Soi xong tiểu rát một ngày rồi hết. Không sốt, không tiểu khó thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không biến chứng sau soi"
+    },
+    {
+     "id": "tieu_duoi2",
+     "noi_dung": "Đêm vẫn dậy tiểu 1–2 lần, tia hơi yếu; chú thấy chịu được, không ảnh hưởng làm đồng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng đường tiểu dưới ít phiền"
+    },
+    {
+     "id": "hen2",
+     "noi_dung": "Bốn tuần qua: khò khè, nặng ngực 3–4 ngày mỗi tuần, tuần một đêm thức vì ho, xịt bình xanh 4–5 lần/tuần; làm đồng vẫn được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hen chưa kiểm soát (3/4 câu GINA)"
+    },
+    {
+     "id": "bo_ics",
+     "noi_dung": "Bỏ bình ngừa vì xịt không thấy 'đã' như bình xanh, lại tốn tiền. Chưa ai coi chú xịt bao giờ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi không trách móc vì sao ngưng bình ngừa, hoặc có khó khăn gì khi xịt.",
+     "k": 1,
+     "y": "Lý do bỏ thuốc kiểm soát hen"
+    },
+    {
+     "id": "thuoc_la2",
+     "noi_dung": "Sợ quá nên giảm còn 5–6 điếu/ngày. Muốn bỏ hẳn mà sợ thèm, mấy ông bạn mời hoài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang sẵn sàng bỏ thuốc"
+    },
+    {
+     "id": "con_so",
+     "noi_dung": "Vẫn ngủ không yên, mỗi lần đi tiểu đều nhìn bồn. Sợ 'soi sót'.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Còn lo sau kết quả âm tính"
+    },
+    {
+     "id": "xin_ks",
+     "noi_dung": "Muốn uống một đợt kháng sinh 'cho dứt cái viêm' vì sợ tới mùa sạ lại khiêng nặng rồi bị lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn còn mong được kê kháng sinh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, bớt lo. Da niêm hồng, không phù. Cân 58 kg.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Mẫu nước tiểu vàng trong, không cặn máu.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Không co kéo. Rải rác ran rít cuối thì thở ra hai bên, không ran nổ.",
+     "k": 1,
+     "hien": "Nhịp thở 16 l/p. Lồng ngực cân đối, không co kéo, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Giữa phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít cuối thì thở ra."
+      },
+      {
+       "vi_tri": "Giữa phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít cuối thì thở ra."
+      }
+     ]
+    },
+    "ky_thuat_hit": {
+     "a": "Chú không lắc bình, không thở ra trước, bấm xong mới hít vào nhanh, ngậm hơi 1–2 giây, hai nhát bấm liền trong một lần hít.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Không cầu bàng quang, rung thận không đau.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "e",
+     "r": "Máu âm tính · Bạch cầu âm tính · Nitrit âm tính · Protein âm tính",
+     "n": "Xác nhận hết đái máu tại chỗ; đã khớp soi cặn 0–1 hồng cầu/quang trường ở tỉnh. Que âm tính không thay cho đánh giá đã làm."
+    },
+    "pef": {
+     "v": "u",
+     "r": "PEF tốt nhất 3 lần: 300 L/phút (chưa có trị số tốt nhất trước đây để so)",
+     "n": "Lấy mốc trước khi đổi thuốc. GINA 2026 Hộp 2-2 khuyên đo FEV1 khi bắt đầu điều trị và sau 3–6 tháng; PEF chỉ là mốc tạm khi chưa có hô hấp ký."
+    },
+    "ho_hap_ky": {
+     "v": "e",
+     "r": "Chưa làm được tại phòng khám.",
+     "thay_the": "pef",
+     "n": "Hút hơn 10 gói-năm: phải đánh giá COPD hoặc hen kèm COPD (GINA 2026 mục 3 và 7); QĐ 1851/2020 mục 2.3.3 dùng hô hấp ký. Hẹn làm ở tuyến trên."
+    },
+    "ua": {
+     "n": "Đã soi cặn ở bệnh viện tỉnh sau đợt đái máu: 0–1 hồng cầu/quang trường."
+    },
+    "soi_bang_quang": {
+     "n": "Đã làm 2 tuần trước, âm tính; không lặp khi không tái phát (AUA/SUFU Microhematuria 2025, phát biểu 25)."
+    },
+    "ct_nieu": {
+     "n": "Đã làm, âm tính; thêm tia xạ và cản quang không cần thiết."
+    },
+    "abdus": {
+     "n": "Đã có CT niệu."
+    },
+    "psa": {
+     "n": "Vừa làm ở tỉnh: 2,1 ng/mL."
+    },
+    "cay_nuoc_tieu": {
+     "n": "Đã cấy âm; không triệu chứng thì không cấy lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu đại thể đã hết; đánh giá niệu khoa không thấy u, sỏi, bệnh cầu thận; nguồn chảy nhiều khả năng từ mạch bề mặt tuyến tiền liệt phì đại lành tính",
+     "ok": 1,
+     "n": "Soi bàng quang, CT niệu, soi cặn, UACR, cấy đều phù hợp. Phì đại tuyến tiền liệt có mạch bề mặt là nguyên nhân lành tính (AUA/SUFU Microhematuria 2025, bàn luận). Khiêng nặng có thể là hoàn cảnh khởi phát, không chứng minh được."
+    },
+    {
+     "t": "Ung thư bàng quang",
+     "n": "Soi bàng quang bình thường. Vẫn đánh giá lại nếu đái máu đại thể trở lại (AUA/SUFU Microhematuria 2025, phát biểu 25)."
+    },
+    {
+     "t": "Sỏi tiết niệu",
+     "n": "CT niệu không sỏi."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Không trụ, protein âm, UACR 12 mg/g, creatinin, huyết áp bình thường (KDIGO 2021 mục 1.3)."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu tiềm ẩn cần kháng sinh",
+     "n": "Cấy âm, không triệu chứng."
+    },
+    {
+     "t": "Đái máu do khiêng vật nặng đơn thuần",
+     "n": "Đợt trước xảy ra khi không khiêng; không nên dùng nhãn này vì lần sau sẽ bị bỏ qua."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích từng kết quả bằng lời dễ hiểu, trấn an có giới hạn: hiện không thấy u, sỏi, bệnh thận; khả năng cao do mạch máu trên tuyến tiền liệt lớn; không ai bảo đảm cả đời, nên có ngưỡng quay lại",
+     "v": "c",
+     "n": "Kết quả âm tính sau đánh giá đúng: phần lớn không cần theo dõi niệu khoa thêm (AUA/SUFU Microhematuria 2025, bàn luận phát biểu 22–25)."
+    },
+    {
+     "t": "Dặn quay lại ngay để đánh giá lại nếu nước tiểu đỏ/hồng trở lại hoặc có triệu chứng đường tiểu mới, dù vừa soi xong",
+     "v": "c",
+     "n": "AUA/SUFU Microhematuria 2025, phát biểu 25."
+    },
+    {
+     "t": "Lịch kiểm tra: cùng chú quyết định có thử lại nước tiểu không; hoặc kiểm tra hằng năm kèm huyết áp",
+     "v": "c",
+     "n": "Quyết định chung việc lặp tổng phân tích nước tiểu (AUA/SUFU Microhematuria 2025, phát biểu 22) hoặc theo dõi hằng năm (QĐ 2388/2024 mục 3.2.2, viết cho đái máu vi thể dai dẳng; QĐ 3931/2015 mục 4: khám định kỳ). Khác nhau vì một bên nhắm nguy cơ ung thư sau soi âm, một bên theo dõi bệnh thận."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích đã cấy âm, máu không do nhiễm khuẩn",
+     "v": "c",
+     "n": "QĐ 3931/2015 Đái máu mục 3: kháng sinh khi có dấu hiệu nhiễm trùng."
+    },
+    {
+     "t": "Đổi thuốc hen: budesonid–formoterol 160/4,5 vừa duy trì vừa cắt cơn (thay salbutamol đơn độc), hoặc ICS/LABA hằng ngày kèm SABA khi cần; dạy lại kỹ thuật hít và cho chú làm lại",
+     "v": "c",
+     "n": "Thức giấc hằng tuần, triệu chứng 3–4 ngày/tuần: QĐ 1851/2020 Bảng 5 (liều thấp ICS/formoterol vừa duy trì vừa cắt cơn, hoặc ICS/LABA + SABA); GINA 2026 Hộp 2-2, Hộp 4-8 (bậc 3 MART). Không dùng SABA đơn thuần."
+    },
+    {
+     "t": "Hẹn đo hô hấp ký tìm COPD hoặc hen kèm COPD",
+     "v": "c",
+     "n": "Hút > 10 gói-năm (GINA 2026, phần thuốc lá và mục 7)."
+    },
+    {
+     "t": "Kế hoạch bỏ thuốc lá: chọn ngày bỏ, tư vấn hành vi, đề nghị thuốc hỗ trợ (nicotin thay thế, varenicline, bupropion), hẹn gọi lại",
+     "v": "c",
+     "n": "WHO 2024 cai thuốc lá, khuyến cáo 1, 2, 4; 5A (QĐ BPTNMT 2023, mục cai thuốc lá). Hút thuốc là yếu tố nguy cơ quan trọng nhất của ung thư bàng quang (EAU NMIBC 2026, chương Dịch tễ) và làm hen khó kiểm soát."
+    },
+    {
+     "t": "Triệu chứng đường tiểu dưới ít phiền: điều chỉnh sinh hoạt (bớt uống buổi tối), theo dõi, quay lại khi phiền nhiều",
+     "v": "a",
+     "n": "Điều chỉnh hành vi thường là lựa chọn đầu (EAU male LUTS 2026 mục 5.4)."
+    },
+    {
+     "t": "Kê finasteride phòng chảy máu tuyến tiền liệt",
+     "v": "a",
+     "n": "EAU male LUTS 2026 mục 5.2.2 khuyến cáo mạnh 5-ARI khi triệu chứng vừa–nặng và nguy cơ tiến triển (tuyến > 40 mL); tuyến chú 38 mL, ít phiền, bác sĩ niệu không chỉ định: chưa cần."
+    },
+    {
+     "t": "Soi bàng quang và chụp CT lại định kỳ mỗi 6 tháng 'cho chắc'",
+     "v": "w",
+     "n": "Lặp đánh giá khi không đổi tình trạng hiếm khi tìm thêm được gì (AUA/SUFU Microhematuria 2025, bàn luận phát biểu 22–25); xét nghiệm chiều theo nỗi sợ."
+    },
+    {
+     "t": "Kê một đợt kháng sinh 'cho dứt' hoặc để dành uống khi khiêng nặng",
+     "v": "w",
+     "n": "Không nhiễm khuẩn (QĐ 3931/2015 mục 3); còn làm chú không đi khám khi đái máu lại."
+    },
+    {
+     "t": "Cứ tiếp tục bình xịt xanh khi mệt như cũ",
+     "v": "w",
+     "n": "SABA đơn độc tăng nguy cơ đợt cấp nặng và tử vong (GINA 2026); QĐ 1851/2020 Bảng 5 không khuyến cáo."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu đại thể đã hết, đã đánh giá đủ theo nguy cơ (soi bàng quang, CT niệu, soi cặn, creatinin, UACR, cấy, PSA)",
+     "Nguồn chảy khả dĩ: mạch bề mặt tuyến tiền liệt phì đại lành tính (38 mL)",
+     "Không thấy ung thư bàng quang, sỏi, viêm cầu thận",
+     "Hen chưa kiểm soát do chỉ dùng salbutamol, kỹ thuật hít sai; cần loại COPD kèm",
+     "Hút thuốc lá, đang muốn bỏ; triệu chứng đường tiểu dưới nhẹ, ít phiền"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí 'khỏi' dùng ở đây: không còn đái máu trên lâm sàng, que âm, soi cặn 0–1 hồng cầu (dưới ngưỡng 3 của AUA/SUFU Microhematuria 2025, phát biểu 1) VÀ đã có lời giải thích sau đánh giá đủ. Chỉ 'nước trong lại' chưa phải là khỏi.",
+     "Máu hết sau vài giờ không nói gì về nguyên nhân; chính vì vậy việc soi và chụp không bị hủy khi máu hết.",
+     "Kết quả âm tính hạ nguy cơ, không đưa về số không: giữ ngưỡng mở lại hồ sơ là đái máu đại thể, hồng cầu niệu tăng rõ hoặc triệu chứng niệu mới (AUA/SUFU Microhematuria 2025, phát biểu 25).",
+     "Hen: khó thở ở người 67 tuổi hút lâu năm không nên mặc định chỉ là hen (GINA 2026, mục người hút thuốc)."
+    ],
+    "phan_tich_xu_tri": [
+     "Trả lời nỗi sợ bằng dữ kiện: đọc giấy cùng chú và vợ, vẽ nơi chảy máu, nói rõ việc gì đã loại, việc gì cần canh. Không bù bằng thêm xét nghiệm hay thuốc.",
+     "Ngưng gì, kiểm lại khi nào: không có thuốc nào phải uống cho đái máu; thử lại nước tiểu theo quyết định chung (AUA/SUFU Microhematuria 2025, phát biểu 22–24) hoặc hằng năm (QĐ 2388/2024 mục 3.2.2).",
+     "Hen: điều trị kiểm soát bằng ICS–formoterol; đánh giá lại tuân thủ, kỹ thuật hít mỗi lần khám; đáp ứng tối đa có thể cần 3–4 tháng, tăng bậc dài hạn chỉ sau 2–3 tháng dùng đúng (QĐ 1851/2020, mục Đánh giá đáp ứng).",
+     "Thuốc lá: lúc người bệnh vừa sợ xong là cơ hội tốt; hẹn cụ thể (WHO 2024, khuyến cáo 1–4).",
+     "Thuốc: đái máu không cần thuốc nào; paracetamol đã ngưng vì hết đau lưng. Chụp, soi lại chỉ khi có lý do mới (AUA/SUFU Microhematuria 2025, phát biểu 25)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Budesonid – formoterol (hít bột khô)",
+      "ham_luong": "160/4,5 mcg mỗi liều",
+      "lieu": "1 hít × 2 lần/ngày, thêm 1 hít khi khò khè; tổng không quá 12 hít/24 giờ",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối và khi cần",
+      "so_ngay": "Cấp 30 ngày, dùng lâu dài; đánh giá lại",
+      "ghi_chu": "GINA 2026 Hộp 4-8 (MART bậc 3: 1 hít 1–2 lần/ngày + khi cần; cần > 12 hít/ngày thì đi khám); QĐ 1851/2020 Bảng 5; formoterol tối đa 72 mcg/ngày (QĐ 1851; GINA: 72 mcg liều định lượng = 54 mcg liều ra = 12 hít). Thay salbutamol đơn độc. Nếu dùng dạng xịt định liều thì kèm buồng đệm (GINA 2026 Hộp 4-8)."
+     }
+    ],
+    "dan_do": [
+     "Nước tiểu đỏ hoặc hồng lại, dù chỉ một lần rồi hết: đến khám ngay, không chờ, không tự mua thuốc (AUA/SUFU Microhematuria 2025, phát biểu 25).",
+     "Bí tiểu, máu cục, chóng mặt, sốt: đi cấp cứu (QĐ 3931/2015 Đái máu mục 3).",
+     "Bình mới dùng cả ngừa lẫn cắt cơn; xịt quá 12 hít một ngày hoặc khó thở không đỡ thì đi cấp cứu (GINA 2026 Hộp 4-8).",
+     "Chọn ngày bỏ thuốc trong 2 tuần tới, nhờ vợ nhắc; thèm quá thì gọi phòng khám để bàn thuốc hỗ trợ (WHO 2024, khuyến cáo 4).",
+     "Tái khám hen sau khoảng 4 tuần, mang theo bình xịt; đo hô hấp ký khi đi tỉnh (QĐ 1851/2020, mục Đánh giá đáp ứng: tái khám định kỳ; mốc 4 tuần là lựa chọn của ca).",
+     "Thử lại nước tiểu: chú và bác sĩ cùng quyết (AUA/SUFU Microhematuria 2025, phát biểu 22), hoặc mỗi năm một lần kèm huyết áp, chức năng thận (QĐ 2388/2024 mục 3.2.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chú Đước đổi bình xịt, tập xịt lại hai lần tại phòng khám, chọn ngày bỏ thuốc đúng đầu vụ sạ. Sau bốn tuần hết thức đêm vì ho; hô hấp ký ở tỉnh không thấy tắc nghẽn cố định. Chú bỏ hẳn thuốc ở tháng thứ tư sau hai lần hút lại. Một năm sau không lần nào đái máu nữa, thử nước tiểu âm tính, huyết áp 134/82; chú vẫn khiêng lúa, nhưng đã nhờ con đỡ phân nửa. Kết cục là hư cấu của ca.",
+ "nhieu": [
+  "Khiêng hơn hai chục bao lúa ngay trước đó: cho một lời giải thích quá tiện ('bể mạch', 'chấn thương') và dễ làm dừng tìm kiếm.",
+  "Đau mỏi hai bên lưng: kéo về sỏi thận hay 'thận bị tổn thương', trong khi khám là đau cơ.",
+  "Hen và bình xịt đang dùng: chú nghĩ kháng sinh chữa được mọi 'viêm'; thuốc xịt không giải thích đái máu nhưng lộ ra một bệnh đang bị bỏ lỡ.",
+  "Nước tiểu nhạt dần ngay trong buổi tối và trong veo khi tái khám: dễ đóng hồ sơ sớm.",
+  "Tiểu đêm, tia yếu nhiều năm: dễ quy hết cho tuyến tiền liệt trước khi soi."
+ ],
+ "bai_hoc_bien": [
+  "Người cao tuổi đái máu đại thể: quyết định đánh giá niệu khoa dựa vào nguy cơ, không chờ xét nghiệm và không hủy khi máu hết.",
+  "Sợ hãi quá mức: gọi tên nỗi sợ, nói điều đã biết và chưa biết, đưa bước tiếp theo có thời hạn; không trấn an rỗng, không chiều bằng thuốc hay chụp lặp.",
+  "Ngoài giờ không kỹ thuật viên: que thử, khám, thăm trực tràng đủ để quyết hướng; ghi việc còn thiếu vào giấy chuyển.",
+  "Yêu cầu kháng sinh thường che một nỗi sợ hay một trở ngại (đi tỉnh giữa mùa gặt); giải được trở ngại thì việc từ chối mới đứng được.",
+  "Đa bệnh ở người già: một lần khám đái máu cũng là cơ hội sửa thuốc hen và bỏ thuốc lá.",
+  "Tái khám đã khỏi: kiểm tiêu chí khỏi, chốt ngưỡng quay lại và lịch theo dõi, ngưng những gì không cần."
+ ],
+ "diem_nho": [
+  "Đái máu: trước hết cảnh giác u đường tiết niệu (QĐ 3931/2015, Đái máu mục 2c).",
+  "AUA/SUFU 2025 Bảng 4: nam ≥ 60, hút > 30 gói-năm hoặc từng đái máu đại thể là nguy cơ cao: soi bàng quang + hình ảnh cắt lớp đường niệu trên (phát biểu 15).",
+  "Máu cục nghiêng về ngoài cầu thận; cầu thận thì tìm hồng cầu biến dạng, trụ, protein niệu (KDIGO 2021 mục 1.3).",
+  "Kháng sinh chỉ khi có dấu nhiễm trùng (QĐ 3931/2015 mục 3).",
+  "Sau đánh giá âm tính: đái máu đại thể trở lại là mở lại hồ sơ (AUA/SUFU 2025, phát biểu 25).",
+  "Hen: không điều trị bằng salbutamol đơn độc (QĐ 1851/2020 Bảng 5; GINA 2026)."
+ ],
+ "nguon": [
+  "TL-0285 · Bộ Y tế – QĐ 3931/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thận – tiết niệu, bài Đái máu (mục 1–4)",
+  "TL-0280 · Bộ Y tế – QĐ 2388/QĐ-BYT 2024, mục 3.2.2; bài Viêm cầu thận sau nhiễm trùng",
+  "TL-0286 · Bộ Y tế – QĐ 361/QĐ-BYT 2014 (cơ xương khớp), Phụ lục NSAID mục 3.2–3.3; Phụ lục thuốc giảm đau mục 3.1",
+  "TL-0127 · Bộ Y tế – QĐ 1851/QĐ-BYT 2020, hen phế quản người lớn và trẻ ≥ 12 tuổi (mục 2.3.3, Bảng 5, Đánh giá đáp ứng)",
+  "TL-0125 · Bộ Y tế – Hướng dẫn BPTNMT 2023, mục cai thuốc lá (5A, thuốc hỗ trợ)",
+  "TL-0680 · KDIGO 2021 Glomerular Diseases, mục 1.3",
+  "TL-0511 · EAU Guidelines on Urolithiasis 2026, mục 3.3",
+  "TL-0504 · EAU Guidelines on Non-neurogenic Male LUTS 2026, mục 4.4–4.11, 5.2.2",
+  "TL-0137 · GINA 2026 (Hộp 2-2, Hộp 4-8, mục thuốc lá, đợt cấp, hen kèm COPD)",
+  "TL-0572 · WHO 2024, Clinical treatment guideline for tobacco cessation in adults (khuyến cáo 1–4)",
+  "TL-0024 · NICE NG197 2021, Shared decision making (nguyên tắc chung)",
+  "AUA/SUFU Microhematuria Guideline 2025 (Barocas DA, et al. J Urol 2025;213(5):547-557) – nguồn bổ sung tự tìm: https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/MH%20Unabridged%20FINAL.pdf (TL-0520 trong kho không đúng tệp)",
+  "NICE NG12 (cập nhật 10/2023), mục 1.6.2, 1.6.4 – nguồn bổ sung tự tìm: https://nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-1837268071621",
+  "EAU Guidelines on Non-muscle-invasive Bladder Cancer (bản web 2026) – nguồn bổ sung tự tìm: https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/diagnosis và .../chapter/epidemiology-aetiology-and-pathology",
+  "SmPC Tranexamic Acid 100 mg/ml (Tillomed, sửa 07/2026), mục 4.3–4.4 – nguồn bổ sung tự tìm: https://www.medicines.org.uk/emc/medicine/38625/spc",
+  "Merck Manual Professional, Radiographic Contrast Agents and Contrast Reactions – nguồn bổ sung tự tìm: https://www.merckmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: 2026-12-23. Đã đọc: TL-0285 (Đái máu), TL-0280 (3.2.2), TL-0680 (1.3), TL-0511 (3.3), TL-0504 (4.4–4.11, 5.2.2), TL-0286 (Phụ lục NSAID, giảm đau), TL-0127 (Bảng 5), TL-0137, TL-0572, TL-0125.",
+  "Thiếu tài liệu: TL-0520 không phải AUA/SUFU Microhematuria 2025 (dùng bản web đọc qua công cụ, chỉ có bản diễn giải; số phát biểu, bảng nên đối chiếu PDF); số ngày chuyển tuyến; nghỉ làm, lượng nước khi đái máu; nguyên nhân đái máu do gắng sức khiêng nặng.",
+  "Thiết kế: lượt 1 chuyen_tuyen không cấp cứu; lượt 2 ve_hen. Kết quả tuyến tỉnh, ket_cuc, nhân vật là hư cấu. Không dùng ảnh da. PEF, mốc tái khám hen là số liệu, lựa chọn của ca."
+ ]
+}
