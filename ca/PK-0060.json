@@ -1,0 +1,598 @@
+{
+ "ma_ca": "PK-0060",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "PK_roi_loan_kinh_nguyet_khong_phong_noan",
+ "so_cai": {
+  "chuyen_khoa": "Phụ khoa - thai sớm",
+  "chan_doan_dich": "Rối loạn kinh nguyệt",
+  "chan_doan_phai_loai_tru": [
+   "Có thai",
+   "Bệnh tuyến giáp",
+   "PCOS",
+   "U xơ"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Kế toán",
+  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "thuoc_dang_dung": "Kháng sinh theo toa cũ",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự"
+ },
+ "benh_nhan": {
+  "ten": "Hồ Thị Diễm Quỳnh",
+  "tuoi": 27,
+  "gioi": "Nữ",
+  "nghe": "Kế toán công ty vật liệu xây dựng, đang khóa sổ cuối năm",
+  "can_nang": 49,
+  "chieu_cao": 157,
+  "xung_ho": "Bác sĩ gọi 'em'. Quỳnh xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Gọn gàng, tính toán từng khoản, hay mở điện thoại tra ngày. Nói nhanh, hơi sốt ruột vì còn việc, nhưng nghe kỹ khi được giải thích bằng con số. Giữ trong lòng chuyện sợ khó có con.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: hỏi giá từng thứ, xin bỏ bớt, 'cái này không làm có sao không'. Đồng ý làm khi bác sĩ nói rõ xét nghiệm đó đổi quyết định gì và hẹn cụ thể phần còn lại.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e0b592",
+   "toc": "#1c1410",
+   "kieuToc": "buoc",
+   "ao": "#dfe7ee",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Ra máu kinh 12 ngày chưa dứt, kinh mấy tháng nay không đều",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang; siêu âm phụ khoa, que thử thai và xét nghiệm máu cơ bản làm được."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 27 tuổi, kế toán, đến một mình sau giờ làm, còn đeo thẻ công ty. Ra máu kinh 12 ngày chưa dứt. Điều dưỡng Linh đo: mạch 84 l/p, HA 110/70 mmHg, nhiệt độ 36,7 °C, nhịp thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Quỳnh được giới thiệu lên bệnh viện phụ sản. QĐ 315/2015, mục 3.2 nêu rong kinh cần bác sĩ sản phụ khoa, nên chuyển không sai khi nơi khám không xử trí được; nhưng với người nguy cơ thấp, NICE NG88 2018, mục 1.5.6 chỉ đặt chuyển khi điều trị không thành, không dùng được thuốc hoặc nặng. Đang kẹt tiền giữa tuần khóa sổ, em dễ hoãn đi, trong khi máu vẫn ra và kháng sinh mua theo toa cũ vẫn uống.",
+    "nhap_vien": "Quỳnh bị cho nằm viện truyền dịch và hẹn nạo buồng tử cung 'cầm máu'. Sinh hiệu ổn, không thiếu máu nặng nên không có lý do truyền máu (QĐ 315/2015, mục 3.2.4), còn nạo không phải cách điều trị ra máu nhiều (NICE NG88 2018, mục 1.5.23). Em chịu thủ thuật không cần, tốn viện phí vượt khả năng và mất ngày công đúng kỳ quyết toán.",
+    "cap_cuu": "Quỳnh được gọi xe đưa đi cấp cứu vì 'ra máu 12 ngày'. Mạch, huyết áp ổn, không choáng nên ở khu cấp cứu em phải chờ lâu, trả phí cao rồi ra về với lời hẹn khám phụ khoa, chưa được cầm máu có kế hoạch. Lần sau ra máu nhiều thật, em có thể ngại đi."
+   },
+   "loi_mo": "Bác sĩ ơi, em ra máu 12 ngày rồi chưa hết, mấy tháng nay kinh cứ lộn xộn. Chắc tại bữa liên hoan công ty em uống bia. Bác sĩ coi giúp em, mà xét nghiệm thì cái nào cần lắm hãy làm nha, cuối tháng em kẹt.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "110/70",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Em ra máu 12 ngày rồi chưa dứt. Mấy tháng nay kinh của em cứ lộn xộn, tháng thì sớm, tháng thì trễ. Tối liên hoan công ty em uống bia, sáng ra thấy máu, chắc bia làm nóng người nên bong kinh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: ra máu kéo dài, kinh không đều; người bệnh quy cho bia"
+    },
+    {
+     "id": "mau_ra",
+     "noi_dung": "Ba ngày đầu ra nhiều, em thay chừng 5 băng một ngày, có vài cục máu nhỏ cỡ đầu ngón tay út. Mấy hôm nay còn 2–3 băng một ngày, đỏ sẫm, không tràn băng, không phải dậy thay ban đêm. Đau bụng lâm râm 2 ngày đầu rồi hết. Đứng dậy không choáng, chỉ hơi mệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng, thời gian ra máu; không có dấu mất máu cấp"
+    },
+    {
+     "id": "lich_kinh",
+     "noi_dung": "Em ghi trên điện thoại: trước đây đều 29–31 ngày, hành kinh 4–5 ngày. Hai kỳ 8/9 và 8/10 như thường. Rồi ngày 29/10 đã có lại (mới cách 21 ngày), ra 8 ngày. Sau đó trễ: tới 12/12 mới ra, cách 44 ngày. Vậy tối liên hoan 11/12 em đã trễ gần hai tuần rồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chu kỳ trước đều; nay không đều (21 rồi 44 ngày); đã trễ kinh trước khi uống bia"
+    },
+    {
+     "id": "ruou_bia",
+     "noi_dung": "Bình thường em hầu như không uống. Tối 11/12 tổng kết năm, sếp mời, em uống chừng 4–5 lon bia. Từ đó tới giờ không uống thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống rượu bia một lần, không uống thường xuyên"
+    },
+    {
+     "id": "quan_he",
+     "noi_dung": "Em có bạn trai, tụi em sắp cưới. Lúc dùng bao cao su, lúc không. Lần gần nhất cách đây khoảng 4 tuần, lần đó không dùng. Em chưa thử que lần nào. Em chưa từng có thai, không uống thuốc tránh thai, không đặt vòng, không tiêm, không cấy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Có quan hệ không bảo vệ, chưa thử thai, không dùng tránh thai nội tiết"
+    },
+    {
+     "id": "thuoc_ks",
+     "noi_dung": "Hồi tháng 4 em bị ra khí hư, phòng mạch tư cho toa metronidazol 500 mg ngày 2 viên và doxycyclin 100 mg ngày 2 viên. Bốn ngày nay em cầm toa cũ ra nhà thuốc mua lại uống, vì nghĩ viêm trong tử cung mới ra máu. Uống vô buồn nôn, miệng đắng, máu vẫn vậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang tự uống kháng sinh theo toa cũ (metronidazol, doxycyclin)"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Ngoài hai thứ kháng sinh đó em không uống gì: không thuốc nội tiết, không thuốc dạ dày, không thuốc an thần, không thuốc nam, không thuốc chống đông. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có thuốc khác gây rối loạn kinh; không dị ứng"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Em là kế toán. Từ đầu tháng 10 khóa sổ cuối năm, đối chiếu công nợ, bữa nào cũng 10–11 giờ đêm mới về, ngủ chừng 5 tiếng, hay bỏ bữa tối. Cân từ 51 còn 49 kg. Cà phê ngày 3–4 ly. Không tập thể thao gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Căng thẳng công việc kéo dài, thiếu ngủ, ăn thất thường, sụt 2 kg"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Uống cà phê nhiều thì tim hơi đập nhanh, bỏ ly chiều thì đỡ. Không run tay, không sợ nóng, không đổ mồ hôi bất thường, không tiêu chảy; cũng không sợ lạnh, không táo bón, không phù, không thấy cổ to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc triệu chứng tuyến giáp (hồi hộp đi theo cà phê)"
+    },
+    {
+     "id": "buong_trung",
+     "noi_dung": "Thức khuya thì trán với má nổi mấy nốt mụn, hết đợt bận là lặn. Em không mọc râu, không lông ngực, lông bụng; tóc không rụng nhiều. Trước tháng 10 năm nào kinh cũng đều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không rậm lông, mụn nhẹ theo đợt, trước đây chu kỳ đều"
+    },
+    {
+     "id": "u_xo",
+     "noi_dung": "Em không nặng bụng dưới, không tiểu lắt nhắt, không đau khi quan hệ, không ra máu sau quan hệ. Mẹ em mổ u xơ tử cung hồi 46 tuổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng chèn ép hay ra máu bất thường khác; mẹ có u xơ"
+    },
+    {
+     "id": "nhiem",
+     "noi_dung": "Không sốt, không đau bụng dưới, khí hư trước đợt này bình thường, không hôi, không ngứa, không tiểu buốt. Bạn trai không có gì lạ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng nhiễm khuẩn sinh dục"
+    },
+    {
+     "id": "tu_yen",
+     "noi_dung": "Không tiết sữa, không nhức đầu nhiều, mắt nhìn bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "mau_dong",
+     "noi_dung": "Em không chảy máu chân răng, không chảy máu cam, không hay bầm tím. Nhổ răng khôn cầm máu bình thường. Có kinh từ 13 tuổi, chưa khi nào phải đi viện vì ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc rối loạn đông máu âm tính"
+    },
+    {
+     "id": "ccd",
+     "noi_dung": "Em không hút thuốc. Không bị đau nửa đầu có chớp sáng hay tê tay. Em và gia đình không ai bị huyết khối, đột quỵ. Không bệnh tim, gan, không tăng huyết áp, không tiểu đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có chống chỉ định thuốc tránh thai kết hợp"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Em còn chừng 400 nghìn để khám với mua thuốc tới lúc lãnh lương. Cái nào không cần gấp thì bác sĩ cho em hẹn sau nha.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đủ tiền làm hết xét nghiệm"
+    },
+    {
+     "id": "du_dinh",
+     "noi_dung": "Đám cưới em tháng 3 năm sau. Cưới xong tụi em mới tính có con, từ giờ tới đó em không muốn có thai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa muốn có thai trước đám cưới"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Thật ra em sợ. Con Nhung bạn thân em, cũng làm kế toán, cũng kinh lộn xộn y vậy, đi khám ra buồng trứng đa nang, cưới hơn một năm chưa có bầu, giờ còn phải chụp vòi trứng. Em sợ mình giống nó. Bác sĩ coi em có cần chụp tử cung vòi trứng không?",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: bạn thân bị đa nang khó có con, sợ mình cũng vậy trước đám cưới",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi em lo nhất điều gì, sao đi khám đúng lúc này, có người quen nào bị giống vậy không, hoặc hỏi về dự định sinh con kèm thái độ quan tâm. Hỏi thẳng 'em có lo gì không' một cách vội thì chỉ nói 'em lo ra máu hoài'."
+    },
+    {
+     "id": "meo_bia",
+     "noi_dung": "Mấy chị trong phòng nói uống bia vô là 'nóng', bong kinh sớm, uống nước sắn dây vài bữa là hết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "pap",
+     "noi_dung": "Em chưa làm phết tế bào cổ tử cung lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ mệt. Niêm mạc mắt hơi nhạt, không vàng da. Cân nặng 49 kg, cao 157 cm (BMI 19,9). Không rậm lông vùng cằm, ngực, bụng; vài sẩn mụn nhỏ ở trán và má; không da sần đen ở cổ, nách; không bầm tím, không chấm xuất huyết; không phù.",
+     "k": 1,
+     "hien": "Niêm mạc mắt hơi nhạt, người gọn, vài nốt mụn nhỏ ở trán và má, không bầm da, không phù."
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân, không âm thổi. Mắt không lồi, không co kéo mi. Duỗi tay không run, lòng bàn tay khô ấm.",
+     "k": 1,
+     "hien": "Sờ cổ không thấy tuyến giáp to hay nhân; tay không run."
+    },
+    "tim": {
+     "a": "Nhịp tim đều 84 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Nhịp tim đều, 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 đều, không nghe tiếng bất thường"
+      }
+     ]
+    },
+    "vu": {
+     "a": "Hai vú mềm, không khối, nặn núm vú không tiết sữa.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không sờ thấy tử cung hay khối trên xương mu, gan lách không to.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn không đau, không sờ thấy khối."
+    },
+    "phu_khoa": {
+     "a": "Âm hộ bình thường. Mỏ vịt: máu đỏ sẫm lượng ít đến vừa chảy từ lỗ cổ tử cung; cổ tử cung hồng, nhẵn, không polyp, không loét, không mủ; không khí hư hôi. Khám hai tay: tử cung ngả trước, kích thước bình thường, mật độ bình thường, di động, không đau; lắc cổ tử cung không đau; hai phần phụ không khối, không đau; túi cùng không đầy.",
+     "k": 1,
+     "hien": "Máu đỏ sẫm chảy ít từ lỗ cổ tử cung, cổ tử cung nhẵn; khám hai tay tử cung không to, hai bên không sờ thấy khối, không đau."
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Que thử thai nước tiểu (điều dưỡng Linh làm tại giường, 5 phút): ÂM TÍNH.",
+     "n": "Làm đầu tiên: ra máu sau chậm kinh ở người có quan hệ không bảo vệ phải loại trừ thai (FIGO 2018, mục 6.1; QĐ 315/2015, Rong kinh rong huyết, mục 2.2). Cũng là điều kiện trước khi dùng thuốc tránh thai kết hợp, chống chỉ định khi có hoặc nghi có thai (QĐ 1359/2026, Viên tránh thai kết hợp, mục 2.1, 3.2). Rẻ nhất mà đổi quyết định nhiều nhất."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 110 g/L · MCV 83,8 fL · BC 7,2 G/L · TC 298 G/L",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 60.0,
+      "neu": 4.32,
+      "lym_pct": 31.0,
+      "lym": 2.23,
+      "mono_pct": 6.0,
+      "mono": 0.43,
+      "eos_pct": 2.0,
+      "eos": 0.15,
+      "baso_pct": 1.0,
+      "baso": 0.07,
+      "rbc": 4.0,
+      "hgb": 110,
+      "hct": 0.335,
+      "mcv": 83.8,
+      "mch": 27.5,
+      "mchc": 328,
+      "rdw": 13.6,
+      "plt": 298
+     },
+     "n": "Ra máu 12 ngày: cần biết Hb và tiểu cầu để quyết định bù sắt, mức khẩn (FIGO 2018, mục 6.1; NICE NG88 2018, mục 1.2.6; QĐ 315/2015, mục 2.2). Hb 90–120 g/L là thiếu máu nhẹ (QĐ 1832/2022, Thiếu máu, mục 2.1a). Tiểu cầu bình thường."
+    },
+    "sa_chau": {
+     "v": "u",
+     "r": "Siêu âm đầu dò âm đạo (người bệnh đồng ý): tử cung ngả trước 70 × 41 × 36 mm, cơ đồng nhất, không u xơ, không dấu lạc tuyến trong cơ. Nội mạc 7 mm, đều, không polyp. Buồng trứng phải 6,8 mL, 8 nang 3–8 mm; trái 7,2 mL, 9 nang; không nang trội, không khối. Không dịch túi cùng, không túi thai.",
+     "n": "Nên làm trong số tiền còn lại: trả lời cùng lúc u xơ, polyp, khối phần phụ và hình thái buồng trứng. QĐ 315/2015, mục 2.2 liệt kê siêu âm phụ khoa; FIGO 2018, mục 6.5: thường nên làm sớm. NICE NG88 2018, mục 1.3.1: nguy cơ tổn thương thực thể thấp thì có thể điều trị trước, chưa cần tìm nguyên nhân; vì vậy hẹn siêu âm sau cũng chấp nhận. Kết quả không đạt hình ảnh buồng trứng đa nang (Teede 2023, khuyến cáo 1.4.4–1.4.5: ≥ 20 nang một buồng trứng, hoặc thể tích ≥ 10 mL)."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "TSH 1,8 mIU/L, FT4 trong giới hạn bình thường.",
+     "n": "Hữu ích nhưng hoãn được khi thiếu tiền. FIGO 2018, Hình 6A: nghi rối loạn phóng noãn thì tìm bệnh nội tiết; Teede 2023, Algorithm 1: phải loại trừ bằng TSH trước khi chẩn đoán PCOS. NICE NG88 2018, mục 1.2.10: người ra máu kinh nhiều không có dấu hiệu bệnh giáp thì không xét nghiệm giáp. Ở em: khám giáp bình thường, hồi hộp theo cà phê; hôm nay chưa làm cũng được, làm khi có lương hoặc khi chu kỳ chưa đều sau 3 tháng."
+    },
+    "prl": {
+     "v": "a",
+     "r": "Prolactin trong giới hạn bình thường.",
+     "n": "Không tiết sữa, không đau đầu, không nhìn mờ. FIGO 2018, Hình 6A và Teede 2023, Algorithm 1 có đưa vào tìm nguyên nhân rối loạn phóng noãn; QĐ 315/2015, mục 2.1 dặn tìm dấu hiệu tăng prolactin qua khám. Có thể làm cùng TSH đợt sau."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 19 ng/mL, sắt huyết thanh 9 µmol/L, độ bão hòa transferrin 17%.",
+     "n": "Giúp xác nhận thiếu sắt (ferritin < 30 ng/mL và/hoặc bão hòa transferrin < 30%: QĐ 1832/2022, Thiếu máu thiếu sắt, mục 4.1). FIGO 2018, mục 6.1 đề nghị khi làm được; NICE NG88 2018 đã bỏ (mục 1.2.8). Tốn tiền, không đổi quyết định bù sắt hôm nay."
+    },
+    "bhcg": {
+     "v": "a",
+     "r": "β-hCG huyết thanh dưới 1 IU/L.",
+     "n": "Que thử nước tiểu đã âm tính, lần quan hệ cuối khoảng 4 tuần trước; FIGO 2018, mục 6.1 chấp nhận thử nước tiểu hoặc huyết thanh. Không cần trả thêm tiền."
+    },
+    "inr": {
+     "v": "a",
+     "r": "PT/INR bình thường.",
+     "n": "Bệnh sử chảy máu âm tính. NICE NG88 2018, mục 1.2.7 chỉ cân nhắc xét nghiệm đông máu khi ra máu nhiều từ lúc có kinh đầu kèm tiền sử gợi ý; FIGO 2018, mục 6.3 sàng lọc bằng bệnh sử trước. QĐ 1832/2022, Thiếu máu thiếu sắt, mục 3.2 thì liệt kê xét nghiệm đông máu khi có chảy máu bất thường. Ghi cả hai; không bắt buộc."
+    },
+    "naat_sti": {
+     "v": "a",
+     "r": "NAAT Chlamydia trachomatis và Neisseria gonorrhoeae: ÂM TÍNH.",
+     "n": "FIGO 2018, mục 6.4: có thể thận trọng tìm Chlamydia ở người ra máu bất thường có triệu chứng. Em không khí hư, không đau, một bạn tình; 600 nghìn là quá tiền còn lại."
+    },
+    "androgen": {
+     "v": "n",
+     "r": "Testosterone toàn phần, DHEA-S trong giới hạn bình thường.",
+     "n": "Không rậm lông, mụn nhẹ theo đợt, siêu âm không đa nang: chưa có cơ sở tìm cường androgen (Teede 2023, khuyến cáo 1.2.1, 1.3.1)."
+    },
+    "amh": {
+     "v": "n",
+     "r": "AMH trong giới hạn bình thường.",
+     "n": "Không dùng để tầm soát khi không nghi PCOS; định nghĩa buồng trứng đa nang dùng AMH hoặc siêu âm, không cả hai (Teede 2023, khuyến cáo 1.5.5)."
+    },
+    "fsh_lh": {
+     "v": "n",
+     "r": "FSH, LH, estradiol trong giới hạn bình thường.",
+     "n": "Đang ra máu, 27 tuổi, không triệu chứng thiếu estrogen; NICE NG88 2018, mục 1.2.9 không làm xét nghiệm nội tiết sinh dục khi ra máu nhiều."
+    },
+    "progesteron": {
+     "v": "n",
+     "r": "Progesteron đo hôm nay không phản ánh pha hoàng thể.",
+     "n": "Chỉ có ý nghĩa khi đo giữa pha hoàng thể của chu kỳ cần đánh giá (FIGO 2018, mục 6.2); đang ra máu thì không đúng thời điểm."
+    },
+    "pap_hpv": {
+     "v": "n",
+     "r": "Chưa lấy mẫu: đang ra máu.",
+     "n": "Không lấy tế bào khi đang hành kinh (QĐ 3792/2024, Phần 3, mục 3.2.2). Hẹn sau khi sạch máu vì em đã trên 21 tuổi, chưa làm lần nào (cùng văn bản: tế bào học từ 21 tuổi, chu kỳ 3 năm)."
+    },
+    "hsg": {
+     "v": "n",
+     "r": "Chưa có chỉ định.",
+     "n": "Chụp tử cung – vòi trứng là thăm dò vô sinh. Vô sinh nữ: chung sống trên một năm, không tránh thai mà chưa có thai (QĐ 315/2015, Vô sinh nữ, mục 1); em chưa cưới, chưa muốn có thai. Phòng khám cũng không có X-quang."
+    },
+    "soi_buong_tc": {
+     "v": "n",
+     "r": "Chưa có chỉ định.",
+     "n": "27 tuổi, không yếu tố nguy cơ nội mạc, nội mạc 7 mm, chưa điều trị thử (FIGO 2018, mục 6.4; NICE NG88 2018, mục 1.3.4, 1.3.10–1.3.11)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn kinh nguyệt: chu kỳ không đều kèm rong kinh (ra máu 12 ngày sau chậm kinh), nghĩ do rối loạn phóng noãn (AUB-O) trong đợt làm việc căng thẳng, thiếu ngủ, sụt cân; kèm thiếu máu nhẹ",
+     "ok": 1,
+     "n": "Trước tháng 10 đều 29–31 ngày; sau đó 21 rồi 44 ngày, chênh 23 ngày (không đều khi chênh từ 8–10 ngày: FIGO 2018, Hình 1; chu kỳ dưới 21 hoặc trên 35 ngày: Teede 2023, khuyến cáo 1.1.1). Ra máu 12 ngày, quá 7 ngày (QĐ 315/2015, mục 1) và quá 8 ngày (FIGO 2018). Ra máu không đúng thời điểm, xen chậm kinh, hợp rối loạn phóng noãn (FIGO 2018, mục 6.2; QĐ 315/2015, mục 2.4.1: rong kinh sau vòng kinh dài, liên quan hoạt động vùng dưới đồi). Đã loại thai, khám và siêu âm không thấy tổn thương thực thể."
+    },
+    {
+     "t": "Có thai (dọa sẩy, sẩy thai sớm, thai ngoài tử cung)",
+     "n": "Phải nghĩ đầu tiên vì chậm kinh, quan hệ không bảo vệ. Que thử âm tính khoảng 4 tuần sau lần quan hệ cuối, tử cung không to, không đau phần phụ, không túi thai."
+    },
+    {
+     "t": "Bệnh tuyến giáp (cường giáp, nhược giáp)",
+     "n": "Hồi hộp đi theo cà phê, sụt 2 kg đi theo bỏ bữa; không run, không sợ nóng lạnh, tuyến giáp không to, mạch 84. TSH bình thường nếu làm."
+    },
+    {
+     "t": "Hội chứng buồng trứng đa nang (PCOS)",
+     "n": "Chỉ mới rối loạn khoảng hai tháng rưỡi, trước đó đều; không rậm lông, buồng trứng không đạt hình ảnh đa nang. Chưa đủ 2/3 tiêu chí và còn phải loại nguyên nhân khác (Teede 2023, Algorithm 1)."
+    },
+    {
+     "t": "U xơ tử cung, polyp nội mạc (AUB-L, AUB-P)",
+     "n": "Mẹ có u xơ nhưng em 27 tuổi, không triệu chứng chèn ép, tử cung không to khi khám, siêu âm không u xơ, không polyp (u xơ thường gặp ở tuổi 35–50: QĐ 315/2015, U xơ tử cung, mục 1)."
+    },
+    {
+     "t": "Viêm sinh dục (viêm nội mạc tử cung, viêm phần phụ) gây ra máu",
+     "n": "Là điều em tin. Không sốt, không đau bụng dưới, không khí hư mủ, không đau lắc cổ tử cung, bạch cầu bình thường (QĐ 315/2015, Viêm phần phụ, mục 2.1.1–2.1.2). Thể bán cấp có thể gây rong kinh nhưng kèm đau hạ vị âm ỉ, sốt nhẹ (mục 2.2.1): em không có. Kháng sinh toa cũ uống từ ngày thứ 8 của đợt ra máu, không đổi gì."
+    },
+    {
+     "t": "Ra máu do rượu bia (hoặc do kháng sinh)",
+     "n": "Kinh đã trễ gần 2 tuần trước tối liên hoan; kháng sinh chỉ bắt đầu sau khi ra máu. Nghiên cứu tiến cứu 259 phụ nữ chưa thấy mức uống rượu trung bình theo chu kỳ liên quan có ý nghĩa với rối loạn chu kỳ, rong kinh (Schliep 2015, nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Rối loạn đông máu (AUB-C)",
+     "n": "Sàng lọc bằng bệnh sử âm tính, tiểu cầu bình thường, kinh trước đây không nhiều (FIGO 2018, mục 6.3; NICE NG88 2018, mục 1.2.7)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích bằng kết quả hôm nay: không có thai, không thấy u xơ hay nhiễm khuẩn, bia không phải nguyên nhân; nhiều khả năng buồng trứng không rụng trứng đều trong đợt căng thẳng, thiếu ngủ, sụt cân",
+     "v": "c",
+     "n": "Kinh đã trễ trước khi uống bia (bệnh sử). Căng thẳng, thay đổi cân nặng, ăn uống là điều cần hỏi khi kinh rối loạn (QĐ 315/2015, Vô kinh, mục 2.1). Liên hệ nhân quả giữa đợt khóa sổ và chu kỳ của riêng em là phán đoán lâm sàng."
+    },
+    {
+     "t": "Ngừng metronidazol và doxycyclin mua theo toa cũ; dặn không dùng lại toa cũ khi chưa khám",
+     "v": "c",
+     "n": "Không có dấu nhiễm khuẩn (QĐ 315/2015, Viêm phần phụ, mục 2.1). Doxycyclin chống chỉ định ở 3 tháng giữa và cuối thai kỳ (CDC STI 2021, Chlamydia trong thai kỳ), mà em uống khi chưa thử thai."
+    },
+    {
+     "t": "Cầm máu nội khoa: thuốc tránh thai kết hợp liều thấp (1 viên × 2 lần/ngày × 7 ngày rồi 1 viên/ngày × 14 ngày) hoặc tranexamic acid khi không dùng được nội tiết",
+     "v": "c",
+     "n": "QĐ 315/2015, mục 3.2.1, Bảng 1 (2–3 viên/ngày × 7 ngày, rồi 1 viên/ngày × 14 ngày, loại 1 pha liều thấp); NICE NG88 2018, mục 1.5.3 (tranexamic acid, NSAID, thuốc tránh thai kết hợp, progestogen theo chu kỳ). Liều tranexamic acid: xem phần phân tích. Không phối hợp hai thứ (QĐ 456/2026, mục VIII; QĐ 1359/2026 lại cho phối hợp ở người cấy que: ghi cả hai, không đưa vào đơn)."
+    },
+    {
+     "t": "Cầm máu bằng progestagen đơn thuần (20 mg/ngày, 4–5 ngày), báo trước sẽ ra huyết lại sau khi ngừng",
+     "v": "a",
+     "n": "QĐ 315/2015, mục 3.2.1 ('nạo bằng hormon'); văn bản không ghi tên hoạt chất progestagen."
+    },
+    {
+     "t": "Trước khi kê thuốc tránh thai kết hợp: đo huyết áp, hỏi hút thuốc, đau nửa đầu có tiền triệu, huyết khối; dặn dùng bao cao su 7 ngày đầu",
+     "v": "c",
+     "n": "QĐ 1359/2026, Viên tránh thai kết hợp, mục 2.1, 2.2, 3.2 và 3.3.1 (bắt đầu sau 5 ngày đầu chu kỳ: thêm biện pháp hỗ trợ 7 ngày)."
+    },
+    {
+     "t": "Bổ sung sắt uống: sắt sulfat 200 mg (65 mg sắt nguyên tố) 1 viên/ngày, hoặc 100–200 mg sắt/ngày",
+     "v": "c",
+     "n": "QĐ 315/2015, mục 3.2.4; BSG 2021, khuyến cáo 18, 20 (1 viên/ngày, không dung nạp thì cách ngày; theo dõi Hb trong 4 tuần, thêm khoảng 3 tháng sau khi Hb về bình thường) hoặc QĐ 1832/2022, mục 4.2.1a (100–200 mg/ngày). Hai mức khác nhau do năm và bằng chứng; mức BSG ít gây khó chịu tiêu hóa hơn."
+    },
+    {
+     "t": "Ibuprofen 400 mg × 3 lần/ngày, sau ăn, vài ngày để giảm lượng máu",
+     "v": "a",
+     "n": "NICE NG88 2018, mục 1.5.3; liều theo QĐ 1359/2026, mục 4.2.3 của Thuốc tiêm tránh thai (5–7 ngày, bối cảnh khác). Không cần thêm khi đã dùng thuốc cầm máu nội tiết."
+    },
+    {
+     "t": "Điều hòa 2 chu kỳ kế: tiếp thuốc tránh thai kết hợp 1 viên/ngày theo vỉ, hoặc progestagen nửa sau chu kỳ",
+     "v": "c",
+     "n": "QĐ 315/2015, mục 3.2.3 (18–45 tuổi: progestin hoặc viên tránh thai nửa sau chu kỳ), mục 3.2.1 (đề phòng rong kinh vòng sau: progestagen nửa sau vòng kinh, hoặc kết hợp estrogen–progestagen như viên tránh thai) và Bảng 1 (medroxyprogesteron acetat 10 mg/ngày × 10 ngày/tháng). Em chưa muốn có thai trước tháng 3 nên viên kết hợp tiện cả hai việc."
+    },
+    {
+     "t": "Ghi lịch kinh, ngủ đủ, ăn đủ bữa, giảm cà phê; không ép cân",
+     "v": "a",
+     "n": "Lời khuyên lối sống theo phán đoán lâm sàng; tài liệu đã tải không có khuyến cáo riêng cho rối loạn phóng noãn do căng thẳng."
+    },
+    {
+     "t": "Hỏi ra nỗi sợ từ người bạn và trả lời thẳng: em chưa đủ tiêu chuẩn đa nang, chưa cần chụp tử cung – vòi trứng; hẹn đánh giá lại nếu chu kỳ không đều kéo dài hoặc sau khi cưới lâu chưa có thai",
+     "v": "c",
+     "n": "Teede 2023, Algorithm 1 (tiêu chí PCOS); QĐ 315/2015, Vô sinh nữ, mục 1 (trên một năm). Không hứa chắc về khả năng có con."
+    },
+    {
+     "t": "Hẹn khám lại và dặn dấu hiệu: ra máu ướt đẫm băng liên tục, choáng, ngất, đau bụng nhiều, sốt, đau sưng bắp chân, đau ngực, khó thở; hẹn 1 tuần, rồi 4 tuần (Hb) và trong 3 tháng đầu uống thuốc (huyết áp, cân nặng)",
+     "v": "c",
+     "n": "QĐ 1359/2026, Viên tránh thai kết hợp, mục 3.1; BSG 2021, khuyến cáo 20; mục 2.1 của QĐ 1359 (thuốc chống chỉ định khi có bệnh huyết khối). Mốc 1 tuần là phán đoán theo đợt 7 ngày đầu (QĐ 315 Bảng 1)."
+    },
+    {
+     "t": "Đặt mốc chuyển sản phụ khoa: máu vẫn ra nhiều sau 3–4 ngày uống thuốc, ra máu lại nhiều dù dùng đúng, hoặc chu kỳ còn rối loạn sau 3 chu kỳ",
+     "v": "c",
+     "n": "NICE NG88 2018, mục 1.5.6 (chuyển khi điều trị không thành công hoặc nặng); FIGO 2018, mục 6.4 (ra máu dai dẳng, chưa giải thích được). Mốc 3–4 ngày là phán đoán lâm sàng."
+    },
+    {
+     "t": "Chuyển bác sĩ sản phụ khoa tuyến trên ngay hôm nay",
+     "v": "a",
+     "n": "QĐ 315/2015, mục 3.2 nêu rong kinh cần bác sĩ sản phụ khoa điều trị từ tuyến huyện; NICE NG88 2018, mục 1.3.1 và 1.5.3 cho điều trị ban đầu khi nguy cơ thấp. Phòng khám xử trí được thì không bắt buộc."
+    },
+    {
+     "t": "Kê tiếp hoặc đổi kháng sinh khác (ceftriaxon, azithromycin…) vì 'viêm trong tử cung'",
+     "v": "w",
+     "n": "Không có dấu nhiễm khuẩn (QĐ 315/2015, Viêm phần phụ, mục 2.1); tốn tiền, tác dụng phụ, bỏ qua nguyên nhân thật."
+    },
+    {
+     "t": "Kê thuốc gây phóng noãn (letrozol, clomiphen) vì nghĩ đa nang hoặc 'cho đều kinh, dễ có con'",
+     "v": "h",
+     "n": "Em chưa được chẩn đoán PCOS và đang không muốn có thai; gây phóng noãn là điều trị vô sinh (Teede 2023, khuyến cáo 5.3.1; QĐ 315/2015, Bảng 1: clomiphen cho người muốn có thai)."
+    },
+    {
+     "t": "Nạo hoặc sinh thiết nội mạc mù tại phòng khám để cầm máu",
+     "v": "h",
+     "n": "NICE NG88 2018, mục 1.3.11, 1.3.18, 1.5.23; QĐ 315/2015, mục 3.2.1 chỉ nạo khi mọi biện pháp khác thất bại."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn kinh nguyệt: chu kỳ không đều (21 rồi 44 ngày) kèm rong kinh 12 ngày",
+     "Nghĩ do rối loạn phóng noãn (AUB-O) trong đợt căng thẳng công việc, thiếu ngủ, ăn thất thường, sụt 2 kg",
+     "Thiếu máu nhẹ (Hb 110 g/L), nghĩ do mất máu; chưa xác nhận thiếu sắt",
+     "Đã loại trừ: có thai; bệnh tuyến giáp (lâm sàng); PCOS; u xơ, polyp; nhiễm khuẩn sinh dục",
+     "Kèm: đang tự uống kháng sinh không có chỉ định; lo sợ vô sinh trước đám cưới; không cờ đỏ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: ra máu bao lâu, bao nhiêu, có choáng không → lịch kinh vài tháng (mở ứng dụng trên điện thoại) → quan hệ và tránh thai → thuốc đang uống → công việc, giấc ngủ, cân nặng → triệu chứng giáp, lông mụn, tiết sữa, chảy máu nơi khác → chống chỉ định thuốc nội tiết → em lo điều gì (QĐ 315/2015, Rong kinh rong huyết, mục 2.1; Vô kinh, mục 2.1).",
+     "Khám: sinh hiệu, BMI, niêm mạc, lông mụn, tuyến giáp, vú, bụng, mỏ vịt và hai tay (nguồn máu từ lỗ cổ tử cung; tử cung, phần phụ). QĐ 315/2015, mục 2.1 dặn tìm dấu nhược giáp, bệnh gan, tăng prolactin, rối loạn ăn uống, bệnh đông máu.",
+     "Cận lâm sàng khi chỉ còn khoảng 400 nghìn: que thử thai và công thức máu là bắt buộc; siêu âm đáng làm (ba thứ khoảng 270 nghìn theo giá trong app). TSH, prolactin, ferritin, đông máu, NAAT hoãn hoặc bỏ. Nội tiết sinh dục, AMH, androgen, soi buồng tử cung không cần.",
+     "Vì sao là rối loạn phóng noãn: trước đây đều, nay sớm rồi trễ, sau chậm kinh ra máu kéo dài; không có tổn thương thực thể (FIGO 2018, mục 6.2; QĐ 315/2015, mục 2.4.1). Đây là chẩn đoán sau khi loại trừ, dựa vào bệnh sử; chưa đo progesterone.",
+     "Ngưỡng chu kỳ ghi cả hai: FIGO 2018, Hình 1: 24–38 ngày, dao động quá 7–9 ngày tùy tuổi là không đều; Teede 2023, khuyến cáo 1.1.1: dưới 21 hoặc trên 35 ngày. Kéo dài: quá 7 ngày (QĐ 315/2015) hay quá 8 ngày (FIGO 2018). Ca này thỏa cả hai.",
+     "Bia: là mốc thời gian dễ nhớ, không phải nguyên nhân. Kinh đã trễ gần 2 tuần trước hôm uống. Một nghiên cứu tiến cứu trên 259 phụ nữ ở Mỹ thấy ngày uống từ 4 đơn vị trở lên đi kèm estradiol cao hơn, nhưng chưa thấy mức uống trung bình theo chu kỳ liên quan có ý nghĩa với rối loạn chu kỳ hay rong kinh (Schliep 2015, nguồn bổ sung tự tìm); không nên khẳng định quá theo chiều nào về một lần uống.",
+     "Không phải PCOS: rối loạn mới, trước đây đều, không cường androgen, buồng trứng không đạt ngưỡng (Teede 2023, khuyến cáo 1.4.4–1.4.5; Algorithm 1). Không phải u xơ: tiền sử mẹ chỉ làm ta chú ý hơn; khám và siêu âm bình thường. Không phải giáp: hồi hộp theo cà phê, giáp không to.",
+     "Diagnostic timeout: dữ kiện nào chẩn đoán này chưa giải thích được? Nếu máu không cầm dù dùng thuốc đúng, hoặc chu kỳ vẫn loạn sau khi hết đợt bận, phải mở lại: TSH, prolactin, siêu âm lại, chuyển sản khoa."
+    ],
+    "phan_tich_xu_tri": [
+     "Không cờ đỏ: mạch 84, huyết áp 110/70, không choáng, Hb 110 g/L. Điều trị ngoại trú, không truyền máu (chỉ khi thiếu máu nặng: QĐ 315/2015, mục 3.2.4).",
+     "Cầm máu: chọn thuốc tránh thai kết hợp liều thấp vì em chưa muốn có thai, không có chống chỉ định, lại điều hòa được chu kỳ (QĐ 315/2015, mục 3.2.1, Bảng 1; QĐ 1359/2026, Viên tránh thai kết hợp, mục 1). Lựa chọn không nội tiết: tranexamic acid 500–1.000 mg × 2–3 lần/ngày, 3–5 ngày (QĐ 1359/2026, Thuốc tiêm tránh thai, mục 4.2.3) hoặc 250–500 mg × 3 lần/ngày đến khi ngừng máu, tối đa 750–2.000 mg/24 giờ (QĐ 456/2026, mục VIII, viết cho u xơ). Hai văn bản viết cho bối cảnh khác nhau, không có liều riêng cho rong kinh cơ năng; mức 2 g/ngày thận trọng hơn.",
+     "Về phạm vi nguồn: Bảng 1 của QĐ 315/2015 nằm trong mục 3.2.1 (tuổi trẻ) nhưng viết chung cho rong kinh cơ năng, mục 3.2.3 (18–45 tuổi) cũng dùng progestin hoặc viên tránh thai; NICE NG88 2018 viết cho kinh ra nhiều, ở đây vận dụng cho ra máu kéo dài.",
+     "Vì sao không để 'tự hết': đã 12 ngày, đã thiếu máu nhẹ; rong kinh cơ năng kéo dài không điều trị dẫn tới thiếu máu, suy nhược (QĐ 315/2015, mục 4).",
+     "Kháng sinh: nói ngắn, không chê phòng mạch cũ: toa đó cho đợt khí hư tháng 4, nay khám không có viêm. Trong lúc thuốc còn trong người: WHO 2021 (Bảng 4) dặn tránh rượu khi uống metronidazol, CDC STI 2021 (mục viêm âm đạo do vi khuẩn) cho rằng không cần kiêng; dặn tránh là thận trọng hơn.",
+     "Sắt: một viên sắt sulfat 200 mg mỗi ngày (BSG 2021) hoặc 100–200 mg sắt/ngày (QĐ 1832/2022, Thiếu máu, mục 4.2.1a; bài Thiếu máu thiếu sắt mục 5.2 ghi 2 mg/kg/ngày, 6–12 tháng, khoảng 100 mg ở em). Vitamin C: BSG 2021 không khuyến cáo dùng kèm, QĐ 1832/2022 mục 5.2 khuyên nên; uống kèm nước cam là tùy chọn.",
+     "Thiếu tiền: xếp theo câu hỏi 'kết quả này có đổi việc mình làm hôm nay không'. Nói rõ cái gì hoãn, khi nào làm và dấu hiệu nào buộc làm sớm; không bỏ lửng.",
+     "Lý do thật: 'Em lo mình giống Nhung đúng không? Hôm nay em không có các dấu hiệu của buồng trứng đa nang: trước giờ kinh đều, không rậm lông, siêu âm buồng trứng bình thường. Vài tháng rối loạn lúc đang quá sức chưa nói lên điều gì về chuyện có con. Ta theo dõi 3 chu kỳ, nếu còn loạn thì làm thêm xét nghiệm.' Chụp tử cung – vòi trứng chưa đặt ra (QĐ 315/2015, Vô sinh nữ, mục 1).",
+     "Quỹ đạo cần dặn: máu thường giảm và cầm trong đợt 7 ngày đầu; chu kỳ đều trở lại chậm hơn, tính bằng tháng. Còn thấm giọt trong 3 tháng đầu uống viên kết hợp có thể do cơ thể đang thích nghi; kèm đau bụng, sốt, khí hư bất thường thì khám lại ngay (QĐ 1359/2026, Viên tránh thai kết hợp, mục 4.3)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Viên tránh thai kết hợp 1 pha liều thấp (ethinyl estradiol + levonorgestrel)",
+      "ham_luong": "30 mcg + 0,15 mg",
+      "lieu": "1 viên × 2 lần/ngày trong 7 ngày, sau đó 1 viên/ngày trong 14 ngày (28 viên có hormon)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng và tối, rồi một giờ cố định",
+      "so_ngay": "21 ngày, sau đó nghỉ 7 ngày (sẽ ra máu như hành kinh)",
+      "ghi_chu": "QĐ 315/2015, mục 3.2.1, Bảng 1; hàm lượng viên như QĐ 1359/2026, Biện pháp tránh thai khẩn cấp, mục 3.4 mô tả. Nôn trong 2 giờ sau uống: uống bù 1 viên (QĐ 1359/2026, Viên kết hợp, mục 4.2). Thử thai âm trước khi uống."
+     },
+     {
+      "thuoc": "Viên tránh thai kết hợp như trên (hai chu kỳ điều hòa)",
+      "ham_luong": "30 mcg + 0,15 mg, vỉ 21 viên",
+      "lieu": "1 viên/ngày × 21 ngày, nghỉ 7 ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng một giờ, đặt báo thức",
+      "so_ngay": "2 vỉ (đủ 3 chu kỳ, xong trước đám cưới)",
+      "ghi_chu": "QĐ 315/2015, mục 3.2.1; QĐ 1359/2026, Viên kết hợp, mục 3.4. Số chu kỳ 2 + 1 là lựa chọn của người kê; tài liệu không nêu riêng cho viên kết hợp."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat",
+      "ham_luong": "200 mg (65 mg sắt nguyên tố)",
+      "lieu": "1 viên/ngày; không dung nạp thì cách ngày",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói; khó chịu dạ dày thì sau ăn",
+      "so_ngay": "Đến khi Hb bình thường rồi thêm khoảng 3 tháng",
+      "ghi_chu": "BSG 2021, khuyến cáo 18, 20; thời điểm uống: QĐ 1832/2022, mục 5.2. Không uống cùng lúc với doxycyclin còn thừa (đã ngừng)."
+     },
+     {
+      "thuoc": "Bao cao su",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Mỗi lần giao hợp",
+      "duong": "Dùng ngoài",
+      "thoi_diem": "Bắt buộc 7 ngày đầu uống thuốc",
+      "so_ngay": "Tối thiểu 7 ngày",
+      "ghi_chu": "QĐ 1359/2026, Viên tránh thai kết hợp, mục 3.3.1. Viên thuốc không phòng nhiễm trùng lây qua đường tình dục (mục 3.1)."
+     }
+    ],
+    "dan_do": [
+     "Ngừng hai thứ kháng sinh mua theo toa cũ từ hôm nay; lần sau có khí hư, ra máu thì đi khám rồi mới mua thuốc.",
+     "Uống đủ 28 viên, đừng ngừng khi máu vừa cầm: hai viên/ngày 7 ngày rồi một viên/ngày 14 ngày (QĐ 315/2015, Bảng 1). Buồn nôn thì uống sau ăn. Trong 7 ngày nghỉ sẽ ra máu như hành kinh, không phải bệnh nặng lại.",
+     "Đi cấp cứu ngay nếu ra máu ướt đẫm băng liên tục, choáng, ngất. Ngừng thuốc và đi cấp cứu nếu đau sưng một bên bắp chân, đau ngực, khó thở, đau đầu dữ dội hoặc nhìn mờ (nghi huyết khối; thuốc chống chỉ định khi có bệnh này: QĐ 1359/2026, mục 2.1; danh sách dấu hiệu cụ thể không có trong tài liệu đã tải).",
+     "Quay lại sớm (mốc theo phán đoán lâm sàng, không có trong tài liệu đã tải): máu vẫn nhiều sau 3–4 ngày uống thuốc, đau bụng dưới, sốt, khí hư hôi, trễ kinh sau vỉ thuốc (thử thai).",
+     "Hẹn 1 tuần xem cầm máu; 4 tuần đo lại Hb (BSG 2021, khuyến cáo 20), huyết áp và cân nặng (QĐ 1359/2026, Viên kết hợp, mục 3.1); sau 3 chu kỳ xem lịch kinh. Khi sạch máu làm tế bào cổ tử cung; có lương thì làm TSH nếu muốn yên tâm.",
+     "Ngủ đủ, không bỏ bữa, bớt cà phê chiều; ghi ngày bắt đầu, số ngày, số băng mỗi ngày vào điện thoại."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Quỳnh ngừng kháng sinh, uống thuốc đúng giờ. Máu giảm sau 2 ngày nhưng còn thấm giọt nâu đến hết tuần đầu, chậm hơn em mong; tái khám đúng hẹn, thử thai lại âm, khám không có gì mới, bác sĩ giữ nguyên thuốc và đến ngày thứ 10 mới sạch hẳn. Sau 4 tuần Hb 118 g/L, 3 tháng 128 g/L. Ba chu kỳ dùng thuốc đều; ngừng thuốc trước đám cưới thì chu kỳ đầu 41 ngày, chu kỳ sau 38 ngày. Em quay lại theo mốc đã dặn: thử thai âm, TSH và prolactin bình thường. Đến tháng 6, hết mùa quyết toán, ngủ đủ và lên lại 51 kg, kinh mới về 30–32 ngày. Hồi phục chậm hơn dự kiến nhưng không có dấu hiệu buộc đổi chẩn đoán.",
+ "nhieu": [
+  "Bia: tối liên hoan trùng ngay trước khi ra máu, cả phòng tin 'bia nóng'. Lịch kinh cho thấy đã trễ gần 2 tuần trước đó.",
+  "Mẹ mổ u xơ tử cung: gợi nghĩ u xơ; tử cung không to, siêu âm không u.",
+  "Mụn trán, má và chuyện bạn thân bị đa nang: gợi PCOS; không rậm lông, buồng trứng không đa nang, trước đây kinh đều.",
+  "Hồi hộp, sụt 2 kg: gợi cường giáp; đi theo 3–4 ly cà phê và bỏ bữa, tuyến giáp không to.",
+  "Toa cũ 'viêm âm đạo': gợi viêm; khám không có dấu nhiễm khuẩn."
+ ],
+ "bai_hoc_bien": [
+  "Thiếu tiền: chọn xét nghiệm đổi quyết định (thử thai, công thức máu, rồi siêu âm), nói rõ cái hoãn và mốc làm.",
+  "Không có X-quang: ca này không cần; khi người bệnh xin chụp vòi trứng, trả lời bằng chỉ định chứ không bằng việc thiếu máy.",
+  "Khởi phát 'sau uống bia': đối chiếu lịch kinh trước khi nhận một mối liên hệ nhân quả.",
+  "Toa cũ: hỏi thẳng thuốc đang uống, nhất là kháng sinh tự mua lại, và uống từ ngày nào.",
+  "Bạn bè bị bệnh tương tự: trả lời bằng tiêu chí và kết quả của chính người bệnh.",
+  "Khỏi chậm: phân biệt cầm máu (ngày) với đều kinh trở lại (tháng), và đặt sẵn mốc mở lại chẩn đoán."
+ ],
+ "diem_nho": [
+  "Ra máu bất thường ở người tuổi sinh đẻ: thử thai trước mọi thứ (FIGO 2018, mục 6.1; QĐ 315/2015, mục 2.2).",
+  "Rối loạn phóng noãn: ra máu thất thường cả thời điểm lẫn lượng, xen vô kinh từng đợt (FIGO 2018, mục 6.2).",
+  "Rong kinh cơ năng: viên tránh thai 1 pha liều thấp 2–3 viên/ngày × 7 ngày rồi 1 viên/ngày × 14 ngày (QĐ 315/2015, Bảng 1).",
+  "Trước viên kết hợp: loại thai, đo huyết áp, hỏi hút thuốc, migraine có tiền triệu, huyết khối (QĐ 1359/2026).",
+  "PCOS: cần tiêu chí và loại trừ TSH, prolactin, 17-OH progesteron…, không chẩn đoán từ vài chu kỳ loạn (Teede 2023, Algorithm 1)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 315/QĐ-BYT năm 2015, Hướng dẫn chẩn đoán và điều trị các bệnh sản phụ khoa (TL-0036): Rong kinh rong huyết (mục 1, 2.1, 2.2, 2.4.1, 3.2, 3.2.1 Bảng 1, 3.2.3, 3.2.4, 4); Vô kinh (mục 2.1); U xơ tử cung (mục 1); Viêm phần phụ (mục 2.1.1, 2.1.2); Vô sinh nữ (mục 1).",
+  "Bộ Y tế – QĐ 1359/QĐ-BYT ngày 12/05/2026, Hướng dẫn quốc gia về các dịch vụ chăm sóc sức khỏe sinh sản (TL-0604): Viên tránh thai kết hợp (mục 1, 2.1, 2.2, 3.1–3.4, 4.2, 4.3); Thuốc tiêm tránh thai (mục 4.2.3); Biện pháp tránh thai khẩn cấp (mục 3.4).",
+  "Bộ Y tế – QĐ 456/QĐ-BYT năm 2026, Hướng dẫn chẩn đoán và xử trí u xơ cơ tử cung (kho cũ): mục VIII, Tranexamic acid.",
+  "Bộ Y tế – QĐ 3792/QĐ-BYT năm 2024, Dự phòng và kiểm soát ung thư cổ tử cung (kho cũ): Phần 3, mục 3.2.2 và chu kỳ sàng lọc.",
+  "Bộ Y tế – QĐ 1832/QĐ-BYT năm 2022, Bệnh lý huyết học (kho cũ): Thiếu máu (mục 2.1a, 4.2.1a); Thiếu máu thiếu sắt (mục 3.2, 4.1, 5.2).",
+  "FIGO – Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding, Int J Gynaecol Obstet 2018;143:393–408 (TL-0642): Hình 1, Hình 6, mục 6.1–6.5.",
+  "NICE NG88 Heavy menstrual bleeding, 2018, cập nhật 07/2026 (TL-0640): mục 1.2.6–1.2.10, 1.3.1, 1.3.4, 1.3.10–1.3.11, 1.3.18, 1.5.3, 1.5.6, 1.5.23.",
+  "Teede HJ et al. 2023 International Evidence-based Guideline for PCOS (TL-0624): khuyến cáo 1.1.1, 1.2.1, 1.3.1, 1.4.4, 1.4.5, 1.5.5, 5.3.1; Algorithm 1.",
+  "BSG 2021 – Snook J et al., guidelines for iron deficiency anaemia in adults, Gut (TL-0219): khuyến cáo 18, 20.",
+  "WHO 2021 – Guidelines for the management of symptomatic sexually transmitted infections (TL-0502): Bảng điều trị khí hư; CDC 2021 – STI Treatment Guidelines (kho cũ): Bacterial Vaginosis, Chlamydia in pregnancy.",
+  "Nguồn bổ sung tự tìm (PubMed): Schliep KC et al. Alcohol intake, reproductive hormones, and menstrual cycle function: a prospective cohort study, Am J Clin Nutr 2015;102:933–42, https://doi.org/10.3945/ajcn.114.102160"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: 23/12/2026. Đọc: TL-0036 (Rong kinh rong huyết, Vô kinh, Vô sinh nữ), TL-0604 (Viên kết hợp, Thuốc tiêm), TL-0642 (mục 6), TL-0640 (mục 1.2, 1.3, 1.5), TL-0624 (1.1–1.5, Algorithm 1), TL-0219 (khuyến cáo 18, 20), QĐ 1832, QĐ 456, QĐ 3792.",
+  "Thiếu tài liệu: ảnh hưởng của căng thẳng, thiếu ngủ lên chu kỳ ở riêng nhóm này; liều tranexamic acid cho rong kinh cơ năng; tên progestagen 20 mg của QĐ 315; số chu kỳ dùng viên kết hợp điều hòa; danh sách dấu hiệu huyết khối cho người dùng thuốc; ngưỡng thời gian que thử thai sau giao hợp; thời gian cầm máu và đều kinh bình thường sau điều trị.",
+  "Biến sổ cái: kế toán khóa sổ → căng thẳng, thiếu ngủ; sau uống bia → mốc người bệnh quy kết; kháng sinh toa cũ → metronidazol, doxycyclin; bạn thân đa nang → lý do thật; thiếu tiền → xếp ưu tiên; không X-quang → khoa_cls, câu hỏi chụp vòi trứng; khỏi chậm → thấm giọt đến ngày 10, đều kinh sau 6 tháng; không cờ đỏ.",
+  "Áp dụng sổ mâu thuẫn: ngưỡng chu kỳ (PK-0070), 7/8 ngày và đông máu, tranexamic phối hợp (PK-0188), cầm máu nội khoa (PK-0192), sản khoa tuyến huyện (PK-0184), metronidazol–rượu (TN-0302), sắt người lớn (TH-0990)."
+ ]
+}
