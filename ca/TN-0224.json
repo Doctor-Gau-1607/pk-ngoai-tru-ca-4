@@ -1,0 +1,722 @@
+{
+ "ma_ca": "TN-0224",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TN_viem_tuyen_tien_liet",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Viêm tuyến tiền liệt",
+  "chan_doan_phai_loai_tru": [
+   "BPH",
+   "Ung thư TLT",
+   "Áp xe"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Lao công (quét dọn, thu gom rác ở chợ huyện)",
+  "yeu_to_khoi_phat": "Tiếp xúc người bệnh ho",
+  "thuoc_dang_dung": "Thuốc ngủ an thần (diazepam 5 mg mua ở nhà thuốc)",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim"
+ },
+ "benh_nhan": {
+  "ten": "Trần Văn Lực",
+  "tuoi": 52,
+  "gioi": "Nam",
+  "nghe": "Lao công tổ vệ sinh chợ huyện: quét dọn, đẩy xe rác, ca từ 3 giờ sáng đến trưa",
+  "can_nang": 58,
+  "chieu_cao": 167,
+  "xung_ho": "Bác sĩ gọi anh là 'anh Lực'. Anh tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, ít nói, chịu đựng, tiếc tiền. Hay tra điện thoại (con gái cài sẵn) rồi tin chắc. Sợ bệnh tim nhưng ngại nói, sợ bị coi là nhát.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: mở điện thoại đưa bác sĩ xem, khẳng định mình bị 'u xơ tiền liệt tuyến', xin đúng 'thuốc u xơ' và thuốc hạ sốt, muốn về sớm. Nếu bác sĩ bác bỏ gay gắt thì anh im, trả lời cụt ('dạ', 'không'); nếu bác sĩ ghi nhận rồi hỏi tiếp thì anh chịu kể. Ho thì gạt đi là 'bụi chợ'.",
+  "nguoi_nha": "",
+  "ngoai_hinh": {
+   "da": "#b98862",
+   "toc": "#3a3330",
+   "kieuToc": "ngan",
+   "ao": "#4f7a54",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Tiểu buốt, tiểu rắt, sốt ba ngày; xin thuốc u xơ tiền liệt tuyến",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT (kể cả MRI). Vẫn làm được xét nghiệm máu, nước tiểu, X-quang, siêu âm, điện tim; cấy và Xpert lấy mẫu gửi đi."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Trần Văn Lực, 52 tuổi, lao công ở chợ huyện, tự đến lúc 13 giờ 30 sau ca quét. Anh khai tiểu buốt, tiểu rắt và nóng sốt ba ngày, chìa điện thoại có bài viết về u xơ tiền liệt tuyến. Trong lúc chờ anh húng hắng vài tiếng. Sinh hiệu: mạch 108 l/p, HA 122/76 mmHg, nhiệt độ 38,9 °C, nhịp thở 20 l/p, SpO₂ 96%, cân nặng 58 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh được cho nằm viện truyền kháng sinh dù tỉnh, uống được, huyết áp ổn và chưa bí tiểu: mức này điều trị ngoại trú được (EAU Urological Infections 2026 mục 3.7.3.a.3). Anh mất tiền công, vợ phải nghỉ bán vé số; nếu nằm phòng chung mà chưa ai nghĩ đến đờm và khẩu trang thì người cùng phòng bị phơi nhiễm (QĐ 162/2024 (lao) Phần V mục 2.1.1).",
+    "chuyen_tuyen": "Anh được viết giấy chuyển cả ca lên tuyến trên vì 'vừa sốt vừa nghi lao, không có CT'. Anh đi xe mất một ngày, liều kháng sinh đầu bị chậm, dễ ngại mà bỏ dở. Gửi đờm và giới thiệu sang Tổ chống lao huyện là phối hợp trong khi vẫn điều trị ngoại trú (QĐ 162/2024 (lao) Phần III mục 7.2.3); chỉ cần nội trú khi thể nặng, có biến chứng hoặc suy kiệt (mục 7.2.2).",
+    "cap_cuu": "Anh bị chuyển cấp cứu vì 'đau ngực, mạch nhanh'. Ở đó điện tim và men tim lặp lại không thấy nhồi máu (ESC ACS 2023 mục 3.2, 3.3.1), anh tốn một ngày và tiền xe, kháng sinh chậm lại, ra về vẫn tin tim mình có vấn đề còn cơn ho chưa được gọi tên. Đau theo nhịp ho, sốt và tiểu buốt cần được đánh giá ngay tại chỗ trước khi quyết chuyển."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi bị u xơ tiền liệt tuyến rồi, coi trên mạng giống y chang: đàn ông năm chục, tiểu buốt, tiểu hoài, người nóng. Bác sĩ cho tôi thuốc u xơ với thuốc hạ sốt, mai tôi còn đi quét.",
+   "sinh_hieu": {
+    "mach": 108,
+    "ha": "122/76",
+    "nhiet": "38,9",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": [
+     "Nhiệt độ 38,9 °C",
+     "Mạch 108 l/p"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "'Ba bữa nay tôi đi tiểu buốt, tiểu rắt, người nóng hầm. Tôi tra trên mạng rồi, giống y u xơ tiền liệt tuyến: đàn ông năm chục, tiểu khó, đêm dậy hoài. Bác sĩ cho tôi thuốc u xơ.'",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và chẩn đoán tự tra"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Tiểu buốt, rặn, ngày chín mười lần, đêm dậy bốn lần, tia yếu, tiểu xong còn mót. Đau tức sâu giữa hậu môn và bìu, lan ra xương cùng, ngồi xuống là đau. Không tiểu ra máu, không chảy mủ, không đau hông lưng. Vẫn tiểu được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng đường tiểu và đau tầng sinh môn; chưa bí tiểu"
+    },
+    {
+     "id": "sot_cap",
+     "noi_dung": "Hôm qua rét run đắp hai mền, cặp nhiệt 39,5 độ. Mỗi ngày uống 2–3 viên paracetamol 500 mg, viên gần nhất lúc 11 giờ. Không nôn, ăn được cháo, uống được nước, không choáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt cao rét run; uống được, chưa có dấu hiệu nặng"
+    },
+    {
+     "id": "nen_tieu",
+     "noi_dung": "Trước đợt này đi tiểu bình thường, tia mạnh, đêm dậy một lần hoặc không. Chưa từng viêm đường tiểu, sỏi, đặt ống thông, sinh thiết. Sáu tháng nay không uống kháng sinh. Không dị ứng thuốc, không bệnh thận, gan, tiểu đường. Ba mươi năm chỉ quan hệ với vợ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có tiểu khó mạn (ít nghĩ tắc do u xơ), không fluoroquinolon gần đây, không dị ứng"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "'Ho chừng năm tuần rồi, lúc đầu khan, giờ có đờm trắng đục. Chắc bụi chợ.' Không ho ra máu, không khó thở khi nghỉ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho trên 2 tuần: viêm tuyến tiền liệt không giải thích được"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Hơn một tháng nay chiều tối hâm hấp sốt, đêm vã mồ hôi ướt áo phải dậy thay, ăn kém, mệt, sụt khoảng 5 kg (từ 63 xuống 58 kg, quần rộng thấy rõ).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt chiều, mồ hôi đêm, sụt cân có trước triệu chứng tiểu hàng tuần"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "'Ông Sang đẩy chung xe rác với tôi, hai anh em ăn cơm, ngủ trưa chung cái chòi kín sau chợ. Ổng ho mấy tháng, nửa tháng trước đi viện, nói bị lao phổi, đang uống thuốc ở huyện. Bác sĩ bảo ổng thuốc thường là trị được, không kháng gì.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc gần kéo dài với người lao phổi (nguồn lây theo lời kể chưa kháng thuốc)",
+     "dieu_kien_lo": "Hỏi có ai ở nhà hay chỗ làm ho kéo dài, bị lao; chỉ hỏi 'có đi đâu không' thì anh không nhắc."
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Mười ngày nay nhói bên phải ngực trên, đau khi ho hoặc hít sâu, mỗi lần vài giây. Đẩy xe đi bộ không làm đau thêm, không lan tay, hàm; không kèm vã mồ hôi lạnh hay ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau ngực kiểu màng phổi – thành ngực, không theo gắng sức"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "Uống thuốc ngủ diazepam 5 mg mua ở nhà thuốc quen, ba tháng nay: hai tháng đầu một viên mỗi tối, một tháng nay hai viên vì nửa đêm cứ thức dậy ướt áo. Bỏ một tối là thức trắng, bồn chồn, run tay. Không rượu khi uống thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dùng benzodiazepin hằng đêm, đã tăng liều; thức giấc do mồ hôi đêm",
+     "dieu_kien_lo": "Hỏi thuốc đang dùng hoặc giấc ngủ; hỏi 'uống thuốc tây gì' chung chung thì anh chỉ kể thuốc hạ sốt."
+    },
+    {
+     "id": "so_tim",
+     "noi_dung": "'Thằng em trai tôi, 49 tuổi, ba tháng trước đang ngủ thì đau ngực rồi mất, bệnh viện nói nhồi máu cơ tim. Từ bữa đó tôi mất ngủ. Mười ngày nay nhói ngực, tôi sợ tới lượt mình. Thiệt ra tôi đi khám là vì cái đó.'",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: sợ nhồi máu cơ tim; tiền sử gia đình bệnh tim mạch sớm",
+     "dieu_kien_lo": "Hỏi anh lo nhất điều gì, vì sao mất ngủ, hoặc trong nhà có ai bệnh tim, chết đột ngột."
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Hút thuốc lá nửa gói mỗi ngày đã 25 năm. Lễ tết mới uống vài ly. Uống ít nước lúc làm vì ngại đi vệ sinh ở chợ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc lá là yếu tố nguy cơ lao và tim mạch"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Ở với vợ (chị Huệ, bán vé số) và cháu ngoại 4 tuổi, nhà một gian, tối anh ngủ chung giường với cháu. Vợ và cháu chưa ho. Tháng này nghỉ làm thì mất tiền chuyên cần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Có trẻ dưới 5 tuổi tiếp xúc hộ gia đình; lo thu nhập"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, gầy (BMI khoảng 21, sụt 5 kg theo lời kể), da nóng ẩm, môi hơi khô, niêm mạc hơi nhạt, không vàng da, không phù.",
+     "k": 1,
+     "hien": "Anh gầy, da nóng, lưng áo ẩm mồ hôi, ngồi nghiêng tránh đè lên mông."
+    },
+    "dau_mat_co": {
+     "a": "Hạch cổ, hạch thượng đòn không sờ thấy; tuyến giáp không to; không nấm miệng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Nhịp tim nhanh đều 108 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ màng tim.",
+     "k": 1,
+     "hien": "Tim đều, tần số 108 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, không co kéo. Vùng đỉnh phải: rung thanh tăng nhẹ, gõ hơi đục, ran nổ nhỏ hạt. Phần còn lại rì rào phế nang rõ, không ran; không hội chứng ba giảm.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p, không co kéo. Vùng đỉnh phổi phải rung thanh tăng nhẹ, gõ hơi đục.",
+     "media": [
+      {
+       "vi_tri": "Đỉnh phổi phải (phía trước)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt cuối thì hít vào."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn khớp sụn sườn, xương sườn hai bên không đau chói; cột sống không đau.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, tức nhẹ trên xương mu khi ấn, không đề kháng, gõ không đục (không có cầu bàng quang), gan lách không to.",
+     "k": 1,
+     "hien": "Bụng mềm, anh hơi nhăn mặt khi ấn trên xương mu."
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đau, rung thận âm tính, không cầu bàng quang.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Tuyến tiền liệt to hơn bình thường, nóng, mềm, đau rõ; bề mặt đều, không nhân cứng, không vùng ba động. Khám nhẹ một lần, không xoa bóp.",
+     "k": 1,
+     "hien": "Anh giật người, nắm chặt tay khi ngón tay chạm thành trước trực tràng."
+    },
+    "bui_tinh_hoan": {
+     "a": "Tinh hoàn, mào tinh hai bên không to, không đau; bìu không đỏ.",
+     "k": 0
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Miệng sáo không đỏ, vắt niệu đạo không ra dịch, không loét.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân không sưng, không đau.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng tốt, không cổ cứng, không run tay lúc khám.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo âu rõ khi nhắc đến tim, mất ngủ; tư duy mạch lạc, không ảo giác, không ý nghĩ tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "e",
+     "r": "Bạch cầu 3+, nitrit dương tính, hồng cầu 1+, protein vết, glucose âm tính, tỷ trọng 1.025.",
+     "ab": 1,
+     "bang": {
+      "u_sg": 1.025,
+      "u_ph": 6.0,
+      "u_leu": "3+",
+      "u_nit": "Dương tính",
+      "u_pro": "Vết",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "1+"
+     },
+     "n": "EAU Urological Infections 2026 mục 3.11.4.c: nitrit và bạch cầu niệu có giá trị tiên đoán dương 95%, âm 70%."
+    },
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Đã lấy nước tiểu giữa dòng TRƯỚC liều kháng sinh đầu, gửi cấy và kháng sinh đồ; kết quả sau 48–72 giờ.",
+     "n": "Xét nghiệm quan trọng nhất của viêm tuyến tiền liệt cấp (EAU Urological Infections 2026 mục 3.11.4.d; mục 3.7.2.b)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Đỉnh phổi phải (trên và dưới xương đòn): đám mờ không đồng nhất, có một hang thành dày khoảng 1,5 cm và vài nốt nhỏ lân cận. Phổi trái bình thường, không tràn dịch, bóng tim không to.",
+     "ab": 1,
+     "n": "QĐ 162/2024 (lao) Phần II mục 1.2 Bảng 2: tổn thương lao hay ở phân thùy 1, 2 thùy trên."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Đã lấy 2 mẫu đờm (ở chỗ thoáng) gửi Tổ chống lao huyện làm Xpert MTB/RIF và soi AFB; kết quả sau 1–2 ngày.",
+     "n": "QĐ 162/2024 (lao) Phần II mục 3.2.1; Sơ đồ 2 chú thích (2): người nghi lao phổi ưu tiên đờm, cân nhắc 2 mẫu."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 14,6 G/L (neutrophil 83%) · Hb 124 g/L · TC 398 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 14.6,
+      "neu_pct": 83.0,
+      "neu": 12.12,
+      "lym_pct": 9.0,
+      "lym": 1.31,
+      "mono_pct": 7.2,
+      "mono": 1.05,
+      "eos_pct": 0.5,
+      "eos": 0.07,
+      "baso_pct": 0.3,
+      "baso": 0.04,
+      "rbc": 4.4,
+      "hgb": 124,
+      "hct": 0.38,
+      "mcv": 86.4,
+      "mch": 28.2,
+      "mchc": 326,
+      "rdw": 13.6,
+      "plt": 398
+     },
+     "n": "EAU Urological Infections 2026 mục 3.11.4.h (khuyến cáo yếu); QĐ 3931/2015 bài 14 mục 2b."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 126 mg/L.",
+     "ab": 1,
+     "bang": {
+      "crp": 126
+     },
+     "n": "Mốc theo dõi đáp ứng; không phân biệt được hai ổ bệnh."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,8 mmol/L · Creatinin 88 µmol/L · eGFR khoảng 91 mL/phút/1,73 m²",
+     "bang": {
+      "ure": 5.8,
+      "creat": 88,
+      "egfr": 91
+     },
+     "n": "Cần trước co-trimoxazol (QĐ 3931/2015 bài 11 mục 2.6: chống chỉ định khi suy thận nặng) và trước thuốc lao (QĐ 162/2024 (lao) Phần III mục 5.1.1)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 31 · ALT 27 U/L",
+     "n": "QĐ 162/2024 (lao) Phần III mục 5.1.1: đánh giá gan trước điều trị lao; co-trimoxazol chống chỉ định khi suy gan (QĐ 3931/2015 bài 11 mục 2.6)."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "Anti-HIV âm tính, HBsAg âm tính, anti-HCV âm tính.",
+     "n": "QĐ 162/2024 (lao) Phần III mục 5.1.1: đánh giá HIV, viêm gan B, C trước điều trị lao; nhiễm HIV còn đổi phổ tác nhân viêm tuyến tiền liệt (EAU Urological Infections 2026 mục 3.11.3)."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "Test nhanh HIV, HBsAg, anti-HCV âm tính.",
+     "n": "Thay được cho xét nghiệm gửi phòng xét nghiệm."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "6,1 mmol/L (lúc bất kỳ).",
+     "n": "Đái tháo đường làm tăng nguy cơ lao (QĐ 162/2024 (lao) Phần II mục 1.3)."
+    },
+    "sa_tlt": {
+     "v": "u",
+     "r": "Tuyến tiền liệt khoảng 32 mL, giảm âm không đều, không thấy ổ dịch nghĩ áp xe; nước tiểu tồn lưu 40 mL; hai thận không ứ nước.",
+     "n": "Không có CT: siêu âm là hình ảnh đầu tiên (EAU Urological Infections 2026 mục 3.7.2.e); siêu âm qua trực tràng chọn lọc để loại áp xe (mục 3.11.4.h, khuyến cáo yếu), không dùng để chẩn đoán viêm (mục 3.11.4.f)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, thận bình thường; không sỏi, không ứ nước."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Vùng đỉnh phải có đông đặc nhỏ dưới màng phổi; không tràn dịch.",
+     "n": "Không thay được X-quang trong chẩn đoán lao."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 108 l/p, trục bình thường, không ST chênh, không sóng T đảo, không sóng Q; QTc 420 ms.",
+     "n": "ESC ACS 2023 mục 3.2: nghi hội chứng vành cấp thì ghi và đọc điện tim trong 10 phút; ở đây vừa để loại trừ vừa trả lời đúng nỗi sợ."
+    },
+    "trop": {
+     "v": "a",
+     "r": "Troponin T hs 5 ng/L (ngưỡng < 14).",
+     "n": "ESC ACS 2023 mục 3.3.1: chỉ định cho người nghi hội chứng vành cấp; đau của anh theo ho, hít sâu nên không bắt buộc."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Đã lấy 2 chai cấy máu trước kháng sinh, gửi ngoài; kết quả sau 3–5 ngày.",
+     "n": "EAU Urological Infections 2026 mục 3.11.4.h (khuyến cáo yếu); mục 3.7.2.d: bắt buộc khi nhiễm khuẩn huyết hoặc bệnh nặng."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 136 · K 4,0 · Cl 101 mmol/L"
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose 5,9 mmol/L."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Que thử: bạch cầu 3+, nitrit dương tính, hồng cầu 1+, protein vết, glucose âm tính."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A/B, SARS-CoV-2: âm tính."
+    },
+    "pcr_ho_hap": {
+     "v": "a",
+     "r": "Âm tính."
+    },
+    "psa": {
+     "v": "n",
+     "r": "PSA toàn phần 17,8 ng/mL.",
+     "ab": 1,
+     "n": "Tăng do viêm, không kết luận được gì (EAU Urological Infections 2026 mục 3.11.4.g.3, 3.11.4.h; EAU Prostate Cancer 2026 Bảng 5.3)."
+    },
+    "pct": {
+     "v": "n",
+     "r": "0,3 ng/mL."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "0,9 mg/L FEU (tăng nhẹ).",
+     "n": "D-dimer hay tăng khi nhiễm khuẩn nặng, không giúp gì khi ít nghĩ thuyên tắc phổi (ESC PE 2019 mục 4.4)."
+    },
+    "igra": {
+     "v": "n",
+     "r": "Dương tính.",
+     "n": "Chỉ cho biết đã nhiễm lao, không xác định bệnh lao hoạt động; anh cần tìm vi khuẩn trong đờm (QĐ 162/2024 (lao) Phần II mục 3.2.2)."
+    },
+    "naat_sti": {
+     "v": "n",
+     "r": "Âm tính Chlamydia, lậu cầu."
+    },
+    "ma_tuy_nt": {
+     "v": "n",
+     "r": "Dương tính benzodiazepin (khớp thuốc anh đang uống)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Cơ sở không có CT.",
+     "thay_the": "cxr",
+     "n": "X-quang và xét nghiệm đờm đủ cho bước đầu."
+    },
+    "ct_bung": {
+     "v": "a",
+     "r": "Cơ sở không có CT.",
+     "thay_the": "sa_tlt",
+     "n": "Chỉ cần khi nặng hoặc còn triệu chứng sau 48–72 giờ kháng sinh đúng (EAU Urological Infections 2026 mục 3.7.2.e): khi đó chuyển tuyến."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tuyến tiền liệt cấp do vi khuẩn (NIH loại I), mức vừa: sốt cao rét run nhưng huyết động ổn, uống được, chưa bí tiểu, chưa thấy áp xe",
+     "ok": 1,
+     "n": "Khởi phát đột ngột, triệu chứng tiểu, đau tầng sinh môn, sốt; tuyến to, nóng, đau; nitrit và bạch cầu niệu (EAU Urological Infections 2026 mục 3.11.4.a, 3.11.4.c; QĐ 3931/2015 bài 14 mục 2)."
+    },
+    {
+     "t": "Nghi lao phổi mức cao (tổn thương có hang đỉnh phổi phải), chờ bằng chứng vi khuẩn",
+     "ok": 1,
+     "n": "Ho trên 2 tuần, sốt chiều, mồ hôi đêm, sụt cân, đau ngực; tiếp xúc gần người lao phổi; ran nổ và X-quang đỉnh phải (QĐ 162/2024 (lao) Phần II mục 1.1 Bảng 1, mục 1.2 Bảng 2, mục 3.2.1)."
+    },
+    {
+     "t": "Dùng diazepam hằng đêm khoảng 3 tháng, đã tăng liều, nguy cơ lệ thuộc",
+     "ok": 1,
+     "n": "Bỏ một tối là thức trắng, run tay; European Insomnia Guideline 2023 mục 4: benzodiazepin chỉ nên dùng ≤ 4 tuần."
+    },
+    {
+     "t": "Phì đại lành tính tuyến tiền liệt (BPH) là nguyên nhân đợt này",
+     "n": "Trước đợt ba ngày này đi tiểu bình thường; u xơ không gây sốt, đau, tiểu mủ. Tuyến 32 mL khi đang viêm; đánh giá lại (IPSS, nước tiểu) sau khi khỏi (EAU Male LUTS 2026 mục 4.2, 4.5)."
+    },
+    {
+     "t": "Ung thư tuyến tiền liệt",
+     "n": "Không nhân cứng, bệnh cảnh cấp. Thăm trực tràng không loại được ung thư nhỏ; chưa đo PSA lúc viêm (EAU Urological Infections 2026 mục 3.11.4.h)."
+    },
+    {
+     "t": "Áp xe tuyến tiền liệt",
+     "n": "Không vùng ba động, siêu âm không thấy ổ dịch, chưa bí tiểu. Theo dõi 48–72 giờ; không đỡ thì chụp cắt lớp hoặc MRI ở tuyến trên (EAU Urological Infections 2026 mục 3.7.2.e; mục 3.11.5.d về xử trí ổ áp xe)."
+    },
+    {
+     "t": "Hội chứng vành cấp (nhồi máu cơ tim)",
+     "n": "Đau nhói khi ho, hít sâu, không theo gắng sức làm giảm khả năng do mạch vành (ESC CCS 2024 Hình 3); điện tim không đổi ST–T. Em trai mất ở tuổi 49 nên vẫn đánh giá nguy cơ tim mạch sau đợt cấp."
+    },
+    {
+     "t": "Viêm phổi cộng đồng do vi khuẩn thường (đơn thuần)",
+     "n": "Không giải thích diễn tiến 5 tuần, sụt cân, hang ở đỉnh, tiếp xúc lao. Vẫn đánh giá lại sau kháng sinh phổ rộng không fluoroquinolon và xét nghiệm đờm (QĐ 162/2024 (lao) Phần II Sơ đồ 1)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Mạch nhanh đi cùng sốt, SpO₂ 96%, không khó thở, không ho máu, bắp chân không sưng, đã có giải thích khác: ít nghĩ."
+    },
+    {
+     "t": "Ung thư phổi",
+     "n": "Hút thuốc 25 năm, sụt cân: nếu vi khuẩn lao âm tính hoặc X-quang không cải thiện thì chuyển chụp CT ở tuyến trên."
+    },
+    {
+     "t": "Viêm thận – bể thận, viêm mào tinh – tinh hoàn, viêm niệu đạo",
+     "n": "Hông lưng, mào tinh không đau, không dịch niệu đạo (EAU Urological Infections 2026 mục 3.7.2.a, 3.12.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không dừng ở đường tiểu: hỏi ho bao lâu, sốt chiều, mồ hôi đêm, sụt cân, đau ngực, ai quanh mình ho hoặc bị lao (lao đó có kháng thuốc không)",
+     "v": "c",
+     "n": "QĐ 162/2024 (lao) Phần II mục 1.1 Bảng 1 (ho trên 02 tuần là triệu chứng nghi lao quan trọng nhất), mục 1.3, mục 3.5.2 (tiếp xúc người lao đa kháng là nhóm nghi kháng thuốc)."
+    },
+    {
+     "t": "Khám phổi, tim, bụng, hố thắt lưng và thăm trực tràng nhẹ một lần, không xoa bóp",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.7.2.a (nam đau tầng sinh môn phải thăm trực tràng), 3.11.4.h (khuyến cáo mạnh: không xoa bóp); QĐ 3931/2015 bài 14 mục 2a."
+    },
+    {
+     "t": "Đeo khẩu trang y tế cho anh ngay khi nghi lao, cho ngồi chỗ thoáng, ưu tiên khám; lấy đờm ngoài trời hoặc nơi thông gió tốt",
+     "v": "c",
+     "n": "QĐ 162/2024 (lao) Phần V mục 2.1.1."
+    },
+    {
+     "t": "Trước liều kháng sinh đầu: cấy nước tiểu + kháng sinh đồ; chụp X-quang ngực và gửi đờm làm Xpert, soi AFB",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.7.2.b; QĐ 162/2024 (lao) Phần II mục 3.2.1, 3.2.2."
+    },
+    {
+     "t": "Kháng sinh ngay, KHÔNG dùng fluoroquinolon: ceftriaxone 2 g tĩnh mạch liều đầu rồi co-trimoxazol 160/800 mg × 2 lần/ngày; hoặc ceftriaxone mỗi ngày đến khi có kháng sinh đồ rồi chuyển uống",
+     "v": "c",
+     "n": "QĐ 162/2024 (lao) Phần II Sơ đồ 1 chú thích *: kháng sinh ngoài lao không dùng nhóm fluoroquinolon khi còn chẩn đoán lao. EAU Urological Infections 2026 mục 3.7.3 (điều trị không trì hoãn), 3.7.4 (cephalosporin thế hệ 3), Bảng 5 (co-trimoxazol 14 ngày kèm một liều ceftriaxone tĩnh mạch đầu; bảng viết cho viêm thận – bể thận); QĐ 3931/2015 bài 14 mục 3b (co-trimoxazol vẫn có thể chọn)."
+    },
+    {
+     "t": "Siêu âm bàng quang – tuyến tiền liệt: đo tồn lưu, tìm ổ áp xe (thay cho CT không có)",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.7.2.e, 3.11.4.h; mục 3.11.5.d (khoảng 10% bí tiểu)."
+    },
+    {
+     "t": "Đo điện tim; giải thích thẳng cho anh vì sao đau này không giống đau tim và dấu hiệu nào phải đi cấp cứu",
+     "v": "c",
+     "n": "ESC ACS 2023 mục 3.2 (điện tim), mục 3.1.1 (đau ngực kéo dài trên 15 phút hoặc tái diễn trong 1 giờ là cờ đỏ); ESC CCS 2024 Hình 3."
+    },
+    {
+     "t": "Hạ sốt paracetamol, uống đủ khoảng 2 lít nước mỗi ngày, không nhịn tiểu",
+     "v": "c",
+     "n": "QĐ 3931/2015 bài 14 mục 3c (đủ nước để tiểu khoảng 2 lít/24 giờ), bài 11 mục 2.3.2 (không nhịn tiểu quá 6 giờ); liều paracetamol QĐ 361/2014 phụ lục thuốc giảm đau mục 3.1."
+    },
+    {
+     "t": "Viết giấy chuyển gửi Tổ chống lao huyện trong 1–2 ngày (đăng ký, điều trị khi được chẩn đoán); gửi kèm X-quang, HIV, viêm gan, men gan, creatinin, danh sách thuốc",
+     "v": "c",
+     "n": "QĐ 162/2024 (lao) Phần III mục 7.1 (dùng phác đồ chuẩn, điều trị sớm, theo dõi trực tiếp), mục 7.2.3, mục 5.1.1."
+    },
+    {
+     "t": "Thuốc ngủ: không tăng, không ngừng đột ngột; hẹn giảm dần sau đợt cấp, hướng dẫn liệu pháp nhận thức – hành vi cho mất ngủ (CBT-I); ghi rõ diazepam cho tổ lao",
+     "v": "c",
+     "n": "Joint BZD Tapering 2025 điểm chính 3, khuyến cáo 10; European Insomnia Guideline 2023 mục 4; QĐ 162/2024 (lao) Phụ lục 7 Bảng 4 (isoniazid làm tăng, rifampicin làm giảm nồng độ diazepam)."
+    },
+    {
+     "t": "Trả lời chẩn đoán tự tra một cách tôn trọng: u xơ có thể có nhưng không gây sốt; hoãn PSA, đánh giá u xơ và nguy cơ ung thư sau khi khỏi nhiễm khuẩn",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.11.4.h; EAU Prostate Cancer 2026 Bảng 5.3 (PSA có thể mất đến một năm mới về bình thường), mục 5.2.8."
+    },
+    {
+     "t": "Phòng lây và tầm soát người tiếp xúc: khẩu trang, che miệng khi ho, mở cửa thông gió, không ngủ chung với cháu, tránh chỗ đông; vợ và cháu 4 tuổi đi khám lao",
+     "v": "c",
+     "n": "QĐ 162/2024 (lao) Phần V mục 4.1, 4.2; Phần IV mục 1.1.1, 1.2.1 (trẻ dưới 5 tuổi), 1.2.2."
+    },
+    {
+     "t": "Hẹn lại sau 48–72 giờ đọc cấy, Xpert; quay lại ngay khi không tiểu được, rét run, sốt không giảm, ho ra máu, khó thở, phát ban hay loét miệng",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.7.3.a.6 (viết cho viêm thận – bể thận, áp dụng tương tự), 3.11.5.d; QĐ 708/2015 mục 9.1 (phản ứng nặng của co-trimoxazol)."
+    },
+    {
+     "t": "Tư vấn bỏ thuốc lá, hẹn đánh giá nguy cơ tim mạch (huyết áp, mỡ máu) sau đợt bệnh",
+     "v": "a",
+     "n": "Thuốc lá tăng nguy cơ mắc lao (QĐ 162/2024 (lao) Phần II mục 1.3); em trai mất vì tim ở tuổi 49."
+    },
+    {
+     "t": "Cấy máu trước kháng sinh",
+     "v": "a",
+     "n": "EAU Urological Infections 2026 mục 3.11.4.h (khuyến cáo yếu)."
+    },
+    {
+     "t": "Thêm thuốc kháng viêm không steroid ngắn ngày khi đau nhiều",
+     "v": "a",
+     "n": "QĐ 3931/2015 bài 14 mục 3c."
+    },
+    {
+     "t": "Kê fluoroquinolon (levofloxacin, ciprofloxacin, ofloxacin, norfloxacin) theo thói quen trị viêm tuyến tiền liệt khi chưa loại lao",
+     "v": "w",
+     "n": "QĐ 162/2024 (lao) Phần II Sơ đồ 1 chú thích * và mục 3.2.2: nhóm này bị loại khỏi kháng sinh dùng khi đang chẩn đoán lao. Khi không nghi lao, QĐ 3931/2015 và EAU Urological Infections 2026 coi đây là lựa chọn chính."
+    },
+    {
+     "t": "Chỉ điều trị đường tiểu, coi ho là 'bụi chợ', cho về không xét nghiệm lao",
+     "v": "w",
+     "n": "Bỏ sót người nghi lao phổi có hang, tiếp tục lây cho cháu và người ở chợ (QĐ 162/2024 (lao) Phần II mục 1.1)."
+    },
+    {
+     "t": "Kê thuốc u xơ, thực phẩm chức năng theo yêu cầu thay cho khám và kháng sinh",
+     "v": "w",
+     "n": "Viêm tuyến tiền liệt cấp cần kháng sinh ngay (EAU Urological Infections 2026 mục 3.11.5.a)."
+    },
+    {
+     "t": "Đo PSA ngay hôm nay để 'xem có ung thư không'",
+     "v": "w",
+     "n": "EAU Urological Infections 2026 mục 3.11.4.h."
+    },
+    {
+     "t": "Kháng sinh đợt ngắn 5–7 ngày như viêm bàng quang",
+     "v": "w",
+     "n": "EAU Urological Infections 2026 mục 3.7.3.a.4: ở nam, 7 ngày kém hơn 14 ngày."
+    },
+    {
+     "t": "Tự kê thuốc lao tại phòng khám khi chưa có bằng chứng và chưa đăng ký",
+     "v": "w",
+     "n": "Người nghi lao cần được chẩn đoán trước (QĐ 162/2024 (lao) Phần II mục 3.2.2), quản lý tại đơn vị chống lao (Phần III mục 7.2)."
+    },
+    {
+     "t": "Kê thêm hoặc tăng liều thuốc ngủ vì anh than mất ngủ",
+     "v": "w",
+     "n": "Thức giấc của anh là do mồ hôi đêm và lo sợ; European Insomnia Guideline 2023 mục 4."
+    },
+    {
+     "t": "Bảo anh bỏ hẳn thuốc ngủ ngay từ tối nay",
+     "v": "h",
+     "n": "Joint BZD Tapering 2025 điểm chính 3: ngừng đột ngột ở người đã lệ thuộc có thể gây hội chứng cai nguy hiểm."
+    },
+    {
+     "t": "Xoa bóp tuyến tiền liệt lấy dịch xét nghiệm",
+     "v": "h",
+     "n": "EAU Urological Infections 2026 mục 3.11.4.c, 3.11.4.h: gây vãng khuẩn huyết, nhiễm khuẩn huyết."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tuyến tiền liệt cấp do vi khuẩn (NIH loại I), mức vừa, chưa bí tiểu, chưa nhiễm khuẩn huyết, chưa thấy áp xe",
+     "Bệnh thứ hai: nghi lao phổi (hang đỉnh phải, tiếp xúc gần người lao phổi), chờ Xpert và soi đờm",
+     "Vấn đề kèm: dùng diazepam hằng đêm 3 tháng đã tăng liều",
+     "Lý do thật: sợ nhồi máu cơ tim như em trai; điện tim hiện không có dấu hiệu thiếu máu cơ tim"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi đường tiểu, sốt, dấu nặng → hỏi rộng (ho, sốt chiều, mồ hôi đêm, sụt cân, tiếp xúc) → hỏi thuốc ngủ và điều anh sợ → khám phổi, tim, bụng, thăm trực tràng → nước tiểu, công thức máu, cấy, X-quang, đờm, siêu âm, điện tim → chẩn đoán → xử trí.",
+     "Chẩn đoán 1 khá rõ: ba ngày tiểu buốt rắt, đau tầng sinh môn, sốt rét run, tuyến nóng đau, nitrit dương (EAU Urological Infections 2026 mục 3.11.4.a, 3.11.4.c; QĐ 3931/2015 bài 14 mục 2). E. coli là tác nhân hay gặp nhất (EAU Urological Infections 2026 mục 3.11.3).",
+     "DỮ KIỆN NÀO KHÔNG được giải thích bởi viêm tuyến tiền liệt? Ho 5 tuần có đờm; sốt chiều và mồ hôi đêm hơn một tháng, có trước triệu chứng tiểu; sụt 5 kg; đau ngực phải khi ho; ran nổ và hang ở đỉnh phải; hai người ăn ngủ chung chòi kín, một người vừa được chẩn đoán lao phổi. Cả cụm này là người nghi lao (QĐ 162/2024 (lao) Phần II mục 1.1, 1.2, 1.3).",
+     "Cơ chế bẫy: đóng hồ sơ sớm (premature closure) khi đã có lời giải cho sốt; neo (anchoring) theo chữ 'u xơ' trên điện thoại; lời giải thích có sẵn 'bụi chợ'; mồ hôi đêm bị anh gọi là 'mất ngủ' nên trốn vào thuốc ngủ. Cách chống: trước khi kê đơn, tự hỏi còn triệu chứng nào chưa có chỗ đứng.",
+     "Đau ngực: người hút thuốc 52 tuổi, em ruột mất đột ngột, phải đo điện tim dù đau kiểu màng phổi. Kết quả bình thường cộng tính chất đau giúp trả lời nỗi sợ, nhưng không xóa nguy cơ tim mạch lâu dài.",
+     "Ba chẩn đoán phải loại trừ: BPH (trước đợt này tiểu bình thường; có thể có nhẹ, đánh giá sau), ung thư (không nhân cứng; PSA hoãn), áp xe (không ba động, siêu âm không ổ dịch, theo dõi đáp ứng). Lao tuyến tiền liệt cũng tồn tại (EAU Urological Infections 2026 mục 3.11.3 ở người suy giảm miễn dịch; mục 3.11.4.c ở thể kéo dài): HIV âm, bệnh cảnh cấp do vi khuẩn thường; nếu còn mủ niệu mà cấy âm thì phải tìm lao tiết niệu."
+    ],
+    "phan_tich_xu_tri": [
+     "Điểm khó nhất là chọn kháng sinh. Bình thường fluoroquinolon là lựa chọn chính (EAU Urological Infections 2026 mục 3.7.3.a.3: ciprofloxacin, levofloxacin được ưu tiên cho ngoại trú; QĐ 3931/2015 bài 14 mục 3b). Nhưng anh đang nghi lao: QĐ 162/2024 (lao) Sơ đồ 1 loại fluoroquinolon khỏi kháng sinh dùng trong lúc chẩn đoán. Đây là khác bối cảnh, không phải hai nguồn cãi nhau. Dùng ceftriaxone và co-trimoxazol. Co-trimoxazol ở Việt Nam bị kháng nhiều (QĐ 708/2015 mục 9.1) nên phải có liều ceftriaxone đầu và đọc kháng sinh đồ; kháng thì đổi theo kết quả. QĐ 3931/2015 bài 14 mục 3a còn ghi: sốt cao thì dùng đường tĩnh mạch và phối hợp 2 kháng sinh trong những ngày đầu; ceftriaxone tĩnh mạch cùng co-trimoxazol uống cũng nằm trong tinh thần đó.",
+     "Thời gian, ba nguồn ghi khác nhau và đều đúng trong bối cảnh của nó: tối thiểu 14 ngày, levofloxacin 14–28 ngày (QĐ 3931/2015 bài 14 mục 3a, 3b, văn bản 2015); sau khi chỉ số nhiễm khuẩn bình thường chuyển uống, tổng 2–4 tuần (EAU Urological Infections 2026 mục 3.11.5.a, 3.11.5.e); nam nghi viêm tuyến tiền liệt cấp 10–14 ngày (IDSA 2025, viết cho nhiễm khuẩn tiết niệu phức tạp, bằng chứng còn thiếu). Kê 14 ngày, khám lại để quyết kéo dài.",
+     "Vì sao ngoại trú: mức vừa, tỉnh, uống được, HA 122/76, chưa bí tiểu (EAU Urological Infections 2026 mục 3.7.3.a.3). Lao chỉ cần nội trú khi thể nặng, biến chứng như suy hô hấp, ho ra máu, hoặc suy kiệt (QĐ 162/2024 (lao) Phần III mục 7.2.2).",
+     "Không có CT không cản trở hôm nay: hình ảnh đầu tiên là siêu âm; chỉ chuyển chụp cắt lớp hoặc MRI khi nặng hoặc còn triệu chứng sau 48–72 giờ kháng sinh phù hợp (EAU Urological Infections 2026 mục 3.7.2.e).",
+     "Diazepam: không cắt ngang. Sau đợt cấp, giảm mỗi 2–4 tuần 5–10% liều, không quá 25% trong 2 tuần; người dùng dưới 3 tháng liều thấp có thể giảm nhanh hơn (Joint BZD Tapering 2025, điểm chính 5). Khi bắt đầu thuốc lao, nồng độ diazepam có thể đổi (QĐ 162/2024 (lao) Phụ lục 7 Bảng 4): báo trước cho tổ lao và theo dõi buồn ngủ, mất ngủ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxone",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "2 g",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Ngay sau khi đã lấy nước tiểu, đờm (và máu nếu cấy)",
+      "so_ngay": "1 liều; hoặc mỗi 24 giờ đến khi có kháng sinh đồ",
+      "ghi_chu": "Hỏi dị ứng penicilin, cephalosporin trước tiêm (QĐ 3931/2015 bài 11 mục 2.6). Liều chuẩn 2 g/24 giờ: EAU Urological Infections 2026 Bảng 6; một liều đầu trước co-trimoxazol: Bảng 5 (hai bảng viết cho viêm thận – bể thận, áp dụng cho nhiễm khuẩn tiết niệu hệ thống)."
+     },
+     {
+      "thuoc": "Co-trimoxazol (sulfamethoxazol/trimethoprim)",
+      "ham_luong": "Viên 800/160 mg (hoặc 2 viên 480 mg)",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, bắt đầu tối nay",
+      "so_ngay": "14 ngày, xét kéo dài đến 4 tuần theo đáp ứng",
+      "ghi_chu": "EAU Urological Infections 2026 Bảng 5, mục 3.11.5.e; QĐ 3931/2015 bài 14 mục 3a, 3b; IDSA 2025: 10–14 ngày. Không dùng khi quá mẫn, suy gan, suy thận nặng (QĐ 3931/2015 bài 11 mục 2.6); ngừng và khám ngay khi phát ban, loét miệng (QĐ 708/2015 mục 9.1). Đổi theo kháng sinh đồ."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500–1.000 mg/lần",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt hoặc đau, cách ít nhất 6 giờ; không quá 3 g/ngày (thận trọng) hoặc 4 g/ngày",
+      "so_ngay": "3–5 ngày",
+      "ghi_chu": "Tối đa 4 g/24 giờ, không dùng khi tăng men gan (QĐ 361/2014 phụ lục thuốc giảm đau mục 3.1); không quá 3 g/ngày (QĐ 3610/2015 mục 6 Phòng tránh)."
+     },
+     {
+      "thuoc": "Diazepam (thuốc anh đang dùng, không kê tăng)",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "Giữ nguyên tối đa 2 viên buổi tối trong đợt cấp, rồi giảm dần",
+      "duong": "Uống",
+      "thoi_diem": "Trước ngủ",
+      "so_ngay": "Đến lần hẹn để lập lịch giảm",
+      "ghi_chu": "Thuốc đang dùng, không kê thêm. Không ngừng đột ngột (Joint BZD Tapering 2025 điểm chính 3); benzodiazepin chỉ nên ngắn hạn ≤ 4 tuần (European Insomnia Guideline 2023 mục 4)."
+     }
+    ],
+    "dan_do": [
+     "Anh có hai bệnh: viêm tuyến tiền liệt do vi khuẩn làm anh tiểu buốt, sốt rét mấy bữa nay; còn ho, mồ hôi đêm, sụt cân thì nghi bệnh phổi, nhiều khả năng lao. Lao chữa khỏi được nếu uống đủ thuốc.",
+     "Điện tim hôm nay không thấy dấu hiệu nhồi máu; chỗ nhói khi ho đến từ phổi và thành ngực. Nếu đau đè nặng giữa ngực trên 15 phút, hoặc lặp lại trong một giờ, kèm vã mồ hôi, khó thở: gọi cấp cứu ngay (ESC ACS 2023 mục 3.1.1).",
+     "Uống co-trimoxazol đủ 14 ngày, sáng và tối, KỂ CẢ khi hết sốt, và kể cả khi đã bắt đầu uống thuốc lao: thuốc lao không thay được thuốc trị viêm tuyến tiền liệt. Uống đủ nước, không nhịn tiểu (QĐ 3931/2015 bài 14 mục 3c).",
+     "Ngày mai mang giấy giới thiệu đến Tổ chống lao huyện; nói rõ anh đang uống co-trimoxazol và thuốc ngủ, và chuyện ông Sang.",
+     "Đeo khẩu trang, che miệng khi ho, mở cửa thoáng, tạm không ngủ chung với cháu, tránh chỗ đông đến khi có kết quả; đưa vợ và cháu đi khám lao (QĐ 162/2024 (lao) Phần V mục 4.1; Phần IV mục 1.2).",
+     "Thuốc ngủ: tối nay vẫn uống như cũ, đừng tăng, đừng tự bỏ; mình sẽ giảm từ từ. Bớt thuốc lá.",
+     "Hẹn sau 2–3 ngày xem kết quả cấy và đờm (EAU Urological Infections 2026 mục 3.7.3.a.6). Đến ngay nếu không tiểu được, rét run, sốt không giảm, ho ra máu, khó thở, nổi ban."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Hôm sau Xpert đờm: phát hiện vi khuẩn lao, chưa thấy kháng rifampicin; anh được đăng ký tại Tổ chống lao huyện, điều trị phác đồ 2HRZE/4RHE (QĐ 162/2024 Phần III mục 2.1.2). Cấy nước tiểu mọc E. coli nhạy co-trimoxazol và ceftriaxone; sau ba ngày anh hết sốt, đỡ tiểu buốt. Vợ và cháu được khám lao. Đến ngày thứ 8, thấy hết đau mà mỗi sáng đã phải uống thêm mấy viên thuốc lao, anh tự bỏ co-trimoxazol vì nghĩ 'thuốc lao mạnh bao luôn' và sợ hại gan. Ba tuần sau viêm tuyến tiền liệt TÁI PHÁT: sốt, tiểu buốt, đau tầng sinh môn; cấy lại vẫn E. coli, siêu âm không áp xe, điều trị lại đủ liệu trình theo kháng sinh đồ, phối hợp bác sĩ lao. Bài học: tái phát ở đây do bỏ thuốc sớm; khi người bệnh có hai đơn thuốc từ hai nơi, phải nói rõ thuốc nào trị bệnh nào và hẹn kiểm lại.",
+ "nhieu": [
+  "Chẩn đoán tự tra mạng 'u xơ tiền liệt tuyến': ghi nhận, không chế giễu, rồi giải thích phần nào đúng (đàn ông tuổi này có thể có u xơ) và phần nào không (u xơ không gây sốt rét run).",
+  "Ho gán cho 'bụi chợ', mồ hôi đêm gán cho 'mất ngủ': người bệnh không tự kể như triệu chứng bệnh.",
+  "Lý do thật (sợ nhồi máu sau khi em trai mất) chỉ lộ khi hỏi điều anh lo hoặc tiền sử gia đình.",
+  "Không có CT: không cần cho quyết định hôm nay; dùng X-quang, siêu âm, lâm sàng và mốc đánh giá lại 48–72 giờ."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: sau chẩn đoán đầu tiên, rà từng dữ kiện chưa được giải thích. Ho trên 2 tuần kèm sụt cân, mồ hôi đêm phải đi tìm lao (QĐ 162/2024 (lao) Phần II mục 1.1).",
+  "Chẩn đoán thứ hai đổi cách chữa chẩn đoán thứ nhất: nghi lao thì tránh fluoroquinolon (QĐ 162/2024 (lao) Phần II Sơ đồ 1).",
+  "Hỏi thuốc ngủ: biết được lệ thuộc, tương tác với thuốc lao, và nguyên nhân thật của mất ngủ.",
+  "Tái phát: hai bệnh, hai đơn thuốc dễ làm người bệnh tự cắt một đơn; ghi rõ từng thuốc trị bệnh gì, đến ngày nào."
+ ],
+ "diem_nho": [
+  "Viêm tuyến tiền liệt cấp: thăm trực tràng nhẹ, không xoa bóp; cấy nước tiểu trước kháng sinh; PSA hoãn (EAU Urological Infections 2026 mục 3.11.4.d, 3.11.4.h).",
+  "Ho trên 02 tuần là triệu chứng nghi lao quan trọng nhất (QĐ 162/2024 (lao) Phần II mục 1.1 Bảng 1).",
+  "Còn nghi lao: kháng sinh ngoài lao không dùng nhóm fluoroquinolon (QĐ 162/2024 (lao) Phần II Sơ đồ 1).",
+  "Benzodiazepin đang dùng lâu: giảm dần, không cắt ngang (Joint BZD Tapering 2025)."
+ ],
+ "nguon": [
+  "EAU Guidelines on Urological Infections, Limited Update March 2026.",
+  "BYT – QĐ 3931/QĐ-BYT 2015, một số bệnh thận – tiết niệu: bài 11 (nhiễm khuẩn tiết niệu), bài 14 (viêm tuyến tiền liệt cấp).",
+  "IDSA 2025 Guideline Update on Complicated Urinary Tract Infections.",
+  "BYT – QĐ 162/QĐ-BYT 2024, hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao.",
+  "BYT – QĐ 708/QĐ-BYT 2015, hướng dẫn sử dụng kháng sinh (co-trimoxazol, mục 9.1).",
+  "BYT – QĐ 361/QĐ-BYT 2014 (phụ lục thuốc giảm đau); QĐ 3610/QĐ-BYT 2015 (ngộ độc, paracetamol).",
+  "EAU Prostate Cancer 2026; EAU Male LUTS 2026.",
+  "ESC Acute Coronary Syndromes 2023; ESC Chronic Coronary Syndromes 2024; ESC Acute Pulmonary Embolism 2019.",
+  "Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025 (ASAM và các hội); European Insomnia Guideline 2023."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: 2026-12-24. Đã đọc: TL-0512 mục 3.6.3 Bảng 5, 6; 3.7.1–3.7.4; 3.11.1–3.11.6; 3.12.1–3.12.2. TL-0285 bài 11 mục 2.3.2, 2.6, bài 14. TL-0518 khuyến cáo (ghi chú nam 10–14 ngày). TL-0123 Phần II mục 1–3.2, Sơ đồ 1–2; Phần III mục 2.1.2, 5.1.1, 7.1–7.2; Phần IV mục 1; Phần V mục 2.1.1, 4; Phụ lục 7 Bảng 4. TL-0015 mục 9.1. TL-0286 phụ lục thuốc giảm đau 3.1. TL-0035 paracetamol mục 6. TL-0507 Bảng 5.3, mục 5.2.8. TL-0504 mục 4.2, 4.5. TL-0069 mục 3.1–3.3. TL-0304 Hình 3. TL-0089 mục 4.4. TL-0575 điểm chính 3, 5, khuyến cáo 10. TL-0464 mục 4.",
+  "Mâu thuẫn: dùng mục sổ sẵn có (thời gian, liều kháng sinh viêm tuyến tiền liệt cấp – TN-0233; trần paracetamol 3 g hay 4 g – TM-0250). Fluoroquinolon khi chưa loại lao là khác bối cảnh, không phải mâu thuẫn (đã ghi nhận ở các ca hô hấp). Không thêm mục mới.",
+  "Không có trong tài liệu đã tải: kết quả điều trị viêm tuyến tiền liệt bằng co-trimoxazol ở người đang uống thuốc lao; tương tác giữa co-trimoxazol và thuốc lao; thời gian nghỉ việc của người nghi lao; hiệu quả thuốc lao hàng 1 trên E. coli (ca chỉ nói phác đồ lao không thay được thuốc trị viêm tuyến tiền liệt).",
+  "Thiết kế: chẩn đoán 2 là lao phổi (hợp 'tiếp xúc người bệnh ho'), làm đổi lựa chọn kháng sinh của chẩn đoán đích; diazepam nối mồ hôi đêm, tương tác thuốc lao và nỗi sợ tim. Ông Sang theo lời kể lao chưa kháng thuốc. Không ảnh da."
+ ]
+}
