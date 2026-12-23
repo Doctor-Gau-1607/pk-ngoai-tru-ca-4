@@ -1,0 +1,961 @@
+{
+ "ma_ca": "TT-0175",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TT_roi_loan_hoang_so",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn hoảng sợ",
+  "chan_doan_phai_loai_tru": [
+   "Hội chứng vành cấp",
+   "Cường giáp",
+   "Loạn nhịp"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Chủ quán ăn",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Trịnh Hoàng Phúc",
+  "tuoi": 34,
+  "gioi": "Nam",
+  "nghe": "Chủ quán lẩu nướng",
+  "can_nang": 60,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi 'anh'. Anh tự xưng 'em', gọi 'bác sĩ'. Chị Ngọc xưng 'em', gọi chồng là 'ảnh'.",
+  "tinh_cach": "Xởi lởi với khách nhưng kín chuyện riêng, ngại nói trước mặt vợ, hay cười trừ \"chắc do mệt\". Nói đời thường, không dùng từ y khoa.",
+  "kieu_nhieu": "Thân nhân trả lời thay: chị Ngọc (vợ) đáp trước, đáp gần hết, nói giảm nhẹ ('uống có vài viên', 'bia sơ sơ') và xin thuốc ngủ (nguoi_noi = nguoi_nha). Anh gật theo. Chỉ khi bác sĩ mời chị ra ngoài hoặc hỏi riêng anh, anh mới tự trả lời; chuyện đêm đi lấy hàng và nỗi sợ lây chỉ nói khi được hứa giữ kín.",
+  "nguoi_nha": "Vợ, chị Ngọc, 31 tuổi, thu ngân quán; lo cho chồng, nhanh miệng, quyết thay. Chị không biết chuyện đêm đi lấy hàng (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Vợ (chị Ngọc)",
+  "ngoai_hinh": {
+   "da": "#d6a47e",
+   "toc": "#1f1a17",
+   "kieuToc": "ngan",
+   "ao": "#3f5f73",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#e6b592",
+    "toc": "#2a1f19",
+    "kieuToc": "dai",
+    "ao": "#b06a5c",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Cơn tim đập dồn, tức ngực, khó thở hơn một tháng; vợ xin thuốc cho ngủ được",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản (công thức máu, đường huyết, sinh hóa nền gồm men gan, tổng phân tích nước tiểu) và điện tim; không có X-quang, siêu âm, CT, nội soi; không làm được troponin, TSH–FT4, định lượng paracetamol, PT/INR, xét nghiệm HIV và viêm gan vi rút."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 34 tuổi, chủ quán lẩu nướng, vợ đưa đến vì hơn một tháng nay nhiều cơn tim đập dồn, tức ngực, khó thở; đêm qua lại bị. Vợ đăng ký giùm và xin \"thuốc cho ảnh ngủ được\". HA 128/82 mmHg, mạch 94 l/p, nhiệt 36,7 °C, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh Phúc được trấn an \"tim bình thường, do lo\", cầm thuốc ngủ về. Anh vẫn uống paracetamol vì tưởng đang sốt, tối vẫn bia: uống lặp lại trên 4 g/ngày ở người có yếu tố nguy cơ kèm ALT trên 50 là nguy cơ cao cần N-acetylcystein ngay (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3). Tổn thương có thể tiến tới rối loạn đông máu, suy gan (mục 3.2), còn nỗi sợ lây vẫn chưa ai hỏi tới.",
+    "theo_doi": "Phòng khám giữ anh vài giờ, thấy sinh hiệu ổn, hẹn làm lại men gan sau 2–3 ngày. Tại đây không định lượng được paracetamol, không có PT/INR, không truyền được thuốc giải; hiệu quả N-acetylcystein giảm dần theo thời gian chậm trễ (QĐ 3610/2015, Ngộ độc paracetamol, mục 4.3). Vài ngày chờ đó có thể là khoảng thời gian không lấy lại được."
+   },
+   "loi_mo": "Dạ chào bác sĩ. Em hay bị tim đập dồn dập, ngộp thở, đêm qua lại bị. Bà xã nói em làm nhiều quá, bác sĩ coi giùm.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "128/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hơn một tháng nay hay bị những cơn tim đập dồn, tức ngực, khó thở, vã mồ hôi. Vợ giục đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám: cơn hồi hộp, tức ngực hơn 1 tháng"
+    },
+    {
+     "id": "vo_ke",
+     "noi_dung": "(Chị Ngọc kể thay) Ảnh làm nhiều, thức khuya nên mệt thôi. Đau đầu đau lưng thì uống vài viên giảm đau, bia chỉ tiếp khách sơ sơ. Bác sĩ cho ảnh thuốc ngủ là khỏe.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lời người nhà (chưa chắc đúng, cần hỏi lại chính người bệnh)"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Cơn đến nhanh, khoảng vài phút đến chục phút là dữ nhất: tim đập thình thịch, tức ngực, nghẹn cổ, hụt hơi, vã mồ hôi, run, tê hai bàn tay, choáng, tưởng mình sắp chết. Chừng 20–30 phút thì dịu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm cơn: nhiều triệu chứng, đỉnh trong vài phút, có sợ chết"
+    },
+    {
+     "id": "khong_bao_truoc",
+     "noi_dung": "Tuần 3–4 cơn. Có đêm đang ngủ bị dựng dậy, có lúc đang ngồi tính tiền, không làm gì nặng, không ai chọc giận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn lặp lại, không báo trước"
+    },
+    {
+     "id": "lo_ne",
+     "noi_dung": "Lúc nào cũng nơm nớp chờ cơn sau. Giao bếp cho phụ, không dám chạy xe đi chợ một mình, không dám leo gác khuân đồ, ngủ riêng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo lắng dai dẳng và né tránh hơn 1 tháng"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Đau tức ngực chỉ có trong cơn; lúc hết cơn khuân thùng bia không đau. Tim đập dồn lên dần rồi dịu dần. Chưa ngất lần nào. Cơn gần nhất khoảng 11 giờ đêm qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Liên quan gắng sức, kiểu khởi phát và kết thúc nhịp nhanh, ngất, giờ cơn cuối"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Sút chừng 3 kg, ăn thất thường, hay thấy nóng người, tay run lúc lên cơn. Không tiêu chảy, không lồi mắt, không sưng cổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng gợi ý cường giáp (sút cân, nóng, run)"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Hơn 5 tuần trước đi lấy hàng ở tỉnh khác, sau bữa nhậu có quan hệ không dùng bao cao su với một người không phải vợ. Ngay đêm đó, nằm một mình ở nhà trọ thì lên cơn đầu tiên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng anh (vợ ra ngoài), hứa giữ kín, và hỏi cơn đầu tiên xảy ra lúc nào, sau việc gì, hoặc hỏi thẳng về quan hệ tình dục gần đây.",
+     "k": 1,
+     "y": "Hoàn cảnh khởi phát: sau quan hệ tình dục không bảo vệ"
+    },
+    {
+     "id": "so_lay",
+     "noi_dung": "Sợ mình đã nhiễm HIV rồi lây cho vợ, hai đứa nhỏ, cho khách ăn quán. Vì vậy mới ngủ riêng, không đứng bếp, cặp nhiệt độ hoài. Đi khám là muốn biết mình có lây cho ai không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi được hỏi riêng anh điều anh lo nhất, anh nghĩ mình bị gì, sau khi đã tin là bác sĩ giữ kín.",
+     "k": 1,
+     "y": "Lý do thật: sợ lây bệnh cho người thân"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hơn 3 tháng nay đau mỏi lưng do đứng bếp, uống paracetamol 500 mg mỗi lần 2 viên, ngày 3 lần. Khoảng 3 tuần nay đọc trên mạng thấy mới nhiễm hay sốt, cứ nóng người là uống: 2 viên mỗi lần, ngày 5 lần. Hơn chục ngày nay tối uống thêm 1 viên Decolgen. Viên cuối lúc 7 giờ sáng nay.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung có uống thuốc gì thì vợ đáp \"vài viên giảm đau\". Chỉ nói thật khi hỏi riêng anh, hoặc hỏi cụ thể mỗi lần mấy viên, ngày mấy lần, từ bao giờ, có uống thêm thuốc cảm không.",
+     "k": 1,
+     "y": "Paracetamol liều cao: số viên, số ngày, thuốc cảm, giờ uống cuối"
+    },
+    {
+     "id": "ruou_an",
+     "noi_dung": "Tối nào cũng uống với khách 4–6 lon bia, tối qua cũng vậy. Từ ngày bị cơn, hay bỏ bữa sáng và trưa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng hoặc hỏi cụ thể mỗi tối mấy lon, mấy ngày một tuần, ăn uống ra sao.",
+     "k": 1,
+     "y": "Rượu bia hằng ngày và bỏ bữa (yếu tố nguy cơ độc gan)"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "3 ngày nay chán ăn, buồn nôn, tức nhẹ dưới sườn phải. Không vàng da, không đi cầu phân đen, không chảy máu chân răng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng gan 3 ngày nay"
+    },
+    {
+     "id": "sinh_duc",
+     "noi_dung": "Không loét, không chảy mủ, không tiểu buốt, không nổi ban, không nổi hạch. Vợ không có gì lạ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Triệu chứng nhiễm khuẩn lây qua đường tình dục"
+    },
+    {
+     "id": "tu_hai",
+     "noi_dung": "Có lúc nản, mệt, nhưng không nghĩ đến chuyện làm hại mình, còn hai đứa nhỏ. Uống thuốc chỉ để hạ sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý nghĩ tự làm hại và mục đích uống thuốc"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Trước giờ không bệnh tim, tuyến giáp, gan hay tâm thần; không dùng ma túy. Hút nửa gói thuốc mỗi ngày, cà phê 2 ly. Ba bị tăng huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, thuốc lá, cà phê, gia đình"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, ngồi bồn chồn. Da, củng mạc mắt không vàng; không phù, không xuất huyết dưới da. Nặng 60 kg (5 tuần trước 63 kg).",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không lồi mắt; hạch cổ không to.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ hạ sườn phải, không sờ thấy gan, lách; không phản ứng thành bụng, không báng.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, lo âu rõ, khí sắc hơi giảm. Tư duy mạch lạc, không hoang tưởng, ảo giác; nỗi lo xoay quanh cơn tim đập và chuyện lây bệnh. Định hướng đúng. Phủ nhận ý nghĩ tự làm hại.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú; không run vỗ cánh.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, miệng không loét, không nấm.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không loét, không vàng da.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Đau cơ cạnh sống thắt lưng hai bên khi cúi; Lasègue âm tính.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 94 l/p, trục trung gian, PR 150 ms, QRS 86 ms, QTc 418 ms. Không ST chênh, không T đảo, không sóng delta.",
+     "n": "Ghi ngay khi có đau ngực, hồi hộp; một ECG ngoài cơn bình thường chưa loại được hội chứng vành cấp (ESC 2023, Bảng khuyến cáo 1: phải kết hợp hs-cTn) hay loạn nhịp kịch phát (ESC SVT 2019, mục 8)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 96 · ALT 132 U/L (tăng).",
+     "ab": 1,
+     "n": "Chìa khóa của ca. AST, ALT > 50 IU/L ở người uống paracetamol quá liều nhiều lần là nguy cơ cao, cần N-acetylcystein ngay (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 7,4 G/L · Hb 146 g/L · TC 236 G/L.",
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 60.0,
+      "neu": 4.44,
+      "lym_pct": 30.0,
+      "lym": 2.22,
+      "mono_pct": 7.0,
+      "mono": 0.52,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.9,
+      "hgb": 146,
+      "hct": 0.43,
+      "mcv": 88.0,
+      "mch": 29.8,
+      "mchc": 339,
+      "plt": 236
+     },
+     "n": "Trong bộ xét nghiệm của ngộ độc paracetamol (QĐ 3610/2015, Ngộ độc paracetamol, mục 3.3) và xét nghiệm nền khi lo âu (Canada 2014, Bảng 7)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,0 mmol/L.",
+     "bang": {
+      "glu": 5.0
+     },
+     "n": "Người bỏ bữa, có run, vã mồ hôi: loại trừ hạ đường huyết (QĐ 3610/2015, Ngộ độc paracetamol, mục 3.3; Canada 2014, Bảng 7)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,6 mmol/L · Creatinin 84 µmol/L · eGFR > 90.",
+     "bang": {
+      "ure": 4.6,
+      "creat": 84,
+      "egfr": 108
+     },
+     "n": "Paracetamol quá liều có thể tổn thương ống thận (QĐ 3610/2015, Ngộ độc paracetamol, mục 1 và 3.3)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,0 · Cl 102 mmol/L.",
+     "bang": {
+      "na": 139,
+      "k": 4.0,
+      "cl": 102
+     },
+     "n": "Cần khi có hồi hộp và trong bộ xét nghiệm độc chất (QĐ 3610/2015, Ngộ độc paracetamol, mục 3.3)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Ceton vết; bilirubin âm tính; còn lại bình thường.",
+     "bang": {
+      "u_sg": 1.022,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Vết",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Trong bộ xét nghiệm của QĐ 3610/2015, Ngộ độc paracetamol, mục 3.3. Ceton vết hợp với bỏ bữa."
+    },
+    "paracetamol_mau": {
+     "v": "u",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Đây là lý do phải chuyển. Đồ thị Rumack–Matthew không áp dụng cho uống lặp lại; quyết định dựa vào lượng đã uống, AST, ALT và nồng độ thuốc (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3)."
+    },
+    "inr": {
+     "v": "u",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Cần giá trị nền PT/INR, bilirubin ở người dùng quá liều kéo dài (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3)."
+    },
+    "chuc_nang_gan": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Bilirubin, PT: làm ở tuyến trên (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3)."
+    },
+    "trop": {
+     "v": "u",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Đau tức ngực, cơn gần nhất đêm qua: chẩn đoán hội chứng vành cấp cần kết hợp hs-cTn (ESC 2023, Bảng khuyến cáo 1, I-B). Ghi vào phiếu chuyển."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "TSH là xét nghiệm đầu tiên khi nghi nhiễm độc giáp (ATA 2016, mục B2); sút cân, nóng, run, mạch 94 nên phải làm ở tuyến trên."
+    },
+    "ft3": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Làm cùng FT4 khi nghi nhiều (ATA 2016, mục B2)."
+    },
+    "holter_ecg": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Theo dõi điện tim 24 giờ là lựa chọn khi chưa ghi được ECG trong cơn (ESC SVT 2019, Bảng 7)."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Men gan tăng thì làm thêm viêm gan vi rút (QĐ 3610/2015, Ngộ độc paracetamol, mục 3.3); phơi nhiễm tình dục 5 tuần cần HIV có tư vấn (CDC STI 2021, mục HIV, tr. 24)."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "(Phòng khám không có test nhanh HBsAg, anti-HCV, HIV.)",
+     "n": "Một test nhanh sớm âm tính chưa đủ để trả lời nỗi sợ lây."
+    },
+    "hbv_huyet_thanh": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Tuyến trên chỉ định theo HBsAg."
+    },
+    "giang_mai": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Làm cùng đợt đánh giá nhiễm khuẩn lây qua đường tình dục ở tuyến trên."
+    },
+    "naat_sti": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Không có triệu chứng niệu đạo; để tuyến trên đánh giá."
+    },
+    "ma_tuy_nt": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Chỉ làm khi có gợi ý (Canada 2014, Bảng 7)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "(Phòng khám không làm được CRP.)",
+     "n": "Không sốt, không ổ nhiễm khuẩn."
+    },
+    "lipid": {
+     "v": "n",
+     "r": "Cholesterol TP 4,8 · LDL-C 2,8 · TG 1,9 mmol/L.",
+     "n": "Không đổi xử trí hôm nay."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Tìm nguyên nhân khác làm tăng men gan; làm ở tuyến trên, không trì hoãn chuyển để chờ siêu âm."
+    },
+    "echo": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Không âm thổi, không suy tim."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Khó thở chỉ trong cơn, SpO₂ 98%, không sưng đau chân."
+    },
+    "nt_probnp": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Không có dấu suy tim."
+    },
+    "ck": {
+     "v": "n",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Không có đau cơ lan tỏa hay chấn thương."
+    },
+    "ecg_gang_suc": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Đau không liên quan gắng sức."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Phổi nghe bình thường, SpO₂ 98%."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ (chẩn đoán làm việc) kèm tổn thương gan nghi do paracetamol quá liều lặp lại, sau phơi nhiễm tình dục chưa được xét nghiệm",
+     "ok": 1,
+     "n": "Cơn không báo trước, lo và né tránh hơn 1 tháng; paracetamol khoảng 5 g/ngày, có rượu, bỏ bữa, ALT 132. Phải chuyển để điều trị gan và loại nguyên nhân thực thể."
+    },
+    {
+     "t": "Rối loạn hoảng sợ đơn thuần, điều trị ngoại trú tại phòng khám",
+     "n": "Đúng một nửa: bỏ sót tổn thương gan và chưa loại nguyên nhân thực thể."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Đau ngực chỉ trong cơn, không liên quan gắng sức, 34 tuổi, ECG không thiếu máu: ít khả năng, nhưng không có troponin nên chưa loại được (ESC 2023, Bảng khuyến cáo 1)."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Có sút cân, nóng, run; giáp không to, không lồi mắt. Phải có TSH (ATA 2016, B2)."
+    },
+    {
+     "t": "Loạn nhịp (nhịp nhanh trên thất kịch phát, rung nhĩ sau uống rượu)",
+     "n": "Nhịp dồn lên dần rồi dịu dần, ECG ngoài cơn bình thường; nhịp nhanh trên thất có thể giống hoảng sợ (ESC SVT 2019, mục 7) và rung nhĩ chỉ xác nhận bằng ECG ghi được (ESC 2024 AF). Chưa loại được."
+    },
+    {
+     "t": "Rối loạn lo âu bệnh tật (sợ nhiễm HIV)",
+     "n": "Nỗi sợ lây có thật, nhưng không giải thích được những cơn hoảng kịch phát, không báo trước."
+    },
+    {
+     "t": "Viêm gan vi rút cấp hoặc nhiễm HIV cấp",
+     "n": "Phải loại bằng xét nghiệm; chưa đủ để giải thích men gan khi đã có liều paracetamol vượt ngưỡng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến ngay trong ngày đến bệnh viện đa khoa tỉnh có định lượng paracetamol, PT/INR và N-acetylcystein truyền, có người đi cùng",
+     "v": "c",
+     "n": "Uống quá liều kéo dài: khi đến viện cần làm paracetamol máu, AST, ALT, bilirubin, prothrombin và dùng ngay N-acetylcystein trong khi chờ (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3; mục 4.3.2). Phòng khám không làm được."
+    },
+    {
+     "t": "Ngừng ngay paracetamol và mọi thuốc cảm có paracetamol (Decolgen), không uống rượu bia",
+     "v": "c",
+     "n": "Tổng quá ngưỡng; rượu làm tăng nguy cơ độc gan (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 2–3; mục 6 tránh dùng nhiều biệt dược cùng có paracetamol). Paracetamol chống chỉ định khi đang tăng men gan (QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1)."
+    },
+    {
+     "t": "Phiếu chuyển theo SBAR: số viên và số ngày, giờ viên cuối, thuốc cảm, rượu, bỏ bữa, AST, ALT, ECG, triệu chứng; kèm vỉ thuốc đang dùng",
+     "v": "c",
+     "n": "Giờ uống, liều, một hay nhiều lần quyết định thời điểm lấy máu và chỉ định thuốc giải (QĐ 3610/2015, Ngộ độc paracetamol, mục 3.1)."
+    },
+    {
+     "t": "Ghi yêu cầu tuyến trên loại nguyên nhân thực thể (troponin, TSH–FT4, theo dõi nhịp) và xét nghiệm HBsAg, anti-HCV, HIV có tư vấn",
+     "v": "c",
+     "n": "ESC 2023 Bảng khuyến cáo 1; ATA 2016 B2; ESC SVT 2019 Bảng 7; QĐ 3610/2015, Ngộ độc paracetamol, mục 3.3; CDC STI 2021 tr. 24."
+    },
+    {
+     "t": "Gặp riêng anh: giải thích cơn hoảng, thở chậm khi lên cơn; hứa giữ kín; dùng bao cao su hoặc tạm kiêng đến khi có kết quả xét nghiệm",
+     "v": "c",
+     "n": "Trấn an thường đủ cho cơn hoảng cấp (WFSBP 2022, mục Panic disorder); tập thư giãn (mhGAP 2023 ANX4); bao cao su dùng đúng và đều giảm lây HIV và nhiều bệnh lây qua đường tình dục (CDC STI 2021, mục Condoms). HIV không lây qua sinh hoạt hằng ngày, đồ ăn, nước uống (WHO, tờ thông tin HIV and AIDS)."
+    },
+    {
+     "t": "Hỏi trực tiếp và ghi lại ý nghĩ tự làm hại, mục đích uống thuốc; báo tuyến trên",
+     "v": "c",
+     "n": "Người rối loạn lo âu, gồm hoảng sợ, cần được đánh giá nguy cơ tự sát một cách rõ ràng (Canada 2014, mục Suicide risk). Hỏi ngắn, thẳng, không phán xét."
+    },
+    {
+     "t": "Nếu phòng khám có N-acetylcystein đúng loại: cho liều nạp đường uống 140 mg/kg (khoảng 8,4 g) rồi chuyển, không vì thế mà chậm chuyển",
+     "v": "a",
+     "n": "QĐ 3610/2015, Ngộ độc paracetamol, mục 4.3, quy trình đường uống; hiệu quả tốt nhất trước 8 giờ, sau đó giảm dần. Phòng khám này không trữ sẵn liều giải độc."
+    },
+    {
+     "t": "Đề nghị hội chẩn tâm thần trong đợt nằm viện",
+     "v": "a",
+     "n": "Hợp lý; điều trị hoảng sợ chuyên khoa được khi đã ổn gan."
+    },
+    {
+     "t": "Khởi sertralin ngay tại phòng khám trước khi chuyển",
+     "v": "a",
+     "n": "SSRI đúng cho rối loạn hoảng sợ (mhGAP 2023 ANX1) nhưng chưa loại nguyên nhân thực thể, gan đang tổn thương và người bệnh đi viện ngay: để tuyến trên chọn thời điểm."
+    },
+    {
+     "t": "Kê benzodiazepin hoặc thuốc ngủ cho về theo lời vợ",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6 không khuyến cáo benzodiazepin cho hoảng sợ (chỉ cân nhắc 3–7 ngày khi lo âu cấp nặng); NICE CG113 1.3.20: kết quả dài hạn kém hơn. WFSBP 2022 Bảng 9 chỉ nêu ghép cùng thuốc chống trầm cảm vài tuần đầu, hoặc dùng ở ca kháng trị không có rối loạn sử dụng chất: không phải cho đơn độc khi chưa chẩn đoán xong."
+    },
+    {
+     "t": "Trấn an \"tim bình thường, chỉ do lo\" rồi cho về, hẹn lại sau 1–2 tuần",
+     "v": "w",
+     "n": "Bỏ sót tổn thương gan đang cần thuốc giải (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3)."
+    },
+    {
+     "t": "Giữ theo dõi tại phòng khám, hẹn làm lại men gan sau vài ngày rồi mới quyết",
+     "v": "w",
+     "n": "Chậm N-acetylcystein làm tiên lượng xấu hơn (QĐ 3610/2015, Ngộ độc paracetamol, mục 4.3 và mục 5)."
+    },
+    {
+     "t": "Cho tiếp tục paracetamol để hạ \"sốt\", giảm đau",
+     "v": "h",
+     "n": "Tiếp tục vượt 4 g/ngày ở người có yếu tố nguy cơ, men gan đã tăng (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3; QĐ 361/2014, mục 3.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ, chẩn đoán làm việc: cơn không báo trước, kèm lo lắng và né tránh hơn 1 tháng",
+     "Tổn thương gan (AST 96, ALT 132 U/L) nghi do paracetamol quá liều lặp lại, trên nền uống bia và bỏ bữa",
+     "Phơi nhiễm tình dục không bảo vệ hơn 5 tuần: chưa biết HIV, HBV, HCV; sợ lây cho người thân",
+     "Chưa loại được hội chứng vành cấp, cường giáp, loạn nhịp",
+     "Hiện không có ý nghĩ tự làm hại; uống thuốc không nhằm tự hại"
+    ],
+    "phan_tich_chan_doan": [
+     "Cái bẫy: người trẻ, ECG bình thường, vợ nói hộ \"làm nhiều nên mệt, cho thuốc ngủ\". Neo vào \"lo âu\" thì dừng hỏi. Đáp án không nằm ở tên bệnh tâm thần mà ở ngăn kéo thuốc.",
+     "Vì sao nghĩ rối loạn hoảng sợ: cơn sợ dữ dội tăng nhanh, đạt đỉnh trong vài phút, từ 4 triệu chứng trở lên; có cơn không báo trước; sau đó ít nhất 1 tháng lo cơn tái diễn hoặc đổi hành vi (Canada 2014, Bảng 11–12, theo DSM-5). Anh có đủ, dù cơn đầu gắn với một biến cố.",
+     "Vì sao mới là chẩn đoán làm việc: còn phải tìm nguyên nhân khác như tác dụng của chất, thuốc và bệnh nội khoa (cường giáp, bệnh tim phổi) (Canada 2014, mục Initial assessment). Anh uống bia, cà phê, hút thuốc; phòng khám không có troponin, TSH, theo dõi nhịp.",
+     "Ba chẩn đoán phải loại: vành cấp ít khả năng (đau chỉ trong cơn) nhưng ESC 2023 yêu cầu kết hợp hs-cTn; cường giáp có sút cân, nóng, run nên cần TSH (ATA 2016, B2); nhịp nhanh trên thất có thể bị nhầm là hoảng sợ (ESC SVT 2019, mục 7), đánh giá chuẩn gồm ECG, máu, chức năng giáp và ECG trong cơn (ESC SVT 2019, Bảng 7).",
+     "Đánh giá gan: 2 viên 500 mg × 5 lần = 5 g/ngày, tức khoảng 83 mg/kg ở người 60 kg, chưa kể viên cảm. Ngưỡng ở người có yếu tố nguy cơ là trên 4 g/ngày hoặc 100 mg/kg; rượu trong 5 ngày và nhịn đói đều là yếu tố nguy cơ (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3). Anh vượt ngưỡng gam/ngày và có cả hai.",
+     "ALT cao hơn AST không phải kiểu thường gặp ở người nghiện rượu (AST thường cao hơn 2 lần ALT), nên không được đổ cho bia (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3). Vẫn phải loại viêm gan vi rút (mục 3.3).",
+     "Nhiệt độ 36,7 °C đo sau viên paracetamol lúc 7 giờ không dùng để loại sốt, cũng không xác nhận \"sốt\": cảm giác nóng có thể là một phần cơn hoảng.",
+     "Phơi nhiễm hơn 5 tuần: đã quá mốc dự phòng sau phơi nhiễm dưới 72 giờ (CDC STI 2021, tr. 24). Xét nghiệm ngay; nghi nhiễm cấp mà kháng nguyên/kháng thể âm thì làm HIV RNA (CDC 2021, tr. 24–25); nghi giai đoạn cửa sổ thì xét nghiệm lại trong vòng 3 tháng (QĐ 2674/2018, Chương III mục I)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiêu chí chuyển: (1) uống paracetamol lặp lại vượt ngưỡng nguy cơ và ALT > 50; (2) không có định lượng paracetamol, PT/INR, thuốc giải truyền; (3) chưa loại được nguyên nhân tim, giáp. Chỉ riêng ý (1) đã đủ chuyển trong ngày (QĐ 3610/2015, Ngộ độc paracetamol, mục 4.3.2 và Các trường hợp đặc biệt mục 3). Sinh hiệu ổn không làm giảm mức khẩn: giai đoạn đầu ngộ độc thường ít triệu chứng (mục 3.2).",
+     "Trước khi đi: ngừng thuốc và rượu; ghi giờ viên cuối; gom vỉ thuốc; in ECG, kết quả máu; hỏi ý nghĩ tự làm hại; báo bệnh viện trước. Chuyện riêng chỉ ghi phần cần cho chăm sóc và không nói trước mặt vợ khi anh chưa đồng ý.",
+     "Bàn giao (SBAR, số liệu của ca). S: nam 34 tuổi, AST 96, ALT 132 sau dùng paracetamol liều cao. B: khoảng 5 g/ngày chừng 3 tuần, trước đó 3 g/ngày, thêm viên cảm, bia 4–6 lon/tối, bỏ bữa. A: nghi tổn thương gan do paracetamol; cơn hoảng sợ chưa loại nguyên nhân thực thể; phơi nhiễm tình dục 5 tuần (ghi kín). R: xin định lượng paracetamol, PT/INR, N-acetylcystein; troponin, TSH, theo dõi nhịp; HBV, HCV, HIV; hội chẩn tâm thần.",
+     "Thuốc cho cơn hoảng chưa phải việc của hôm nay. Sau khi gan ổn: SSRI (mhGAP 2023 ANX1) và liệu pháp nhận thức hành vi ngắn (ANX2). Không kê benzodiazepin đều đặn (mhGAP ANX6; NICE CG113 1.3.20). WFSBP 2022 Bảng 9 cho ghép cùng thuốc chống trầm cảm vài tuần đầu; với người uống bia hằng ngày cần rất dè dặt, vì dùng cho ca kháng trị cũng đòi không có rối loạn sử dụng chất.",
+     "Với người sợ lây: nói rõ sẽ được xét nghiệm và khi nào mới trả lời chắc; không hứa trước \"không sao\". Trong lúc chờ, dùng bao cao su hoặc tạm kiêng. HIV không lây qua sinh hoạt hằng ngày như ôm, bắt tay, dùng chung đồ đạc, đồ ăn, nước uống (WHO, tờ thông tin HIV and AIDS); viêm gan B thường cũng không lây qua thức ăn, nước uống, dùng chung bát đũa, ly (CDC STI 2021, mục tư vấn người HBsAg dương tính). Anh không cần bỏ bếp vì sợ lây qua đồ ăn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "N-acetylcystein truyền tĩnh mạch (bệnh viện tuyến trên thực hiện; phòng khám không kê)",
+      "ham_luong": "Lọ 5 g/25 ml",
+      "lieu": "150 mg/kg (9 g) trong 200 ml glucose 5% 30 phút; 50 mg/kg (3 g) trong 500 ml 4 giờ; 100 mg/kg (6 g) trong 1000 ml 16 giờ",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Ngay khi đến viện, không chờ kết quả",
+      "so_ngay": "Phác đồ 20 giờ; kéo dài nếu paracetamol còn cao hoặc ALT tăng",
+      "ghi_chu": "QĐ 3610/2015, Ngộ độc paracetamol, mục 4.3 (quy trình 20 giờ) và 4.3.2 (ngộ độc mạn: định lượng lại paracetamol, ALT sau 8 giờ). Liều tính cho 60 kg. Theo dõi phản vệ."
+     }
+    ],
+    "dan_do": [
+     "Từ giờ không uống thêm paracetamol, Decolgen hay thuốc cảm nào; không uống rượu bia.",
+     "Đi thẳng bệnh viện tỉnh hôm nay, mang theo phiếu chuyển và toàn bộ vỉ thuốc.",
+     "Dọc đường nếu lơ mơ, nôn liên tục, vàng da, chảy máu, ngất hoặc đau ngực kéo dài: vào ngay cơ sở cấp cứu gần nhất.",
+     "Lên cơn: ngồi xuống, thở chậm và đều, nhớ rằng cơn tăng rồi tự dịu. Đau ngực khác hẳn mọi lần thì phải báo ngay.",
+     "Ra viện thì quay lại phòng khám với giấy ra viện để tiếp tục điều trị cơn hoảng.",
+     "Đến khi có đủ kết quả xét nghiệm: dùng bao cao su hoặc tạm kiêng.",
+     "Ăn chung, ôm con không phải đường lây HIV (WHO, tờ thông tin HIV and AIDS)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 12 tuần",
+   "tiep_don": "Tái khám sau 12 tuần, vợ đi cùng. Giấy ra viện (nằm 5 ngày): truyền N-acetylcystein; ALT cao nhất 188 U/L, ra viện ALT 62; PT/INR bình thường; HBsAg, anti-HCV, HIV âm tính; troponin, TSH, FT4, monitor nhịp bình thường; tâm thần chẩn đoán rối loạn hoảng sợ, khi men gan gần bình thường cho sertralin 25 mg rồi 50 mg, hướng dẫn tự học liệu pháp nhận thức hành vi. Phiếu HIV lại ở mốc 3 tháng sau phơi nhiễm: âm tính. HA 122/78 mmHg, mạch 72 l/p.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Anh bị gửi lên bệnh viện tỉnh lần nữa \"cho chắc\" dù đã hết cơn 8 tuần, men gan và xét nghiệm đều ổn. Anh mất ngày bán, tốn xe, xếp hàng, rồi được dặn uống tiếp như cũ; chuyện bỏ liều vì tác dụng phụ vẫn chưa ai hỏi. Chuyển chuyên khoa được đề nghị khi qua 2 can thiệp mà còn triệu chứng đáng kể (NICE CG113 1.3.35).",
+    "nhap_vien": "Nhập viện để \"kiểm tra tổng quát trước khi ngưng thuốc\" không có lý do: không cơn, không đau ngực, không vàng da, không ý nghĩ tự làm hại. Anh tốn viện phí, quán đóng cửa, và dễ tin rằng mình vẫn đang bệnh nặng."
+   },
+   "loi_mo": "Bác sĩ ơi em khỏe lại rồi, hai tháng nay không bị cơn nào. Em tính hỏi ngưng thuốc được chưa.",
+   "sinh_hieu": {
+    "mach": 72,
+    "ha": "122/78",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khỏe rồi, tám tuần nay không lên cơn nào. Đến tái khám theo giấy, muốn xin ngưng thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám và thời gian hết cơn"
+    },
+    {
+     "id": "vo_ke",
+     "noi_dung": "(Chị Ngọc kể thay) Ảnh khỏi hẳn rồi, thuốc uống đều lắm. Uống hoài hại gan, bác sĩ cho ngưng đi.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lời người nhà (cần hỏi lại chính người bệnh)"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Hết nơm nớp chờ cơn. Đứng bếp lại, tự chạy xe đi chợ, leo gác khuân đồ, ngủ chung lại. Đi tiệc đông người không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chí khỏi: hết cơn, hết lo trước, hết né tránh, làm việc lại"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Hai tuần nay uống cách ngày vì thấy khỏi rồi và vì chuyện chăn gối. Hôm bỏ liền hai ngày thì choáng, khó ngủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng anh, không trách, hỏi cụ thể hai tuần qua quên hay bỏ mấy viên, bỏ thì thấy gì.",
+     "k": 1,
+     "y": "Uống thuốc không đều và triệu chứng khi bỏ liều"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Từ khi uống thuốc thì xuất tinh chậm, ngại không dám nói trước mặt vợ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi riêng anh, hỏi thẳng và nhẹ nhàng về chuyện vợ chồng, hoặc thuốc có gì làm anh phiền.",
+     "k": 1,
+     "y": "Tác dụng phụ tình dục của SSRI"
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Cầm hai lần xét nghiệm âm tính mới tin. Thỉnh thoảng nhớ lại vẫn chột dạ nhưng gạt được, không cặp nhiệt độ nữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nỗi sợ lây bệnh còn hay hết"
+    },
+    {
+     "id": "gan_thuoc",
+     "noi_dung": "Không uống paracetamol hằng ngày nữa; tuần trước đau lưng uống 1 viên 500 mg đúng một lần. Ăn lại đủ bữa, không vàng da, không đau bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc giảm đau đang dùng, triệu chứng gan"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Nghỉ bia được hai tháng, mấy tuần nay tiếp khách lại 1–2 lon.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống rượu bia trở lại"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Không buồn chán, không nghĩ đến chuyện làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khí sắc, ý nghĩ tự làm hại"
+    },
+    {
+     "id": "cbt",
+     "noi_dung": "Có làm tập thở và tự học theo tài liệu bác sĩ tâm thần đưa, mỗi tuần vài buổi; đi bộ buổi sáng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Liệu pháp tâm lý, vận động"
+    },
+    {
+     "id": "tim",
+     "noi_dung": "Không đau ngực, không hồi hộp, không ngất; lên cân lại.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Triệu chứng tim, giáp"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vui vẻ. Không vàng da, niêm mạc hồng. Nặng 63 kg (lần trước 60 kg).",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Khí sắc bình thường, không lo âu rõ, tư duy mạch lạc; không né tránh; phủ nhận ý nghĩ tự làm hại. Hơi ngượng khi nói về tác dụng phụ.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 72 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 72 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p. Lồng ngực cân đối.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau hạ sườn phải, gan không to.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không lồi mắt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "u",
+     "r": "AST 26 · ALT 30 U/L (bình thường).",
+     "n": "Một lần kiểm tra sau tổn thương gan, khi anh đã uống bia lại, là hợp lý (lựa chọn biên tập; mốc kiểm tra lại không có trong tài liệu đã tải). Ngưỡng tiên lượng tốt AST/ALT < 50 IU/L (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3)."
+    },
+    "virus_mau": {
+     "v": "a",
+     "r": "(Phòng khám không làm được.) Phiếu anh mang theo: HIV âm tính ở mốc 3 tháng.",
+     "n": "Đã xét nghiệm lại đúng hẹn (QĐ 2674/2018, Chương III mục I), không làm thêm."
+    },
+    "test_nhanh_virus": {
+     "v": "n",
+     "r": "(Phòng khám không có test nhanh.)",
+     "n": "Đã có kết quả mốc 3 tháng."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 72 l/p, không biến đổi ST–T.",
+     "n": "Không triệu chứng tim mới; ECG, theo dõi nhịp đã bình thường trong đợt nằm viện."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "TSH đã bình thường cách đây 12 tuần."
+    },
+    "trop": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Không đau ngực."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 6,8 G/L · Hb 147 g/L · TC 241 G/L.",
+     "n": "Không bắt buộc."
+    },
+    "inr": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Đã bình thường, men gan không còn tăng."
+    },
+    "paracetamol_mau": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Không còn dùng liều cao."
+    },
+    "holter_ecg": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Không còn cơn."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "(Phòng khám không làm được; làm ở tuyến trên.)",
+     "n": "Không có chỉ định mới."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ đã hết cơn, đang giai đoạn duy trì SSRI, uống không đều do tác dụng phụ; tổn thương gan do paracetamol đã hồi phục",
+     "ok": 1,
+     "n": "Tám tuần không cơn, hết lo trước và né tránh; men gan bình thường. Còn phải duy trì thuốc và xử trí tác dụng phụ."
+    },
+    {
+     "t": "Đã khỏi hẳn, không cần điều trị hay theo dõi",
+     "n": "Mới thuyên giảm khoảng 2 tháng; ngưng lúc này dễ tái phát (NICE CG113 1.3.27; WFSBP 2022, tr. 86)."
+    },
+    {
+     "t": "Rối loạn hoảng sợ tái phát",
+     "n": "Choáng, khó ngủ chỉ sau khi bỏ liền hai liều, không có cơn hoảng: hợp với triệu chứng ngưng thuốc (NICE CG113 1.3.32)."
+    },
+    {
+     "t": "Cường giáp, loạn nhịp hoặc hội chứng vành cấp còn bỏ sót",
+     "n": "Đã kiểm tra trong đợt nằm viện đều bình thường, nay không triệu chứng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục sertralin 50 mg uống đều mỗi ngày; duy trì thêm (ít nhất 6 tháng, hoặc 6–12 tháng, hoặc 12–24 tháng tùy hướng dẫn) rồi mới giảm dần",
+     "v": "c",
+     "n": "NICE CG113 1.3.27: ít nhất 6 tháng sau liều tối ưu; mhGAP 2023 ANX1: ít nhất 6 tháng sau thuyên giảm; WFSBP 2022 tr. 86: 6–12 tháng sau thuyên giảm; Canada 2014, mục Follow-up: 12–24 tháng. Khác nhau vì mốc tính, năm và phạm vi (Canada viết chung cho các rối loạn lo âu)."
+    },
+    {
+     "t": "Hỏi riêng, bàn về tác dụng phụ tình dục: theo dõi sát, cân nhắc giảm liều hoặc đổi cách điều trị cùng bác sĩ tâm thần, không tự uống cách ngày",
+     "v": "c",
+     "n": "mhGAP 2023 ANX1, lưu ý thực hiện: có tác dụng phụ thì theo dõi sát, giảm liều hoặc ngưng dần và đưa cách điều trị khác; tác dụng phụ tình dục có thể kéo dài suốt đợt dùng (Canada 2014, mục Antidepressants)."
+    },
+    {
+     "t": "Dặn không ngưng đột ngột, không bỏ liều; sau này giảm từ từ theo bác sĩ; giải thích triệu chứng ngưng thuốc",
+     "v": "c",
+     "n": "NICE CG113 1.3.29–1.3.33: giảm liều dần trong thời gian dài; choáng, tê, buồn nôn, đau đầu, vã mồ hôi, lo, rối loạn giấc ngủ là triệu chứng hay gặp."
+    },
+    {
+     "t": "Tiếp tục liệu pháp nhận thức hành vi ngắn, tập thở, vận động đều",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2, ANX4, ANX5; NICE CG113 1.3.11."
+    },
+    {
+     "t": "Đau lưng: tự chăm sóc, nếu cần paracetamol thì theo đơn, tổng không quá 3 g/ngày, không gộp thuốc cảm; bớt rượu bia",
+     "v": "c",
+     "n": "QĐ 3610/2015, Ngộ độc paracetamol, mục 6: không nên quá 3 g/ngày, người có yếu tố nguy cơ không tự dùng; QĐ 361/2014, Phụ lục NSAID mục 3.3: bệnh gan thì dưới 3 g/ngày (mức chung 4 g ở mục 3.1 không dành cho người vừa tổn thương gan)."
+    },
+    {
+     "t": "Hẹn lại sau 8–12 tuần; dặn dấu hiệu cần đến sớm: cơn trở lại, ý nghĩ tự làm hại, đau ngực khi gắng sức, ngất, vàng da",
+     "v": "c",
+     "n": "Sau 12 tuần điều trị, đánh giá mỗi 8–12 tuần (NICE CG113 1.3.43) hoặc mỗi 3 tháng (mhGAP 2023 ANX1). Mốc 12 tuần là lúc đánh giá hiệu quả, quyết định tiếp tục (NICE 1.3.42)."
+    },
+    {
+     "t": "Xét nghiệm lại AST, ALT một lần",
+     "v": "a",
+     "n": "Hợp lý khi đã uống bia lại; lịch cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng sertralin ngay theo lời vợ vì đã khỏi",
+     "v": "w",
+     "n": "Trái thời gian duy trì (NICE CG113 1.3.27; WFSBP tr. 86) và ngưng đột ngột gây triệu chứng ngưng thuốc (NICE 1.3.30)."
+    },
+    {
+     "t": "Đồng ý cho uống cách ngày để bớt tác dụng phụ",
+     "v": "w",
+     "n": "Phải uống đúng như kê để tránh triệu chứng ngưng thuốc (NICE CG113 1.3.29)."
+    },
+    {
+     "t": "Kê thêm benzodiazepin để dự phòng khi lên cơn",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6; NICE CG113 1.3.20. WFSBP 2022 Bảng 9 chỉ cho ghép vài tuần đầu hoặc ca kháng trị, anh không thuộc cả hai."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ thuyên giảm (8 tuần không cơn, hết lo trước và né tránh), đang điều trị duy trì",
+     "Uống thuốc không đều do chậm xuất tinh; có triệu chứng khi bỏ liều",
+     "Tổn thương gan do paracetamol đã hồi phục",
+     "HIV âm tính ở mốc 3 tháng; nỗi sợ lây giảm nhiều",
+     "Uống bia trở lại; không có ý nghĩ tự làm hại"
+    ],
+    "phan_tich_chan_doan": [
+     "\"Đỡ hoàn toàn\" phải kiểm bằng việc cụ thể, không bằng câu \"khỏe rồi\" của người nhà: số cơn (không), lo chờ cơn (hết), né tránh (hết), làm việc và sinh hoạt (trở lại). Ngưỡng điểm thang đo để gọi là lui bệnh không có trong tài liệu đã tải.",
+     "Choáng, khó ngủ sau hai ngày bỏ thuốc không phải tái phát: xuất hiện đúng lúc ngắt liều và không có cơn hoảng (NICE CG113 1.3.32).",
+     "Khỏi rồi vẫn cần kiểm một số thứ: men gan một lần vì đã tổn thương và uống bia lại; HIV đã làm lại đúng mốc. Không lặp troponin, TSH, theo dõi nhịp khi không có triệu chứng mới."
+    ],
+    "phan_tich_xu_tri": [
+     "Câu hỏi của anh và vợ là \"ngưng được chưa\". Trả lời: chưa. Hết triệu chứng là lúc bắt đầu đếm thời gian duy trì. Các hướng dẫn khác mốc: NICE ít nhất 6 tháng sau liều tối ưu, mhGAP ít nhất 6 tháng và WFSBP 6–12 tháng sau thuyên giảm, Canada 12–24 tháng; chọn trong khoảng đó cùng người bệnh.",
+     "Khi nào ngưng: đủ thời gian duy trì, vẫn không cơn, không né tránh, đời sống ổn; giảm từ từ, không ngắt (NICE CG113 1.3.27, 1.3.30). Cơn trở lại trong lúc giảm thì gặp bác sĩ.",
+     "Tác dụng phụ tình dục là lý do bỏ thuốc thường bị giấu: phải hỏi riêng. Có thể theo dõi thêm, giảm liều hoặc đổi cách điều trị (mhGAP 2023 ANX1); chọn phương án cụ thể nên bàn với bác sĩ tâm thần.",
+     "Không chuyển lại chuyên khoa: NICE CG113 1.3.35 đề nghị chuyển khi đã qua 2 can thiệp mà còn triệu chứng đáng kể, anh thì ngược lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "50 mg (1 viên) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng giờ mỗi ngày",
+      "so_ngay": "Đến hẹn 8–12 tuần; duy trì ít nhất 6 tháng, không tự ngưng",
+      "ghi_chu": "Đang dùng, giữ nguyên liều. Khoảng liều 50–200 mg/ngày (WFSBP 2022 Bảng 7); duy trì cùng liều đã có tác dụng (WFSBP tr. 86–87)."
+     }
+    ],
+    "dan_do": [
+     "Uống 1 viên mỗi sáng, đặt báo thức; quên thì không tự uống gấp đôi, hỏi lại bác sĩ.",
+     "Chuyện chăn gối có gì phiền cứ nói riêng, có cách xử trí; đừng tự giảm hay uống cách ngày.",
+     "Tiếp tục tập thở, tự học, đi bộ.",
+     "Đau lưng: không uống paracetamol kéo dài, không quá 3 g/ngày khi bác sĩ cho dùng, xem kỹ thuốc cảm có paracetamol không (QĐ 3610/2015, mục 6).",
+     "Hạn chế bia khi tiếp khách; không uống để ngủ hay để át cơn.",
+     "Quay lại sớm nếu cơn trở lại, có ý nghĩ tự làm hại, đau ngực khi gắng sức, ngất, vàng da.",
+     "Hẹn sau 8–12 tuần (NICE CG113 1.3.43); nên đi một mình một phần buổi khám để nói chuyện riêng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh đến bệnh viện tỉnh trong ngày, được truyền N-acetylcystein; ALT cao nhất 188 U/L rồi giảm, không suy gan. Nguyên nhân tim, giáp được loại; chẩn đoán rối loạn hoảng sợ. Sau 12 tuần hết cơn, men gan và HIV mốc 3 tháng bình thường; anh tiếp tục sertralin và nói thật hơn khi được gặp riêng.",
+ "nhieu": [
+  "Lời vợ \"làm nhiều nên mệt, cho ảnh thuốc ngủ\": kéo cuộc khám về mất ngủ và căng thẳng.",
+  "\"Nóng người, chắc sốt\": thực ra là cảm giác trong cơn và nỗi sợ; nhưng chính nó đẩy anh uống thêm thuốc.",
+  "Đau lưng do đứng bếp: nghe nhỏ nhặt, lại là cửa vào của paracetamol kéo dài.",
+  "Cà phê, thuốc lá, bia tiếp khách: có thể làm hồi hộp nhưng không giải thích được toàn cảnh."
+ ],
+ "bai_hoc_bien": [
+  "Bẫy chuyển tuyến: bệnh đích đúng là rối loạn hoảng sợ, nhưng việc phải làm hôm nay là chuyển vì gan.",
+  "Thân nhân trả lời thay: mời ra ngoài một lúc, hỏi lại từng con số với chính người bệnh.",
+  "Chỉ có xét nghiệm cơ bản: men gan làm được và đổi quyết định; troponin, TSH, paracetamol máu là việc của tuyến trên.",
+  "Khởi phát sau quan hệ tình dục: phải hỏi, hỏi riêng, hỏi không phán xét; nhớ cả nguy cơ lây nhiễm.",
+  "Lý do thật \"sợ lây cho người thân\": giải thích đường lây, lịch xét nghiệm, cách bảo vệ trong lúc chờ.",
+  "Chủ quán ăn: đứng bếp đau lưng, tiếp khách uống bia, bỏ bữa; sợ lây qua đồ ăn làm anh bỏ bếp.",
+  "Đỡ hoàn toàn: xác nhận bằng chức năng, chưa ngưng thuốc ngay, kiểm lại đúng thứ cần kiểm."
+ ],
+ "diem_nho": [
+  "Hỏi paracetamol bằng con số: mỗi lần mấy viên, ngày mấy lần, bao lâu, thuốc cảm, giờ viên cuối (QĐ 3610/2015, Ngộ độc paracetamol, mục 3.1).",
+  "Uống lặp lại: nguy cơ khi trên 4 g/ngày hoặc 100 mg/kg ở người có yếu tố nguy cơ; không dùng đồ thị Rumack–Matthew (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3).",
+  "AST hoặc ALT > 50 IU/L ở người uống quá liều nhiều lần: nguy cơ cao, cần N-acetylcystein ngay (QĐ 3610/2015, Ngộ độc paracetamol, Các trường hợp đặc biệt mục 3).",
+  "Rối loạn hoảng sợ (DSM-5): cơn không báo trước, lặp lại, và ít nhất 1 tháng lo tái diễn hoặc đổi hành vi (Canada 2014, Bảng 12).",
+  "Nhịp nhanh trên thất có thể giống cơn hoảng: cố ghi ECG trong cơn (ESC SVT 2019, mục 7, 8).",
+  "Duy trì SSRI sau khi đỡ: ít nhất 6 tháng đến 12–24 tháng tùy hướng dẫn; giảm dần (NICE CG113 1.3.27; mhGAP ANX1; WFSBP 2022; Canada 2014)."
+ ],
+ "nguon": [
+  "BYT – QĐ 3610/QĐ-BYT 2015, Hướng dẫn chẩn đoán và xử trí ngộ độc – Ngộ độc paracetamol: mục 1, 2, 3.1–3.3, 4.3, 5, 6; Các trường hợp đặc biệt mục 2–3.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – Phụ lục thuốc giảm đau mục 3.1; Phụ lục NSAID mục 3.3.",
+  "WHO – mhGAP guideline 2023 (ấn bản 3) – ANX1, ANX2, ANX4, ANX5, ANX6.",
+  "NICE CG113 (2011, cập nhật 2020) – 1.3.11, 1.3.20, 1.3.27–1.3.35, 1.3.43.",
+  "WFSBP 2022 – Guidelines for anxiety, OCD and PTSD, Part I – mục Duration of medication treatment, Panic disorder; Bảng 7, 9.",
+  "Canadian clinical practice guidelines for anxiety, PTSD and OCD (2014) – Suicide risk; Bảng 7, 11, 12; Initial assessment, Antidepressants, Follow-up.",
+  "ESC 2023 – Acute coronary syndromes – Bảng khuyến cáo 1.",
+  "ESC 2019 – Supraventricular tachycardia – mục 7, 8, Bảng 7.",
+  "ESC 2024 – Atrial fibrillation – xác nhận bằng ECG.",
+  "ATA 2016 – Hyperthyroidism – mục B2.",
+  "CDC 2021 – STI Treatment Guidelines – HIV (tr. 24–25), Condoms, tư vấn HBsAg.",
+  "WHO – Fact sheet \"HIV and AIDS\", mục đường lây (nguồn bổ sung tự tìm): https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+  "BYT – QĐ 2674/QĐ-BYT 2018, Hướng dẫn quốc gia xét nghiệm HIV, Chương III mục I (nguồn bổ sung tự tìm): https://luatvietnam.vn/y-te/quyet-dinh-2674-qd-byt-nam-2018-ban-hanh-huong-dan-quoc-gia-xet-nghiem-hiv-162684-d1.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-24. Đã đọc: TL-0035 (Ngộ độc paracetamol); TL-0286 (mục 3.1, 3.3 theo sổ và dòng liều); TL-0573 ANX1–ANX6; TL-0598 1.3.1–1.3.43; TL-0587 Bảng 7, 9, phần Duration, Panic disorder; TL-0596 Suicide risk, Bảng 6, 7, 11, 12, Follow-up, Antidepressants; TL-0069 Bảng khuyến cáo 1; TL-0687 mục 7, 8, Bảng 7; TL-0303; TL-0324 B2; CDC STI 2021; QĐ 2674/2018 (trang luatvietnam; chưa kiểm được bản thay thế); tờ thông tin HIV and AIDS của WHO (đọc 2026-12-24).",
+  "QĐ 2058/2020 không có bài riêng về rối loạn hoảng sợ. In lỗi trong QĐ 3610 (ngưỡng \"mg/24 giờ\", \"g/kg\"): ca chỉ dùng ngưỡng 4 g/ngày hoặc 100 mg/kg và AST/ALT > 50 IU/L.",
+  "Không có trong tài liệu đã tải: hàm lượng paracetamol trong viên cảm người bệnh dùng; mốc kiểm tra lại men gan; ngưỡng điểm lui bệnh; cách xử trí riêng chậm xuất tinh do SSRI; quy tắc bảo mật kết quả với bạn đời. Cách bàn giao SBAR, số liệu diễn tiến tại viện và liều sertralin ở viện là thiết kế của ca."
+ ]
+}
