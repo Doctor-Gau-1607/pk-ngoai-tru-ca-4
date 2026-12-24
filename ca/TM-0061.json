@@ -1,0 +1,527 @@
+{
+ "ma_ca": "TM-0061",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TM_viem_ket_mac_nhu_nhi_vi_khuan",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm kết mạc (virus/vi khuẩn/dị ứng)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm màng bồ đào",
+   "Glôcôm cấp",
+   "Viêm giác mạc"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau uống rượu bia (mẹ đang cho bú uống hai lon bia ở tiệc tất niên xóm trọ)",
+  "thuoc_dang_dung": "Kháng sinh theo toa cũ (amoxicillin mua lại theo toa đợt viêm họng lúc 6 tháng)",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự (con của bạn cùng xóm trọ đỏ mắt rồi chảy mủ tai)"
+ },
+ "benh_nhan": {
+  "ten": "Phan Tấn Tài",
+  "tuoi": 0.75,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 9,
+  "chieu_cao": 71,
+  "xung_ho": "Bé trai 9 tháng, chưa nói được, hay bập bẹ 'ba ba'. Mẹ là người kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' với bác sĩ, gọi bé là 'con' hoặc 'thằng Tài'.",
+  "tinh_cach": "Mẹ 26 tuổi, chị Diễm, ở trọ, vừa trông con vừa đính hạt cườm gia công tại nhà; chồng làm phụ hồ, lãnh tiền theo ngày. Chị thật thà, tính từng đồng, ôm chặt cái bóp có tờ toa cũ, còn ấm ức vì bị chồng trách. Bé bụ bẫm, tò mò, với tay chụp ống nghe, dụi mắt, khóc khi bị vạch mi rồi nín ngay khi được bú.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: hỏi giá trước mọi thứ, nói chỉ còn hơn một trăm nghìn, xin đừng cho xét nghiệm; nếu bác sĩ bảo làm xét nghiệm mà không giải thích được nó đổi điều gì thì đòi bế con về. Khi nghe rõ cái gì khám được không tốn thêm tiền, cái gì không cần làm thì dịu lại và kể thêm. Chuyện uống bia ở tiệc chị ngại, sợ bị mắng; chuyện con bạn chảy mủ tai chị chỉ nói khi được hỏi điều lo nhất.",
+  "nguoi_nha": "Mẹ bé, chị Diễm (Lê Thị Diễm), 26 tuổi, bế bé đi một mình. Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bé chỉ ê a và khóc.",
+  "ten_nguoi_nha": "Mẹ bé (chị Diễm)",
+  "ngoai_hinh": {
+   "da": "#eec09c",
+   "toc": "#1f1612",
+   "kieuToc": "ngan",
+   "ao": "#7fb6d6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#dca27c",
+    "toc": "#201713",
+    "kieuToc": "dai",
+    "ao": "#b58db6",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé đỏ hai mắt, sáng dậy ghèn dính mi",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Cơ sở không có máy X-quang."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 9 tháng, 9 kg, mẹ bế đến vì hai mắt đỏ, ngủ dậy ghèn dính mi hai ngày nay. Sinh hiệu: nhiệt 37,3 °C, mạch 126 l/p, nhịp thở 34 l/p, SpO₂ 98%. Bé tỉnh, hay cười, đang bú mẹ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bé Tài lên bệnh viện mắt ngay là quá tay: giác mạc trong, không bắt màu fluorescein, bé không đau, không né sáng, mủ không ồ ạt, không thuộc tiêu chí chuyển (AAO Conjunctivitis PPP 2018, Provider and Setting). Chị Diễm chỉ còn hơn một trăm nghìn, khó lo nổi tiền xe và tiền khám, dễ quay về tự uống tiếp amoxicillin theo toa cũ. Trong khi đó mắt vẫn chưa được lau đúng cách và còn lây.",
+    "nhap_vien": "Nhập viện không có chỉ định: bé bú tốt, niêm mạc ẩm, không sốt, thể nhẹ điều trị ngoại trú được; nằm viện bắt buộc trong viêm kết mạc sơ sinh, hoặc khi cần thuốc tiêm cho lậu cầu nặng (AAO Conjunctivitis PPP 2018, Provider and Setting). Bé đang lây nên nằm chung buồng tăng nguy cơ lây chéo; gia đình mất ngày công, thêm chi phí mà kết quả không khác."
+   },
+   "loi_mo": "Bác sĩ coi giùm con em, hai con mắt nó đỏ, sáng ra ghèn dính tịt, em lau hoài không hết. Mà em nói trước, trong bóp em còn có hơn trăm ngàn, bác sĩ đừng cho xét nghiệm gì nghen.",
+   "sinh_hieu": {
+    "mach": 126,
+    "ha": "Không đo",
+    "nhiet": "37,3",
+    "nhip_tho": 34,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai mắt đỏ, có ghèn, ngủ dậy mi dính lại. Mắt phải bị trước, từ sáng hôm kia; sang hôm qua tới mắt trái. Mẹ lau hoài không hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, diễn tiến"
+    },
+    {
+     "id": "ghen",
+     "noi_dung": "Ghèn vàng nhạt, đặc như nhầy, đọng ở góc mắt; lau sạch thì vài giờ sau mới có lại, không chảy trào ra liên tục. Mi không sưng húp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất tiết tố (mủ, nhầy hay nước; mức độ)"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Bé không nheo mắt né sáng, vẫn nhìn theo màn hình điện thoại và đồ chơi, không khóc thét ban đêm, không nôn. Mẹ không thấy tròng đen bị đục hay có đốm trắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau, sợ ánh sáng, giảm thị lực, giác mạc đục"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Sổ mũi 5 ngày nay, lúc đầu trong, hai ba hôm nay đặc đục hơn, ho lai rai. Hôm kia mẹ đo nách 37,8 °C một lần, sau đó không sốt. Không thở mệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng hô hấp, sốt kèm theo"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Bé không kéo tai, không chảy nước tai, ngủ được, bú và ăn cháo như mọi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tai"
+    },
+    {
+     "id": "ngua",
+     "noi_dung": "Bé chỉ dụi mắt khi ghèn làm vướng, không dụi liên tục như ngứa. Không chàm, không khò khè, không dị ứng gì đã biết. Nhà không đổi xà bông, không bôi hay nhỏ thứ gì lạ vào mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngứa, cơ địa dị ứng, dị nguyên"
+    },
+    {
+     "id": "chan_thuong",
+     "noi_dung": "Không bị bụi, vật lạ hay nước xà bông, hóa chất văng vào mắt; không té, không bị móng tay cào trúng mắt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dị vật, chấn thương, hóa chất"
+    },
+    {
+     "id": "nuoc_mat",
+     "noi_dung": "Trước đợt này hai mắt bé khô ráo, không chảy nước mắt, sáng dậy không có ghèn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử chảy nước mắt (tắc lệ đạo)"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Sinh thường đủ tháng 3,1 kg, mẹ khám thai đủ, sau sinh mắt bình thường. Bú mẹ, ăn dặm từ 6 tháng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Tiêm ở trạm theo lịch; mũi sởi 9 tháng trạm hẹn tuần sau, chưa tiêm. Quanh nhà không ai sốt phát ban.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiêm chủng, dịch tễ sởi"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Mẹ lấy tờ toa đợt bé viêm họng hồi 6 tháng ra tiệm thuốc mua lại amoxicillin gói 250 mg: chiều hôm kia uống 1 gói, hôm qua 2 gói, sáng nay 1 gói. Chưa nhỏ thuốc mắt nào, chỉ lau bằng khăn sữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã tự dùng (đường uống và nhỏ mắt)"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Sáng nay bé đi ngoài lỏng sệt 2 lần, không nhầy máu, vẫn bú tốt, tiểu như thường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiêu hóa (tác dụng phụ kháng sinh, mất nước)"
+    },
+    {
+     "id": "di_ung_thuoc",
+     "noi_dung": "Đợt trước uống amoxicillin không nổi ban. Chưa dị ứng thuốc nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dị ứng thuốc"
+    },
+    {
+     "id": "tiec_bia",
+     "noi_dung": "Tối trước hôm mắt đỏ, xóm trọ ăn tất niên; chị uống hai lon bia, lần đầu từ khi sinh, khoảng một tiếng sau thì cho bé bú. Sáng ra mắt bé dính ghèn, chồng nói 'bà uống bia nên sữa nóng, con đổ ghèn', chị cũng nghĩ tại mình.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Mẹ không tự kể vì ngại. Chỉ nói khi bác sĩ hỏi nhẹ nhàng trước hôm mắt đỏ có chuyện gì, mẹ ăn uống gì khi đang cho bú, hoặc hỏi chị nghĩ vì sao bé bị.",
+     "y": "Yếu tố khởi phát theo lời mẹ (uống bia khi đang cho bú)",
+     "nhieu": 1
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Bé Bin 10 tháng, con chị Thảo ở phòng bên, ghèn mắt cả tuần nay. Hôm tất niên hai đứa bò chơi chung chiếu, hai mẹ lau mặt cho hai bé bằng chung một cái khăn sữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người đỏ mắt, dùng chung khăn"
+    },
+    {
+     "id": "khan",
+     "noi_dung": "Ở nhà chị vẫn dùng một cái khăn sữa lau cả hai mắt, lau xong vắt lên thành nôi dùng tiếp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cách vệ sinh mắt tại nhà"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Trong bóp còn hơn một trăm nghìn, chồng cuối tuần mới lãnh công. Chị chỉ muốn làm cái gì thật cần cho việc chữa.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Khả năng chi trả"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Tối qua chị Thảo nhắn: bé Bin khóc quấy rồi chảy mủ ra lỗ tai, bác sĩ nói viêm tai giữa làm thủng màng nhĩ. Chị sợ thằng Tài 'bị y chang' rồi điếc, nên mượn xe đi khám dù còn ít tiền; cũng vì vậy mà chị cố cho uống kháng sinh.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Mẹ không tự nói. Chỉ kể khi bác sĩ hỏi điều chị lo nhất, vì sao hôm nay đưa đi khám, hoặc hỏi tiếp bé Bin giờ ra sao.",
+     "y": "Lý do thật sự đến khám: con của bạn mắc bệnh tương tự rồi biến chứng ở tai"
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Hai mi không sưng đỏ, có vảy ghèn khô ở chân mi. Kết mạc nhãn cầu và kết mạc mi cương tụ lan tỏa hai bên, mắt phải đỏ hơn, không phù mọng. Tiết tố nhầy mủ vàng nhạt ở cùng đồ và góc mắt, lượng vừa, lau đi không trào lại ngay. Không hột, không giả mạc, không nhú to. Không cương tụ đậm quanh rìa. Giác mạc trong, kích thước hai bên bằng nhau. Đồng tử tròn đều 3 mm, phản xạ ánh sáng nhanh. Không lồi mắt, vận nhãn đủ. Bé nhìn theo đèn và đồ chơi, mở mắt thoải mái trước ánh sáng.",
+     "k": 1
+    },
+    "giac_mac_fluorescein": {
+     "a": "Nhỏ fluorescein, soi đèn xanh: giác mạc hai mắt trong, không bắt màu, không trợt biểu mô, không ổ loét hay thâm nhiễm, không thấy dị vật.",
+     "k": 1
+    },
+    "le_dao": {
+     "a": "Vùng túi lệ hai bên không sưng, không đỏ. Ấn góc trong không có mủ nhầy trào ra ở điểm lệ. Không đọng nước mắt bất thường.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi có dịch nhầy đục hai bên. Họng đỏ nhẹ, không giả mạc. Ống tai sạch; màng nhĩ hai bên sáng, không phồng, không đỏ rực, di động khi bơm hơi: không có dịch tai giữa.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch trước tai hai bên. Vài hạch cổ nhỏ mềm, di động. Thóp trước phẳng.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, chơi, cười, bú tốt. Môi hồng, niêm mạc miệng ẩm, khóc có nước mắt, thóp phẳng, da véo mất nhanh: không có dấu hiệu mất nước.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không phát ban, không mụn nước ở mi và quanh mắt. Da vùng quấn tã hơi ửng đỏ, không trợt.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc má hồng, không có hạt trắng xám nhỏ (không hạt Koplik), không loét miệng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p. Không co lõm lồng ngực, không thở rít. Rì rào phế nang rõ hai bên, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 34 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 126 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 126 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "nhan_ap": {
+     "a": "Không đo bằng máy (nên hoãn đo nhãn áp khi đang viêm kết mạc cấp nếu không thật cần). Sờ rất nhẹ qua mi khi bé nhắm: hai nhãn cầu mềm như nhau, bé không phản ứng đau.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 9,0 kg, dài 71 cm; theo sổ tiêm chủng cân tăng đều.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "phet_ket_mac": {
+     "v": "n",
+     "r": "Nhuộm Gram: nhiều bạch cầu đa nhân, trực khuẩn Gram âm nhỏ; không thấy song cầu Gram âm hình hạt cà phê. Cấy: chờ 48 giờ.",
+     "n": "Không cần: viêm kết mạc thường, không có yếu tố nguy cơ thì cấy ít giúp chọn thuốc và không hiệu quả chi phí; chỉ cấy, nhuộm khi sơ sinh, nghi lậu cầu, tái phát, nặng, mạn hoặc không đáp ứng (AAO Conjunctivitis PPP 2018, Diagnostic Tests – Cultures, Smears/Cytology). Giá 200.000 đồng, vượt số tiền mẹ mang, kết quả không đổi việc làm hôm nay."
+    },
+    "test_adeno": {
+     "v": "n",
+     "r": "Test nhanh kháng nguyên adenovirus: âm tính",
+     "n": "Không cần: hình ảnh không gợi ý adenovirus (tiết tố nhầy mủ, không hột, không hạch trước tai). Test nhanh độ nhạy 88–89%, độ đặc hiệu 91–94% (AAO Conjunctivitis PPP 2018, Diagnostic Tests – Viral) nhưng ở ca này giá 250.000 đồng không đổi xử trí."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 112 g/L · BC 10,8 G/L · Neutrophil 40% · Lympho 50% · TC 330 G/L",
+     "n": "Không cần: chẩn đoán bằng hỏi và khám; bé tỉnh, không sốt, công thức máu không đổi xử trí (AAO Conjunctivitis PPP 2018, Diagnostic Tests)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 7 mg/L",
+     "n": "Không cần (như công thức máu): bệnh khu trú ở kết mạc, không đổi xử trí (AAO Conjunctivitis PPP 2018, Diagnostic Tests)."
+    },
+    "igm_soi": {
+     "v": "n",
+     "r": "IgM kháng sởi: âm tính",
+     "n": "Không cần: không sốt cao, không phát ban, không hạt Koplik, không tiếp xúc ca sởi; ca bệnh lâm sàng sởi cần sốt, triệu chứng viêm long hoặc viêm kết mạc VÀ hạt Koplik hoặc ban dạng sởi (QĐ 1019/QĐ-BYT 2025 mục 2.4.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc cấp do vi khuẩn, mức độ nhẹ, hai mắt, ở nhũ nhi 9 tháng sau viêm mũi họng; chưa tổn thương giác mạc, không kèm viêm tai giữa",
+     "ok": 1,
+     "n": "Mắt đỏ lan tỏa, ghèn nhầy mủ vàng dính mi, lần lượt hai mắt, không ngứa, không hạch trước tai, không hột; có tiếp xúc trẻ đỏ mắt và viêm mũi họng kèm theo (AAO Conjunctivitis PPP 2018, Bảng 1 Bacterial: một hoặc hai mắt, cương tụ nhãn cầu, tiết tố mủ hoặc nhầy mủ; nhũ nhi hay kèm viêm tai giữa, viêm họng, tiếp xúc người bệnh). Nhẹ vì không mủ ồ ạt, không đau, viêm không rầm rộ."
+    },
+    {
+     "t": "Viêm kết mạc do virus (adenovirus)",
+     "n": "Ít nghĩ: adenovirus thường tiết tố nước, phản ứng hột ở kết mạc mi dưới, hạch trước tai, đôi khi xuất huyết dưới kết mạc (AAO Conjunctivitis PPP 2018, Bảng 1 Adenoviral); bé ghèn nhầy mủ, không hột, không hạch. Viêm mũi họng đi kèm vẫn khiến không loại hẳn được: nếu vài ngày không đỡ thì xét lại."
+    },
+    {
+     "t": "Viêm kết mạc dị ứng",
+     "n": "Không phù hợp: dị ứng cấp có ngứa, bỏng rát, mi mọng, kết mạc phù mọng, nhú to sau tiếp xúc dị nguyên (QĐ 40/QĐ-BYT 2015, Viêm kết mạc dị ứng cấp tính mục 3); bé không ngứa, không tiếp xúc dị nguyên, ghèn mủ."
+    },
+    {
+     "t": "Viêm kết mạc kèm viêm tai giữa cấp",
+     "n": "Phải tìm vì bé Bin cùng tiếp xúc bị chảy mủ tai và viêm kết mạc mủ kèm viêm tai giữa thường do H. influenzae (AAP 2013, Viêm tai giữa cấp, mục vi khuẩn gây bệnh). Loại: màng nhĩ hai bên không phồng, không dịch; không chẩn đoán viêm tai giữa khi không có dịch tai giữa (AAP 2013, KAS 1A–1C)."
+    },
+    {
+     "t": "Tắc lệ đạo, viêm túi lệ",
+     "n": "Loại: trước đợt này không chảy nước mắt, không ghèn; ấn túi lệ không có mủ nhầy trào, vùng túi lệ không sưng đỏ (QĐ 40/QĐ-BYT 2015, Viêm túi lệ mục 3a; AAO Conjunctivitis PPP 2018, Bảng 1: nhũ nhi có thể kèm tắc lệ đạo)."
+    },
+    {
+     "t": "Viêm giác mạc (loét giác mạc)",
+     "n": "Loại: không sợ ánh sáng, nhìn theo tốt, giác mạc trong, không bắt màu fluorescein, không cương tụ rìa (QĐ 40/QĐ-BYT 2015, Viêm loét giác mạc do vi khuẩn mục 3a: đau nhức, chói, nhìn mờ, cương tụ rìa, ổ loét bắt màu fluorescein)."
+    },
+    {
+     "t": "Viêm màng bồ đào",
+     "n": "Loại: không cương tụ rìa, đồng tử tròn, phản xạ nhanh, bé không đau, không sợ sáng (QĐ 40/QĐ-BYT 2015, Viêm màng bồ đào cấp tính ở trẻ em mục 3a, 3d: đau nhức, cương tụ rìa, tủa sau giác mạc, phản xạ đồng tử chậm; viêm kết mạc thì thị lực không giảm, phản xạ đồng tử bình thường). Không có đèn khe nên chưa nhìn được tủa: theo dõi, nặng lên thì chuyển."
+    },
+    {
+     "t": "Glôcôm cấp",
+     "n": "Loại: cơn cấp có đau nhức, giảm thị lực, giác mạc phù mờ, đồng tử giãn méo, nhãn áp rất cao (QĐ 40/QĐ-BYT 2015, Glôcôm góc đóng nguyên phát mục 3a); bé bú chơi bình thường, giác mạc trong, đồng tử đều, hai nhãn cầu mềm. Glôcôm bẩm sinh ở nhũ nhi cũng không nghĩ tới: giác mạc không to (QĐ 40, bài Lồi mắt, mục 3d)."
+    },
+    {
+     "t": "Viêm kết mạc do lậu cầu hoặc Chlamydia",
+     "n": "Không phù hợp tuổi và bệnh cảnh: lây khi sinh thì khởi phát 1–7 ngày (lậu cầu) hoặc 5–19 ngày (Chlamydia) sau sinh (AAO Conjunctivitis PPP 2018, Bảng 1); lậu cầu mủ rất nhiều, mi phù, có hạch (QĐ 708/QĐ-BYT 2015, Viêm kết mạc do lậu cầu mục 3)."
+    },
+    {
+     "t": "Sởi giai đoạn viêm long",
+     "n": "Chưa tiêm mũi sởi nên phải nghĩ tới khi có sổ mũi, ho, mắt đỏ; loại vì không sốt cao, không hạt Koplik, không ban, không tiếp xúc ca sởi (QĐ 1019/QĐ-BYT 2025 mục 2.1.1, 2.4.2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Lau sạch ghèn hai mắt bằng gạc hoặc bông sạch thấm natri clorid 0,9% mỗi khi có ghèn, mỗi mắt một miếng riêng, từ góc trong ra ngoài; rửa tay trước và sau",
+     "v": "c",
+     "n": "QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp mục 4b và QĐ 708/QĐ-BYT 2015, Viêm kết mạc cấp mục 4.1: rửa mắt bằng NaCl 0,9% để loại tiết tố, mủ. Gạc riêng từng mắt, chiều lau: kỹ thuật chăm sóc thường quy, chi tiết này không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kháng sinh nhỏ mắt phổ rộng 5–7 ngày, nhỏ cả hai mắt (tobramycin 0,3% 1–2 giọt mỗi 4 giờ) HOẶC chỉ lau mắt, không nhỏ kháng sinh và tái khám sau 3–4 ngày nếu chưa đỡ",
+     "v": "c",
+     "n": "Cả hai cách đều đúng ở thể nhẹ. AAO Conjunctivitis PPP 2018, Treatment – Mild Bacterial Conjunctivitis: thường tự khỏi; kháng sinh nhỏ giúp khỏi sớm ở ngày 2–5 và giảm lây; đợt 5–7 ngày, chọn loại thuận tiện hoặc rẻ nhất. Lưu ý: câu 'tự khỏi không cần thuốc' của AAO nói cho người lớn miễn dịch bình thường, Bảng 1 ghi ở trẻ em có thể diễn tiến tới biến chứng, nên nếu không nhỏ thì phải chắc hẹn xem lại. QĐ 40/QĐ-BYT 2015 mục 4b và QĐ 708/QĐ-BYT 2015 mục 4.1: tra kháng sinh phổ rộng (aminoglycosid, quinolon hoặc phối hợp). Liều mỗi 4 giờ: nhãn tobramycin 0,3% (nguồn bổ sung tự tìm, DailyMed). Chẩn đoán cần dựa trên lâm sàng, không cần đợi cấy."
+    },
+    {
+     "t": "Ngừng amoxicillin mua theo toa cũ; không kê kháng sinh uống hay tiêm",
+     "v": "c",
+     "n": "Bộ Y tế chỉ dùng kháng sinh toàn thân cho thể nặng như lậu cầu, bạch hầu (QĐ 40/QĐ-BYT 2015 mục 4b; QĐ 708 mục 4.2); AAO Conjunctivitis PPP 2018 (Treatment – Bacterial) nêu toàn thân là cần thiết với lậu cầu và Chlamydia – bé không thuộc nhóm nào. Nhiễm khuẩn mắt ưu tiên thuốc tra, chỉ dùng toàn thân khi tra kém hiệu quả hoặc nặng (QĐ 708, Sử dụng kháng sinh trong nhãn khoa mục 1, 1.2). Màng nhĩ bình thường nên không có chỉ định cho tai; thuốc còn gây tiêu chảy, hăm tã, dị ứng (AAP 2013, Viêm tai giữa cấp)."
+    },
+    {
+     "t": "Không làm xét nghiệm; nói rõ với mẹ vì sao khám là đủ và dấu hiệu nào mới cần xét nghiệm",
+     "v": "c",
+     "n": "Cấy, nhuộm, test adenovirus không đổi xử trí ở viêm kết mạc thường (AAO Conjunctivitis PPP 2018, Diagnostic Tests). Người không đủ tiền được trả lời rõ sẽ không bỏ về trước khi được khám tai và giác mạc."
+    },
+    {
+     "t": "Phòng lây: rửa tay bằng xà phòng, khăn và gạc riêng, không lau chung khăn với bé Bin, hạn chế chơi sát trẻ khác khi còn ghèn; đầu lọ thuốc không chạm mắt, không dùng chung lọ",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018, Prevention: rửa tay xà phòng, khăn riêng, tránh tiếp xúc gần trong thời gian còn lây; lọ nhỏ mắt nhiều liều phải bỏ nếu lỡ chạm bề mặt mắt (viết cho viêm kết mạc virus và cơ sở y tế, áp dụng theo hướng thận trọng). Số ngày còn lây của thể vi khuẩn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích không đổ lỗi: mắt đỏ là do nhiễm trùng lây qua tay, khăn, tiếp xúc, không phải tại lon bia; cứ cho bú tiếp; khi đang cho bú, an toàn nhất là không uống rượu bia",
+     "v": "c",
+     "n": "Viêm kết mạc cấp do virus, vi khuẩn hoặc dị ứng (QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp mục 1); không tài liệu đã tải nào nói rượu bia qua sữa gây viêm kết mạc. Lời khuyên rượu bia: Canada's Guidance on Alcohol and Health (trong CMAJ 2026;198:E655, Box 1): khi cho con bú, không uống là an toàn nhất."
+    },
+    {
+     "t": "Dặn đưa bé quay lại ngay khi mủ nhiều trào liên tục, mi sưng đỏ, sợ sáng, nheo mắt, giác mạc đục, sốt, quấy khóc kéo tai hoặc chảy dịch tai; chưa đỡ sau 3–4 ngày thì tái khám",
+     "v": "c",
+     "n": "AAO Conjunctivitis PPP 2018: thể vi khuẩn khác lậu cầu hẹn lại 3–4 ngày nếu không thấy đỡ (Treatment – Bacterial); chuyển bác sĩ mắt khi giảm thị lực, đau vừa hoặc nặng, mủ nhiều, tổn thương giác mạc, không đáp ứng, tái phát (Provider and Setting). Kéo tai, đau tai ở trẻ chưa biết nói hoặc chảy dịch tai mới là lý do soi tai lại (AAP 2013, KAS 1A–1B)."
+    },
+    {
+     "t": "Chăm sóc mũi: lau, làm sạch dịch mũi trước cữ bú; không tự nhỏ mũi thuốc co mạch hay thuốc trộn kháng sinh; theo dõi thở nhanh, khó thở, bỏ bú",
+     "v": "a",
+     "n": "WHO Pocket book 2013 mục 4.4 (Cough or cold): bệnh virus tự giới hạn, làm sạch mũi trước khi bú, không kháng sinh, không thuốc nhỏ mũi có hoạt chất, quay lại khi thở nhanh, khó thở, không bú được."
+    },
+    {
+     "t": "Nhắc đưa bé đi tiêm mũi sởi đúng lịch 9 tháng",
+     "v": "a",
+     "n": "Thông tư 10/2024/TT-BYT, Điều 1: vắc xin chứa sởi tiêm khi trẻ đủ 9 tháng tuổi. Hoãn hay không do khám sàng lọc trước tiêm quyết định."
+    },
+    {
+     "t": "Cho uống tiếp amoxicillin 'cho đủ đợt' hoặc đổi sang amoxicillin–clavulanat để phòng viêm tai như bé Bin",
+     "v": "w",
+     "n": "Chưa có viêm tai giữa (màng nhĩ không phồng, không dịch: AAP 2013, KAS 1A–1C); kháng sinh toàn thân không có chỉ định trong viêm kết mạc thể này (QĐ 40 mục 4b; AAO Conjunctivitis PPP 2018). Amoxicillin–clavulanat chỉ cân nhắc khi ĐÃ chẩn đoán viêm tai giữa kèm viêm kết mạc mủ (AAP 2013, KAS 4B). Thêm tiêu chảy, hăm tã, kháng thuốc, tốn tiền."
+    },
+    {
+     "t": "Nhỏ corticoid đơn độc cho mắt bớt đỏ",
+     "v": "w",
+     "n": "QĐ 40/QĐ-BYT 2015 mục 4b và QĐ 708 mục 4.1: thận trọng corticoid; AAO Conjunctivitis PPP 2018: tránh dùng bừa, corticoid có thể làm nặng nhiễm herpes và kéo dài nhiễm adenovirus."
+    },
+    {
+     "t": "Nhỏ thuốc phối hợp kháng sinh – corticoid",
+     "v": "h",
+     "n": "AAO Conjunctivitis PPP 2018 (Socioeconomic Considerations): thuốc nhỏ phối hợp kháng sinh–corticoid chống chỉ định trong viêm kết mạc cấp."
+    },
+    {
+     "t": "Cho uống fluoroquinolon (ciprofloxacin, ofloxacin)",
+     "v": "h",
+     "n": "QĐ 40/QĐ-BYT 2015 (Viêm kết mạc cấp mục 4b) và QĐ 708 (mục 4.2): fluoroquinolon toàn thân chống chỉ định dưới 16 tuổi."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển bệnh viện mắt ngay",
+     "v": "w",
+     "n": "Không có tiêu chí chuyển; hầu hết viêm kết mạc điều trị ngoại trú (AAO Conjunctivitis PPP 2018, Provider and Setting)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do vi khuẩn, mức độ nhẹ, hai mắt, ở nhũ nhi 9 tháng",
+     "Trên nền viêm mũi họng cấp; nguồn lây nhiều khả năng từ bé Bin (dùng chung khăn)",
+     "Chưa tổn thương giác mạc; không dấu hiệu viêm màng bồ đào, glôcôm cấp; không viêm tai giữa, không tắc lệ đạo",
+     "Đang uống amoxicillin theo toa cũ không có chỉ định; đi ngoài lỏng nhẹ, không mất nước (nhiều khả năng do thuốc)",
+     "Bối cảnh: mẹ lo con bị viêm tai như con bạn, tự trách vì uống bia, không đủ tiền xét nghiệm"
+    ],
+    "phan_tich_chan_doan": [
+     "HỎI BỆNH: 1) diễn tiến (một mắt rồi hai mắt, mấy ngày); 2) tiết tố nước, nhầy hay mủ, nhiều tới đâu; 3) đau, sợ sáng, nhìn theo, giác mạc đục; 4) ngứa, cơ địa, dị nguyên; 5) sổ mũi, sốt, tai; 6) ai quanh bé đang đỏ mắt, dùng chung khăn; 7) trước đây có chảy nước mắt không; 8) đã uống, nhỏ gì; 9) mẹ lo nhất điều gì.",
+     "Cách hỏi ra hai chuyện mẹ giữ lại: hỏi mở 'trước hôm đó ở nhà có gì', 'chị nghĩ vì sao con bị' (ra lon bia), 'chị lo nhất điều gì', 'bé kia giờ sao' (ra chuyện chảy mủ tai). Nói trước 'khám không tốn thêm tiền' thì mẹ mới chịu ở lại (AAO Conjunctivitis PPP 2018, History: triệu chứng, thời gian, một hay hai bên, tính chất tiết tố, tiếp xúc người bệnh, thuốc đang dùng, đường hô hấp trên).",
+     "KHÁM: hạch trước tai, mi, loại phản ứng kết mạc, tiết tố, giác mạc (nhuộm fluorescein), đồng tử, ấn túi lệ, và BẮT BUỘC soi tai, họng, mũi (AAO Conjunctivitis PPP 2018, Physical Examination). Ở nhũ nhi không đo được thị lực bằng bảng: xem bé có nhìn theo, có né sáng không.",
+     "CẬN LÂM SÀNG: không cần xét nghiệm nào. Cấy ở viêm kết mạc thường quy ít giúp quyết định; chỉ làm khi sơ sinh, nghi lậu cầu, tái phát, nặng, mạn, không đáp ứng (AAO Conjunctivitis PPP 2018, Diagnostic Tests). Ưu tiên cho túi tiền của mẹ: khám trước, rồi tới thuốc nếu dùng. Không có X-quang cũng không ảnh hưởng: ca này không có câu hỏi nào cần X-quang.",
+     "VÌ SAO VI KHUẨN: ghèn nhầy mủ vàng, dính mi, cương tụ lan tỏa, không hạch trước tai, không hột, không ngứa, kèm viêm mũi họng và tiếp xúc trẻ đỏ mắt (AAO Conjunctivitis PPP 2018, Bảng 1). Phân biệt virus – vi khuẩn bằng lâm sàng không tuyệt đối: giữ hẹn xem lại 3–4 ngày.",
+     "LOẠI BA BỆNH NGUY HIỂM: viêm giác mạc (đau, chói, cương tụ rìa, ổ bắt màu), viêm màng bồ đào (cương tụ rìa, đồng tử co hoặc phản xạ chậm), glôcôm cấp (đau dữ dội, giác mạc mờ, đồng tử giãn méo) đều không có (QĐ 40/QĐ-BYT 2015, mục 3 các bài tương ứng). Nhũ nhi không nói được đau: thay bằng quấy khóc, nheo mắt, né sáng, bỏ bú.",
+     "VỀ CON CỦA BẠN: viêm kết mạc mủ kèm viêm tai giữa là một hội chứng có thật, thường do H. influenzae (AAP 2013). Lo lắng của mẹ có cơ sở, nên phải soi tai và giải thích bằng cái đã thấy, không gạt đi. Bé Bin bệnh gì cụ thể thì chỉ bác sĩ khám bé đó mới biết.",
+     "VỀ LON BIA: trùng thời điểm, không phải nguyên nhân. Hôm tiệc còn có hai bé chơi chung và dùng chung khăn, đó mới là đường lây hợp lý (QĐ 40 mục 1; AAO Bảng 1: tiếp xúc người nhiễm)."
+    ],
+    "phan_tich_xu_tri": [
+     "Đích xử trí: sạch mắt, không để biến chứng, không lây, không cho thuốc thừa, không làm mẹ tốn tiền vô ích; bé về nhà được.",
+     "Kháng sinh nhỏ mắt: nhỏ 5–7 ngày (QĐ 40, QĐ 708; AAO cho phép) hoặc chỉ lau và theo dõi (AAO: thể nhẹ thường tự khỏi) đều đúng; ở nhũ nhi nên nghiêng về nhỏ thuốc nếu gia đình lo được, vì AAO nói chuyện tự khỏi chủ yếu cho người lớn và Bảng 1 lưu ý trẻ em có thể biến chứng. Khi mẹ đang rất lo và bé còn chơi với trẻ khác, kê một lọ phổ rộng là hợp lý vì giảm lây (AAO Conjunctivitis PPP 2018, Treatment – Mild Bacterial Conjunctivitis). Tobramycin: tra lâu có thể độc biểu mô giác mạc nên không kéo dài (QĐ 708, Sử dụng kháng sinh trong nhãn khoa mục 2.5).",
+     "Tần suất nhỏ: QĐ 40 và QĐ 708 ghi 15–30 phút/lần cho những ngày đầu bệnh diễn biến nhanh (bối cảnh thể nặng, mủ nhiều); bé thể nhẹ nên nhỏ mỗi 4 giờ theo nhãn thuốc cho mức nhẹ – vừa (nguồn bổ sung tự tìm). Nếu mủ tăng nhanh thì không tăng số lần ở nhà mà quay lại ngay.",
+     "Amoxicillin: ngừng, không cần uống hết số gói đã mua. Toa cũ là của một đợt bệnh khác; lần này không có chỉ định toàn thân (QĐ 40 mục 4b; QĐ 708; AAO Conjunctivitis PPP 2018). Giải thích để mẹ không tự mua lại lần sau.",
+     "Người không đủ tiền: liệt kê cho mẹ việc phải chi (nước muối, gạc; một lọ thuốc nhỏ nếu chọn) và việc không phải chi (xét nghiệm, kháng sinh uống còn lại). Giá thuốc: không có trong tài liệu đã tải.",
+     "Giao tiếp: trả lời thẳng hai câu mẹ sợ nhất: 'có phải tại em không' và 'con có bị thủng tai không', kèm dấu hiệu cụ thể để quay lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý) và gạc hoặc bông sạch",
+      "ham_luong": "0,9%",
+      "lieu": "Lau từng mắt, mỗi mắt một miếng gạc riêng",
+      "duong": "Lau, rửa ngoài mắt",
+      "thoi_diem": "Mỗi khi có ghèn, nhất là sau ngủ và trước khi nhỏ thuốc",
+      "so_ngay": "Đến khi hết ghèn",
+      "ghi_chu": "QĐ 40/QĐ-BYT 2015, Viêm kết mạc cấp mục 4b; QĐ 708/QĐ-BYT 2015 mục 4.1. Số lần mỗi ngày: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Tobramycin nhỏ mắt (tùy chọn; không nhỏ kháng sinh, chỉ theo dõi cũng đúng theo AAO 2018)",
+      "ham_luong": "0,3%",
+      "lieu": "1–2 giọt mỗi mắt",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Mỗi 4 giờ",
+      "so_ngay": "5–7 ngày",
+      "ghi_chu": "QĐ 40/QĐ-BYT 2015 mục 4b, QĐ 708 mục 2.5 (dạng 0,3%); thời gian: AAO 2018, Treatment – Bacterial. Liều: nhãn tobramycin 0,3%, nguồn bổ sung tự tìm, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4eb4dfd1-f3ae-4400-b043-910b4c77296b (an toàn, hiệu quả chưa được xác lập dưới 2 tháng tuổi; bé 9 tháng). Chống chỉ định khi mẫn cảm với thành phần; ngừa nhầm: chỉ lọ tobramycin đơn thuần, không lọ có thêm corticoid. Ngứa, sưng mi, đỏ tăng sau nhỏ thì ngừng và khám lại."
+     }
+    ],
+    "dan_do": [
+     "Cách nhỏ: rửa tay, lau sạch ghèn, giữ đầu bé, kéo nhẹ mi dưới, nhỏ giọt vào; đầu lọ không chạm mi, mắt. Lỡ chạm thì bỏ lọ (AAO 2018, Prevention). Lọ này chỉ dùng cho bé, đợt này. Thao tác giữ đầu, kéo mi: kỹ thuật thường quy, tài liệu đã tải không mô tả.",
+     "Ngừng gói amoxicillin từ hôm nay; số gói còn lại và toa cũ không dùng lại khi chưa được khám. Đi lỏng thì cho bú nhiều cữ hơn, lâu hơn mỗi cữ; quay lại ngay nếu bé mệt hơn, không bú được hoặc bú kém, sốt, phân có máu (WHO Pocket book 2013 mục 5.2.3).",
+     "Khăn riêng cho bé, mỗi mắt một gạc, lau xong bỏ; giặt khăn, áo gối; rửa tay xà phòng trước và sau khi đụng mắt bé (AAO 2018, Prevention).",
+     "Còn ghèn thì đừng cho bé chơi sát trẻ khác. Nhắn chị Thảo đừng dùng chung khăn hai bé, và cho bé Bin tái khám theo hẹn của bác sĩ bé.",
+     "Đi khám lại ngay nếu: mủ nhiều trào liên tục, mi sưng đỏ, bé sợ sáng, nheo mắt, tròng đen đục; sốt, quấy khóc đêm, kéo tai, chảy dịch tai (AAO 2018, Provider and Setting; AAP 2013, KAS 1A–1B).",
+     "Sau 3–4 ngày chưa đỡ thì tái khám (AAO 2018, Treatment – Bacterial); đỡ thì không cần quay lại chỉ để xét nghiệm.",
+     "Cho bú tiếp như thường. Chuyện mắt không phải tại lon bia; nhưng khi đang cho bú, an toàn nhất là không uống rượu bia (Canada 2026, CMAJ Box 1).",
+     "Tuần sau đưa bé đi tiêm mũi sởi theo hẹn trạm (Thông tư 10/2024/TT-BYT)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Diễm chọn nhỏ tobramycin, lau mắt bằng nước muối và bỏ amoxicillin. Đi lỏng hết sau hai ngày. Ngày thứ ba sáng dậy không còn dính mi, ngày thứ năm hai mắt trắng trong; chị nhỏ đủ năm ngày rồi ngưng. Tai bé không đau, không chảy dịch. Chị giặt riêng khăn, không còn lau chung với bé Bin, thôi tự trách vì lon bia và không uống nữa khi còn cho bú. Bé tiêm mũi sởi theo hẹn trạm.",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm: mẹ rào trước 'đừng cho xét nghiệm'. Không xét nghiệm nào đổi được quyết định, nên trả lời được ngay; phần không được bỏ là khám giác mạc, túi lệ và tai.",
+  "Lon bia ở tiệc tất niên: trùng thời điểm, chồng và mẹ tin là thủ phạm; đường lây thật là hai bé chơi chung và dùng chung khăn.",
+  "Không có X-quang: ca này không cần X-quang cho bất cứ quyết định nào."
+ ],
+ "bai_hoc_bien": [
+  "Nhũ nhi không khai được: thay 'đau, sợ sáng, nhìn mờ' bằng quan sát nheo mắt, né sáng, quấy, có nhìn theo không; hỏi mẹ và khám đủ giác mạc, đồng tử.",
+  "Không đủ tiền: nói trước phần nào khám không tốn thêm, xét nghiệm nào không đổi quyết định; chọn thuốc theo khả năng chi trả (AAO 2018: chọn loại thuận tiện, ít tốn nhất).",
+  "Kháng sinh theo toa cũ: hỏi riêng thuốc uống và thuốc nhỏ; toa đợt trước không phải chỉ định cho đợt này.",
+  "Con của bạn có bệnh tương tự: là nguồn lây (dùng chung khăn) và cũng là nỗi sợ thật (chảy mủ tai) – phải soi tai rồi giải thích bằng cái đã thấy.",
+  "Sau uống rượu bia: khai thác không phán xét, trả lời đúng điều mẹ tự trách, kèm lời khuyên rượu bia khi cho bú.",
+  "Cặp tương phản P-0585 (vai B) với ca TM-0015 (viêm mũi dị ứng): ngứa, dị nguyên và nước trong gợi ý dị ứng; ghèn mủ dính mi, không ngứa, tiếp xúc trẻ đỏ mắt gợi ý nhiễm khuẩn."
+ ],
+ "diem_nho": [
+  "Viêm kết mạc vi khuẩn thể nhẹ: nhỏ kháng sinh phổ rộng 5–7 ngày (QĐ 40, QĐ 708, AAO 2018) hoặc theo dõi (AAO 2018 – chuyện tự khỏi nói chủ yếu cho người lớn); hẹn lại 3–4 ngày nếu chưa đỡ (AAO 2018).",
+  "Không kháng sinh toàn thân cho viêm kết mạc thường; dành cho lậu cầu, bạch hầu (QĐ 40, QĐ 708), lậu cầu và Chlamydia (AAO 2018).",
+  "Nhũ nhi đỏ mắt có mủ: luôn soi tai (hội chứng viêm kết mạc – viêm tai giữa, AAP 2013).",
+  "Cờ đỏ chuyển bác sĩ mắt: giảm thị lực, đau vừa – nặng, mủ nhiều, tổn thương giác mạc, không đáp ứng, tái phát (AAO 2018).",
+  "Fluoroquinolon toàn thân: không dùng dưới 16 tuổi (QĐ 40, QĐ 708); không nhỏ phối hợp kháng sinh – corticoid trong viêm kết mạc cấp (AAO 2018)."
+ ],
+ "nguon": [
+  "AAO Conjunctivitis PPP 2018 (Varu DM và cs., Ophthalmology 2019;126:P94-P169) – TL-0266 – ĐÃ ĐỌC: Highlighted Findings; Bảng 1; History; Physical Examination; Diagnostic Tests; Prevention; Treatment – Bacterial; Provider and Setting; Socioeconomic Considerations",
+  "Bộ Y tế, QĐ 40/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt – TL-0242 – ĐÃ ĐỌC: Viêm kết mạc cấp; Viêm kết mạc dị ứng cấp tính; Viêm túi lệ; Viêm loét giác mạc do vi khuẩn (mục 1–3); Viêm màng bồ đào cấp ở trẻ em; Viêm màng bồ đào trước cấp (mục 3); Glôcôm góc đóng nguyên phát (mục 3a); Lồi mắt (mục 3d)",
+  "Bộ Y tế, QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – ĐÃ ĐỌC: Sử dụng kháng sinh trong nhãn khoa; Viêm kết mạc cấp; Viêm kết mạc do lậu cầu (mục 1–3)",
+  "AAP 2013, The Diagnosis and Management of Acute Otitis Media (Lieberthal AS và cs.) – TL-0271 – ĐÃ ĐỌC: KAS 1A–1C, 4A–4C; tác dụng phụ kháng sinh; vi khuẩn gây bệnh (hội chứng viêm tai – kết mạc)",
+  "WHO Pocket book of hospital care for children 2013 – TL-0250 – ĐÃ ĐỌC: mục 4.4 Cough or cold; mục 5.2.3 No dehydration",
+  "Bộ Y tế, QĐ 1019/QĐ-BYT 2025, Hướng dẫn chẩn đoán và điều trị bệnh sởi – TL-0238 – ĐÃ ĐỌC: mục 2.1.1, 2.4.2",
+  "Bộ Y tế, Thông tư 10/2024/TT-BYT (lịch vắc xin bắt buộc) – TL-0005 – ĐÃ ĐỌC: Điều 1, phần bệnh sởi",
+  "Wood E và cs., CMAJ 2026;198:E655-65, Box 1 (Canada's Guidance on Alcohol and Health) – kho cũ, mục Tâm thần cơ bản – ĐÃ ĐỌC: Box 1",
+  "Nguồn bổ sung tự tìm: DailyMed, nhãn tobramycin ophthalmic solution 0,3% – https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4eb4dfd1-f3ae-4400-b043-910b4c77296b – ĐÃ ĐỌC: Dosage and Administration, Pediatric Use, Contraindications, Adverse Reactions"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1, viết 2026-12-25. Chọn thể vi khuẩn nhẹ (ca nhũ nhi cùng chẩn đoán đã có chủ yếu thể virus). Hai cách xử trí kháng sinh nhỏ mắt được gộp một mục c theo sổ mâu thuẫn (TM-0072, TM-0096).",
+  "Tần suất nhỏ 15–30 phút/lần của QĐ 40, QĐ 708 dành cho giai đoạn bệnh diễn biến nhanh; không coi là mâu thuẫn với liều mỗi 4 giờ của thể nhẹ.",
+  "Thiếu trong tài liệu đã tải: liều tobramycin nhỏ mắt cho nhũ nhi (lấy nguồn bổ sung); số ngày còn lây của viêm kết mạc vi khuẩn; kỹ thuật lau, nhỏ mắt cho trẻ; ảnh hưởng của bia mẹ uống lên mắt trẻ; giá thuốc.",
+  "Khuyến cáo AAO về bỏ lọ nhỏ mắt chạm mắt và 'tránh tiếp xúc gần' viết chủ yếu cho viêm kết mạc adenovirus, ca áp dụng theo hướng thận trọng."
+ ]
+}
