@@ -1,0 +1,864 @@
+{
+ "ma_ca": "TT-0363",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TT_roi_loan_an_uong",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn ăn uống (sàng lọc)",
+  "chan_doan_phai_loai_tru": [
+   "Cường giáp",
+   "Bệnh tiêu hóa"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không dùng thuốc",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư"
+ },
+ "benh_nhan": {
+  "ten": "Võ Minh Trí",
+  "tuoi": 11,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 6, học bán trú ở thị trấn ven biển",
+  "can_nang": 33,
+  "chieu_cao": 145,
+  "xung_ho": "Bác sĩ gọi em là 'con' hoặc 'Trí'. Trí xưng 'con', gọi bác sĩ là 'bác sĩ'. Mẹ (chị Thảo) xưng 'tôi', gọi con là 'cháu' hoặc 'Trí', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, thật thà, thích đá banh và vẽ; hỏi gì cụ thể thì trả lời rõ. Từ khi ông nội mất hay lo, hay hỏi mẹ về bệnh tật.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: trả lời thật, cụ thể khi được hỏi. Không tự nói nỗi sợ ung thư vì sợ mẹ khóc và sợ 'nói ra thành thật'; kể khi được hỏi con lo gì nhất.",
+  "nguoi_nha": "Mẹ, chị Thảo, 37 tuổi, kế toán một cơ sở chế biến thủy sản. Thương con, sốt ruột, hay dỗ rồi ép ăn, muốn 'soi dạ dày cho chắc'. Bố đi biển dài ngày.",
+  "ten_nguoi_nha": "Chị Thảo (mẹ, 37 tuổi)",
+  "ngoai_hinh": {
+   "da": "#d9a77c",
+   "toc": "#1b1410",
+   "kieuToc": "ngan",
+   "ao": "#2f6fb0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#cf9a70",
+    "toc": "#22160f",
+    "kieuToc": "bui",
+    "ao": "#7a4f6d",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đầy bụng, ăn kém, gầy đi sau một lần ăn hải sản; mẹ muốn soi dạ dày",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai 11 tuổi, học sinh lớp 6, mẹ đưa đến vì khoảng hai tháng nay, sau một bữa hải sản, con hay đầy bụng, ăn kém và gầy đi. Mẹ muốn cho con soi dạ dày. Sinh hiệu: mạch 70 l/p, HA 98/60 mmHg, nhiệt 36,5 °C, nhịp thở 20 l/p, SpO₂ 99%, cân nặng 33 kg, cao 145 cm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Trí được cho về với lời 'xét nghiệm ổn, không phải ung thư, ở nhà ráng cho cháu ăn'. Mẹ ép, con càng căng thẳng trước bữa ăn, còn nỗi sợ khối u không ai hỏi tới. Rối loạn ăn uống cần được đánh giá và điều trị sớm (NICE NG69 2017, 1.2.1, 1.2.10); người trẻ bị ARFID có thể có biến chứng y khoa nặng ngang chán ăn tâm thần (SAHM 2022, Position 5). Không ai cân lại thì lần sau đến có thể đã sụt nhiều hơn.",
+    "theo_doi": "Trí chỉ được hẹn cân lại ở phòng khám và uống thuốc 'tiêu hóa', chưa gửi chuyên khoa 'để xem thêm'. Nỗi sợ ăn không được ai trị liệu, việc giới thiệu bị lùi dù NICE NG69 2017 1.2.10 yêu cầu chuyển ngay khi nghi rối loạn ăn uống. Mẹ dễ tin đây là bệnh dạ dày, đi mua thuốc nơi khác và bắt con kiêng thêm, làm con càng ít món để ăn.",
+    "nhap_vien": "Trí bị nhập viện và đặt ống nuôi ăn ngay dù mạch 70 l/p, HA 98/60, còn ăn uống được. NICE NG69 2017 1.11.2–1.11.3 không quyết định bằng một ngưỡng cân mà xét tốc độ sụt cân, dấu hiệu nguy cơ và khả năng gia đình hỗ trợ; BSG 2022 (dữ liệu người lớn) lưu ý nuôi qua ống có thể cản trở phục hồi dinh dưỡng và tâm lý ở ARFID. Con thêm một trải nghiệm đáng sợ gắn với chuyện ăn, nghỉ học, gia đình tốn kém."
+   },
+   "loi_mo": "Thưa bác sĩ, từ bữa ăn hải sản hồi hai tháng trước tới giờ cháu ăn được có chút xíu, cứ kêu đầy bụng, người thì sút thấy rõ. Bác sĩ soi dạ dày cho cháu giùm, tôi sợ trong bụng nó có gì. Trí, con kể bác sĩ nghe đi.",
+   "sinh_hieu": {
+    "mach": 70,
+    "ha": "98/60",
+    "nhiet": "36,5",
+    "nhip_tho": 20,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ kể khoảng hai tháng nay Trí ăn rất ít, hay kêu đầy bụng, gầy đi, từ sau một bữa ăn hải sản. Mẹ muốn soi dạ dày. Trí nói: 'Con ăn một chút là thấy đầy, con sợ ói'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: đầy bụng, ăn kém, gầy đi sau bữa hải sản"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Hai tháng trước cả nhà ăn tôm, mực ở quán ven biển. Đêm đó Trí nôn nhiều lần, tiêu chảy hai ngày; mẹ và bác cùng ăn cũng tiêu chảy. Không nổi mề đay, không sưng môi, không khó thở. Ba ngày thì hết. Trước đó con ăn hải sản bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đợt nôn, tiêu chảy sau bữa hải sản, nhiều người cùng bị, đã hết; không dấu dị ứng"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Sau đợt đó Trí không đụng tới hải sản, rồi bỏ dần thịt cá và cơm; giờ chỉ dám ăn vài món mềm, lượng ít, nhai rất lâu, hơi đầy là ngưng. Không ăn cơm trưa bán trú, né tiệc sinh nhật bạn. Không tự làm mình ói, không uống thuốc xổ hay thuốc gì để gầy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tránh né nhiều món, ăn rất ít do sợ ói, sợ đầy bụng; không hành vi thanh lọc"
+    },
+    {
+     "id": "hinh_the",
+     "noi_dung": "Trí không muốn gầy, không chê mình mập: 'Con muốn mập lại để đá banh, mà con ăn không được'. Không tự cân, không cố tập cho ốm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sợ tăng cân, không bận tâm vóc dáng; muốn lên cân"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Khám sức khỏe ở trường ngay trước bữa hải sản: 37 kg, 145 cm. Giờ quần lỏng, học thể dục mau mệt, đã nghỉ đội bóng của lớp. Trước đó ba năm học con lên cân đều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sụt từ 37 xuống 33 kg trong khoảng 2 tháng; bỏ đá banh, nghỉ sinh hoạt"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Mau no, đầy bụng, thỉnh thoảng đau âm ỉ trên rốn, nhất là trước bữa ăn; hai, ba ngày mới đi cầu. Không nuốt nghẹn, không nôn lại từ đó, không phân đen hay máu, không tiêu chảy kéo dài, không đau về đêm, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đầy bụng, mau no, táo bón nhẹ; không có nuốt nghẹn, nôn, xuất huyết, sốt"
+    },
+    {
+     "id": "tim_run",
+     "noi_dung": "Tới bữa ăn thì tim đập nhanh, tay run, lòng bàn tay ướt; ăn xong hoặc lúc chơi ở nhà thì hết. Không sợ nóng, lại hay thấy lạnh. Mẹ hỏi: 'Hay cháu bị bướu cổ?'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hồi hộp, run tay chỉ quanh bữa ăn; không sợ nóng"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Ông nội ở cùng nhà, mất bốn tháng trước vì ung thư dạ dày; mấy tháng cuối ông ăn không được, ói, gầy. Bố đi biển. Không ai trong nhà bị bệnh ruột viêm, celiac hay bệnh tuyến giáp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ông nội mất vì ung thư dạ dày 4 tháng trước; không tiền sử gia đình bệnh ruột, tuyến giáp"
+    },
+    {
+     "id": "ung_thu",
+     "noi_dung": "Trí nói nhỏ: 'Con sợ con bị ung thư giống ông. Ông cũng kêu đầy bụng. Ăn vô là con sợ cục bướu nó lớn'. Con chưa nói với mẹ vì sợ mẹ khóc.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lo sợ ung thư dạ dày như ông nội; tin ăn vào sẽ làm 'bướu lớn'",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi con lo nhất điều gì, con nghĩ mình bị gì, con sợ gì khi ăn, hoặc hỏi về ông nội và cảm nghĩ của con."
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Con nhớ ông, khó ngủ vài tối trong tuần, lo nhất lúc tới bữa; vẫn thích vẽ, xem đá banh. Khi được hỏi: chưa bao giờ muốn chết hay làm đau mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo âu quanh bữa ăn, nhớ ông; không ý nghĩ tự hại"
+    },
+    {
+     "id": "truong",
+     "noi_dung": "Vài bạn gọi Trí là 'cọng bún'. Không bị đánh, không ai ở nhà hay ở trường làm gì khiến con sợ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bị bạn trêu; không dấu hiệu bắt nạt nặng hay xâm hại"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không dùng thuốc gì thường xuyên, không thuốc nam, không thực phẩm chức năng. Không tiền sử dị ứng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không dùng thuốc, không dị ứng"
+    }
+   ],
+   "kham": {
+    "nhan_tram_tre": {
+     "a": "Cân nặng 33 kg, cao 145 cm, BMI 15,7 kg/m². Sổ sức khỏe ở trường khoảng hai tháng trước: 37 kg, 145 cm.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, dáng gầy, áo quần rộng. Niêm mạc hồng, môi hơi khô, tay chân hơi mát. Không phù, không vàng da, không ban.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 98/60 mmHg, mạch 70 l/p. Đứng 3 phút: 96/60 mmHg, mạch 92 l/p, không choáng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không âm thổi. Không lồi mắt, không co kéo mi. Không hạch cổ, hạch thượng đòn.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 70 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 70 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau khu trú, gan lách không to, không sờ thấy khối, nhu động ruột bình thường.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Hợp tác, nhìn bác sĩ khi nói, lo lắng rõ khi nhắc chuyện ăn và ông nội. Khí sắc không trầm, tư duy mạch lạc, không hoang tưởng. Không bận tâm cân nặng hay vóc dáng. Không ý nghĩ tự sát hay tự hại.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Không run khi duỗi tay, không run lúc nghỉ.",
+     "k": 0
+    },
+    "tanner_day_thi": {
+     "a": "Tanner giai đoạn 1–2, phù hợp tuổi.",
+     "k": 0
+    },
+    "quan_sat_nuot": {
+     "a": "Nuốt ngụm nước và miếng bánh mềm: không ho sặc, không giọng ướt, không vướng. Nhai rất lâu, ngập ngừng, hỏi 'ăn cái này có sao không'.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Răng không mòn men, niêm mạc miệng không loét.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da hơi khô, không mề đay, không chàm, không vết xước hay sẹo lạ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "BC 6,4 G/L · Hb 124 g/L · TC 265 G/L",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 52.0,
+      "neu": 3.33,
+      "lym_pct": 38.0,
+      "lym": 2.43,
+      "mono_pct": 7.0,
+      "mono": 0.45,
+      "eos_pct": 2.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.5,
+      "hgb": 124,
+      "hct": 0.37,
+      "mcv": 82.0,
+      "mch": 27.6,
+      "mchc": 335,
+      "rdw": 12.8,
+      "plt": 265
+     },
+     "n": "Sụt cân: kiểm thiếu máu, bất thường máu (Thapar 2021, Bảng 2; QĐ 2058/2020 Bài 26 mục 3.1.2)."
+    },
+    "crp": {
+     "v": "e",
+     "r": "CRP 0,8 mg/L",
+     "bang": {
+      "crp": 0.8
+     },
+     "n": "Một trong bộ xét nghiệm đầu khi đau bụng kèm sụt cân (Thapar 2021, Bảng 2)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 4,0 · Cl 102 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.0,
+      "cl": 102
+     },
+     "n": "Đánh giá nguy cơ thể chất; rối loạn điện giải là yếu tố nhập viện (SAHM 2022, Bảng 4)."
+    },
+    "glu": {
+     "v": "e",
+     "r": "4,4 mmol/L",
+     "n": "Hạ đường huyết không giải thích được là một dấu gợi ý rối loạn ăn uống (NICE NG69 2017, 1.2.6)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,8 mmol/L · Creatinin 48 µmol/L",
+     "bang": {
+      "ure": 5.8,
+      "creat": 48
+     },
+     "n": "Mức nền về nước và thận (QĐ 2058/2020 Bài 26 mục 3.1.2: xét nghiệm sinh hóa)."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "TSH 2,1 mIU/L · FT4 14 pmol/L (trong giới hạn của phòng xét nghiệm)",
+     "n": "TSH là xét nghiệm đầu tay khi nghi nhiễm độc giáp (ATA 2016, mục B2); QĐ 2058/2020 Bài 26 mục 3.1.2 có hormon tuyến giáp."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 70 l/p, QTc 415 ms, không block, sóng T bình thường.",
+     "n": "Sụt cân nhanh là yếu tố cần cân nhắc theo dõi ECG (NICE NG69 2017, 1.10.2)."
+    },
+    "celiac": {
+     "v": "u",
+     "r": "Anti-tTG IgA âm tính",
+     "n": "Sụt cân kèm đau bụng: huyết thanh celiac (Thapar 2021, Bảng 2)."
+    },
+    "calprotectin": {
+     "v": "u",
+     "r": "Calprotectin phân 22 µg/g (trong giới hạn phòng xét nghiệm)",
+     "n": "Tầm soát viêm ruột khi có sụt cân (Thapar 2021, Bảng 2)."
+    },
+    "phospho_mg": {
+     "v": "u",
+     "r": "Phospho và magie trong giới hạn theo tuổi của phòng xét nghiệm",
+     "n": "Mức nền trước khi tăng ăn; hạ phospho là dấu hiệu sinh hóa chính của hội chứng nuôi ăn lại (SAHM 2022, Position 7)."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Tỷ trọng 1,022 · ceton vết · còn lại âm tính",
+     "bang": {
+      "u_sg": 1.022,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Vết",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Xét nghiệm nước tiểu (QĐ 2058/2020 Bài 26 mục 3.1.2)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 26 · ALT 18 U/L",
+     "n": "Thuộc xét nghiệm sinh hóa (QĐ 2058/2020 Bài 26 mục 3.1.2), không bắt buộc ở lượt này."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, tụy, thận bình thường; không khối, không dịch.",
+     "n": "QĐ 2058/2020 Bài 26 mục 3.1.2 có siêu âm bụng để loại nguyên nhân thực thể; không bắt buộc."
+    },
+    "soi_phan": {
+     "v": "a",
+     "r": "Không thấy ký sinh trùng, hồng cầu, bạch cầu.",
+     "n": "Đợt tiêu chảy đã hết; không bắt buộc."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Chưa nội soi.",
+     "n": "Chưa có nôn máu, đại tiện máu, nuốt khó, đau hố chậu phải hay tiêu chảy mạn; nội soi dành cho các dấu báo động đó hoặc khi không đáp ứng (Thapar 2021). Soi 'cho yên tâm' làm chậm việc chính."
+    },
+    "hp_ubt": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "ESPGHAN/NASPGHAN 2023: chẩn đoán H. pylori ở trẻ bằng xét nghiệm xâm lấn; test không xâm lấn dùng để sàng lọc khi người thân bậc một bị ung thư dạ dày (ông nội không phải bậc một)."
+    },
+    "hp_phan": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "Lý do như test thở (ESPGHAN/NASPGHAN 2023)."
+    },
+    "test_lay_da": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "Không mề đay, sưng môi, khó thở; người cùng ăn cũng tiêu chảy, không gợi dị ứng hải sản."
+    },
+    "cea": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "Không tài liệu nào đã đọc cho ca này đưa CEA vào đánh giá trẻ sụt cân; không dùng để 'trấn an' ung thư."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "Không khối, không dấu báo động cần hình ảnh cắt lớp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn ăn uống: sàng lọc dương tính, nghĩ nhiều rối loạn tránh né/hạn chế ăn uống (ARFID, ICD-11 6B83; ICD-10 F98.2)",
+     "n": "Tránh né, ăn rất ít sau trải nghiệm nôn, sợ bệnh; sụt khoảng 11%, bỏ sinh hoạt; không do sợ béo (WHO ICD-11 CDDR 2024, 6B83). Chuyên khoa xác nhận.",
+     "ok": 1
+    },
+    {
+     "t": "Sụt cân nhanh, thể trạng hiện còn ổn định, chưa đủ tiêu chí nhập viện",
+     "n": "37 → 33 kg; mạch 70, HA 98/60, điện giải, ECG bình thường, còn ăn uống được (NICE NG69 2017, 1.11.3).",
+     "ok": 1
+    },
+    {
+     "t": "Chán ăn tâm thần (ICD-11 6B80)",
+     "n": "Không muốn gầy, không sợ tăng cân, muốn lên cân; chán ăn tâm thần là hạn chế ăn để giữ cân thấp do muốn gầy hoặc sợ béo (WHO ICD-11 CDDR 2024, tr. 413; QĐ 2058/2020 Bài 26 mục 3.1.1)."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "TSH bình thường, mạch 70, không bướu, không sợ nóng; run, hồi hộp chỉ quanh bữa ăn (lo âu)."
+    },
+    {
+     "t": "Bệnh tiêu hóa (viêm dạ dày/H. pylori, celiac, viêm ruột, dị ứng hải sản, khối u)",
+     "n": "Đợt nôn tiêu chảy đã hết; không dấu báo động khác ngoài sụt cân, xét nghiệm bình thường; sụt cân khớp với ăn giảm. ARFID không được chẩn đoán nếu bệnh khác giải thích hoàn toàn (WHO ICD-11 CDDR 2024, 6B83)."
+    },
+    {
+     "t": "Trầm cảm",
+     "n": "Khí sắc không trầm, còn hứng thú vẽ và bóng đá; lo tập trung quanh bữa ăn (phân biệt: QĐ 2058/2020 Bài 26 mục 3.2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích cho Trí và mẹ, không trách, không chê gầy, không gọi là 'làm nũng': con đầy bụng và sợ là thật; kiểm tra hôm nay chưa thấy bệnh ở ruột hay tuyến giáp; đây là rối loạn ăn uống, chữa được và cần làm sớm",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.1.3, 1.1.4, 1.2.1; QĐ 2058/2020 Bài 26 mục 4.3 (lần khám đầu đã là trị liệu, thái độ nghiêm túc, thân thiện)."
+    },
+    {
+     "t": "Đón nhận và đáp lại nỗi sợ ung thư: nghe con kể về ông, nói rõ đã kiểm gì, kết quả ra sao, dấu hiệu nào sẽ kiểm thêm",
+     "v": "c",
+     "n": "Đây là lý do thật và là động lực giữ sự tránh né; tìm hiểu hiểu biết và hiểu lầm của người bệnh, gia đình (NICE NG69 2017, 1.1.3)."
+    },
+    {
+     "t": "Chuyển ngay đến bác sĩ tâm thần trẻ em hoặc đơn vị rối loạn ăn uống phù hợp tuổi, kèm tóm tắt và kết quả; phối hợp bác sĩ nhi",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.2.10: chuyển ngay khi nghi rối loạn ăn uống sau đánh giá ban đầu."
+    },
+    {
+     "t": "Kế hoạch ăn bằng đường miệng cùng mẹ và nhà dinh dưỡng: bữa đều, có người ngồi cùng, bắt đầu từ món con đang ăn được, thêm dần; không ép, không phạt",
+     "v": "c",
+     "n": "QĐ 2058/2020 Bài 26 mục 4.3 (ăn đều, đa dạng, gia đình phối hợp); BSG 2022 (phơi nhiễm dần, có hệ thống; dinh dưỡng đường miệng là lựa chọn tốt cho đa số)."
+    },
+    {
+     "t": "Trong lúc chờ chuyên khoa: hẹn phòng khám mỗi tuần cân và đo sinh hiệu; dặn dấu hiệu phải đến ngay (không ăn hoặc không uống được, ngất, choáng nặng, rất mệt, sụt nhanh, có ý muốn làm đau mình)",
+     "v": "c",
+     "n": "SAHM 2022: tần suất theo dõi tùy tình trạng; NICE NG69 2017, 1.11.3 (sụt > 1 kg/tuần là một yếu tố nhập viện). Mốc mỗi tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Hỏi thẳng ý nghĩ tự hại, hỏi về bắt nạt, xâm hại; ghi hồ sơ, dặn mẹ để ý",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.1.2, 1.2.9."
+    },
+    {
+     "t": "Bổ sung vitamin – khoáng chất loại theo tuổi trong khi ăn chưa đủ",
+     "v": "a",
+     "n": "NICE NG69 2017, 1.3.21 và QĐ 2058/2020 Bài 26 mục 4.3 (viết cho chán ăn tâm thần; NICE NG69 không bao gồm ARFID)."
+    },
+    {
+     "t": "Trao đổi với nhà trường (khi mẹ đồng ý) để giờ ăn bán trú không ép, không trêu",
+     "v": "a",
+     "n": "NICE NG69 2017, 1.1.6: khuyến khích thầy cô, bạn bè hỗ trợ."
+    },
+    {
+     "t": "Nội soi, chụp CT ngay 'để loại ung thư' rồi mới tính chuyện khác",
+     "v": "w",
+     "n": "Chưa có chỉ định (Thapar 2021); trì hoãn việc chuyển chuyên khoa (NICE NG69 2017, 1.2.10) và củng cố niềm tin trong bụng có khối u."
+    },
+    {
+     "t": "Dặn kiêng hải sản, đồ khó tiêu, ăn cháo loãng cho dạ dày nghỉ",
+     "v": "w",
+     "n": "BSG 2022: cảnh giác lời khuyên kiêng quá mức vì ARFID hay bị bỏ sót."
+    },
+    {
+     "t": "Cho về, bảo mẹ ép con ăn, khi nào sụt thêm mới quay lại",
+     "v": "w",
+     "n": "NICE NG69 2017, 1.2.1, 1.2.2, 1.2.10: đánh giá, điều trị sớm."
+    },
+    {
+     "t": "Kê thuốc an thần hoặc chống trầm cảm tại phòng khám để con bớt sợ ăn",
+     "v": "w",
+     "n": "Không tìm thấy thuốc điều trị ARFID ở trẻ trong tài liệu đã tải; NICE NG69 2017, 1.3.24 không dùng thuốc đơn độc (viết cho chán ăn tâm thần). Thuốc nếu cần do chuyên khoa quyết định."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sàng lọc rối loạn ăn uống dương tính: nghĩ nhiều ARFID (ICD-11 6B83; ICD-10 F98.2 vì dưới 12 tuổi), tránh né do sợ hậu quả khi ăn; cần chuyên khoa xác nhận",
+     "Sụt cân nhanh 37 → 33 kg (khoảng 11%) trong khoảng 2 tháng, BMI 15,7; hiện ổn định, chưa đủ tiêu chí nhập viện",
+     "Khởi phát sau đợt nôn, tiêu chảy sau bữa hải sản (nhiều người cùng bị), đã hết",
+     "Lo sợ ung thư dạ dày sau khi ông nội mất (lý do thật); không ý nghĩ tự hại",
+     "Bước đầu loại trừ cường giáp và bệnh tiêu hóa thực thể"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh theo thứ tự: chuyện gì xảy ra ở bữa hải sản (ai cùng bị, có mề đay, sưng môi không) → ăn gì, bỏ gì và vì sao → cân nặng, tốc độ sụt → có muốn gầy không → triệu chứng tiêu hóa báo động → hồi hộp, run → tâm trạng, ý nghĩ tự hại, trường lớp → 'con lo nhất điều gì' (NICE NG69 2017, 1.2.6, 1.2.9, 1.1.2).",
+     "Khám: cân, cao, BMI so với sổ sức khỏe cũ; sinh hiệu, HA nằm – đứng; tổng trạng, tuyến giáp, bụng; khám tâm thần. BMI 15,7 bằng khoảng 93% trung vị (WHO Growth Reference 2007, trẻ trai 11 tuổi: trung vị 16,9) nên chưa 'gầy' trên biểu đồ; không quyết định bằng một mình BMI (NICE NG69 2017, 1.2.8).",
+     "Mức sụt cân mới là dấu báo động: mất khoảng 11% trong 2 tháng xếp mức nặng theo tốc độ và độ sụt (SAHM 2022, Bảng 3), dù BMI còn gần bình thường.",
+     "ARFID: ăn hạn chế gây sụt cân đáng kể hoặc suy giảm chức năng, không do bận tâm cân nặng, vóc dáng, không do bệnh khác (dị ứng thức ăn, cường giáp…); lý do có thể là sợ nghẹn, nôn, mắc bệnh (ICD-11 nêu cả lo mắc ung thư do thức ăn), đôi khi sau một trải nghiệm xấu với thức ăn (WHO ICD-11 CDDR 2024, 6B83, tr. 410–414). QĐ 2058/2020 không có bài ARFID.",
+     "SCOFF: Trí chỉ 'có' ở câu thức ăn chi phối cuộc sống (1 điểm, dưới ngưỡng ≥ 2). Bộ này xây dựng quanh chán ăn tâm thần và cuồng ăn (Morgan 1999), bằng chứng ở thiếu niên và nam còn thiếu (USPSTF 2022). Điểm thấp không kết thúc việc đánh giá; không dùng công cụ sàng lọc đơn độc (NICE NG69 2017, 1.2.5).",
+     "Loại cường giáp: mạch 70, không bướu, không sợ nóng, TSH bình thường (ATA 2016, mục B2).",
+     "Loại bệnh tiêu hóa: sụt cân thì làm CTM, CRP, calprotectin phân, huyết thanh celiac; thêm nội soi khi nôn máu, đại tiện máu, đau hố chậu phải, tiêu chảy mạn nặng…, nuốt khó thì chụp barium và nội soi (Thapar 2021, Bảng 2). Khi không đáp ứng điều trị thì xét lại."
+    ],
+    "phan_tich_xu_tri": [
+     "Nghi rối loạn ăn uống thì chuyển ngay, không chờ đủ 'bằng chứng' (NICE NG69 2017, 1.2.10).",
+     "Chưa nhập viện: mạch 70, HA 98/60, điện giải và ECG bình thường, còn ăn uống, mẹ hỗ trợ được, sụt chưa quá 1 kg/tuần (NICE NG69 2017, 1.11.3); không có yếu tố nào ở SAHM 2022, Bảng 4. Vì sụt nhanh nên theo dõi sát.",
+     "Điều trị ARFID ít bằng chứng: NICE NG69 không bao gồm ARFID; trị liệu gia đình có thể điều chỉnh cho trẻ ARFID, dữ liệu hạn chế (SAHM 2022, Position 6); trị liệu nhận thức – hành vi dựa trên phơi nhiễm, tập ăn lại dần (BSG 2022, dữ liệu người lớn).",
+     "Không kê men, thuốc kích thích ăn hay an thần để 'cho xong': thuốc đặc hiệu cho ARFID không có trong tài liệu đã tải.",
+     "Với nỗi sợ ung thư: nói kết quả cụ thể và kế hoạch theo dõi, không chỉ nói 'không sao đâu'. Cách nói là gợi ý giao tiếp, không lấy từ tài liệu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Vitamin – khoáng chất tổng hợp loại cho trẻ (lựa chọn chấp nhận, không bắt buộc)",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "Liều theo tuổi ghi trên nhãn",
+      "duong": "Uống",
+      "thoi_diem": "Sau bữa ăn",
+      "so_ngay": "Đến khi chế độ ăn đủ, chuyên khoa đánh giá lại",
+      "ghi_chu": "NICE NG69 2017, 1.3.21 và QĐ 2058/2020 Bài 26 mục 4.3 (viết cho chán ăn tâm thần). Tên chế phẩm, liều cụ thể không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Cả nhà giữ bữa ăn đều, ngồi ăn cùng con; bắt đầu từ món con ăn được, thêm dần từng món; không ép, không dọa, không phạt (BSG 2022; QĐ 2058/2020 Bài 26 mục 4.3).",
+     "Không tự cho con kiêng thêm món nào; hỏi bác sĩ trước khi đổi chế độ ăn.",
+     "Đi khám tâm thần trẻ em đúng hẹn, mang theo sổ sức khỏe và kết quả xét nghiệm.",
+     "Mỗi tuần ghé phòng khám cân và đo sinh hiệu (mốc bác sĩ chọn).",
+     "Đến viện ngay nếu con gần như không ăn hoặc không uống, ngất hay choáng nặng, rất mệt, lạnh, mạch chậm, hoặc nói muốn chết, muốn làm đau mình (NICE NG69 2017, 1.10.3, 1.11.3; SAHM 2022, Bảng 4)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 10 ngày",
+   "tiep_don": "Trí quay lại trước hẹn, sau 10 ngày, vì sáng nay đứng dậy thì xây xẩm suýt ngã và mấy ngày nay ăn uống rất ít. Trí đã gặp bác sĩ tâm thần trẻ em một lần. Sinh hiệu: mạch 46 l/p, HA 86/52 mmHg, nhiệt 35,7 °C, nhịp thở 18 l/p, SpO₂ 99%, cân nặng 31,4 kg.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Trí về nhà chờ lịch hẹn tâm thần tuần sau. Với mạch 46 l/p, HA 86/52, gần như không ăn, con có thể ngất, rối loạn điện giải nặng hơn hoặc loạn nhịp; ý nghĩ đáng lo của con không ai theo dõi. Ăn uống ngừng cấp, nhịp chậm dưới 50 l/p, điều trị ngoại trú thất bại đều là yếu tố nhập viện (SAHM 2022, Bảng 4), và sụt trên 1 kg/tuần cũng vậy (NICE NG69 2017, 1.11.3).",
+    "theo_doi": "Giữ con ở phòng khám vài giờ, truyền chai dịch, ép uống sữa rồi cho về khi mạch nhích lên. Nguyên nhân còn nguyên, ở nhà mẹ không giữ nổi bữa ăn; ăn lại mà không theo dõi phospho, kali, ECG có thể gây hội chứng nuôi ăn lại (NICE NG69 2017, 1.11.9–1.11.10; SAHM 2022, Position 7).",
+    "chuyen_tuyen": "Viết giấy chuyển thẳng sang khám tâm thần ngoại trú vì 'đây là bệnh tâm lý'. Ở đó không theo dõi được điện tim, điện giải liên tục; người bệnh suy nặng về thể chất cần vào cơ sở nội trú phù hợp tuổi để ổn định nội khoa và bắt đầu nuôi ăn lại, có tâm thần liên lạc phối hợp (NICE NG69 2017, 1.11.1, 1.11.6, 1.11.7). Gia đình mất một chặng đi lại trong lúc con đang yếu."
+   },
+   "loi_mo": "Bác sĩ ơi, sáng nay cháu đứng dậy đi rửa mặt thì xây xẩm, tôi mà không đỡ kịp chắc nó té rồi. Từ bữa đám giỗ tới giờ cháu gần như không chịu ăn, tôi dỗ, bà nội ép, gì cũng không được.",
+   "sinh_hieu": {
+    "mach": 46,
+    "ha": "86/52",
+    "nhiet": "35,7",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": [
+     "mach",
+     "ha",
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "tien_trien",
+     "noi_dung": "Mẹ kể: đã khám tâm thần trẻ em một lần, bác sĩ cũng nói là rối loạn ăn tránh né, gặp nhà dinh dưỡng, hẹn lại sau hai tuần. Mấy ngày đầu con ăn khá hơn chút. Sáu ngày trước đi đám giỗ bên nội, từ đó ăn gần như không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã được chuyên khoa xác nhận ARFID; 6 ngày nay gần như ngừng ăn"
+    },
+    {
+     "id": "bien_co",
+     "noi_dung": "Trí kể: ở đám giỗ, một bác nhìn con rồi nói 'thằng này gầy y như ông nội hồi mới bệnh, coi chừng ung thư'. Con tin là mình bị thật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lời họ hàng làm bùng lại nỗi sợ ung thư"
+    },
+    {
+     "id": "an_uong2",
+     "noi_dung": "Ba ngày nay con chỉ nhấp vài ngụm sữa, nước cháo; uống nước cũng ít vì sợ đầy. Hôm qua đi tiểu hai lần, nước sẫm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gần như không ăn, uống rất ít 3 ngày; tiểu ít"
+    },
+    {
+     "id": "trieu_chung2",
+     "noi_dung": "Chóng mặt khi đứng, lạnh, mệt, nằm nhiều. Không đau ngực, không co giật, không sốt, không nôn, không tiêu chảy, không đau bụng tăng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chóng mặt tư thế, lạnh, mệt; không dấu bệnh cấp khác"
+    },
+    {
+     "id": "o_nha",
+     "noi_dung": "Bố còn ngoài biển, mẹ đi làm cả ngày, bà nội ép ăn thì con khóc và đóng cửa phòng. Mẹ nói: 'Tôi thiệt tình không biết làm sao cho nó ăn nữa'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gia đình không còn giữ được việc ăn uống an toàn ở nhà"
+    },
+    {
+     "id": "tu_hai",
+     "noi_dung": "Trí nói: 'Có lúc con nghĩ ước gì ngủ luôn, khỏi phải ăn, khỏi bị ung thư'. Con chưa làm gì hại mình, không có kế hoạch, không muốn mẹ buồn.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Ý nghĩ chết thụ động, chưa kế hoạch, chưa hành vi",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng và nhẹ nhàng, tốt nhất hỏi riêng: con có lúc nào thấy không muốn sống, muốn ngủ luôn, hoặc muốn làm đau mình không."
+    }
+   ],
+   "kham": {
+    "nhan_tram_tre": {
+     "a": "Cân nặng 31,4 kg (10 ngày trước 33 kg), cao 145 cm, BMI 14,9 kg/m².",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, mệt lả, nói chậm, nhỏ. Môi và niêm mạc khô. Tay chân lạnh. Không phù, không vàng da.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 86/52 mmHg, mạch 46 l/p. Đứng 3 phút: 74/44 mmHg, mạch 94 l/p, choáng, phải ngồi lại.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, chậm 46 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng lõm, mềm, không điểm đau, không khối, nhu động giảm nhẹ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo sợ rõ, mắt đỏ, trả lời được nhưng chậm. Tin mình bị ung thư, chấp nhận được giải thích một phần. Hỏi riêng, hỏi thẳng: có ý nghĩ muốn ngủ luôn cho khỏi phải ăn; không kế hoạch, không hành vi tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang chậm 46 l/p, QTc 440 ms, không block, sóng T dẹt nhẹ.",
+     "ab": 1,
+     "n": "Bất thường ECG, nhịp chậm là yếu tố nhập viện (SAHM 2022, Bảng 4; NICE NG69 2017, 1.11.3)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 136 · K 3,2 · Cl 99 mmol/L",
+     "bang": {
+      "na": 136,
+      "k": 3.2,
+      "cl": 99
+     },
+     "ab": 1,
+     "n": "Hạ kali là yếu tố nhập viện (SAHM 2022, Bảng 4); không bù tại nhà rồi cho về."
+    },
+    "phospho_mg": {
+     "v": "e",
+     "r": "Phospho thấp hơn khoảng tham chiếu theo tuổi của phòng xét nghiệm · magie bình thường",
+     "ab": 1,
+     "n": "Hạ phospho là yếu tố nhập viện và là dấu hiệu chính của hội chứng nuôi ăn lại (SAHM 2022, Bảng 4, Position 7)."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "3,6 mmol/L",
+     "ab": 1,
+     "n": "Đường huyết thấp-bình thường khi ngừng ăn; theo dõi lặp lại (NICE NG69 2017, 1.2.6)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 8,9 mmol/L · Creatinin 66 µmol/L (10 ngày trước 48)",
+     "bang": {
+      "ure": 8.9,
+      "creat": 66
+     },
+     "ab": 1,
+     "n": "Phù hợp thiếu nước; mất nước nặng hay suy cơ quan phải chăm sóc nội khoa cấp (NICE NG69 2017, 1.10.3)."
+    },
+    "ketone_mm": {
+     "v": "u",
+     "r": "β-hydroxybutyrat 2,1 mmol/L",
+     "ab": 1,
+     "n": "Phù hợp nhịn đói; không thay đổi quyết định."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Tỷ trọng 1,030 · ceton 3+ · còn lại âm tính",
+     "bang": {
+      "u_sg": 1.03,
+      "u_ph": 5.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "3+",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "ab": 1,
+     "n": "Cô đặc, ceton cao: thiếu nước, nhịn đói."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 5,2 G/L · Hb 134 g/L · TC 240 G/L",
+     "bang": {
+      "wbc": 5.2,
+      "hgb": 134,
+      "hct": 0.4,
+      "rbc": 4.85,
+      "mcv": 82.5,
+      "mch": 27.6,
+      "mchc": 335,
+      "plt": 240
+     },
+     "n": "Kiểm nhiễm trùng, thiếu máu; Hb tăng nhẹ phù hợp cô đặc máu."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Không lặp: TSH 10 ngày trước bình thường.",
+     "n": "Nhịp chậm không gợi cường giáp."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "Không nôn, không xuất huyết, không nuốt khó; ổn định thể chất trước."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 0,6 mg/L",
+     "bang": {
+      "crp": 0.6
+     },
+     "n": "Loại nhiễm trùng; không bắt buộc."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 34 · ALT 22 U/L",
+     "n": "Mức nền trước nuôi ăn lại; không bắt buộc tại phòng khám."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "ARFID diễn tiến nặng: ăn uống gần như ngừng cấp, sụt nhanh (1,6 kg trong 10 ngày, tổng khoảng 15%)",
+     "n": "Sau lời họ hàng về ung thư; BMI 14,9 (khoảng 88% trung vị). Sụt trên 1 kg/tuần (NICE NG69 2017, 1.11.3); từ chối ăn cấp (SAHM 2022, Bảng 4).",
+     "ok": 1
+    },
+    {
+     "t": "Mất ổn định thể chất do thiếu ăn, thiếu nước: nhịp chậm, hạ huyết áp, mạch tăng khi đứng, hạ kali, phospho thấp; nguy cơ hội chứng nuôi ăn lại",
+     "n": "Mạch 46, HA 86/52, mạch tăng 48 l/p khi đứng (> 40), K 3,2, ECG nhịp chậm (SAHM 2022, Bảng 4).",
+     "ok": 1
+    },
+    {
+     "t": "Ý nghĩ chết thụ động, chưa kế hoạch, chưa hành vi: nguy cơ tâm thần cấp cần đánh giá",
+     "n": "Hỏi riêng mới lộ; phải đánh giá nguy cơ tự sát và nhu cầu chăm sóc cấp (NICE NG69 2017, 1.2.9, 1.11.5).",
+     "ok": 1
+    },
+    {
+     "t": "Cường giáp",
+     "n": "TSH bình thường 10 ngày trước; mạch chậm, lạnh."
+    },
+    {
+     "t": "Bệnh tiêu hóa cấp mới hoặc bệnh thực thể bị bỏ sót (nhiễm trùng ruột, tắc ruột, khối u)",
+     "n": "Không sốt, không nôn, không tiêu chảy, bụng mềm; diễn tiến trùng biến cố tâm lý. Cân không lên lại khi đã ăn đủ thì phải xét lại."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập khoa nhi ngay trong ngày để ổn định nội khoa và bắt đầu nuôi ăn lại có theo dõi, hội chẩn tâm thần",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.11.1, 1.11.3, 1.11.6, 1.11.7; SAHM 2022, Bảng 4 (một yếu tố đã đủ, Trí có nhiều)."
+    },
+    {
+     "t": "Theo dõi mạch, HA, ECG, đường huyết, kali, phospho, magie khi nuôi ăn lại theo quy trình của khoa; ghi rõ nguy cơ này trong giấy chuyển",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.11.9, 1.11.10: phòng cả hội chứng nuôi ăn lại và nuôi thiếu; SAHM 2022, Position 7 (theo dõi y khoa sát)."
+    },
+    {
+     "t": "Trước và khi chuyển: cho nằm, giữ ấm, không để tự đi lại; theo dõi sinh hiệu, đường huyết; có người đi kèm; gọi báo khoa nhận, gửi tóm tắt",
+     "v": "c",
+     "n": "Mạch 46, tụt huyết áp khi đứng, suýt ngã (SAHM 2022, Bảng 4). Cách tổ chức chuyển viện là thực hành chung."
+    },
+    {
+     "t": "Hỏi tiếp ý nghĩ tự sát (kế hoạch, phương tiện), không để con một mình, báo mẹ, lập kế hoạch an toàn, yêu cầu tâm thần đánh giá trong đợt nằm viện",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.2.9, 1.11.5; mhGAP 2023, SUI1 (can thiệp kiểu kế hoạch an toàn có thể cân nhắc)."
+    },
+    {
+     "t": "Giải thích cho Trí và mẹ: nằm viện để cơ thể an toàn, không phải phạt; không trách mẹ, bà hay con; trả lời lại nỗi sợ ung thư bằng kết quả cụ thể",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.1.3, 1.1.4."
+    },
+    {
+     "t": "Báo bác sĩ tâm thần trẻ em đang theo dõi để phối hợp trong viện và kế hoạch ra viện; trị liệu có gia đình",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.11.7, 1.11.8, 1.11.11."
+    },
+    {
+     "t": "Lo cho con tiếp tục học khi nằm viện lâu (giấy tờ, bài vở)",
+     "v": "a",
+     "n": "NICE NG69 2017, 1.11.6: nơi nằm viện cần tạo được hoạt động học tập."
+    },
+    {
+     "t": "Cho con uống từng ngụm sữa hoặc nước điện giải khi chờ xe, nếu con đồng ý và nuốt được",
+     "v": "a",
+     "n": "NICE NG69 2017, 1.10.4: bù đường uống trừ khi hấp thu kém hoặc rối loạn nặng. Không ép, không cho ăn bù lượng lớn."
+    },
+    {
+     "t": "Truyền dịch ở phòng khám cho khỏe rồi cho về",
+     "v": "w",
+     "n": "Không xử lý được nhịp chậm, hạ phospho, ngừng ăn; cần nội trú (NICE NG69 2017, 1.11.1)."
+    },
+    {
+     "t": "Cho về chờ lịch tâm thần, dặn mẹ và bà ép ăn",
+     "v": "w",
+     "n": "Đã đủ yếu tố nhập viện (SAHM 2022, Bảng 4; NICE NG69 2017, 1.11.3)."
+    },
+    {
+     "t": "Ép ăn một bữa thật nhiều, ăn bù ở nhà không theo dõi",
+     "v": "h",
+     "n": "Ăn lại khi suy dinh dưỡng mà không giám sát có thể gây hội chứng nuôi ăn lại (NICE NG69 2017, 1.11.9–1.11.10)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "ARFID (ICD-11 6B83) diễn tiến nặng: gần như ngừng ăn 6 ngày, sụt 37 → 31,4 kg (khoảng 15%)",
+     "Mất ổn định thể chất: nhịp chậm 46 l/p, HA 86/52, mạch tăng 48 l/p khi đứng, thân nhiệt 35,7, K 3,2, phospho thấp, thiếu nước",
+     "Ý nghĩ chết thụ động, chưa kế hoạch",
+     "Yếu tố thúc đẩy: lời họ hàng về ung thư làm bùng nỗi sợ; gia đình không còn giữ được việc ăn ở nhà",
+     "Chỉ định nhập viện khoa nhi, phối hợp tâm thần"
+    ],
+    "phan_tich_chan_doan": [
+     "Nặng hơn thì đánh giá lại từ đầu: hỏi biến cố mới, lượng ăn và uống, triệu chứng bệnh cấp, khả năng của gia đình, ý nghĩ tự hại (hỏi riêng, hỏi thẳng); đo cân, HA nằm – đứng, ECG, điện giải, phospho, đường huyết.",
+     "Đối chiếu từng tiêu chí (SAHM 2022, Bảng 4): mạch < 50 l/p ban ngày (46), HA < 90/45 (tâm thu 86), mạch tăng > 40 l/p khi đứng (48), hạ kali, hạ phospho, từ chối ăn cấp, điều trị ngoại trú thất bại, ý nghĩ tự sát. Thân nhiệt 35,7 chưa dưới 35,6; HA khi đứng giảm 12/8, chưa quá 20/10.",
+     "Theo NICE NG69 2017, 1.11.3: sụt khoảng 1,1 kg/tuần (> 1 kg/tuần), sức khỏe đang xấu đi, mẹ không giữ được an toàn cho con ở nhà.",
+     "Hai nguồn khác mốc nhịp chậm: NICE nêu ví dụ < 40 l/p, SAHM < 50 l/p ban ngày. SAHM cũng nêu ≤ 75% BMI trung vị, còn NICE không dùng ngưỡng cân tuyệt đối (1.11.2). Trí đủ nhập viện theo cả hai vì còn các yếu tố khác.",
+     "BMI 14,9 vẫn trên −2SD (14,1; WHO Growth Reference 2007): đợi tới mức 'gầy' trên biểu đồ mới hành động là quá muộn.",
+     "Không đổi chẩn đoán: không sốt, nôn, tiêu chảy; diễn tiến gắn với biến cố tâm lý. Nhưng sau khi ăn đủ mà cân không lên, hoặc xuất hiện dấu tiêu hóa báo động, phải tìm lại bệnh thực thể."
+    ],
+    "phan_tich_xu_tri": [
+     "Nâng mức chăm sóc: từ ngoại trú sang nội trú để ổn định nội khoa và bắt đầu nuôi ăn lại (NICE NG69 2017, 1.11.1), ở khoa phù hợp tuổi (1.11.6); không nhập viện chỉ để trị liệu tâm lý, ở đây lý do là thể chất (1.11.4).",
+     "Nguy cơ hội chứng nuôi ăn lại: cần đội ngũ được đào tạo và quy trình (NICE NG69 2017, 1.11.9–1.11.10). Lượng và tốc độ nuôi do khoa nhi quyết, phòng khám không tự đặt.",
+     "Đường miệng là ưu tiên; dùng ống nuôi hay đường tĩnh mạch do đội điều trị quyết khi thật cần (QĐ 2058/2020 Bài 26 mục 4.3; BSG 2022).",
+     "Ý nghĩ 'ngủ luôn' dù thụ động vẫn phải được đánh giá và theo dõi; nguy cơ tâm thần cấp cao thì cân nhắc chăm sóc khủng hoảng hoặc nội trú tâm thần (NICE NG69 2017, 1.11.5).",
+     "Quỹ đạo hồi phục của ARFID có thể chậm; thể tránh né có thể kéo dài (WHO ICD-11 CDDR 2024, 6B83). Nói trước với gia đình để không nản khi cân lên chậm."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Đi viện ngay hôm nay, có người lớn đi cùng; không để con một mình, cất thuốc men và vật có thể gây hại (thực hành an toàn chung).",
+     "Trên đường đi không để con tự đi lại; choáng thì nằm xuống. Lơ mơ, ngất, co giật, đau ngực: gọi cấp cứu 115.",
+     "Không ép ăn, không trách con; khi ra viện làm theo kế hoạch ăn và hẹn của khoa và bác sĩ tâm thần.",
+     "Sau ra viện đến ngay nếu lại bỏ ăn, bỏ uống, choáng, hoặc nhắc tới chuyện muốn chết (NICE NG69 2017, 1.11.3; SAHM 2022, Bảng 4)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Trí nằm khoa nhi 12 ngày, nuôi ăn lại tăng dần có theo dõi điện giải; phospho xuống thêm trong những ngày đầu, được bù, không có biến chứng. Mạch trở lại trên 50 l/p sau khoảng một tuần. Được nói ra và có người bên cạnh, con không còn ý muốn 'ngủ luôn'. Ra viện tiếp tục trị liệu có gia đình, tập ăn lại từng món. Dự kiến khoảng 3 tháng con ăn như cũ, thực tế mất khoảng 9 tháng: dịp giỗ đầu của ông con lại bớt ăn vài tuần, được can thiệp sớm nên không phải nhập viện lại. Tháng thứ 9 con 37,5 kg, ăn cơm trưa ở trường, đá banh lại, vẫn còn ngại tôm mực.",
+ "nhieu": [
+  "Bữa hải sản: dễ đóng khung thành 'đau dạ dày, lạnh bụng' hoặc 'dị ứng hải sản'; người cùng ăn cũng tiêu chảy, không mề đay, và đợt đó đã hết sau 3 ngày.",
+  "Tới bữa ăn tim đập nhanh, tay run: dễ nghĩ cường giáp; thật ra chỉ quanh bữa ăn, TSH bình thường.",
+  "Ông nội mất vì ung thư dạ dày, mẹ xin soi: dễ sa vào soi chụp mà không hỏi đứa trẻ đang sợ gì.",
+  "BMI 15,7 chưa thuộc mức gầy và SCOFF chỉ 1 điểm: dễ yên tâm sai."
+ ],
+ "bai_hoc_bien": [
+  "Trẻ sụt cân, ăn ít mà không sợ béo: nghĩ tới ARFID, hỏi 'con sợ điều gì khi ăn' (WHO ICD-11 CDDR 2024, 6B83).",
+  "Trẻ trai cũng bị rối loạn ăn uống và hay bị bỏ sót (SAHM 2022, Position 4).",
+  "Sụt cân nhanh và thay đổi so với đường tăng trưởng cũ quan trọng hơn một con số BMI (SAHM 2022, Bảng 3; NICE NG69 2017, 1.2.7, 1.2.8).",
+  "Lý do thật (sợ ung thư) không tự lộ: trẻ hợp tác vẫn cần được hỏi đúng câu.",
+  "Mỗi lần gặp lại phải hỏi an toàn: ý nghĩ tự hại có thể mới xuất hiện khi bệnh nặng lên.",
+  "Đã xử trí đúng vẫn có thể xấu đi; lời dặn quay lại cụ thể giúp gia đình đưa con đến kịp."
+ ],
+ "diem_nho": [
+  "ARFID (ICD-11 6B83): tránh né/hạn chế ăn gây sụt cân, thiếu chất, phụ thuộc bổ sung hoặc suy giảm chức năng; không do bận tâm cân nặng, vóc dáng; không do bệnh khác, thuốc hay thiếu thức ăn (WHO ICD-11 CDDR 2024, tr. 410–411). ICD-10: F98.2 (dưới 12 tuổi) hoặc F50.8 (bảng đối chiếu trong CDDR).",
+  "Nghi rối loạn ăn uống: chuyển ngay đến dịch vụ phù hợp tuổi (NICE NG69 2017, 1.2.10). Không dùng SCOFF đơn độc (1.2.5).",
+  "Nhập viện (SAHM 2022, Bảng 4, một yếu tố là đủ): ≤ 75% BMI trung vị; mất nước; rối loạn K, Na, phospho; ECG bất thường; mạch < 50 ngày, < 45 đêm; HA < 90/45; nhiệt < 35,6 °C; đứng dậy mạch tăng > 40 (dưới 19 tuổi) hoặc HA giảm > 20/10; chững tăng trưởng; thất bại ngoại trú; từ chối ăn cấp; ăn vô độ, nôn hay thanh lọc không kiểm soát; ngất, co giật, suy tim, viêm tụy; bệnh kèm như trầm cảm nặng, ý nghĩ tự sát.",
+  "NICE NG69 2017, 1.11.2–1.11.3: không dùng ngưỡng cân tuyệt đối; xét sụt > 1 kg/tuần, nhịp < 40, QT dài, xấu đi, gia đình có giữ an toàn được không.",
+  "Sụt cân kèm đau bụng ở trẻ: CTM, CRP, calprotectin phân, celiac; nội soi khi có dấu báo động khác (Thapar 2021, Bảng 2)."
+ ],
+ "nguon": [
+  "WHO – Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders (CDDR) 2024 – TL-0571 – 6B83 (tr. 410–414), bảng đối chiếu ICD-10.",
+  "NICE NG69 2017, Eating disorders: recognition and treatment – kho cũ tltk-10000-ca (Tâm thần cơ bản/Quốc tế) – 1.1.1–1.1.6, 1.2.1–1.2.10, 1.3.21, 1.3.24, 1.10.2–1.10.4, 1.11.1–1.11.11 (NICE NG69 không bao gồm ARFID).",
+  "BYT – QĐ 2058/QĐ-BYT 2020, rối loạn tâm thần thường gặp – TL-0443 – Bài 26 (mục 3.1, 3.2, 4.3).",
+  "BSG 2022 – Management of functional dyspepsia (Gut) – TL-0213 – phần ARFID, khuyến cáo FD nặng/kháng trị (dữ liệu người lớn).",
+  "ATA 2016 – cường giáp và các nguyên nhân nhiễm độc giáp – TL-0324 – mục B2.",
+  "USPSTF 2022 – sàng lọc rối loạn ăn uống – TL-0586. Morgan JF và cs., SCOFF, BMJ 1999 – TL-0601.",
+  "mhGAP guideline, WHO 2023 – TL-0573 – SUI1.",
+  "Nguồn bổ sung tự tìm: SAHM 2022, Medical management of restrictive eating disorders in adolescents and young adults, J Adolesc Health 2022;71:648-654 – https://pmc.ncbi.nlm.nih.gov/articles/PMC10864000/ (doi:10.1016/j.jadohealth.2022.08.006).",
+  "Nguồn bổ sung tự tìm: Thapar 2021 (tổng quan, không phải guideline), An update on the assessment and management of pediatric abdominal pain, Pediatric Health Med Ther 2021 – https://pmc.ncbi.nlm.nih.gov/articles/PMC8354769/ (doi:10.2147/PHMT.S287719).",
+  "Nguồn bổ sung tự tìm: ESPGHAN/NASPGHAN 2023 (công bố 2024), H. pylori ở trẻ em, chỉ đọc tóm tắt – https://doi.org/10.1002/jpn3.12314.",
+  "Nguồn bổ sung tự tìm: WHO Growth Reference 2007, BMI-for-age trẻ trai 5–19 tuổi (z-score) – https://cdn.who.int/media/docs/default-source/child-growth/growth-reference-5-19-years/bmi-for-age-(5-19-years)/bmifa-boys-5-19years-z.pdf"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (25/12/2026). Đọc TL-0571 (6B83); NICE NG69; TL-0443 Bài 26; TL-0213; TL-0324 B2; TL-0586; TL-0601; TL-0573 SUI1; bổ sung SAHM 2022, Thapar 2021, tóm tắt ESPGHAN/NASPGHAN 2023, bảng WHO 2007.",
+  "Thiếu tài liệu: chưa có guideline riêng điều trị ARFID ở trẻ; thuốc, liều vitamin, lượng và tốc độ nuôi ăn lại, mốc tái khám hằng tuần không có nguồn (đã ghi rõ); APA 2023 bản chữ trùng TL-0586 nên không dùng.",
+  "Mâu thuẫn mới: mốc nhịp chậm và ngưỡng cân để nhập viện (NICE NG69 với SAHM 2022) – xem TT-0363_mau_thuan.md.",
+  "Lượt 2 không gắn âm thanh tim vì tệp bình thường khoảng 60 l/p, mạch 46. Không dùng ảnh da. Cố ý không mô tả chi tiết cách hạn chế ăn hay con số năng lượng."
+ ]
+}
