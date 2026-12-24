@@ -1,0 +1,921 @@
+{
+ "ma_ca": "TM-0077",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-24)",
+ "benh": "TM_viem_ket_mac_vi_khuan_tre_mau_giao_dai_thao_duong_tip_1",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm kết mạc (virus/vi khuẩn/dị ứng)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm màng bồ đào",
+   "Glôcôm cấp",
+   "Viêm giác mạc"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu",
+  "thuoc_dang_dung": "Insulin đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm"
+ },
+ "benh_nhan": {
+  "ten": "Bùi Đăng Khoa",
+  "tuoi": 4,
+  "gioi": "Nam",
+  "nghe": "Trẻ mẫu giáo, lớp Chồi bán trú",
+  "can_nang": 16,
+  "chieu_cao": 103,
+  "xung_ho": "Mẹ xưng 'em', gọi bác sĩ là 'bác sĩ', gọi con là 'thằng Tí'. Bé nói câu ngắn, gọi bác sĩ là 'bác'.",
+  "tinh_cach": "Bé hiếu động, sợ vật đưa sát mắt, chịu hợp tác khi ngồi trong lòng mẹ và có hình dán. Mẹ 29 tuổi, công nhân may, thương con, đang rối vì công ty, trường và đường huyết của con; nói một mạch, chuyện nọ xọ chuyện kia.",
+  "kieu_nhieu": "Kể lể lộn xộn: trộn máy tính, anh họ, cô giáo, đường huyết, ca làm; mốc ngày nhảy lung tung. Chỉ rõ khi bác sĩ hỏi từng việc, xếp theo ngày rồi tóm tắt để mẹ xác nhận. Người trả lời chủ yếu là mẹ (nguoi_noi = nguoi_nha).",
+  "nguoi_nha": "Mẹ bé, chị Lê Thị Hạnh, 29 tuổi, đưa con đi một mình. Bà nội trông bé khi mẹ bận.",
+  "ten_nguoi_nha": "Mẹ bé (chị Hạnh)",
+  "ngoai_hinh": {
+   "da": "#eebd95",
+   "toc": "#1c1410",
+   "kieuToc": "tre",
+   "ao": "#8cc79a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#e3b08a",
+    "toc": "#231812",
+    "kieuToc": "bui",
+    "ao": "#9db4d6",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé 4 tuổi đỏ hai mắt, sáng dậy ghèn vàng dính chặt mi",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám đa khoa khu vực có đèn khe cầm tay, que fluorescein, máy thử đường huyết, que thử nước tiểu và xét nghiệm máu cơ bản; không có máy X-quang (cũng không có CT). Bệnh viện Nhi tỉnh, nơi theo dõi đái tháo đường cho bé, cách 45 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Bùi Đăng Khoa, 4 tuổi, mẹ bế đến vì đỏ mắt. Bé tỉnh, ngồi trong lòng mẹ, chốc chốc đưa tay dụi mắt; lông mi hai bên còn vệt ghèn khô. Sinh hiệu: nhiệt 37,0 °C, mạch 102 l/p, huyết áp 94/58 mmHg, nhịp thở 24 l/p, SpO₂ 99%, nặng 16 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi bé lên bệnh viện mắt tuyến tỉnh ngay là quá sớm: bé nhìn tốt, không đau, giác mạc sạch, chưa điều trị gì nên không có tiêu chí chuyển (AAO 2018, Provider and Setting, P146). Mẹ mất thêm một ngày, đưa con đang còn lây đi 45 km vào phòng chờ đông. Bữa ăn và mũi insulin của bé dễ lệch giờ, còn việc cần làm ngay (nhỏ thuốc, theo dõi đường huyết, giấy nghỉ) bị lùi lại.",
+    "nhap_vien": "Cho bé nằm viện chỉ vì có đái tháo đường là quá tay: bé ăn uống được, không nôn, không mất nước, ketone âm tính; trẻ có gia đình đã được học xử trí ngày ốm, không nôn, không mất nước nặng thì chăm tại nhà được khi có nhóm đái tháo đường hỗ trợ (ISPAD 2022, DKA). Riêng viêm kết mạc, nhập viện chỉ đặt ra cho lậu cầu nặng cần thuốc tiêm hoặc trẻ sơ sinh (AAO 2018, P146). Bé sợ, lệch nếp ăn – tiêm và dễ lây cho trẻ khác."
+   },
+   "loi_mo": "Bác sĩ ơi, thằng Tí đỏ mắt, mà chủ nhật nó ngồi ở nhà bà coi máy tính với anh nó cả buổi, sáng ra thì… à không, sáng thứ Hai, con mắt này dính tịt, rồi cô giáo không cho vô lớp, em đang tăng ca, mà còn cái vụ đường của nó nữa, hôm qua lại cao…",
+   "sinh_hieu": {
+    "mach": 102,
+    "ha": "94/58",
+    "nhiet": "37,0",
+    "nhip_tho": 24,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai mắt đỏ, sáng dậy ghèn vàng dính hai mi, phải thấm nước ấm mới mở được. Bé cứ đưa tay dụi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, tiết tố"
+    },
+    {
+     "id": "may_tinh",
+     "noi_dung": "Chủ nhật bé ở nhà bà, anh họ mở hoạt hình trên máy tính xách tay, bé coi gần hết buổi chiều, mỏi mắt nên dụi hoài. Mẹ nghĩ đỏ mắt là do coi máy tính.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Yếu tố khởi phát, giả thuyết của mẹ",
+     "nhieu": 1
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Sáng thứ Hai mắt phải đỏ, dính mi. Sáng thứ Ba mắt trái đỏ theo. Hôm nay thứ Tư, ngày thứ 3. Ghèn vàng, đặc và dính chứ không trong như nước; lau xong phải một lúc lâu mới đọng lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xếp theo ngày; mắt nào trước; tính chất ghèn"
+    },
+    {
+     "id": "dau_sang",
+     "noi_dung": "Bé không kêu đau mắt, chỉ nói 'dính dính, cộm'. Không nheo mắt khi ra nắng, vẫn nhận ra mặt người và đồ chơi ở xa. Không nhức đầu, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau, sợ sáng, thị lực, nôn"
+    },
+    {
+     "id": "ngua",
+     "noi_dung": "Không ngứa nhiều, không hắt hơi. Chưa từng hen, chàm, viêm mũi dị ứng, dị ứng thuốc. Không bị gì văng vào mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngứa, cơ địa dị ứng, chấn thương"
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Anh họ 6 tuổi ở nhà bà đỏ mắt có ghèn vàng từ thứ Sáu tuần trước; chủ nhật hai anh em ngồi sát nhau, dùng chung khăn lau mặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người đỏ mắt"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không sốt, không ho, không sổ mũi, không đau tai, chơi bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Triệu chứng kèm theo"
+    },
+    {
+     "id": "da_dung",
+     "noi_dung": "Ở nhà mới rửa nước muối sinh lý ngày 2 lần, chưa nhỏ thuốc nào. Bà bảo nhỏ lọ thuốc mắt của bà, mẹ chưa cho.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc, thứ đã nhỏ vào mắt"
+    },
+    {
+     "id": "dtd",
+     "noi_dung": "Bé đái tháo đường típ 1 từ lúc 2 tuổi rưỡi, khám ở khoa Nội tiết bệnh viện Nhi tỉnh, còn 3 tuần nữa tới hẹn. Tiêm bút: thuốc nền buổi tối, thuốc nhanh trước ba bữa, theo sổ. HbA1c hai tháng trước 7,4%. Không uống thuốc gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, insulin đang dùng"
+    },
+    {
+     "id": "duong_huyet",
+     "noi_dung": "Bình thường đường mao mạch 6–10 mmol/L; từ thứ Ba lên 11–15. Vẫn tiêm đủ, ăn gần như mọi ngày, tè nhiều hơn chút. Chưa thử ketone vì hết que. Không nôn, không đau bụng, không lơ mơ, không thở lạ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết, ketone, dấu nhiễm toan ceton"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Mẹ cần giấy chứng nhận nghỉ việc hưởng bảo hiểm xã hội để ở nhà chăm con: trường không nhận bé đang đỏ mắt, công ty may đòi giấy. Hôm qua (thứ Ba) mẹ đã nghỉ không giấy.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi mẹ làm việc gì, mấy hôm nay ai trông bé, mẹ còn cần bác sĩ giúp gì.",
+     "y": "Lý do thật đến khám"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi hình dán, môi ẩm, da véo mất nhanh, thở êm, không mùi ceton. Không vẻ nhiễm độc.",
+     "k": 1,
+     "hien": "Bé tỉnh, ngồi chơi trong lòng mẹ."
+    },
+    "mat": {
+     "a": "Thị lực: che từng mắt, bé gọi đúng tên hình nhỏ ở 3 m. Lông mi bám ghèn vàng khô, mi phù nhẹ. Kết mạc hai bên (phải hơn trái) cương tụ lan tỏa, phản ứng nhú ở sụn mi, không hột, không màng; tiết tố mủ nhầy vàng lượng vừa, lau rồi không trào lại ngay. Không cương tụ rìa; giác mạc trong; tiền phòng sạch; đồng tử tròn đều 3 mm, phản xạ ánh sáng tốt. Lật mi không thấy dị vật.",
+     "k": 1,
+     "hien": "Hai mắt đỏ, lông mi bám ghèn vàng; bé mở mắt được, nhìn theo hình dán."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Mẹ giữ bé, nhỏ fluorescein, soi ánh sáng xanh: giác mạc hai mắt không bắt màu, không chấm biểu mô, không hình cành cây, không ổ thâm nhiễm.",
+     "k": 1,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "nhan_ap": {
+     "a": "Không dùng nhãn áp kế khi đang viêm kết mạc cấp (AAO 2018, Prevention, P127). Sờ nhẹ qua mi: hai nhãn cầu mềm, bằng nhau, bé không đau.",
+     "k": 0,
+     "hien": "Sờ nhẹ hai nhãn cầu qua mi."
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch trước tai, dưới hàm. Da mi không đỏ căng, không lồi mắt, liếc đủ hướng không đau.",
+     "k": 0,
+     "hien": "Sờ vùng trước tai, dưới hàm; nhìn mi và vận nhãn."
+    },
+    "hong_tai_mui": {
+     "a": "Màng nhĩ hai bên sáng, không phồng; họng không đỏ; mũi không mủ.",
+     "k": 1,
+     "hien": "Soi tai, họng, mũi."
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau. Chỗ tiêm insulin ở bụng và đùi không sưng đỏ.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không phát ban, không bóng nước ở mi hay mặt, miệng không loét.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "13,9 mmol/L",
+     "n": "Trẻ dùng insulin đang nhiễm trùng: tăng theo dõi đường huyết (ADA 2026 mục 6, Intercurrent illness)."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Glucose 3+, ketone âm tính; bạch cầu, nitrit, protein âm tính.",
+     "n": "Người dùng insulin khi đang bệnh, nhất là đường huyết > 11,1 mmol/L, cần thử ketone; ketone máu tốt hơn nếu có (ADA 2026 mục 6, Hyperglycemic crises)."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "r": "Chưa có chỉ định.",
+     "n": "Cấy dành cho nghi nhiễm khuẩn sơ sinh, hoặc viêm mủ tái phát, nặng, mạn tính, không đáp ứng thuốc (AAO 2018, Diagnostic Tests, P120)."
+    },
+    "test_adeno": {
+     "v": "n",
+     "r": "Chưa có chỉ định.",
+     "n": "Tiết tố mủ, không hột, không hạch: ít hợp virus (AAO 2018, Bảng 1, P113)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Không sốt, không dấu toàn thân; chẩn đoán dựa vào hỏi và khám (AAO 2018, Diagnosis, P118–P120)."
+    },
+    "hba1c": {
+     "v": "n",
+     "r": "Kết quả 2 tháng trước ở bệnh viện Nhi: 7,4%.",
+     "n": "Không đổi xử trí mắt hôm nay."
+    },
+    "xq_xoang": {
+     "v": "n",
+     "r": "(Phòng khám không có X-quang.)",
+     "n": "Không có triệu chứng mũi xoang; không cần chuyển đi chụp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc cấp hai mắt do vi khuẩn (không do lậu cầu), mức nhẹ–vừa, ở trẻ đái tháo đường típ 1",
+     "ok": 1,
+     "n": "Mủ nhầy vàng dính mi, kết mạc cương tụ lan tỏa, một mắt rồi lan mắt kia, anh họ đỏ mắt có ghèn; giác mạc sạch, thị lực tốt (AAO 2018, Bảng 1, P115–P116)."
+    },
+    {
+     "t": "Viêm kết mạc do virus (adenovirus)",
+     "n": "Ít nghĩ: virus thường chảy nước, có hột sụn mi dưới, hạch trước tai (AAO 2018, Bảng 1, P113)."
+    },
+    {
+     "t": "Viêm kết mạc dị ứng hoặc mắt đỏ do coi máy tính lâu",
+     "n": "Không ngứa, không cơ địa dị ứng (QĐ 40/2015, Viêm kết mạc dị ứng cấp tính, mục 3a). Nhìn màn hình lâu có thể làm nặng khô mắt ở trẻ (AAO Dry Eye PPP 2023, Prevalence and Risk Factors, P15) nhưng không giải thích ghèn mủ."
+    },
+    {
+     "t": "Viêm kết mạc do lậu cầu",
+     "n": "Loại: không có mi phù nặng, mủ rất nhiều, hạch trước tai (AAO 2018, Bảng 1, P115)."
+    },
+    {
+     "t": "Viêm giác mạc",
+     "n": "Loại: không đau nhức, không sợ sáng, không cương tụ rìa, không ổ bắt màu fluorescein (QĐ 40/2015, Viêm loét giác mạc do vi khuẩn, mục 3a); không hình cành cây (Viêm giác mạc do herpes, mục 3a)."
+    },
+    {
+     "t": "Viêm màng bồ đào",
+     "n": "Loại: viêm kết mạc cấp không giảm thị lực, phản xạ đồng tử bình thường, không tủa sau giác mạc (QĐ 40/2015, Viêm màng bồ đào cấp tính ở trẻ em, mục 3d)."
+    },
+    {
+     "t": "Glôcôm cấp",
+     "n": "Loại: không đau nhức lan nửa đầu, không nôn, thị lực không giảm, đồng tử không giãn méo, giác mạc không phù (QĐ 40/2015, Glôcôm góc đóng nguyên phát, mục 3a)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhỏ kháng sinh phổ rộng cả hai mắt (tobramycin 0,3%) 5–7 ngày; HOẶC chưa nhỏ, lau mắt và tái khám sớm",
+     "v": "c",
+     "n": "Thể nhẹ tự khỏi ở người lớn; kháng sinh nhỏ giúp khỏi sớm, có thể giảm lây, cho đi học sớm; chọn dùng hay không tùy từng người (AAO 2018, Mild Bacterial, P144). Ở trẻ có thể tiến triển biến chứng (Bảng 1, P115) nên ca chọn nhỏ. QĐ 40/2015 (Viêm kết mạc cấp, mục 4b): rửa mắt và tra aminoglycosid hoặc fluoroquinolon; câu chống chỉ định fluoroquinolon dưới 16 tuổi nằm ở phần Toàn thân, ca vẫn ưu tiên aminoglycosid cho trẻ nhỏ."
+    },
+    {
+     "t": "Lau ghèn bằng NaCl 0,9% trước khi nhỏ; tập mẹ giữ bé và nhỏ, không để đầu lọ chạm mi",
+     "v": "c",
+     "n": "Rửa mắt nước muối sinh lý 0,9% (QĐ 40/2015, mục 4b). Lọ nhiều liều đã chạm mặt nhãn cầu thì bỏ (AAO 2018, Prevention, P126)."
+    },
+    {
+     "t": "Phòng lây: rửa tay xà phòng, khăn và gối riêng, không dụi; báo cô, tạm nghỉ lớp khi còn ghèn; nhắn nhà anh họ đi khám",
+     "v": "c",
+     "n": "Tư vấn là bắt buộc với viêm kết mạc lây; ngày đi học lại tùy tuổi, thể và mức độ bệnh (AAO 2018, Counseling, P147). Số ngày nghỉ cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kế hoạch ngày ốm: đo đường huyết dày hơn, thử ketone (nhất là khi đường > 11,1 mmol/L), không ngưng insulin nền kể cả khi ăn ít, báo bác sĩ nội tiết nhi để chỉnh liều",
+     "v": "c",
+     "n": "Bệnh cấp làm tăng nguy cơ cả tăng và hạ đường huyết (ADA 2026 mục 6, Intercurrent illness); đo ketone, không ngưng insulin nền (ADA 2026 mục 6, Hyperglycemic crises)."
+    },
+    {
+     "t": "Dặn dấu hiệu đi cấp cứu vì đường huyết: nôn nhiều, không uống được, đau bụng, thở nhanh sâu, lơ mơ, đường hoặc ketone không giảm sau tiêm",
+     "v": "c",
+     "n": "ADA 2026 mục 6; ISPAD 2022 (DKA, Clinical manifestations)."
+    },
+    {
+     "t": "Hỏi ra việc mẹ cần giấy và cấp giấy nghỉ việc hưởng BHXH để chăm con, tính từ hôm nay (không ghi lùi hôm qua), số ngày đúng tình trạng (ví dụ 3 ngày)",
+     "v": "c",
+     "n": "Giấy phù hợp tình trạng sức khỏe (TT 25/2025/TT-BYT, Điều 3); ngày bắt đầu nghỉ trùng ngày khám (hướng dẫn mẫu số 07). Chăm con dưới 7 tuổi ốm được hưởng (Luật BHXH 2024, Điều 42). Số 3 ngày do ca đặt."
+    },
+    {
+     "t": "Hẹn tái khám sau 3 ngày; quay lại ngay nếu đau mắt, sợ sáng, nhìn kém, mủ ra ào ạt, mi sưng đỏ, sốt",
+     "v": "c",
+     "n": "Chưa đỡ thì khám lại sau 3–4 ngày (AAO 2018, Bacterial, P145). Đau vừa–nặng, giảm thị lực, mủ nhiều, tổn thương giác mạc: chuyển bác sĩ mắt (P146)."
+    },
+    {
+     "t": "Khuyên giới hạn màn hình ở nhà",
+     "v": "a",
+     "n": "Trẻ 3–4 tuổi không quá 1 giờ/ngày ngồi xem màn hình (WHO 2019, nguồn bổ sung)."
+    },
+    {
+     "t": "Kê thuốc nhỏ phối hợp kháng sinh – corticoid, hoặc đồng ý dùng lọ của bà",
+     "v": "h",
+     "n": "Thuốc phối hợp kháng sinh – corticoid bị chống chỉ định trong viêm kết mạc cấp (AAO 2018, P149); tránh corticoid bừa (Treatment, P127)."
+    },
+    {
+     "t": "Kê kháng sinh uống cho viêm kết mạc này",
+     "v": "w",
+     "n": "Kháng sinh toàn thân chỉ cho lậu cầu, bạch hầu (QĐ 40/2015, Viêm kết mạc cấp, mục 4b)."
+    },
+    {
+     "t": "Kê fluoroquinolon uống hoặc tiêm",
+     "v": "h",
+     "n": "Chống chỉ định cho trẻ dưới 16 tuổi (QĐ 40/2015, mục 4b, phần Toàn thân)."
+    },
+    {
+     "t": "Dặn tạm ngưng insulin vì bé đang bệnh, sợ hạ đường huyết",
+     "v": "h",
+     "n": "Đang tiêm insulin tích cực không được ngưng insulin nền kể cả khi không ăn (ADA 2026 mục 6): dễ nhiễm toan ceton."
+    },
+    {
+     "t": "Cho kháng histamin uống vì nghĩ dị ứng do máy tính",
+     "v": "w",
+     "n": "Không có triệu chứng dị ứng; kháng histamin uống có thể gây hoặc làm nặng khô mắt (AAO 2018, Allergic, P128)."
+    },
+    {
+     "t": "Chuyển bệnh viện mắt hoặc cho nhập viện ngay",
+     "v": "w",
+     "n": "Không có tiêu chí chuyển hay nhập viện (AAO 2018, Provider and Setting, P146)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp hai mắt do vi khuẩn không lậu cầu, nhẹ–vừa, ngày thứ 3 (mắt phải trước), chưa tổn thương giác mạc",
+     "Đái tháo đường típ 1 đang tiêm insulin, đường huyết tăng khi đang bệnh, chưa có ketone niệu, chưa có dấu nhiễm toan ceton",
+     "Đã loại trừ viêm giác mạc, viêm màng bồ đào, glôcôm cấp",
+     "Nhiễu: coi máy tính lâu. Nhu cầu thật: giấy nghỉ việc chăm con"
+    ],
+    "phan_tich_chan_doan": [
+     "Với người kể lộn xộn: nghe hết câu đầu, rồi dẫn lại theo trình tự 'hôm nào bắt đầu, mắt nào trước, ghèn ra sao, đau – chói – mờ không, ai trong nhà bị, đã nhỏ gì, bệnh nền và thuốc', cuối cùng tóm tắt cho mẹ sửa.",
+     "Thứ tự: hỏi (AAO 2018, History, P118) → khám thị lực, mi, kết mạc, giác mạc, đồng tử, hạch trước tai (Physical Examination, P119–P120) → tai, họng vì trẻ hay kèm viêm tai giữa, xoang, họng (Bảng 1, P116) → đường huyết, ketone → chẩn đoán → xử trí.",
+     "Nghĩ vi khuẩn vì mủ nhầy vàng dính mi, có thể một hoặc hai mắt (AAO 2018, Bảng 1, P115), có nguồn lây ở trẻ. Phản ứng nhú, không hột, không hạch trước tai nghiêng khỏi virus (P113).",
+     "Ba bệnh phải loại đều làm đau, giảm thị lực hoặc đổi giác mạc, đồng tử; bé không có dấu nào (QĐ 40/2015, các bài tương ứng, mục 3). Trẻ nhỏ ít kể được đau nên phải hỏi hành vi: nheo mắt, tránh đèn, khóc đêm.",
+     "Máy tính là chuyện có thật nhưng không gây mủ. Nó chỉ làm bé dụi mắt nhiều hơn (suy luận của ca).",
+     "Đừng quên bệnh nền: mẹ lo mắt nhưng đường huyết 13,9 mmol/L mới là thứ có thể xấu nhanh (ADA 2026 mục 6)."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh nhỏ mắt: AAO 2018 coi thể nhẹ dùng hay không đều được (P144), không thuốc nào hơn thuốc nào; QĐ 40/2015 (mục 4b) tra aminoglycosid hoặc fluoroquinolon. Ca chọn tobramycin vì bé nhỏ, có nguồn lây, mẹ cần bé sớm đi học.",
+     "Tra 15–30 phút/lần trong QĐ 40/2015 là cho những ngày đầu bệnh diễn biến nhanh, nhiều mủ; ca này nhẹ–vừa, theo liều trên nhãn thuốc (DailyMed, nguồn bổ sung).",
+     "Đái tháo đường có bị tính là 'suy giảm miễn dịch' trong tiêu chí chuyển của AAO hay không: không có trong tài liệu đã tải. Bé ổn nên theo dõi sát tại chỗ, hẹn ngắn.",
+     "Không corticoid, không kháng sinh uống, không ngưng insulin, không chuyển tuyến.",
+     "Giấy nghỉ: hỏi ra sớm thì mẹ bớt rối và nghe được hướng dẫn. Cấp đúng ngày khám; hôm qua không ghi lùi (TT 25/2025/TT-BYT, mẫu số 07)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tobramycin nhỏ mắt",
+      "ham_luong": "dung dịch 0,3%",
+      "lieu": "1–2 giọt mỗi mắt, mỗi 4 giờ (ca: trong lúc bé thức)",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Sau khi lau ghèn",
+      "so_ngay": "5–7 ngày (AAO 2018, P144)",
+      "ghi_chu": "Liều nhãn thuốc cho thể nhẹ–vừa, dùng được từ 2 tháng tuổi (DailyMed, nguồn bổ sung). Theo dõi ngứa mi, sưng mi, đỏ tăng."
+     },
+     {
+      "thuoc": "Natri clorid",
+      "ham_luong": "0,9%",
+      "lieu": "Thấm bông lau từ trong ra ngoài, mỗi mắt một bông",
+      "duong": "Rửa, lau mắt",
+      "thoi_diem": "Sáng dậy và trước mỗi lần nhỏ",
+      "so_ngay": "Đến khi hết ghèn",
+      "ghi_chu": "QĐ 40/2015, Viêm kết mạc cấp, mục 4b."
+     },
+     {
+      "thuoc": "Insulin (đang dùng)",
+      "ham_luong": "theo sổ của khoa Nội tiết nhi",
+      "lieu": "Giữ insulin nền; liều trước ăn và liều chỉnh theo kế hoạch của bác sĩ nội tiết",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Như cũ",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Không tự ngưng insulin nền (ADA 2026 mục 6); ca không đổi liều."
+     }
+    ],
+    "dan_do": [
+     "Lau sạch ghèn rồi mới nhỏ. Đầu lọ không chạm mi, không chạm tay. Lọ này chỉ cho bé.",
+     "Rửa tay cho bé và người chăm bằng xà phòng; khăn mặt, gối riêng; không cho dụi mắt; chưa đi học khi còn ghèn (AAO 2018, Counseling, P147).",
+     "Đo đường huyết trước mỗi bữa, trước khi ngủ, thêm một lần giữa đêm (tần suất do ca đặt). Đang ốm thì thử ketone, nhất là khi đường trên 11,1 mmol/L (ADA 2026 mục 6). Ketone dương tính hoặc đường cứ cao: gọi bác sĩ nội tiết nhi ngay.",
+     "Đi cấp cứu nếu bé nôn nhiều, không uống được, đau bụng, thở nhanh sâu, lơ mơ (ISPAD 2022, DKA).",
+     "Đến ngay nếu bé kêu đau mắt, sợ sáng, nhìn kém, mủ ra liên tục, mi sưng đỏ hoặc sốt (AAO 2018, P146).",
+     "Hẹn 3 ngày nữa khám lại, mang theo lọ thuốc và sổ đường huyết (mốc theo AAO 2018, P145)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Tái khám theo hẹn, ngày bệnh thứ 6. Mẹ dắt bé vào, mang theo lọ thuốc và sổ đường huyết. Bé tỉnh, chạy quanh ghế, thỉnh thoảng dụi mắt trái. Sinh hiệu: nhiệt 36,8 °C, mạch 100 l/p, huyết áp 92/58 mmHg, nhịp thở 24 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển bệnh viện mắt chỉ vì ba ngày chưa khỏi hẳn là sớm: bé đang đỡ, giác mạc sạch, không đau, không phải 'không đáp ứng' (AAO 2018, P146). Đủ đợt 7 ngày thì vi khuẩn sạch trong khoảng 5 ngày (số liệu người lớn, AAO 2018, P124), nên mới nhỏ ba ngày mà còn ghèn là chưa tới hạn. Mẹ lại đi 45 km, bé trễ bữa trễ mũi, còn chỗ làm chậm khỏi ở nhà không được sửa."
+   },
+   "loi_mo": "Bác sĩ, đỡ mà chưa hết á. Con mắt này thì trắng rồi, con kia sáng còn dính, hôm qua em chạy lên công ty nộp giấy, bà trông, em cũng không rõ, mà đường thì xuống rồi, hay bác sĩ cho lọ nào mạnh mạnh đi, thứ Hai trường hỏi nữa…",
+   "sinh_hieu": {
+    "mach": 100,
+    "ha": "92/58",
+    "nhiet": "36,8",
+    "nhip_tho": 24,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_mot_phan",
+     "noi_dung": "Mắt phải gần hết ghèn, bớt đỏ nhiều. Mắt trái còn đỏ, sáng dậy còn dính mi nhưng mở được không cần thấm lâu. Ghèn ít hơn hôm đầu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ tới đâu, từng mắt"
+    },
+    {
+     "id": "nho_thuoc",
+     "noi_dung": "Thứ Tư, thứ Năm mẹ nhỏ 4–5 lần/ngày. Hôm qua mẹ đi vắng, bà nhỏ được 2 lần, không lau ghèn trước, đầu lọ quệt vào lông mi. Bé giãy, giọt hay chảy ra ngoài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số lần nhỏ thật, ai nhỏ, kỹ thuật"
+    },
+    {
+     "id": "thuoc_ba",
+     "noi_dung": "Hôm qua thấy mắt trái còn đỏ, bà nhỏ thêm một lần lọ thuốc của bà còn từ đợt mổ đục thủy tinh thể; vỏ ghi tobramycin và dexamethason.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi có ai nhỏ, tra thêm thứ gì khác vào mắt bé không, nhất là lúc mẹ đi vắng.",
+     "y": "Thuốc khác đã vào mắt bé"
+    },
+    {
+     "id": "dau_sang2",
+     "noi_dung": "Không đau, không sợ sáng, nhìn bình thường, mi không sưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cờ đỏ mắt"
+    },
+    {
+     "id": "toan_than2",
+     "noi_dung": "Không sốt, không đau tai, ăn ngủ bình thường. Người nhà chưa ai đỏ mắt thêm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "duong2",
+     "noi_dung": "Sổ ghi đường 8–11 mmol/L, ketone niệu âm tính (mẹ đã mua que). Tiêm đủ, đã gọi khoa Nội tiết, được dặn giữ liều và báo lại nếu trên 14.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết, ketone, insulin"
+    },
+    {
+     "id": "giay2",
+     "noi_dung": "Công ty đã nhận giấy 3 ngày. Trường chưa nhận bé còn ghèn; mẹ cần ở nhà thêm vài hôm và xin giấy tiếp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhu cầu giấy nghỉ",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi bình thường, không mất nước, thở êm.",
+     "k": 0,
+     "hien": "Bé tỉnh, chạy chơi."
+    },
+    "mat": {
+     "a": "Che từng mắt, bé gọi đúng hình ở 3 m. Mắt phải: kết mạc còn hồng nhẹ, ít vảy khô ở chân mi. Mắt trái: cương tụ mức nhẹ–vừa, còn ít tiết tố mủ nhầy. Mi không sưng; không cương tụ rìa; giác mạc trong; tiền phòng sạch; đồng tử tròn đều, phản xạ tốt. Lật mi trái không dị vật, không màng.",
+     "k": 1,
+     "hien": "Mắt phải hơi hồng; mắt trái còn đỏ, có ít ghèn ở góc trong."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Giác mạc hai mắt không bắt màu, không chấm biểu mô, không ổ thâm nhiễm.",
+     "k": 1,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "dau_mat_co": {
+     "a": "Không hạch trước tai; da quanh mắt không đỏ, không viêm da.",
+     "k": 0,
+     "hien": "Sờ vùng trước tai; nhìn da quanh mắt."
+    },
+    "hong_tai_mui": {
+     "a": "Tai, họng, mũi bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "10,4 mmol/L",
+     "n": "Vẫn đang bệnh, tiếp tục theo dõi (ADA 2026 mục 6)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose 1+, ketone âm tính.",
+     "n": "Sổ nhà đã ghi ketone âm tính, đường dưới 11,1 (ADA 2026 mục 6); thử lại cũng được."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "r": "Chưa có chỉ định.",
+     "n": "Đang đỡ; cấy khi mủ tái phát, nặng, mạn hoặc không đáp ứng (AAO 2018, P120)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc vi khuẩn hai mắt đang đỡ một phần, chậm do nhỏ thuốc chưa đủ, chưa đúng; chưa biến chứng giác mạc",
+     "ok": 1,
+     "n": "Mắt phải gần khỏi, trái đỡ; hôm qua nhỏ thưa, đầu lọ chạm mi. Chưa hết đợt 7 ngày (AAO 2018, P124)."
+    },
+    {
+     "t": "Thất bại điều trị hoặc vi khuẩn kháng thuốc",
+     "n": "Chưa: đang đỡ rõ. Nhiễm tụ cầu kháng methicillin được nhắc ở thể vừa–nặng (AAO 2018, P144)."
+    },
+    {
+     "t": "Kích ứng hoặc dị ứng do thuốc nhỏ",
+     "n": "Chưa nghĩ: không ngứa mi, sưng mi (tác dụng phụ ghi trên nhãn tobramycin, DailyMed)."
+    },
+    {
+     "t": "Viêm giác mạc",
+     "n": "Loại: không đau, không sợ sáng, fluorescein âm tính (QĐ 40/2015, Viêm loét giác mạc do vi khuẩn, mục 3a)."
+    },
+    {
+     "t": "Viêm màng bồ đào",
+     "n": "Loại: thị lực tốt, đồng tử phản xạ bình thường, không cương tụ rìa (QĐ 40/2015, Viêm màng bồ đào cấp tính ở trẻ em, mục 3)."
+    },
+    {
+     "t": "Glôcôm cấp",
+     "n": "Loại: không đau, không nôn, đồng tử bình thường, giác mạc trong (QĐ 40/2015, Glôcôm góc đóng nguyên phát, mục 3a)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giữ tobramycin, nhỏ đúng lịch cho đủ 7 ngày; không đổi thuốc",
+     "v": "c",
+     "n": "Đợt 5–7 ngày, không kháng sinh nhỏ nào hơn hẳn (AAO 2018, Mild Bacterial, P144)."
+    },
+    {
+     "t": "Lau ghèn trước khi nhỏ, tập lại cho cả bà; bỏ lọ đã chạm mi, thay lọ mới",
+     "v": "c",
+     "n": "Rửa nước muối (QĐ 40/2015, mục 4b). AAO 2018 (P126) nói bỏ lọ đã chạm bề mặt mắt; quệt lông mi cũng coi là nhiễm bẩn (suy luận của ca)."
+    },
+    {
+     "t": "Ngưng hẳn lọ có dexamethason của bà; giải thích không dùng thuốc mắt của người khác",
+     "v": "c",
+     "n": "Thuốc phối hợp kháng sinh – corticoid bị chống chỉ định trong viêm kết mạc cấp (AAO 2018, P149). Mới một lần, giác mạc sạch nên chỉ cần ngưng và theo dõi (suy luận của ca)."
+    },
+    {
+     "t": "Tiếp tục theo dõi đường huyết, ketone; giữ insulin theo dặn của khoa Nội tiết",
+     "v": "c",
+     "n": "ADA 2026 mục 6."
+    },
+    {
+     "t": "Cấp giấy nghỉ việc chăm con đợt mới, bắt đầu từ hôm nay, số ngày theo tình trạng (ví dụ 3 ngày làm việc)",
+     "v": "c",
+     "n": "Ngày bắt đầu nghỉ trùng ngày khám (TT 25/2025/TT-BYT, mẫu số 07). Con 3 đến dưới 7 tuổi: tối đa 15 ngày làm việc/năm cho mỗi con (Luật BHXH 2024, Điều 44)."
+    },
+    {
+     "t": "Hẹn khám lại sau 5 ngày, khi xong thuốc; đau, chói, nhìn kém, mủ tăng thì đến ngay",
+     "v": "c",
+     "n": "Không đỡ hoặc xấu đi là lý do chuyển bác sĩ mắt (AAO 2018, P146). Mốc 5 ngày do ca đặt."
+    },
+    {
+     "t": "Ghi giấy cho trường: đang điều trị, đi học lại khi hết ghèn",
+     "v": "a",
+     "n": "Ngày đi học lại tùy tuổi, thể, mức độ (AAO 2018, Counseling, P147)."
+    },
+    {
+     "t": "Đổi hoặc thêm kháng sinh nhỏ 'mạnh hơn' dù đang đỡ",
+     "v": "w",
+     "n": "Không bằng chứng thuốc nào ưu việt; dùng kháng sinh bừa có thể gây độc (AAO 2018, Treatment, P127)."
+    },
+    {
+     "t": "Đồng ý cho nhỏ tiếp lọ kháng sinh – corticoid của bà vì 'đỏ cho mau hết'",
+     "v": "h",
+     "n": "Chống chỉ định trong viêm kết mạc cấp (AAO 2018, P149)."
+    },
+    {
+     "t": "Đổi sang fluoroquinolon uống",
+     "v": "h",
+     "n": "Chống chỉ định dưới 16 tuổi (QĐ 40/2015, mục 4b, Toàn thân)."
+    },
+    {
+     "t": "Chuyển bệnh viện mắt vì chưa khỏi hẳn",
+     "v": "w",
+     "n": "Đang đáp ứng, không đạt tiêu chí chuyển (AAO 2018, P146)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do vi khuẩn hai mắt, ngày 6, đỡ một phần",
+     "Chậm đỡ do nhỏ thiếu lần, không lau trước, đầu lọ chạm mi; có một lần dính thuốc nhỏ chứa corticoid",
+     "Đái tháo đường típ 1, đường huyết đang về, ketone âm tính",
+     "Vẫn loại trừ viêm giác mạc, viêm màng bồ đào, glôcôm cấp"
+    ],
+    "phan_tich_chan_doan": [
+     "'Đỡ một phần' thì hỏi ba việc: đỡ chỗ nào; thuốc vào mắt thật bao nhiêu lần; có gì khác vào mắt. Sau đó mới nghĩ sai chẩn đoán hay kháng thuốc.",
+     "Khám lại đủ thị lực, giác mạc, đồng tử, hạch: bệnh giác mạc hay màng bồ đào có thể lộ muộn hơn viêm kết mạc.",
+     "Ở người lớn, đủ đợt 7 ngày thì vi khuẩn sạch trong khoảng 5 ngày (AAO 2018, P124); còn ít ghèn ở ngày thuốc thứ 3–4 chưa phải thất bại. Số liệu riêng cho trẻ 4 tuổi: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa cách nhỏ quan trọng hơn đổi thuốc (AAO 2018, P144: không thuốc nào hơn hẳn).",
+     "Chuyện thuốc của bà: nói nhẹ, không trách. Một lần nhỏ, giác mạc còn nguyên; cái cần là ngưng và cất lọ đó đi.",
+     "Cấy chỉ đặt ra khi không đáp ứng hoặc mủ tái phát, nặng, mạn (AAO 2018, P120).",
+     "Giấy nghỉ đợt hai cũng ghi từ ngày khám (TT 25/2025/TT-BYT)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tobramycin nhỏ mắt (lọ mới)",
+      "ham_luong": "dung dịch 0,3%",
+      "lieu": "1–2 giọt mỗi mắt, mỗi 4 giờ (ca: trong lúc bé thức)",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Sau khi lau ghèn",
+      "so_ngay": "Cho đủ 7 ngày tính từ lọ đầu",
+      "ghi_chu": "AAO 2018, P144 (5–7 ngày); liều nhãn thuốc (DailyMed, nguồn bổ sung)."
+     },
+     {
+      "thuoc": "Natri clorid",
+      "ham_luong": "0,9%",
+      "lieu": "Lau mỗi mắt một bông",
+      "duong": "Rửa, lau mắt",
+      "thoi_diem": "Trước mỗi lần nhỏ",
+      "so_ngay": "Đến khi hết ghèn",
+      "ghi_chu": "QĐ 40/2015, mục 4b."
+     },
+     {
+      "thuoc": "Thuốc nhỏ tobramycin – dexamethason của bà",
+      "ham_luong": "không rõ",
+      "lieu": "NGƯNG",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Không dùng nữa",
+      "ghi_chu": "AAO 2018, P149."
+     },
+     {
+      "thuoc": "Insulin (đang dùng)",
+      "ham_luong": "theo sổ của khoa Nội tiết nhi",
+      "lieu": "Giữ theo dặn của khoa Nội tiết",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Như cũ",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "ADA 2026 mục 6."
+     }
+    ],
+    "dan_do": [
+     "Người nào nhỏ cũng làm đúng ba bước: rửa tay, lau ghèn, nhỏ không chạm đầu lọ. Đánh dấu giờ đã nhỏ lên giấy dán tủ.",
+     "Cất hẳn lọ thuốc của bà; không nhỏ sữa, lá hay thuốc còn dư (dặn thận trọng của ca).",
+     "Tiếp tục khăn riêng, rửa tay, chưa đi học khi còn ghèn.",
+     "Ghi đường huyết; còn bệnh mà đường trên 11,1 mmol/L thì thử ketone (ADA 2026 mục 6).",
+     "Đến ngay nếu đau, chói, nhìn kém, mủ tăng, mi sưng (AAO 2018, P146). Không thì 5 ngày nữa khám lại."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau thêm 5 ngày",
+   "tiep_don": "Tái khám theo hẹn, ngày bệnh thứ 11. Bé tự leo lên ghế, hai mắt mở to, không dụi. Sinh hiệu: nhiệt 36,7 °C, mạch 98 l/p, huyết áp 94/60 mmHg, nhịp thở 24 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi bé lên bệnh viện mắt 'cho chắc' là thừa: hai mắt đã hết triệu chứng, giác mạc sạch, không còn tiêu chí nào (AAO 2018, P146). Gia đình tốn một ngày đi 45 km, bé nghỉ thêm buổi học, mẹ thêm một ngày không lương, còn lịch khám nội tiết sắp tới mới là buổi cần đi."
+   },
+   "loi_mo": "Hết rồi bác sĩ ơi, hết từ bữa đầu tuần, à thứ Ba, lọ thuốc còn nửa em để dành, mà trường đòi giấy, công ty cũng đòi, hôm qua em lại nghỉ, với lại nó coi điện thoại quá chừng, đường thì ổn…",
+   "sinh_hieu": {
+    "mach": 98,
+    "ha": "94/60",
+    "nhiet": "36,7",
+    "nhip_tho": 24,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het",
+     "noi_dung": "Ba ngày nay sáng dậy không còn ghèn, hai mắt trắng. Đã nhỏ đủ 7 ngày, ngưng từ thứ Tư. Không đau, không chói, nhìn bình thường, không dụi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng đã hết, đủ đợt thuốc"
+    },
+    {
+     "id": "duong3",
+     "noi_dung": "Đường 6–9 mmol/L như trước khi bệnh, ketone âm tính, ăn chơi bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết về nền chưa"
+    },
+    {
+     "id": "lo_du",
+     "noi_dung": "Lọ kháng sinh còn nửa, mẹ định cất để lần sau đỏ mắt thì nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc còn dư"
+    },
+    {
+     "id": "man_hinh",
+     "noi_dung": "Ở nhà mấy hôm, bé coi điện thoại 3–4 giờ/ngày.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thời gian màn hình",
+     "nhieu": 1
+    },
+    {
+     "id": "truong",
+     "noi_dung": "Trường chỉ nhận lại khi có giấy bác sĩ. Cô giáo chưa biết rõ cách xử trí khi bé hạ đường huyết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đi học lại, đường huyết ở trường"
+    },
+    {
+     "id": "xin_lui",
+     "noi_dung": "Giấy đợt hai tính đến hết thứ Ba. Thứ Tư mẹ tự nghỉ thêm vì trường chưa nhận bé; mẹ xin bác sĩ ghi giấy lùi từ thứ Tư để công ty khỏi trừ.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi mẹ cần giấy gì, cho ngày nào; công ty tính ngày nghỉ ra sao.",
+     "y": "Lý do thật lần này"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, hiếu động, không mất nước.",
+     "k": 0,
+     "hien": "Bé tỉnh, hiếu động."
+    },
+    "mat": {
+     "a": "Che từng mắt, bé gọi đúng hình ở 3 m. Mi không ghèn; kết mạc hai bên không cương tụ, không tiết tố; giác mạc trong; đồng tử tròn đều, phản xạ tốt.",
+     "k": 1,
+     "hien": "Hai mắt trắng, không ghèn."
+    },
+    "giac_mac_fluorescein": {
+     "a": "Giác mạc hai mắt không bắt màu.",
+     "k": 0,
+     "hien": "Soi giác mạc hai mắt sau nhỏ fluorescein."
+    },
+    "dau_mat_co": {
+     "a": "Không hạch trước tai, mi không sưng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "7,4 mmol/L",
+     "n": "Xác nhận đã về nền sau đợt bệnh (ADA 2026 mục 6)."
+    },
+    "que_nt": {
+     "v": "n",
+     "r": "Ketone âm tính.",
+     "n": "Đã hết bệnh cấp, đường dưới 11,1 mmol/L, không triệu chứng (ADA 2026 mục 6)."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Đã hết triệu chứng (AAO 2018, P120)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm kết mạc vi khuẩn hai mắt đã khỏi, không di chứng; đái tháo đường típ 1 trở về mức nền",
+     "ok": 1,
+     "n": "Hết ghèn, kết mạc trắng, giác mạc trong, thị lực tốt sau đủ đợt 7 ngày (AAO 2018, P144)."
+    },
+    {
+     "t": "Viêm giác mạc (biến chứng muộn)",
+     "n": "Loại: không đau, không chói, giác mạc trong, fluorescein âm tính (QĐ 40/2015, Viêm loét giác mạc do vi khuẩn, mục 3a)."
+    },
+    {
+     "t": "Viêm màng bồ đào",
+     "n": "Loại: thị lực, đồng tử bình thường, không cương tụ rìa (QĐ 40/2015, Viêm màng bồ đào cấp tính ở trẻ em, mục 3d)."
+    },
+    {
+     "t": "Glôcôm cấp",
+     "n": "Loại: không đau, không nôn, đồng tử và giác mạc bình thường (QĐ 40/2015, Glôcôm góc đóng nguyên phát, mục 3a)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kết thúc điều trị; bỏ lọ kháng sinh còn dư, không để dành hay dùng cho người khác",
+     "v": "c",
+     "n": "Đã đủ đợt 5–7 ngày; tránh dùng kháng sinh nhỏ bừa (AAO 2018, Mild Bacterial, P144; Treatment, P127)."
+    },
+    {
+     "t": "Viết giấy xác nhận khám cho trường: hết triệu chứng, đi học lại được từ hôm nay",
+     "v": "c",
+     "n": "Ngày đi học lại tùy tuổi, thể, mức độ (AAO 2018, P147). Mẫu giấy cho trường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không ghi lùi giấy nghỉ; nói rõ lý do, gợi ý mẹ dùng phép hoặc thỏa thuận với công ty cho ngày thứ Tư",
+     "v": "c",
+     "n": "Ngày bắt đầu nghỉ phải trùng ngày khám; hôm nay bé đã khỏi, đi học được nên không cấp đợt mới (TT 25/2025/TT-BYT, Điều 3, mẫu số 07)."
+    },
+    {
+     "t": "Đưa kế hoạch đường huyết cho cô giáo: giờ đo, giờ ăn, dấu hạ đường huyết, số gọi mẹ; nhắc hẹn khoa Nội tiết nhi",
+     "v": "c",
+     "n": "Cần đánh giá nhu cầu và tập huấn cho người chăm trẻ ở trường (ADA 2026 mục 14, Children and Adolescents)."
+    },
+    {
+     "t": "Dặn khi nào khám lại: đỏ, ghèn trở lại; đau, chói, nhìn kém thì đi ngay",
+     "v": "c",
+     "n": "Tái phát, đau, giảm thị lực là lý do chuyển bác sĩ mắt (AAO 2018, P146)."
+    },
+    {
+     "t": "Bàn với mẹ giảm điện thoại, máy tính; cho chơi vận động",
+     "v": "a",
+     "n": "Trẻ 3–4 tuổi không quá 1 giờ/ngày (WHO 2019, nguồn bổ sung)."
+    },
+    {
+     "t": "Ghi lùi giấy nghỉ từ thứ Tư cho tiện",
+     "v": "w",
+     "n": "Trái hướng dẫn ghi mẫu số 07: ngày bắt đầu nghỉ trùng ngày khám (TT 25/2025/TT-BYT)."
+    },
+    {
+     "t": "Nhỏ thêm kháng sinh một tuần 'cho chắc'",
+     "v": "w",
+     "n": "Đợt thường dùng 5–7 ngày; kháng sinh nhỏ bừa có thể gây độc (AAO 2018, P144, P127)."
+    },
+    {
+     "t": "Chuyển bệnh viện mắt kiểm tra cho chắc",
+     "v": "w",
+     "n": "Không có tiêu chí chuyển (AAO 2018, P146)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm kết mạc cấp do vi khuẩn hai mắt đã khỏi sau đủ đợt tobramycin, không tổn thương giác mạc",
+     "Đái tháo đường típ 1, đường huyết về mức nền",
+     "Vấn đề còn lại: giấy cho trường, giấy nghỉ ngày thứ Tư, thuốc dư, màn hình"
+    ],
+    "phan_tich_chan_doan": [
+     "Khỏi là khi hết cả triệu chứng lẫn dấu hiệu: hỏi ghèn buổi sáng, đau, chói, nhìn; khám thị lực, kết mạc, giác mạc, đồng tử.",
+     "Đường huyết về nền cùng lúc mắt khỏi, hợp với tăng do đợt bệnh (ADA 2026 mục 6)."
+    ],
+    "phan_tich_xu_tri": [
+     "Câu khó nhất hôm nay không phải ở mắt: mẹ xin ghi lùi. Từ chối rõ, giữ thái độ giúp: giấy xác nhận khám đúng ngày, gợi ý cách tính ngày thứ Tư.",
+     "Quỹ nghỉ chăm con 3 đến dưới 7 tuổi tối đa 15 ngày làm việc/năm cho mỗi con; cha mẹ cùng đóng bảo hiểm bắt buộc thì mỗi người được hưởng (Luật BHXH 2024, Điều 44). Nhắc mẹ để dành cho các đợt ốm khác.",
+     "Không cần hẹn khám mắt thêm; giữ lịch nội tiết."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tobramycin nhỏ mắt",
+      "ham_luong": "dung dịch 0,3%",
+      "lieu": "NGƯNG, đã đủ 7 ngày",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "—",
+      "so_ngay": "Bỏ lọ dư",
+      "ghi_chu": "AAO 2018, P144."
+     },
+     {
+      "thuoc": "Insulin (đang dùng)",
+      "ham_luong": "theo sổ của khoa Nội tiết nhi",
+      "lieu": "Giữ nguyên",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Như cũ",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Theo khoa Nội tiết nhi; không đổi liều."
+     }
+    ],
+    "dan_do": [
+     "Bé đi học lại được từ hôm nay. Đưa cô giáo tờ ghi giờ đo đường, giờ ăn, dấu hạ đường huyết và số điện thoại của mẹ.",
+     "Bỏ lọ thuốc dư. Lần sau đỏ mắt thì khám, không tự nhỏ.",
+     "Rửa tay, khăn riêng giữ thành nếp.",
+     "Điện thoại, máy tính dưới 1 giờ mỗi ngày, càng ít càng tốt (WHO 2019).",
+     "Khám lại nếu đỏ, ghèn trở lại; đi ngay nếu đau, chói, nhìn kém (AAO 2018, P146). Giữ hẹn khoa Nội tiết nhi."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé đi học lại ngay trong ngày, hai mắt không đỏ lại. Đường huyết ở mức 6–9 mmol/L, hai tuần sau khám khoa Nội tiết nhi đúng hẹn. Mẹ nộp hai giấy nghỉ ghi đúng ngày khám, ngày thứ Tư xin công ty tính vào phép. Bà cất lọ thuốc cũ, cả nhà dùng khăn mặt riêng. Ổn định, khỏi bệnh.",
+ "nhieu": [
+  "Mẹ kể lộn xộn, trộn năm chuyện; mốc ngày chỉ rõ khi hỏi theo trình tự.",
+  "Coi máy tính cả buổi: có thật, dễ kéo sang 'mỏi mắt, dị ứng', nhưng không giải thích được ghèn mủ.",
+  "Đường huyết tăng làm mẹ và bác sĩ dễ tách làm hai chuyện hoặc hoảng; đúng là xử trí song song.",
+  "Lượt 2 mẹ xin 'lọ mạnh hơn' trong khi vấn đề là cách nhỏ và lọ thuốc của bà."
+ ],
+ "bai_hoc_bien": [
+  "Mẫu giáo: hỏi nguồn lây trong nhà, lớp; trẻ ít kể đau, chói nên hỏi hành vi và khám thị lực bằng hình.",
+  "Đang dùng insulin: một đợt nhiễm trùng nhẹ ở mắt cũng cần kế hoạch đường huyết, ketone.",
+  "Kể lể lộn xộn: cho kể, rồi dẫn theo trình tự và tóm tắt lại.",
+  "Đỡ một phần: kiểm cách dùng thuốc trước khi đổi thuốc.",
+  "Không có X-quang: viêm kết mạc chẩn đoán bằng hỏi, khám, đèn soi và fluorescein; không cần phim.",
+  "Sau ngồi máy tính lâu: ghi nhận, giáo dục màn hình, không để nó thành chẩn đoán.",
+  "Xin giấy nghỉ: hỏi ra sớm, cấp đúng ngày, đúng tình trạng, không ghi lùi."
+ ],
+ "diem_nho": [
+  "Mủ nhầy dính mi, không hạch, không ngứa: nghĩ vi khuẩn; chảy nước, hột, hạch trước tai: nghĩ virus (AAO 2018, Bảng 1, P113, P115).",
+  "Đau, giảm thị lực, sợ sáng, đổi giác mạc hay đồng tử: không còn là viêm kết mạc đơn thuần.",
+  "Kháng sinh nhỏ mắt 5–7 ngày hoặc theo dõi đều chấp nhận ở thể nhẹ (AAO 2018, P144).",
+  "Thuốc phối hợp kháng sinh – corticoid: chống chỉ định trong viêm kết mạc cấp (AAO 2018, P149).",
+  "Trẻ dùng insulin đang ốm: thử ketone (nhất là khi đường > 11,1 mmol/L), không ngưng insulin nền (ADA 2026 mục 6).",
+  "Giấy nghỉ: ngày bắt đầu trùng ngày khám (TT 25/2025/TT-BYT)."
+ ],
+ "nguon": [
+  "Bộ Y tế 2015 – QĐ 40/QĐ-BYT, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt (TL-0242): Viêm kết mạc cấp; Viêm kết mạc dị ứng cấp tính; Viêm loét giác mạc do vi khuẩn; Viêm giác mạc do herpes; Viêm màng bồ đào cấp tính ở trẻ em; Glôcôm góc đóng nguyên phát",
+  "AAO – Conjunctivitis Preferred Practice Pattern 2018 (TL-0266)",
+  "AAO – Dry Eye Syndrome Preferred Practice Pattern 2023 (TL-0555)",
+  "ADA – Standards of Care in Diabetes 2026, mục 6 và 14 (TL-0296)",
+  "ISPAD 2022 – Diabetic ketoacidosis and hyperglycemic hyperosmolar state (TL-0075)",
+  "Nguồn bổ sung tự tìm: nhãn thuốc tobramycin nhỏ mắt 0,3%, DailyMed https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27e2c16e-19b0-4745-93eb-5cf99f94bb92",
+  "Nguồn bổ sung tự tìm: TT 25/2025/TT-BYT https://vbpl.vn/TW/Lists/vbpq/Attachments/179729/25_2025_TT-BYT_639240.doc",
+  "Nguồn bổ sung tự tìm: Luật BHXH 41/2024/QH15 Điều 42 https://hethongphapluat.com/luat-bao-hiem-xa-hoi-2024/khoan-1-dieu-42 ; Điều 44 (trang tóm tắt) https://thuvienphapluat.vn/lao-dong-tien-luong/con-duoi-03-tuoi-om-dau-thi-nguoi-lao-dong-duoc-nghi-may-ngay-9190.html",
+  "Nguồn bổ sung tự tìm: WHO 2019 về vận động, màn hình ở trẻ dưới 5 tuổi https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-24. Đọc: TL-0266 (Bảng 1; Diagnosis; Prevention; Treatment; Provider and Setting; Counseling); TL-0242 (các bài nêu ở nguon); TL-0296 mục 6, 14; TL-0075; TL-0555 (Prevalence and Risk Factors).",
+  "Thiết kế của ca: số ngày giấy nghỉ, mốc hẹn 5 ngày, tần suất đo đường huyết, tra trong lúc thức, xử trí một lần nhỏ thuốc có corticoid.",
+  "Thiếu trong tài liệu đã tải: liều tobramycin theo tuổi (lấy nhãn thuốc), số ngày nghỉ học, ĐTĐ có tính là suy giảm miễn dịch, mẫu giấy cho trường.",
+  "Luật BHXH 2024 chưa đối chiếu văn bản gốc trên trang cơ quan nhà nước. Chưa có mục ketone máu mao mạch trong danh mục: dùng que_nt."
+ ]
+}
