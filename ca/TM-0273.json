@@ -1,0 +1,832 @@
+{
+ "ma_ca": "TM-0273",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TM_kho_mat_rat_cao_tuoi_nong_dan_so_mu_doi_khang_sinh",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Khô mắt",
+  "chan_doan_phai_loai_tru": [
+   "Viêm kết mạc",
+   "Bệnh tự miễn"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Ngô Văn Cần",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Nông dân: làm ruộng cả đời, nay còn phụ con trai thu hoạch, quạt và khiêng lúa",
+  "can_nang": 52,
+  "chieu_cao": 161,
+  "xung_ho": "Bác sĩ gọi ông là 'ông' hoặc 'bác'. Ông xưng 'tui', gọi 'bác sĩ'.",
+  "tinh_cach": "Hiền, chất phác, hay lo. Một chuyện nhỏ cũng nghĩ tới đoạn xấu nhất. Ít đi khám, tin thuốc kháng sinh là thuốc mạnh trị được mọi thứ đỏ, sưng.",
+  "kieu_nhieu": "Sợ hãi quá mức: nói dồn ('mù mất', 'mờ hết rồi'), che mắt, giật đầu khi đưa đèn hay giấy thử lại gần, hỏi đi hỏi lại 'có mù không'. Trả lời phóng đại khi hỏi chung; chỉ kể đúng khi bác sĩ hỏi cụ thể, chậm, từng ý. Được báo trước mỗi bước khám và được trả lời đúng nỗi sợ thì hợp tác; bị gạt 'không sao đâu' thì càng đòi thuốc mạnh.",
+  "nguoi_nha": "Con gái Ngô Thị Thắm, 48 tuổi, bán tạp hóa gần nhà, chở ba đi khám sau giờ dọn hàng; bình tĩnh, chịu khó, nhớ được ba dùng gì nếu bác sĩ hỏi. Ông Cần vẫn là người trả lời chính.",
+  "ten_nguoi_nha": "Con gái (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#b88a66",
+   "toc": "#d9d6cf",
+   "kieuToc": "hoi",
+   "ao": "#6b5a43",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c99a74",
+    "toc": "#1f1612",
+    "kieuToc": "bui",
+    "ao": "#4f7a68",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Cộm rát, đỏ, chảy nước hai mắt hơn mười ngày",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: xét nghiệm máu, soi – cấy, X-quang, siêu âm, CT chỉ làm được giờ hành chính. Khám mắt, nhuộm fluorescein, giấy Schirmer, đường huyết mao mạch thì bác sĩ tự làm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối, ngoài giờ",
+   "tiep_don": "Ông Ngô Văn Cần, 78 tuổi, làm ruộng, con gái chở đến lúc 19 giờ 30 (ngoài giờ) vì cộm rát, đỏ nhẹ, chảy nước hai mắt hơn mười ngày nay. Ông vừa ngồi xuống đã hỏi có mù không, tay run, lấy khăn che mắt, không muốn ai đụng vào. Sinh hiệu: HA 144/84 mmHg, mạch 86 l/p, nhịp thở 20, SpO₂ 96%, nhiệt độ 36,7 °C.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông Cần bị chuyển lên khoa mắt tuyến trên ngay trong tối, dù không đau nhức, giác mạc không loét hay thâm nhiễm, chưa thử điều trị (AAO Dry Eye PPP 2023, mục Provider and Setting, tr. 26: chuyển bác sĩ mắt khi đau vừa – nặng, không đáp ứng, thâm nhiễm hay loét, sẹo kết mạc tiến triển, giảm thị lực). Người đang sợ mù sẽ hiểu là bệnh rất nặng, con gái phải nghỉ làm đưa đi. Việc cần làm (nước mắt nhân tạo, chườm ấm, che bụi gió) làm được ngay tại đây (Bảng 3, Bước 1, tr. 21).",
+    "nhap_vien": "Giữ ông nằm viện vì tuổi cao và quá sợ là quá tay: bệnh bề mặt nhãn cầu này đa số không đe dọa thị lực (AAO Dry Eye PPP 2023, mục Natural History, tr. 15) và không có việc gì cần làm bằng nội trú. Ông xa nhà, xa người vợ mắt kém, tốn viện phí, và càng tin rằng mình sắp mù.",
+    "cap_cuu": "Gọi xe cấp cứu chuyển ông đi vì \"sợ mù\" trong khi không có đau mắt, nhức đầu, buồn nôn, quầng sáng hay đồng tử giãn của cơn góc đóng cấp (AAO PACD PPP 2026, mục Acute Angle-Closure Crisis), không có loét giác mạc. Ông hoảng thêm, tốn tiền xe, và nhiều khả năng ra về trong đêm mà chưa được hướng dẫn chăm sóc mắt.",
+    "theo_doi": "Để ông nằm theo dõi vài giờ trong phòng khám ngoài giờ không trả lời được gì thêm: khô mắt diễn biến mạn, hiệu quả điều trị đánh giá qua các lần tái khám chứ không qua vài giờ (AAO Dry Eye PPP 2023, mục Follow-up Evaluation, tr. 26). Ông ngồi dưới quạt, sốt ruột, càng sợ; vợ ở nhà chờ."
+   },
+   "loi_mo": "Bác sĩ ơi, hai con mắt tui cộm rát như có sạn, đỏ, nước mắt cứ chảy hoài hơn chục bữa nay. Tui sợ lắm… vậy có mù không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "144/84",
+    "nhiet": "36,7",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai mắt cộm, rát như có sạn, hơi đỏ, hay chảy nước, hơn mười ngày, nặng về chiều tối. Con gái đi làm về mới chở đi được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám, thời gian, hai mắt"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Gặt xong, ba ngày liền khiêng bao lúa từ sân vô nhà và phụ con quạt lúa bằng quạt máy lớn, bụi trấu bay mù, không đeo kính, mồ hôi chảy vô mắt, lấy tay áo dụi. Từ đó rát hẳn. Trước đó vài tháng thỉnh thoảng chiều cũng cộm nhưng bỏ qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát: khiêng lúa giữa gió bụi; khô cộm âm ỉ từ trước"
+    },
+    {
+     "id": "di_vat",
+     "noi_dung": "Không nhớ có hạt lúa hay vật gì văng mạnh vào mắt, không bị lá lúa quẹt, không có lúc nào đau nhói đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc chấn thương, dị vật nông nghiệp"
+    },
+    {
+     "id": "dac_diem",
+     "noi_dung": "Sáng dậy khóe mắt chỉ có chút ghèn trắng dẻo, không dính mi, không mủ vàng xanh. Không ngứa, không hắt hơi. Ngồi trước quạt hay coi tivi lâu thì rát hơn; nhỏ nước muối đỡ được một lát.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm: không mủ, không ngứa, tăng khi gió và nhìn lâu"
+    },
+    {
+     "id": "mo",
+     "noi_dung": "Mờ từng lúc khi coi tivi, chớp mắt mấy cái thì rõ lại. Nhìn xa mờ nhẹ cả năm nay, bác sĩ khám người già nói đục thủy tinh thể chút đỉnh, không khác trước.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có mờ không' ông nói 'mờ hết rồi, chắc mù'. Chỉ kể đúng khi bác sĩ hỏi mờ lúc nào, chớp mắt có rõ lại không, so với trước thế nào.",
+     "k": 1,
+     "y": "Mờ dao động, hết khi chớp; mờ nền do đục thể thủy tinh nhẹ"
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Không đau nhức sâu trong mắt, không sợ ánh sáng nhiều, không nhức đầu, không buồn nôn, không thấy quầng xanh đỏ quanh đèn, không mất nhìn đột ngột. Không quáng gà, ăn uống được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu nguy hiểm: đau, sợ sáng, giảm thị lực, quầng sáng"
+    },
+    {
+     "id": "lay",
+     "noi_dung": "Trong nhà và xóm không ai đau mắt đỏ. Không sốt, không ho mới, không đau họng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không nguồn lây, không nhiễm siêu vi"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Bị hen hơn hai chục năm, xịt bình budesonid/formoterol sáng tối và khi nặng ngực, theo toa bệnh viện huyện. Mấy bữa khiêng lúa xịt thêm 2–3 lần mỗi ngày, nay êm, đêm không thức vì khó thở. Ít khi súc miệng sau xịt. Không phun khí dung, không uống corticoid.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: thuốc xịt hen; hen đang ổn"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Ngoài chai nước muối 0,9% thì không nhỏ gì khác. Không uống thuốc dị ứng, thuốc cảm, thuốc ngủ hay thuốc huyết áp. Đau lưng sau khiêng lúa thì dán cao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà thuốc nhỏ mắt và thuốc toàn thân làm khô mắt"
+    },
+    {
+     "id": "tu_mien",
+     "noi_dung": "Miệng không khô, ăn cơm không phải chan thêm, không sưng góc hàm. Hai gối đau khi đứng lên sau ngồi chồm hổm, sáng cứng chừng mười phút, đã nhiều năm; không khớp nào sưng nóng, tay không biến dạng, không nổi ban, không sụt cân. Nhà không ai bệnh khớp mạn hay bệnh tự miễn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc Sjögren, bệnh tự miễn: âm tính",
+     "nhieu": 1
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Tối nằm quạt thổi thẳng mặt, coi tivi tới khuya. Không đeo kính áp tròng, chưa mổ mắt. Bỏ thuốc rê mười năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Quạt thổi mặt, nhìn màn hình: yếu tố làm khô"
+    },
+    {
+     "id": "tu_cham",
+     "noi_dung": "Ở với vợ 75 tuổi mắt cũng kém; con gái ở cách vài trăm mét, tối mới rảnh. Tay run nhẹ, nhỏ thuốc hay trật ra ngoài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng tự nhỏ thuốc, người giúp"
+    },
+    {
+     "id": "so_mu",
+     "noi_dung": "Ông Tư xóm trên bị hạt lúa văng vô mắt, để lâu loét tròng đen, lên tỉnh phải múc bỏ con mắt. Ông nhớ hoài, đêm nằm không ngủ được.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi ông sợ nhất điều gì, hoặc vì sao ông nghĩ mình bị mù.",
+     "k": 1,
+     "y": "Gốc của nỗi sợ quá mức"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Muốn được kê kháng sinh, cả nhỏ lẫn uống, \"loại mạnh\", vì tin mắt đỏ là nhiễm trùng, không diệt sớm sẽ loét như ông Tư. Đã định: bác sĩ không cho thì ra tiệm mua.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông mong được gì hôm nay, muốn thuốc gì, hoặc nghĩ phải chữa bằng gì.",
+     "k": 1,
+     "y": "Lý do thật: muốn được kê kháng sinh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, người nhỏ gọn (52 kg, 161 cm, BMI 20,1), da sạm nắng, niêm hồng, không sốt. Run nhẹ hai tay, nói dồn dập; được giải thích từng bước và cho con gái nắm tay thì chịu cho khám.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Thị lực đeo kính: 7/10 mỗi mắt, qua kính lỗ không tăng (bằng sổ khám năm ngoái). Mi không sưng, nhắm kín, không quặm, lông không xiêu; mi dưới hơi lỏng nhưng còn áp sát nhãn cầu. Chớp thưa, chớp không trọn. Bờ mi đỏ nhẹ, giãn mạch; lỗ tuyến Meibomius bít, ép ra chất đục đặc. Kết mạc cương tụ nhẹ vùng khe mi hai bên, vài sợi nhầy; không mủ, không hột, không màng. Lật mi: không dị vật. Đồng tử 3 mm đều, phản xạ tốt. Thể thủy tinh đục nhẹ hai bên.",
+     "k": 1
+    },
+    "giac_mac_fluorescein": {
+     "a": "Liềm nước mắt thấp. Đo trước khi nhỏ thuốc khác: thời gian vỡ màng nước mắt (TBUT) mắt phải 4 giây, mắt trái 3 giây. Giác mạc bắt màu chấm nông rải rác 1/3 dưới vùng khe mi: phải 7 chấm, trái 9 chấm. Không khuyết biểu mô thành mảng, không vệt xước dọc, không hình cành cây, không thâm nhiễm, không loét.",
+     "k": 1
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay qua mi trên khi ông nhìn xuống: hai mắt mềm, tương đương, không căng cứng (chỉ là ước lượng thô).",
+     "k": 0
+    },
+    "le_dao": {
+     "a": "Điểm lệ đúng vị trí, mở; ấn vùng túi lệ không trào mủ.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch trước tai, dưới hàm. Tuyến mang tai, dưới hàm không to. Tuyến giáp không to, không lồi mắt. Da mặt không đỏ giãn mạch kiểu trứng cá đỏ.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng hồng, ẩm, có nước bọt đọng dưới lưỡi; mất vài răng cũ; không nấm miệng.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gập duỗi, không sưng nóng. Bàn tay, cổ tay không sưng, không biến dạng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, lúc khám không ran rít; nói trọn câu.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo cơ hô hấp phụ, gõ trong hai bên; nhịp thở 20 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "schirmer": {
+     "v": "u",
+     "r": "Schirmer I (không gây tê), 5 phút: mắt phải 8 mm, mắt trái 7 mm",
+     "ab": 1,
+     "n": "Bác sĩ tự làm được tại chỗ. Dưới 10 mm (không gây tê) gợi ý bất thường; ngưỡng chẩn đoán thiếu nước mắt là dưới 5,5 mm (AAO Dry Eye PPP 2023, Bảng 1, tr. 19; Phụ lục 5, tr. 35). Không dùng một mình để chẩn đoán (Phụ lục 5)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,4 mmol/L (ăn cách 2 giờ)",
+     "n": "Không bắt buộc; một mẫu sau ăn không chẩn đoán hay loại trừ đái tháo đường. Làm hay không đều không trừ điểm."
+    },
+    "ana": {
+     "v": "a",
+     "n": "Chỉ làm được giờ hành chính. AAO Dry Eye PPP 2023 tr. 20: nên cân nhắc khi khô mắt đáng kể kèm dấu hiệu tự miễn khác (khô miệng) hoặc có tiền sử gia đình – ông không có; tr. 15: ngưỡng làm huyết thanh thấp khi khô mắt đáng kể. Làm hay hoãn đều không trừ điểm, không để ông chờ."
+    },
+    "anti_ssa_ssb": {
+     "v": "a",
+     "n": "Như ANA: hiện không khô miệng, không khớp viêm; xét lại nếu xuất hiện hoặc đáp ứng kém (AAO Dry Eye PPP 2023, Bảng 2, tr. 20)."
+    },
+    "rf_cccp": {
+     "v": "a",
+     "n": "Đau gối kiểu cơ học, không khớp sưng nóng; không bắt buộc."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Không sốt, không dấu nhiễm khuẩn; kết quả không đổi xử trí."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "n": "Không tiết tố mủ, không nghi lậu cầu: không cần nhuộm, cấy (AAO Conjunctivitis PPP 2018, mục Bacterial Conjunctivitis nêu lấy mẫu khi có thể do lậu cầu)."
+    },
+    "test_adeno": {
+     "v": "n",
+     "n": "Không khởi phát đột ngột, không hột, không hạch trước tai (AAO Conjunctivitis PPP 2018, Bảng 1, Adenoviral)."
+    },
+    "ecg": {
+     "v": "n",
+     "n": "Không đau ngực, không ngất, mạch đều: không có chỉ định cho than phiền mắt."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khô mắt hai mắt mức nhẹ đến vừa, ưu thế bay hơi do rối loạn tuyến Meibomius, có thể kèm giảm tiết nhẹ; bùng nặng sau mấy ngày khiêng, quạt lúa giữa gió bụi",
+     "ok": 1,
+     "n": "Cộm rát nặng về chiều, mờ thoáng qua rõ lại khi chớp; TBUT 4 và 3 giây (dưới 10 giây theo AAO Dry Eye PPP 2023 Bảng 1; dưới 5 giây khi dùng fluorescein theo TFOS DEWS III 2025 mục 2); giác mạc 7 và 9 chấm (TFOS DEWS III Hình 1: trên 5 chấm là một dấu hiệu); Schirmer 8 và 7 mm (dưới 10 mm chỉ gợi ý, chưa tới ngưỡng chẩn đoán thiếu nước mắt dưới 5,5 mm, AAO 2023 Phụ lục 5); lỗ tuyến bít."
+    },
+    {
+     "t": "Viêm kết mạc (vi khuẩn, virus, dị ứng)",
+     "n": "Không mủ, không hột, không hạch trước tai, không nguồn lây, không ngứa. Viêm kết mạc cấp diễn biến rất nhanh, nhiều tiết tố, có thể có hạch trước tai (QĐ 40/2015, Viêm kết mạc cấp mục 3); vi khuẩn: mủ hay nhầy mủ; adenovirus: đột ngột, chảy nước, hột, hạch trước tai (AAO Conjunctivitis PPP 2018, Bảng 1); dị ứng: ngứa (QĐ 40/2015, Viêm kết mạc dị ứng mục 3)."
+    },
+    {
+     "t": "Bệnh tự miễn (hội chứng Sjögren, viêm khớp dạng thấp)",
+     "n": "Miệng ẩm, không sưng tuyến, không khớp viêm, gia đình không có. Nam giới khô mắt cần nghĩ kỹ bệnh kèm (AAO Dry Eye PPP 2023, tr. 15); khoảng 10% khô mắt thiếu nước mắt rõ có Sjögren nền (tr. 11): hỏi lại mỗi lần tái khám."
+    },
+    {
+     "t": "Loét giác mạc hoặc dị vật sau tiếp xúc hạt lúa, bụi trấu",
+     "n": "Không đau nhức, không sợ sáng, lật mi không dị vật, fluorescein không có ổ loét hay thâm nhiễm (QĐ 40/2015, loét giác mạc do vi khuẩn/nấm: đau nhức, chói, mờ, ổ loét bắt màu)."
+    },
+    {
+     "t": "Glôcôm góc đóng cấp",
+     "n": "Không đau, không nhức đầu buồn nôn, không quầng sáng, đồng tử bình thường, mắt mềm (AAO PACD PPP 2026; QĐ 40/2015, Glôcôm góc đóng nguyên phát)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Trấn an có cấu trúc: cho ông nói hết nỗi sợ; nói rõ đã soi và nhuộm thấy gì, không thấy gì (không loét, không dị vật, không mủ); đây là khô mắt, bệnh mạn, chăm đều thì đỡ; nhờ ông nhắc lại",
+     "v": "c",
+     "n": "Giáo dục là phần quan trọng nhất, nói rõ tính mạn tính và đặt kỳ vọng thực tế (AAO Dry Eye PPP 2023, mục Management, tr. 21; Counseling, tr. 26). Đa số không đe dọa thị lực (Natural History, tr. 15)."
+    },
+    {
+     "t": "Không kê kháng sinh nhỏ hay uống; giải thích vì sao và hẹn rõ khi nào phải xem lại",
+     "v": "c",
+     "n": "Không thấy dấu nhiễm khuẩn. Tránh dùng kháng sinh, corticoid nhỏ mắt bừa bãi: kháng sinh có thể gây độc bề mặt mắt (AAO Conjunctivitis PPP 2018, mục Treatment)."
+    },
+    {
+     "t": "Nước mắt nhân tạo nhỏ đều mỗi ngày; nhỏ trên 4 lần/ngày thì chọn loại không chất bảo quản; dạy con gái và vợ nhỏ giúp",
+     "v": "c",
+     "n": "Bù nước mắt là bước 1 (AAO Dry Eye PPP 2023, Bảng 3, tr. 21); dùng trên 4 lần/ngày, lâu dài nên chọn loại không chất bảo quản (tr. 22–23); khả năng nhỏ thường xuyên tùy lối sống và sự khéo tay (tr. 22) – ông run tay."
+    },
+    {
+     "t": "Chườm ấm mi vài phút, xoa nhẹ, lau bờ mi 1–2 lần/ngày; thử độ ấm trước, không chườm nóng; con gái hướng dẫn, làm giúp",
+     "v": "c",
+     "n": "Rối loạn tuyến Meibomius: chườm ấm và vệ sinh mi (AAO Dry Eye PPP 2023, Bảng 3 Bước 1; AAO Blepharitis PPP 2018, mục Treatment: khăn sạch nhúng nước ấm, tránh nóng gây bỏng, ngày 1–2 lần; cân nhắc khả năng tự làm an toàn)."
+    },
+    {
+     "t": "Che mắt khỏi gió bụi: kính có chắn bên khi quạt, phơi, khiêng lúa; không để quạt thổi thẳng mặt khi ngủ, coi tivi; chớp mắt chủ động, nghỉ giữa chừng; không dụi",
+     "v": "c",
+     "n": "Gió lùa, độ ẩm thấp, giảm chớp mắt khi nhìn màn hình làm nặng khô mắt (AAO Dry Eye PPP 2023, tr. 14); tránh gió bằng kính chắn bên, nghỉ định kỳ, chớp trọn (tr. 22)."
+    },
+    {
+     "t": "Giữ nguyên thuốc xịt hen, súc miệng sau xịt; trước khi mua bất kỳ thuốc cảm, thuốc dị ứng, thuốc nhỏ mắt nào thì hỏi bác sĩ",
+     "v": "c",
+     "n": "AAO Dry Eye PPP 2023 (tr. 14, 17) không nêu đích danh corticoid hít hay thuốc kích thích beta trong các thuốc làm nặng khô mắt; kháng histamin và thuốc kháng cholinergic thì có nêu. Súc miệng sau hít corticoid (GINA 2026)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi khám ngay: đau nhức mắt nhiều, giảm thị lực, chói sáng, ghèn mủ, đốm trắng trên tròng đen, nhìn đèn có quầng kèm nhức đầu, buồn nôn",
+     "v": "c",
+     "n": "Đau vừa – nặng, giảm thị lực, thâm nhiễm hay loét giác mạc cần bác sĩ mắt (AAO Dry Eye PPP 2023, tr. 26); đau, nhức đầu, buồn nôn, mờ kèm quầng là triệu chứng cơn góc đóng cấp (AAO PACD PPP 2026)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần, mang theo mọi lọ thuốc đang dùng",
+     "v": "c",
+     "n": "Tần suất theo dõi tùy mức độ, cách điều trị và đáp ứng (AAO Dry Eye PPP 2023, tr. 26). Mốc 2 tuần là lựa chọn của ca (tuổi cao, quá lo, khó tự nhỏ) – không có trong tài liệu đã tải. GINA 2026: người cao tuổi nên được hỏi mọi thuốc đang dùng, kể cả thuốc nhỏ mắt."
+    },
+    {
+     "t": "Bổ sung omega-3 đường uống",
+     "v": "a",
+     "n": "AAO Dry Eye PPP 2023: Bảng 3 Bước 1 (tr. 21) có nêu bổ sung acid béo thiết yếu, nhưng tr. 24 một nghiên cứu lớn 12 tháng không thấy lợi ích ở khô mắt vừa – nặng. Dùng hay không đều chấp nhận."
+    },
+    {
+     "t": "Gợi ý khám mắt chuyên khoa theo hẹn, không gấp, để đo nhãn áp và xem đục thể thủy tinh",
+     "v": "a",
+     "n": "Hợp lý ở người 78 tuổi dùng corticoid hít lâu năm (GINA 2026 và GOLD 2026 nêu đục thể thủy tinh, glôcôm liên quan corticoid hít, nhất là liều cao); không phải chỉ định chuyển hôm nay."
+    },
+    {
+     "t": "Kê kháng sinh nhỏ mắt (hoặc uống) cho ông yên tâm",
+     "v": "w",
+     "n": "Chiều theo nỗi sợ: không chỉ định, thêm chất bảo quản, gây độc bề mặt mắt và đề kháng (AAO Conjunctivitis PPP 2018, mục Treatment)."
+    },
+    {
+     "t": "Kê thuốc nhỏ phối hợp kháng sinh + corticoid cho nhanh hết đỏ",
+     "v": "h",
+     "n": "Corticoid nhỏ mắt có nguy cơ tăng nhãn áp, đục thể thủy tinh và phải theo dõi nhãn áp (AAO Blepharitis PPP 2018, mục Treatment, Follow-Up); che lấp, làm nặng nhiễm herpes (AAO Conjunctivitis PPP 2018). Ngoài giờ, không đèn khe, không đo nhãn áp bằng máy."
+    },
+    {
+     "t": "Cho thuốc nhỏ co mạch làm trắng mắt",
+     "v": "w",
+     "n": "Che triệu chứng, dùng kéo dài bị đỏ dội lại khi ngưng (AAO Conjunctivitis PPP 2018, mục Treatment – dị ứng)."
+    },
+    {
+     "t": "Cho uống chlorpheniramine vì nghĩ dị ứng bụi trấu",
+     "v": "w",
+     "n": "Không ngứa nên không nghĩ dị ứng; kháng histamin làm nặng khô mắt (AAO Dry Eye PPP 2023, tr. 14); thế hệ 1 nên tránh ở người cao tuổi (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Bảo ông ngưng thuốc xịt hen vì nghĩ làm khô mắt",
+     "v": "h",
+     "n": "Không có cơ sở; ngưng thuốc chứa corticoid hít làm mất kiểm soát hen, nguy cơ đợt cấp nặng (GINA 2026)."
+    },
+    {
+     "t": "Chuyển cấp cứu mắt ngay trong đêm",
+     "v": "w",
+     "n": "Không có dấu hiệu nguy hiểm; không đạt tiêu chí gặp bác sĩ mắt (AAO Dry Eye PPP 2023, tr. 26)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khô mắt hai mắt, mức nhẹ đến vừa",
+     "Ưu thế bay hơi: rối loạn tuyến Meibomius (bờ mi); Schirmer gợi ý có thể giảm tiết nhẹ",
+     "Yếu tố bùng phát: khiêng, quạt lúa giữa gió bụi; quạt thổi mặt, coi tivi, chớp không trọn",
+     "Không viêm kết mạc nhiễm khuẩn/virus/dị ứng, không loét, không dị vật; chưa có dấu bệnh tự miễn",
+     "Bối cảnh: 78 tuổi, tay run; hen đang ổn với thuốc xịt; đục thể thủy tinh nhẹ; sợ mù, muốn kháng sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: để ông nói hết (khiêng lúa, sợ mù) → hỏi cờ đỏ và chấn thương → đặc điểm tiết tố, ngứa, lây → thuốc (nhỏ mắt, xịt hen, thuốc cảm) → khô miệng, khớp → thị lực trước mọi nghiệm pháp → mi, lật mi → TBUT rồi nhuộm → Schirmer.",
+     "Khám lâm sàng là tiêu chuẩn vàng, không xét nghiệm nào đủ một mình (AAO Dry Eye PPP 2023, tr. 11). Triệu chứng nặng cuối ngày, mờ dao động (tr. 15).",
+     "Hai ngưỡng TBUT: AAO Dry Eye PPP 2023 Bảng 1 dưới 10 giây (fluorescein); TFOS DEWS III 2025 mục 2 hạ còn 5 giây khi dùng fluorescein vì nghiệm pháp xâm lấn (bản mới, khác phương pháp). Ông 4 và 3 giây, bất thường theo cả hai.",
+     "Mờ: tách phần mới (từng lúc, chớp là rõ) khỏi phần nền (đục thể thủy tinh, không đổi). Người đang sợ nói \"mờ hết rồi\": hỏi cụ thể và đo thị lực, đừng chép nguyên lời.",
+     "Loại trừ viêm kết mạc bằng dữ kiện âm: không mủ, không hột, không hạch, không lây, không ngứa. Loại trừ tự miễn bằng hỏi – khám: nam giới khô mắt phải nghĩ tới bệnh kèm (AAO Dry Eye PPP 2023, tr. 15); đau gối ở đây kiểu cơ học.",
+     "Dừng lại kiểm tra: điều gì không hợp với khô mắt? Đau nhức, chói, giảm thị lực, một mắt, mủ – đều không có. Nếu có lần sau phải đánh giá lại."
+    ],
+    "phan_tich_xu_tri": [
+     "Trấn an có cấu trúc: hỏi ông sợ gì → nói điều đã kiểm tra và kết quả → gọi tên bệnh → kế hoạch → dấu hiệu quay lại → cho ông nhắc lại. Nói \"không sao đâu\" suông thì ông vẫn ra tiệm mua thuốc.",
+     "Bước 1: giáo dục, chỉnh môi trường, bù nước mắt, chườm ấm và vệ sinh mi, rà thuốc (AAO Dry Eye PPP 2023, Bảng 3, tr. 21). Chưa cần thuốc kê đơn chống viêm.",
+     "Kháng sinh: từ chối kèm giải thích và hỏi thẳng ông có định mua ngoài không; dặn mọi lọ thuốc mới phải đưa bác sĩ xem.",
+     "Người ≥ 75 tuổi: phần riêng cho tuổi này không có trong tài liệu đã tải. Vướng ở việc làm được: tay run, vợ mắt kém – giao con gái (khéo tay là điều kiện để nhỏ thường xuyên, AAO Dry Eye PPP 2023 tr. 22; vệ sinh mi nguy hiểm nếu thiếu khéo léo, AAO Blepharitis PPP 2018). GINA 2026 cũng lưu ý viêm khớp, thị lực khi người già dùng dụng cụ.",
+     "Ngoài giờ không kỹ thuật viên: không phải chờ xét nghiệm; quyết định bằng hỏi, khám, nhuộm, Schirmer."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Nước mắt nhân tạo: natri carboxymethylcellulose hoặc natri hyaluronat, hoặc polyethylen glycol + propylen glycol (ưu tiên loại có lipid vì rối loạn tuyến Meibomius)",
+      "ham_luong": "Theo chế phẩm; ví dụ polyethylen glycol 0,4% + propylen glycol 0,3%",
+      "lieu": "1–2 giọt mỗi mắt × 4 lần/ngày, thêm khi cộm",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Sáng, trưa, chiều, trước ngủ",
+      "so_ngay": "Dùng đều tới lần tái khám 2 tuần; bệnh mạn thường cần lâu dài",
+      "ghi_chu": "QĐ 40/2015 nêu các hoạt chất này tra 4 lần/ngày (bài viêm kết giác mạc mùa xuân, mục 4b – nêu cho bệnh khác); 1–2 giọt khi cần: 21 CFR 349.60 (nguồn bổ sung tự tìm); trên 4 lần/ngày chọn loại không chất bảo quản và loại có lipid khi có rối loạn tuyến Meibomius (AAO Dry Eye PPP 2023, tr. 21–23). Carboxymethylcellulose, hyaluronat nhỏ mắt có trong danh mục BHYT (TT 20/2022/TT-BYT)."
+     },
+     {
+      "thuoc": "Budesonid/formoterol (đang dùng)",
+      "ham_luong": "Theo bình đang dùng",
+      "lieu": "Giữ nguyên liều theo toa",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối và khi cần như toa cũ",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Không đổi; súc miệng, nhổ bỏ sau xịt (GINA 2026)."
+     }
+    ],
+    "dan_do": [
+     "Mắt ông hiện không loét, không có dị vật, không thấy nhiễm trùng. Đây là khô mắt: chăm đều thì đỡ, dễ trở lại khi gặp gió bụi.",
+     "Không tự mua thuốc nhỏ mắt kháng sinh, thuốc \"làm trắng mắt\", thuốc cảm – dị ứng. Muốn dùng gì thì đem lọ cho bác sĩ xem trước.",
+     "Nhỏ nước mắt nhân tạo đều dù đã đỡ; con gái hoặc vợ nhỏ giúp: ngửa đầu, kéo mi dưới, không chạm đầu lọ vào mắt. Trên 4 lần/ngày dùng loại không chất bảo quản (AAO Dry Eye PPP 2023, tr. 22–23).",
+     "Chườm khăn ấm (thử trên mu bàn tay, không nóng) vài phút rồi xoa nhẹ, lau chân lông mi, ngày 1–2 lần (AAO Blepharitis PPP 2018).",
+     "Quạt lúa, khiêng lúa: đeo kính che hai bên; quạt trong nhà không thổi thẳng mặt. Không dụi.",
+     "Xịt hen như cũ, súc miệng. Nếu có lúc phải phun khí dung, đừng để hơi thuốc vào mắt (GOLD 2026: dung dịch thuốc giãn phế quản kháng cholinergic qua mặt nạ có thể gây cơn glôcôm cấp).",
+     "Đi khám ngay nếu đau nhức mắt, mờ hẳn đi, chói sáng, ghèn mủ, đốm trắng trên tròng đen, hoặc nhức đầu buồn nôn kèm nhìn đèn có quầng.",
+     "Tái khám sau 2 tuần, đem theo tất cả lọ thuốc, bình xịt (mốc hẹn: lựa chọn của ca, không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần, tối ngoài giờ",
+   "tiep_don": "Tái khám sau 2 tuần, 19 giờ, con gái chở đến. Ông nheo mắt tránh đèn, nói mắt đỏ và mờ hơn lần trước, chắc sắp mù. Sinh hiệu: HA 150/86 mmHg, mạch 94 l/p, nhịp thở 20, SpO₂ 96%, nhiệt độ 36,8 °C.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho ông về đổi thuốc rồi hẹn 2 tuần là bỏ sót: thị lực giảm, đau tăng, không đáp ứng là tiêu chí phải có bác sĩ mắt khám (AAO Dry Eye PPP 2023, tr. 26). Nếu ông đã hay đang dùng thuốc có corticoid, nhãn áp và đục thể thủy tinh có thể tăng mà sờ tay không biết, loét do nhiễm trùng có thể bị che (AAO Blepharitis PPP 2018; QĐ 40/2015). Ở tuổi 78, thị lực mất do tăng nhãn áp không hồi phục (QĐ 40/2015, Glôcôm, mục Đại cương).",
+    "theo_doi": "Giữ ông theo dõi vài giờ ở phòng khám không trả lời được câu hỏi chính: nhãn áp bao nhiêu, giác mạc dưới đèn khe ra sao – phòng khám ngoài giờ không có người và máy làm. Ông chờ, càng hoảng, mà vẫn phải đi khoa mắt; cần viết giấy chuyển, dặn cách xử trí trong đêm và hẹn đi sáng sớm.",
+    "cap_cuu": "Gọi xe cấp cứu trong đêm khi ông không đau dữ dội, không nhức đầu buồn nôn, giác mạc chưa thấy thâm nhiễm hay loét là quá mức: cơn góc đóng cấp có đau, nhức đầu, buồn nôn, mờ kèm quầng (AAO PACD PPP 2026). Ông sợ đến mức có thể không chịu đi khám tiếp; đi khoa mắt sáng mai với giấy chuyển đủ thông tin là vừa.",
+    "nhap_vien": "Cho nhập viện đa khoa ngay tối nay không giải quyết được việc cần: khám đèn khe và đo nhãn áp ở bác sĩ mắt. Chưa có loét giác mạc vô khuẩn hay biến chứng phải theo dõi hằng ngày (AAO Dry Eye PPP 2023, tr. 26). Ông tốn viện phí, mất ngủ, có thể vẫn dùng tiếp lọ thuốc trong túi nếu không ai hỏi."
+   },
+   "loi_mo": "Bác sĩ ơi, mắt tui nặng hơn rồi. Đỏ, rát, ra nắng là chói, nhìn cứ mờ mờ. Tui nói rồi, chắc nhiễm trùng, tui mù mất!",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "150/86",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_bien",
+     "noi_dung": "Vài ngày đầu đỡ nhẹ, khoảng một tuần nay đỏ rát lại, năm ngày nay mờ cả ngày, chớp mắt không rõ lại, ra nắng thì chói.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nặng hơn: đỏ, rát, mờ kéo dài, chói"
+    },
+    {
+     "id": "muc_do",
+     "noi_dung": "Rát, cộm, đau âm ỉ chừng 4/10, còn mở mắt được. Không đau nhức dữ dội, không nhức đầu, buồn nôn, không quầng xanh đỏ, không ghèn mủ, không tối sầm đột ngột, không bị gì văng vào mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân mức khẩn: đau vừa, không dấu cơn góc đóng, không chấn thương"
+    },
+    {
+     "id": "thuoc_mua",
+     "noi_dung": "Hôm thứ ba sau khám, sợ quá nên ra tiệm mua lọ \"thuốc nhỏ mắt kháng sinh\", nhỏ 6–8 lần/ngày đã 11 ngày. Con gái lấy trong túi ra: tobramycin 0,3% + dexamethason 0,1%, nhãn ghi chất bảo quản benzalkonium clorid. Mấy hôm đầu bớt đỏ nên càng tin.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có nhỏ thuốc đều không' ông đáp 'đều, bác sĩ dặn sao tui làm vậy'. Chỉ lộ khi hỏi có nhỏ thêm thuốc gì khác, mua ngoài tiệm, hoặc bảo đưa hết lọ thuốc ra xem.",
+     "k": 1,
+     "y": "Tự nhỏ kháng sinh + corticoid nhiều lần/ngày"
+    },
+    {
+     "id": "bo_nuoc_mat",
+     "noi_dung": "Nước mắt nhân tạo chỉ nhỏ hai, ba ngày, thấy \"như nước lã\" nên cất; chườm ấm bữa được bữa không vì sợ đụng mắt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói thật khi bác sĩ hỏi lọ nước mắt còn bao nhiêu, ngày nhỏ mấy lần, hoặc hỏi không trách móc.",
+     "k": 1,
+     "y": "Bỏ điều trị nền"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Một tuần nay sổ mũi vì bụi trấu, mua gói thuốc cảm có viên chlorpheniramine uống ngày 2 lần; từ đó khô miệng, buồn ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng histamin thế hệ 1 mới dùng; khô miệng mới"
+    },
+    {
+     "id": "moi_truong",
+     "noi_dung": "Vẫn phụ xay lúa, kính đeo được vài bữa thì vướng nên bỏ; tối vẫn nằm quạt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa chỉnh được môi trường"
+    },
+    {
+     "id": "tu_mien2",
+     "noi_dung": "Không đau khớp mới, không khớp sưng, không sưng góc hàm; khô miệng chỉ có từ khi uống thuốc cảm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xét lại bệnh tự miễn: khô miệng có lý do thuốc"
+    },
+    {
+     "id": "hen2",
+     "noi_dung": "Hen vẫn êm, xịt như cũ, không phun khí dung, không uống corticoid.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hen ổn, corticoid chỉ dạng hít"
+    },
+    {
+     "id": "so_mo",
+     "noi_dung": "Sợ lên bệnh viện là bị mổ, bị múc mắt như ông Tư; xin bác sĩ đổi kháng sinh mạnh hơn để khỏi đi.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "duong_di",
+     "noi_dung": "Con gái xin nghỉ được sáng mai để chở ông lên khoa mắt bệnh viện huyện hoặc tỉnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Có điều kiện đi khám mắt ngay sáng mai"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, không sốt, lo lắng nhiều, nheo mắt tránh đèn, run tay. Được giải thích thì hợp tác.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Thị lực đeo kính: 5/10 mỗi mắt (lần trước 7/10), qua kính lỗ không tăng. Kết mạc cương tụ vừa hai mắt, vài hột nhỏ ở cùng đồ dưới; da mi không chàm, không mụn nước. Bờ mi đỏ, lỗ tuyến bít. Không mủ; lật mi không dị vật. Đồng tử 3 mm đều, phản xạ tốt; soi đèn chếch: tiền phòng sâu, không ngấn mủ. Thể thủy tinh đục nhẹ như trước.",
+     "k": 1
+    },
+    "giac_mac_fluorescein": {
+     "a": "TBUT 2 giây hai mắt. Chấm bắt màu dày, lan 2/3 dưới giác mạc hai bên (trên 20 chấm mỗi mắt), nhiều hơn hẳn lần trước; kết mạc cũng bắt màu. Không khuyết biểu mô thành mảng, không thâm nhiễm, không loét, không hình cành cây.",
+     "k": 1
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay: hai mắt tương đương, không căng cứng. Cách này không phát hiện được tăng nhãn áp nhẹ – vừa; cần đo bằng nhãn áp kế.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch trước tai, không sưng tuyến mang tai, dưới hàm.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Niêm mạc miệng hơi khô, còn ít nước bọt dưới lưỡi; không nấm miệng.",
+     "k": 0
+    },
+    "da": {
+     "a": "Trán, mũi, quanh mắt không ban đỏ, không mụn nước.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo cơ hô hấp phụ, gõ trong hai bên; nhịp thở 20 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "schirmer": {
+     "v": "n",
+     "n": "Bề mặt mắt đang tổn thương, kết quả không đổi quyết định chuyển."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "n": "Không tiết tố mủ; nếu nghi viêm giác mạc, việc lấy bệnh phẩm do bác sĩ mắt làm."
+    },
+    "anti_ssa_ssb": {
+     "v": "a",
+     "n": "Khô miệng mới có giải thích (thuốc cảm), không khớp viêm; xét sau nếu còn khi đã ngưng thuốc (AAO Dry Eye PPP 2023, tr. 20). Không trì hoãn chuyển."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,8 mmol/L (ăn cách 2 giờ)",
+     "n": "Không bắt buộc."
+    },
+    "ct_hoc_mat": {
+     "v": "n",
+     "n": "Không lồi mắt, không hạn chế vận nhãn, không chấn thương."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Khô mắt nặng lên, kèm tổn thương bề mặt nhãn cầu do thuốc (tự nhỏ kháng sinh + corticoid có chất bảo quản nhiều lần), bỏ nước mắt nhân tạo, uống kháng histamin thế hệ 1, còn tiếp xúc gió bụi; đang dùng corticoid nhỏ mắt chưa theo dõi nhãn áp",
+     "ok": 1,
+     "n": "Viêm kết giác mạc do thuốc/chất bảo quản: hay gặp khi nhỏ nhiều lần, gây cương tụ, hột cùng đồ dưới, trợt biểu mô (AAO Conjunctivitis PPP 2018, Bảng 1); thuốc nhỏ có chất bảo quản gây độc, mất ổn định màng nước mắt (TFOS DEWS III 2025, mục 4.6); kháng histamin làm nặng khô mắt (AAO Dry Eye PPP 2023, tr. 14)."
+    },
+    {
+     "t": "Viêm loét giác mạc (vi khuẩn, nấm, herpes) bị corticoid che hoặc làm nặng",
+     "n": "Chưa thấy thâm nhiễm, loét hay hình cành cây bằng đèn thường, nhưng không loại trừ được tổn thương sớm khi thiếu đèn khe; corticoid chống chỉ định tuyệt đối khi ổ loét đang tiến triển (QĐ 40/2015, loét giác mạc do vi khuẩn)."
+    },
+    {
+     "t": "Tăng nhãn áp do corticoid (glôcôm thứ phát)",
+     "n": "Đã nhỏ dexamethason 11 ngày; mắt mềm khi sờ không loại trừ được. Cần đo nhãn áp (AAO Blepharitis PPP 2018, Follow-Up)."
+    },
+    {
+     "t": "Glôcôm góc đóng cấp do thuốc kháng cholinergic",
+     "n": "Không đau dữ dội, không nhức đầu buồn nôn, đồng tử 3 mm, tiền phòng sâu khi soi đèn; thuốc cảm kháng cholinergic có thể gây cơn ở mắt góc hẹp (AAO PACD PPP 2026) nên vẫn ngưng thuốc."
+    },
+    {
+     "t": "Viêm kết mạc nhiễm khuẩn mới",
+     "n": "Không tiết tố mủ hay nhầy mủ; đổi kháng sinh mạnh hơn không có cơ sở."
+    },
+    {
+     "t": "Bệnh tự miễn (Sjögren)",
+     "n": "Khô miệng xuất hiện sau khi uống chlorpheniramine, không tuyến to, không khớp viêm; tiêu chuẩn Sjögren yêu cầu khô không giải thích được bằng lý do khác như thuốc (AAO Dry Eye PPP 2023, Bảng A3-1, tr. 32). Hỏi lại sau khi ngưng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bác sĩ mắt sớm, đi ngay sáng mai: khám đèn khe, đo nhãn áp; viết giấy chuyển ghi tên thuốc, số ngày nhỏ, thị lực 7/10 → 5/10, kết quả nhuộm, hen đang dùng corticoid hít",
+     "v": "c",
+     "n": "Đau vừa, không đáp ứng, giảm thị lực cần bác sĩ mắt (AAO Dry Eye PPP 2023, tr. 26); đã dùng corticoid nhỏ phải đo nhãn áp (AAO Blepharitis PPP 2018). Mốc \"sáng mai\" là suy luận của ca, tài liệu không nêu giờ."
+    },
+    {
+     "t": "Ngưng lọ kháng sinh + corticoid từ tối nay, đem lọ theo; bác sĩ mắt quyết định theo dõi hay cần dùng thuốc gì thay",
+     "v": "c",
+     "n": "Viêm kết giác mạc do thuốc: ngưng tác nhân thì hồi phục dần trong nhiều tuần đến nhiều tháng (AAO Conjunctivitis PPP 2018, mục Medication-induced). Corticoid nhỏ có nguy cơ tăng nhãn áp, đục thể thủy tinh (AAO Blepharitis PPP 2018; AAO Dry Eye PPP 2023, tr. 24)."
+    },
+    {
+     "t": "Ngưng gói thuốc cảm có chlorpheniramine",
+     "v": "c",
+     "n": "Kháng histamin thế hệ 1 nên tránh ở người cao tuổi (AGS Beers 2023, Bảng 2), làm nặng khô mắt (AAO Dry Eye PPP 2023, tr. 14), thuốc cảm kháng cholinergic có thể gây cơn góc đóng ở mắt góc hẹp (AAO PACD PPP 2026)."
+    },
+    {
+     "t": "Nước mắt nhân tạo không chất bảo quản nhỏ thường xuyên, thêm gel hoặc mỡ bôi trơn (không thuốc) trước ngủ",
+     "v": "c",
+     "n": "Nhỏ nhiều lần thì dùng loại không chất bảo quản; gel, mỡ lâu trôi hơn nhưng làm mờ (AAO Dry Eye PPP 2023, tr. 22–23); thuốc bôi qua đêm (Bảng 3 Bước 2). Nước mắt không chất bảo quản có ích trong viêm do thuốc (AAO Conjunctivitis PPP 2018)."
+    },
+    {
+     "t": "Giải thích không trách: mờ, đỏ hơn có lý do sửa được; chưa thấy loét nhưng phải đo nhãn áp; đi khoa mắt không có nghĩa là mổ; con gái cùng nghe",
+     "v": "c",
+     "n": "Đánh giá lại tuân thủ, hiểu biết và nhắc lại thông tin định kỳ (AAO Dry Eye PPP 2023, mục Counseling, tr. 26)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay trong đêm nếu đau nhức dữ dội, nhức đầu, buồn nôn, quầng sáng, mờ sụt nhanh, đốm trắng trên tròng đen, mủ",
+     "v": "c",
+     "n": "Triệu chứng cơn góc đóng cấp (AAO PACD PPP 2026) và loét giác mạc: đau nhức, chói, mờ, ổ loét (QĐ 40/2015)."
+    },
+    {
+     "t": "Giữ thuốc xịt hen; tiếp tục chắn gió bụi, chưa quạt lúa đến khi mắt ổn",
+     "v": "c",
+     "n": "Tránh gió, bụi (AAO Dry Eye PPP 2023, tr. 14, 22). Không có lý do đổi thuốc hen."
+    },
+    {
+     "t": "Chườm ấm, lau bờ mi nhẹ tay, ngưng nếu đau thêm",
+     "v": "a",
+     "n": "Vẫn là điều trị nền rối loạn tuyến Meibomius (AAO Blepharitis PPP 2018); làm nhẹ được, có thể chờ bác sĩ mắt."
+    },
+    {
+     "t": "Cho nhỏ tiếp lọ kháng sinh + corticoid vì mấy hôm đầu bớt đỏ",
+     "v": "h",
+     "n": "Tiếp tục corticoid không theo dõi nhãn áp, không đèn khe; nguy cơ tăng nhãn áp, đục thể thủy tinh, làm nặng nhiễm trùng giác mạc ẩn (AAO Blepharitis PPP 2018; QĐ 40/2015; AAO Conjunctivitis PPP 2018)."
+    },
+    {
+     "t": "Đổi sang kháng sinh nhỏ mắt \"mạnh hơn\" theo ý ông",
+     "v": "w",
+     "n": "Không dấu nhiễm khuẩn; kháng sinh gây độc bề mặt (AAO Conjunctivitis PPP 2018, mục Treatment)."
+    },
+    {
+     "t": "Đổi loại nước mắt nhân tạo, hẹn lại 2 tuần, không chuyển",
+     "v": "w",
+     "n": "Đã có tiêu chí cần bác sĩ mắt (AAO Dry Eye PPP 2023, tr. 26)."
+    },
+    {
+     "t": "Cho thuốc co mạch và kháng histamin uống để bớt đỏ, chảy nước",
+     "v": "w",
+     "n": "Đỏ dội lại (AAO Conjunctivitis PPP 2018); kháng histamin làm nặng khô mắt (AAO Dry Eye PPP 2023, tr. 14)."
+    },
+    {
+     "t": "Gọi xe cấp cứu chuyển ngay trong đêm",
+     "v": "w",
+     "n": "Chưa có dấu hiệu cấp cứu; chuyển sớm sáng mai là đủ, kèm dặn dấu hiệu đi ngay."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Khô mắt nặng lên sau 2 tuần",
+     "Tổn thương bề mặt nhãn cầu do thuốc nhỏ kháng sinh + corticoid có chất bảo quản dùng 6–8 lần/ngày",
+     "Góp phần: bỏ nước mắt nhân tạo, uống chlorpheniramine, vẫn quạt lúa không kính",
+     "Nguy cơ cần loại trừ: tăng nhãn áp do corticoid, viêm loét giác mạc bị che",
+     "Giảm thị lực 7/10 → 5/10: chuyển bác sĩ mắt"
+    ],
+    "phan_tich_chan_doan": [
+     "\"Nặng hơn\" thì đánh giá lại từ đầu, không tăng thuốc theo phản xạ: chẩn đoán đúng không; có làm theo không; có thêm thuốc gì; có bệnh mới hay biến chứng không.",
+     "Câu hỏi mở khóa: \"Ngoài thuốc bữa trước, ông nhỏ hay uống thêm gì? Cho tôi xem hết.\" Hỏi \"có nhỏ đều không\" chỉ nhận được chữ \"có\".",
+     "Khám so sánh với lượt 1: thị lực 7/10 → 5/10, chấm bắt màu từ dưới 10 lên trên 20, TBUT 4–3 → 2 giây, thêm hột cùng đồ.",
+     "Xét lại tự miễn: khô miệng mới nhưng đi sau thuốc kháng histamin; tiêu chuẩn Sjögren cần khô không do lý do khác (AAO Dry Eye PPP 2023, Bảng A3-1).",
+     "Dừng lại kiểm tra: điều nguy hiểm nhất nếu mình sai là tăng nhãn áp và loét giác mạc bị corticoid che – cả hai cần máy mà tối nay không có."
+    ],
+    "phan_tich_xu_tri": [
+     "Nâng mức chăm sóc: chuyển bác sĩ mắt (AAO Dry Eye PPP 2023, tr. 26: đau vừa/nặng, không đáp ứng, giảm thị lực – dù một phần do không làm đúng, vẫn phải khám đèn khe và đo nhãn áp).",
+     "Không cấp cứu trong đêm vì không đau dữ dội, không dấu cơn góc đóng, chưa thấy loét; chuyển sớm sáng mai, có dặn dấu hiệu đi ngay.",
+     "Việc làm được ngay trước khi chuyển: ngưng hai thuốc gây hại, nước mắt không chất bảo quản, gel đêm, giấy chuyển đủ, trấn an.",
+     "Corticoid nhỏ 11 ngày: ngưng theo nguyên tắc bỏ tác nhân; AAO Blepharitis PPP 2018 mô tả giảm dần rồi ngưng corticoid khi viêm đã kiểm soát – bác sĩ mắt đánh giá sáng mai có cần giảm dần, theo dõi nhãn áp.",
+     "Rút kinh nghiệm lượt 1: từ chối kháng sinh chưa đủ; cần hỏi trước \"nếu không đỡ ông định làm gì\", đưa số liên lạc, hẹn gần hơn cho người quá sợ (suy luận)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Nước mắt nhân tạo không chất bảo quản (natri hyaluronat hoặc carboxymethylcellulose, đơn liều)",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "1–2 giọt mỗi mắt, khoảng 6 lần/ngày, thêm khi cộm",
+      "duong": "Nhỏ mắt",
+      "thoi_diem": "Cách đều trong ngày",
+      "so_ngay": "Đến khi bác sĩ mắt đánh giá và chỉnh",
+      "ghi_chu": "Trên 4 lần/ngày dùng loại không chất bảo quản (AAO Dry Eye PPP 2023, tr. 22–23); 1–2 giọt khi cần: 21 CFR 349.60 (nguồn bổ sung tự tìm). Số 6 lần là lựa chọn của ca."
+     },
+     {
+      "thuoc": "Gel hoặc thuốc mỡ bôi trơn mắt (không kháng sinh, không corticoid)",
+      "ham_luong": "Theo chế phẩm",
+      "lieu": "Một dải ngắn hoặc 1 giọt gel mỗi mắt",
+      "duong": "Tra mắt",
+      "thoi_diem": "Trước khi ngủ",
+      "so_ngay": "Đến khi bác sĩ mắt đánh giá",
+      "ghi_chu": "Thuốc đặc lưu lâu hơn nhưng gây mờ (AAO Dry Eye PPP 2023, tr. 22); điều trị qua đêm (Bảng 3 Bước 2). Lượng tra là thực hành, không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Budesonid/formoterol (đang dùng)",
+      "ham_luong": "Theo bình đang dùng",
+      "lieu": "Giữ nguyên liều theo toa",
+      "duong": "Hít",
+      "thoi_diem": "Như toa cũ",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Không đổi; súc miệng sau xịt (GINA 2026)."
+     }
+    ],
+    "dan_do": [
+     "Tối nay ngưng lọ \"kháng sinh\" và gói thuốc cảm; bỏ cả hai vào túi đem theo cho bác sĩ mắt.",
+     "Nhỏ nước mắt không chất bảo quản, gel trước ngủ; con gái nhỏ giúp (AAO Dry Eye PPP 2023, tr. 22–23).",
+     "Sáng mai lên khoa mắt, đem giấy chuyển, sổ khám, bình xịt hen. Đi khám không có nghĩa là mổ; bác sĩ cần đo áp suất trong mắt.",
+     "Đi cấp cứu ngay trong đêm nếu đau nhức dữ dội, nhức đầu, buồn nôn, thấy quầng quanh đèn, mờ sụt nhanh, có đốm trắng hay mủ (AAO PACD PPP 2026; QĐ 40/2015).",
+     "Đeo kính che khi ra sân, chưa quạt lúa; không dụi, không xông, không đắp lá.",
+     "Khám mắt xong quay lại phòng khám để rà thuốc và kế hoạch dài hạn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sáng hôm sau khoa mắt khám đèn khe: viêm giác mạc chấm lan tỏa, không loét; nhãn áp mắt phải 24, trái 23 mmHg. Bác sĩ mắt cho ngưng hẳn thuốc có corticoid, theo dõi nhãn áp, dùng nước mắt không chất bảo quản, gel đêm, chườm ấm mi. Sau 2 tuần nhãn áp về 16–17 mmHg. Sau 6 tuần mắt hết đỏ, hết rát, thị lực đeo kính về 7/10; giác mạc sạch. Con gái giữ việc nhỏ thuốc, ông đeo kính khi ra sân lúa và không còn đòi kháng sinh. Khô mắt là bệnh mạn: ổn định nhưng cần duy trì. (Diễn biến sau chuyển do ca tự thiết kế.)",
+ "nhieu": [
+  "Đau hai gối, cứng buổi sáng chừng mười phút: thoái hóa gối lâu năm, không phải bằng chứng bệnh tự miễn.",
+  "Nhìn xa mờ nhẹ cả năm do đục thể thủy tinh: không phải biến chứng của đợt này.",
+  "Ông Tư xóm trên bị múc mắt: giải thích nỗi sợ, không phải dữ kiện bệnh của ông Cần.",
+  "Thuốc xịt hen: thuốc đang dùng cần ghi nhận; không được AAO 2023 nêu trong các thuốc làm khô mắt, không tự ngưng."
+ ],
+ "bai_hoc_bien": [
+  "Sợ hãi quá mức: trấn an bằng dữ kiện (đã xem gì, thấy gì), báo trước từng bước; không trấn an suông, không trấn an bằng toa kháng sinh.",
+  "Muốn được kê kháng sinh: phải hỏi ra và hỏi tiếp 'nếu tôi không kê thì ông định làm gì'; nếu không, lượt sau là lọ kháng sinh + corticoid mua ngoài tiệm.",
+  "Người 78 tuổi, tay run, vợ mắt kém: kế hoạch nhỏ thuốc phải có tên người nhỏ.",
+  "Ngoài giờ, không kỹ thuật viên: khô mắt chẩn đoán được bằng khám; cái cần máy (nhãn áp, đèn khe) là lý do chuyển khi nặng lên.",
+  "Khiêng, quạt lúa: hỏi công việc đang làm lúc khởi phát, chấn thương do hạt lúa, và đưa cách che mắt làm được.",
+  "Thuốc xịt hen: rà mọi thuốc nhưng không bỏ nhầm thuốc đang cần."
+ ],
+ "diem_nho": [
+  "Khô mắt là chẩn đoán lâm sàng; không xét nghiệm nào đủ một mình (AAO Dry Eye PPP 2023, tr. 11).",
+  "TBUT với fluorescein: dưới 10 giây (AAO 2023) hoặc dưới 5 giây (TFOS DEWS III 2025).",
+  "Nước mắt nhân tạo trên 4 lần/ngày: chọn loại không chất bảo quản (AAO 2023, tr. 22–23).",
+  "Nam giới bị khô mắt: chủ động hỏi bệnh kèm (khô miệng, khớp, da, tuyến giáp).",
+  "Khô mắt 'nặng hơn': hỏi thuốc tự mua trước khi nâng bậc điều trị.",
+  "Chuyển bác sĩ mắt: đau vừa – nặng, không đáp ứng, thâm nhiễm/loét giác mạc, sẹo kết mạc tiến triển, giảm thị lực (AAO 2023, tr. 26)."
+ ],
+ "nguon": [
+  "AAO 2023 – Dry Eye Syndrome Preferred Practice Pattern (TL-0556): tr. 11, 13–15, 17, 19–26, Phụ lục 3 (tr. 31–32), Phụ lục 5 (tr. 34–35)",
+  "TFOS DEWS III 2025 – Executive Summary (TL-0551): mục 2, Hình 1, mục 4.6",
+  "AAO 2018 – Blepharitis Preferred Practice Pattern (TL-0565): mục Treatment, Follow-Up",
+  "AAO 2018 – Conjunctivitis Preferred Practice Pattern (TL-0266): Bảng 1, mục Treatment, Medication-induced, Bacterial Conjunctivitis",
+  "AAO 2026 – Primary Angle-Closure Disease Preferred Practice Pattern (TL-0047): History, Acute Angle-Closure Crisis, mục cảnh báo người nghi góc đóng",
+  "BYT QĐ 40/2015 – bệnh về mắt (TL-0242): Viêm kết mạc cấp, Viêm kết mạc dị ứng, Viêm kết giác mạc mùa xuân (mục 4b), Loét giác mạc do vi khuẩn, Glôcôm góc đóng nguyên phát",
+  "AGS 2023 Beers Criteria (TL-0022): Bảng 2, kháng histamin thế hệ 1",
+  "GINA 2026 (TL-0137): người cao tuổi, súc miệng sau hít corticoid, tác dụng phụ corticoid",
+  "GOLD 2026 (TL-0138): corticoid hít và mắt; khí dung kháng cholinergic với mặt nạ",
+  "TT 20/2022/TT-BYT (TL-0010): danh mục thuốc nhỏ mắt",
+  "Nguồn bổ sung tự tìm: 21 CFR 349.60 (cách dùng chất làm trơn nhãn cầu không kê đơn) https://www.law.cornell.edu/cfr/text/21/349.60"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 24/12/2026. Đã đọc TL-0556 (toàn bộ phần lâm sàng, Phụ lục 3, 5), TL-0551 (Executive Summary), TL-0565 (Treatment, Follow-Up), TL-0266, TL-0047, TL-0242, TL-0022, TL-0137, TL-0138 theo đoạn.",
+  "Không có trong tài liệu đã tải: phần riêng điều trị khô mắt ở người ≥ 75 tuổi; mốc tái khám 2 tuần; giờ chuyển 'sáng mai'; lượng tra gel/mỡ; hướng dẫn Bộ Y tế về khô mắt người lớn (QĐ 40/2015 chỉ có khô mắt do thiếu vitamin A).",
+  "Ngưỡng TBUT và omega-3: theo mục đã có trong sổ mâu thuẫn (từ ca TM-0272), không thêm mục mới.",
+  "Diễn biến lượt 2 và kết cục (nhãn áp, thời gian hồi phục) là thiết kế của ca."
+ ]
+}
