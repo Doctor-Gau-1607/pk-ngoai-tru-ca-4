@@ -1,0 +1,897 @@
+{
+ "ma_ca": "TK-0418",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TK_benh_than_kinh_ngoai_bien_dtd_ruou",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Bệnh thần kinh ngoại biên (ĐTĐ/rượu)",
+  "chan_doan_phai_loai_tru": [
+   "Thiếu B12",
+   "Chèn ép rễ"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Chủ quán ăn",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ",
+  "ly_do_that_su_den_kham": "Sợ đột quỵ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Lã Thị Hạnh",
+  "tuoi": 51,
+  "gioi": "Nữ",
+  "nghe": "Chủ quán dê núi ở đầu đường vào khu du lịch, vừa đứng bếp vừa ra bàn tiếp khách tới khuya",
+  "can_nang": 60,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi 'chị'. Chị xưng 'em', gọi 'bác sĩ'; gọi con gái là 'cái Huyền'. Con gái xưng 'cháu', gọi mẹ là 'mẹ cháu'.",
+  "tinh_cach": "Mềm mỏng, ngọt giọng, hay cười xòa và nói nhẹ đi mọi chuyện như đang chiều khách. Sợ mang tiếng đàn bà uống rượu nên né chuyện chén. Sau ba nơi khám thì nản và ngờ: nghe lời giải thích chung chung là gật cho qua; chỉ cởi mở khi thấy bác sĩ cúi xuống khám tận bàn chân và hỏi từng nơi trước đã làm gì.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: đưa cả túi thuốc và phim cũ, trả lời 'mấy chỗ kia cũng hỏi thế rồi ạ', đoán trước là lại 'thiếu canxi', xin thử cái mạnh hơn (truyền, chụp). Chuyện đường máu, rượu, nỗi sợ tai biến phải hỏi cụ thể mới nói.",
+  "nguoi_nha": "Con gái Quách Thu Huyền, 23 tuổi, kế toán, chở mẹ đi và ngồi cạnh. Biết: mẹ đêm hay dậy xoa chân, tối đi hụt bước, vừa uống thuốc đi ngoài, 'thỉnh thoảng uống với khách vài chén'. Không biết: tờ giấy đường máu, lượng rượu thật, nỗi sợ của mẹ. Chỉ chen lời khi được hỏi hoặc khi mẹ nói giảm.",
+  "ten_nguoi_nha": "Quách Thu Huyền",
+  "ngoai_hinh": {
+   "da": "#c8946c",
+   "toc": "#1f1613",
+   "kieuToc": "bui",
+   "ao": "#7a3f56",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d4a27c",
+    "toc": "#2a1c16",
+    "kieuToc": "dai",
+    "ao": "#4d7a68",
+    "aoKieu": "thun",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Hai bàn chân lạnh buốt, tê, đi hay tuột dép; đã khám ba nơi không đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am",
+   "tham_do"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (máu, nước tiểu, đường huyết mao mạch), không có điện cơ, điện tim, siêu âm; không có X-quang, CT, MRI. Chỉ có huyết áp kế, nhiệt kế, máy đo SpO₂, cân, ống nghe, búa phản xạ, kim dùng một lần, âm thoa 128 Hz, monofilament 10 g. Bệnh viện đa khoa khu vực cách 12 km làm được xét nghiệm máu và siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · khám lần đầu",
+   "tiep_don": "Chị Lã Thị Hạnh, 51 tuổi, chủ quán ăn, con gái đưa đến buổi sáng. Than tê, lạnh hai bàn chân; đã khám nơi khác, chưa đỡ. Chị xách theo một túi thuốc và một phim X-quang cũ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Chị Hạnh được gọi xe chuyển cấp cứu vì 'tê chân, sợ đột quỵ'. Triệu chứng của chị đến từ từ nhiều tháng, ở cả hai bàn chân, khám không có dấu thần kinh khu trú, trong khi nhồi máu não thường khởi phát đột ngột với liệt, mất cảm giác nửa người, rối loạn ngôn ngữ, liệt mặt (QĐ 3312/2024, mục 3.1). Chị mất một buổi bán hàng, tốn tiền, về nhà càng tin mình sắp tai biến, còn đôi bàn chân và nguyên nhân thật vẫn bị bỏ lại.",
+    "chuyen_tuyen": "Chị Hạnh được gửi thẳng lên ngoại thần kinh chụp cộng hưởng từ cột sống vì phim X-quang cũ ghi 'thoái hóa'. Chị không đau lan theo đường thần kinh, tổn thương đối xứng hai bên theo chiều dài dây; điện cơ, MRI hay chuyển chuyên khoa hiếm khi cần trừ khi biểu hiện không đối xứng, không theo chiều dài, cấp tính, có yếu vận động hoặc chẩn đoán còn mơ hồ (ADA 2026 mục 12, tr. S265). Chị thêm một nơi khám thứ tư, đường huyết và rượu không ai xử trí, chân mất cảm giác vẫn bôi cao và ngâm nước nóng.",
+    "nhap_vien": "Chị Hạnh nằm viện mấy ngày để 'truyền thuốc bổ thần kinh'. Chị không có dấu hiệu cấp tính, việc cần làm (ngưng thuốc bôi, chăm sóc chân, giảm rượu, thuốc đau, xét nghiệm) đều làm được ngoại trú và đáp ứng thuốc đau chỉ đánh giá được sau 2–4 tuần (QĐ 3510/2025 mục 3.3.3). Quán đóng cửa, chi phí đội lên, và khi ra viện chị vẫn chưa biết vì sao chân bị như vậy."
+   },
+   "loi_mo": "Dạ em chào bác sĩ ạ. Hai bàn chân em cứ lạnh buốt như ngâm nước đá, chân trái nhất, đi trong bếp mà như dẫm lên bông. Em đi ba chỗ rồi, thuốc cả túi đây mà vẫn thế. Chắc bác sĩ cũng lại bảo em thiếu canxi thôi ạ.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "128/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai bàn chân lạnh buốt, tê, đi như dẫm lên bông; chị thấy chân trái rõ hơn. Đã đi ba nơi, uống nhiều thuốc mà không đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Than chính: lạnh buốt, đi trên bông, chị cảm nhận lệch một bên"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Khoảng nửa năm nay, bắt đầu bằng chuột rút bắp chân ban đêm và tê đầu ngón chân CẢ HAI bên, lúc đầu nhẹ nên chị bỏ qua; rồi lan lên quá mắt cá. Tăng dần, không lần nào đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát từ từ, hai bên, từ ngọn chi lan lên"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Buốt nhức nhiều nhất chiều tối sau khi đứng bếp và lúc nằm, khoảng 6/10, đêm thức 2–3 lần xoa chân. Sờ chân thì con gái bảo vẫn ấm. Đắp chăn chạm đầu ngón cũng khó chịu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau thần kinh ảnh hưởng giấc ngủ; lạnh buốt dù chân ấm"
+    },
+    {
+     "id": "thang_bang",
+     "noi_dung": "Ba tháng nay đi dép hay tuột mà không biết; tối đi ra sau bếp hụt bước, phải vịn tường. Chưa ngã. Tay vẫn chặt, thái bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất cảm giác và thăng bằng (sợi lớn); tay chưa bị"
+    },
+    {
+     "id": "khong_khu_tru",
+     "noi_dung": "Không lúc nào yếu tay chân một bên, không méo miệng, không nói ngọng, không mờ mắt đột ngột. Lưng mỏi cuối ngày nhưng không đau lan xuống chân, ho hắt hơi không tăng, tiêu tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu khu trú, không đau kiểu rễ, không rối loạn cơ tròn"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Năm tuần trước đau bụng đi ngoài, chị tự ra hiệu thuốc mua ciprofloxacin và metronidazol uống 5 ngày. Đang uống thuốc mà tiếp khách vài chén thì đỏ bừng, nôn nao khác hẳn. Sau đợt ấy chân buốt tăng rõ nên chị nghĩ 'thuốc nó ngấm vào chân'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự uống kháng sinh; triệu chứng đã có trước đó nhiều tháng",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi thuốc đã uống gần đây, thuốc tự mua, kháng sinh, hoặc trước khi nặng lên có chuyện gì."
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Một tháng nay bôi một hộp cao màu nâu đen không nhãn mua của ông lang, bôi xong quấn ni lông, tối ngâm chân nước gừng muối thật nóng 'cho ấm'. Chị không biết nước nóng đến đâu vì chân không cảm thấy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc bôi không rõ, ngâm nước nóng trên chân mất cảm giác",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi thuốc bôi, xoa, đắp, ngâm chân, hoặc hỏi về vết trên bàn chân."
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Nơi 1: hiệu thuốc bảo thiếu máu não, thiếu canxi, uống thuốc bổ não và canxi một tháng. Nơi 2: phòng khám tư chụp X-quang lưng, bảo thoái hóa chèn dây thần kinh, cho thuốc xương khớp và kéo nắn hai tuần. Nơi 3: ông lang bảo phong hàn, châm cứu, bán cao bôi. Chị nói chưa nơi nào chạm thử cảm giác bàn chân, cũng không ai hỏi rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba lần điều trị thất bại, chưa ai khám cảm giác hay hỏi rượu"
+    },
+    {
+     "id": "duong_cu",
+     "noi_dung": "Mười bốn tháng trước đi khám sức khỏe: đường máu lúc đói 8,9 mmol/L, HbA1c 7,4%, người ta bảo đái tháo đường. Chị cất tờ giấy trong ví, không uống thuốc vì sợ 'uống là uống cả đời', nghe nói hại thận. Gần đây khát, đêm dậy tiểu 1–2 lần. Con gái không biết.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Đái tháo đường típ 2 đã đủ tiêu chuẩn nhưng bỏ lửng",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi đã từng thử đường máu, khám sức khỏe, được bảo mắc bệnh gì chưa; hoặc hỏi khát, tiểu đêm rồi hỏi tiếp."
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Tám năm nay mỗi tối tiếp khách 3–4 chén rượu nếp nhỏ (chén 30 ml), mỗi tháng vài tối đông khách 6–7 chén; uống xong mới ngủ được. Đã mấy lần định bớt không được, chồng con càu nhàu mà vẫn uống. Sáng không run tay, không uống buổi sáng, chưa từng co giật hay mê sảng.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Uống rượu hằng ngày lâu năm; hỏi được cả dấu hiệu cai",
+     "dieu_kien_lo": "Hỏi chung 'chị có uống rượu không' thì cười 'thỉnh thoảng tí cho khách vui'. Chỉ nói thật khi bác sĩ hỏi riêng, không phán xét: mỗi tối mấy chén, mấy ngày một tuần, từ bao giờ."
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Hay cồn ruột sau tiếp khách nên tự mua omeprazol uống gần như hằng ngày hai năm nay. Ăn uống thất thường, ăn đứng trong bếp; vẫn ăn thịt cá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ức chế bơm proton dài ngày: nguy cơ thiếu B12"
+    },
+    {
+     "id": "loai_tru_khac",
+     "noi_dung": "Không sốt, không sụt cân, chưa từng ung thư hay hóa trị, không làm việc với thuốc trừ sâu hay hóa chất; không biết bị bệnh thận, tuyến giáp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Sàng lọc nguyên nhân khác"
+    },
+    {
+     "id": "so_tai_bien",
+     "noi_dung": "Mẹ chị tai biến năm ngoái, liệt nửa trái, nằm một chỗ; trước đó mấy hôm bà kêu tê chân trái. Từ khi chân trái mình lạnh, chị đêm nào cũng thử nắm tay trái, không dám ngủ, mua sẵn hộp an cung để đầu giường. Chị đến đây thật ra để biết mình có sắp bị như mẹ không.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: sợ đột quỵ",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, sao chú ý chân trái, hoặc hỏi trong nhà có ai tai biến."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Cao 155 cm, nặng 60 kg, BMI 25,0, vòng eo 84 cm. Da niêm mạc không nhợt, không vàng; không sao mạch, không phù.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Hai bàn chân ấm, da khô, nứt gót, còn dính lớp cao nâu đen; mô ngón cái chân trái có một bọng nước đã xẹp khoảng 1 cm, nền sạch, không nóng đỏ – chị không hề biết. Monofilament 10 g: không nhận biết ở đầu ngón cái và chỏm xương bàn I cả hai chân. Không biến dạng, không loét.",
+     "k": 1,
+     "hien": "Hai bàn chân ấm, da khô, nứt gót, dính cao bôi; mô ngón cái trái có bọng nước đã xẹp khoảng 1 cm. Monofilament 10 g: mất nhận biết đầu ngón cái và chỏm xương bàn I hai bên."
+    },
+    "than_kinh": {
+     "a": "Mặt cân, nói rõ, dây sọ bình thường, không rơi tay; sức cơ tứ chi 5/5. Giảm cảm giác kim châm và nhiệt kiểu mang tất đến 1/3 giữa cẳng chân, HAI BÊN như nhau. Rung âm thoa 128 Hz giảm ở ngón cái hai bên, còn ở mắt cá. Phản xạ gân gót giảm hai bên, gối bình thường; Babinski âm tính. Romberg chao nhẹ. Hai tay cảm giác bình thường. Không vùng mất cảm giác theo một rễ hay một dây.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Cột sống thắt lưng không biến dạng, ấn cạnh sống không đau chói; Lasègue âm tính hai bên, không điểm đau Valleix; háng, gối vận động bình thường.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân và chày sau bắt rõ hai bên; đổ đầy mao mạch dưới 2 giây; không âm thổi đùi.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi được không cần đỡ, chân hơi dạng khi quay người; đi nối gót loạng choạng nhẹ.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 128/82 mmHg, mạch 82; đứng 122/80 mmHg, mạch 90; không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 86 lần/phút, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 86 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "rang_ham_mat": {
+     "a": "Lưỡi còn gai, không đỏ trơn, không loét miệng.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo lắng, ngủ kém; khí sắc chưa trầm rõ, không có ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "hba1c": {
+     "v": "e",
+     "r": "8,1%",
+     "ab": 1,
+     "n": "Xác nhận và theo dõi đái tháo đường; chẩn đoán cần 2 kết quả trên ngưỡng (QĐ 5481/2020 Phần 2 mục 1.1). Ở đây không làm được: dùng giấy khám cũ và viết giấy đi xét nghiệm."
+    },
+    "glu": {
+     "v": "u",
+     "r": "9,4 mmol/L (đói)",
+     "ab": 1,
+     "bang": {
+      "glu": 9.4
+     },
+     "n": "Đi cùng HbA1c ở lần lấy máu."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Phòng khám không có máy thử.",
+     "n": "Có máy thì thử ngay được mức đường huyết; không thay cho chẩn đoán trên máu tĩnh mạch."
+    },
+    "b12": {
+     "v": "e",
+     "r": "468 ng/L",
+     "n": "Có triệu chứng thần kinh ngoại biên và yếu tố nguy cơ (ức chế bơm proton) thì nên xét nghiệm (NICE NG239 mục 1.2.5, Hộp 2), lấy máu trước khi bổ sung (mục 1.3.4)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Creatinin 62 µmol/L · eGFR 104",
+     "bang": {
+      "creat": 62,
+      "egfr": 104
+     },
+     "n": "Cần để chỉnh liều pregabalin (QĐ 3510/2025 mục 3.3.3.1) và chọn metformin; suy thận là nguyên nhân cần phân biệt (mục 3.2.4)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 58 · ALT 41 U/L",
+     "ab": 1,
+     "bang": {
+      "ast": 58,
+      "alt": 41
+     },
+     "n": "Uống rượu nhiều năm kèm bệnh thần kinh đối xứng: cần nghĩ tới bệnh gan do rượu và thử men gan (EASL 2018, mục rối loạn sử dụng rượu)."
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "r": "GGT 176 U/L",
+     "ab": 1,
+     "n": "EASL 2018: GGT, AST, ALT và thử xơ hóa gan khi sàng lọc."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 128 g/L · MCV 101 fL",
+     "ab": 1,
+     "bang": {
+      "hgb": 128,
+      "mcv": 101
+     },
+     "n": "Tìm thiếu máu, hồng cầu to; không có thiếu máu cũng không loại được thiếu B12 (NICE NG239 mục 1.2.3)."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "TSH 1,9 mIU/L",
+     "n": "Suy giáp là chẩn đoán phân biệt (QĐ 3510/2025 mục 3.2.4)."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "LDL-C 3,4 mmol/L",
+     "ab": 1,
+     "n": "Đánh giá nguy cơ tim mạch ở người đái tháo đường (QĐ 3510/2025 mục 3.3.1)."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang.",
+     "n": "Không bắt buộc cho quyết định hôm nay."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Không có dấu thần kinh khu trú khởi phát đột ngột (QĐ 3312/2024 mục 3.1)."
+    },
+    "xq_cot_song": {
+     "v": "n",
+     "r": "Đã có phim cũ: thoái hóa nhẹ.",
+     "n": "X-quang thường ít giá trị tìm nguyên nhân chèn ép, thoái hóa hay gặp (QĐ 361/2014, bài Đau thần kinh tọa mục 3.1.2)."
+    },
+    "mri_cot_song": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Biểu hiện đối xứng, theo chiều dài, không yếu vận động (ADA 2026 mục 12, tr. S265)."
+    },
+    "dien_co": {
+     "v": "n",
+     "r": "Không cần lúc này.",
+     "n": "Lâm sàng đủ chẩn đoán (ADA 2026 mục 12, tr. S265); chỉ làm khi không điển hình hoặc còn nghi ngờ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh đa dây thần kinh ngoại biên cảm giác đối xứng ngọn chi, thể có đau, do đái tháo đường típ 2 chưa điều trị phối hợp uống rượu; đã mất cảm giác bảo vệ, bọng nước ở bàn chân trái",
+     "ok": 1,
+     "n": "Từ từ, hai bên, mang tất; mất monofilament, giảm rung, gân gót giảm; giấy đường máu cũ đủ tiêu chuẩn; rượu hằng ngày tám năm (QĐ 3510/2025 mục 3.2, 3.2.4)."
+    },
+    {
+     "t": "Bệnh thần kinh do thiếu vitamin B12",
+     "n": "Chưa loại được bằng lâm sàng: omeprazol dài ngày, tê và mất thăng bằng (NICE NG239 mục 1.2.5; QĐ 3510/2025 mục 3.2.4). Ít nghĩ hơn vì không viêm lưỡi, Babinski âm, gân gối bình thường; phải xét nghiệm."
+    },
+    {
+     "t": "Chèn ép rễ thần kinh thắt lưng – cùng (thoát vị đĩa đệm)",
+     "n": "Ít nghĩ: không đau lan theo đường thần kinh, Lasègue và Valleix âm, không theo rễ, hai bên đối xứng (QĐ 361/2014, Đau thần kinh tọa mục 3.1). Phim thoái hóa không giải thích được mất cảm giác kiểu mang tất."
+    },
+    {
+     "t": "Đột quỵ não hoặc cơn thiếu máu não thoáng qua",
+     "n": "Không: diễn tiến nửa năm, hai bên, không liệt, không rối loạn ngôn ngữ, không liệt mặt (QĐ 3312/2024 mục 3.1)."
+    },
+    {
+     "t": "Bệnh động mạch chi dưới gây lạnh chân",
+     "n": "Chân ấm, mạch mu chân và chày sau rõ; lạnh buốt ở đây là cảm giác bất thường của dây thần kinh."
+    },
+    {
+     "t": "Bệnh thần kinh do kháng sinh tự uống là nguyên nhân duy nhất",
+     "n": "Triệu chứng có trước đợt thuốc nhiều tháng. Ciprofloxacin và metronidazol đều có thể độc thần kinh nên có thể góp phần làm nặng, không đủ giải thích toàn bộ (WHO AWaRe 2022; QĐ 708/2015)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích đây là bệnh dây thần kinh hai chân, khám không thấy dấu đột quỵ; dạy dấu hiệu đột quỵ khởi phát đột ngột (liệt mặt, yếu hoặc mất cảm giác nửa người, nói khó, mất thị lực) thì gọi cấp cứu ngay và ghi giờ",
+     "v": "c",
+     "n": "QĐ 3312/2024 mục 3.1 (dấu hiệu, giờ khởi phát quyết định tái tưới máu) và phần phòng bệnh: kiểm soát đái tháo đường, huyết áp."
+    },
+    {
+     "t": "Ngưng cao bôi không rõ và ngâm nước nóng; chăm sóc bọng nước; dặn kiểm tra bàn chân hằng ngày, rửa nước dưới 37°C, không đi chân trần, đi giày dép vừa chân",
+     "v": "c",
+     "n": "QĐ 3510/2025 mục 3.5; ADA 2026 KC 12.25: đã mất cảm giác thì khám chân mỗi lần gặp."
+    },
+    {
+     "t": "Dặn không tự mua kháng sinh; báo mỗi lần khám rằng đã uống ciprofloxacin, metronidazol",
+     "v": "c",
+     "n": "WHO AWaRe 2022: fluoroquinolon có thể gây bệnh thần kinh không hồi phục; QĐ 708/2015 (nhóm 5-nitro-imidazol): bệnh thần kinh ngoại biên, hiếm, thường liều cao; không uống rượu khi dùng."
+    },
+    {
+     "t": "Can thiệp ngắn về rượu: hỏi lượng uống, dấu hiệu cai, thống nhất mục tiêu ngưng hẳn (hoặc tối đa 1–2 đơn vị/ngày), hẹn theo dõi",
+     "v": "c",
+     "n": "Không uống rượu bia (QĐ 5904/2019, giáo dục người đái tháo đường) hoặc không quá 1–2 đơn vị (QĐ 5481/2020 Phần 4 mục 5.2.3f); rượu là nguyên nhân độc thần kinh (QĐ 3510 mục 3.2.4). Can thiệp ngắn và đánh giá nguy cơ cai: Canada 2023 KC 4, 5."
+    },
+    {
+     "t": "Khởi một gabapentinoid liều thấp tăng chậm (pregabalin, hoặc gabapentin) theo đơn; dặn không uống cùng rượu, coi chừng buồn ngủ khi đứng bếp",
+     "v": "c",
+     "n": "Bước 1 (QĐ 3510/2025 mục 3.4; ADA 2026 KC 12.22). Pregabalin có thể làm tăng tác dụng của rượu (SmPC Lyrica mục 4.5); MHRA khuyên tránh rượu khi dùng. Chưa biết eGFR nên khởi 25 mg, mức thấp của bảng QĐ 3510, rồi tăng chậm (ADA 2026 tr. S267); hoặc 50 mg × 3 theo QĐ 3510 khi đã biết eGFR ≥ 60."
+    },
+    {
+     "t": "Viết giấy xét nghiệm ở bệnh viện khu vực trong 1–2 tuần: HbA1c, đường máu đói, creatinin, men gan, công thức máu, vitamin B12 (lấy máu trước khi bổ sung), thêm TSH, mỡ máu",
+     "v": "c",
+     "n": "ADA 2026 mục 12 (bệnh thần kinh là chẩn đoán loại trừ); NICE NG239 mục 1.2.5, 1.3.4; EASL 2018 (men gan). Chỉ xin đúng thứ đổi được xử trí, không lặp lại X-quang."
+    },
+    {
+     "t": "Nói rõ tờ giấy cũ đã đủ chẩn đoán đái tháo đường, gỡ nỗi sợ thuốc, bắt đầu ăn uống, vận động; hẹn chọn thuốc khi có chức năng thận, gan",
+     "v": "c",
+     "n": "QĐ 5481/2020 Phần 2 mục 1.1 (hai kết quả trên ngưỡng cùng mẫu máu); kiểm soát đường huyết làm chậm bệnh thần kinh (QĐ 3510 mục 3.3.1; ADA 2026 KC 12.20)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2–3 tuần: đánh giá đau, tác dụng phụ, bàn chân, kết quả máu",
+     "v": "c",
+     "n": "QĐ 3510/2025 mục 3.3.3: đánh giá đáp ứng sau 2–4 tuần; NICE CG173 1.1.5 (xem lại sớm khi mới dùng thuốc)."
+    },
+    {
+     "t": "Thêm benfotiamine 300 mg/ngày",
+     "v": "a",
+     "n": "QĐ 3510/2025 mục 3.3.2.2: 300–450 mg/ngày, tối thiểu 4–8 tuần, dùng được cả bệnh thần kinh do nghiện rượu."
+    },
+    {
+     "t": "Thêm alpha-lipoic acid 600 mg/ngày",
+     "v": "a",
+     "n": "QĐ 3510/2025 mục 3.3.2.1."
+    },
+    {
+     "t": "Amitriptylin liều thấp buổi tối thay cho gabapentinoid",
+     "v": "a",
+     "n": "Bước 1 (QĐ 3510 mục 3.3.3.3; NICE CG173 1.1.8) nhưng an thần cộng thêm với rượu làm chị kém phù hợp."
+    },
+    {
+     "t": "Tiêm vitamin B1, B6, B12 ngay hôm nay trước khi lấy máu",
+     "v": "a",
+     "n": "NICE NG239 mục 1.3.4: lấy máu trước khi bổ sung. Nghi thiếu do thuốc có thể bổ sung trong lúc chờ kết quả (mục 1.3.7), nhưng chỉ sau khi đã lấy máu."
+    },
+    {
+     "t": "Bắt đầu metformin ngay khi chưa có chức năng thận, gan",
+     "v": "a",
+     "n": "Thuốc đầu tay nhưng thận trọng ở người nghiện rượu, chống chỉ định eGFR < 30 (QĐ 5481/2020, phần metformin): đợi kết quả vài ngày an toàn hơn."
+    },
+    {
+     "t": "Kê duloxetin để trị đau",
+     "v": "w",
+     "n": "Không kê cho người uống rượu nhiều hoặc có bệnh gan (nhãn Cymbalta mục 5.2); QĐ 3510 mục 3.3.3.2: không dùng khi suy gan."
+    },
+    {
+     "t": "Tiếp tục thuốc xương khớp, kéo nắn cột sống theo phim X-quang",
+     "v": "w",
+     "n": "Phim thoái hóa không phải nguyên nhân; đã thất bại hai tuần (QĐ 361/2014, Đau thần kinh tọa mục 3.1.2)."
+    },
+    {
+     "t": "Gửi đi chụp CT hoặc MRI não vì sợ đột quỵ",
+     "v": "w",
+     "n": "Không có dấu khu trú (QĐ 3312/2024 mục 3.1); ADA 2026 tr. S265: hình ảnh, chuyển thần kinh hiếm khi cần."
+    },
+    {
+     "t": "Chuyển tuyến chụp MRI cột sống, khám ngoại thần kinh ngay",
+     "v": "w",
+     "n": "ADA 2026 mục 12, tr. S265: chỉ khi biểu hiện không theo chiều dài, không đối xứng, có yếu vận động hoặc chẩn đoán mơ hồ."
+    },
+    {
+     "t": "Nhập viện truyền dịch, thuốc bổ thần kinh",
+     "v": "w",
+     "n": "Không có chỉ định nội trú; điều trị bước 1 đều là thuốc uống ngoại trú (QĐ 3510/2025 mục 3.4)."
+    },
+    {
+     "t": "Cho tiếp tục bôi cao, ngâm nước thật nóng cho ấm chân",
+     "v": "h",
+     "n": "Chân mất cảm giác đã có bọng nước: không dùng chất hóa học, không sưởi nóng, nước dưới 37°C (QĐ 3510/2025 mục 3.5)."
+    },
+    {
+     "t": "Kê tramadol hoặc opioid",
+     "v": "h",
+     "n": "QĐ 3510/2025 mục 3.4 và ADA 2026 KC 12.22: không dùng vì tác hại nghiêm trọng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh đa dây thần kinh ngoại biên cảm giác đối xứng ngọn chi (sợi nhỏ và sợi lớn), thể có đau, mạn tính",
+     "Nguyên nhân: đái tháo đường típ 2 chưa điều trị (FPG 8,9 mmol/L, HbA1c 7,4% cùng mẫu, 14 tháng trước) phối hợp uống rượu hằng ngày",
+     "Mất cảm giác bảo vệ, bọng nước nhiệt ở bàn chân trái: nguy cơ loét",
+     "Uống rượu hằng ngày ở mức nguy hại, nghĩ rối loạn sử dụng rượu mức nhẹ (không có dấu hiệu cai)",
+     "Cần loại thiếu vitamin B12; đã loại trên lâm sàng chèn ép rễ và đột quỵ",
+     "Có thể nặng thêm do ciprofloxacin, metronidazol tự uống"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao vẫn là bệnh thần kinh dù không điển hình: chị không kể 'rát bỏng' mà kể lạnh buốt, đi trên bông, lệch trái. 'Đi trên bông' là triệu chứng sợi lớn (QĐ 3510/2025 Bảng 1); khám cho thấy tổn thương hai bên như nhau, theo chiều dài (mang tất). Chị cảm nhận một bên vì đang để ý chân trái.",
+     "Khám đủ sợi: monofilament, rung 128 Hz, gân gót (sợi lớn); kim châm, nhiệt (sợi nhỏ) (QĐ 3510/2025 mục 3.2.2; ADA 2026 KC 12.18).",
+     "Nguyên nhân: đái tháo đường và rượu đều phải hỏi riêng. Hai kết quả trên ngưỡng trong cùng mẫu máu đã là chẩn đoán xác định (QĐ 5481/2020 Phần 2 mục 1.1). Rượu làm giảm hấp thu thiamin gây bệnh thần kinh (QĐ 3510 mục 3.2.4). Ở người đái tháo đường vẫn phải tìm nguyên nhân khác: rượu, B12, suy giáp, bệnh thận (ADA 2026 mục 12).",
+     "Lượng rượu: 3–4 chén 30 mL mỗi tối, mỗi chén khoảng một đơn vị 10 g cồn (QĐ 5481/2020 Phần 4 mục 5.2.3f), tức vượt mốc 20 g/ngày ở nữ mà từ đó phải nghĩ tới tổn thương gan (EASL 2018).",
+     "Rượu: ba tiêu chí DSM-5 (uống nhiều hơn dự định, muốn bớt không được, vẫn uống dù gia đình phàn nàn) ứng với mức nhẹ, 2–3 tiêu chí (EASL 2018 Bảng 2); cần hỏi lại cho đủ 11 tiêu chí.",
+     "Thiếu B12: có nguy cơ (omeprazol) và triệu chứng; không thể loại chỉ vì không thiếu máu (NICE NG239 mục 1.2.3).",
+     "Chèn ép rễ: đau thần kinh tọa thường một bên, lan theo rễ, Lasègue dương (QĐ 361/2014); ở đây không có. Phim 'thoái hóa' là nhiễu.",
+     "Đột quỵ: khởi phát đột ngột, khu trú (QĐ 3312/2024); không phù hợp với diễn tiến sáu tháng hai bên. Lạnh chân: mạch rõ nên không nghĩ tắc mạch."
+    ],
+    "phan_tich_xu_tri": [
+     "Ba lần thất bại vì chưa ai khám cảm giác, hỏi rượu, hỏi đường máu. Nói rõ lần này khác: chỉ cho chị thấy chỗ mất cảm giác, không kê thêm thuốc bổ, không lặp X-quang.",
+     "An toàn bàn chân làm trước thuốc: bỏ cao và nước nóng, chăm bọng nước, tự xem chân mỗi ngày (QĐ 3510 mục 3.5; ADA 2026 KC 12.23, 12.25).",
+     "Đau 6/10 mất ngủ: thuốc bước 1 gồm gabapentinoid, SNRI, chống trầm cảm ba vòng (QĐ 3510 mục 3.4). Ở chị chọn pregabalin liều thấp vì duloxetin tránh khi uống rượu nhiều, amitriptylin an thần. Không opioid.",
+     "Cơ sở không có xét nghiệm: chẩn đoán và bắt đầu xử trí bằng lâm sàng hôm nay, nhưng gửi đi lấy máu một lần cho đúng thứ đổi được quyết định (B12, thận, gan, đường).",
+     "Đáp ứng nỗi sợ: khám thần kinh trước mặt chị rồi mới trấn an; kèm dấu hiệu đột quỵ cụ thể. Hộp an cung: bằng chứng phòng đột quỵ không có trong tài liệu đã tải; có dấu hiệu thì đi cấp cứu, không uống rồi nằm chờ."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Pregabalin",
+      "ham_luong": "Viên 25 mg",
+      "lieu": "25 mg buổi tối 3 ngày; dung nạp được thì 50 mg buổi tối; từ tuần 2 thêm 50 mg buổi sáng nếu không ngủ gà",
+      "duong": "Uống",
+      "thoi_diem": "Tối trước ngủ (thêm sáng từ tuần 2)",
+      "so_ngay": "Đến tái khám sau 2–3 tuần",
+      "ghi_chu": "QĐ 3510/2025 mục 3.3.3.1: 50 mg × 3 nếu eGFR ≥ 60, 25 mg × 3 nếu 30–60; khởi thấp tăng chậm (NeuPSIG 2025; ADA 2026 tr. S267). Phù, chóng mặt, ngủ gà; theo dõi ý nghĩ tự hại; không ngưng đột ngột."
+     },
+     {
+      "thuoc": "Benfotiamine",
+      "ham_luong": "Viên 150 mg",
+      "lieu": "150 mg × 2 lần/ngày (300 mg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Ít nhất 4–8 tuần",
+      "ghi_chu": "QĐ 3510/2025 mục 3.3.2.2 (300–450 mg/ngày; dùng được khi nghiện rượu). Thuốc hỗ trợ, không thay bỏ rượu."
+     }
+    ],
+    "dan_do": [
+     "Bỏ hộp cao đen, không ngâm nước nóng, không đắp, không quấn ni lông. Rửa chân nước ấm dưới 37°C (con gái thử hộ), lau khô kẽ ngón.",
+     "Mỗi tối soi gan bàn chân bằng gương; bọng nước đỏ, sưng, nóng, chảy mủ hoặc có vết đen thì đi khám ngay (QĐ 3510 mục 3.5).",
+     "Đi dép có quai hậu, không chân trần trong bếp; tối bật đèn lối ra sau.",
+     "Tối nào đã uống rượu thì đừng uống chung pregabalin; mục tiêu là ngưng rượu, mời khách bằng nước. Run tay, vã mồ hôi, lú lẫn khi bớt rượu thì quay lại ngay.",
+     "Đột ngột méo miệng, yếu hoặc tê nửa người, nói khó, mất thị lực: gọi 115, nhớ giờ bắt đầu.",
+     "Trong 1–2 tuần đi lấy máu theo giấy, chưa tiêm hay uống vitamin B12 trước khi lấy máu (NICE NG239 mục 1.3.4).",
+     "Không tự mua kháng sinh. Tái khám sau 2–3 tuần để đánh giá đáp ứng thuốc (QĐ 3510/2025 mục 3.3.3), mang giấy kết quả, túi thuốc và đôi dép hay đi."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 3 tuần, chưa đỡ",
+   "tiep_don": "Chị Hạnh tái khám sau 3 tuần, con gái đi cùng, mang theo phong bì kết quả xét nghiệm làm ở bệnh viện khu vực và các vỉ thuốc đang dùng. Chị nói chân chưa đỡ bao nhiêu.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị Hạnh được chuyển chuyên khoa thần kinh vì 'uống thuốc không đỡ'. Liều pregabalin còn thấp, mới ba tuần; một thuốc giảm đau thần kinh chỉ coi là thất bại khi đã chỉnh đến liều tối ưu khoảng 12 tuần mà không giảm đáng kể (QĐ 3510/2025 mục 3.4). Chị phải chờ hẹn, nghỉ bán, coi đây là nơi thứ tư 'bó tay', còn đường huyết và rượu chưa ai chỉnh.",
+    "nhap_vien": "Chị Hạnh nhập viện để truyền thuốc theo ý muốn. HbA1c 8,1% và đau mức vừa không phải việc cấp cứu; thuốc đường, mỡ, giảm đau đều uống được tại nhà. Ra viện chị vẫn đứng bếp, tiếp rượu như cũ mà chưa học cách chỉnh liều và chăm sóc chân.",
+    "theo_doi": "Chị Hạnh được giữ lại phòng khám nửa ngày xem thuốc có đỡ không. Đáp ứng của thuốc giảm đau thần kinh chỉ đánh giá được sau 2–4 tuần (QĐ 3510/2025 mục 3.3.3), nên ngồi chờ không cho thêm thông tin gì. Quán vắng người đứng bếp, chị sốt ruột ra về với liều thuốc cũ, đái tháo đường và rượu chưa được chỉnh, dễ quay lại ông lang với hộp cao và chậu nước nóng.",
+    "cap_cuu": "Chị Hạnh bị đẩy đi cấp cứu vì vẫn tê và vẫn lo tai biến. Khám hôm nay không khác lần trước, không có dấu khởi phát đột ngột (QĐ 3312/2024 mục 3.1), nên chuyến đi chỉ tốn kém và làm nỗi sợ lớn thêm, việc chỉnh thuốc lại bị lùi."
+   },
+   "loi_mo": "Dạ em uống thuốc đủ ba tuần rồi mà chân vẫn buốt, chẳng khác mấy. Hay là truyền cho em vài chai, không thì em xin giấy đi chụp một thể ạ. Cứ thế này em sợ lắm.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "124/78",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien2",
+     "noi_dung": "Đau buốt từ 6/10 còn khoảng 5/10, đêm thức 1–2 lần thay vì 2–3; tê, cảm giác đi trên bông không đổi. Chưa ngã, không lan cao hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ ít (dưới 30%), không nặng lên"
+    },
+    {
+     "id": "ket_qua",
+     "noi_dung": "Giấy xét nghiệm tuần trước: HbA1c 8,1%; đường máu đói 9,4 mmol/L; creatinin 62 µmol/L, eGFR 104; AST 58, ALT 41, GGT 176 U/L; Hb 128 g/L, MCV 101 fL; vitamin B12 468 ng/L; TSH 1,9; LDL-C 3,4 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xác nhận đái tháo đường, thận bình thường, men gan tăng, B12 không thiếu"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Tuần đầu uống tối đúng đơn. Từ tuần 2 đáng lẽ thêm 50 mg sáng nhưng bốn, năm ngày một tuần chị bỏ vì sợ buồn ngủ khi chặt thịt, đứng bếp. Buổi tối uống đều, ngủ được hơn; không phù, không choáng. Benfotiamine uống đủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thực tế chủ yếu 50 mg/ngày: liều chưa đủ"
+    },
+    {
+     "id": "ruou2",
+     "noi_dung": "Bớt còn 1–2 chén những tối đông khách, hai lần uống 4 chén. Một tối uống rượu xong vẫn uống thuốc thì lơ mơ, ngủ gục ở bàn, con gái phải dìu. Không run tay, không vã mồ hôi khi bớt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu giảm nhưng chưa ngưng; đã có tương tác an thần"
+    },
+    {
+     "id": "chan2",
+     "noi_dung": "Đã vứt cao, thôi ngâm nước nóng, tối nào con gái cũng soi chân. Bọng nước khô, bong vảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã làm đúng phần chăm sóc chân"
+    },
+    {
+     "id": "khong_moi",
+     "noi_dung": "Không yếu tay chân, không méo miệng, nói khó, mờ mắt; không đau lưng lan xuống chân; tiêu tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không xuất hiện dấu hiệu mới"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Đỡ lo tai biến hơn từ khi được khám kỹ, nhưng vẫn nản; không có lúc nào nghĩ quẩn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Theo dõi khí sắc khi dùng gabapentinoid"
+    },
+    {
+     "id": "nan_long",
+     "noi_dung": "Chị định nếu hôm nay chỉ 'uống tiếp' thì quay lại ông lang xin thuốc khác, vì cho rằng ba tuần chưa khỏi là bác sĩ cũng không chữa được.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Nguy cơ bỏ điều trị: cần đặt mốc kỳ vọng",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị mong gì, nếu vẫn chưa đỡ thì định làm gì, hoặc khi được cảm thông về ba lần khám trước."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh táo, không mùi rượu, cân nặng 59,5 kg, không phù.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Da bớt khô, hết lớp cao; bọng nước đã lành, không loét, không đỏ nóng. Monofilament 10 g vẫn không nhận biết ở đầu ngón cái và chỏm xương bàn I hai bên.",
+     "k": 1,
+     "hien": "Bọng nước đã lành, không loét. Monofilament 10 g vẫn mất ở đầu ngón cái và chỏm xương bàn I hai bên."
+    },
+    "than_kinh": {
+     "a": "Không đổi so với lần trước: giảm cảm giác kiểu mang tất hai bên, giảm rung ngón cái, gân gót giảm; sức cơ 5/5, không dấu khu trú, Babinski âm, tay bình thường.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Lasègue âm tính hai bên, không điểm đau cạnh sống.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân, chày sau rõ hai bên.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không sờ thấy, không cổ trướng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 82 lần/phút, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Hơi nản, chưa đủ nghĩ tới trầm cảm; không có ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "abdus": {
+     "v": "e",
+     "r": "Gan tăng âm lan tỏa, bờ đều.",
+     "ab": 1,
+     "n": "Men gan bất thường ở người uống rượu: làm siêu âm (EASL 2018, mục rối loạn sử dụng rượu). Viết giấy, không cản việc chỉnh thuốc hôm nay."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "HBsAg âm, anti-HCV âm.",
+     "n": "Loại nguyên nhân gan khác trước khi quy cho rượu (EASL 2018)."
+    },
+    "fibroscan": {
+     "v": "u",
+     "r": "Chưa làm.",
+     "n": "EASL 2018: thử tìm xơ hóa gan vì men gan có thể không phản ánh hết."
+    },
+    "hba1c": {
+     "v": "n",
+     "r": "Vừa làm tuần trước: 8,1%.",
+     "n": "Không lặp lại; kiểm sau khoảng 3 tháng."
+    },
+    "b12": {
+     "v": "n",
+     "r": "Vừa làm: 468 ng/L.",
+     "n": "Trên 350 ng/L ít khả năng thiếu (NICE NG239 Bảng 1); xét lại nếu còn triệu chứng sau 3–6 tháng (mục 1.3.16) hoặc khi dùng metformin lâu."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Không có dấu khu trú mới."
+    },
+    "mri_cot_song": {
+     "v": "n",
+     "r": "Không có chỉ định.",
+     "n": "Khám không đổi, không kiểu rễ (ADA 2026 tr. S265)."
+    },
+    "dien_co": {
+     "v": "n",
+     "r": "Không cần lúc này.",
+     "n": "Diễn tiến vẫn điển hình; không đỡ do liều và thời gian chưa đủ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh đa dây thần kinh ngoại biên có đau do đái tháo đường típ 2 (HbA1c 8,1%) và rượu, chưa đáp ứng đủ vì liều thuốc đau còn thấp, thời gian ngắn, nguyên nhân mới bắt đầu được xử trí; men gan tăng nghĩ do rượu; không thiếu B12",
+     "ok": 1,
+     "n": "Giảm đau khoảng 17%; khám không đổi; B12 468 ng/L; AST cao hơn ALT, GGT, MCV tăng phù hợp uống rượu kéo dài."
+    },
+    {
+     "t": "Thất bại điều trị thật sự với pregabalin, cần đổi nhóm",
+     "n": "Chưa: chưa đến liều tối ưu, chưa đủ khoảng 12 tuần (QĐ 3510/2025 mục 3.4)."
+    },
+    {
+     "t": "Thiếu vitamin B12",
+     "n": "B12 toàn phần 468 ng/L (> 350): ít khả năng (NICE NG239 Bảng 1). MCV 101 có thể do rượu."
+    },
+    {
+     "t": "Chèn ép rễ thắt lưng – cùng bị bỏ sót",
+     "n": "Vẫn không đau kiểu rễ, Lasègue âm, không yếu, tổn thương đối xứng."
+    },
+    {
+     "t": "Đột quỵ não",
+     "n": "Không dấu khu trú, không diễn tiến đột ngột."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích ba tuần giảm ít chưa phải hết cách: thuốc đang dùng liều thấp, dây thần kinh hồi phục chậm; đặt mục tiêu giảm đau ít nhất 30–50%, ngủ được, giữ chân lành",
+     "v": "c",
+     "n": "QĐ 3510/2025 mục 3.3.3: giảm 30–49% là có ý nghĩa, từ 50% là tốt; mục 3.4: thất bại khi liều tối ưu khoảng 12 tuần."
+    },
+    {
+     "t": "Tăng pregabalin, dồn liều vào tối: 50 mg sáng + 100 mg tối (hoặc 50 mg × 3), uống đều, không uống cùng rượu; tăng tiếp theo đáp ứng trong trần",
+     "v": "c",
+     "n": "eGFR 104: tới 100 mg × 3 (QĐ 3510/2025 mục 3.3.3.1) hoặc 150–600 mg/ngày chia 2 (NeuPSIG 2025); 300 mg/ngày là trần thận trọng hơn."
+    },
+    {
+     "t": "Bắt đầu metformin liều thấp, tăng dần; mục tiêu HbA1c dưới 7%, theo dõi B12 định kỳ",
+     "v": "c",
+     "n": "QĐ 5481/2020 (500–2000 mg/ngày, tăng mỗi 5–7 ngày) hoặc QĐ 5904/2019 (500 mg tối, sau 4 tuần 500 mg × 2); ADA 2026 KC 6.3a; đo B12 nhất là khi có bệnh thần kinh (ADA 2026 mục 5)."
+    },
+    {
+     "t": "Statin cường độ vừa (atorvastatin 10–20 mg)",
+     "v": "c",
+     "n": "ADA 2026 KC 10.18 (40–75 tuổi); QĐ 5904/2019 (đái tháo đường từ 40 tuổi); QĐ 3510 mục 3.3.1 (quản lý lipid)."
+    },
+    {
+     "t": "Can thiệp rượu lần hai: mục tiêu ngưng hẳn (hoặc tối đa 1–2 đơn vị), bày cách từ chối khách, giới thiệu tư vấn chuyên khoa tâm lý – cai rượu, mời con gái hỗ trợ",
+     "v": "c",
+     "n": "Canada 2023 KC 4, 9; QĐ 5904/2019 hoặc QĐ 5481/2020 Phần 4 mục 5.2.3f; SmPC pregabalin mục 4.5."
+    },
+    {
+     "t": "Viết giấy siêu âm bụng, HBsAg, anti-HCV (và đo xơ hóa gan nếu có), hẹn kiểm lại men gan",
+     "v": "c",
+     "n": "EASL 2018: men gan bất thường thì siêu âm, loại nguyên nhân khác, tìm xơ hóa."
+    },
+    {
+     "t": "Duy trì chăm sóc bàn chân, khám chân mỗi lần gặp, giữ benfotiamine đang dùng; nhắc lại dấu hiệu đột quỵ",
+     "v": "c",
+     "n": "QĐ 3510/2025 mục 3.3.2.2, 3.5; ADA 2026 KC 12.25; QĐ 3312/2024."
+    },
+    {
+     "t": "Hẹn 4 tuần (đau, buồn ngủ, khí sắc, rượu, đường huyết), HbA1c sau khoảng 3 tháng",
+     "v": "c",
+     "n": "QĐ 3510/2025 mục 3.3.3 (đánh giá sau 2–4 tuần); NICE CG173 1.1.6."
+    },
+    {
+     "t": "Thêm thuốc thứ hai ngay (amitriptylin liều thấp tối)",
+     "v": "a",
+     "n": "QĐ 3510/2025 mục 3.4 bước 2 dành cho đáp ứng một phần; nên tăng đủ liều thuốc đầu trước, coi chừng an thần cộng với rượu."
+    },
+    {
+     "t": "Thêm alpha-lipoic acid 600 mg/ngày",
+     "v": "a",
+     "n": "QĐ 3510/2025 mục 3.3.2.1."
+    },
+    {
+     "t": "Coi là thất bại, ngưng pregabalin đổi thuốc khác ngay",
+     "v": "w",
+     "n": "Chưa đạt liều tối ưu, chưa đủ 12 tuần (QĐ 3510/2025 mục 3.4)."
+    },
+    {
+     "t": "Đổi sang duloxetin",
+     "v": "w",
+     "n": "Uống rượu, men gan tăng: không kê (nhãn Cymbalta mục 5.2)."
+    },
+    {
+     "t": "Truyền dịch, tiêm vitamin theo yêu cầu",
+     "v": "w",
+     "n": "Không nằm trong phác đồ (QĐ 3510/2025 mục 3.4); B12 không thiếu (NICE NG239 Bảng 1)."
+    },
+    {
+     "t": "Chuyển thần kinh, đo điện cơ hoặc chụp MRI ngay",
+     "v": "w",
+     "n": "Lâm sàng vẫn điển hình, khám không đổi (ADA 2026 tr. S265)."
+    },
+    {
+     "t": "Cho đi chụp CT não cho yên tâm",
+     "v": "w",
+     "n": "Không dấu khu trú khởi phát đột ngột (QĐ 3312/2024 mục 3.1)."
+    },
+    {
+     "t": "Kê tramadol cho đỡ nhanh",
+     "v": "h",
+     "n": "QĐ 3510/2025 mục 3.4; ADA 2026 KC 12.22."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh đa dây thần kinh ngoại biên có đau do đái tháo đường típ 2 và rượu, đáp ứng chưa đủ (khoảng 17%) do liều thấp, uống không đều liều sáng, thời gian ngắn",
+     "Đái tháo đường típ 2: HbA1c 8,1%, eGFR 104",
+     "Men gan tăng (AST > ALT, GGT, MCV tăng), nghĩ tổn thương gan do rượu, cần đánh giá",
+     "Uống rượu đã giảm nhưng chưa ngưng; một lần lơ mơ khi dùng chung pregabalin",
+     "Không thiếu vitamin B12; không có dấu chèn ép rễ hay đột quỵ"
+    ],
+    "phan_tich_chan_doan": [
+     "Khi không đỡ, hỏi lần lượt: đúng bệnh chưa (khám lại: vẫn đối xứng, không kiểu rễ, không khu trú); đúng thuốc đủ liều chưa (chưa); có uống đều không (bỏ liều sáng); nguyên nhân còn tác động không (đường huyết chưa trị, rượu còn); có biến chứng mới không (chân lành).",
+     "B12 468 ng/L: ít khả năng thiếu (NICE NG239 Bảng 1). Nếu 3–6 tháng còn triệu chứng thì làm lại (mục 1.3.16), nhất là khi đã dùng metformin và còn uống omeprazol.",
+     "AST cao hơn ALT, GGT và MCV tăng gợi ý uống rượu kéo dài (EASL 2018: GGT, AST, MCV là chỉ dấu gián tiếp, không đặc hiệu); chưa đủ kết luận bệnh gan, cần siêu âm và loại viêm gan B, C."
+    ],
+    "phan_tich_xu_tri": [
+     "Tăng liều trước khi đổi thuốc. Chị bỏ liều sáng vì sợ buồn ngủ khi làm bếp nên dồn phần lớn liều vào tối; đó là chỉnh theo đời thật, không phải trách người bệnh. Còn đau và dung nạp thì lên 100 mg × 2 (trong khoảng liều của NeuPSIG 2025 và trần QĐ 3510). Đã có một tối lơ mơ vì uống chung rượu: pregabalin làm tăng tác dụng của rượu, dùng cùng thuốc ức chế thần kinh trung ương thì nguy cơ suy hô hấp cao hơn (SmPC Lyrica mục 4.4, 4.5), nên tăng liều phải đi cùng thỏa thuận tách rượu khỏi thuốc.",
+     "Bây giờ mới đủ dữ kiện để trị gốc: metformin (eGFR 104; men gan tăng nhẹ, còn rượu nên dặn ngưng rượu, ngưng tạm khi nôn, không ăn được), statin, mục tiêu HbA1c dưới 7%.",
+     "Rượu là phần khó nhất: công nhận chị đã bớt nhiều, đặt bước tiếp theo, giới thiệu hỗ trợ chuyên; rượu cộng pregabalin làm chị ngủ gục là lý do cụ thể, gần gũi.",
+     "Giữ niềm tin: nói trước mốc (xem lại sau 4 tuần, đánh giá thuốc khoảng 12 tuần theo QĐ 3510/2025 mục 3.4), tê có thể còn lâu hơn đau; chị biết phía trước có gì thì không bỏ sang nơi khác."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Pregabalin",
+      "ham_luong": "Viên 50 mg",
+      "lieu": "50 mg sáng + 100 mg tối (150 mg/ngày); sau 1–2 tuần còn đau nhiều và dung nạp: 100 mg × 2",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối trước ngủ",
+      "so_ngay": "4 tuần rồi đánh giá",
+      "ghi_chu": "QĐ 3510/2025 mục 3.3.3.1 (hoặc 50 mg × 3; tối đa 300 mg/ngày) hoặc NeuPSIG 2025 (150–600 mg/ngày chia 2). Không uống cùng rượu; không ngưng đột ngột, giảm dần ít nhất 1 tuần."
+     },
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg sau ăn tối; tăng 500 mg × 2 sau 5–7 ngày, hoặc sau 4 tuần",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "QĐ 5481/2020 (tăng mỗi 5–7 ngày) hoặc QĐ 5904/2019 (tăng sau 4 tuần). Thận trọng ở người uống rượu (nhiễm acid lactic); giảm hấp thu B12."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Cường độ vừa 10–20 mg (ADA 2026 Bảng 10.1, KC 10.18). Kiểm lại men gan cùng lần hẹn."
+     },
+     {
+      "thuoc": "Benfotiamine",
+      "ham_luong": "Viên 150 mg",
+      "lieu": "150 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Tiếp tục đủ ít nhất 8 tuần rồi đánh giá",
+      "ghi_chu": "QĐ 3510/2025 mục 3.3.2.2."
+     }
+    ],
+    "dan_do": [
+     "Uống pregabalin đều mỗi ngày; tối lỡ uống rượu thì bỏ liều tối đó và báo lại; ngủ gà ban ngày thì đừng đứng bếp dầu, chặt thịt, gọi cho phòng khám.",
+     "Metformin uống sau ăn; nôn, tiêu chảy nhiều, không ăn được thì tạm ngưng và đi khám.",
+     "Ngưng rượu; cất chén của mình, rót nước vối tiếp khách; con gái nhắc hộ. Đi buổi tư vấn đã hẹn.",
+     "Tiếp tục xem chân mỗi tối, giày dép kín, không nước nóng, không cao lạ.",
+     "Làm siêu âm bụng, viêm gan B, C theo giấy. Đột ngột méo miệng, yếu nửa người, nói khó: gọi 115.",
+     "Hẹn 4 tuần để đánh giá thuốc đau (QĐ 3510/2025 mục 3.3.3); HbA1c và men gan sau khoảng 3 tháng."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau lượt 2 chị uống pregabalin đều, lên 100 mg × 2 ở tuần thứ ba, dung nạp được. Ba tháng: đau còn 1–2/10, ngủ thẳng giấc, hết tuột dép, đi tối không phải vịn; HbA1c 6,9%, men gan gần bình thường; chị ngưng tiếp rượu, thay bằng nước vối, bàn chân không loét. Hộp an cung chị cất vào tủ, thay bằng tờ dấu hiệu đột quỵ dán cạnh điện thoại quán. Đầu ngón chân vẫn còn hơi tê và chị vẫn soi chân mỗi tối. (Diễn biến sau lượt 2 là kịch bản minh họa; thời gian duy trì và ngưng thuốc đau không có trong tài liệu đã tải.)",
+ "nhieu": [
+  "Phim X-quang 'thoái hóa cột sống' từ nơi khám trước: không giải thích được tổn thương đối xứng kiểu mang tất.",
+  "Chị thấy chân trái rõ hơn và mẹ từng liệt nửa trái: dễ kéo sang đột quỵ; khám cho thấy hai bên như nhau.",
+  "Đợt ciprofloxacin, metronidazol ngay trước khi nặng: dễ đổ hết cho thuốc, trong khi triệu chứng có từ nhiều tháng trước.",
+  "Lạnh buốt chân: dễ nghĩ tắc mạch, nhưng da ấm, mạch rõ."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: than lạnh, 'đi trên bông', lệch một bên thay vì rát bỏng hai chân; khám cảm giác hai bên mới thấy bệnh đa dây.",
+  "Từng khám 3 nơi: hỏi từng nơi đã làm gì, làm đúng việc còn thiếu (khám cảm giác, hỏi rượu, đường máu), không lặp phim và thuốc bổ.",
+  "Không có xét nghiệm: chẩn đoán lâm sàng và bảo vệ bàn chân ngay; chỉ gửi đi lấy máu thứ làm đổi xử trí (B12, thận, gan, đường).",
+  "Phụ nữ trung niên, chủ quán: phải hỏi lượng rượu cụ thể, riêng tư, không phán xét.",
+  "Sợ đột quỵ: trấn an sau khi khám, kèm dấu hiệu cụ thể để hành động.",
+  "Không đỡ: kiểm chẩn đoán, liều, tuân thủ, nguyên nhân còn tác động, biến chứng rồi mới đổi thuốc."
+ ],
+ "diem_nho": [
+  "Bệnh đa dây do ĐTĐ: đối xứng, theo chiều dài, mang găng mang tất (QĐ 3510/2025 mục 3).",
+  "Sợi lớn: monofilament, rung 128 Hz, gân gót; sợi nhỏ: kim châm, nhiệt (QĐ 3510 mục 3.2.2).",
+  "Pregabalin: 50 mg × 3, tối đa 100 mg × 3 khi eGFR ≥ 60; đánh giá sau 2–4 tuần, thất bại khi tối ưu khoảng 12 tuần (QĐ 3510 mục 3.3.3, 3.4).",
+  "B12 toàn phần: < 180 ng/L thiếu; 180–350 chưa rõ; > 350 ít khả năng (NICE NG239 Bảng 1).",
+  "Duloxetin: tránh ở người uống rượu nhiều, bệnh gan.",
+  "Metronidazol, fluoroquinolon đều có thể gây bệnh thần kinh ngoại biên."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 3510/QĐ-BYT 2025, Hướng dẫn chẩn đoán và điều trị bệnh thần kinh đái tháo đường (TL-0279): mục 3, 3.2–3.5, Bảng 1, Phụ lục 01, 07.",
+  "ADA Standards of Care in Diabetes 2026: mục 5, 6 (KC 6.3a), 10 (KC 10.18, Bảng 10.1) (TL-0296); mục 12 (KC 12.18–12.25, tr. S265–S268) (TL-0446).",
+  "Bộ Y tế – QĐ 5481/QĐ-BYT 2020, đái tháo đường típ 2 (TL-0031): Phần 2 mục 1.1; Phần 4 mục 5.2.3f; phần metformin. QĐ 5904/2019, quản lý bệnh không lây tại trạm y tế (TL-0284), phần đái tháo đường.",
+  "NICE NG239 2024 – thiếu vitamin B12 (TL-0462). NICE CG173 – đau thần kinh. NeuPSIG 2025 (TL-0453).",
+  "Canada 2023 – uống rượu nguy cơ cao và rối loạn sử dụng rượu (TL-0579). EASL 2018 – bệnh gan liên quan rượu (TL-0228).",
+  "Bộ Y tế – QĐ 3312/QĐ-BYT 2024, đột quỵ não; QĐ 361/QĐ-BYT 2014, bài Đau thần kinh tọa (TL-0286).",
+  "Bộ Y tế – QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh (TL-0015); WHO AWaRe antibiotic book 2022 (TL-0018).",
+  "Nguồn bổ sung tự tìm: MHRA Drug Safety Update, pregabalin và suy hô hấp nặng https://www.gov.uk/drug-safety-update/pregabalin-lyrica-reports-of-severe-respiratory-depression ; SmPC Lyrica (emc) mục 4.4–4.5 https://www.medicines.org.uk/emc/product/10301/smpc ; nhãn Cymbalta (DailyMed) mục 5.2 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7db112de-473a-4407-bc1c-35d0ab748700"
+ ],
+ "ghi_chu_bien_tap": [
+  "Ngày viết: 25/12/2026. Kho không có hướng dẫn riêng cho bệnh thần kinh do rượu; phần rượu dựa QĐ 3510 (nguyên nhân, benfotiamine), Canada 2023, EASL 2018.",
+  "Thiếu tài liệu: ngưỡng lượng rượu gây bệnh thần kinh; thời điểm ngưng thuốc đau khi hết đau; bằng chứng an cung phòng đột quỵ; chăm sóc bọng nước nhỏ chưa loét.",
+  "Thiết kế tự đặt: lịch tăng liều pregabalin 25 → 50 → 100–150 mg/ngày và dồn liều tối; mốc tái khám 2–3 tuần rồi 4 tuần; số liệu xét nghiệm và diễn biến sau lượt 2 là hư cấu."
+ ]
+}
