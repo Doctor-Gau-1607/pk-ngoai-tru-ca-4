@@ -1,0 +1,924 @@
+{
+ "ma_ca": "TM-0256",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TM_viem_hong_amidan_man",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm họng - amidan mạn",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư vòm/họng",
+   "Trào ngược"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Sau dùng thực phẩm chức năng",
+  "thuoc_dang_dung": "Kháng sinh đã dùng 3 ngày",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Đỗ Văn Khải",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Nội trợ",
+  "can_nang": 66,
+  "chieu_cao": 166,
+  "xung_ho": "Bác sĩ gọi “ông” hoặc “bác”. Ông xưng “tôi”, gọi “bác sĩ”. Bà Nhung xưng “tôi”, gọi chồng là “ông nhà tôi”.",
+  "tinh_cach": "Trước làm thủ kho, nghỉ rồi ở nhà lo cơm nước, đón cháu Bin 5 tuổi, để vợ bán hàng ở chợ. Xởi lởi, hay đùa, không thích làm phiền ai, ngại bị coi là nhát.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: đáp “tí thôi”, “bình thường”, “gần khỏi” với câu hỏi cảm giác; chỉ kể thật khi hỏi việc cụ thể (ăn món gì, đêm dậy mấy lần, đọc truyện cho cháu được bao lâu). Đùa để lảng khi chạm tới nỗi sợ.",
+  "nguoi_nha": "Vợ, bà Nhung, 61 tuổi, bán hàng ở chợ, chỉ đi cùng lượt 1. Bổ sung: ông ăn chan canh, đêm lục đục uống nước, gần đây hay ôm điện thoại.",
+  "ten_nguoi_nha": "Vợ (bà Nhung)",
+  "ngoai_hinh": {
+   "da": "#b88a63",
+   "toc": "#9b9892",
+   "kieuToc": "ngan",
+   "ao": "#4f6d8a",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 3,
+   "bieuCam": "thuong",
+   "nguoiNha": {
+    "da": "#b58a66",
+    "toc": "#3d3531",
+    "kieuToc": "bui",
+    "ao": "#8a5f6b",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Họng hơi vướng, rát mấy tuần nay, vợ giục đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: phòng khám không chạy được xét nghiệm máu, test nhanh, X-quang, siêu âm, CT, nội soi tiêu hóa (muốn làm phải quay lại giờ hành chính hoặc đến bệnh viện). Còn dùng được: ống nghe, huyết áp kế, SpO₂, máy điện tim, đèn soi họng và nội soi ống mềm mũi – họng – thanh quản do bác sĩ tự thao tác."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 – tối thứ Sáu",
+   "tiep_don": "Ông Đỗ Văn Khải, 66 tuổi, ở nhà làm nội trợ, đến lúc 19 giờ 30 cùng vợ (bà Nhung vừa dọn hàng ở chợ về). Kỹ thuật viên đã về, chỉ còn bác sĩ và điều dưỡng Linh. Ông ngồi thẳng, cười xòa, thỉnh thoảng tằng hắng. HA 136/84 mmHg, mạch 76 l/p, 36,7 °C, nhịp thở 16 l/p, SpO₂ 97%, cân 66 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông bị chuyển lên bệnh viện tỉnh ngay trong tối vì “nghi ung thư”, dù hỏi, khám và soi ống mềm không thấy dấu hiệu nào của ung thư vòm hay hạ họng (QĐ 5643/2015, Ung thư vòm mục 3.1.1, tr. 284; Ung thư hạ họng mục 3, tr. 267). Ông càng tin mình mắc bệnh nặng, tốn tiền đi lại; thuốc lá, khói bếp và thuốc tự dùng thì không ai sửa.",
+    "nhap_vien": "Ông bị giữ lại để truyền kháng sinh “cho dứt điểm”, trong khi không có đợt viêm cấp (QĐ 5643/2015, Viêm amidan mục 4.1, tr. 144). Ông chịu thêm nguy cơ tác dụng phụ (ước 5–25% người dùng kháng sinh, khoảng 1/1000 nặng; ACP/CDC 2016), tốn viện phí, ở nhà không ai đón cháu."
+   },
+   "loi_mo": "Chào bác sĩ. Cũng chẳng có gì đâu, cái họng tôi hơi vướng vướng, rát tí thôi, chắc nóng trong. Tại bà nhà tôi cứ giục nên tôi đi. Bác sĩ xem rồi cho ít thuốc là được.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "136/84",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hơn hai tuần nay họng rát và vướng hơn mọi khi, uống thuốc mua ngoài không đỡ. Ông nói giảm: “chắc nóng trong”.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: đợt tăng trên nền mạn tính"
+    },
+    {
+     "id": "man_tinh",
+     "noi_dung": "Khoảng 6 tháng nay nuốt nước bọt thấy vướng, sáng dậy khô rát, hay tằng hắng, hơi thở hôi, thỉnh thoảng khạc ra hạt trắng nhỏ mùi thối. Nhiều năm nay mỗi năm 1–2 đợt đau họng sốt nhẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm amidan – họng mạn (QĐ 5643/2015 tr. 142, 159–160); 1–2 đợt/năm, dưới ngưỡng cắt (tr. 144)"
+    },
+    {
+     "id": "thuc_pham",
+     "noi_dung": "Ba tuần trước thấy quảng cáo trên mạng, ông đặt mua viên “sạch họng, tăng đề kháng” (nhãn ghi keo ong, tỏi, nghệ; không rõ hàm lượng), uống 2 viên sáng, 2 viên tối. Khoảng một tuần sau thì rát hơn, hay ợ mùi tỏi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: thực phẩm chức năng; trùng thời gian, chưa chứng minh nhân quả"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ba hôm nay ra hiệu thuốc mua amoxicillin 500 mg, ngày 3 lần, người bán đưa đủ 5 ngày, mới uống 3 ngày. Chưa thấy đỡ. Không nổi mẩn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: kháng sinh tự mua 3 ngày"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Hỏi “đau nhiều không” ông đáp “tí thôi”. Hỏi việc cụ thể mới rõ: tuần này bỏ lạc rang và bánh đa vì xước rát, ăn cơm phải chan canh; đêm dậy 2 lần uống nước; đọc truyện cho cháu được vài trang lại phải dừng hắng giọng. Thức ăn không mắc lại, bữa ăn không lâu hơn mấy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phủ nhận mức độ: hỏi chức năng mới thấy ảnh hưởng; không có nuốt nghẹn thật"
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Hỏi từng dấu hiệu: cân 66 kg như hồi Tết; không nuốt nghẹn hay nuốt đau tăng dần; không khàn tiếng kéo dài, chỉ khàn lúc mới dậy; không khạc hay xì ra máu; không ngạt mũi, ù tai, đau đầu một bên; không sờ thấy hạch; không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà dấu báo động ung thư vòm, hạ họng, thanh quản: đều âm"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Hút thuốc lá 40 năm, hiện khoảng 10 điếu/ngày; tối uống 1–2 chén rượu. Nấu bếp than tổ ong trong gian bếp nhỏ, đóng cửa khi trời lạnh. Đánh răng ngày một lần, có hai răng sâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố góp phần viêm họng mạn và nguy cơ ung thư (QĐ 5643/2015 tr. 141, 159, 266–267)"
+    },
+    {
+     "id": "trao_nguoc",
+     "noi_dung": "Đầy bụng, ợ hơi mùi tỏi từ khi uống viên. Cả tháng nay có hai lần nóng rát sau xương ức sau bữa rượu, nằm một lúc thì hết. Không ợ chua hay trớ lên miệng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng thực quản thưa, sau rượu; chưa đủ để quy cho trào ngược"
+    },
+    {
+     "id": "nen",
+     "noi_dung": "Tăng huyết áp 5 năm, uống amlodipin 5 mg mỗi sáng đều. Không thuốc nào khác, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bệnh nền ở người cao tuổi; ảnh hưởng lựa chọn thuốc giảm đau"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Mấy đêm nay ông đọc trên mạng: “đàn ông hút thuốc, hôi miệng, vướng họng lâu ngày là dấu hiệu ung thư vòm họng”. Quảng cáo viên uống cũng nói “phòng ung bướu vùng họng” nên ông mới mua. Ông sợ, chưa dám nói với vợ.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: đọc thông tin trên mạng rồi lo ung thư",
+     "dieu_kien_lo": "Hỏi điều ông lo nhất, vì sao mua viên uống, hoặc vì sao đi khám đúng lúc này"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, thể trạng trung bình (cao 166 cm, nặng 66 kg, BMI 24). Không sốt, không phù, niêm mạc hồng.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, hạch dưới hàm, hạch sau cơ ức đòn chũm hai bên. Tuyến giáp không to.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc họng đỏ sẫm, thành sau có nhiều hạt gồ, dịch nhầy bám. Hai amidan nhỏ, đối xứng, mặt gồ ghề, có xơ trắng, trụ trước đỏ; ấn vào phòi chất bã đậu trắng vàng, hôi. Không giả mạc, không loét, không khối, không mảng trắng bám. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Hai răng hàm sâu, cao răng nhiều, lợi hơi đỏ. Lưỡi, sàn miệng, niêm mạc má không loét, không mảng trắng.",
+     "k": 0
+    },
+    "noi_soi_mui": {
+     "a": "Bác sĩ tự soi ống mềm: hốc mũi thông, không mủ khe giữa. Vòm họng cân đối, hố Rosenmüller hai bên rõ, không khối, không loét, không chảy máu.",
+     "k": 1
+    },
+    "soi_thanh_quan": {
+     "a": "Soi ống mềm: đáy lưỡi, xoang lê hai bên sạch, không ứ đọng nước bọt. Dây thanh trắng, bờ đều, di động đối xứng, không u, không bạch sản. Niêm mạc liên phễu đỏ nhẹ (dấu không đặc hiệu).",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, tần số 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran. Thở êm.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau thượng vị, gan lách không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. Không cần: không sốt, không amidan cấp; bạch cầu trên 10 G/L là dấu của viêm amidan cấp do vi khuẩn (QĐ 5643/2015 mục 3.1.2.1, tr. 143)."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. Không đổi xử trí tối nay (WHO AWaRe 2022, tr. 47: xét nghiệm máu thường không cần)."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. Không cần: không sốt, không hạch đau, không xuất tiết kiểu cấp; điểm Centor 0–2 thường không cần xét nghiệm (WHO AWaRe 2022, tr. 47–48). Lại đang uống kháng sinh."
+    },
+    "aslo": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. QĐ 5643/2015 (mục 3.1.2.2, tr. 143) nêu ASLO khi nghi amidan là ổ nhiễm gây biến chứng toàn thân; ông không có dấu khớp, tim, thận."
+    },
+    "cxr": {
+     "n": "Ngoài giờ không chạy được. Không cần: phổi sạch, SpO₂ 97%, không ho ra máu."
+    },
+    "sa_co": {
+     "n": "Ngoài giờ không chạy được. Không cần: không sờ thấy hạch hay khối cổ."
+    },
+    "ct_co": {
+     "n": "Ngoài giờ không chạy được. Không có chỉ định: khám và soi không thấy khối. Chụp chỉ để yên lòng không thay được khám."
+    },
+    "noi_soi": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. Chưa cần: không nuốt nghẹn, không sụt cân, không ợ nóng thường xuyên (VNAGE 2026 KC 3; ACG 2022 phần chẩn đoán KC 6)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm họng – amidan mạn (amidan xơ teo, họng hạt xuất tiết), tăng triệu chứng gần đây",
+     "ok": 1,
+     "n": "Vướng, khô rát, hôi miệng 6 tháng; amidan nhỏ gồ ghề, bã đậu; thành sau họng hạt, nhầy (QĐ 5643/2015, mục 3.1.1.2, tr. 142; Viêm họng mạn mục 3.1–3.3, tr. 159–160)."
+    },
+    {
+     "t": "Ung thư vòm mũi họng",
+     "n": "Loại: không triệu chứng một bên (đau nửa đầu, ngạt mũi, ù tai, xì máu), không hạch, soi vòm không khối (QĐ 5643/2015, mục 3.1.1, tr. 284)."
+    },
+    {
+     "t": "Ung thư amidan, hạ họng, thanh quản",
+     "n": "Loại trên lâm sàng và soi: hai amidan đối xứng, không loét cứng (tr. 143); không nuốt đau tăng dần, xoang lê không ứ đọng (tr. 267); không khàn tăng dần, dây thanh bình thường (Ung thư thanh quản mục 3.1, tr. 278). Nguy cơ cao (thuốc lá, rượu) nên phải theo dõi."
+    },
+    {
+     "t": "Trào ngược họng – thanh quản",
+     "n": "Chưa đủ cơ sở: triệu chứng họng không đồng nghĩa trào ngược, soi thanh quản không chẩn đoán được (San Diego 2025; ACG 2022 KC ngoài thực quản 5). Ợ nóng thưa (hai lần một tháng, sau rượu), không trớ; chưa có bằng chứng khách quan."
+    },
+    {
+     "t": "Viêm họng/amidan cấp do liên cầu",
+     "n": "Loại: không sốt, không hạch đau, amidan không sưng phủ mủ (QĐ 5643/2015, mục 3.1.1.1, tr. 141–142)."
+    },
+    {
+     "t": "Loạn cảm họng",
+     "n": "Loại: có tổn thương thực thể ở họng – amidan (QĐ 5643/2015, mục 3.5, tr. 160). Nỗi lo làm ông để ý họng hơn nhưng không giải thích hết."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi bằng việc cụ thể (ăn gì, ngủ thế nào, nói chuyện) và hỏi riêng điều ông lo",
+     "v": "c",
+     "n": "Ông nói giảm và giấu nỗi sợ; câu “có đau không” không đủ. Đây là cách làm của ca, không phải khuyến cáo trong tài liệu."
+    },
+    {
+     "t": "Chẩn đoán lâm sàng sau khi rà dấu báo động, sờ hạch, khám họng, soi mũi – vòm – thanh quản",
+     "v": "c",
+     "n": "QĐ 5643/2015 (mục 3.3 Viêm họng mạn, tr. 160; Ung thư vòm tr. 284); soi thanh quản cần để loại u (San Diego 2025, Role of Laryngoscopy)."
+    },
+    {
+     "t": "Ngưng amoxicillin ngay, giải thích vì sao không cần uống cho đủ đợt",
+     "v": "c",
+     "n": "Không có chỉ định: viêm amidan mạn không đợt cấp (QĐ 5643/2015 mục 4.1, tr. 144). Khi đã xác định không cần kháng sinh thì ngưng (WHO AWaRe 2022, tr. 18)."
+    },
+    {
+     "t": "Uống tiếp cho đủ đợt hoặc đổi sang kháng sinh mạnh hơn",
+     "v": "w",
+     "n": "Không lợi ích cho viêm mạn (QĐ 5643/2015 mục 4.1); thêm nguy cơ tác dụng phụ và kháng thuốc (ACP/CDC 2016)."
+    },
+    {
+     "t": "Ngưng viên “sạch họng” mua trên mạng, mang vỏ hộp đến lần sau",
+     "v": "c",
+     "n": "Không có chỉ định, thành phần không rõ; ngưng cũng giúp xem rát và ợ có đỡ không. Tác hại cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Súc họng kiềm ấm, chăm sóc răng; giảm – bỏ thuốc lá, rượu; thông thoáng bếp, đeo khẩu trang",
+     "v": "c",
+     "n": "Điều trị chủ yếu tại chỗ và bỏ chất kích thích (QĐ 5643/2015, Viêm họng mạn mục 4.1–4.2, tr. 160–161; mục 6, tr. 161)."
+    },
+    {
+     "t": "Không kê PPI ngay, chỉ chỉnh ăn uống – lối sống và theo dõi; HOẶC thử PPI nếu bác sĩ nghi trào ngược họng – thanh quản",
+     "v": "c",
+     "n": "Cách A: không thử PPI khi chỉ có triệu chứng họng, khảo sát khách quan nếu dai dẳng (San Diego 2025; ACG 2022 KC ngoài thực quản 2; VNAGE 2026 KC 9, 16). Cách B: PPI là lựa chọn cho trào ngược họng – thanh quản (QĐ 5643/2015 mục 6.3, tr. 181–182). Khác nhau vì QĐ 2015 dựa triệu chứng, nguồn mới đòi bằng chứng."
+    },
+    {
+     "t": "Nói rõ đã khám gì, chưa thấy gì, dấu nào phải quay lại; không hứa suông “không sao”",
+     "v": "c",
+     "n": "Trả lời đúng nỗi lo ung thư bằng dữ kiện (vòm, hạ họng: QĐ 5643/2015 tr. 267, 284)."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần",
+     "v": "c",
+     "n": "Viêm họng mạn dai dẳng, cần xem lại (QĐ 5643/2015 mục 5, tr. 161). Mốc 4 tuần do biên tập chọn, tài liệu đã tải không nêu."
+    },
+    {
+     "t": "Dùng ibuprofen hay thuốc kháng viêm không steroid hằng ngày cho đỡ rát",
+     "v": "w",
+     "n": "Người cao tuổi, tăng huyết áp nên tránh NSAID nếu có thể (QĐ 361/2014, Phụ lục NSAID mục 3.3; AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Hẹn cắt amidan",
+     "v": "w",
+     "n": "1–2 đợt/năm, không biến chứng; trên 50 tuổi là chống chỉ định tương đối (QĐ 5643/2015 mục 4.2.2.1–4.2.2.2, tr. 144–145)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm amidan mạn thể xơ teo, có chất bã đậu, không đợt cấp, chưa biến chứng",
+     "Viêm họng mạn quá phát (họng hạt), xuất tiết",
+     "Yếu tố góp phần: thuốc lá, rượu, khói bếp than, răng sâu; khó chịu tăng trùng lúc dùng thực phẩm chức năng",
+     "Đang tự dùng kháng sinh không chỉ định; lo ung thư do đọc mạng; tăng huyết áp đang điều trị",
+     "Chưa thấy dấu ung thư vòm/họng; chưa có cơ sở cho bệnh trào ngược"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: thời gian bệnh nền (không chỉ đợt 2 tuần; QĐ 5643/2015 mục 3.1.1.2), số đợt cấp mỗi năm, thuốc và thực phẩm chức năng, từng dấu báo động, thuốc lá – rượu – khói bếp, triệu chứng thực quản; rồi hỏi chức năng vì ông nói giảm.",
+     "Khám: hạch cổ → họng, amidan (so hai bên), răng → soi mũi, vòm, thanh quản. Bã đậu và họng hạt khớp viêm mạn (QĐ 5643/2015, tr. 142, 160).",
+     "Cận lâm sàng: ngoài giờ không có, và không xét nghiệm nào đổi quyết định tối nay.",
+     "Điểm dễ trượt: ợ mùi tỏi và liên phễu đỏ kéo sang trào ngược (không đủ: San Diego 2025); “uống viên vào thì nặng” làm quên bệnh nền nhiều tháng; câu “tí thôi” làm bỏ qua ảnh hưởng thật.",
+     "Dừng lại kiểm: người hút thuốc 40 năm vẫn phải nghĩ tới u; lần này âm tính không có nghĩa là mãi mãi, nên cần hẹn."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú: không đợt cấp, không dấu báo động, soi không thấy u.",
+     "Việc đổi được diễn tiến là ngưng thứ không cần (amoxicillin, viên uống) và sửa yếu tố kích thích (QĐ 5643/2015, tr. 160–161).",
+     "Trào ngược: hai cách đều được tính; đơn chuẩn không bắt buộc PPI."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri bicarbonat súc họng",
+      "ham_luong": "Nửa thìa cà phê trong một cốc nước ấm",
+      "lieu": "1 cốc mỗi lần",
+      "duong": "Súc họng, nhổ ra",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "4 tuần (biên tập chọn)",
+      "ghi_chu": "QĐ 5643/2015: công thức ở Viêm amidan cấp mục 4.2.1 (tr. 144); viêm họng xuất tiết súc thuốc kiềm tính, làm se (mục 4.2.2, tr. 161). Số lần mỗi ngày: biên tập chọn."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi rát nhiều, cách ít nhất 6 giờ, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Tối đa 5 ngày (biên tập chọn)",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 3.3: cao tuổi/tăng huyết áp dùng dưới 3 g/ngày (AHA/ACC 2025: dưới 4 g; chọn mức thận trọng)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     },
+     {
+      "thuoc": "Ngưng amoxicillin và viên uống; chưa kê PPI",
+      "ham_luong": "-",
+      "lieu": "-",
+      "duong": "-",
+      "thoi_diem": "-",
+      "so_ngay": "-",
+      "ghi_chu": "WHO AWaRe 2022 tr. 18; San Diego 2025. Nếu chọn thử PPI (QĐ 5643/2015 mục 6.3): omeprazol 20 mg ngày 2 lần trước ăn 30–60 phút (ACG 2022 phần điều trị KC 8), 3 tháng (San Diego 2025) hoặc 8–12 tuần (ACG 2022 KC ngoài thực quản 3, khi có triệu chứng thực quản điển hình)."
+     }
+    ],
+    "dan_do": [
+     "Cổ không có hạch, hai amidan đều nhau, vòm họng và dây thanh không thấy u: hiện chưa thấy dấu hiệu ung thư. Lo thì cứ hỏi, đừng tự mua thuốc theo quảng cáo.",
+     "Ngưng hẳn amoxicillin và viên uống; vứt số amoxicillin còn lại, mang vỏ hộp viên uống đến lần sau; không tự mua kháng sinh.",
+     "Súc họng sáng tối, đánh răng ít nhất 2 lần/ngày, đi chữa răng sâu; giảm dần rồi bỏ thuốc lá, bớt rượu; nấu chỗ thoáng, đeo khẩu trang (QĐ 5643/2015, tr. 160–161). Không đun than trong phòng đóng kín (lời dặn an toàn của biên tập).",
+     "Không ăn uống trong 3 giờ trước khi ngủ, không nằm ngay sau ăn (QĐ 5643/2015 mục 6.4, tr. 182).",
+     "Đến ngay nếu: nuốt đau, nghẹn tăng dần; khàn tiếng không hết; ra máu; nổi hạch; sụt cân; ngạt mũi, ù tai một bên (QĐ 5643/2015, tr. 267, 278, 284); sốt cao, há miệng khó. Không thì tái khám sau 4 tuần (biên tập chọn)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – sau 4 tuần",
+   "tiep_don": "Bốn tuần sau, cũng buổi tối ngoài giờ, ông Khải đến một mình (bà Nhung còn ở chợ). Ông đã ngưng amoxicillin và viên uống theo lời dặn, vỗ cổ cười: “Khỏi gần hết rồi”. HA 134/82 mmHg, mạch 74 l/p, 36,6 °C, nhịp thở 16 l/p, SpO₂ 97%, cân 66 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông bị chuyển tuyến vì “điều trị thất bại” trong khi đã đỡ rõ và không có dấu báo động. Viêm họng mạn vốn dai dẳng khi nguyên nhân chưa hết (QĐ 5643/2015 mục 5, tr. 161). Ông mất công, thêm lo, còn thuốc lá và bếp than thì vẫn đó.",
+    "nhap_vien": "Ông bị giữ lại làm xét nghiệm và truyền thuốc dù ăn uống được, không sốt. Không có đợt cấp thì không có chỉ định kháng sinh (QĐ 5643/2015 mục 4.1, tr. 144); tốn kém và ông sẽ tin cứ còn vướng là phải nằm viện."
+   },
+   "loi_mo": "Đỡ nhiều rồi bác sĩ ạ, gần như khỏi. Tôi định không đến đâu, nhưng đã hẹn thì ghé. Bác sĩ xem qua cái là tôi về nấu cơm.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "134/82",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_mot_phan",
+     "noi_dung": "Hỏi từng việc: đã ăn lại lạc rang, đêm dậy còn 1 lần; nhưng sáng nào cũng vẫn vướng và tằng hắng, hơi thở còn hôi (cháu Bin vẫn kêu), tuần trước khạc ra hai hạt trắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ một phần: rát và chức năng cải thiện; vướng, hôi, bã đậu còn"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Súc họng buổi sáng đều, buổi tối hay quên. Thuốc lá còn 4–5 điếu/ngày. Tối vẫn một chén rượu. Vẫn đun bếp than, khi nhớ mới mở cửa. Chưa đi chữa răng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố góp phần mới giảm một phần"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không dùng thêm kháng sinh hay viên uống nào. Vẫn uống amlodipin. Cả tháng dùng vài viên paracetamol.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng thuốc không cần thiết"
+    },
+    {
+     "id": "trao_nguoc",
+     "noi_dung": "Hỏi “đêm có phải ngồi dậy vì nóng rát, chua miệng không” – không, dậy vì khô miệng. Từ khi ngưng viên uống hết ợ mùi tỏi; cả tháng một lần nóng rát sau bữa giỗ, không ợ chua, không trớ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng thực quản thưa; chưa có cơ sở cho trào ngược"
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Không nuốt nghẹn hay đau tăng dần, không khàn kéo dài, không ra máu, không hạch, không ngạt mũi, ù tai, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không xuất hiện dấu báo động mới"
+    },
+    {
+     "id": "lo_mang",
+     "noi_dung": "Ông vẫn đọc mạng ban đêm, thấy bài “vướng họng chữa một tháng không hết là phải nghĩ ung thư”. Ông định hỏi mua máy xông hoặc xin chụp CT mà ngại, sợ bác sĩ cười.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lo lắng vẫn còn sau lượt 1; “gần khỏi” che nỗi sợ",
+     "dieu_kien_lo": "Hỏi ông còn điều gì chưa yên tâm, hoặc dạo này đọc được gì"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cân 66 kg không đổi, không sốt.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, tuyến giáp không to.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc bớt đỏ, thành sau vẫn còn hạt, ít nhầy. Hai amidan nhỏ, đối xứng, gồ ghề, còn ít bã đậu ở một hốc bên trái. Không loét, không khối, không giả mạc.",
+     "k": 1
+    },
+    "noi_soi_mui": {
+     "a": "Soi ống mềm: vòm họng cân đối, không khối; khe giữa sạch.",
+     "k": 0
+    },
+    "soi_thanh_quan": {
+     "a": "Dây thanh bình thường, di động tốt; xoang lê sạch; liên phễu hết đỏ rõ.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, tần số 74 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran. Thở êm.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. Đỡ dần, không sốt: không cần."
+    },
+    "sa_co": {
+     "n": "Ngoài giờ không chạy được. Không sờ thấy hạch, không cần."
+    },
+    "ct_co": {
+     "n": "Ngoài giờ không chạy được. Không có chỉ định dù ông lo: khám và soi không thấy khối."
+    },
+    "noi_soi": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. Chưa cần: không dấu báo động, ợ nóng thưa (VNAGE 2026 KC 3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm họng – amidan mạn, đỡ một phần (hồi phục chậm, yếu tố kích thích còn)",
+     "ok": 1,
+     "n": "Rát giảm, ăn ngủ tốt hơn; vướng, hôi, bã đậu còn; không triệu chứng mới. Viêm họng mạn dai dẳng khi nguyên nhân chưa bỏ (QĐ 5643/2015 mục 5, tr. 161)."
+    },
+    {
+     "t": "Ung thư vòm, amidan, hạ họng, thanh quản bị bỏ sót",
+     "n": "Xét lại vì còn triệu chứng: vẫn không dấu báo động, amidan đối xứng, vòm và thanh quản bình thường (QĐ 5643/2015 tr. 143, 267, 278, 284)."
+    },
+    {
+     "t": "Trào ngược họng – thanh quản",
+     "n": "Không tăng: triệu chứng họng còn nhưng không có ợ nóng, trớ thường xuyên; chưa có bằng chứng khách quan (San Diego 2025)."
+    },
+    {
+     "t": "Đợt cấp hoặc nhiễm liên cầu chưa điều trị đủ",
+     "n": "Loại: không sốt, không hạch đau, amidan không sưng mủ; ngưng kháng sinh không gây bệnh cảnh cấp."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đánh giá lại có cấu trúc: cái gì đỡ, cái gì còn, có gì mới, đã làm được bao nhiêu lời dặn",
+     "v": "c",
+     "n": "Để phân biệt hồi phục chậm với thất bại (dấu mới, nặng lên). Khung đánh giá là của ca."
+    },
+    {
+     "t": "Coi là đáp ứng chưa trọn: tiếp tục điều trị tại chỗ, không đổi chẩn đoán",
+     "v": "c",
+     "n": "Khám và soi vẫn khớp viêm mạn (QĐ 5643/2015 mục 3.3, tr. 160; mục 5, tr. 161)."
+    },
+    {
+     "t": "Gỡ từng rào cản: súc tối (gắn với lúc đánh răng), đặt ngày bỏ hẳn thuốc lá, chuyển bếp ra chỗ thoáng, hẹn chữa răng",
+     "v": "c",
+     "n": "Bỏ thuốc lá, rượu, phòng hộ, vệ sinh răng miệng (QĐ 5643/2015 mục 4.2.1, 6, tr. 161); thuốc lá cũng làm nặng trào ngược (ACG 2022 phần điều trị KC 3)."
+    },
+    {
+     "t": "Kê một đợt kháng sinh vì “chưa hết bã đậu”",
+     "v": "w",
+     "n": "Bã đậu là dấu viêm amidan mạn, không phải chỉ định kháng sinh (QĐ 5643/2015 mục 3.1.1.2, 4.1, tr. 142–144)."
+    },
+    {
+     "t": "Tiếp tục không PPI, theo dõi; HOẶC thử PPI theo QĐ 5643/2015 nếu vẫn nghi trào ngược",
+     "v": "c",
+     "n": "A: San Diego 2025, ACG 2022 KC ngoài thực quản 2, VNAGE 2026 KC 16. B: QĐ 5643/2015 mục 6.3, tr. 181–182."
+    },
+    {
+     "t": "Nói thẳng về bài đọc trên mạng: nhắc lại đã kiểm gì, mốc nào mới phải làm thêm",
+     "v": "c",
+     "n": "Ông giấu nỗi lo; không chụp CT hay nội soi tiêu hóa chỉ để trấn an khi không có chỉ định."
+    },
+    {
+     "t": "Hẹn lại sau 8 tuần, đến sớm nếu có dấu báo động",
+     "v": "c",
+     "n": "Mốc do biên tập chọn; triệu chứng họng kéo dài cần theo tiếp (San Diego 2025 coi mạn khi ≥ 8 tuần)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm họng – amidan mạn đỡ một phần sau 4 tuần",
+     "Còn yếu tố kích thích: thuốc lá, rượu, khói bếp than, răng sâu, súc họng không đều",
+     "Chưa thấy dấu ung thư; chưa có cơ sở cho trào ngược; còn lo lắng do đọc mạng"
+    ],
+    "phan_tich_chan_doan": [
+     "Ông nói “gần khỏi”, khi hỏi từng việc thì còn vướng, hôi, bã đậu. Lần này lời nói giảm che cả triệu chứng còn lại và nỗi sợ.",
+     "Chậm mà đúng hướng: chức năng tốt hơn, không triệu chứng mới, cân giữ nguyên. Nghĩ tới thất bại hay chẩn đoán sai khi nặng lên, có dấu báo động hoặc khám thấy tổn thương mới (tiêu chí của ca).",
+     "Soi lại vì người nguy cơ cao còn triệu chứng; không cần xét nghiệm."
+    ],
+    "phan_tich_xu_tri": [
+     "Không thêm thuốc mạnh; thêm tuân thủ. Phần chưa làm được (thuốc lá, bếp, răng) chính là phần điều trị còn thiếu.",
+     "PPI: hai cách đều được tính, đơn chuẩn không kê."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri bicarbonat súc họng",
+      "ham_luong": "Nửa thìa cà phê trong một cốc nước ấm",
+      "lieu": "1 cốc mỗi lần",
+      "duong": "Súc họng, nhổ ra",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "8 tuần (biên tập chọn)",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1 (tr. 144), 4.2.2 (tr. 161)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi rát, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Chỉ khi đau",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     }
+    ],
+    "dan_do": [
+     "Họng đã đỡ là đúng hướng; bệnh mạn thì hết chậm, còn vướng chưa có nghĩa là ung thư.",
+     "Chọn một ngày bỏ hẳn thuốc lá; súc họng cả buổi tối; nấu nơi thoáng; đi chữa hai răng sâu (QĐ 5643/2015, tr. 161).",
+     "Không tự mua lại kháng sinh hay viên uống theo quảng cáo.",
+     "Tái khám sau 8 tuần (biên tập chọn). Đến ngay nếu nuốt nghẹn tăng dần, khàn tiếng không hết, ra máu, nổi hạch, sụt cân, ngạt mũi hay ù tai một bên (QĐ 5643/2015, tr. 267, 278, 284)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 – khoảng 3 tháng sau, tái phát",
+   "tiep_don": "Khoảng ba tháng sau lượt 2 (ông đã lỡ hẹn 8 tuần), một tối trời rét, ông Khải quay lại ngoài giờ. Ông quàng khăn, tằng hắng liên tục, giọng vẫn xởi lởi: “Lại hơi hơi thôi bác sĩ ạ”. HA 138/86 mmHg, mạch 80 l/p, 36,8 °C, nhịp thở 16 l/p, SpO₂ 96%, cân 66 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông được chuyển gấp đi “cắt amidan cho hết” vì bệnh quay lại. Ông chỉ tái lại triệu chứng mạn, không đủ 5–6 đợt cấp một năm, lại trên 50 tuổi (QĐ 5643/2015 mục 4.2.2.1–4.2.2.2, tr. 144–145). Ông tốn công, mang thêm nỗi sợ, còn thuốc lá, khói bếp vẫn đó và họng sẽ lại rát.",
+    "nhap_vien": "Ông nằm viện vài ngày dùng kháng sinh tiêm dù không sốt, không đợt cấp (QĐ 5643/2015 mục 4.1, tr. 144). Thêm nguy cơ tác dụng phụ (ACP/CDC 2016), tốn viện phí; ra viện về đúng gian bếp cũ thì dễ tái phát."
+   },
+   "loi_mo": "Chán quá bác sĩ, khỏi được một dạo lại vướng. Cũng chẳng đau mấy đâu. Hay cắt béng hai cục amidan đi cho xong?",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "138/86",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "tai_phat",
+     "noi_dung": "Hai tháng đầu gần như hết. Ba tuần nay lại vướng, sáng rát, hơi thở hôi, có hạt trắng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tái phát sau một thời gian ổn"
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Liền mấy đám cưới, đám giỗ: hút lại gần 10 điếu/ngày, rượu nhiều hơn. Rét nên đóng cửa đun than cả ngày. Bỏ súc họng từ khi thấy đỡ. Răng vẫn chưa chữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguyên nhân nền chưa xử lý, ngưng biện pháp đang có tác dụng"
+    },
+    {
+     "id": "tu_dung",
+     "noi_dung": "Ông uống nốt 2 ngày số amoxicillin còn thừa từ đợt trước (chưa vứt), lại đặt mua “xịt họng keo ong” mới thấy trên mạng, xịt được một tuần. Chưa thấy đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lặp lại thuốc tự dùng và sản phẩm quảng cáo"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "“Không đau mấy”, nhưng tối nào cũng dậy uống nước 2 lần, ngại đọc truyện cho cháu; vẫn ăn cơm, lạc bình thường, không nghẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lại nói giảm; không có nuốt nghẹn"
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Không nuốt đau hay nghẹn tăng dần, không khàn kéo dài, không ra máu, không hạch, không ngạt mũi, ù tai một bên, cân không đổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà lại dấu báo động trước khi kết luận là tái phát"
+    },
+    {
+     "id": "trao_nguoc",
+     "noi_dung": "Mấy tuần cỗ bàn có hai lần nóng rát sau ăn no, ngoài ra không. Không ợ chua, không trớ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không thành triệu chứng thực quản thường xuyên"
+    },
+    {
+     "id": "muon_cat",
+     "noi_dung": "Ông đọc được “amidan mủ để lâu hóa ung thư, cắt đi là yên”. Ông đòi cắt chính vì sợ ung thư, không phải vì đau.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật vẫn là lo lắng do thông tin trên mạng",
+     "dieu_kien_lo": "Hỏi vì sao ông muốn cắt hoặc ông đang sợ điều gì"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, không sốt, cân 66 kg.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, tuyến giáp không to.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ sẫm, hạt thành sau, nhầy dính. Hai amidan nhỏ, đối xứng, gồ ghề, bã đậu ở cả hai bên; không sưng, không giả mạc, không loét, không khối.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Hai răng sâu chưa chữa, lợi đỏ, cao răng.",
+     "k": 0
+    },
+    "noi_soi_mui": {
+     "a": "Vòm họng cân đối, không khối, không chảy máu.",
+     "k": 1
+    },
+    "soi_thanh_quan": {
+     "a": "Niêm mạc họng – thanh quản hơi đỏ; dây thanh đều, di động tốt, không u, không bạch sản; xoang lê sạch.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, tần số 80 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran. Thở êm.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "n": "Ngoài giờ không chạy được. Không sốt, không đợt cấp: không cần."
+    },
+    "sa_co": {
+     "n": "Ngoài giờ không chạy được. Không hạch, không cần."
+    },
+    "ct_co": {
+     "n": "Ngoài giờ không chạy được. Không chỉ định: không khối trên khám và soi."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "(Phòng khám không làm nội soi tiêu hóa; hẹn ở bệnh viện giờ hành chính.)",
+     "n": "Không khẩn. Hẹn được nếu bỏ yếu tố kích thích mà triệu chứng họng vẫn dai dẳng (San Diego 2025: đánh giá thực quản), nhất là khi ợ nóng thường xuyên: tuổi trên 50, hút thuốc là yếu tố nguy cơ Barrett ở người trào ngược (VNAGE 2026, bàn luận KC 3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm họng – amidan mạn tái phát triệu chứng, do yếu tố thuận lợi trở lại",
+     "ok": 1,
+     "n": "Ổn khi giữ lời dặn, nặng lại khi hút, uống, đun than kín, bỏ súc họng; khám như cũ. Dễ tái phát nếu không bỏ nguyên nhân (QĐ 5643/2015 mục 5, tr. 161)."
+    },
+    {
+     "t": "Ung thư vòm mũi họng",
+     "n": "Loại lại: không triệu chứng một bên, không hạch, vòm sạch (QĐ 5643/2015 tr. 284)."
+    },
+    {
+     "t": "Ung thư amidan, hạ họng, thanh quản",
+     "n": "Loại lại: amidan đối xứng, không loét; xoang lê, dây thanh bình thường; không nuốt đau tăng dần (QĐ 5643/2015 tr. 143, 267, 278). Vẫn theo dõi vì còn hút thuốc."
+    },
+    {
+     "t": "Trào ngược họng – thanh quản (chẩn đoán sai từ đầu?)",
+     "n": "Đã xét lại: ợ nóng chỉ vài lần khi ăn cỗ; không đủ quy tái phát cho trào ngược. Muốn khẳng định hay loại hẳn phải nội soi, đo trào ngược (San Diego 2025; VNAGE 2026 KC 5, 9)."
+    },
+    {
+     "t": "Viêm amidan cấp",
+     "n": "Loại: không sốt, amidan không sưng đỏ phủ mủ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rà lại ba khả năng khi tái phát: nguyên nhân nền, tuân thủ, chẩn đoán sai; khám – soi lại từ đầu",
+     "v": "c",
+     "n": "Không kê lại đơn cũ theo quán tính; soi thanh quản cần để loại u khi đánh giá triệu chứng họng (San Diego 2025, Role of Laryngoscopy), càng cần ở người còn hút thuốc."
+    },
+    {
+     "t": "Ngưng kháng sinh thừa và xịt keo ong, vứt thuốc còn lại",
+     "v": "c",
+     "n": "Không có chỉ định (QĐ 5643/2015 mục 4.1; WHO AWaRe 2022, tr. 18)."
+    },
+    {
+     "t": "Khôi phục súc họng; lập kế hoạch cụ thể bỏ thuốc lá, bớt rượu, bếp thoáng (cùng bà Nhung), chữa răng",
+     "v": "c",
+     "n": "QĐ 5643/2015 mục 4.1–4.2, 6, tr. 160–161."
+    },
+    {
+     "t": "Giải thích chưa nên cắt amidan và vì sao; “phòng ung thư” không nằm trong chỉ định cắt",
+     "v": "c",
+     "n": "Chỉ định: viêm nhiều lần (thường 5–6 lần/năm), biến chứng, gây khó thở; trên 50 tuổi chống chỉ định tương đối (QĐ 5643/2015 tr. 144–145). Tài liệu đã tải không nêu cắt để phòng ung thư."
+    },
+    {
+     "t": "Cho kháng sinh mạnh hơn vì “tái phát tức là lần trước uống chưa đủ”",
+     "v": "w",
+     "n": "Tái phát triệu chứng mạn không phải nhiễm khuẩn cấp (QĐ 5643/2015 mục 4.1, tr. 144)."
+    },
+    {
+     "t": "Chưa dùng PPI thường quy, dặn lối sống chống trào ngược; HOẶC thử PPI theo QĐ 5643/2015",
+     "v": "c",
+     "n": "A: San Diego 2025, ACG 2022 KC ngoài thực quản 2, VNAGE 2026 KC 9, 14, 16. B: QĐ 5643/2015 mục 6.3, tr. 181–182."
+    },
+    {
+     "t": "Hẹn khám chuyên khoa Tai mũi họng, nội soi dạ dày – thực quản, đo trào ngược theo lịch (không khẩn)",
+     "v": "a",
+     "n": "Hợp lý nếu vẫn dai dẳng sau khi sửa yếu tố (San Diego 2025; VNAGE 2026 KC 9, 16); đặt lịch ngay cũng chấp nhận vì đã tái phát."
+    },
+    {
+     "t": "Hẹn tái khám 8 tuần, thống nhất mốc đo được (đêm dậy mấy lần, số điếu thuốc)",
+     "v": "c",
+     "n": "Dùng mốc chức năng vì ông hay nói giảm; thời gian do biên tập chọn, tài liệu đã tải không nêu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm amidan mạn và viêm họng mạn hạt, tái phát triệu chứng, không đợt cấp",
+     "Do yếu tố kích thích trở lại và ngưng chăm sóc tại chỗ; tự dùng lại kháng sinh, sản phẩm quảng cáo",
+     "Đã khám lại: chưa thấy ung thư vòm/họng; trào ngược chưa được chứng minh",
+     "Lo ung thư nên đòi cắt amidan"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi mốc: bao lâu thì ổn, điều gì đổi trước khi nặng. Câu trả lời (cỗ bàn, bếp kín, bỏ súc họng) giải thích được tái phát.",
+     "Vẫn phải tự hỏi “mình sai từ đầu?”: soi lại vòm, thanh quản, sờ hạch, hỏi ợ nóng. Không có dữ kiện mới đổi chẩn đoán.",
+     "Nếu lần sau vẫn tái dù đã bỏ được yếu tố kích thích, bước tiếp theo là đánh giá khách quan chứ không phải thêm một đợt thuốc (San Diego 2025)."
+    ],
+    "phan_tich_xu_tri": [
+     "Bệnh mạn: mục tiêu là ít đợt, ít khó chịu; không hứa khỏi hẳn (QĐ 5643/2015 mục 5, tr. 161).",
+     "Đưa vợ vào kế hoạch bếp và thuốc lá (thiết kế của ca); hẹn mốc cụ thể.",
+     "Không cắt amidan; trả lời đúng câu hỏi thật là nỗi sợ ung thư."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri bicarbonat súc họng",
+      "ham_luong": "Nửa thìa cà phê trong một cốc nước ấm",
+      "lieu": "1 cốc mỗi lần",
+      "duong": "Súc họng, nhổ ra",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "8 tuần, mùa lạnh nên giữ (biên tập chọn)",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1 (tr. 144), 4.2.2 (tr. 161)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi rát, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Chỉ khi đau",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     }
+    ],
+    "dan_do": [
+     "Bệnh quay lại vì khói, thuốc, rượu quay lại; không phải vì thiếu kháng sinh.",
+     "Không giữ thuốc kháng sinh thừa; không mua thuốc, xịt theo quảng cáo.",
+     "Hút ít cũng vẫn hại: chọn ngày bỏ hẳn, nhờ bà nhắc; không đun than trong phòng kín.",
+     "Ghi lại số đêm dậy uống nước và số điếu thuốc, mang đến sau 8 tuần (mốc biên tập chọn; tài liệu đã tải không nêu).",
+     "Đến ngay nếu nuốt nghẹn tăng dần, khàn không hết, ra máu, nổi hạch, sụt cân, triệu chứng một bên, há miệng khó kèm sốt."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tái phát: sau bốn tuần ông đỡ một phần, khoảng hai tháng gần như hết, rồi vướng rát trở lại khi hút thuốc, uống rượu, đun than kín và bỏ súc họng. Sau lượt 3, bà Nhung chuyển bếp ra hiên, ông giảm còn vài điếu rồi bỏ; hai tháng sau triệu chứng lui, hẹn chữa răng, chưa cắt amidan. Đây là diễn tiến do ca thiết kế, không phải số liệu tiên lượng; viêm họng mạn dễ tái phát nếu không loại được nguyên nhân (QĐ 5643/2015, Viêm họng mạn mục 5, tr. 161).",
+ "nhieu": [
+  "Phủ nhận triệu chứng: “tí thôi”, “gần khỏi” che đêm mất ngủ, đổi món ăn.",
+  "Lý do thật giấu: đọc mạng rồi sợ ung thư; lượt 3 biến thành đòi cắt amidan.",
+  "Đánh lạc hướng: viên uống trùng lúc nặng lên, ợ mùi tỏi, liên phễu đỏ nhẹ dễ kéo sang trào ngược.",
+  "Tự dùng amoxicillin làm ông tin “có mủ phải uống kháng sinh”.",
+  "Ngoài giờ: không xét nghiệm, hình ảnh; phải quyết bằng hỏi, khám, soi."
+ ],
+ "bai_hoc_bien": [
+  "Người nói giảm: hỏi chức năng (ăn gì, ngủ ra sao, nói được bao lâu) thay câu “đau không”.",
+  "Đỡ một phần: xem chiều hướng, triệu chứng mới, dấu báo động và phần lời dặn chưa làm, trước khi gọi là thất bại.",
+  "Tái phát: nguyên nhân nền, tuân thủ, hay chẩn đoán sai? Kiểm cả ba, soi lại.",
+  "Viêm mạn không đợt cấp: không kháng sinh; kháng sinh tự mua thì ngưng.",
+  "Ngoài giờ: xét nghiệm không đổi quyết định thì không trì hoãn để chờ."
+ ],
+ "diem_nho": [
+  "Amidan mạn thể xơ teo hay gặp ở người lớn: nhỏ, gồ ghề, hốc có mủ/bã đậu hôi (QĐ 5643/2015, tr. 142).",
+  "Ung thư vòm: triệu chứng mượn một bên – đau nửa đầu, ngạt mũi, ù tai, xì/khạc máu (tr. 284).",
+  "Cắt amidan: thường 5–6 đợt/năm, biến chứng hoặc khó thở; trên 50 tuổi chống chỉ định tương đối (tr. 144–145).",
+  "Triệu chứng họng không đồng nghĩa trào ngược; soi thanh quản không đủ chẩn đoán (San Diego 2025; ACG 2022).",
+  "Người cao tuổi/tăng huyết áp: paracetamol dưới 3 g/ngày, tránh NSAID nếu có thể (QĐ 361/2014)."
+ ],
+ "nguon": [
+  "Bộ Y tế, QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng (TL-0130): Viêm amidan (tr. 141–145), Viêm họng mạn (tr. 159–161), Trào ngược (tr. 179–182), Ung thư hạ họng (tr. 266–268), thanh quản (tr. 278), vòm (tr. 284).",
+  "San Diego Consensus for LPS & LPRD 2025 (Am J Gastroenterol; TL-0552): Definition, Role of Laryngoscopy, Symptom Characterization & Medical Trials.",
+  "ACG 2022 – GERD (TL-0212): phần chẩn đoán KC 6; điều trị KC 3, 8; triệu chứng ngoài thực quản KC 1–5.",
+  "VNAGE 2026 – GERD (Dao HV và cs., Front Med 2026; TL-0177): KC 3, 5, 9, 14, 16 và bàn luận KC 3.",
+  "WHO AWaRe Antibiotic Book 2022 (TL-0018): tr. 18, 46–48. ACP/CDC 2016 (TL-0156).",
+  "Bộ Y tế, QĐ 361/2014 – Cơ xương khớp (TL-0286), phụ lục NSAID mục 3.3. AHA/ACC 2025 tăng huyết áp (TL-0297), Bảng 11."
+ ],
+ "ghi_chu_bien_tap": [
+  "Ngày viết 2026-12-24. Đã đọc: TL-0130, TL-0552, TL-0212, TL-0177, TL-0018, TL-0156, TL-0286, TL-0297.",
+  "Thiếu trong tài liệu đã tải: cắt amidan ở người lớn ngoài QĐ 5643; số lần/thời gian súc họng; mốc tái khám; thành phần, độc tính thực phẩm chức năng; hiệu quả cai thuốc lá bằng thuốc (không đưa vào ca).",
+  "Mâu thuẫn trào ngược họng – thanh quản (QĐ 5643 so với San Diego 2025/ACG 2022/VNAGE 2026): ghi cả hai, theo mục đã có từ TM-0248.",
+  "Thiết kế: nội soi ống mềm mũi – họng – thanh quản do bác sĩ tự làm ngoài giờ; sinh hiệu, tên, mốc thời gian, sản phẩm quảng cáo là hư cấu."
+ ]
+}
