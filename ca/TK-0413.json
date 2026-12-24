@@ -1,0 +1,994 @@
+{
+ "ma_ca": "TK-0413",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-24)",
+ "benh": "TK_benh_than_kinh_ngoai_bien_dtd_ruou",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Bệnh thần kinh ngoại biên (ĐTĐ/rượu)",
+  "chan_doan_phai_loai_tru": [
+   "Thiếu B12",
+   "Chèn ép rễ"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh"
+ },
+ "benh_nhan": {
+  "ten": "Tô Văn Lẫm",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Nông dân (còn làm mấy công ruộng, tự vác lúa, vác phân)",
+  "can_nang": 52,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'ông'. Ông xưng 'tui', gọi 'bác sĩ'. Con gái Ngọt gọi 'ba', xưng 'con'; ông gọi con là 'con Ngọt'. Ông gọi kháng sinh là 'thuốc trụ sinh'.",
+  "tinh_cach": "Chịu khó, ít kêu đau, nhưng hay lo xa; từ khi ông hàng xóm bị cưa chân thì sợ bệnh tiểu đường. Tin 'trụ sinh mạnh' trị được mọi thứ.",
+  "kieu_nhieu": "Sợ hãi quá mức: nói dồn, cắt lời, hỏi đi hỏi lại 'có liệt không, có cưa chân không', trả lời lạc sang chuyện ông hàng xóm. Được gọi đúng nỗi sợ và giải thích từng bước thì dịu, trả lời đúng câu hỏi; bị gạt ('không sao đâu') thì càng hoảng.",
+  "nguoi_nha": "Con gái",
+  "ten_nguoi_nha": "Tô Thị Ngọt",
+  "ngoai_hinh": {
+   "da": "#b9845a",
+   "toc": "#c9c6c2",
+   "kieuToc": "ngan",
+   "ao": "#6b5a45",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "so",
+   "nguoiNha": {
+    "da": "#cf9d76",
+    "toc": "#1f1915",
+    "kieuToc": "bui",
+    "ao": "#4f7a6a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Vác lúa xong hai chân đi lạng quạng, té hai lần; ông sợ bị liệt",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Tối Chủ nhật, ngoài giờ không có kỹ thuật viên: không làm được xét nghiệm máu, X-quang, siêu âm (cũng không có CT, MRI). Điều dưỡng Linh đo được sinh hiệu, đường huyết mao mạch, điện tim; không có máy đo điện cơ. Cần xét nghiệm máu thì hẹn lấy sáng mai; bệnh viện tỉnh có khoa thần kinh, điện cơ, MRI, cách khoảng 40 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · khám lần đầu (tối Chủ nhật)",
+   "tiep_don": "Tối Chủ nhật, phòng khám khám ngoài giờ, chỉ có bác sĩ và điều dưỡng Linh. Nam 78 tuổi, làm ruộng, con gái Tô Thị Ngọt chở tới. Ông vịn vai con đi từ cửa vào, hai chân bước dang rộng, mắt cứ nhìn xuống đất, ngồi xuống là hỏi liền 'tui có bị liệt không'. Bọc thuốc mang theo có ống xịt. Sinh hiệu: mạch 88 l/p, HA 142/82 mmHg, nhiệt 36,7 °C, nhịp thở 20, SpO₂ 96%, cân nặng 52 kg, cao 163 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Xe chở ông đi 40 km trong đêm vì nghi liệt hoặc chèn ép đuôi ngựa; ông càng tin mình sắp liệt, khóc suốt đường. Ở tỉnh khám không thấy yếu liệt, không bí tiểu, không tê vùng háng mông, đau lưng không lan theo rễ (khác hình ảnh chèn ép rễ ở QĐ 361/2014, bài Đau thần kinh tọa) nên cho về. Tốn tiền xe, còn chuyện vì sao ông mất thăng bằng và té trong đêm thì chưa ai xử trí.",
+    "chuyen_tuyen": "Ông cầm giấy chuyển đi làm điện cơ và cộng hưởng từ ngay. Với hình thái tê đối xứng theo chiều dài, hai xét nghiệm này hiếm khi cần (ADA 2026, mục 12, tr. S265). Vì ngại tiền và đang mùa làm, ông bỏ giấy chuyển ở nhà; thử máu, phòng té, chăm sóc bàn chân và rượu đều chưa được làm."
+   },
+   "loi_mo": "Bác sĩ ơi, tui vác có bao lúa mà giờ hai cái chân đi lạng quạng, té hai lần rồi. Có phải tui trật xương sống đứt dây thần kinh không? Tui có bị liệt không bác sĩ? Liệt rồi ai nuôi tui?",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "142/82",
+    "nhiet": "36,7",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mười ngày trước ông vác bao lúa chừng 40 kg, tối đó mỏi lưng. Từ bữa đó ông để ý hai chân đi lạng quạng, té hai lần. Ông đinh ninh tại vác nặng làm trật xương sống, chèn dây thần kinh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám; vác nặng là mốc người bệnh tự gán"
+    },
+    {
+     "id": "te",
+     "noi_dung": "Hai lần té đều ban đêm, lúc ra nhà vệ sinh sau nhà không có đèn. Không đập đầu, không ngất, không chóng mặt quay cuồng; chỉ thấy chân không biết đạp vào đâu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi té lúc nào, ở đâu, trước khi té thấy gì.",
+     "k": 1,
+     "y": "Té trong tối, không ngất"
+    },
+    {
+     "id": "toi",
+     "noi_dung": "Mấy tháng nay đi trong tối hay nhắm mắt rửa mặt là chao người, phải vịn vách. Chị Ngọt nói từ sau Tết đã thấy ba đi phải vịn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi đi trong tối hoặc nhắm mắt rửa mặt có chao không, trước khi vác lúa đã vịn chưa, hoặc hỏi người nhà thấy đi đứng khác từ bao giờ.",
+     "k": 1,
+     "y": "Mất thăng bằng có từ nhiều tháng, trước khi vác lúa"
+    },
+    {
+     "id": "te_ban_chan",
+     "noi_dung": "Gần một năm nay hai bàn chân tê như đi trên bông, từ đầu ngón lên tới cổ chân, rớt dép không hay. Không rát, không đau, lâu lâu vọp bẻ ban đêm. Tay không tê.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi cụ thể cảm giác bàn chân (tê, như đi trên bông, rớt dép không hay). Hỏi 'đau chân không' thì ông nói không.",
+     "k": 1,
+     "y": "Tê đối xứng ngọn chi, sợi lớn; không đau nên ông không kể"
+    },
+    {
+     "id": "lung",
+     "noi_dung": "Lưng mỏi ngang thắt lưng khi cúi, nằm nghỉ thì đỡ, mấy bữa nay bớt nhiều. Không đau lan xuống mông, chân; ho, rặn không đau xuống chân.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi đau lưng: vị trí, lan đâu, ho rặn.",
+     "k": 1,
+     "y": "Đau cơ học, không theo rễ"
+    },
+    {
+     "id": "co_vong",
+     "noi_dung": "Tiểu đêm hai lần như mấy năm nay, không bí tiểu, không són, đi cầu bình thường, không tê vùng háng, mông.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi tiêu tiểu, tê vùng ngồi.",
+     "k": 1,
+     "y": "Không dấu chèn ép đuôi ngựa"
+    },
+    {
+     "id": "yeu",
+     "noi_dung": "Chân tay không yếu, không méo miệng, không nói đớ, không tê hay yếu nửa người.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi yếu liệt, méo miệng, nói khó.",
+     "k": 1,
+     "y": "Không dấu thần kinh khu trú"
+    },
+    {
+     "id": "tieu_duong",
+     "noi_dung": "Đái tháo đường 8 năm, lãnh thuốc ở trạm: metformin 500 mg sáng chiều, bữa uống bữa quên. Hơn một năm chưa thử máu. Chưa ai khám bàn chân cho ông.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi bệnh đang có, thuốc đang uống, đường huyết.",
+     "k": 1,
+     "y": "ĐTĐ lâu năm, theo dõi kém"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Hơn 50 năm nay chiều nào cũng ba ly rượu đế (ly chừng 30 mL). Không uống buổi sáng, không run tay, chưa từng co giật.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi riêng rượu bia: uống gì, bao nhiêu, bao lâu. Hỏi chung thì ông nói 'chút đỉnh cho dễ ngủ'.",
+     "k": 1,
+     "y": "Rượu góp phần bệnh thần kinh"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hen hơn 20 năm, đang xịt budesonid/formoterol 160/4,5: sáng một nhát, tối một nhát, nặng ngực thì xịt thêm. Chưa nhập viện vì hen, lâu rồi không lên cơn nặng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi bệnh khác, ống xịt trong bọc thuốc.",
+     "k": 1,
+     "y": "Thuốc đang dùng; cần giữ"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Sáng khạc chút đờm trắng như mọi khi. Không sốt, không ho tăng, không khó thở hơn.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi sốt, ho, đờm.",
+     "k": 0,
+     "y": "Không có nhiễm khuẩn hiện tại",
+     "nhieu": 1
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn cơm với cá, rau, không ăn chay, không uống thuốc dạ dày lâu dài.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi ăn uống, thuốc dạ dày.",
+     "k": 1,
+     "y": "Tìm nguy cơ thiếu B12 khác"
+    },
+    {
+     "id": "so_hai",
+     "noi_dung": "Ông Ba hàng xóm bị tiểu đường, tê chân rồi nhiễm trùng, cưa chân, năm sau mất. Ông sợ mình y vậy: liệt, cưa chân, nằm một chỗ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi ông lo nhất điều gì, sợ bệnh gì.",
+     "k": 1,
+     "y": "Gốc của nỗi sợ quá mức"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ông muốn xin thuốc trụ sinh loại mạnh 'cho hết nhiễm trùng dây thần kinh, khỏi cưa chân'. Nếu bác sĩ không cho, ông tính nhờ con ra tiệm mua.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi ông muốn bác sĩ làm gì, mong được gì, có định uống thuốc gì không.",
+     "k": 1,
+     "y": "Lý do thật đến khám: muốn được kê kháng sinh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ lo sợ, nói dồn, hỏi đi hỏi lại chuyện liệt; dịu lại khi được giải thích từng bước. Gầy (52 kg, 163 cm), da khô, niêm hồng nhạt, không phù, không sốt.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 138/80 mmHg, mạch 86; đứng sau 3 phút 130/78 mmHg, mạch 92; không choáng. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ, thần kinh sọ bình thường, nói rõ. Hai tay: cảm giác, sức cơ, ngón tay chỉ mũi bình thường. Hai chân đối xứng kiểu mang vớ: kim châm giảm tới ngang giữa cẳng chân; rung 128 Hz mất ở ngón cái và mắt cá, còn ở lồi củ chày; cảm giác vị thế ngón cái giảm; monofilament 10 g: phải 0/3, trái 1/3. Phản xạ gót mất hai bên, gối giảm nhẹ đối xứng. Sức cơ 5/5. Babinski âm. Gót–gối (mở mắt) làm đúng.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Âm thoa 128 Hz: mất rung ở ngón chân cái và mắt cá hai bên, còn cảm nhận ở lồi củ chày. Weber không lệch; Rinne dương tính hai tai.",
+     "k": 0
+    },
+    "suc_co": {
+     "a": "Gập háng, duỗi gối, gập mu bàn chân, duỗi ngón cái, gập gan bàn chân: 5/5 hai bên. Đi được trên gót và mũi chân khi có người đỡ.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi chân dang rộng, bước dè chừng, mắt nhìn bàn chân. Đứng chụm chân mở mắt được; nhắm mắt thì chao mạnh, phải đỡ (Romberg dương tính). Không lệch hẳn về một bên khi đi.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Cơ cạnh sống thắt lưng đau nhẹ khi cúi; không đau chói mỏm gai; Lasègue âm tính hai bên; háng, gối vận động bình thường, không sưng.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Da hai bàn chân khô, gót nứt nông, móng dày; không loét, không đỏ, không nóng, không biến dạng. Monofilament 10 g (3 vị trí mỗi bàn chân): phải không cảm nhận cả 3, trái cảm nhận 1/3. Mạch mu chân, chày sau rõ. Không phù.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân và chày sau hai bên bắt rõ, bàn chân ấm, hồi lưu mao mạch bình thường.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 20, không gắng sức, rì rào phế nang đều hai bên, không ran rít, không ran ẩm, không ran nổ.",
+     "k": 0,
+     "hien": "Nhịp thở 20, lồng ngực cân đối, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "12,4 mmol/L (khoảng 2 giờ sau ăn tối)",
+     "ab": 1,
+     "n": "Làm được ngay buổi tối; cho biết đường huyết đang cao, không thay được HbA1c."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 88 l/p, không ST chênh, không dày thất, QTc trong giới hạn bình thường.",
+     "n": "Người 78 tuổi té ngã: ghi điện tim là hợp lý, không bắt buộc khi không ngất."
+    },
+    "glu": {
+     "v": "e",
+     "r": "Glucose đói (sáng mai): 9,6 mmol/L",
+     "ab": 1,
+     "thay_the": "glu_mm",
+     "n": "Cơ sở tối nay không có kỹ thuật viên: thử mao mạch trước, hẹn lấy máu sáng mai."
+    },
+    "hba1c": {
+     "v": "e",
+     "r": "8,4%",
+     "ab": 1,
+     "n": "Trên đích người cao tuổi nhiều bệnh < 8,0% (QĐ 5481/2020 Bảng 5). Hẹn lấy máu sáng mai."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 7,4 mmol/L · Creatinin 122 µmol/L · eGFR 52 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 7.4,
+      "creat": 122,
+      "egfr": 52
+     },
+     "n": "Quyết định metformin (giảm liều khi eGFR 30–45: QĐ 5481/2020 Phụ lục 01) và liều thuốc đau thần kinh (QĐ 3510/2025 mục 3.3.3.1); suy thận là chẩn đoán phân biệt (mục 3.2.4)."
+    },
+    "b12": {
+     "v": "e",
+     "r": "410 ng/L (khoảng 303 pmol/L)",
+     "n": "Triệu chứng cộng yếu tố nguy cơ (metformin) thì nên xét B12 (NICE NG239 2024 mục 1.2.5). > 350 ng/L: ít khả năng thiếu (Bảng 1)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bạch cầu 6,4 G/L · Hb 134 g/L · MCV 98 fL · Tiểu cầu 212 G/L",
+     "bang": {
+      "wbc": 6.4,
+      "hgb": 134,
+      "mcv": 98,
+      "plt": 212
+     },
+     "n": "Tìm thiếu máu, hồng cầu to; không thiếu máu cũng không loại được thiếu B12 (NICE NG239 2024 mục 1.2.3)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "2,4 mIU/L",
+     "n": "Suy giáp nằm trong chẩn đoán phân biệt (QĐ 3510/2025 mục 3.2.4)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 138 mmol/L · K 4,1 mmol/L · Cl 102 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.1,
+      "cl": 102
+     }
+    },
+    "mri_cot_song": {
+     "v": "n",
+     "r": "Không có ở cơ sở.",
+     "n": "Không yếu liệt, không đau theo rễ, không rối loạn cơ vòng: chưa cần (ADA 2026 tr. S265)."
+    },
+    "xq_cot_song": {
+     "v": "n",
+     "r": "Không có kỹ thuật viên.",
+     "n": "X-quang thường quy ít giá trị tìm nguyên nhân chèn ép rễ (QĐ 361/2014, bài Đau thần kinh tọa mục 3.1.2)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không có ở cơ sở.",
+     "n": "Không dấu thần kinh khu trú."
+    },
+    "dien_co": {
+     "v": "n",
+     "r": "Không có ở cơ sở; muốn làm phải lên bệnh viện tỉnh.",
+     "n": "Hiếm khi cần khi hình thái phù hợp bệnh đa dây do đái tháo đường (ADA 2026 tr. S265)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh đa dây thần kinh ngoại biên đối xứng ngọn chi do đái tháo đường típ 2 và rượu, chủ yếu sợi lớn, biểu hiện bằng mất thăng bằng – té ngã (không đau), mất cảm giác bảo vệ hai bàn chân",
+     "n": "Tê mang vớ gần một năm, mất monofilament, rung, vị thế, phản xạ gót; chao khi nhắm mắt; ĐTĐ 8 năm, rượu hơn 50 năm. Sợi lớn: tê như đi trên bông, mất thăng bằng (QĐ 3510/2025 Bảng 1; ADA 2026 tr. S265). Vác nặng chỉ là mốc ông để ý.",
+     "ok": 1
+    },
+    {
+     "t": "Chèn ép rễ thắt lưng cùng sau vác nặng",
+     "n": "Đau không lan theo đường thần kinh tọa, Lasègue âm, sức cơ 5/5; mất phản xạ gót cả hai bên kèm mang vớ đối xứng không theo một rễ (QĐ 361/2014, bài Đau thần kinh tọa mục 3.1.1)."
+    },
+    {
+     "t": "Bệnh thần kinh – tủy sống do thiếu vitamin B12",
+     "n": "Phải nghĩ vì dùng metformin và mất thăng bằng (QĐ 3510/2025 mục 3.2.4; NICE NG239 2024 hộp 1–2). Tối nay chưa loại được, chờ B12 sáng mai."
+    },
+    {
+     "t": "Đột quỵ hoặc tổn thương tiểu não",
+     "n": "Không yếu nửa người, không nói khó, gót–gối đúng khi mở mắt; chỉ chao khi mất thị giác (kiểu thất điều cảm giác)."
+    },
+    {
+     "t": "Té ngã do hạ huyết áp tư thế, rối loạn nhịp",
+     "n": "Không ngất, không choáng, huyết áp tư thế không tụt, tim đều."
+    },
+    {
+     "t": "Nhiễm trùng dây thần kinh hoặc cột sống cần kháng sinh",
+     "n": "Không sốt, không đau chói cột sống, bàn chân không loét, không đỏ nóng."
+    },
+    {
+     "t": "Viêm đa rễ – dây thần kinh (Guillain-Barré, mạn mất myelin)",
+     "n": "Tiến triển gần một năm, không yếu cơ (QĐ 3510/2025 mục 3.2.4)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Trấn an có cấu trúc: gọi đúng nỗi sợ (liệt, cưa chân), nói rõ đã khám gì, cái gì chưa thấy (yếu liệt, loét), cái gì làm được để giữ đôi chân; nói chậm, từng ý, có con gái cùng nghe",
+     "v": "c",
+     "n": "Ông sợ quá mức vì chuyện hàng xóm; không hứa chắc khỏi."
+    },
+    {
+     "t": "Hỏi riêng: cảm giác bàn chân, đi trong tối hay nhắm mắt, hoàn cảnh té, rượu, thuốc đang dùng, điều ông mong được cho",
+     "v": "c",
+     "n": "Ông không kêu đau nên dễ bỏ sót; rượu, thuốc độc thần kinh, B12 phải được hỏi (ADA 2026 mục 12, tr. S265)."
+    },
+    {
+     "t": "Khám dáng đi – Romberg và thần kinh hai chân; loại trừ chèn ép rễ và tủy: sức cơ, phản xạ, Lasègue, Babinski, hỏi cơ vòng và tê vùng háng mông",
+     "v": "c",
+     "n": "Dấu hiệu rễ: QĐ 361/2014 bài Đau thần kinh tọa mục 3.1.1; đánh giá thăng bằng để ước nguy cơ té (ADA 2017, phần Gait and balance)."
+    },
+    {
+     "t": "Khám bàn chân: monofilament 10 g hoặc Ipswich, thêm ít nhất một công cụ (rung 128 Hz, kim châm, phản xạ gót); xem da, móng, mạch",
+     "v": "c",
+     "n": "QĐ 3510/2025 mục 3.2.2 cho dùng một trong các công cụ; ADA 2026 KC 12.24: monofilament hoặc Ipswich cộng một đánh giá khác."
+    },
+    {
+     "t": "Chẩn đoán lâm sàng; tối nay không chuyển cấp cứu, không gửi làm cộng hưởng từ hay điện cơ",
+     "v": "c",
+     "n": "Không dấu cấp cứu; hình ảnh, điện cơ hiếm khi cần trừ khi không điển hình (cấp, bán cấp, không theo chiều dài, bất đối xứng, yếu vận động) hoặc chẩn đoán không rõ (ADA 2026 tr. S265)."
+    },
+    {
+     "t": "Hẹn lấy máu sáng mai: glucose đói, HbA1c, creatinin – eGFR, B12, công thức máu (thêm TSH, điện giải càng tốt); gọi báo kết quả",
+     "v": "c",
+     "n": "Loại suy thận, thiếu B12, suy giáp (QĐ 3510/2025 mục 3.2.4); metformin + triệu chứng thì xét B12 (NICE NG239 2024 mục 1.2.5)."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích dễ hiểu: tê này do dây thần kinh bị đường và rượu làm hư lâu ngày, không phải nhiễm trùng, trụ sinh không giúp mà còn có thể hại; dặn không tự mua",
+     "v": "c",
+     "n": "Chỉ dùng kháng sinh khi thật sự nhiễm khuẩn, kể cả khi người bệnh yêu cầu (QĐ 708/2015)."
+    },
+    {
+     "t": "Phòng té ngay tối nay: đèn đêm và lối ra nhà vệ sinh, bô cạnh giường, gậy, có người đi cùng ban đêm, giày dép ôm chân; không vác nặng, không lội ruộng một mình",
+     "v": "c",
+     "n": "Hướng dẫn người bệnh và người chăm sóc tìm nguy cơ trong nhà (WHO ICOPE 2025, mục phòng té)."
+    },
+    {
+     "t": "Rượu: tối đa 1–2 đơn vị/ngày hoặc bỏ hẳn (khuyên bỏ vì đang bệnh thần kinh); khi bớt hoặc ngưng, con theo dõi run tay, vã mồ hôi, mất ngủ, kích động, co giật và báo ngay",
+     "v": "c",
+     "n": "1 đơn vị = 10 g cồn (30 mL rượu mạnh); không quá 1–2 đơn vị (QĐ 5481/2020, dinh dưỡng). Rượu là độc chất thần kinh cần loại (ADA 2026 tr. S265; QĐ 3510/2025 mục 3.2.4). Dấu cai: QĐ 2058/2020."
+    },
+    {
+     "t": "Chăm sóc bàn chân: soi chân mỗi ngày (con gái giúp), không đi chân trần hay dép đế mỏng, không chườm ngâm nước nóng, dưỡng ẩm gót (không bôi kẽ ngón), báo ngay khi phồng, xước, loét, sưng nóng",
+     "v": "c",
+     "n": "Đã mất cảm giác bảo vệ (QĐ 3510/2025 mục 3.5; ADA 2026 KC 12.25, 12.30)."
+    },
+    {
+     "t": "Metformin: giữ 500 mg × 2 sau ăn, uống đều, không tăng liều, không thêm sulfonylurea tối nay; hoặc tạm ngưng tới khi có eGFR sáng mai",
+     "v": "c",
+     "n": "Thận trọng khi > 80 tuổi, suy thận, nghiện rượu mạn (QĐ 5481/2020 Phụ lục 01) – ông 78 tuổi, uống rượu hằng ngày, chưa biết chức năng thận."
+    },
+    {
+     "t": "Giữ thuốc xịt hen đang dùng, xem ông xịt, dặn súc miệng sau xịt",
+     "v": "c",
+     "n": "Kiểm tra cách dùng dụng cụ hít mỗi lần khám ở người lớn tuổi; súc miệng giảm nấm miệng (GINA 2026)."
+    },
+    {
+     "t": "Hẹn tái khám 2 tuần; quay lại ngay nếu yếu chân, không đứng được, bí hay són tiểu, tê vùng háng mông, té đập đầu, tê lan nhanh, rát đau nhiều, vết thương bàn chân",
+     "v": "c",
+     "n": "Tiến triển nhanh, yếu vận động, bất đối xứng là dấu không điển hình cần chuyển (ADA 2017)."
+    },
+    {
+     "t": "Benfotiamine 150 mg × 2 lần/ngày, 4–8 tuần",
+     "v": "a",
+     "n": "QĐ 3510/2025 mục 3.3.2 có khuyến nghị (cả bệnh thần kinh do rượu), ADA 2026 không nêu; không bắt buộc."
+    },
+    {
+     "t": "Paracetamol 500 mg khi mỏi lưng, không quá 3 g/ngày",
+     "v": "a",
+     "n": "Người cao tuổi, gầy yếu: < 3 g/ngày (QĐ 361/2014, phụ lục thuốc giảm đau – chống viêm)."
+    },
+    {
+     "t": "Kê kháng sinh theo yêu cầu cho ông yên tâm",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn (QĐ 708/2015); người 78 tuổi chịu tác dụng phụ và tương tác."
+    },
+    {
+     "t": "Kê fluoroquinolon (levofloxacin, ciprofloxacin) 'đề phòng'",
+     "v": "h",
+     "n": "Fluoroquinolon có thể gây bệnh thần kinh ngoại biên không hồi phục, đứt gân, rối loạn đường huyết (WHO AWaRe 2022); không dùng cho nhiễm trùng tự khỏi, thận trọng ở người cao tuổi (EMA; công văn 5785/QLD-ĐK 2021)."
+    },
+    {
+     "t": "Kê pregabalin hoặc gabapentin ngay tối nay",
+     "v": "w",
+     "n": "Ông chưa đau; đã té (Beers 2023 Bảng 3: tránh thuốc chống động kinh); gabapentin có cảnh báo khó thở nặng ở người có nguy cơ hô hấp (ví dụ COPD) và người cao tuổi (WHO 2023, đau thắt lưng) – ông có hen."
+    },
+    {
+     "t": "Chuyển cấp cứu trong đêm vì nghĩ thoát vị đĩa đệm, liệt",
+     "v": "w",
+     "n": "Không yếu, không đau theo rễ, không rối loạn cơ vòng."
+    },
+    {
+     "t": "Thêm sulfonylurea để hạ đường nhanh",
+     "v": "w",
+     "n": "Beers 2023: tránh sulfonylurea làm thuốc đầu tay hoặc bước hai ở người cao tuổi vì hạ đường huyết."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh đa dây thần kinh ngoại biên đối xứng ngọn chi do đái tháo đường và rượu, ưu thế sợi lớn, biểu hiện bằng mất thăng bằng – té ngã; chẩn đoán lâm sàng (QĐ 3510/2025 mục 3.2; ADA 2026 KC 12.17–12.18)",
+     "Mất cảm giác bảo vệ hai bàn chân, chưa loét",
+     "Nguy cơ té ngã cao (đã té 2 lần)",
+     "Đái tháo đường típ 2 kiểm soát chưa đạt, dùng thuốc không đều; uống rượu hằng ngày",
+     "Đau cơ thắt lưng sau gắng sức; không dấu chèn ép rễ",
+     "Hen đang điều trị, ổn. Thiếu B12: chờ kết quả. Lo sợ quá mức; lý do thật: muốn được kê kháng sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: trấn an → hỏi hoàn cảnh té, đi trong tối, cảm giác bàn chân, lưng, cơ vòng, bệnh và thuốc, rượu, điều mong muốn → sinh hiệu, huyết áp tư thế → dáng đi, Romberg, thần kinh, bàn chân, lưng → đường mao mạch, điện tim, hẹn lấy máu → chẩn đoán → xử trí.",
+     "Không điển hình ở chỗ không đau, không kêu tê; lời khai dắt về lưng và bao lúa. Thất điều cảm giác: đứng được khi mở mắt, chao khi nhắm mắt (nghiệm pháp Romberg: LITFL, nguồn bổ sung tự tìm); trong tối mất bù bằng mắt nên té.",
+     "Vác nặng là yếu tố trùng thời gian: hỏi kỹ thấy đã vịn vách từ nhiều tháng trước.",
+     "Chèn ép rễ: rễ S1 làm giảm phản xạ gót, có đau dọc chân, Lasègue dương (QĐ 361/2014); ông mất phản xạ cả hai bên, mang vớ, không đau lan.",
+     "Ở người ≥ 75 tuổi: tài liệu đã tải không có tiêu chuẩn chẩn đoán riêng theo tuổi."
+    ],
+    "phan_tich_xu_tri": [
+     "Mục tiêu lượt này: giữ ông không té, giữ bàn chân, tìm nguyên nhân khác bằng máu sáng mai, gỡ nỗi sợ và ý định tự mua kháng sinh. Cơ sở không có xét nghiệm buổi tối không phải lý do chuyển viện.",
+     "Chưa có đau nên chưa cần thuốc đau thần kinh. Tác động nguyên nhân quan trọng nhất là kiểm soát đường (QĐ 3510/2025 mục 3.3.1; ADA 2026 KC 12.20) và bớt rượu.",
+     "Đích HbA1c ở người cao tuổi: < 7,5% hoặc < 8,0% theo sức khỏe (QĐ 5481/2020 Bảng 5); hoặc < 7% cho nhiều người trưởng thành, nới lỏng khi suy yếu, nhiều bệnh (ADA 2026 KC 6.3a, 6.5) – hai nguồn ghi song song. 8,4% còn trên đích: trước hết uống thuốc đều, ăn uống, rồi mới chỉnh."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "500 mg (viên nén)",
+      "lieu": "1 viên × 2 lần/ngày, giữ nguyên đang dùng",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng, chiều",
+      "so_ngay": "14 ngày, đến tái khám",
+      "ghi_chu": "Giữ nguyên, không tăng khi chưa có eGFR; giảm liều khi eGFR 30–45, ngưng khi < 30 (QĐ 5481/2020 Phụ lục 01)."
+     },
+     {
+      "thuoc": "Budesonid/formoterol",
+      "ham_luong": "160/4,5 µg/nhát",
+      "lieu": "1 nhát sáng, 1 nhát tối; thêm 1 nhát khi nặng ngực như đang dùng",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Dùng liên tục",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng; súc miệng sau xịt (GINA 2026)."
+     },
+     {
+      "thuoc": "Benfotiamine (tùy chọn)",
+      "ham_luong": "150 mg (viên)",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, chiều",
+      "so_ngay": "Tối thiểu 4–8 tuần",
+      "ghi_chu": "Liều khởi đầu 300–450 mg/ngày (QĐ 3510/2025 mục 3.3.2); không nêu trong ADA 2026."
+     },
+     {
+      "thuoc": "Paracetamol (khi mỏi lưng)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần khi đau, tối đa 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, cách ≥ 6 giờ",
+      "so_ngay": "Vài ngày",
+      "ghi_chu": "Người cao tuổi, gầy: dưới 3 g/ngày (QĐ 361/2014)."
+     }
+    ],
+    "dan_do": [
+     "'Tê chân của ông là do dây thần kinh dưới chân bị đường và rượu làm hư lâu ngày nên đi không biết đạp vào đâu. Khám chưa thấy liệt, chưa thấy loét.'",
+     "'Ban đêm bật đèn, dùng bô cạnh giường, chống gậy, kêu người nhà. Không vác nặng, không lội ruộng một mình.'",
+     "'Tối nào cũng cho con Ngọt soi hai bàn chân. Không ngâm nước nóng, không đi chân trần.'",
+     "'Đừng tự mua trụ sinh. Uống thuốc gì mới cũng đem vỏ tới cho bác sĩ coi.'",
+     "'Sáng mai nhịn đói tới lấy máu. Hai tuần nữa khám lại; yếu chân, bí tiểu, rát đau nhiều hay té đập đầu thì tới ngay.'"
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 2 tuần (tối Chủ nhật)",
+   "tiep_don": "Hai tuần sau, lại tối Chủ nhật. Kết quả máu lấy sáng hôm sau lượt trước: glucose đói 9,6 mmol/L, HbA1c 8,4%, creatinin 122 µmol/L (eGFR 52), B12 410 ng/L, Hb 134 g/L, MCV 98 fL, TSH và điện giải bình thường; đã báo qua điện thoại, metformin giữ 500 mg × 2. Chị Ngọt nói ba uống thuốc đều, mắc đèn đêm rồi, nhưng mấy bữa nay ông kêu rát chân, không ngủ được, đi dở hơn. Ông chống gậy, con dìu. Sinh hiệu: mạch 84 l/p, HA 138/80 mmHg, nhiệt 36,8 °C, nhịp thở 18, SpO₂ 96%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Ông về với lời hẹn hai tuần. Nếu không ai hỏi ra thuốc mới, ông uống nốt viên còn lại và lần ho sau lại mua đúng thứ đó; bệnh thần kinh do fluoroquinolon có thể kéo dài nhiều tháng đến vĩnh viễn (FDA 2013). Diễn tiến nhanh vài ngày là dấu không điển hình cần chuyên khoa (ADA 2017), để lâu thì mất ngủ, té nặng hơn.",
+    "cap_cuu": "Xe cấp cứu chở ông đi trong đêm, ông tin là 'liệt tới nơi' và hoảng loạn. Khoa cấp cứu không thấy yếu liệt, khó thở hay bí tiểu, cho thuốc an thần nhẹ rồi hẹn khám thần kinh trong tuần. Tốn thêm tiền và một đêm; hộp thuốc mua ngoài vẫn nằm ở nhà nếu giấy chuyển không ghi."
+   },
+   "loi_mo": "Bác sĩ ơi, nó lan rồi! Hai chân rát như đổ lửa, tê lên gần đầu gối, đêm tui không chợp mắt được. Kỳ này tui liệt thiệt rồi phải không? Bác sĩ nói thiệt, đừng giấu tui.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "138/80",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai chân rát như lửa, tê lên gần đầu gối, đi lạng quạng hơn, mất ngủ. Đầu ngón tay hơi châm chích.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nặng hơn so với lượt trước"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Rát mới có bốn ngày nay, từ hôm thứ Tư, mỗi ngày lan lên một chút. Trước đó chỉ tê, không rát.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi rát từ hôm nào, nhanh hay từ từ.",
+     "k": 1,
+     "y": "Khởi phát nhanh, vài ngày – không hợp diễn tiến mạn đơn thuần"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Khoảng một tuần sau lượt trước ông mắc mưa, ho đờm vàng, nặng ngực, sợ 'nhiễm trùng chạy xuống chân'. Con trai ra tiệm mua hộp levofloxacin 500 mg, ngày uống một viên, đã uống 6 ngày, còn 1 viên, tối nay định uống. Rát bắt đầu từ ngày thứ ba uống thuốc. Ông giấu vì bác sĩ đã dặn đừng mua.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thuốc mua ngoài, trụ sinh, hỏi 'có uống gì mới không' một cách không trách móc, hoặc xin xem hết bọc thuốc.",
+     "k": 1,
+     "y": "Nguyên nhân nặng lên: fluoroquinolon tự mua"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho ba, bốn ngày rồi bớt, không sốt, không khó thở; giờ chỉ khạc chút đờm trắng buổi sáng như mọi khi, không phải xịt thêm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi ho, sốt, khó thở.",
+     "k": 1,
+     "y": "Không còn lý do dùng kháng sinh"
+    },
+    {
+     "id": "gan",
+     "noi_dung": "Không đau gót chân hay gân, không sưng cổ chân; vịn thì vẫn nhón gót được.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi đau gân, đau gót.",
+     "k": 1,
+     "y": "Chưa có tổn thương gân"
+    },
+    {
+     "id": "yeu_vong",
+     "noi_dung": "Không yếu hẳn chỗ nào, nuốt và thở bình thường, không bí tiểu, không són, không tê vùng háng mông.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi yếu liệt, nuốt, thở, tiêu tiểu.",
+     "k": 1,
+     "y": "Không dấu cấp cứu"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Metformin đều sáng chiều, benfotiamine, ống xịt hen. Không run tay, không vã mồ hôi đói, không lú lẫn.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi thuốc đang uống, cơn hạ đường.",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Còn một ly nhỏ buổi chiều, có bữa nhịn. Không run, không vã mồ hôi, không kích động.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi lại rượu.",
+     "k": 1,
+     "y": "Rượu đã giảm nhiều: ít khả năng giải thích đợt nặng này"
+    },
+    {
+     "id": "te",
+     "noi_dung": "Hai đêm trước té một lần khi đứng dậy đi tiểu, chống tay, bầm lòng bàn tay trái; không đập đầu, háng không đau, đi lại được.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi có té thêm không.",
+     "k": 1,
+     "y": "Té thêm"
+    },
+    {
+     "id": "so",
+     "noi_dung": "Ông nghĩ sắp liệt. Ngại đi tỉnh vì tốn tiền, đang mùa gặt; nhưng nếu được giải thích đi để làm gì, đi mấy ngày, con gái chở thì ông chịu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi hỏi ông lo gì, đi tỉnh được không.",
+     "k": 1,
+     "y": "Nỗi sợ và rào cản chuyển tuyến"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, định hướng đủ, hốt hoảng, mệt vì mất ngủ. Bầm nhỏ lòng bàn tay trái. Không sốt, không phù.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 138/80 mmHg, mạch 82; đứng 132/78 mmHg, mạch 88. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Thần kinh sọ, nói, nuốt bình thường. Hai chân mang vớ đối xứng, ranh giới kim châm đã lên 1/3 trên cẳng chân; chạm nhẹ gan chân thấy rát khó chịu; rung 128 Hz mất ở ngón cái, mắt cá như trước, nay giảm cả ở lồi củ chày (lần trước còn); monofilament 0/3 hai bên. Đầu ngón tay hai bên giảm nhẹ cảm giác kim châm (mới). Phản xạ gót mất, gối giảm nhẹ đối xứng như lần trước. Sức cơ 5/5. Babinski âm.",
+     "k": 1
+    },
+    "suc_co": {
+     "a": "5/5 gốc và ngọn chi hai bên, gập mu và gập gan bàn chân đều; không sụp mi, không yếu cơ mặt.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi chân dang rộng hơn lần trước, phải chống gậy và có người đỡ; Romberg dương tính rõ.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Gân gót hai bên không đau, không sưng, không khuyết; lưng hết đau; Lasègue âm; háng trái, phải vận động không đau; cổ tay trái ấn không đau chói.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Da bớt khô, không phồng rộp, không loét, không đỏ nóng; mạch mu chân, chày sau rõ. Monofilament không cảm nhận vị trí nào ở cả hai bàn chân.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18, không gắng sức, rì rào phế nang đều hai bên, không ran rít, không ran ẩm, không ran nổ.",
+     "k": 0,
+     "hien": "Nhịp thở 18, lồng ngực cân đối, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "8,9 mmol/L (khoảng 2 giờ sau ăn)",
+     "n": "Fluoroquinolon có thể gây rối loạn đường huyết nặng (WHO AWaRe 2022): thử ngay."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 84 l/p, QTc khoảng 438 ms, không ST chênh.",
+     "n": "Fluoroquinolon có thể kéo dài QTc (QĐ 162/2024, lao – theo dõi QTc)."
+    },
+    "dien_co": {
+     "v": "a",
+     "r": "Không làm được ở phòng khám; ghi vào giấy chuyển.",
+     "n": "Nay diễn tiến nhanh, không còn điển hình: là lúc cần chuyên khoa và có thể cần điện cơ (ADA 2026 tr. S265)."
+    },
+    "b12": {
+     "v": "n",
+     "r": "410 ng/L (đã làm hai tuần trước)",
+     "n": "Không cần làm lại: > 350 ng/L ít khả năng thiếu (NICE NG239 2024 Bảng 1)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không làm được tối nay.",
+     "n": "Không sốt, hết ho: không cần để quyết định."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Không làm được tối nay.",
+     "n": "Không có dấu nhiễm khuẩn."
+    },
+    "mri_cot_song": {
+     "v": "n",
+     "r": "Không có ở cơ sở.",
+     "n": "Đối xứng hai chân và đầu ngón tay, không rối loạn cơ vòng: không gợi ý chèn ép rễ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh đa dây thần kinh do đái tháo đường và rượu nặng lên bán cấp, nghi do phản ứng có hại của levofloxacin (fluoroquinolon) tự mua",
+     "n": "Rát bắt đầu ngày thứ ba uống, lan trong vài ngày, thêm đầu ngón tay; bệnh thần kinh do fluoroquinolon khởi phát nhanh, thường trong vài ngày (FDA 2013), có thể không hồi phục (WHO AWaRe 2022).",
+     "ok": 1
+    },
+    {
+     "t": "Chỉ là tiến triển tự nhiên của bệnh thần kinh đái tháo đường – rượu",
+     "n": "Bệnh nền tiến triển chậm theo tháng; đợt này đổi trong vài ngày, ngay sau thuốc mới; đường mao mạch tối nay không cao hơn lần trước."
+    },
+    {
+     "t": "Viêm đa rễ – dây thần kinh cấp (Guillain-Barré)",
+     "n": "Chưa yếu cơ, phản xạ gối còn; vẫn là lý do phải theo dõi sát và dặn đi cấp cứu nếu yếu tăng."
+    },
+    {
+     "t": "Thiếu vitamin B12",
+     "n": "B12 410 ng/L, ít khả năng (NICE NG239 2024 Bảng 1)."
+    },
+    {
+     "t": "Chèn ép rễ, tủy sau té",
+     "n": "Không đau lưng, không đau lan, sức cơ 5/5, không rối loạn cơ vòng."
+    },
+    {
+     "t": "Nhiễm khuẩn hô hấp hoặc đợt hen nặng cần tiếp tục kháng sinh",
+     "n": "Không sốt, hết ho, phổi trong, SpO₂ 96%. Viêm phế quản cấp phần lớn do virus, đờm vàng không chứng tỏ nhiễm khuẩn (WHO AWaRe 2022); không thường quy cho kháng sinh trong đợt hen (GINA 2026)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi và xem toàn bộ thuốc dùng từ lần trước, kể cả thuốc mua ngoài, không trách móc",
+     "v": "c",
+     "n": "Phải loại thuốc độc thần kinh khi bệnh đổi nhanh (ADA 2026 tr. S265)."
+    },
+    {
+     "t": "Ngưng ngay levofloxacin, bỏ viên còn lại; ghi rõ 'tránh fluoroquinolon' vào sổ khám, đơn, đưa con giữ",
+     "v": "c",
+     "n": "Ngưng ngay khi có triệu chứng bệnh thần kinh (FDA 2013; EMA). Người cao tuổi còn nguy cơ đứt gân (QĐ 708/2015; WHO AWaRe 2022)."
+    },
+    {
+     "t": "Không thay bằng kháng sinh khác",
+     "v": "c",
+     "n": "Không còn dấu nhiễm khuẩn (QĐ 708/2015; WHO AWaRe 2022; GINA 2026)."
+    },
+    {
+     "t": "Chuyển khám chuyên khoa thần kinh bệnh viện tỉnh trong vài ngày (không cần xe cấp cứu), kèm giấy ghi thuốc, ngày uống, kết quả máu, khám hai lượt",
+     "v": "c",
+     "n": "Tiến triển nhanh là dấu cần chuyển (ADA 2017; ADA 2026 tr. S265: cấp, bán cấp); đau làm mất ngủ hoặc bệnh nền xấu đi thì cân nhắc chuyển (NICE CG173 1.1.2)."
+    },
+    {
+     "t": "Trấn an có cấu trúc: nói thật là có nặng lên, nghi do thuốc, đã dừng thuốc; chưa thấy liệt; cái rát có thể lâu mới bớt; đi tỉnh để làm gì, đi mấy ngày",
+     "v": "c",
+     "n": "Ông sợ quá mức; nói rõ từng bước thì chịu đi."
+    },
+    {
+     "t": "Giảm rát: kem capsaicin 0,075% bôi hai bàn chân",
+     "v": "c",
+     "n": "Đau thần kinh khu trú ở người cao tuổi: thuốc bôi có thể làm đầu tay (NeuPSIG 2025); cân nhắc khi chống chỉ định hoặc muốn tránh thuốc uống (ADA 2026 tr. S267; NICE CG173 1.1.11). Ông đã té nên bôi trước. Dặn trước: chỗ bôi có thể ấm, rát lúc đầu; rát dữ thì ngưng (NHS)."
+    },
+    {
+     "t": "Thêm pregabalin 25 mg buổi tối, có người theo dõi ngủ gà, chóng mặt, khó thở",
+     "v": "a",
+     "n": "eGFR 52: khởi 25 mg/lần (QĐ 3510/2025 mục 3.3.3.1). Cân nhắc kỹ vì đã té (Beers 2023 Bảng 3); cảnh báo khó thở của gabapentin ở người có nguy cơ hô hấp và người cao tuổi (WHO 2023) – suy rộng cho ông có hen."
+    },
+    {
+     "t": "Phòng té ngay: người ngủ cạnh, đỡ khi đi vệ sinh, bô cạnh giường, gậy, chưa ra ruộng",
+     "v": "c",
+     "n": "Vừa té thêm, thăng bằng kém hơn (WHO ICOPE 2025, mục phòng té)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay: chân tay yếu dần, không đứng được, tê lan lên bụng, khó nuốt, khó thở, bí tiểu, đau đột ngột gân gót, lú lẫn hoặc vã mồ hôi run (hạ đường)",
+     "v": "c",
+     "n": "Yếu vận động là dấu không điển hình nặng (ADA 2026 tr. S265); đứt gân, hạ đường huyết do fluoroquinolon (WHO AWaRe 2022)."
+    },
+    {
+     "t": "Giữ metformin và thuốc xịt hen; thử đường mao mạch nếu mệt, vã mồ hôi",
+     "v": "a",
+     "n": "Không đổi thuốc nền cùng lúc (eGFR 52; giảm liều metformin khi 30–45, QĐ 5481/2020 Phụ lục 01)."
+    },
+    {
+     "t": "Tiếp tục soi bàn chân mỗi ngày, khám chân mỗi lần tới",
+     "v": "a",
+     "n": "Đã mất cảm giác bảo vệ (ADA 2026 KC 12.25)."
+    },
+    {
+     "t": "Báo cáo phản ứng có hại của levofloxacin",
+     "v": "a",
+     "n": "Biểu mẫu, quy định báo cáo ADR: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cho uống nốt viên cuối hoặc đổi sang ciprofloxacin, quinolon khác",
+     "v": "h",
+     "n": "Tiếp tục hoặc dùng lại cùng nhóm có thể làm tổn thương thần kinh không hồi phục (WHO AWaRe 2022; EMA)."
+    },
+    {
+     "t": "Cho về, tăng thuốc đau, hẹn lại 2 tuần, không chuyển",
+     "v": "w",
+     "n": "Diễn tiến bán cấp chưa được chuyên khoa đánh giá (ADA 2017)."
+    },
+    {
+     "t": "Gọi xe cấp cứu chuyển ngay trong đêm",
+     "v": "w",
+     "n": "Chưa yếu liệt, không khó thở, không bí tiểu; sẽ làm ông hoảng thêm."
+    },
+    {
+     "t": "Amitriptylin buổi tối để ngủ và bớt rát",
+     "v": "w",
+     "n": "Kháng cholinergic mạnh, tránh ở người cao tuổi (Beers 2023 Bảng 2; NeuPSIG 2025). QĐ 3510/2025 và NICE CG173 có liệt kê cho người lớn nói chung."
+    },
+    {
+     "t": "Tramadol hoặc thuốc nhóm opioid cho đỡ rát",
+     "v": "h",
+     "n": "Không nên dùng opioid, tramadol (QĐ 3510/2025 mục 3.4; ADA 2026 KC 12.22)."
+    },
+    {
+     "t": "Truyền dịch hoặc chích vitamin B12 'bổ thần kinh' rồi về",
+     "v": "w",
+     "n": "B12 không thiếu; làm chậm việc ngưng thuốc và đi khám."
+    },
+    {
+     "t": "Uống corticoid vì nghĩ viêm dây thần kinh",
+     "v": "w",
+     "n": "Không có chẩn đoán viêm; dùng corticoid cùng quinolon tăng nguy cơ đứt gân (QĐ 708/2015)."
+    },
+    {
+     "t": "Tăng metformin hoặc thêm sulfonylurea ngay vì đường còn cao",
+     "v": "w",
+     "n": "Vừa dùng fluoroquinolon (rối loạn đường huyết), người 78 tuổi: nguy cơ hạ đường (WHO AWaRe 2022; Beers 2023)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh đa dây thần kinh do đái tháo đường – rượu nặng lên bán cấp, nghi do levofloxacin tự mua",
+     "Đau thần kinh (rát) làm mất ngủ",
+     "Nguy cơ té ngã rất cao; mất cảm giác bảo vệ hai bàn chân",
+     "Đái tháo đường típ 2, eGFR 52; B12 không gợi ý thiếu",
+     "Viêm đường hô hấp đã ổn, không cần kháng sinh; hen ổn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: trấn an → 'nặng từ hôm nào, nhanh hay chậm' → thuốc mới, xem bọc thuốc → dấu cấp cứu → khám lại đủ, so với lượt trước → đường mao mạch, điện tim → chẩn đoán → chuyển.",
+     "Bệnh mạn đổi trong vài ngày thì phải tìm nguyên nhân chồng lên, đừng gán cho 'đái tháo đường nặng lên'. Diễn tiến nhanh là dấu không điển hình (ADA 2017; ADA 2026 tr. S265).",
+     "Fluoroquinolon: bệnh thần kinh khởi phát nhanh, thường trong vài ngày, có thể kéo dài hàng tháng đến vĩnh viễn (FDA 2013). Quan hệ nhân quả ở ca này là nghi ngờ theo thời gian, chuyên khoa đánh giá tiếp."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc đầu tiên và quan trọng nhất là ngưng thuốc và chặn dùng lại; sau đó chuyển có chuẩn bị trong vài ngày.",
+     "Thuốc đau: hướng dẫn cho người lớn xếp gabapentinoid, SNRI là đầu tay (QĐ 3510/2025 mục 3.4; ADA 2026 KC 12.22); người cao tuổi đã té thì Beers 2023 khuyên tránh và NeuPSIG 2025 cho bôi trước. Chọn bôi, uống chỉ thêm khi còn mất ngủ.",
+     "Liều, ngưỡng riêng cho ≥ 75 tuổi và chỉnh liều levofloxacin theo thận: không có trong tài liệu đã tải. Điều trị đã đúng ở lượt trước vẫn có thể diễn tiến xấu khi có thuốc tự mua: hỏi lại thuốc mỗi lần tái khám."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Kem capsaicin",
+      "ham_luong": "0,075%",
+      "lieu": "Bôi lớp mỏng hai bàn chân, 1–3 lần/ngày (NeuPSIG 2025) hoặc 4 lần/ngày cách nhau ≥ 4 giờ (NHS)",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Ban ngày và buổi tối",
+      "so_ngay": "Dùng tới khi khám chuyên khoa; hiệu quả tối đa có thể sau 4 tuần",
+      "ghi_chu": "Hai nguồn khác số lần, ghi cả hai. Rửa tay sau bôi, tránh mắt, không bôi chỗ trầy loét, không chườm nóng; lúc đầu có thể ấm rát, rát dữ thì ngưng (NHS)."
+     },
+     {
+      "thuoc": "Pregabalin (tùy chọn, khi rát làm mất ngủ)",
+      "ham_luong": "25 mg",
+      "lieu": "1 viên buổi tối",
+      "duong": "Uống",
+      "thoi_diem": "Trước ngủ",
+      "so_ngay": "Đến khi khám chuyên khoa",
+      "ghi_chu": "eGFR 30–60: khởi 25 mg/lần, tối đa 50 mg/lần × 3/ngày (QĐ 3510/2025 mục 3.3.3.1); không ngưng đột ngột. Theo dõi té, khó thở (WHO 2023)."
+     },
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Liên tục",
+      "ghi_chu": "Giữ nguyên đang dùng."
+     },
+     {
+      "thuoc": "Benfotiamine (tùy chọn)",
+      "ham_luong": "150 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, chiều",
+      "so_ngay": "Đủ 4–8 tuần",
+      "ghi_chu": "Giữ nguyên đang dùng (QĐ 3510/2025 mục 3.3.2)."
+     },
+     {
+      "thuoc": "Budesonid/formoterol",
+      "ham_luong": "160/4,5 µg/nhát",
+      "lieu": "Như đang dùng",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Liên tục",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng."
+     }
+    ],
+    "dan_do": [
+     "'Rát tăng nhanh mấy bữa nay nghi do thuốc trụ sinh levofloxacin. Ngưng liền, đừng uống viên còn lại, mai mốt đi đâu khám cũng nói tui bị phản ứng thuốc này.'",
+     "'Ông chưa liệt. Đi tỉnh là để bác sĩ thần kinh đo dây thần kinh, coi còn gì nữa không.'",
+     "'Ho đờm vàng chưa chắc phải uống trụ sinh. Ho, sốt, khó thở thì tới khám, đừng tự mua.'",
+     "'Yếu dần, không đứng được, khó thở, khó nuốt, bí tiểu, đau nhói gân gót, lơ mơ: đi cấp cứu liền.'",
+     "'Đêm có người ngủ cạnh. Kem bôi lúc đầu có thể nóng rát chút, rát dữ quá thì ngưng; bôi xong rửa tay, đừng dụi mắt.'"
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba ngày sau chị Ngọt chở ông lên bệnh viện tỉnh. Điện cơ: bệnh đa dây thần kinh sợi trục, đối xứng theo chiều dài, chủ yếu cảm giác, không thấy mất myelin; ghi nhận phản ứng nghi do levofloxacin. Khỏi chậm hơn dự kiến: rát chỉ bắt đầu bớt sau khoảng 6 tuần, tê lùi từ gần gối về giữa cẳng chân sau 3 tháng, đến tháng thứ 6 hết rát nhưng hai bàn chân vẫn tê như trước đợt uống thuốc. Ông bớt rượu còn vài bữa một ly, không té thêm nhờ đèn đêm và gậy, vẫn phải soi chân mỗi tối. (Diễn tiến hư cấu cho bài tập; mốc thời gian hồi phục không lấy từ tài liệu.)",
+ "nhieu": [
+  "Sợ hãi quá mức: câu hỏi 'có liệt không' chen ngang liên tục, bác sĩ dễ trấn an qua loa hoặc chuyển đi cho yên.",
+  "Bao lúa và đau lưng dắt bác sĩ về thoát vị đĩa đệm, trong khi mất thăng bằng đã có từ trước.",
+  "Ngoài giờ không có kỹ thuật viên: dễ chuyển viện chỉ vì thiếu xét nghiệm, hoặc quên hẹn lấy máu.",
+  "Hen và ho đờm làm kháng sinh trông có vẻ hợp lý; ông đã muốn trụ sinh từ lượt đầu."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi: bệnh thần kinh đái tháo đường có thể lộ ra bằng té ngã trong tối, không đau, không kêu tê; khám dáng đi, Romberg và bàn chân (QĐ 3510/2025 mục 3.2.2; ADA 2026 tr. S265).",
+  "Muốn được kê kháng sinh: không kê mà không gỡ được niềm tin thì người bệnh tự mua; hỏi lại thuốc mua ngoài mỗi lần tái khám.",
+  "Bệnh mạn nặng nhanh trong vài ngày: tìm thuốc mới trước khi đổ cho bệnh nền (FDA 2013).",
+  "Thiếu nguồn lực buổi tối: làm phần lâm sàng cho chắc, hẹn lấy máu sáng mai."
+ ],
+ "diem_nho": [
+  "Bệnh thần kinh đái tháo đường là chẩn đoán loại trừ: rượu, thuốc độc thần kinh, B12, suy giáp, suy thận (ADA 2026 tr. S265; QĐ 3510/2025 mục 3.2.4).",
+  "Chuyển chuyên khoa khi cấp – bán cấp, không theo chiều dài, bất đối xứng, ưu thế vận động hoặc không rõ chẩn đoán (ADA 2026 tr. S265).",
+  "Fluoroquinolon: bệnh thần kinh có thể không hồi phục; ngưng ngay khi có tê, rát, yếu (WHO AWaRe 2022; FDA 2013; EMA).",
+  "Pregabalin eGFR 30–60: khởi 25 mg/lần, tối đa 50 mg/lần × 3/ngày (QĐ 3510/2025 mục 3.3.3.1)."
+ ],
+ "nguon": [
+  "BYT 2025 – QĐ 3510/QĐ-BYT 11/11/2025, Hướng dẫn chẩn đoán và điều trị bệnh thần kinh đái tháo đường – TL-0279 – mục 3.2.2, 3.2.4, 3.3–3.5, Bảng 1–2, Phụ lục 01–04.",
+  "ADA 2026 – Standards of Care, mục 12 (TL-0446), tr. S265–S267, KC 12.17–12.31; mục 6 KC 6.3a, 6.5 (TL-0296).",
+  "ADA 2017 – Diabetic Neuropathy: A Position Statement – TL-0323.",
+  "BYT 2020 – QĐ 5481/QĐ-BYT, đái tháo đường típ 2 – TL-0031 – Bảng 5, dinh dưỡng, Phụ lục 01.",
+  "NICE NG239 2024 – Vitamin B12 deficiency – TL-0462 – mục 1.2, Bảng 1.",
+  "NICE CG173 – Neuropathic pain (kho tltk-10000-ca, mục 07) – 1.1.2, 1.1.11.",
+  "NeuPSIG 2025 – Soliman N. và cs., Lancet Neurol – TL-0453 – Bảng 2 và chú thích.",
+  "AGS Beers 2023 – TL-0022 – Bảng 2, 3, 6.",
+  "WHO AWaRe antibiotic book 2022 – TL-0018; BYT 2015 – QĐ 708/QĐ-BYT, sử dụng kháng sinh – TL-0015; GINA 2026 – TL-0137.",
+  "BYT 2014 – QĐ 361/QĐ-BYT, bệnh cơ xương khớp – TL-0286; BYT 2020 – QĐ 2058/QĐ-BYT, rối loạn tâm thần – TL-0443; BYT 2024 – hướng dẫn bệnh lao – TL-0123.",
+  "WHO ICOPE 2025 – TL-0016; WHO 2023 đau thắt lưng mạn – TL-0345.",
+  "Nguồn bổ sung tự tìm: FDA Drug Safety Communication 2013 https://fda.gov/media/86575/download ; EMA – fluoroquinolone reminder https://www.ema.europa.eu/de/news/fluoroquinolone-antibiotics-reminder-measures-reduce-risk-long-lasting-disabling-potentially-irreversible-side-effects ; Công văn 5785/QLD-ĐK 24/05/2021 https://luatvietnam.vn/thuc-pham/cong-van-5785-qld-dk-tinh-an-toan-cua-khang-sinh-nhom-quinolon-fluoroquinolon-202520-d6.html ; NHS Hull – capsaicin cream https://www.hey.nhs.uk/patient-leaflet/capsaicin-cream-zacin-0-025-axsain-0-075/ ; LITFL – Romberg test https://litfl.com/romberg-test/"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 24/12/2026. Đã đọc: TL-0279, TL-0446, TL-0323, TL-0453, TL-0022, TL-0462, TL-0018, TL-0015, TL-0137, TL-0031, TL-0296, TL-0286, TL-0443, TL-0345, TL-0016, TL-0123, NICE CG173.",
+  "Theo sổ mâu thuẫn: TK-0422 mục 1–4 (một hay hai công cụ; thuốc bôi; benfotiamine chấm a; đã té thì bôi trước), TK-0512 mục 1–2, TK-0425 (rượu), TK-0434 (metformin), MT-0335 (đích HbA1c). Mục mới: số lần bôi capsaicin 0,075%.",
+  "Thiếu trong tài liệu đã tải: tiêu chuẩn, liều riêng ≥ 75 tuổi; chỉnh liều levofloxacin theo thận; biểu mẫu báo cáo ADR; thời gian hồi phục bệnh thần kinh do fluoroquinolon ngoài câu 'hàng tháng đến vĩnh viễn'.",
+  "Số liệu khám, xét nghiệm, điện cơ và diễn tiến là hư cấu cho bài tập."
+ ]
+}
