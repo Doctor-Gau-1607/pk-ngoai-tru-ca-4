@@ -1,0 +1,632 @@
+{
+ "ma_ca": "TK-0284",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới 26/12/2026",
+ "benh": "TK_tien_dinh_ngoai_bien_viem_tk_tien_dinh",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Rối loạn tiền đình ngoại biên (viêm TK tiền đình)",
+  "chan_doan_phai_loai_tru": [
+   "Đột quỵ",
+   "BPPV"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Bảo vệ chung cư (ca 12 giờ, ngày đêm xen kẽ, đi tuần cầu thang bộ, trực máy xem camera)",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu (khoảng 6 giờ tua lại camera hầm xe)",
+  "thuoc_dang_dung": "Insulin đang dùng (insulin người trộn sẵn 30/70: sáng 20 đơn vị, chiều 12 đơn vị; kèm metformin, amlodipin, atorvastatin)",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm (công ty báo không có giấy là tính nghỉ không phép; ông muốn ghi lùi từ hôm qua và cho sẵn một tháng)",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Văn Sáng",
+  "tuoi": 61,
+  "gioi": "Nam",
+  "nghe": "Bảo vệ chung cư",
+  "can_nang": 66,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'chú'. Ông xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Bà Mỹ (vợ) gọi chồng là 'ổng', xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, xởi lởi, hay chuyện, quen kể chuyện tổ bảo vệ. Sợ mất việc nhưng ngại mở miệng xin giấy vì sợ bị nghĩ là giả bệnh. Tin lời ông Tư xe ôm đầu hẻm.",
+  "kieu_nhieu": "Kể lể lộn xộn: đang nói chóng mặt thì nhảy sang chiếc xe đạp điện bị mất, con chuột máy tính, cái gáy mỏi, ông Tư xe ôm, thằng cháu nội. Mốc giờ lẫn lộn, hỏi một câu trả lời ba chuyện. Được bác sĩ tóm tắt lại rồi hỏi từng việc theo thứ tự thời gian thì trả lời rõ và đúng.",
+  "nguoi_nha": "Vợ",
+  "ten_nguoi_nha": "Lê Thị Mỹ",
+  "ngoai_hinh": {
+   "da": "#c9976e",
+   "toc": "#7a7a7a",
+   "kieuToc": "ngan",
+   "ao": "#5b6f8a",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d3a57e",
+    "toc": "#3a2e28",
+    "kieuToc": "bui",
+    "ao": "#8c6d7c",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Chóng mặt quay, ói từ tối thứ Tư sau nhiều giờ ngồi coi camera; đi chưa vững",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 61 tuổi, bảo vệ chung cư, 9 giờ sáng thứ Sáu được vợ là bà Mỹ chở đến. Tự đi vào phòng, vợ đi kèm một bên, hơi chệch, ngồi xuống là giữ đầu yên. Than chóng mặt, ói từ tối thứ Tư. Đái tháo đường đang tiêm insulin. Phòng khám không có X-quang. Sinh hiệu (ngồi): mạch 86 l/p, HA 148/88 mmHg, nhiệt 36,8 °C, nhịp thở 18 l/p, SpO₂ 97%. Cao 163 cm, nặng 66 kg.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Chú Sáng về lúc 9 giờ rưỡi với gói thuốc chóng mặt. Sáng nay chú đã tiêm đủ 20 đơn vị insulin trộn mà chỉ ăn nửa chén cháo, insulin còn tác dụng tới trưa chiều (QĐ 5481/2020, Bảng 15), trong khi hôm qua đường đã xuống 3,4 mmol/L. Một cơn hạ đường ở người đang xiêu vẹo dễ làm té (ADA 2026 mục 6), và chưa ai khám lại dáng đi trước khi chú ngồi sau xe.",
+    "chuyen_tuyen": "Chuyển lên tỉnh chụp MRI không phải sai chuyên môn: TL-0451 2025 (Bảng 1) coi ABCD2 ≥ 4 là cờ đỏ. Nhưng HINTS plus ngoại biên và chú còn đi được, GRACE-3 2023 (khuyến cáo 6) không khuyên MRI đầu tay; chú tốn chuyến đi, tiền chụp và ngày chờ. Nếu vẫn chuyển thì phải cho ăn trước, mang theo đường, ghi giờ tiêm insulin, nếu không chú dễ hạ đường dọc đường.",
+    "nhap_vien": "Chú hết ói từ nửa đêm, uống được, đường 6,8 mmol/L, khám nghiêng hẳn về ngoại biên nên nằm viện là quá mức. Nằm viện dễ thành nằm yên, truyền dịch, thuốc chóng mặt kéo dài, trong khi việc nên làm là tập phục hồi tiền đình sớm tại nhà (GRACE-3 2023; TL-0451 Bảng 3); chú còn tốn viện phí và thêm ngày nghỉ.",
+    "cap_cuu": "Đưa đi cấp cứu như đột quỵ khi chú không có dấu khu trú, HINTS plus ngoại biên, đứng đi được. Ở đó chú dễ được chụp CT, mà CT không giúp loại nhồi máu hố sau (GRACE-3 2023, khuyến cáo 5) và có thể làm mọi người yên tâm sai, trong khi việc cần làm là giữ đường huyết và tập sớm."
+   },
+   "loi_mo": "Trời ơi bác sĩ, chuyện dài lắm. Hôm thứ Tư chị Hương tầng chín mất chiếc xe đạp điện, la um sùm, anh Khải bắt tôi coi lại camera. Cái camera hầm mờ căm, con chuột chạy lung tung, cổ tôi thì mỏi hồi nào tới giờ. Đứng dậy cái là nhà quay, ói quá trời. Ông Tư xe ôm nói máu không lên não, biểu truyền chai nước. Tôi còn cái bệnh đường nữa, chích mỗi ngày. Bác sĩ coi giùm...",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "148/88",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chóng mặt quay, ói từ tối thứ Tư, sau khi ngồi coi lại camera rất lâu. Đi đứng chưa vững nên vợ chở đi. Ông nói muốn coi máu có lên não không, xin truyền chai nước.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "camera",
+     "noi_dung": "Chị Hương tầng 9 mất chiếc xe đạp điện của con, la ầm dưới sảnh. Anh Khải ban quản lý bắt bảo vệ coi lại camera, hình hầm mờ, con chuột máy tính chạy loạn.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Thứ Tư trực ca ngày, khoảng 3 giờ chiều ngồi vào máy tính tua camera tới gần 9 giờ tối. Đứng dậy thì cả phòng quay tròn, ói, anh Tí đồng nghiệp chở về. Trước lúc đứng dậy không thấy gì lạ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát đột ngột, giờ khởi phát (khoảng 36 giờ trước khám)"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Từ đó quay liên tục, nằm yên nhắm mắt vẫn còn chao; xoay đầu hay ngồi dậy thì quay mạnh hơn, chưa lúc nào hết hẳn. Thứ Năm ói ba lần; từ nửa đêm đến giờ không ói, bớt quay một chút. Đi được nhưng cứ xiêu qua bên phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Liên tục trên 24 giờ, nặng thêm khi cử động đầu nhưng không hết khi nằm yên: hội chứng tiền đình cấp, không phải cơn tư thế"
+    },
+    {
+     "id": "con_ngan",
+     "noi_dung": "Trước giờ chưa bị quay kiểu này. Không có những cơn vài chục giây khi nằm xuống hay trở mình rồi tự hết. Không hay đau nửa đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Âm tính giúp loại BPPV và migraine tiền đình"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Không ù tai, không nghe kém, không đầy tai, không đau hay chảy mủ tai, không nổi mụn nước quanh tai, không méo mặt. Nghe điện thoại hai bên như mọi khi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng thính giác"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không nhìn đôi, không nói đớ, không sặc, không tê hay yếu nửa người, không méo miệng, không đau đầu, không xỉu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu hiệu trung ương"
+    },
+    {
+     "id": "co_gay",
+     "noi_dung": "Gáy mỏi cứng mấy năm nay, ngồi trực lâu là mỏi, hay xoa dầu. Lần này y như mọi khi: không đau đột ngột, không đau dữ, không té, không ai bẻ cổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau gáy cũ, không phải đau cổ mới (bóc tách động mạch đốt sống)"
+    },
+    {
+     "id": "cam",
+     "noi_dung": "Tuần trước sổ mũi, rát họng ba bốn ngày rồi tự hết, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễm siêu vi đường hô hấp trước đó (chỉ gợi ý)"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Đái tháo đường típ 2 mười hai năm; tăng huyết áp năm năm; mỡ máu cao. Chưa từng tai biến, chưa ai nói tim đập không đều. Hút thuốc ba chục năm, bỏ được năm năm; cuối tuần một hai lon bia.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ mạch máu"
+    },
+    {
+     "id": "insulin",
+     "noi_dung": "Tiêm insulin người trộn sẵn 30/70 (70% NPH, 30% hòa tan): sáng 20 đơn vị, chiều 12 đơn vị, trước ăn. Uống metformin 500 mg sáng chiều, amlodipin 5 mg sáng, atorvastatin 10 mg tối. Ba tháng trước HbA1c 7,6%. Sáng nay vẫn tiêm đủ 20 đơn vị lúc 6 giờ rưỡi vì 'sợ đường lên'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phác đồ insulin và giờ tiêm hôm nay"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Hai ngày nay ăn chừng một phần ba mọi khi, sáng nay được nửa chén cháo; uống từng ngụm nhỏ. Không khát nhiều, đi tiểu như thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn kém khi vẫn tiêm đủ liều"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Bà Mỹ: thứ Năm khoảng 10 giờ rưỡi ổng vã mồ hôi, run tay, bủn rủn. Tôi lấy máy thử được 3,4, cho uống nước đường, chừng mười lăm phút sau hết run, mà nhà cửa vẫn quay y như cũ. Từ đó chưa thử lại lần nào.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi có lần nào vã mồ hôi, run tay, đói bủn rủn; hỏi có thử đường ở nhà không; hỏi bà vợ từ hôm bệnh có gì khác; hoặc hỏi ăn ít vậy thì tiêm thuốc ra sao.",
+     "k": 1,
+     "y": "Cơn hạ đường huyết mức 1 hôm qua; hết run mà vẫn quay nên đường thấp không giải thích chóng mặt"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Mấy hôm nay chưa uống thuốc chóng mặt nào, không thuốc ngủ, không thuốc nam. Con gái gửi về hộp 'bổ não' nhưng chưa khui.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ong_tu",
+     "noi_dung": "Ông Tư xe ôm đầu hẻm nói ngồi máy tính lâu bị thoái hóa cổ, máu không lên não, truyền chai đạm là hết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Làm bảo vệ cho công ty dịch vụ, ca 12 tiếng, ngày đêm xen kẽ. Ca đêm đi tuần cầu thang bộ 12 tầng một mình. Đi làm bằng xe máy, chừng 8 cây số.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Công việc và nguy cơ té ngã, tai nạn"
+    },
+    {
+     "id": "giay_nghi",
+     "noi_dung": "Ông nghỉ từ hôm qua. Đội trưởng nhắn: không có giấy nghỉ ốm hưởng bảo hiểm là tính nghỉ không phép, ba lần là cắt hợp đồng. Công ty vẫn đóng bảo hiểm xã hội cho ông, ông chưa nghỉ hưu. Ông muốn giấy ghi từ hôm qua, cho luôn một tháng vì sợ leo cầu thang ban đêm bị té.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi về công việc, lịch trực, mấy bữa nay có đi làm không; hỏi hôm nay ông mong được gì nhất hoặc đang lo điều gì nhất.",
+     "k": 1,
+     "y": "Lý do thật: cần giấy nghỉ ốm"
+    },
+    {
+     "id": "xe",
+     "noi_dung": "Anh Tí nhắn chiều qua: chiếc xe đạp điện nằm ở hầm B2, con chị Hương để quên.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, GCS 15, mệt, ngồi giữ đầu yên, thỉnh thoảng nhắm mắt. Niêm hồng, môi hơi khô, véo da mất nhanh. Không vã mồ hôi lúc khám.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 148/88 mmHg, mạch 84. Đứng (có người đỡ) sau 1 phút 142/86, sau 3 phút 140/86 mmHg, mạch 90. Không hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Mỏm tim khoang liên sườn V đường trung đòn trái. Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Không âm thổi động mạch cảnh hai bên. Mạch quay, mu chân đều, rõ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Ống tai sạch, màng nhĩ hai bên sáng, không thủng. Không mụn nước ở vành tai, ống tai. Họng hơi đỏ, amidan không to.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Cọ ngón tay và nói thầm: hai tai nghe như nhau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Đồng tử đều, phản xạ ánh sáng tốt. Không liệt dây sọ, mặt cân đối, nói rõ, nuốt được. Sức cơ 5/5, phản xạ đều, Babinski âm tính hai bên. Ngón tay chỉ mũi, gót–gối đúng; luân phiên nhanh bình thường. Cảm giác nông đều hai bên; giảm nhẹ cảm giác rung ở hai ngón chân cái (cũ).",
+     "k": 1
+    },
+    "hints_van_nhan": {
+     "a": "Có rung giật nhãn cầu tự phát ngang pha chút xoay, pha nhanh sang TRÁI; rõ hơn khi nhìn sang trái, nhẹ đi khi nhìn sang phải, không đổi chiều; giảm khi nhìn chăm vào một điểm, rõ hơn khi mất điểm nhìn (kính Frenzel hoặc tờ giấy trắng). Đẩy đầu nhanh sang PHẢI: mắt trượt theo đầu rồi giật bù rõ về đích; sang trái bình thường. Che mắt luân phiên: không lệch dọc.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Ngồi không cần tựa, đứng không cần vịn. Đi một mình được, chân hơi dạng, chệch sang phải. Romberg: lảo đảo, nghiêng phải, không ngã. Mất vững mức 1 (đi được không cần đỡ).",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Không xuất hiện rung giật xoay–lên trên kiểu ống bán khuyên sau, không có rung giật đổi hướng khi lăn đầu. Chỉ thấy rung giật ngang sang trái sẵn có rõ hơn, ông buồn nôn.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cơ cạnh sống cổ và cơ thang hai bên căng, ấn tức. Không đau chói mỏm gai, cúi và xoay cổ được, không đau lan hay tê xuống tay.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Hai bàn chân không loét, không chai nứt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "6,8 mmol/L (lúc 9 giờ 10, khoảng 2 giờ 40 phút sau tiêm 20 đơn vị, ăn nửa chén cháo)",
+     "n": "Phải thử ngay ở người tiêm insulin bị chóng mặt, ăn kém. Số hiện tại không thấp nhưng insulin trộn còn tác dụng tới trưa (QĐ 5481/2020, Bảng 15) nên phải thử lại."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 86 l/p, không rung nhĩ, không ST chênh, không sóng Q. QTc 424 ms.",
+     "n": "Tìm rung nhĩ (nguy cơ đột quỵ) và xem QT trước khi cho domperidon (Công văn 9234/QLD-ĐK 2015)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na, K, Cl trong giới hạn bình thường",
+     "bang": {
+      "na": 138,
+      "k": 3.7,
+      "cl": 100
+     },
+     "n": "Đã ói nhiều lần và sắp cho thuốc chống nôn: rối loạn điện giải rõ là chống chỉ định domperidon (Công văn 9234/QLD-ĐK 2015)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Chức năng thận chưa giảm đáng kể",
+     "bang": {
+      "ure": 6.4,
+      "creat": 94,
+      "egfr": 83
+     },
+     "n": "Đang dùng metformin, ăn uống kém hai ngày."
+    },
+    "ketone_mm": {
+     "v": "a",
+     "r": "0,4 mmol/L",
+     "n": "Ketone rất nhẹ do ăn ít; không có nhiễm toan."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "7,6% (ba tháng trước 7,6%)",
+     "n": "Vừa làm ba tháng trước, không đổi xử trí hôm nay."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Trong giới hạn bình thường",
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 63,
+      "neu": 4.7,
+      "lym_pct": 28,
+      "lym": 2.1,
+      "hgb": 139,
+      "plt": 236
+     }
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không thấy xuất huyết hay khối choán chỗ",
+     "n": "GRACE-3 2023 khuyến cáo 5: không dùng CT, CTA thường quy để phân biệt đột quỵ với viêm thần kinh tiền đình. CT bình thường dễ làm yên tâm sai."
+    },
+    "mri_so_nao": {
+     "v": "a",
+     "r": "MRI-DWI và MRA (nếu chuyển đi chụp): không thấy nhồi máu, mạch đốt sống–thân nền không hẹp tắc",
+     "n": "Hai cách đều đúng: TL-0451 2025 Bảng 1 chuyển chụp MRI khi ABCD2 ≥ 4; GRACE-3 2023 khuyến cáo 6 không dùng MRI đầu tay khi có người được huấn luyện HINTS. MRI sớm vẫn có thể âm tính giả (Bárány AUVP 2022, mục 4.5.2)."
+    },
+    "xq_cot_song_co": {
+     "v": "n",
+     "r": "Thoái hóa nhẹ C5–C6 hợp tuổi",
+     "n": "Mỏi gáy cũ, không dấu rễ: phim cổ không phân biệt được trung ương với ngoại biên. Phòng khám cũng không có X-quang."
+    },
+    "thinh_luc_do": {
+     "v": "n",
+     "r": "Nghe kém nhẹ tần số cao đối xứng theo tuổi",
+     "n": "Hỏi và cọ ngón tay không giảm nghe mới; thính lực đồ chỉ cần khi có dấu hiệu giảm nghe (Bárány AUVP 2022, mục 4.5.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình phải (bệnh lý tiền đình một bên cấp), giờ thứ 36; kèm đái tháo đường típ 2 tiêm insulin, hạ đường huyết mức 1 hôm qua do ăn kém; tăng huyết áp, nhiều yếu tố nguy cơ mạch máu",
+     "ok": 1,
+     "n": "Chóng mặt liên tục trên 24 giờ; rung giật ngang một chiều sang trái, đẩy đầu sang phải có giật bù, không lệch dọc, nghe không giảm, không dấu thần kinh (Bárány AUVP 2022, mục 3.1). Không có vHIT: giật bù rõ do người khám có kinh nghiệm vẫn được tính là bằng chứng giảm VOR (ghi chú 10); không chắc thì ghi 'có khả năng'."
+    },
+    {
+     "t": "Đột quỵ tuần hoàn sau (tiểu não, thân não, nhồi máu mê nhĩ)",
+     "n": "Phải loại đầu tiên: ABCD2 5 điểm (tuổi ≥ 60, HA ≥ 140/90, đái tháo đường mỗi thứ 1; kéo dài ≥ 60 phút 2; cách tính ESO 2021). Theo Bárány 2022 (chóng mặt mạch máu, mục 2.1.2) ABCD2 ≥ 4 là một tiêu chí, nhưng còn phải không được giải thích tốt hơn bởi bệnh khác. Ở ông: HINTS plus đủ bốn dấu ngoại biên, đứng đi được, không dấu khu trú, không đau đầu–cổ mới. Không loại tuyệt đối nên phải theo dõi, dặn cấp cứu."
+    },
+    {
+     "t": "BPPV (chóng mặt kịch phát tư thế lành tính)",
+     "n": "BPPV là cơn dưới 1 phút khi nằm xuống, trở mình (Bárány BPPV 2015, mục 2.1). Ông quay liên tục kể cả nằm yên, có rung giật tự phát; Dix–Hallpike không ra kiểu BPPV. Mọi chóng mặt cấp đều nặng thêm khi xoay đầu, không phải vì thế mà là BPPV."
+    },
+    {
+     "t": "Chóng mặt do hạ đường huyết",
+     "n": "Hôm qua đường 3,4 mmol/L thật, nhưng hết run sau uống đường mà vẫn quay, và hôm nay đường 6,8 mmol/L vẫn quay, có rung giật. Đây là vấn đề đi kèm phải xử trí, không phải nguyên nhân."
+    },
+    {
+     "t": "Hạ huyết áp tư thế (chóng mặt lúc đứng dậy khỏi ghế)",
+     "n": "Đo nằm–đứng không tụt; chóng mặt còn cả khi nằm."
+    },
+    {
+     "t": "'Thiểu năng tuần hoàn não' do thoái hóa cột sống cổ vì ngồi máy tính",
+     "n": "QĐ 5643/2015 (Chóng mặt, mục 2.3a) còn nêu thiểu năng tuần hoàn động mạch cột sống–thân nền; Bárány 2022 (chóng mặt mạch máu) khuyên không dùng thuật ngữ cũ này mà đòi tiêu chuẩn đột quỵ/TIA cụ thể. Mỏi gáy cũ không giải thích rung giật một chiều và giật bù khi đẩy đầu."
+    },
+    {
+     "t": "Ménière hoặc viêm mê đạo",
+     "n": "Không ù tai, không nghe kém, màng nhĩ bình thường, cơn đầu tiên kéo dài hơn một ngày."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Phân biệt ngoại biên – trung ương bằng HINTS plus, khám thần kinh, tiểu não và đứng đi; ghi rõ từng thành phần vào hồ sơ trước khi kết luận",
+     "v": "c",
+     "n": "GRACE-3 2023 khuyến cáo 2, 3 (người được huấn luyện HINTS; cọ ngón tay nghe) và Bảng 4: phải đủ cả bốn dấu ngoại biên. Người chưa được huấn luyện thì không dựa vào HINTS để giữ lại."
+    },
+    {
+     "t": "Nguy cơ mạch máu cao (ABCD2 5 điểm): theo dõi, khám lại, dặn cấp cứu, chưa chụp MRI ngay (GRACE-3) HOẶC chuyển nơi có MRI, đơn vị đột quỵ (TL-0451)",
+     "v": "c",
+     "n": "Cả hai đều đúng. GRACE-3 2023 khuyến cáo 6: có người được huấn luyện HINTS thì không dùng MRI làm xét nghiệm đầu tay. TL-0451 2025 Bảng 1: ABCD2 ≥ 4 là cờ đỏ, chuyển đơn vị đột quỵ có MRI. Khác vì GRACE-3 đặt nặng khám tại giường và MRI sớm có thể âm tính giả, còn TL-0451 viết cho nơi sẵn MRI, đơn vị đột quỵ."
+    },
+    {
+     "t": "Giữ lại theo dõi tại phòng khám đến sau bữa trưa: cho ăn uống từng ít, thử đường mỗi 1–2 giờ, khám lại mắt và dáng đi trước khi cho về",
+     "v": "c",
+     "n": "Đã tiêm đủ liều insulin trộn mà ăn nửa chén cháo, hôm qua từng xuống 3,4 mmol/L; đỉnh tác dụng insulin người hòa tan khoảng 2 giờ, NPH 6–7 giờ (QĐ 5481/2020, Bảng 15). Khoảng cách thử 1–2 giờ: lựa chọn của ca."
+    },
+    {
+     "t": "Chỉnh insulin mấy ngày ăn kém: không bỏ mũi, tạm giảm 10–20% (chiều nay 10 đơn vị), thử đường trước mỗi bữa và trước ngủ; dạy xử trí hạ đường huyết bằng 15–20 g glucose",
+     "v": "c",
+     "n": "QĐ 5481/2020 (insulin trộn): khi chỉnh liều mà hạ đường không rõ nguyên nhân thì giảm 2–4 đơn vị hoặc 10–20%; ở đây mượn mức đó để giảm tạm vì ăn kém. Phần 6, khuyến cáo c: 15–20 g glucose, thử lại sau 15 phút, rồi ăn nhẹ. Bỏ insulin dễ gây cơn tăng đường huyết cấp (ADA/EASD 2024). Quy tắc riêng cho ngày ốm với insulin trộn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc chống nôn liều thấp, chỉ khi còn buồn nôn, ngắn ngày: domperidon 10 mg (đã xem điện tim, điện giải) hoặc ondansetron",
+     "v": "c",
+     "n": "TL-0451 2025 Bảng 3: domperidon, metoclopramid, ondansetron; tối đa 2–3 ngày, GRACE-3 2023: không quá 3–5 ngày. Domperidon tối đa 30 mg/ngày, thận trọng trên 60 tuổi (Công văn 9234/QLD-ĐK 2015)."
+    },
+    {
+     "t": "Hướng dẫn tập phục hồi tiền đình tại nhà ngay khi hết nôn, ngồi dậy đi lại sớm có người đi kèm",
+     "v": "c",
+     "n": "GRACE-3 2023: chuyển mọi người viêm thần kinh tiền đình đi phục hồi tiền đình dù có dùng corticoid hay không; TL-0451 Bảng 3: tập tại nhà theo tờ hướng dẫn, video."
+    },
+    {
+     "t": "Bàn chung với ông về corticoid (còn trong 3 ngày đầu): lợi ích chưa chắc, nguy cơ tăng đường huyết ở người đang tiêm insulin; ghi lại lựa chọn",
+     "v": "c",
+     "n": "GRACE-3 2023 khuyến cáo 14 (chứng cứ rất thấp): quyết định chung; đái tháo đường kiểm soát kém là chống chỉ định tương đối. TL-0451 Bảng 3: cân nhắc theo bệnh kèm."
+    },
+    {
+     "t": "Cấp giấy nghỉ việc hưởng BHXH đúng sự thật: ngày bắt đầu là hôm nay, số ngày ngắn (7 ngày), khám lại trước khi hết; giải thích vì sao không ghi lùi, không ghi sẵn một tháng",
+     "v": "c",
+     "n": "TT 25/2025/TT-BYT: Điều 3 (đúng tình trạng sức khỏe), Điều 10 (cơ sở nơi khám cấp), Mẫu số 07: ngày bắt đầu trùng ngày khám, tối đa 30 ngày một lần cấp. Số ngày cho bệnh này không có trong tài liệu đã tải; 7 ngày là nhận định lâm sàng."
+    },
+    {
+     "t": "An toàn: chưa tự chạy xe máy, chưa đi tuần cầu thang hay trực đêm một mình khi còn lảo đảo; có người đi cùng khi dậy ban đêm",
+     "v": "c",
+     "n": "Đang mất vững và đang có nguy cơ hạ đường huyết, té hay tai nạn là nguy cơ gần nhất (ADA 2026 mục 6: hạ đường huyết gây té, tai nạn xe)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu ngay; gọi lại sau 24–48 giờ, khám lại sau 1 tuần và trong 2–4 tuần",
+     "v": "c",
+     "n": "TL-0451 Bảng 1 (cờ đỏ) và Bảng 3 (tái khám 2–4 tuần); QĐ 5331/2020 (FAST). Mốc 24–48 giờ và 1 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Sau khi bàn, không dùng corticoid",
+     "v": "a",
+     "n": "GRACE-3 2023: chưa thấy cải thiện triệu chứng hay chất lượng sống, chỉ cải thiện nghiệm pháp nhiệt; ông mới hạ đường huyết, ăn uống thất thường."
+    },
+    {
+     "t": "Đợt corticoid ngắn nếu ông chọn sau khi hiểu rõ, kèm thử đường trước mỗi bữa, trước ngủ và kế hoạch tăng insulin",
+     "v": "a",
+     "n": "GRACE-3 2023 khuyến cáo 14. Chỉnh insulin khi dùng glucocorticoid: QĐ 5481/2020 (Bệnh nhân có dùng glucocorticoid). Liều, số ngày corticoid cho bệnh này: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cinnarizin vài ngày khi còn quay nhiều",
+     "v": "a",
+     "n": "TL-0451 Bảng 3: cinnarizin ± dimenhydrinat tối đa 2–3 ngày; không bắt buộc ở người trên 60 tuổi đã bớt quay."
+    },
+    {
+     "t": "Tạm ngừng metformin khi còn ói, ăn uống kém; uống lại khi ăn được",
+     "v": "a",
+     "n": "Nhận định theo ngày ốm (suy rộng từ QĐ 5481/2020: người không ăn qua miệng được thì ngừng thuốc uống hạ đường huyết)."
+    },
+    {
+     "t": "Kê thuốc ức chế tiền đình, an thần uống hai đến bốn tuần (cinnarizin, flunarizin, diazepam, meclizin)",
+     "v": "w",
+     "n": "Cản bù trừ trung ương (TL-0451: tối đa 2–3 ngày; GRACE-3: không quá 3–5 ngày); gây buồn ngủ, té ngã."
+    },
+    {
+     "t": "Cho đi chụp CT sọ hoặc X-quang cổ để 'loại đột quỵ, thoái hóa cổ'",
+     "v": "w",
+     "n": "GRACE-3 2023 khuyến cáo 5: không dùng CT thường quy; phim cổ không trả lời được câu hỏi. Phòng khám không có X-quang, CT."
+    },
+    {
+     "t": "Truyền đạm, thuốc 'bổ não' theo lời khuyên hàng xóm",
+     "v": "w",
+     "n": "Không có trong điều trị viêm thần kinh tiền đình ở TL-0451 Bảng 3, GRACE-3 2023; ông đang uống được."
+    },
+    {
+     "t": "Ghi giấy nghỉ lùi từ hôm qua hoặc ghi sẵn một tháng theo ý ông",
+     "v": "w",
+     "n": "Trái TT 25/2025/TT-BYT (Mẫu số 07: ngày bắt đầu trùng ngày khám; Điều 3: đúng tình trạng sức khỏe)."
+    },
+    {
+     "t": "Cho corticoid mà không thử đường, không có kế hoạch insulin",
+     "v": "w",
+     "n": "GRACE-3 2023 ghi nhận tăng đường huyết khi dùng corticoid; người tiêm insulin phải được theo dõi và chỉnh liều (QĐ 5481/2020)."
+    },
+    {
+     "t": "Dặn ngưng hẳn insulin cho đến khi ăn lại bình thường",
+     "v": "h",
+     "n": "Bỏ hoặc dùng thiếu insulin là nguyên nhân lớn gây cơn tăng đường huyết cấp (ADA/EASD 2024, Hyperglycemic crises)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình (bệnh lý tiền đình một bên cấp) bên PHẢI, khoảng 36 giờ",
+     "Đã loại (tạm) đột quỵ tuần hoàn sau bằng HINTS plus và khám thần kinh, đứng đi mức 1; nguy cơ mạch máu cao (ABCD2 5)",
+     "Không phải BPPV (chóng mặt liên tục, không phải cơn tư thế)",
+     "Đái tháo đường típ 2 tiêm insulin trộn; hạ đường huyết mức 1 hôm qua do ăn kém mà tiêm đủ liều",
+     "Tăng huyết áp, rối loạn lipid máu đang điều trị; từng hút thuốc",
+     "Bối cảnh: bảo vệ ca đêm, cần giấy nghỉ ốm; nguy cơ té, tai nạn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi khi người bệnh kể lộn xộn: tóm tắt lại rồi hỏi từng việc: (1) bắt đầu lúc nào, đang làm gì; (2) liên tục hay từng cơn, nằm yên có hết không; (3) tai; (4) nhìn đôi, nói đớ, tê yếu, đau đầu–cổ mới; (5) bệnh nền, thuốc, giờ tiêm và bữa ăn; (6) công việc và điều ông mong hôm nay.",
+     "Xếp loại: chóng mặt cấp, liên tục trên 24 giờ, không do một động tác khơi ra là hội chứng tiền đình cấp (GRACE-3 2023). Việc ngồi máy tính lâu chỉ là hoàn cảnh; đứng dậy là lúc ông nhận ra. Nguyên nhân virus có khả năng nhưng chưa được chứng minh (Bárány AUVP 2022, mục 4.8).",
+     "Khám theo thứ tự: sinh hiệu, đường mao mạch, HA nằm–đứng; rung giật (hướng, có đổi chiều không, cố định nhìn), đẩy đầu, che mắt luân phiên, cọ ngón tay (HINTS plus); dây sọ, sức cơ, chỉ mũi, gót–gối; rồi cho đứng, đi. Cả bốn dấu ngoại biên đều phải có (GRACE-3 2023, Bảng 4). Dix–Hallpike không phải nghiệm pháp cần cho hội chứng tiền đình cấp rõ ràng (GRACE-3 2023).",
+     "Vì sao không yên tâm quá sớm: tăng huyết áp, đái tháo đường, hút thuốc và tuổi trên 60 đều nghiêng về nguyên nhân trung ương (Bárány AUVP 2022, mục 4.6.1). Giá trị của HINTS phụ thuộc người khám: bác sĩ thần kinh dùng thường xuyên đạt độ đặc hiệu 94,8%, bác sĩ làm ở khoa tai mũi họng chỉ 44% (cùng mục). Phải đỡ mới đi được (mức 2) hoặc không tự đứng được (mức 3) thì khả năng đột quỵ tăng nhiều: mức 1 là 7%, mức 2 là 28%, mức 3 là 100% trong nghiên cứu được trích (GRACE-3 2023, Bảng 3).",
+     "Đường huyết: cơn hôm qua 3,4 mmol/L là mức 1 (≥ 3,0 và < 3,9; QĐ 5481/2020, Phần 6). Hết run mà vẫn quay nên đường thấp không phải nguyên nhân chóng mặt, nhưng là việc nguy hiểm nhất có thể xảy ra ngay trong hôm nay.",
+     "Đau gáy: mỏi cũ, giống mọi khi. Đau đầu hoặc đau cổ MỚI kèm chóng mặt là cờ đỏ phải nghĩ bóc tách động mạch đốt sống, khối hố sau (TL-0451, Bảng 1).",
+     "Không có X-quang (nên cũng không CT, MRI): trong ca này không cản chẩn đoán, vì CT không giúp phân biệt và chẩn đoán dựa vào khám (GRACE-3 2023, khuyến cáo 5, 6). Điều phải quyết là có chuyển đi chụp MRI không."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng: theo dõi tại phòng khám vài giờ rồi cho về có hẹn. Lý do giữ lại là insulin vừa tiêm đủ liều, ăn kém, hôm qua từng hạ đường; và để khám lại mắt, dáng đi một lần nữa.",
+     "Nguy cơ mạch máu cao: hai hướng đều đúng. (A) không MRI đầu tay khi người khám được huấn luyện và HINTS ngoại biên (GRACE-3 2023, khuyến cáo 6); (B) chuyển đơn vị đột quỵ chụp MRI vì ABCD2 ≥ 4 (TL-0451, Bảng 1). Chọn (A) thì phải ghi rõ tiêu chí đổi sang (B): HINTS trung ương hoặc không chắc, nghe kém mới, không tự đứng được, dấu thần kinh, đau đầu–cổ mới. Chọn (B) thì cho ăn trước khi đi, mang theo đường, ghi giờ tiêm.",
+     "Insulin: không bỏ, giảm tạm. Liều đang dùng 20 + 12 = 32 đơn vị (khoảng 0,48 đơn vị/kg). Giảm tạm 10–20% (mượn mức QĐ 5481/2020 dùng khi hạ đường huyết): chiều nay 10 đơn vị, sáng mai 16–18 đơn vị nếu còn ăn kém; ăn lại đủ thì về 20 và 12. Thử đường trước mỗi bữa, trước ngủ và khi có run, vã mồ hôi.",
+     "Thuốc: chống nôn chỉ khi còn buồn nôn, không kê dài (TL-0451; GRACE-3). Ông 61 tuổi, chưa tới ngưỡng 65 tuổi của tiêu chuẩn AGS Beers 2023 nhưng vẫn là người đứng không vững, tiêm insulin, làm nghề phải đi cầu thang: không nên cho thuốc gây ngủ.",
+     "Corticoid: còn trong 3 ngày nên phải nói ra, không tự quyết thay ông (GRACE-3 2023 – TL-0072, khuyến cáo 14). Lợi chỉ thấy trên nghiệm pháp nhiệt, chưa thấy trên triệu chứng (GRACE-3 2023); hại rõ nhất với ông là đường huyết.",
+     "Giấy nghỉ: ông thật sự bệnh và không an toàn khi đi tuần nên cấp giấy là đúng; ghi từ hôm nay (TT 25/2025/TT-BYT, Mẫu số 07). Hôm qua chỉ ghi trong hồ sơ là lời ông kể; ông báo công ty xin tính phép cho ngày đó. Không hứa sẵn một tháng; khám lại mới quyết thêm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Domperidon (hoặc ondansetron)",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "10 mg mỗi lần khi buồn nôn, tối đa 3 lần/ngày (30 mg/ngày); liều ondansetron cho chỉ định này: không có trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Khi còn buồn nôn; liều đầu tại phòng khám sau khi xem điện tim",
+      "so_ngay": "Tối đa 2–3 ngày (TL-0451) hoặc không quá 3–5 ngày (GRACE-3 2023)",
+      "ghi_chu": "Công văn 9234/QLD-ĐK 2015 và EMA/PRAC 2014: chống chỉ định suy gan vừa–nặng, QT dài, rối loạn điện giải rõ, bệnh tim, thuốc kéo dài QT hay ức chế CYP3A4; nguy cơ tim cao hơn trên 60 tuổi. Ông: QTc 424 ms, K 3,7."
+     },
+     {
+      "thuoc": "Insulin trộn 30/70 (đang dùng, tạm chỉnh)",
+      "ham_luong": "Bút tiêm đang dùng",
+      "lieu": "Chiều nay 10 đơn vị; sáng 16–18, chiều 10 đơn vị khi còn ăn kém; ăn đủ lại thì về 20 và 12",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Trước bữa sáng và bữa chiều, sau khi chắc có ăn",
+      "so_ngay": "Tạm 2–3 ngày, chỉnh theo đường huyết",
+      "ghi_chu": "Mức giảm mượn từ QĐ 5481/2020 (insulin trộn: hạ đường không rõ nguyên nhân thì giảm 2–4 đơn vị hoặc 10–20%). Đường thấp dưới 3,9 mmol/L lần nữa hoặc trên 16 mmol/L: gọi bác sĩ (ngưỡng 16: lựa chọn của ca, không có trong tài liệu đã tải)."
+     },
+     {
+      "thuoc": "Glucose uống (đường pha nước)",
+      "ham_luong": "Gói glucose hoặc đường",
+      "lieu": "15–20 g mỗi lần khi đường < 3,9 mmol/L hoặc run, vã mồ hôi; thử lại sau 15 phút, còn thấp thì lặp lại, ổn thì ăn nhẹ",
+      "duong": "Uống",
+      "thoi_diem": "Mang theo người",
+      "so_ngay": "Luôn có sẵn",
+      "ghi_chu": "QĐ 5481/2020, Phần 6, khuyến cáo c. Bất tỉnh hay không nuốt được: không đổ nước đường, gọi cấp cứu (ADA 2026 mục 6)."
+     },
+     {
+      "thuoc": "Metformin 500 mg (đang dùng)",
+      "ham_luong": "500 mg",
+      "lieu": "Tạm ngừng khi còn ói, ăn uống kém; ăn lại được thì uống lại 1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Ngắn ngày",
+      "ghi_chu": "Nhận định ngày ốm, suy rộng từ QĐ 5481/2020. eGFR 83."
+     },
+     {
+      "thuoc": "Amlodipin 5 mg, atorvastatin 10 mg (đang dùng)",
+      "ham_luong": "5 mg; 10 mg",
+      "lieu": "Giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Amlodipin buổi sáng, atorvastatin buổi tối",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Thuốc đang dùng, không đổi; không hạ huyết áp thêm trong cơn chóng mặt (nhận định lâm sàng)."
+     }
+    ],
+    "dan_do": [
+     "Đi cấp cứu ngay (gọi xe, không tự chạy) nếu: méo miệng, yếu tay chân, nói khó (QĐ 5331/2020, FAST); nhìn đôi, nuốt sặc, tê mặt hay tay chân, tay chân quờ quạng; đau đầu hoặc đau gáy mới, dữ dội; điếc một tai; không tự ngồi hay đứng được; xỉu; sốt (TL-0451, Bảng 1).",
+     "Ba ngày tới: ăn chia nhỏ nhiều bữa, uống từng ngụm; thử đường trước mỗi bữa, trước ngủ; không tiêm khi chưa chắc có ăn được, gọi hỏi bác sĩ chứ không tự bỏ hẳn.",
+     "Run, vã mồ hôi, bủn rủn: thử đường; dưới 3,9 mmol/L thì uống 15–20 g đường, 15 phút sau thử lại, rồi ăn nhẹ (QĐ 5481/2020, Phần 6). Bà Mỹ cũng phải biết làm.",
+     "Hết ói thì ngồi dậy, đi trong nhà có người đi kèm, tập mắt và đầu theo tờ hướng dẫn mỗi ngày; tập sớm giúp não bù trừ (TL-0451, Bảng 3; GRACE-3 2023).",
+     "Chưa chạy xe máy, chưa đi tuần cầu thang, chưa trực đêm một mình cho tới khi đi vững và được khám lại.",
+     "Giấy nghỉ ốm ghi từ hôm nay, 7 ngày; nộp công ty. Khám lại trước khi hết giấy; gọi báo sau 24–48 giờ; tái khám trong 2–4 tuần (TL-0451, Bảng 3).",
+     "Không truyền đạm, không uống thuốc người khác mách. Mang hộp thuốc và sổ đường huyết khi khám lại."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ở phòng khám, 10 giờ 45 đường xuống 4,6 mmol/L, ông ăn thêm một chén cháo và hộp sữa; 12 giờ 30 đường 8,9 mmol/L. Khám lại: mắt vẫn kiểu ngoại biên, đi vững hơn, không có dấu mới. Ông nghe giải thích rồi chọn không dùng corticoid, chiều tiêm 10 đơn vị. Ngày hôm sau hết ói, không hạ đường thêm. Khám lại ngày thứ 7 còn chao khi quay đầu nhanh, được cấp thêm 5 ngày; ba tuần sau đi làm ca ngày, sáu tuần thì trực đêm và chạy xe lại như cũ. Insulin về 20 và 12 đơn vị từ ngày thứ tư.",
+ "nhieu": [
+  "Chiếc xe đạp điện mất, camera mờ, con chuột máy tính: chiếm gần hết lời kể, không liên quan chẩn đoán (cuối cùng xe nằm ở hầm B2).",
+  "Ngồi máy tính lâu, mỏi gáy, 'thiếu máu não, truyền đạm' của ông Tư: kéo về thoái hóa cổ và thiểu năng tuần hoàn não.",
+  "Xoay đầu là quay mạnh hơn: nghe như BPPV, nhưng nằm yên vẫn quay.",
+  "Cơn run, vã mồ hôi hôm qua: thật và quan trọng cho xử trí, nhưng không phải nguyên nhân chóng mặt."
+ ],
+ "bai_hoc_bien": [
+  "Điển hình: bệnh cảnh đúng sách; cái khó nằm ở làm đủ HINTS plus, đứng đi và không bỏ quên đường huyết.",
+  "Kể lể lộn xộn: xin phép cắt lời nhẹ nhàng, tóm lại điều vừa nghe ('tối thứ Tư đứng dậy thì quay, đúng không chú?'), rồi hỏi từng việc theo giờ. Hỏi riêng bà vợ để có mốc và cơn hạ đường.",
+  "Không có X-quang: ở chóng mặt cấp, phim và CT không thay được khám; quyết định là theo dõi hay chuyển đi MRI.",
+  "Cao tuổi, đái tháo đường tiêm insulin: hỏi giờ tiêm và bữa ăn hôm nay trước khi cho về; cân nhắc corticoid và thuốc an thần kỹ hơn.",
+  "Xin giấy nghỉ ốm là lý do chính đáng khi bệnh thật; cấp đúng ngày, đúng tình trạng, nói rõ điều không làm được.",
+  "Không cài bẫy: ngồi máy tính lâu chỉ là hoàn cảnh khởi phát, đừng biến nó thành nguyên nhân."
+ ],
+ "diem_nho": [
+  "Chóng mặt liên tục trên 24 giờ kèm rung giật một chiều: nghĩ viêm thần kinh tiền đình, loại đột quỵ bằng HINTS plus và đứng đi.",
+  "Ngoại biên cần đủ bốn dấu: rung giật một chiều, đẩy đầu có giật bù bên đối diện pha nhanh, không lệch dọc, không điếc mới (GRACE-3 2023, Bảng 4).",
+  "Phải đỡ mới đi (mức 2) thì tỉ lệ đột quỵ 28%, không tự đứng được thì gần như chắc trung ương: đừng cho về, tính chuyện chụp MRI (GRACE-3 2023, Bảng 3; TL-0451, Bảng 1).",
+  "ABCD2 ≥ 4: theo dõi sát (GRACE-3) hoặc chuyển MRI (TL-0451) – nói và ghi rõ đã chọn gì, vì sao.",
+  "Người tiêm insulin bị ói, ăn kém: không bỏ insulin, giảm tạm liều, thử đường nhiều lần.",
+  "Thuốc ức chế tiền đình chỉ vài ngày; tập phục hồi sớm."
+ ],
+ "nguon": [
+  "SAEM GRACE-3 2023 – Acute dizziness and vertigo in the ED (Edlow và cs., Acad Emerg Med 2023) – TL-0072 – khuyến cáo 2, 3, 5, 6, 14; Bảng 3, 4; tr. 444–445.",
+  "Bárány Society 2022 – Acute unilateral vestibulopathy/vestibular neuritis, diagnostic criteria – TL-0465 – mục 3.1 (ghi chú 10), 4.5.2, 4.5.3, 4.6.1, 4.8.",
+  "Tarnutzer và cs. 2025 – Diagnosis and treatment of vertigo and dizziness (HNO Suppl 3) – TL-0451 – Bảng 1 (tr. S362), Bảng 3, tr. S363.",
+  "Bárány Society 2022 – Vascular vertigo and dizziness, diagnostic criteria – TL-0468 – mục 2.1.2.",
+  "Bárány Society 2015 – Benign paroxysmal positional vertigo, diagnostic criteria – TL-0487 – mục 2.1.",
+  "AGS Beers 2023 (áp dụng từ 65 tuổi) – TL-0022.",
+  "ESO 2021 – TIA management guideline (cách tính ABCD2) – TL-0081.",
+  "BYT – QĐ 5481/QĐ-BYT 2020, đái tháo đường típ 2 – TL-0031 – insulin trộn, glucocorticoid, hạ đường huyết (Phần 6), Bảng 15.",
+  "BYT – QĐ 5643/QĐ-BYT 2015, Tai Mũi Họng, bài Chóng mặt – TL-0130 – mục 2.3a.",
+  "BYT – QĐ 5331/QĐ-BYT 2020, đột quỵ não (FAST) – TL-0030.",
+  "ADA 2026 – Standards of Care in Diabetes, mục 6 (hạ đường huyết) – TL-0296.",
+  "ADA/EASD/JBDS/AACE/DTS 2024 – Hyperglycemic crises in adults with diabetes – TL-0064.",
+  "Nguồn bổ sung tự tìm: TT 25/2025/TT-BYT (Điều 3, Điều 10, Mẫu số 07) https://storage-vnportal.vnpt.vn/cbg-ubnd/5029/V%C4%83n%20b%E1%BA%A3n%20ph%C3%A1p%20lu%E1%BA%ADt/TT%2025-%202025%20BYT%20quy%20dinh%20thi%20hanh%20Luat%20BHXH%20Luat%20KBCK.pdf",
+  "Nguồn bổ sung tự tìm: Cục Quản lý Dược, Công văn 9234/QLD-ĐK 2015 (domperidon) https://vnras.com/cong-van-9234-qld-dk/",
+  "Nguồn bổ sung tự tìm: EMA/PRAC 2014, hạn chế dùng domperidon https://www.ema.europa.eu/en/news/prac-recommends-restricting-use-domperidone"
+ ],
+ "ghi_chu_bien_tap": [
+  "26/12/2026: viết mới. Đọc TL-0072, TL-0465, TL-0451 (Bảng 1 xem ảnh trang PDF vì bản chữ mất số '4'), TL-0468, TL-0487, TL-0081, TL-0031, TL-0130, TL-0030, TL-0296, TL-0064.",
+  "Thiếu trong tài liệu: quy tắc chỉnh insulin trộn riêng cho ngày ốm; liều, số ngày corticoid cho viêm thần kinh tiền đình; liều ondansetron cho chỉ định này; số ngày nghỉ ốm cho bệnh này; khoảng cách thử đường khi theo dõi tại chỗ.",
+  "Mâu thuẫn mới đề xuất: MRI/chuyển tuyến khi khám ngoại biên nhưng ABCD2 ≥ 4 (GRACE-3 2023 và TL-0451 2025) – ghi cả hai, một mục c."
+ ]
+}
