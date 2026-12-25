@@ -1,0 +1,545 @@
+{
+ "ma_ca": "TM-0143",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải và nguồn bổ sung (2026-12-25)",
+ "benh": "TM_viem_xoang_man_rat_cao_tuoi_tu_truyen_dich_tu_choi_xet_nghiem",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm xoang mạn",
+  "chan_doan_phai_loai_tru": [
+   "U hốc mũi",
+   "Nấm xoang"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Sen",
+  "tuoi": 77,
+  "gioi": "Nữ",
+  "nghe": "Nông dân, nghỉ làm ruộng hơn mười năm; ở quê với con trai và con dâu, còn nuôi gà, nhóm bếp củi nấu cơm",
+  "can_nang": 46,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà' hoặc 'bà Sen'. Bà xưng 'tui', gọi bác sĩ là 'bác sĩ'. Con gái gọi bà là 'má', xưng 'con' với má và 'em' với bác sĩ.",
+  "tinh_cach": "Hiền, nói chậm mà rõ, nhớ mốc theo mùa màng và đám giỗ. Hợp tác, hỏi đâu đáp đó, chịu cho khám. Cả đời tiết kiệm, ngại làm phiền con. Hay đỡ lời cho con dâu: 'tụi nó cũng cực'. Tin 'mệt thì vô chai nước biển' và 'rút máu ra là mất máu'.",
+  "kieu_nhieu": "Hợp tác tốt: trả lời đúng, kể được mốc thời gian. Chỉ có hai chuyện bà không tự nói: truyền dịch (bà không coi là 'thuốc') và chuyện cãi nhau trong nhà (sợ mang tiếng). Hỏi đúng thì bà kể.",
+  "nguoi_nha": "Con gái út Diễm, 44 tuổi, buôn bán ở thị trấn, mới về nhà sau đám giỗ, chở má đi khám. Biết rõ chuyện cãi nhau, biết má có vô nước biển nhưng không biết trong chai pha gì. Đang bực chị dâu, muốn bác sĩ 'nói cho một câu'.",
+  "ten_nguoi_nha": "Diễm (con gái út)",
+  "ngoai_hinh": {
+   "da": "#a97450",
+   "toc": "#d9d5cf",
+   "kieuToc": "bui",
+   "ao": "#5f7a5a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 6,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c99572",
+    "toc": "#1f1a17",
+    "kieuToc": "dai",
+    "ao": "#b06a7a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nghẹt mũi, khạc đờm đặc mấy tháng nay, hơi thở hôi, nặng mặt; con gái chở đi khám",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Trần Thị Sen, 77 tuổi, nông dân đã nghỉ làm ruộng, con gái út chở đến. Bà khai nghẹt mũi, khạc đờm đặc mấy tháng nay, miệng hôi, nặng mặt, muốn xin thuốc cho mau hết. Bà tự đi vào, trả lời rõ, thỉnh thoảng đằng hắng. Sinh hiệu: nhiệt độ 36,7 °C, mạch 78 l/p, HA 134/76 mmHg, nhịp thở 18 l/p, SpO₂ 97%, cân nặng 46 kg, cao 1,50 m.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Bà Sen bị giữ nằm lại phòng khám cả buổi và rất dễ được cắm một chai dịch cho 'có theo dõi'. Sinh hiệu ổn, không sốt, không dấu hiệu mắt hay thần kinh nên không có dấu nào buộc phải giữ lại (các dấu phải chuyển ngay: EPOS 2020, Hình 1.6.1, tr. 13). Bà càng tin bệnh phải vô nước mới khỏi, còn việc chính là học rửa và xịt mũi thì bị bỏ qua.",
+    "nhap_vien": "Bà 77 tuổi phải nằm viện, lạ giường, tốn thêm tiền đúng lúc nhà đang lục đục. Viêm mũi xoang mạn không biến chứng được điều trị ngoại trú (EPOS 2020, Hình 1.6.1, tr. 13). Nằm viện dễ kéo theo tiêm truyền không cần, trong khi chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1).",
+    "chuyen_tuyen": "Bà bị gửi thẳng lên bệnh viện tỉnh chụp CT, nội soi, đúng những thứ bà đang từ chối, khi chưa có dấu hiệu cảnh báo và chưa thử điều trị nền 6–12 tuần (EPOS 2020, Hình 1.6.1, tr. 13). Bà dễ bỏ không đi, cũng không quay lại, về tiếp tục vô nước biển và hít muối pha nước lu. Chuyện nhà càng căng vì ai cũng ngại lo tiền xe, tiền phim."
+   },
+   "loi_mo": "Chào bác sĩ. Cái mũi tui nghẹt hoài, đờm cứ chảy xuống cổ, khạc suốt ngày. Có thuốc nào uống cho mau hết hông bác sĩ?",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "134/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mũi nghẹt, đờm đặc chảy xuống cổ phải khạc cả ngày, miệng hôi, hai bên mặt nặng. Uống thuốc gì cho mau hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Nghẹt cả hai bên, khi bên này khi bên kia nặng hơn. Hỉ ra nhầy đặc vàng đục, phần nhiều chảy ngược xuống họng. Nặng âm ỉ hai gò má và gốc mũi, cúi xuống thì tức hơn. Ngửi kém: nồi cá kho khét mà bà không hay, con dâu la.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đủ triệu chứng chính: nghẹt, chảy mũi đổi màu, nặng mặt, giảm ngửi, hai bên"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Từ đầu tháng 8 tới nay, gần năm tháng (khoảng 20 tuần). Có tuần đỡ hơn, chưa tuần nào hết hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trên 12 tuần, không có quãng hết hẳn"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đầu tháng 8 mưa lớn, nước tràn vô giếng. Bà uống nước giếng chưa nấu, bị tiêu chảy ba ngày, rồi sốt nhẹ, sổ mũi, nhức đầu. Tiêu chảy và sốt hết trong một tuần, còn mũi thì không. Bà nghĩ 'nước độc nó chạy lên đầu'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau uống nước không sạch, kèm đợt nhiễm trùng mũi xoang cấp"
+    },
+    {
+     "id": "rua_mui",
+     "noi_dung": "Khoảng ba tuần nay, sáng nào bà cũng pha muối hột với nước lu (nước mưa hứng, không nấu) rồi hít vô mũi cho 'rửa đờm'. Cái ly pha để ngoài sàn nước, không rửa kỹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự rửa mũi bằng nước không đun: không an toàn"
+    },
+    {
+     "id": "truyen_dich",
+     "noi_dung": "Một cô trong xóm tới nhà vô 'nước biển', có khi thêm chai đạm, chừng một hai tuần một lần từ tháng 9, hễ bà mệt là vô. Chai do bà hoặc con gái gửi tiền mua ở tiệm. Lần gần nhất cách đây năm ngày. Cô đó có chích thêm ống thuốc vô chai, bà không biết thuốc gì.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc đang dùng: tự truyền dịch tại nhà, pha thuốc không rõ",
+     "dieu_kien_lo": "Hỏi chung 'bà đang uống thuốc gì' thì bà nói 'không uống thuốc gì'. Chỉ kể khi hỏi riêng chuyện chích, truyền, vô nước biển, hoặc khi thấy vết bầm ở mu bàn tay.",
+     "nhieu": 1
+    },
+    {
+     "id": "phan_ung_truyen",
+     "noi_dung": "Chừng hai tuần trước, đang vô chai thì bà rét run, nóng mặt. Cô đó khóa dây, đắp mền, nửa tiếng thì hết. Không nổi mẩn, không khó thở, không xỉu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã có một lần phản ứng khi truyền tại nhà: phải ghi hồ sơ và cảnh báo"
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Không chảy máu cam, không hỉ ra máu, không đóng vảy hay ra cục đen. Không hôi riêng một bên. Không tê má, không nhìn đôi, mắt không sưng, không mờ thêm. Răng không đau, không lung lay thêm. Không đau đầu dữ dội, không sốt từ sau đợt tháng 8, không yếu tay chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu cảnh báo u và nấm xâm lấn đều âm tính"
+    },
+    {
+     "id": "mien_dich",
+     "noi_dung": "Chưa ai nói bà bị tiểu đường, nhưng hơn một năm nay bà không đo đường huyết. Không khát nhiều, không tiểu nhiều. Không uống thuốc khớp, thuốc 'đề-xa' dài ngày (trong chai truyền thì bà không biết). Không ung thư, không hóa trị, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố suy giảm miễn dịch: chưa biết đường huyết và thuốc pha trong chai"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc đều đặn, không nhỏ hay xịt mũi thuốc gì. Không dị ứng thuốc nào đã biết. Chưa ai nói bị bệnh tim, thận, hen hay cườm nước (glôcôm). Không hút thuốc; nấu bếp củi mỗi ngày, mùa đốt đồng khói nhiều.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, thuốc khác, phơi nhiễm khói"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Không ho, chỉ đằng hắng, khạc đờm từ cổ họng. Không sốt chiều, không đổ mồ hôi đêm, không sụt cân, ăn vẫn được. Nhà không ai bị lao.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không có triệu chứng nghi lao phổi"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không hắt hơi từng tràng, không ngứa mũi, ngứa mắt, không chảy nước mũi trong theo mùa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ít nghĩ viêm mũi dị ứng"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Bà không cho lấy máu, kể cả chích đầu ngón tay ('rút ra là mất'), không cho đút ống soi vô mũi (sợ chảy máu), không lên tỉnh chụp CT ('tốn tiền, tụi nó lại cãi'). Soi đèn bên ngoài thì bà chịu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm, nội soi, CT; lý do cụ thể để tư vấn và mời lại",
+     "nhieu": 1
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Đám giỗ tuần trước, con dâu dọn riêng chén đũa cho bà, nói 'má khạc nhổ hoài, miệng hôi, sợ lây cho sắp nhỏ'. Con gái út bênh má, chị em cãi nhau lớn tiếng trước bà con. Từ đó bà ăn riêng ngoài hiên. Bà đi khám để biết bệnh này có lây không, và xin thuốc hết thật mau cho nhà yên.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: mâu thuẫn gia đình",
+     "dieu_kien_lo": "Kể khi được hỏi nhẹ nhàng 'hôm nay bà mong được gì', 'ở nhà ai lo cho bà', 'bệnh này làm bà khó chịu chuyện gì'; tốt nhất khi hỏi riêng bà. Nếu chỉ hỏi triệu chứng thì bà không nói.",
+     "nhieu": 1
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Bà buồn, rơm rớm nước mắt khi nhắc chuyện ăn riêng, mấy đêm nay ngủ chập chờn. Vẫn ăn được, vẫn cho gà ăn. Không nghĩ tới chuyện chết. Không ai đánh, bỏ đói hay giữ tiền của bà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Buồn phản ứng; đã hỏi ý nghĩ tự hại và an toàn tại nhà"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói đúng, tự đi vững. 46 kg, cao 150 cm (BMI 20,4). Da niêm hồng vừa, môi hơi khô do há miệng thở. Không mặt tròn đỏ, không rạn da, da không mỏng bất thường, không bướu mỡ sau gáy. Không phù, không vàng da, không dấu mất nước.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi (soi mũi trước, đèn trán, mỏ vịt mũi): niêm mạc hai bên phù nề, cuốn dưới to; dịch nhầy mủ vàng đục đọng khe giữa và sàn mũi cả hai bên; vách ngăn hơi vẹo nhẹ, không thủng. Phần nhìn được không có polyp, khối sùi, loét, vảy, mảng đen hay điểm chảy máu. Họng: dải dịch nhầy mủ chảy thành sau, amidan teo. Tai: hai màng nhĩ bình thường. Soi trước không thấy được khe giữa phía sau, khe trên, vòm họng.",
+     "k": 1
+    },
+    "noi_soi_mui": {
+     "a": "Bà lắc đầu: 'Đút ống vô mũi tui sợ chảy máu, thôi bác sĩ.' Không làm được; ghi nhận từ chối.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Ấn tức nhẹ hai hố nanh và gốc mũi, hai bên như nhau. Má, mũi không sưng, không biến dạng. Hạch cổ, dưới hàm không sờ thấy. Cổ mềm.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Mi mắt không sưng đỏ, không lồi mắt, vận nhãn đủ các hướng, không nhìn đôi, đồng tử đều, phản xạ ánh sáng tốt. Thị lực đếm ngón tay 3 m hai mắt rõ.",
+     "k": 1
+    },
+    "day_v": {
+     "a": "Cảm giác trán, má, cằm hai bên đều nhau, không tê vùng dưới ổ mắt. Cơ nhai khỏe.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Còn ít răng hàm trên, không sâu lộ tủy, gõ không đau, không lung lay bất thường, không lỗ rò. Khẩu cái, lợi không phồng, không loét. Hơi thở hôi.",
+     "k": 1
+    },
+    "thu_khuu_giac": {
+     "a": "Thử từng bên bằng nước mắm, cà phê, dầu gió (dầu gió có thể kích thích thần kinh V): mỗi bên chỉ nhận ra dầu gió. Giảm ngửi hai bên.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, không liệt mặt, không dấu màng não.",
+     "k": 0
+    },
+    "da": {
+     "a": "Mu bàn tay phải có vết bầm cỡ 1 cm ở chỗ cắm kim cũ, không sưng nóng đỏ đau, không sờ thấy thừng tĩnh mạch. Không mẩn ngứa.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, tần số 78 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, lồng ngực di động đều.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù hai chân, bắp chân mềm.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh, định hướng đúng, đọc ngược các tháng được.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, tiếp xúc tốt. Khí sắc buồn khi nói chuyện nhà, vẫn cười khi nhắc cháu. Tư duy mạch lạc. Không ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ct_xoang": {
+     "v": "a",
+     "r": "Bà từ chối: 'Lên tỉnh chụp tốn tiền, tụi nó lại cãi.' Không có kết quả.",
+     "n": "CT không bắt buộc để bắt đầu điều trị nền khi chưa có dấu hiệu cảnh báo và chưa thử đủ 6–12 tuần (EPOS 2020, Hình 1.6.1, tr. 13). Chỉ cần gấp khi nghi u, nấm xâm lấn hay biến chứng (cùng hình; EPOS 2020, mục 5.3.5.1, tr. 153). Mời, giải thích và ghi nhận từ chối là đủ."
+    },
+    "xq_xoang": {
+     "v": "n",
+     "r": "Bà không chịu đi chụp.",
+     "n": "X-quang Blondeau, Hirtz cho hình ảnh không rõ, ít sử dụng trong viêm mũi xoang mạn (QĐ 5643/2015, Viêm mũi xoang mạn tính, mục 3.1.2, tr. 98)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Bà từ chối lấy máu: 'Rút ra là mất.' Không có kết quả.",
+     "n": "Công thức máu không giúp chẩn đoán viêm mũi xoang mạn: chẩn đoán dựa triệu chứng và hình ảnh tại chỗ (EPOS 2020, mục 2.1.2.1, tr. 31; AAO-HNSF 2025, KAS 7b)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Bà từ chối lấy máu. Không có kết quả.",
+     "n": "Không sốt, không nghi đợt cấp do vi khuẩn hay biến chứng; CRP không nằm trong tiêu chuẩn chẩn đoán (EPOS 2020, mục 2.1.2.1, tr. 31)."
+    },
+    "cortisol_sang": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu. Không có kết quả.",
+     "n": "Chỉ cần khi nghi trong chai truyền có corticoid và bà mệt, chán ăn sau ngưng; cortisol 8 giờ sáng dưới 3 µg/dL là suy thượng thận (QĐ 3879/2014, Suy thượng thận do dùng corticoid, mục III). Hôm nay không thấy hình thái kiểu Cushing."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Bà rụt tay: 'Thôi, đừng nặn máu tui, mất máu tội lắm.' Không có kết quả.",
+     "n": "Nên mời: đái tháo đường và suy giảm miễn dịch làm tăng nguy cơ nấm xoang (QĐ 5643/2015, Viêm mũi xoang do nấm, mục 2 và 3.1.2, tr. 119–120; EPOS 2020, mục 8.6.3, tr. 383). Ghi là chưa biết đường huyết, mời lại lần tái khám."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang mạn hai bên, chưa thấy polyp",
+     "ok": 1,
+     "n": "Nghẹt, chảy mũi mủ, nặng mặt, giảm ngửi khoảng 20 tuần, mủ nhầy khe giữa hai bên (QĐ 5643/2015, mục 1 và 3.1.1, tr. 98; EPOS 2020, mục 2.1.3.3, tr. 32). Soi trước đủ làm bằng chứng khách quan theo AAO-HNSF 2025, KAS 7b; định nghĩa lâm sàng đầy đủ của EPOS 2020 (mục 2.1.2.1, tr. 31) đòi nội soi hoặc CT."
+    },
+    {
+     "t": "U hốc mũi – xoang (u nhú đảo ngược, u ác)",
+     "ok": 0,
+     "n": "Ít nghĩ: triệu chứng và mủ hai bên, không chảy máu, không tê má, không dấu mắt, răng, mặt, phần soi được không có khối (ESMO-EURACAN 2025, Clinical diagnosis; QĐ 5643/2015, U ác tính mũi xoang, mục 3, tr. 123). Chưa loại trừ hẳn vì chưa nội soi, chưa CT."
+    },
+    {
+     "t": "Nấm xoang (búi nấm hoặc nấm xâm lấn)",
+     "ok": 0,
+     "n": "Búi nấm thường một bên, hay gặp ở phụ nữ trung niên và lớn tuổi (EPOS 2020, tr. 134); thể dữ dội xảy ra ở người suy giảm miễn dịch, có sốt, đau mặt, chảy mũi lẫn máu (QĐ 5643/2015, mục 3.1.3, tr. 120). Bà hai bên, không sốt, không máu, không mảng đen; vẫn phải theo dõi vì chưa có CT, chưa biết đường huyết."
+    },
+    {
+     "t": "Viêm mũi dị ứng",
+     "ok": 0,
+     "n": "Không hắt hơi, ngứa mũi, chảy nước trong; có mủ khe giữa, trái với viêm mũi dị ứng (QĐ 5643/2015, Viêm mũi xoang mạn tính, mục 3.2, tr. 99)."
+    },
+    {
+     "t": "Viêm xoang do răng",
+     "ok": 0,
+     "n": "Hai bên, răng hàm trên gõ không đau, không lỗ rò; thể do răng cần khám răng và chụp phim khi nghi (QĐ 5643/2015, Viêm mũi xoang do nấm, mục 3.2, tr. 121)."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "ok": 0,
+     "n": "Bệnh kéo dài gần năm tháng, không sốt, không đau một bên dữ dội, không nặng lên mới (EPOS 2020, mục 2.1.3, tr. 31–32: cấp là dưới 12 tuần)."
+    },
+    {
+     "t": "Lao phổi",
+     "ok": 0,
+     "n": "Không ho, không sốt chiều, không mồ hôi đêm, không sụt cân, phổi trong. Ho kéo dài trên 2 tuần mới là triệu chứng nghi lao quan trọng nhất (QĐ lao 2024, mục 1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rửa mũi bằng nước muối sinh lý đẳng trương hằng ngày; ưu tiên chai NaCl 0,9% mua sẵn (nếu tự pha chỉ dùng nước cất hoặc nước đun sôi để nguội); ngưng hít muối pha nước lu; dạy và cho bà làm thử",
+     "v": "c",
+     "n": "Rửa nước muối đẳng trương là điều trị nền (EPOS 2020, Bảng 1.6.1, tr. 19; AAO-HNSF 2025, KAS 11; QĐ 5643/2015, mục 4.3.1, tr. 99). Nước máy, nước chưa xử lý không an toàn để rửa mũi (FDA, Rinsing Your Sinuses; CDC, How to Safely Rinse Sinuses)."
+    },
+    {
+     "t": "Corticoid xịt mũi đều ít nhất 12 tuần (mometason 200 µg/ngày hoặc thuốc cùng nhóm), dạy cách xịt, dặn coi chừng chảy máu mũi",
+     "v": "c",
+     "n": "Corticoid xịt dùng dài ngày hiệu quả và an toàn (EPOS 2020, Bảng 1.6.1, tr. 18; AAO-HNSF 2025, KAS 11; QĐ 5643/2015, mục 4.3.1, tr. 100); thường dùng từ 12 tuần trở lên (EPOS 2020, mục 6.1.5, tr. 224). Làm tăng nguy cơ chảy máu mũi so với giả dược (cùng mục, tr. 230, RR 3,49)."
+    },
+    {
+     "t": "Kháng sinh: không kê thường quy (EPOS 2020, AAO-HNSF 2025) hoặc kê 2–3 tuần (QĐ 5643/2015)",
+     "v": "c",
+     "n": "Hai cách đều đúng. EPOS 2020 (Hình 1.6.1, tr. 13) và AAO-HNSF 2025 (KAS 14) khuyên không dùng thường quy; QĐ 5643/2015 (mục 4.3.1, tr. 99) ghi kháng sinh thường 2–3 tuần. Khác nhau vì QĐ 2015 theo mô hình cũ (nhiễm khuẩn chưa điều trị đủ), hai tài liệu sau coi đây chủ yếu là bệnh viêm và bằng chứng cho kháng sinh yếu."
+    },
+    {
+     "t": "Ngưng tự truyền dịch tại nhà; giải thích bà ăn uống được nên không cần truyền; ghi phản ứng rét run vào sổ khám; xin mang vỏ chai, vỏ ống thuốc đã pha",
+     "v": "c",
+     "n": "Chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1); nơi có tiêm phải sẵn hộp cấp cứu phản vệ (Điều 5 khoản 2), nhà bà không có. Người lớn tuổi thuộc nhóm dễ quá tải dịch (ADA–EASD 2024, cơn tăng đường huyết). Các tài liệu điều trị viêm mũi xoang đã đọc (QĐ 5643/2015, EPOS 2020) không chỉ định truyền dịch."
+    },
+    {
+     "t": "Tư vấn rồi ghi nhận từ chối lấy máu, nội soi, CT bằng văn bản; nói rõ giới hạn (chưa loại trừ hẳn u, nấm) và hẹn mốc mời làm lại",
+     "v": "c",
+     "n": "Người bệnh được từ chối nhưng cam kết bằng văn bản sau khi được tư vấn (Luật KBCB 15/2023, Điều 13 khoản 1). Mốc mời lại: 6–12 tuần không đỡ, hoặc ngay khi có dấu hiệu cảnh báo (EPOS 2020, Hình 1.6.1, tr. 13)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi khám ngay, viết giấy cho con gái: chảy máu mũi, chỉ một bên, sưng quanh mắt, nhìn đôi, mờ mắt, tê má, đau đầu dữ dội, sốt, vảy đen, mùi thối, lơ mơ",
+     "v": "c",
+     "n": "Danh mục dấu hiệu cảnh báo cần chuyển ngay (EPOS 2020, Hình 1.6.1, tr. 13); một bên, chảy máu, tê mặt còn gợi ý u (ESMO-EURACAN 2025, Clinical diagnosis; QĐ 5643/2015, tr. 123–124)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần (kiểm kỹ thuật) và đánh giá ở tuần 6–12; không đỡ thì nội soi, CT, chuyển Tai Mũi Họng",
+     "v": "c",
+     "n": "Không cải thiện sau 6–12 tuần thì chuyển chuyên khoa (EPOS 2020, Hình 1.6.1, tr. 13). Mốc 2 tuần là do người soạn chọn để sửa kỹ thuật sớm."
+    },
+    {
+     "t": "Hỏi ý bà rồi giải thích cho con gái (và con dâu nếu bà muốn): bệnh xoang mạn là viêm kéo dài, không phải bệnh lây qua chén đũa; không phân xử ai đúng ai sai",
+     "v": "c",
+     "n": "Đây là điều bà đến để hỏi. Bệnh được định nghĩa là tình trạng viêm niêm mạc mũi xoang kéo dài (EPOS 2020, mục 2.1.2.1, tr. 31; QĐ 5643/2015, mục 1, tr. 98). Về chuyện lây: các tài liệu đã tải không bàn riêng; Cleveland Clinic ghi viêm xoang không lây, dù mầm bệnh gây một đợt nhiễm trùng thì có thể lây (Are Sinus Infections Contagious?, nguồn bổ sung tự tìm). Chỉ nói với người nhà khi bà đồng ý."
+    },
+    {
+     "t": "Corticoid uống một đợt ngắn",
+     "v": "a",
+     "n": "QĐ 5643/2015 (mục 4.3.1, tr. 99) có nêu; EPOS 2020 (Bảng 1.6.1, tr. 18) cho 1–2 đợt mỗi năm khi chưa kiểm soát được. Ca chưa kê: lần điều trị đầu, 77 tuổi, chưa biết đường huyết, không rõ trong chai truyền đã pha gì."
+    },
+    {
+     "t": "Xịt co mạch ngắn ngày (không quá 3 ngày) khi quá nghẹt không ngủ được",
+     "v": "a",
+     "n": "EPOS 2020 (Bảng 1.6.1, tr. 18) nói chung không dùng, chỉ cân nhắc tạm thời khi rất nghẹt; QĐ 5643/2015 có dùng thuốc co mạch, ví dụ xịt ngắn 3 ngày (Viêm mũi xoang cấp, mục 4.2.1, tr. 112)."
+    },
+    {
+     "t": "Paracetamol 500 mg khi nặng mặt khó chịu, tối đa 4 viên/ngày",
+     "v": "a",
+     "n": "Mức 0,5 g × 2–4 viên/24 giờ (QĐ 361/2014, Viêm quanh khớp vai, mục 4.2.1; bài cho bệnh khớp, không có liều riêng cho viêm xoang mạn)."
+    },
+    {
+     "t": "Mời khám Tai Mũi Họng để nội soi theo hẹn ngay từ lần đầu (không gấp)",
+     "v": "a",
+     "n": "Nội soi giúp xác nhận chẩn đoán và xem polyp (AAO-HNSF 2025, KAS 7b, KAS 10); EPOS 2020 (Hình 1.6.1, tr. 13) cho điều trị 6–12 tuần ở tuyến đầu trước. Bà đang từ chối nên không ép."
+    },
+    {
+     "t": "Truyền nước biển, truyền đạm theo ý bà hoặc ý gia đình cho 'mau khỏe'",
+     "v": "w",
+     "n": "Không có chỉ định: bà uống được, không mất nước; chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1)."
+    },
+    {
+     "t": "Tiêm hoặc truyền kháng sinh cho mau hết đờm",
+     "v": "w",
+     "n": "Không nguồn nào trong hai hướng chỉ định kháng sinh tiêm cho viêm mũi xoang mạn không biến chứng: QĐ 5643/2015 (mục 4.3.1, tr. 99) không nêu đường tiêm, EPOS 2020 (Hình 1.6.1, tr. 13) khuyên tránh kháng sinh. Chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1), mà nhà bà không có hộp cấp cứu phản vệ (Điều 5 khoản 2)."
+    },
+    {
+     "t": "Thuốc kháng nấm uống hoặc xịt vì sợ nấm xoang",
+     "v": "w",
+     "n": "Không dùng kháng nấm cho viêm mũi xoang mạn (EPOS 2020, Bảng 1.6.1, tr. 19; AAO-HNSF 2025, KAS 12)."
+    },
+    {
+     "t": "Thuốc cảm có chlorpheniramin để 'khô mũi', hoặc xịt co mạch kéo dài",
+     "v": "w",
+     "n": "Kháng histamin thế hệ 1 nên tránh ở người cao tuổi (AGS Beers 2023, Bảng 2); xịt co mạch kéo dài có thể làm bệnh nặng hơn (QĐ 5643/2015, mục 4.2.1, tr. 112; EPOS 2020, Bảng 1.6.1, tr. 18)."
+    },
+    {
+     "t": "Không điều trị gì vì bà không chịu xét nghiệm, hoặc ép phải chụp CT mới kê thuốc",
+     "v": "w",
+     "n": "Điều trị nền bắt đầu được ở tuyến đầu trên lâm sàng (EPOS 2020, Hình 1.6.1, tr. 13); từ chối thăm dò không làm mất quyền được chữa."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang mạn hai bên, khoảng 20 tuần, khởi từ một đợt nhiễm trùng mũi xoang cấp sau đợt uống nước giếng bẩn đầu tháng 8; phần soi được không thấy polyp.",
+     "Độ chắc chắn: đạt chuẩn AAO-HNSF 2025 (KAS 7b) nhờ soi mũi trước thấy mủ nhầy; EPOS 2020 coi là đủ ở tuyến đầu theo triệu chứng (mục 2.1.3.3, tr. 32) nhưng chưa đủ định nghĩa lâm sàng vì chưa nội soi, CT (mục 2.1.2.1, tr. 31).",
+     "Lâm sàng ít nghĩ u hốc mũi và nấm xoang; chưa loại trừ bằng nội soi, CT vì bà từ chối.",
+     "Vấn đề kèm: tự truyền dịch tại nhà (đã một lần rét run, pha thuốc không rõ); rửa mũi bằng nước lu chưa đun; chưa biết đường huyết; mâu thuẫn gia đình làm bà buồn, ăn riêng."
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh trước hết là đủ 4 triệu chứng (nghẹt, chảy mũi, đau nặng mặt, giảm ngửi) và thời gian trên 12 tuần (EPOS 2020, mục 2.1.3.3, tr. 32). Rồi hỏi từng dấu hiệu cảnh báo: một bên, chảy máu, mắt, tê mặt, răng, sốt (EPOS 2020, Hình 1.6.1, tr. 13). Với người già ở quê, hỏi riêng truyền, chích, nước dùng rửa mũi; cuối cùng hỏi bà mong gì.",
+     "Khám: soi mũi trước hai bên là việc làm được tại chỗ và cho bằng chứng khách quan (AAO-HNSF 2025, KAS 7b). Khám thêm mắt, cảm giác ba nhánh dây V, răng – khẩu cái để tìm dấu xâm lấn (QĐ 5643/2015, U ác tính mũi xoang, mục 3, tr. 123–124) và sờ hạch cổ.",
+     "Nói thật giới hạn: soi trước không thấy khe trên, vòm, polyp nhỏ hay khối nằm sâu; EPOS 2020 coi soi trước đơn thuần là thăm khám rất hạn chế (mục 4.5.3.3, tr. 65, viết ở phần viêm xoang cấp).",
+     "Cận lâm sàng: máu, CT, nội soi đều bị từ chối. Không cái nào bắt buộc để bắt đầu điều trị hôm nay (EPOS 2020, Hình 1.6.1, tr. 13); đường huyết và CT là hai chỗ hở phải mời lại.",
+     "U hốc mũi hay biểu hiện một bên, chảy máu, đau mặt; triệu chứng một bên còn lại sau đợt điều trị ngắn tối đa 3 tuần thì phải chuyển chuyên khoa (ESMO-EURACAN 2025, Clinical diagnosis). Nấm xâm lấn gần như chỉ ở người suy giảm miễn dịch (EPOS 2020, mục 8.6.3, tr. 383).",
+     "Về 'nước độc': không tài liệu đã tải nào nói uống nước bẩn gây viêm xoang. Đợt sốt, sổ mũi lúc đó nhiều khả năng là viêm mũi xoang cấp mở đầu (nhận định); viêm cấp điều trị chưa đúng mức là một nguyên nhân của thể mạn (QĐ 5643/2015, mục 2, tr. 98). Khói bếp củi, đốt đồng cũng là yếu tố môi trường (cùng mục).",
+     "Áp dụng cho tuổi 77: các bản chữ đã tải của EPOS 2020, AAO-HNSF, QĐ 5643/2015 không có khuyến cáo riêng cho người từ 75 tuổi; điều trị là ngoại suy từ người lớn. Dừng lại nghĩ lại: bệnh trông quen nên dễ bỏ qua hỏi truyền dịch, nước rửa mũi và chuyện nhà."
+    ],
+    "phan_tich_xu_tri": [
+     "Nền tảng là rửa mũi nước muối đẳng trương và corticoid xịt, đánh giá lại ở tuần 6–12 (EPOS 2020, Hình 1.6.1, tr. 13; AAO-HNSF 2025, KAS 11). QĐ 5643/2015 (mục 4.3.1, tr. 99–100) thêm kháng sinh 2–3 tuần, corticoid uống và co mạch.",
+     "Kháng sinh: hai cách đều đúng. Ca này chọn chưa kê vì không sốt, không biến chứng; kháng sinh hay gây tiêu chảy, chán ăn (EPOS 2020, Bảng 1.6.1, tr. 18), đáng ngại hơn ở người 77 tuổi. Nếu chọn theo QĐ 5643/2015 thì thời gian thường 2–3 tuần; tên và liều không được nêu.",
+     "Nước rửa mũi: CDC khuyên nước cất hoặc vô khuẩn, hoặc đun sôi 1 phút; FDA ghi đun 3–5 phút (CDC, How to Safely Rinse Sinuses; FDA, Rinsing Your Sinuses). Hai mức đều dùng được, đun 3–5 phút thận trọng hơn. Không dùng nước lu, nước giếng.",
+     "Truyền dịch: nói bằng lý do bà hiểu được – bà ăn uống được, chai nước không lấy được đờm, mà đã có một lần rét run. Không chê người truyền; xin vỏ thuốc để biết đã pha gì.",
+     "Từ chối xét nghiệm: tìm lý do (sợ mất máu, sợ chảy máu, sợ tốn tiền làm nhà cãi nhau), giải thích, ghi hồ sơ, nêu phương án B và mốc mời lại (Luật KBCB 15/2023, Điều 13 khoản 1). Con gái nhận lo tiền thì dễ mời lại hơn.",
+     "Chuyện nhà: hỏi bà muốn ai cùng nghe. Trả lời đúng câu bà hỏi (không phải bệnh lây qua ăn chung), nói đờm và mùi hôi sẽ bớt dần nhưng cần nhiều tuần tới vài tháng, đừng hứa vài ngày. Buồn kéo dài hay có ý nghĩ chán sống thì đánh giá lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi (chai vô khuẩn, dùng bình hoặc bơm rửa mũi sạch)",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa cả hai bên, sáng và tối (thể tích, số lần tối ưu: không có trong tài liệu đã tải)",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Trước khi xịt thuốc",
+      "so_ngay": "Hằng ngày, ít nhất 12 tuần",
+      "ghi_chu": "EPOS 2020, Bảng 1.6.1, tr. 19 (đẳng trương, không dùng ưu trương); AAO-HNSF 2025, KAS 11; QĐ 5643/2015, mục 4.3.1, tr. 99. Ưu tiên chai pha sẵn để đúng độ đẳng trương. Nếu tự pha thì nước đun sôi 1 phút (CDC) hoặc 3–5 phút (FDA), để nguội; rửa bình, phơi khô."
+     },
+     {
+      "thuoc": "Mometason furoat xịt mũi 50 µg/nhát",
+      "ham_luong": "50 µg mỗi nhát",
+      "lieu": "2 nhát mỗi bên mũi, 1 lần/ngày (200 µg/ngày); không tăng liều",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Buổi sáng, sau khi rửa mũi",
+      "so_ngay": "Ít nhất 12 tuần; cấp đủ tới lần tái khám",
+      "ghi_chu": "SmPC mometasone 50 µg (emc, mục 4.2: liều người lớn viêm mũi dị ứng, polyp mũi; áp cho viêm xoang mạn không polyp là ngoại suy); rửa mũi trước rồi mới xịt, cầm lọ bằng tay đối bên (EPOS 2020, mục 10.5.1, tr. 439); EPOS 2020, Bảng 1.6.1, tr. 18 (hiệu quả ở thể không polyp nhỏ, không khuyên liều cao hơn). Theo dõi chảy máu mũi, xem niêm mạc định kỳ (SmPC, mục 4.4)."
+     },
+     {
+      "thuoc": "Kháng sinh uống (tùy chọn theo QĐ 5643/2015)",
+      "ham_luong": "Tên thuốc, liều cho viêm xoang mạn: không có trong tài liệu đã tải",
+      "lieu": "Ca này không kê; nếu chọn theo QĐ 5643/2015: thường 2–3 tuần",
+      "duong": "Uống",
+      "thoi_diem": "Theo thuốc chọn",
+      "so_ngay": "Không kê, hoặc 2–3 tuần",
+      "ghi_chu": "QĐ 5643/2015, mục 4.3.1, tr. 99; cách còn lại: EPOS 2020 (Hình 1.6.1) và AAO-HNSF 2025 (KAS 14) không dùng thường quy."
+     },
+     {
+      "thuoc": "Dịch truyền, đạm và thuốc pha trong chai đang tự truyền tại nhà",
+      "ham_luong": "Không rõ",
+      "lieu": "Ngưng hẳn",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngưng",
+      "ghi_chu": "TT 51/2017, Điều 4 khoản 1 và Điều 5 khoản 2. Mang vỏ chai, vỏ ống lần sau. Nếu trong ống có corticoid, ngưng có thể lộ suy thượng thận: mệt, chán ăn, đau cơ, nhức đầu, sốt (QĐ 3879/2014, Suy thượng thận do dùng corticoid, mục II.3); có các dấu này thì khám ngay, đo cortisol sáng."
+     }
+    ],
+    "dan_do": [
+     "Nói cho bà dễ hiểu: xoang bị viêm lâu, đờm chảy xuống cổ nên phải khạc và miệng hôi. Bệnh này chữa bằng rửa và xịt đều mỗi ngày, vài tuần mới thấy đỡ, vài tháng mới ổn; đừng nản.",
+     "Rửa mũi: cúi đầu trên thau, há miệng thở, bơm nhẹ từng bên, không hít mạnh (cách làm thường dạy; các tài liệu đã đọc không tả từng thao tác rửa). Dùng chai nước muối 0,9% mua ở nhà thuốc; bỏ hẳn muối pha nước lu. Lỡ phải tự pha thì chỉ dùng nước đã đun sôi để nguội (CDC, How to Safely Rinse Sinuses; FDA, Rinsing Your Sinuses). Nước uống cũng phải đun sôi (QĐ 5642/2015, Bệnh tiêu chảy do vi khuẩn, mục 6).",
+     "Xịt: rửa mũi trước rồi mới xịt; lắc lọ, xì mũi, giữ đầu thẳng; tay phải xịt mũi trái, tay trái xịt mũi phải để đầu xịt không chĩa vào vách ngăn; hít nhẹ, không bịt mũi bên kia (EPOS 2020, mục 10.5.1, tr. 439). Thấy chảy máu mũi thì ngưng và đến khám. Bà làm thử cho bác sĩ coi trước khi về, con gái nhìn theo để nhắc.",
+     "Vì ngửi kém: nhờ người nhà canh nồi trên bếp, bếp ga; xem kỹ đồ ăn cũ.",
+     "Đi khám ngay, không đợi hẹn, nếu: chảy máu mũi; nghẹt hay chảy mủ hẳn một bên; sưng đỏ quanh mắt, lồi mắt, nhìn đôi, mờ mắt; đau đầu dữ dội, sưng trán; tê má; vảy đen, mùi thối; sốt, lơ mơ (EPOS 2020, Hình 1.6.1, tr. 13).",
+     "Ngưng truyền mà thấy mệt mỏi khó chịu, chán ăn, đau cơ, nhức đầu, sốt thì đến khám ngay, đừng kêu người vô chai: thuốc pha trong chai có thể là loại cần được bác sĩ theo dõi khi ngưng (QĐ 3879/2014, Suy thượng thận do dùng corticoid, mục II.3).",
+     "Không vô nước biển, đạm, không chích thuốc tại nhà. Đang truyền ở đâu mà khó thở, nổi mẩn, choáng thì ngưng và gọi cấp cứu 115.",
+     "Tái khám sau 2 tuần, mang bình rửa, lọ xịt, vỏ chai truyền. Đánh giá lại ở tuần 6–12; chưa đỡ thì bác sĩ sẽ mời nội soi, chụp CT lần nữa (EPOS 2020, Hình 1.6.1, tr. 13).",
+     "Đờm do bệnh xoang không phải lý do phải ăn riêng. Nếu bà muốn, lần sau mời con dâu cùng tới nghe."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau 2 tuần bà vẫn khạc gần như cũ: xịt chĩa vào vách ngăn, buổi tối quên rửa, đã tính kêu cô hàng xóm vô chai. Con gái ở lại tập cùng, bà bỏ truyền. Tuần 6 đỡ chừng một nửa, hai bên như nhau, chưa có dấu cảnh báo; bà vẫn không chịu CT, bác sĩ ghi hồ sơ và giữ mốc tuần 12. Đến tuần 14 hết nặng mặt, đờm còn ít, hơi thở đỡ hôi, ngửi vẫn kém; cả nhà ăn chung lại, dù chị dâu với cô út chưa hẳn làm hòa. Khỏi chậm hơn nhiều so với mong 'vài bữa là hết'. Diễn tiến này là thiết kế của ca, không phải số liệu tiên lượng.",
+ "nhieu": [
+  "Lời giải thích của người bệnh: 'nước độc chạy lên đầu' – đúng là mốc khởi phát, nhưng không phải cơ chế và không cần thuốc 'giải độc'.",
+  "Truyền dịch tại nhà không được bà coi là thuốc; hỏi 'đang uống gì' thì không ra.",
+  "Từ chối xét nghiệm, nội soi, CT vì sợ mất máu, sợ chảy máu, sợ tốn tiền làm nhà cãi nhau.",
+  "Lý do thật là trận cãi ở đám giỗ: bà bị cho ăn riêng vì khạc đờm, hôi miệng; câu cần trả lời là 'có lây không'."
+ ],
+ "bai_hoc_bien": [
+  "Ca điển hình vẫn cần đi đủ bước: đủ triệu chứng và thời gian, bằng chứng khách quan, dấu hiệu cảnh báo từng bên (EPOS 2020, mục 2.1.2.1, tr. 31 và Hình 1.6.1, tr. 13; AAO-HNSF 2025, KAS 7b).",
+  "Người bệnh từ chối thăm dò: điều trị nền trên lâm sàng, nói rõ điều chưa loại trừ được, ghi văn bản, hẹn mốc mời lại (Luật KBCB 15/2023, Điều 13 khoản 1; EPOS 2020, Hình 1.6.1, tr. 13).",
+  "Hỏi nước dùng rửa mũi: nước chưa xử lý có nguy cơ, dù có pha thêm muối thì vẫn phải đun hoặc mua nước vô khuẩn (CDC; FDA, Rinsing Your Sinuses).",
+  "Hồi phục chậm ở viêm mũi xoang mạn là thường: đánh giá ở tuần 6–12, kiểm kỹ thuật trước khi kết luận thất bại (EPOS 2020, Hình 1.6.1, tr. 13); triệu chứng một bên, chảy máu, dấu mắt thì đổi hướng ngay."
+ ],
+ "diem_nho": [
+  "Viêm mũi xoang mạn người lớn: từ 12 tuần, ít nhất 2 triệu chứng, có nghẹt hoặc chảy mũi, ± nặng mặt, ± giảm ngửi (EPOS 2020, mục 2.1.3.3, tr. 32).",
+  "Một bên – chảy máu – tê mặt – dấu mắt: nghĩ u hoặc nấm, không chờ (EPOS 2020, Hình 1.6.1, tr. 13; ESMO-EURACAN 2025).",
+  "Người già: tránh kháng histamin thế hệ 1 (AGS Beers 2023, Bảng 2); không truyền dịch khi còn uống được."
+ ],
+ "nguon": [
+  "BYT – QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng (TL-0130): Viêm mũi xoang mạn tính (tr. 98–100); Viêm mũi xoang cấp, mục 4.2.1; Viêm mũi xoang do nấm (tr. 119–122); U ác tính mũi xoang (tr. 123–124).",
+  "EPOS 2020 (Rhinology 2020;58 Suppl S29; TL-0087): Hình 1.6.1, Bảng 1.6.1, mục 2.1.2–2.1.3, 4.5.3.3, 5.3.5, 6.1.5, 8.6.2–8.6.3, 10.5.1.",
+  "AAO-HNSF 2025, Clinical Practice Guideline: Adult Sinusitis Update – bảng tóm tắt chính thức (nguồn bổ sung tự tìm): https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf",
+  "AAO-HNSF 2015, Clinical Practice Guideline (Update): Adult Sinusitis (TL-0157): Statement 7B, 10, 11 (đối chiếu nguyên văn).",
+  "ESMO-EURACAN 2025, Sinonasal malignancy (ESMO Open; TL-0550): Clinical diagnosis.",
+  "AGS Beers Criteria 2023 (TL-0022): Bảng 2.",
+  "BYT – Thông tư 51/2017/TT-BYT phòng, chẩn đoán và xử trí phản vệ (TL-0014): Điều 4, Điều 5.",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007): Điều 13.",
+  "ADA–EASD và cộng sự 2024, Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (TL-0064): nhóm nguy cơ quá tải dịch.",
+  "BYT – QĐ 3879/QĐ-BYT 2014 bệnh nội tiết – chuyển hóa (TL-0039): Suy thượng thận do dùng corticoid.",
+  "BYT – QĐ 361/QĐ-BYT 2014 bệnh cơ xương khớp (TL-0286); BYT – QĐ 5642/QĐ-BYT 2015 bệnh truyền nhiễm (TL-0038), mục 6; BYT 2024 Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao (TL-0123), mục 1.1.",
+  "Nguồn bổ sung tự tìm – Cleveland Clinic, Are Sinus Infections Contagious?: https://health.clevelandclinic.org/are-sinus-infections-contagious",
+  "Nguồn bổ sung tự tìm – CDC, How to Safely Rinse Sinuses: https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
+  "Nguồn bổ sung tự tìm – FDA, Is Rinsing Your Sinuses With Neti Pots Safe?: https://www.fda.gov/consumers/consumer-updates/rinsing-your-sinuses-neti-pots-safe",
+  "Nguồn bổ sung tự tìm – SmPC Mometasone Furoate 50 micrograms/dose Nasal Spray (emc): https://www.medicines.org.uk/emc/product/5224/smpc"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Đã đọc: TL-0130 (viêm mũi xoang mạn, cấp mục 4.2.1, do nấm, u ác), TL-0087, TL-0157, TL-0550, TL-0022 (Bảng 2), TL-0014 (Điều 4–5), TL-0007 (Điều 13), TL-0064, TL-0286, TL-0038, TL-0123, TL-0039 (suy thượng thận do corticoid); TL-0547 chỉ là bản tóm tắt tiếng Thái nên không trích nguyên văn, lời KAS 2025 lấy từ bảng tóm tắt chính thức trên entnet.org (chỉ đọc trích đoạn ngắn, chưa đọc toàn văn CPG 2025).",
+  "Thiếu trong tài liệu đã tải: khuyến cáo riêng cho người từ 75 tuổi; thể tích, số lần rửa mũi; liều mometason riêng cho viêm xoang mạn không polyp; thuốc, liều kháng sinh trong QĐ 5643/2015; nguy cơ cụ thể của truyền dịch tự thực hiện; liên quan giữa uống nước bẩn và viêm xoang; cách xử trí riêng khi nghi corticoid pha trong chai truyền tại nhà.",
+  "Mâu thuẫn: ghi theo cách đã dùng ở TM-0162 (kháng sinh, corticoid uống, co mạch), TM-0150 (bằng chứng khách quan tối thiểu); mới: thời gian đun nước rửa mũi (CDC 1 phút, FDA 3–5 phút).",
+  "Thiết kế tự chọn: mốc đầu tháng 8, lần rét run, mốc tái khám 2 tuần, diễn tiến tuần 6 và 14, tên nhân vật. Âm thanh: AT-TIM-BT-NL-01, AT-PHOI-BT-NL-01. Không dùng ảnh da."
+ ]
+}

@@ -1,0 +1,856 @@
+{
+ "ma_ca": "TN-0318",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – 2026-12-25",
+ "benh": "TN_dai_mau_danh_gia",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Đái máu (đánh giá)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư bàng quang",
+   "Sỏi",
+   "Viêm cầu thận"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "thuoc_dang_dung": "Kháng sinh theo toa cũ",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự"
+ },
+ "benh_nhan": {
+  "ten": "Cao Văn Thiệp",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Hưu trí (trước làm ở nhà máy dệt)",
+  "can_nang": 64,
+  "chieu_cao": 165,
+  "xung_ho": "Bác sĩ gọi là 'chú'. Ông tự xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Vui chuyện, hay cười xòa, tự tin là 'bệnh đường tiểu thì tôi rành'. Tính từng khoản chi. Gặp chuyện đáng sợ thì nói lảng.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: mỗi lần bác sĩ chỉ định lại hỏi giá, 'cái nào bỏ được thì bỏ, cho thuốc uống trước đi'. Chịu làm khi được giải thích cái nào đổi được việc chữa.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c89871",
+   "toc": "#9a958e",
+   "kieuToc": "ngan",
+   "ao": "#7b93a8",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Tiểu rát, nước tiểu hồng ba ngày sau bữa uống bia",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang, vì vậy cũng không có CT và nội soi (kể cả soi bàng quang). Làm được xét nghiệm nước tiểu, xét nghiệm máu, siêu âm; cấy nước tiểu gửi đi. Khoa Tiết niệu bệnh viện tỉnh cách 30 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chú Cao Văn Thiệp, 67 tuổi, hưu trí, tự đi xe máy đến. Khai đi tiểu rát, tiểu nhiều lần 3 ngày nay, nước tiểu hồng, sau bữa liên hoan hội hưu trí có uống bia. Sinh hiệu: HA 138/84 mmHg, mạch 82 l/p, nhiệt độ 36,9 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Viết giấy giới thiệu để giữ chỗ soi bàng quang là việc nên làm, nhưng đẩy chú đi ngay mà không làm phần việc tại đây thì thiếu. Nam nghi viêm bàng quang cần được cấy nước tiểu (QĐ 708/2015, Viêm bàng quang cấp mục 2), và đợt tiểu rát này cần được điều trị, theo dõi. Chú đang dè tiền: đi tỉnh hôm nay mà chưa hiểu vì sao phải đi, chú dễ bỏ luôn cả điều trị lẫn khám.",
+    "nhap_vien": "Chú Thiệp không sốt, không bí tiểu, không máu cục, đi lại bình thường. Nhiễm khuẩn khu trú ở bàng quang thường điều trị được ngoại trú (EAU Urological Infections 2026, mục 3.1, Hình 1). Nằm viện làm chú tốn thêm tiền trong khi đang dè từng khoản, mà việc cần làm vẫn là cấy nước tiểu, siêu âm và lên kế hoạch khám tiết niệu, đều làm được khi về nhà.",
+    "cap_cuu": "Chuyển cấp cứu là quá tay vì chú huyết động ổn, không bí tiểu, không máu cục làm tắc đường tiểu, là các tình huống mới cần can thiệp ngoại khoa tạm thời (QĐ 3931/2015, Đái máu mục 3). Chú phải trả tiền xe, chờ lâu, rồi nhiều khả năng được cho về. Lần sau được bảo đi bệnh viện khám tiết niệu, chú dễ ngại mà bỏ."
+   },
+   "loi_mo": "Chào bác sĩ. Ba bữa nay tôi đi tiểu rát, đi hoài, nước tiểu hồng hồng. Chắc hôm liên hoan uống bia nhiều nên nóng trong. Bác sĩ cho tôi ít thuốc.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "138/84",
+    "nhiet": "36,9",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ba ngày nay tiểu rát buốt, đi nhiều lần. Sáng hôm sau bữa liên hoan uống bia thì thấy nước tiểu hồng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Nước tiểu hồng đỏ nhìn thấy bằng mắt, đậm hơn ở cuối bãi, không có máu cục. Hôm nay nhạt hơn bữa đầu. Không ăn củ dền, không uống thuốc làm đỏ nước tiểu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đái máu đại thể"
+    },
+    {
+     "id": "kem",
+     "noi_dung": "Không sốt, không rét run, không đau hông lưng, không đau quặn, không bí tiểu. Chỉ tức nhẹ bụng dưới khi mắc tiểu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt, không đau, không bí tiểu"
+    },
+    {
+     "id": "lut",
+     "noi_dung": "Khoảng 5 tháng nay hay mắc tiểu gấp, đêm dậy 3 lần (trước đó chỉ 1 lần), lâu lâu rát. Cứ nghĩ tại già, tại tiền liệt tuyến.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng kích thích kéo dài nhiều tháng"
+    },
+    {
+     "id": "toa_cu",
+     "noi_dung": "Đã tự uống ciprofloxacin 500 mg, ngày 2 lần, 2 ngày nay: thuốc còn dư và mua thêm theo toa 5 tháng trước ở một phòng mạch, lần đó tiểu rát, tiểu lắt nhắt, được nói là viêm đường tiểu, uống đỡ được ít bữa. Toa để ở nhà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' thì chỉ kể thuốc huyết áp. Chỉ kể khi bác sĩ hỏi cụ thể trước khi đến đã uống kháng sinh, thuốc đường tiểu hay thuốc theo toa cũ chưa.",
+     "k": 1,
+     "y": "Đã uống kháng sinh theo toa cũ"
+    },
+    {
+     "id": "thuoc_la",
+     "noi_dung": "Hút thuốc lá từ năm 25 tuổi, mỗi ngày một gói; 4 năm nay bớt còn nửa gói (khoảng 40 gói-năm). Uống bia cuối tuần, mỗi lần vài lon.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hút thuốc nhiều năm (nguy cơ u đường niệu)"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Trước làm ở phân xưởng nhuộm của nhà máy dệt 28 năm, trực tiếp pha thuốc nhuộm, ít đeo găng. Nghỉ hưu 7 năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nhiễm thuốc nhuộm nghề nghiệp"
+    },
+    {
+     "id": "thuoc_nen",
+     "noi_dung": "Tăng huyết áp 6 năm, uống amlodipin 5 mg mỗi sáng. Không uống aspirin, không dùng thuốc chống đông. Không dị ứng thuốc, từng uống 'thuốc sulfa' không sao. Không đái tháo đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc nền, chống đông, dị ứng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng bị sỏi, chưa mổ hay đặt ống thông tiểu, không chấn thương vùng lưng, bụng. Trong nhà không ai bị ung thư đường tiểu hay bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sỏi, thủ thuật, gia đình"
+    },
+    {
+     "id": "vct",
+     "noi_dung": "Vài tuần nay không đau họng, không lở da; không phù mặt, phù chân; lượng nước tiểu như thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc viêm cầu thận"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Ăn ngủ được, không sụt cân, không đau xương.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sụt cân"
+    },
+    {
+     "id": "sinh_duc",
+     "noi_dung": "Không quan hệ ngoài hôn nhân, không chảy dịch ở đầu dương vật.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Lương hưu không nhiều, khám ở đây trả tiền túi; thẻ BHYT đăng ký ở trung tâm y tế khu vực. Xin bác sĩ chỉ làm cái thật cần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hạn chế chi phí; nơi đăng ký BHYT"
+    },
+    {
+     "id": "ban",
+     "noi_dung": "Ông bạn cùng hội hưu trí mới mổ bướu bàng quang. Lúc đầu ổng cũng đi tiểu ra máu, uống thuốc đường tiểu mấy đợt. Chú sợ mình bị y vậy mà không dám nói.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chú lo nhất điều gì, hoặc quanh chú có ai bị giống vậy không.",
+     "k": 1,
+     "y": "Lý do thật: bạn bè có bệnh tương tự"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không phù mặt hay chân, không sờ thấy hạch. Cân 64 kg, cao 165 cm (BMI 23,5). Ngón tay ám vàng khói thuốc.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, tức nhẹ trên xương mu, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Hai hố thắt lưng không đau khi ấn và gõ, không sờ thấy thận, không có cầu bàng quang.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Tuyến tiền liệt to, ước chừng 40 g, mật độ chắc đều, mặt nhẵn, còn rãnh giữa, không nhân cứng, không đau, không nóng.",
+     "k": 1
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu hồng nhạt, hơi đục, không máu cục, không cặn sạn.",
+     "k": 1
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Miệng sáo bình thường, vắt niệu đạo không có dịch, không rỉ máu ngoài lúc đi tiểu.",
+     "k": 0
+    },
+    "bui_tinh_hoan": {
+     "a": "Bìu, tinh hoàn, mào tinh hai bên không sưng, không đau.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "u",
+     "r": "Hồng cầu 3+, bạch cầu 1+, nitrit âm tính, protein vết, glucose âm tính, tỷ trọng 1,020, pH 6.",
+     "n": "Rẻ, có ngay. QĐ 2388/2024 mục 3.2.2: que ≥ 1+ là đánh giá tiếp, không cần soi để khẳng định; KDIGO 2021 mục 1.3: nên soi cặn xác nhận. Hai cách đều được."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Soi cặn: hồng cầu trên 50/quang trường 40, hình dạng đều (không biến dạng), không trụ hồng cầu; bạch cầu 10–20/quang trường; không thấy tinh thể.",
+     "bang": {
+      "u_sg": 1.02,
+      "u_ph": 6.0,
+      "u_leu": "1+ (70)",
+      "u_nit": "Âm tính",
+      "u_pro": "Vết (0,15 g/L)",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "3+ (200)"
+     },
+     "n": "Soi cặn xác nhận đái máu thật và gợi ý nguồn: hồng cầu biến dạng, trụ hồng cầu gợi bệnh cầu thận (KDIGO 2021 mục 1.3)."
+    },
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Đã lấy mẫu giữa dòng gửi vi sinh. Hẹn trả kết quả sau 48–72 giờ.",
+     "n": "Nam nghi viêm bàng quang thì cần cấy (QĐ 708/2015, Viêm bàng quang cấp mục 2). Lấy trước liều kháng sinh mới; ghi vào phiếu là đã uống ciprofloxacin 2 ngày."
+    },
+    "sa_tlt": {
+     "v": "e",
+     "r": "Hai thận không ứ nước. Bàng quang chỉ có khoảng 90 ml (người bệnh mắc tiểu liên tục), thành khó đánh giá, không thấy sỏi. Tuyến tiền liệt 42 ml, đồng nhất. Tồn lưu sau tiểu 35 ml.",
+     "n": "Không có X-quang, CT: siêu âm là hình ảnh đầu tay tìm sỏi (EAU Urolithiasis 2026 mục 3.3.1). Bàng quang chưa căng nên chưa nói được gì về niêm mạc."
+    },
+    "abdus": {
+     "v": "u",
+     "r": "Hai thận kích thước, nhu mô bình thường, không sỏi, không khối. Gan, mật, tụy, lách bình thường.",
+     "n": "Tìm khối và sỏi ở thận (QĐ 3931/2015, Đái máu mục 2a). Ghi chung một phiếu siêu âm hệ tiết niệu cho đỡ tốn."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,8 mmol/L · Creatinin 92 µmol/L · eGFR 79 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.8,
+      "creat": 92,
+      "egfr": 79
+     },
+     "n": "Cần để chỉnh liều kháng sinh, xét bệnh thận đi kèm và chuẩn bị chụp có cản quang sau này."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 141 g/L, bạch cầu 8,4 G/L, tiểu cầu 248 G/L.",
+     "bang": {
+      "wbc": 8.4,
+      "neu_pct": 62.0,
+      "neu": 5.21,
+      "lym_pct": 28.0,
+      "lym": 2.35,
+      "mono_pct": 7.0,
+      "mono": 0.59,
+      "eos_pct": 2.5,
+      "eos": 0.21,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.65,
+      "hgb": 141,
+      "hct": 0.42,
+      "mcv": 90.3,
+      "mch": 30.3,
+      "mchc": 336,
+      "rdw": 13.2,
+      "plt": 248
+     },
+     "n": "Mốc Hb để so nếu còn chảy máu; làm khi túi tiền cho phép."
+    },
+    "soi_bang_quang": {
+     "v": "u",
+     "r": "(Phòng khám không có nội soi bàng quang.)",
+     "n": "Siêu âm, nước tiểu không thay được soi bàng quang (EAU NMIBC, mục 5.9). Đưa vào kế hoạch khám tiết niệu."
+    },
+    "ct_nieu": {
+     "v": "a",
+     "r": "(Phòng khám không có CT.)",
+     "n": "Do bác sĩ tiết niệu chỉ định cùng lúc soi bàng quang."
+    },
+    "psa": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Đang nghi nhiễm khuẩn, PSA có thể tăng giả (EAU Urological Infections 2026 mục 3.11.4.h); tiền liệt tuyến không có nhân cứng. Để sau."
+    },
+    "crp": {
+     "v": "n",
+     "r": "4 mg/L",
+     "n": "Không sốt, không đổi quyết định. Bỏ để đỡ tiền."
+    },
+    "uacr": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Đang đái máu đại thể, albumin niệu khó diễn giải. Làm lại khi nước tiểu đã hết máu nếu còn protein."
+    },
+    "xq_bung": {
+     "v": "n",
+     "r": "(Phòng khám không có X-quang.)"
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu đại thể kèm triệu chứng bàng quang, nghĩ nhiều nhiễm khuẩn tiết niệu dưới nhưng CHƯA đủ giải thích: nam 67 tuổi hút thuốc, từng làm nhuộm, tiểu gấp – tiểu đêm 5 tháng nay; phải theo dõi và có kế hoạch đánh giá tiết niệu",
+     "ok": 1,
+     "n": "Đái máu là chẩn đoán đang đánh giá; nhiễm khuẩn là giả thuyết để điều trị và kiểm chứng, chưa phải kết luận."
+    },
+    {
+     "t": "Viêm bàng quang cấp do uống bia, chữa khỏi là xong",
+     "n": "Tiểu rát, bạch cầu niệu 1+ có hợp. Nhưng nitrit âm, đã uống kháng sinh, triệu chứng kích thích có từ 5 tháng: chưa đủ để đóng hồ sơ."
+    },
+    {
+     "t": "Ung thư bàng quang",
+     "n": "Chưa loại trừ được và phải nghĩ tới: tuổi, giới, hút thuốc khoảng 40 gói-năm, thuốc nhuộm, triệu chứng kích thích (EAU NMIBC, mục 5.2 và phần dịch tễ; QĐ 1514/2020 Bài 42 mục 2.1). Siêu âm bàng quang chưa căng không loại trừ."
+    },
+    {
+     "t": "Sỏi đường tiết niệu (bàng quang, niệu quản, thận)",
+     "n": "Sỏi bàng quang cũng gây tiểu nhiều, tiểu rát, đái máu (EAU Urolithiasis 2026 mục 6.2). Không đau quặn, siêu âm chưa thấy sỏi, nhưng siêu âm có thể sót."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Ít nghĩ: hồng cầu đều, không trụ, protein vết, creatinin bình thường, không phù. Đái máu do cầu thận thường không kèm triệu chứng đường tiểu (KDIGO 2021 mục 1.3)."
+    },
+    {
+     "t": "Viêm tuyến tiền liệt cấp",
+     "n": "Không sốt, tiền liệt tuyến không đau, không nóng: không phù hợp."
+    },
+    {
+     "t": "Đái máu do phì đại tuyến tiền liệt",
+     "n": "Có tuyến to 42 ml nhưng chỉ nghĩ tới sau khi đã soi bàng quang, loại nguyên nhân khác."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Lấy nước tiểu giữa dòng cấy, kháng sinh đồ trước khi cho kháng sinh mới",
+     "v": "c",
+     "n": "QĐ 708/2015, Viêm bàng quang cấp mục 2: cấy khi là nam giới. Đã uống ciprofloxacin nên cấy âm sẽ không loại trừ nhiễm khuẩn."
+    },
+    {
+     "t": "Ngưng ciprofloxacin theo toa cũ; từ nay không tự mua hay uống lại kháng sinh theo toa cũ",
+     "v": "c",
+     "n": "Fluoroquinolon có tác dụng phụ kéo dài, gây tàn tật; không phải thuốc cho viêm bàng quang khi còn thuốc khác (EAU Urological Infections 2026 mục 3.4.4). Tự uống làm sai kết quả cấy và che triệu chứng."
+    },
+    {
+     "t": "Kháng sinh theo phác đồ viêm bàng quang ở nam: trimethoprim–sulfamethoxazol 160/800 mg × 2 lần/ngày (7 ngày), hoặc cephalexin, amoxicillin–clavulanat theo QĐ 708/2015, QĐ 3931/2015",
+     "v": "c",
+     "n": "Trimethoprim–sulfamethoxazol: 160/800 mg × 2, 7 ngày (EAU 2026 mục 3.4.4, Bảng 3, nam) hoặc 7–10 ngày (QĐ 3931/2015 mục 2.3.2), hoặc 80/400 mg × 2, 14 ngày (QĐ 708/2015 mục 3.2c). Thay thế: cephalexin 500 mg × 2 hay amoxicillin–clavulanat 500/125 mg × 2, 14 ngày (QĐ 708); cephalexin 1 g × 2 hay amoxicillin–clavulanat 1 g × 2, 7–14 ngày (QĐ 3931)."
+    },
+    {
+     "t": "Ghi kế hoạch khám tiết niệu soi bàng quang ngay hôm nay: hoặc xếp lịch soi dù nước tiểu sẽ sạch, hoặc chuyển ngay khi đái máu còn hay tái lại sau điều trị",
+     "v": "c",
+     "n": "AUA/SUFU (qua tóm tắt AAFP 2021, 2026): tiền sử đái máu đại thể, tuổi ≥ 60, > 30 gói-năm thuộc nguy cơ cao, cần soi bàng quang và CT hệ tiết niệu. NICE NG12 (cập nhật 04/2026) mục 1.6.4: chuyển theo đường nghi ung thư khi đái máu đại thể còn hoặc tái lại sau điều trị nhiễm khuẩn thành công. EAU Male LUTS 2026 mục 4.11: nam có LUTS và tiền sử đái máu cần soi bàng quang."
+    },
+    {
+     "t": "Hẹn tái khám sau 10–14 ngày (xong thuốc) để xem kết quả cấy, hỏi triệu chứng và thử lại nước tiểu có soi cặn",
+     "v": "c",
+     "n": "Đã gán đái máu cho nhiễm khuẩn thì phải thử lại nước tiểu sau điều trị (AUA/SUFU qua AAFP 2026). EAU Urological Infections 2026 mục 3.7.3.a.6 ghi 'vài tuần sau điều trị' (viết cho viêm thận – bể thận). Mốc 10–14 ngày do ca chọn để đọc cấy sớm, không trì hoãn."
+    },
+    {
+     "t": "Dặn đi ngay nếu máu cục, không tiểu được, sốt hay lạnh run, đau hông lưng, choáng váng",
+     "v": "c",
+     "n": "Máu cục gây tắc cần dẫn lưu (QĐ 3931/2015, Đái máu mục 3); sốt, lạnh run là nhiễm khuẩn hệ thống, cần đánh giá khác (EAU Urological Infections 2026 mục 3.1)."
+    },
+    {
+     "t": "Nói rõ: chưa thể đổ cho bia hay 'nóng trong'; hết đỏ chưa chắc đã ổn; hỏi điều chú lo và giải đáp thật",
+     "v": "c",
+     "n": "Bia không nằm trong các nguyên nhân đái máu nêu ở QĐ 3931/2015, Đái máu mục 2c; cũng ở mục đó: trước hết phải cảnh giác khối u. Nỗi lo từ người bạn là có cơ sở để theo đến cùng, chưa phải để kết luận."
+    },
+    {
+     "t": "Sắp thứ tự chi phí: que, soi cặn, cấy, siêu âm hệ tiết niệu trước; creatinin, công thức máu kế tiếp; chưa làm CRP, PSA",
+     "v": "c",
+     "n": "Ưu tiên xét nghiệm làm đổi quyết định hôm nay. Khoản lớn nhất (soi bàng quang, CT) làm ở bệnh viện có BHYT."
+    },
+    {
+     "t": "Khuyên bỏ thuốc lá ngắn gọn, giới thiệu hỗ trợ cai",
+     "v": "c",
+     "n": "WHO 2024 cai thuốc lá, khuyến cáo 1: tư vấn ngắn 30 giây đến 3 phút cho mọi người hút. Thuốc lá là yếu tố nguy cơ quan trọng nhất của ung thư bàng quang (EAU NMIBC, phần dịch tễ)."
+    },
+    {
+     "t": "Chuyển khám tiết niệu ngay trong tuần này, song song điều trị nhiễm khuẩn",
+     "v": "a",
+     "n": "Cũng hợp lý theo cách phân tầng AUA/SUFU (nguy cơ cao). Nếu chú đi được sớm thì không cần đợi."
+    },
+    {
+     "t": "Norfloxacin 400 mg × 2 lần/ngày, 7–14 ngày",
+     "v": "a",
+     "n": "QĐ 3931/2015 mục 2.3.2 ưu tiên quinolon cho nam vì thấm vào tuyến tiền liệt tốt; EAU 2026 mục 3.4.4 hạn chế fluoroquinolon trong viêm bàng quang vì tác dụng phụ kéo dài, gây tàn tật. Vì lý do an toàn đó, không xếp là lựa chọn đầu."
+    },
+    {
+     "t": "Chưa cho kháng sinh, chờ kết quả cấy rồi mới quyết",
+     "v": "a",
+     "n": "Tránh kháng sinh thừa, nhưng chú đang rát buốt và đã uống dở ciprofloxacin, cấy có thể âm giả."
+    },
+    {
+     "t": "Cho thuốc cầm máu tranexamic acid uống",
+     "v": "a",
+     "n": "QĐ 3931/2015 mục 3 có nêu Transamin. Chảy máu nhẹ, chưa rõ nguồn: không bắt buộc và không thay được việc tìm nguyên nhân."
+    },
+    {
+     "t": "Bảo cứ uống tiếp ciprofloxacin còn lại theo toa cũ, hết thì thôi",
+     "v": "w",
+     "n": "Liều, thời gian tự đặt; không cấy; fluoroquinolon không phải lựa chọn cho viêm bàng quang (EAU 2026 mục 3.4.4)."
+    },
+    {
+     "t": "Dặn hết đỏ là khỏi, không cần quay lại",
+     "v": "w",
+     "n": "Bỏ mất mốc đái máu còn hay tái lại sau điều trị, mốc buộc chuyển theo NICE NG12 mục 1.6.4."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu đại thể (hồng cầu niệu đã xác nhận bằng soi cặn, hình dạng đều, không trụ)",
+     "Hội chứng bàng quang, nghi nhiễm khuẩn tiết niệu dưới, đã uống ciprofloxacin 2 ngày",
+     "Nguy cơ cao u đường niệu: nam 67 tuổi, khoảng 40 gói-năm, 28 năm tiếp xúc thuốc nhuộm, triệu chứng kích thích 5 tháng",
+     "Chưa có dấu hiệu nặng: không sốt, không bí tiểu, không máu cục, huyết động ổn",
+     "Bệnh kèm: tăng huyết áp, phì đại tuyến tiền liệt (42 ml)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi máu (đầu hay cuối bãi, máu cục), đau, sốt, bí tiểu; thuốc đã uống; yếu tố nguy cơ u (thuốc lá, nghề); bệnh cầu thận. Khám bụng, hố thắt lưng, trực tràng, nhìn nước tiểu. Rồi que, soi cặn, cấy, siêu âm.",
+     "Nhiễm khuẩn là giả thuyết hợp lý: tiểu rát, tiểu nhiều, bạch cầu niệu 1+. Nhưng nitrit âm, kháng sinh tự uống làm mờ bức tranh, và tiểu gấp, tiểu đêm đã có 5 tháng.",
+     "Đái máu do bệnh cầu thận ít khả năng: hồng cầu không biến dạng, không trụ, protein vết, không phù; đái máu cầu thận thường không kèm triệu chứng đường tiểu (KDIGO 2021 mục 1.3).",
+     "Sỏi: không đau quặn, siêu âm chưa thấy; chưa loại trừ được sỏi bàng quang hay sỏi niệu quản nhỏ (EAU Urolithiasis 2026 mục 3.3.1, 6.3.1).",
+     "U bàng quang: đái máu là triệu chứng hay gặp nhất, carcinoma tại chỗ có thể chỉ gây triệu chứng kích thích và không thấy trên hình ảnh (EAU NMIBC, mục 5.2, 5.4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hôm nay về nhà: không sốt, không tắc nghẽn. Cấy trước, đổi sang kháng sinh đúng phác đồ, hẹn thử lại.",
+     "Điều quan trọng nhất là ghi kế hoạch tiết niệu ngay từ lượt đầu. Có hai cách và đều được: (1) xếp lịch soi bàng quang, CT dù nước tiểu sẽ sạch, vì theo phân tầng AUA/SUFU (đọc qua tóm tắt AAFP) chú thuộc nguy cơ cao; (2) điều trị nhiễm khuẩn trước, chuyển theo đường nghi ung thư khi đái máu còn hoặc tái lại (NICE NG12 mục 1.6.4). Hai nguồn khác nhau vì AUA phân tầng theo yếu tố nguy cơ, còn NICE đặt ngưỡng theo triệu chứng cho tuyến đầu.",
+     "Chọn trimethoprim–sulfamethoxazol: có trong cả ba nguồn, rẻ, tránh fluoroquinolon. Liều và số ngày ba nguồn khác nhau: 160/800 mg × 2 lần/ngày 7 ngày (EAU 2026) hoặc 7–10 ngày (QĐ 3931); 80/400 mg × 2 lần/ngày 14 ngày (QĐ 708). Kháng thuốc tại chỗ chưa biết nên phải đọc kết quả cấy.",
+     "Chi phí: nhóm quyết định là que, soi cặn, cấy, siêu âm. CRP, PSA, điện giải không đổi việc làm hôm nay.",
+     "Đừng gắn đái máu cho bia, cho toa cũ hay cho tuyến tiền liệt to khi chưa soi."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Trimethoprim – sulfamethoxazol",
+      "ham_luong": "160 mg/800 mg (viên 960 mg, hoặc 2 viên 480 mg)",
+      "lieu": "960 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, tối, cách 12 giờ; bắt đầu sau khi lấy mẫu cấy",
+      "so_ngay": "7 ngày theo EAU 2026 (QĐ 3931: 7–10 ngày); đổi thuốc nếu cấy cho thấy kháng",
+      "ghi_chu": "EAU Urological Infections 2026 Bảng 3 (nam, 7 ngày); QĐ 3931/2015 mục 2.3.2 (7–10 ngày); QĐ 708/2015 mục 3.2c dùng 480 mg × 2 lần/ngày, 14 ngày. Không dùng khi suy gan, suy thận nặng, quá mẫn (QĐ 708/2015 mục 3.2e). Chú không dùng ức chế men chuyển hay chẹn thụ thể angiotensin (AGS Beers 2023 dặn thận trọng phối hợp này khi độ thanh thải giảm, vì dễ tăng kali). Dị ứng sulfa thì dùng cephalexin."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên."
+     }
+    ],
+    "dan_do": [
+     "Bỏ số ciprofloxacin còn lại. Uống thuốc mới đủ ngày, kể cả khi hết rát.",
+     "Uống đủ nước để lượng nước tiểu trên 1,5 lít/ngày, không nhịn tiểu quá 6 giờ (QĐ 708/2015 mục 3.2đ).",
+     "Tái khám sau 10–14 ngày; mang theo toa cũ, kết quả cũ và các vỉ thuốc đã uống.",
+     "Nước tiểu hết đỏ vẫn phải tái khám. Còn đỏ hoặc đỏ lại thì đi khám tiết niệu, không uống thêm thuốc ở nhà.",
+     "Đến bệnh viện ngay nếu tiểu ra máu cục, không tiểu được, sốt, lạnh run, đau hông lưng, choáng váng.",
+     "Nổi ban, ngứa, bong tróc da hay lở miệng khi uống thuốc: ngưng và quay lại ngay (sulfamid có thể gây phản ứng da nặng, QĐ 708/2015 mục 3.2e).",
+     "Bớt và bỏ thuốc lá; phòng khám hỗ trợ khi chú sẵn sàng."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 12 ngày",
+   "tiep_don": "Chú Thiệp tái khám sau 12 ngày, đã uống hết đợt thuốc. Chú nói vẫn còn rát, nước tiểu hồng lại. Sinh hiệu: HA 134/82 mmHg, mạch 78 l/p, nhiệt độ 36,7 °C, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Đổi sang thuốc mạnh hơn rồi hẹn lại là bỏ qua mốc quan trọng nhất: đái máu đại thể tái lại sau điều trị nhiễm khuẩn phải chuyển theo đường nghi ung thư (NICE NG12 mục 1.6.4). Nếu là u phẳng tại chỗ thì siêu âm không thấy (EAU NMIBC, mục 5.4), còn mỗi lần nước tiểu trong vài bữa lại làm chú tin đã khỏi. Chú tốn thêm tiền thuốc đúng vào khoản đáng lẽ để đi soi.",
+    "nhap_vien": "Chú không sốt, không máu cục, huyết động ổn, Hb gần như không đổi: nằm viện tuyến dưới không thêm được gì vì ở đó không soi được bàng quang. Cái chú cần là giấy chuyển rõ ràng và một lịch soi ở khoa Tiết niệu (QĐ 1514/2020 Bài 42 mục 2.1: soi và sinh thiết mới chẩn đoán xác định).",
+    "cap_cuu": "Gọi xe cấp cứu khi chú không bí tiểu, không tắc nghẽn do máu cục, không mất máu đáng kể là quá tay (QĐ 3931/2015, Đái máu mục 3). Chú tốn tiền, có thể chỉ được thử nước tiểu rồi cho về, và vẫn chưa có lịch soi."
+   },
+   "loi_mo": "Bác sĩ ơi, thuốc uống hết trơn rồi. Nước tiểu trong được mấy bữa, giờ lại hồng, đi tiểu vẫn rát. Hay cho tôi thứ thuốc mạnh hơn đi.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "134/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "lai_mau",
+     "noi_dung": "Nước tiểu trong từ ngày thứ 2 uống thuốc, đến ngày thứ 9 thì hồng đỏ lại, dù mấy bữa đó không uống bia.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đái máu tái lại sau điều trị"
+    },
+    {
+     "id": "khong_do",
+     "noi_dung": "Tiểu rát, tiểu gấp gần như không bớt từ đầu tới giờ; đêm dậy 4 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng kích thích không đỡ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống đủ 7 ngày, không bỏ liều, đã bỏ ciprofloxacin, uống nhiều nước, không bị phản ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ tốt, không phải do bỏ thuốc"
+    },
+    {
+     "id": "khong_nang",
+     "noi_dung": "Không sốt, không đau hông lưng, không máu cục, tiểu được, không choáng, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu hiệu nặng"
+    },
+    {
+     "id": "to_cu",
+     "noi_dung": "Móc ví ra tờ kết quả 5 tháng trước, lúc được cho toa ciprofloxacin: que thử hồng cầu 2+, bạch cầu âm tính, nitrit âm tính. Hồi đó không ai nhắc chuyện hồng cầu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ đưa ra khi bác sĩ hỏi xin toa cũ, kết quả cũ, hoặc hỏi lần trước có thử nước tiểu không.",
+     "k": 1,
+     "y": "Hồng cầu niệu đã có từ 5 tháng trước, không kèm bạch cầu"
+    },
+    {
+     "id": "ban_2",
+     "noi_dung": "Ông bạn mổ bướu bàng quang kể ổng uống thuốc đường tiểu ba đợt mới được đi soi. Chú sợ, mà cũng sợ nghe kết quả.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chú đang lo gì, hoặc khi giải thích vì sao phải soi bàng quang.",
+     "k": 1,
+     "y": "Lý do thật: sợ giống bạn"
+    },
+    {
+     "id": "tien_2",
+     "noi_dung": "Ngại tốn: nghe nói soi với chụp trên tỉnh mắc. Nếu có giấy chuyển đúng BHYT và biết vì sao phải đi thì chú đi trong tuần này, con gái chở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rào cản chi phí, điều kiện để chịu đi"
+    },
+    {
+     "id": "hut",
+     "noi_dung": "Vẫn hút chừng nửa gói mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không phù, không hạch. Cân 64 kg, không đổi.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, còn tức nhẹ trên xương mu, không khối.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng không đau, không sờ thấy thận, không có cầu bàng quang.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Tuyến tiền liệt to như lần trước, nhẵn, chắc đều, không nhân cứng, không đau.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu hồng đỏ, không máu cục.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Mẫu lấy hôm khám trước (sau 2 ngày dùng ciprofloxacin): không mọc vi khuẩn sau 48 giờ.",
+     "n": "Đọc kết quả cũ, chưa cần cấy lại. Cấy âm sau kháng sinh không chứng minh có nhiễm khuẩn, cũng không loại trừ."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Hồng cầu 3+, bạch cầu âm tính, nitrit âm tính, protein vết.",
+     "n": "Bạch cầu niệu đã hết mà máu còn: nhiễm khuẩn không giải thích được nữa."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Soi cặn: hồng cầu trên 50/quang trường 40, hình dạng đều, không trụ; bạch cầu 2–5/quang trường.",
+     "bang": {
+      "u_sg": 1.018,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Vết (0,15 g/L)",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "3+ (200)"
+     },
+     "n": "Hồng cầu đều, không trụ: nghiêng về nguồn chảy ở đường tiết niệu (KDIGO 2021 mục 1.3)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 137 g/L (lần trước 141), bạch cầu 7,6 G/L.",
+     "bang": {
+      "wbc": 7.6,
+      "neu_pct": 60.0,
+      "neu": 4.56,
+      "lym_pct": 30.0,
+      "lym": 2.28,
+      "mono_pct": 7.0,
+      "mono": 0.53,
+      "eos_pct": 2.5,
+      "eos": 0.19,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.55,
+      "hgb": 137,
+      "hct": 0.41,
+      "mcv": 90.1,
+      "mch": 30.1,
+      "mchc": 334,
+      "rdw": 13.3,
+      "plt": 252
+     },
+     "n": "Chưa thiếu máu. Ghi vào giấy chuyển."
+    },
+    "sa_tlt": {
+     "v": "a",
+     "r": "Bàng quang căng khoảng 300 ml: không thấy sỏi, không thấy khối sùi rõ; thành dày nhẹ lan tỏa 4 mm. Tuyến tiền liệt 42 ml. Hai thận không ứ nước.",
+     "n": "Nếu làm thì làm khi bàng quang căng. Kết quả âm không đổi quyết định: carcinoma tại chỗ không chẩn đoán được bằng hình ảnh (EAU NMIBC, mục 5.4)."
+    },
+    "soi_bang_quang": {
+     "v": "e",
+     "r": "(Phòng khám không có nội soi bàng quang, chỉ định làm ở bệnh viện tỉnh.)",
+     "n": "Đây là xét nghiệm quyết định: không thay được bằng tế bào niệu hay xét nghiệm không xâm lấn khác (EAU NMIBC, mục 5.9)."
+    },
+    "ct_nieu": {
+     "v": "u",
+     "r": "(Phòng khám không có CT, làm ở bệnh viện tỉnh.)",
+     "n": "Khảo sát đường tiết niệu trên ở nhóm nguy cơ cao (AUA/SUFU qua AAFP 2026)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 5,6 mmol/L · Creatinin 90 µmol/L · eGFR 81 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.6,
+      "creat": 90,
+      "egfr": 81
+     },
+     "n": "Vừa làm 12 ngày trước; dùng lại được, đỡ một khoản."
+    },
+    "psa": {
+     "v": "a",
+     "r": "2,8 ng/mL",
+     "n": "Không giải thích được đái máu. Chỉ đo khi kết quả đổi cách xử trí và đã bàn với người bệnh (EAU Male LUTS 2026, mục 4.6)."
+    },
+    "uacr": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Không đổi quyết định khi đang đái máu."
+    },
+    "te_bao_nieu": {
+     "v": "a",
+     "r": "(Phòng khám không làm tế bào học nước tiểu; để khoa Tiết niệu gửi cùng lần soi.)",
+     "n": "Chỉ hỗ trợ soi để phát hiện u độ cao, không thay được soi bàng quang (EAU NMIBC, mục 5.9)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu đại thể dai dẳng, tái lại sau điều trị kháng sinh, cấy âm, kèm triệu chứng kích thích kéo dài: chưa rõ nguyên nhân, phải coi là nghi u đường niệu (trước hết u bàng quang, kể cả carcinoma tại chỗ) cho tới khi soi bàng quang",
+     "ok": 1,
+     "n": "Mốc buộc mở lại hồ sơ: máu quay lại khi bạch cầu niệu đã hết, rát không đỡ, và tờ giấy cũ cho thấy hồng cầu niệu đã có 5 tháng trước mà không kèm bạch cầu."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu chưa khỏi do kháng thuốc",
+     "n": "Uống đủ thuốc mà rát không bớt, bạch cầu niệu nay âm, cấy không mọc (dù mẫu lấy sau kháng sinh). Đổi kháng sinh lúc này là đoán mò."
+    },
+    {
+     "t": "Ung thư bàng quang",
+     "n": "Nghi nhiều nhất nhưng chưa được gọi là chẩn đoán: cần soi và sinh thiết (QĐ 1514/2020 Bài 42 mục 2.1)."
+    },
+    {
+     "t": "Sỏi bàng quang hoặc sỏi niệu quản",
+     "n": "Siêu âm không thấy sỏi, không đau quặn. Độ nhạy siêu âm với sỏi bàng quang chỉ 20–83% (EAU Urolithiasis 2026 mục 6.3.1); soi bàng quang và CT sẽ trả lời."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Hồng cầu đều, không trụ, creatinin bình thường, huyết áp như mọi khi, không phù; triệu chứng đường tiểu nổi bật: không phù hợp (KDIGO 2021 mục 1.3)."
+    },
+    {
+     "t": "Viêm tuyến tiền liệt mạn / phì đại tuyến tiền liệt chảy máu",
+     "n": "Không giải thích thỏa đáng khi chưa soi; chỉ chấp nhận sau khi loại u."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khám khoa Tiết niệu bệnh viện tỉnh sớm, theo đường nghi ung thư, để soi bàng quang (sinh thiết nếu cần) và chụp CT hệ tiết niệu",
+     "v": "c",
+     "n": "NICE NG12 mục 1.6.4: từ 45 tuổi, đái máu đại thể còn hoặc tái lại sau điều trị nhiễm khuẩn. EAU NMIBC mục 5.9: soi bàng quang khi triệu chứng gợi ý u. AUA/SUFU (qua AAFP): nguy cơ cao thì soi và CT nhiều thì. Siêu âm, nước tiểu ở phòng khám đã làm theo QĐ 3931/2015, Đái máu mục 2a; soi và cắt lớp do khoa Tiết niệu sắp. Mốc ngày chuyển tuyến không có trong tài liệu đã tải: nên đi trong tuần."
+    },
+    {
+     "t": "Viết giấy chuyển tóm tắt đủ: diễn tiến, que và soi cặn hai lần, tờ kết quả 5 tháng trước, cấy âm, siêu âm, Hb, creatinin, thuốc đã uống, thuốc lá, nghề nhuộm",
+     "v": "c",
+     "n": "Để tuyến trên xếp đúng mức ưu tiên và không lặp lại xét nghiệm đã làm."
+    },
+    {
+     "t": "Hướng dẫn thủ tục BHYT: về nơi đăng ký khám chữa bệnh ban đầu xin phiếu chuyển, đi trong thời hạn phiếu",
+     "v": "c",
+     "n": "TT 01/2025/TT-BYT Điều 9 (chuyển theo yêu cầu chuyên môn) và Điều 12 (phiếu chuyển có giá trị 10 ngày làm việc, trừ bệnh trong Phụ lục III). Đỡ tiền phần đắt nhất: soi và CT."
+    },
+    {
+     "t": "Không cho thêm đợt kháng sinh; nói rõ vì sao",
+     "v": "c",
+     "n": "Không sốt, bạch cầu niệu âm, cấy không mọc: không còn chỉ định. Thêm một đợt chỉ làm chậm chẩn đoán."
+    },
+    {
+     "t": "Giải thích thẳng: chưa biết là gì, có nguyên nhân lành; soi là cách để biết; nếu là u thì phần lớn khi phát hiện còn nông; hỏi về ông bạn và hẹn gọi lại",
+     "v": "c",
+     "n": "Khoảng 75% u bàng quang lúc phát hiện còn khu trú ở niêm mạc hoặc dưới niêm (EAU NMIBC, phần dịch tễ). Không hứa trước là của chú cũng vậy."
+    },
+    {
+     "t": "Gọi điện sau vài ngày xem chú đã đi khám chưa, hẹn mang kết quả về",
+     "v": "c",
+     "n": "Chú ngại chi phí và sợ kết quả: dễ bỏ giữa chừng."
+    },
+    {
+     "t": "Dặn đi cấp cứu nếu máu cục, bí tiểu, choáng, sốt, đau hông lưng",
+     "v": "c",
+     "n": "Tắc nghẽn do máu cục cần dẫn lưu (QĐ 3931/2015, Đái máu mục 3)."
+    },
+    {
+     "t": "Tiếp tục khuyên bỏ thuốc lá, nối với lý do đang phải đi soi",
+     "v": "c",
+     "n": "WHO 2024 khuyến cáo 1; thuốc lá là nguy cơ lớn nhất của ung thư bàng quang (EAU NMIBC, phần dịch tễ)."
+    },
+    {
+     "t": "Siêu âm lại bàng quang khi căng trước khi đi",
+     "v": "a",
+     "n": "Được nếu không tốn thêm nhiều; không được vì thế mà hoãn chuyển."
+    },
+    {
+     "t": "Gửi tế bào học nước tiểu",
+     "v": "a",
+     "n": "Hỗ trợ soi để phát hiện u độ cao, không thay được soi (EAU NMIBC, mục 5.9); có thể để tuyến trên làm."
+    },
+    {
+     "t": "Đổi sang kháng sinh mạnh hơn (ciprofloxacin, levofloxacin) và hẹn 2–4 tuần",
+     "v": "w",
+     "n": "Đái máu đã tái sau một đợt điều trị đúng; trì hoãn soi (NICE NG12 mục 1.6.4). Fluoroquinolon có tác dụng phụ nặng (EAU 2026 mục 3.4.4)."
+    },
+    {
+     "t": "Trấn an vì siêu âm không thấy u, sỏi; theo dõi ở nhà",
+     "v": "w",
+     "n": "Siêu âm âm tính không loại trừ u bàng quang (EAU NMIBC, mục 5.4)."
+    },
+    {
+     "t": "Cho thuốc cầm máu rồi theo dõi ở nhà",
+     "v": "w",
+     "n": "Nước tiểu trong lại không trả lời được máu từ đâu (QĐ 3931/2015, Đái máu mục 2c: cảnh giác khối u trước hết)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu đại thể tái phát sau điều trị kháng sinh đúng phác đồ, chưa rõ nguyên nhân",
+     "Triệu chứng kích thích bàng quang kéo dài, không đỡ",
+     "Hồng cầu niệu đã có từ 5 tháng trước, lúc không có bạch cầu niệu",
+     "Nghi u đường niệu cần loại trừ: nguy cơ cao (tuổi, thuốc lá, thuốc nhuộm)",
+     "Chưa biến chứng: không máu cục, không bí tiểu, Hb 137 g/L"
+    ],
+    "phan_tich_chan_doan": [
+     "Khi điều trị không đỡ, hỏi lần lượt: có uống đúng không (có); đúng thuốc không (cấy âm, bạch cầu hết mà rát và máu còn); có biến chứng không (không); hay chẩn đoán sai từ đầu (phải mở lại).",
+     "Ba dữ kiện lật hồ sơ: máu quay lại ngày thứ 9; rát, gấp không bớt; tờ que thử 5 tháng trước có hồng cầu 2+, bạch cầu âm. 'Viêm đường tiểu' lần đó rất có thể đã không phải nhiễm khuẩn.",
+     "Ngay tờ giấy đó, nếu được đọc kỹ, đã đáng chú ý: từ 60 tuổi, đái máu vi thể chưa giải thích được kèm tiểu buốt là tiêu chí chuyển theo đường nghi ung thư (NICE NG12 mục 1.6.4).",
+     "Bẫy: bia, toa cũ, bạch cầu niệu 1+ và nước tiểu trong lại vài ngày đều kéo về nhiễm khuẩn. Cấy âm cũng dễ bị giải thích là 'do đã uống thuốc'. Đó là neo vào chẩn đoán đầu và đóng hồ sơ sớm.",
+     "Siêu âm không thấy khối không loại trừ u; carcinoma tại chỗ hay biểu hiện bằng triệu chứng kích thích (EAU NMIBC, mục 5.2, 5.4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển khám tiết niệu ngoại trú, sớm; không phải cấp cứu, không cần nằm viện ở tuyến không soi được.",
+     "Với người ít tiền: dừng xét nghiệm lặp lại ở phòng khám, dồn cho soi bàng quang. Làm phiếu chuyển BHYT đúng chỗ, giá trị 10 ngày làm việc (TT 01/2025 Điều 12).",
+     "Không kê kháng sinh: không còn bằng chứng nhiễm khuẩn.",
+     "Nói thật mức lo ngại, không dọa, không hứa. Người bạn là lý do chú đến khám: dùng chính câu chuyện đó để giải thích vì sao đi soi sớm có lợi.",
+     "Sau khi có kết quả âm tính vẫn cần hẹn theo dõi: đái máu đại thể trở lại thì phải đánh giá lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày như cũ",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên. Lượt này không kê kháng sinh, không kê thuốc cầm máu."
+     }
+    ],
+    "dan_do": [
+     "Đi khoa Tiết niệu bệnh viện tỉnh trong tuần này; mang giấy chuyển, phiếu chuyển BHYT, toa cũ và mọi kết quả.",
+     "Không tự mua thêm kháng sinh. Nước tiểu trong lại cũng vẫn phải đi soi.",
+     "Đến bệnh viện ngay nếu tiểu ra máu cục, không tiểu được, choáng váng, sốt, đau hông lưng.",
+     "Bỏ thuốc lá; cần thì quay lại để được hỗ trợ cai.",
+     "Phòng khám sẽ gọi hỏi thăm; có kết quả thì mang lại để cùng đọc và xếp lịch theo dõi."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Con gái chở chú lên bệnh viện tỉnh sau 4 ngày, đúng tuyến BHYT. Soi bàng quang thấy một u nhú khoảng 1,5 cm ở thành phải và một mảng niêm mạc đỏ; CT hệ tiết niệu không thấy tổn thương đường trên. Cắt u qua niệu đạo: ung thư đường niệu độ cao chưa xâm lấn cơ, kèm carcinoma tại chỗ. Chú được bơm BCG vào bàng quang và bỏ hẳn thuốc lá. Tám tháng sau, soi theo dõi thấy tái phát một u nhỏ khi chú chưa hề thấy máu; u được cắt lại kịp. Bệnh này hay tái phát (QĐ 1514/2020 Bài 42 mục 1), nên lịch soi định kỳ quan trọng như lần mổ đầu. (Kết cục là hư cấu của ca.)",
+ "nhieu": [
+  "Bữa liên hoan uống bia và ý nghĩ 'nóng trong' của người bệnh.",
+  "Toa cũ ciprofloxacin ghi 'viêm đường tiểu' và việc từng đỡ sau uống thuốc.",
+  "Bạch cầu niệu 1+, cấy âm 'do đã uống thuốc', nước tiểu trong lại vài ngày.",
+  "Tuyến tiền liệt to: một lời giải thích sẵn cho tiểu đêm và đái máu.",
+  "Lo tiền: xin bỏ xét nghiệm, xin thuốc mạnh hơn thay vì đi tỉnh."
+ ],
+ "bai_hoc_bien": [
+  "Đái máu đại thể ở nam trên 60 tuổi: dù nghĩ nhiễm khuẩn, kế hoạch đánh giá tiết niệu phải có ngay từ lần đầu.",
+  "'Không đỡ' là dữ kiện chẩn đoán, không phải lý do để đổi kháng sinh mạnh hơn.",
+  "Toa cũ, kết quả cũ là bệnh sử thật: hãy xin xem.",
+  "Ít tiền thì xếp ưu tiên, đừng bỏ bước quyết định; dùng đúng tuyến BHYT cho phần đắt.",
+  "Hỏi 'chú lo nhất điều gì' mở ra câu chuyện người bạn và giúp người bệnh chịu đi soi."
+ ],
+ "diem_nho": [
+  "Đái máu đại thể còn hoặc tái lại sau điều trị nhiễm khuẩn, từ 45 tuổi: chuyển theo đường nghi ung thư (NICE NG12 1.6.4).",
+  "Siêu âm âm tính không loại trừ u bàng quang; carcinoma tại chỗ không thấy trên hình ảnh (EAU NMIBC 5.4).",
+  "Carcinoma tại chỗ có thể giả viêm bàng quang: rát, gấp kéo dài (EAU NMIBC 5.2).",
+  "Nam viêm bàng quang: cấy trước khi dùng kháng sinh (QĐ 708/2015).",
+  "Đái máu cầu thận: hồng cầu biến dạng, trụ hồng cầu, không máu cục, thường không kèm triệu chứng đường tiểu (KDIGO 2021 1.3)."
+ ],
+ "nguon": [
+  "BYT QĐ 3931/QĐ-BYT 2015 (TL-0285): Đái máu mục 1–3; Viêm bàng quang cấp mục 2.3",
+  "BYT QĐ 708/QĐ-BYT 2015 (TL-0015): Viêm bàng quang cấp mục 2, 3.2c–e",
+  "BYT QĐ 2388/QĐ-BYT 2024 (TL-0280): mục 3.2.2",
+  "BYT QĐ 1514/QĐ-BYT 2020 (bệnh ung bướu): Bài 42 Ung thư bàng quang mục 1, 2.1",
+  "Thông tư 01/2025/TT-BYT (TL-0003): Điều 9, Điều 12",
+  "EAU Urological Infections 2026 (TL-0512): mục 3.1, 3.4.4, 3.7.3.a.6, 3.11.4.h",
+  "EAU Management of non-neurogenic male LUTS 2026 (TL-0504): mục 4.6, 4.11",
+  "EAU Urolithiasis 2026 (TL-0511): mục 3.3.1, 6.2, 6.3.1",
+  "KDIGO 2021 Glomerular Diseases (TL-0680): mục 1.3",
+  "WHO 2024 Clinical treatment guideline for tobacco cessation in adults (TL-0572): khuyến cáo 1",
+  "EAU Non-muscle-invasive Bladder Cancer, bản web – nguồn bổ sung tự tìm: https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/diagnosis ; https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/epidemiology-aetiology-and-pathology",
+  "NICE NG12 (cập nhật 15/04/2026), mục 1.6.4 – nguồn bổ sung tự tìm: https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621",
+  "AUA/SUFU Microhematuria 2025, chỉ đọc qua tóm tắt AAFP 2026 – nguồn bổ sung tự tìm: https://www.aafp.org/afp/2026/0800/practice-guidelines-microhematuria",
+  "AUA/SUFU Microhematuria 2020 (bảng nguy cơ), chỉ đọc qua tóm tắt AAFP 2021 – nguồn bổ sung tự tìm: https://www.aafp.org/afp/2021/1200/p655"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 25/12/2026.",
+  "Tệp TL-0520 trong kho là bài AUA/CUA/SUFU về nhiễm khuẩn tiết niệu tái phát, không phải AUA/SUFU Microhematuria. Bản đầy đủ trên auanet.org không mở được (không được cấp quyền), nên phân tầng AUA chỉ dẫn qua tóm tắt AAFP 2021 (bản 2020) và AAFP 2026 (bản 2025).",
+  "AUA/SUFU viết cho đái máu vi thể; ca dùng tiêu chí 'tiền sử đái máu đại thể' của bảng nguy cơ. Không có hướng dẫn Bộ Y tế riêng cho đái máu đại thể ở người cao tuổi ngoài bài Đái máu của QĐ 3931/2015.",
+  "Không có trong tài liệu đã tải: mốc hẹn tái khám 10–14 ngày, số ngày chuyển tuyến cho đái máu đại thể ở Việt Nam, tỷ lệ kháng trimethoprim–sulfamethoxazol tại chỗ.",
+  "TT 01/2025 dẫn theo bản trong kho; chưa kiểm văn bản sửa đổi sau đó.",
+  "Kết cục (mô bệnh học, BCG, tái phát sau 8 tháng) là hư cấu."
+ ]
+}

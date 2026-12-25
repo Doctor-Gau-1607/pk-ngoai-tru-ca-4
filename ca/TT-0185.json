@@ -1,0 +1,886 @@
+{
+ "ma_ca": "TT-0185",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-25)",
+ "benh": "TT_roi_loan_hoang_so",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn hoảng sợ",
+  "chan_doan_phai_loai_tru": [
+   "Hội chứng vành cấp",
+   "Cường giáp",
+   "Loạn nhịp"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Đầu bếp",
+  "yeu_to_khoi_phat": "Côn trùng đốt",
+  "thuoc_dang_dung": "Tự mua kháng sinh không rõ",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám"
+ },
+ "benh_nhan": {
+  "ten": "Nông Văn Thuận",
+  "tuoi": 28,
+  "gioi": "Nam",
+  "nghe": "Đầu bếp chính ở một homestay trong xã vùng cao",
+  "can_nang": 62,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi là 'anh'. Anh tự xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Thẳng, ít nói về cảm xúc, sĩ diện vì là bếp chính. Tả cảm giác cơ thể rất cụ thể nhưng né chữ 'lo', 'sợ'.",
+  "kieu_nhieu": "Ở xa, khó tái khám: kể đường đèo, sợ mất ngày công, đòi kê một thể, ngại hẹn lại, xin 'thuốc mạnh' cho nhanh. Chịu hẹn khi được sắp theo dõi qua điện thoại và trạm xã.",
+  "nguoi_nha": "vợ",
+  "ten_nguoi_nha": "Chị Sầm Thị Duyên (vợ)",
+  "ngoai_hinh": {
+   "da": "#c68e66",
+   "toc": "#17110d",
+   "kieuToc": "ngan",
+   "ao": "#5d6b4a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d5a37c",
+    "toc": "#1c1410",
+    "kieuToc": "buoc",
+    "ao": "#3f5d7d",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Từng đợt nóng ran, choáng, tê người từ sau khi bị ong đốt",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Cơ sở không có X-quang (nên cũng không có CT, nội soi)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 28 tuổi, đầu bếp ở một homestay xã vùng cao, cách phòng khám 46 km đường đèo. Đến vì những đợt nóng ran, choáng, tê người khoảng 6 tuần nay, từ khi bị ong đốt. Vợ đi cùng. Sinh hiệu: mạch 92 l/p, HA 126/80 mmHg, nhiệt 36,8 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Anh Thuận bị chuyển cấp cứu tỉnh vì nghi phản vệ muộn hoặc nhồi máu, trong khi cơn đã qua, sinh hiệu ổn và không đủ tiêu chuẩn phản vệ (TT 51/2017, Phụ lục I). Người có rối loạn hoảng sợ hay đi cấp cứu nhiều lần và làm nhiều xét nghiệm tốn kém mà không ra bệnh (ICD-11 CDDR 2024, 6B01). Anh mất tiền xe, mất ngày công, về nhà vẫn tin trong người còn nọc và chưa được điều trị gì.",
+    "nhap_vien": "Anh Thuận nằm viện để truyền dịch “giải độc”. Người lên cơn hoảng sợ thường không cần nhập khoa nội hay tâm thần (NICE CG113 1.3.6), và 3 nốt ong từ 6 tuần trước không còn lý do truyền bài niệu (QĐ 3610/2015, bài Ong đốt). Anh nghỉ bếp thêm nhiều ngày, gia đình càng tin bệnh là do nọc ong, còn cơn sau xuất viện vẫn đến.",
+    "chuyen_tuyen": "Anh được gửi lên tim mạch và dị ứng tuyến tỉnh làm Holter, siêu âm tim, xét nghiệm dị ứng, dù ECG, TSH và diễn biến cơn đã đủ để hướng chẩn đoán. Mỗi lần đi mất trọn ngày đường và kết quả bình thường không chữa được cơn. Điều trị đầu tay (SSRI, can thiệp tâm lý ngắn) làm được ngay ở tuyến đầu (mhGAP 2023 ANX1, ANX2) nên bị lùi lại nhiều tuần."
+   },
+   "loi_mo": "Chào bác sĩ. Từ hôm bị ong đốt, người em cứ từng đợt nóng ran, choáng váng, tê hết. Em nghĩ nọc còn trong máu, bác sĩ cho em thuốc giải độc với truyền chai nước. Nhà em xa, xuống một chuyến mất cả ngày, bác sĩ kê cho em luôn một thể.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "126/80",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từng đợt nóng ran, choáng, tê tay, buồn nôn từ sau khi bị ong đốt. Xin thuốc “giải nọc” hoặc truyền nước.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "xa",
+     "noi_dung": "Nhà cách phòng khám 46 km đường đèo, xe khách ngày một chuyến. Trạm y tế xã cách nhà 3 km. Sóng điện thoại chỗ được chỗ mất.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Ở xa, khó tái khám"
+    },
+    {
+     "id": "ong",
+     "noi_dung": "6 tuần trước dọn kho củi sau bếp bị ong vò vẽ đốt 3 nốt ở cẳng tay trái và gáy. Đau, sưng tại chỗ, sưng nhất ngày thứ 2–3 rồi xẹp dần. Không sốt, không mủ, không nổi mẩn toàn thân, nước tiểu vàng như mọi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số nốt đốt, phản ứng tại chỗ, không có phản ứng toàn thân ở da"
+    },
+    {
+     "id": "lan_dau",
+     "noi_dung": "Khoảng 1 giờ sau khi đốt thì tim đập dồn, hụt hơi, tê quanh miệng, choáng, nóng ran. Ra trạm y tế: sổ khám ghi mạch 112, HA 134/84, SpO₂ 99%, phổi không rít, không mề đay, không nôn. Trạm cho 1 viên chống dị ứng, theo dõi 2 giờ rồi cho về.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn đầu: không đủ tiêu chuẩn phản vệ"
+    },
+    {
+     "id": "con",
+     "noi_dung": "Các cơn sau đến bất chợt: nóng từ bụng lên đầu, buồn nôn, tim đập mạnh, hụt hơi, choáng, tê tay và quanh miệng, run, người lâng lâng như đứng ngoài nhìn mình, sợ phát điên hoặc gục vào chảo dầu. Lên đỉnh sau chừng 5 phút, 15–20 phút thì hết. Khoảng 12 cơn đủ kiểu này, gần đây 2–3 cơn mỗi tuần, xen những đợt “chớp” chỉ choáng và tê.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn hoảng sợ tái diễn, triệu chứng tiêu hóa, nóng, giải thể nhân cách nổi bật"
+    },
+    {
+     "id": "dem",
+     "noi_dung": "3–4 lần đang ngủ, 2–3 giờ sáng bật dậy với đúng cơn đó. Không bị đốt thêm, không ăn uống gì lạ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn ban đêm, không cần tiếp xúc lại dị nguyên"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Vác bình gas, leo dốc gánh đồ không lên cơn. Trong cơn chỉ tức nhẹ giữa ngực, không lan, không đau khi gắng sức.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không liên quan gắng sức"
+    },
+    {
+     "id": "nhip",
+     "noi_dung": "Tim nhanh lên từ từ rồi chậm dần, không “bật” nhanh rồi tắt đột ngột, không đập ở cổ, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không giống nhịp nhanh kịch phát"
+    },
+    {
+     "id": "tranh_ne",
+     "noi_dung": "Sợ nọc ong giết mình lúc ngủ. Hơn một tháng nay không dám đứng bếp một mình, không ra kho củi, không tự đi xe qua đèo, ngủ để đèn và bắt vợ thức cùng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi từ khi có cơn anh bỏ hay tránh việc gì, anh sợ cơn đó là gì. Hỏi chung “có lo không” thì chỉ nói “bình thường”.",
+     "k": 1,
+     "y": "Lo dai dẳng về ý nghĩa của cơn và hành vi né tránh trên 1 tháng"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ngày thứ 3 tay còn sưng, vợ ra quầy thuốc chợ mua một túi “kháng sinh” không nhãn. Uống 2 ngày rồi thôi, sau đó thỉnh thoảng thấy nóng ran lại uống một viên “cho tiêu nhiễm”, thêm 3 lần, lần gần nhất sáng nay. Còn 3 viên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi thẳng thuốc tự mua, thuốc đang uống, kháng sinh. Hỏi “có dùng thuốc gì của bác sĩ không” thì trả lời không.",
+     "k": 1,
+     "y": "Tự mua kháng sinh không rõ"
+    },
+    {
+     "id": "ten_thuoc",
+     "noi_dung": "Vợ đưa túi thuốc còn số quầy. Điều dưỡng Linh gọi hỏi: ciprofloxacin 500 mg, bán lẻ 10 viên, dặn ngày uống 2 viên. Gân gót, khuỷu không đau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi bác sĩ yêu cầu xem túi thuốc hoặc nhờ xác định tên thuốc.",
+     "k": 1,
+     "y": "Truy ra tên kháng sinh"
+    },
+    {
+     "id": "che",
+     "noi_dung": "Uống chè đặc cả ngày, hôm có cỗ thêm 1–2 lon nước tăng lực. Không dùng ma túy, thuốc giảm cân, thuốc thông mũi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Caffeine, chất kích thích"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Sụt chừng 2 kg vì hay buồn nôn, ăn ít. Đứng bếp thì nóng và vã mồ hôi từ trước giờ, ở ngoài bếp chịu nóng bình thường. Không tiêu chảy, không thấy cổ to, không run tay lúc thái rau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dữ kiện dễ gợi cường giáp"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng dị ứng thuốc hay ong đốt. Không bệnh tim, hen, động kinh. Nhà không ai đột tử hay bệnh tim sớm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Uống rượu ngô 2–3 tối mỗi tuần, 2–3 chén sau ca. Hút thuốc lá 5 điếu mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rượu, thuốc lá"
+    },
+    {
+     "id": "cao_gio",
+     "noi_dung": "Mẹ bảo “trúng gió, nọc chạy vào người”, cạo gió và cho uống nước lá. Đỡ một lúc rồi đâu lại đấy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cách gia đình quy nguyên nhân"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Bực và mệt vì cơn, ngủ chập chờn, nhưng vẫn thích chơi với con trai 3 tuổi. Hỏi thẳng: không nghĩ đến cái chết hay làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc khí sắc và ý nghĩ tự sát"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Anh không muốn đi. Mẹ đòi mời thầy cúng, vợ bảo không đi khám thì bế con về ngoại. Anh sợ chủ homestay biết sẽ chê “yếu bóng vía” và thay bếp chính.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi ai bảo anh đi khám, vì sao hôm nay mới đi, gia đình nghĩ gì, anh lo mất gì.",
+     "k": 1,
+     "y": "Lý do thật: gia đình thúc ép; lo mất việc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm hồng, không vàng da, không phù. Cân 62 kg, cao 168 cm, BMI 22,0.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Gọn gàng, hợp tác, nói nhanh, liếc ra cửa. Khí sắc lo âu, không trầm rõ. Tư duy mạch lạc, không hoang tưởng, không ảo giác. Định hướng đủ. Tin chắc còn nọc trong máu nhưng nghe giải thích được. Không ý tưởng tự sát.",
+     "k": 1,
+     "hien": "Gọn gàng, hợp tác, nói nhanh, hay liếc ra cửa. Lời nói mạch lạc."
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân, không lồi mắt, không co cơ mi. Không phù môi, lưỡi.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1, T2 rõ, không âm thổi, không T3. Tĩnh mạch cổ không nổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran rít, không ran ngáy. Nhịp thở 18 l/p, không co kéo.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo, hai bên thông khí đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Cẳng tay trái và gáy có 3 chấm sẹo thâm 3–4 mm, không sưng nóng đỏ, không mủ. Không mề đay, không phù mạch. Lưng có các vệt bầm đỏ song song do cạo gió.",
+     "k": 0
+    },
+    "run_nghi": {
+     "a": "Không run khi nghỉ; giơ thẳng tay chỉ rung rất nhẹ lúc đang lo, hết khi phân tán chú ý.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, phản xạ gân xương đều hai bên.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 90 l/p, trục trung gian, PR 148 ms, QRS 88 ms, không sóng delta, QTc 418 ms (không kéo dài). Không ST chênh, không T đảo, không sóng Q.",
+     "n": "Loại thiếu máu cơ tim và đường dẫn truyền phụ (ESC 2023 ACS Hình 5; ESC 2019 SVT mục 7: nhịp nhanh trên thất có thể giống rối loạn hoảng sợ). Đang dùng ciprofloxacin và sắp dùng SSRI nên cần QTc nền (nhãn ciprofloxacin FDA; WFSBP 2022 Bảng 7)."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "TSH 1,4 mIU/L · FT4 16 pmol/L (trong khoảng tham chiếu).",
+     "n": "TSH là xét nghiệm sàng lọc đầu tiên cho nhiễm độc giáp (ATA 2016 mục B2). Người trẻ cường giáp có thể biểu hiện lo âu, tim nhanh rõ (ATA 2016). Làm ngay vì khó quay lại."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "5,8 mmol/L (4 giờ sau ăn sáng).",
+     "n": "Rẻ, có ngay. Hạ đường huyết nằm trong chẩn đoán phân biệt cơn (Canada 2014, mục rối loạn hoảng sợ; TT 51/2017 Phụ lục I mục II)."
+    },
+    "trop": {
+     "v": "a",
+     "r": "Troponin T hs dưới ngưỡng tham chiếu của phòng xét nghiệm.",
+     "n": "HEART 1 điểm (hút thuốc lá; bệnh sử không gợi ý, ECG bình thường, tuổi ≤ 45), nguy cơ thấp (Backus 2013). Làm để đủ thang thì chấp nhận, không bắt buộc khi đau không do gắng sức, không còn đau."
+    },
+    "ctm": {
+     "v": "a",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 58,
+      "neu": 4.18,
+      "lym_pct": 32,
+      "lym": 2.3,
+      "mono_pct": 6,
+      "mono": 0.43,
+      "eos_pct": 3,
+      "eos": 0.22,
+      "baso_pct": 1,
+      "baso": 0.07,
+      "rbc": 5.0,
+      "hgb": 148,
+      "hct": 0.44,
+      "mcv": 88,
+      "mch": 29.6,
+      "mchc": 336,
+      "plt": 248
+     },
+     "r": "Công thức máu bình thường.",
+     "n": "Xét nghiệm nền làm khi cần (Canada 2014 Bảng 7). Gộp vào một lần lấy máu vì người bệnh ở xa thì hợp lý."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 4,1 · Cl 102 mmol/L.",
+     "n": "Canada 2014 Bảng 7: làm khi cần."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 26 · ALT 29 U/L.",
+     "n": "Nền trước điều trị, có uống rượu (Canada 2014 Bảng 7)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 4,8 mmol/L · Creatinin 82 µmol/L · eGFR 115 mL/ph/1,73m².",
+     "n": "Người lớn bị đốt dưới 10 nốt tiên lượng tốt (QĐ 3610/2015, Ong đốt); sau 6 tuần, nước tiểu bình thường thì không bắt buộc. Kết quả bình thường giúp trấn an."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Không protein, không hồng cầu, không bilirubin.",
+     "n": "Trấn an về “nọc còn trong người”; không bắt buộc."
+    },
+    "ck": {
+     "v": "n",
+     "r": "Không cần làm.",
+     "n": "Tiêu cơ vân do nọc xuất hiện sau 24–48 giờ (QĐ 3610/2015), không phải sau 6 tuần, lại không đau cơ."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "Không cần làm.",
+     "n": "Không đổi quyết định: cơn tái diễn khi không tiếp xúc ong, không phải phản ứng dị ứng tức thì (TT 51/2017 Điều 2)."
+    },
+    "echo": {
+     "v": "n",
+     "r": "Không cần làm hôm nay.",
+     "n": "ECG và khám tim bình thường, chưa có bằng chứng nhịp nhanh trên thất (ESC 2019 SVT mục 8 đặt siêu âm tim khi đánh giá SVT)."
+    },
+    "holter_ecg": {
+     "v": "n",
+     "r": "Cơ sở không có Holter; ghi ECG tại trạm hoặc phòng khám khi đang cơn.",
+     "n": "Cơn thưa, khó bắt được bằng Holter 24 giờ (ESC 2019 SVT mục 8). Gửi tỉnh chỉ để đeo Holter là tốn một chuyến đi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ, biểu hiện không điển hình (tiêu hóa, nóng, tê, giải thể nhân cách; có cơn đêm), kèm né tránh",
+     "ok": 1,
+     "n": "Cơn tái diễn, có cơn không báo trước, lên đỉnh trong vài phút với ≥ 4 triệu chứng; lo dai dẳng và đổi hành vi trên 1 tháng; không do bệnh cơ thể hay chất (Canada 2014 Bảng 11, 12; ICD-11 CDDR 2024, 6B01)."
+    },
+    {
+     "t": "Phản vệ hoặc phản ứng dị ứng muộn do ong đốt",
+     "n": "Cơn đầu chỉ có cảm giác hụt hơi, không da niêm, không tụt HA, không tiêu hóa: không đủ bệnh cảnh nào; riêng hụt hơi là triệu chứng gợi ý nên trạm theo dõi là đúng (TT 51/2017 Phụ lục I). Các cơn sau đến nhiều tuần sau, không tiếp xúc lại. Không sốt, mề đay, đau khớp kiểu phản ứng chậm (QĐ 3610/2015)."
+    },
+    {
+     "t": "Ngộ độc nọc ong còn tồn lưu",
+     "n": "3 nốt (người lớn nặng khi bị ong vò vẽ đốt trên 30 nốt), không tiểu sẫm, không thiểu niệu (QĐ 3610/2015, Ong đốt)."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "28 tuổi, tức nhẹ không lan, không do gắng sức, ECG bình thường, HEART 1 điểm (Backus 2013)."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Sụt cân do ăn kém, nóng chỉ ở bếp; không bướu, không lồi mắt, TSH và FT4 bình thường (ATA 2016 mục B2)."
+    },
+    {
+     "t": "Loạn nhịp (nhịp nhanh trên thất, tiền kích thích)",
+     "n": "Tim nhanh tăng và giảm dần, không đập ở cổ; ECG không sóng delta, PR bình thường (ESC 2019 SVT mục 8, 9). Cơn đổi kiểu thì ghi ECG trong cơn."
+    },
+    {
+     "t": "Lo âu do thuốc hoặc chất (ciprofloxacin, caffeine)",
+     "n": "Cơn có từ trước khi uống ciprofloxacin nên thuốc không phải nguyên nhân khởi đầu, nhưng fluoroquinolon có thể gây kích động, bồn chồn (AWaRe 2022) và ciprofloxacin làm caffeine tồn lại lâu hơn (nhãn FDA). Phải ngừng cả hai."
+    },
+    {
+     "t": "Ám ảnh sợ đặc hiệu (sợ ong) hoặc rối loạn stress sau sang chấn",
+     "n": "Cơn đến cả khi ngủ và xa nơi có ong; nỗi sợ chính là cơn và cái chết do nọc, không phải con ong hay hồi tưởng sự kiện."
+    },
+    {
+     "t": "Rối loạn lo âu lan tỏa",
+     "n": "Lo tập trung vào cơn, không lan sang nhiều chuyện; lo âu lan tỏa thường kéo dài khoảng 6 tháng (QĐ 2058/2020 Bài 22 mục 3.1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng, thẳng về khí sắc và ý nghĩ tự sát, ghi vào hồ sơ",
+     "v": "c",
+     "n": "Rối loạn lo âu cần được đánh giá nguy cơ tự sát dù không có trầm cảm (Canada 2014, mục nguyên tắc chẩn đoán)."
+    },
+    {
+     "t": "Giải thích: đây là cơn hoảng sợ, không phải nọc còn trong máu hay phản vệ; ECG, TSH bình thường; đưa tờ viết tay",
+     "v": "c",
+     "n": "NICE CG113 1.3.6: làm xét nghiệm tối thiểu và đưa thông tin bằng văn bản. Gọi tên được cơn giúp bỏ cách hiểu “nọc chạy vào người”; ICD-11 ghi nhận “trúng gió” là cách người Việt hay gọi cơn kiểu này."
+    },
+    {
+     "t": "Ngừng ciprofloxacin, thu 3 viên còn lại, dặn không tự mua kháng sinh, ghi tên thuốc vào sổ",
+     "v": "c",
+     "n": "Không có chỉ định: sưng ngày 2–3 là phản ứng tại chỗ, nhiễm trùng sau đốt hiếm, thường từ ngày 5 với sưng nóng đỏ đau tăng (QĐ 3610/2015). Tránh dùng kháng sinh còn thừa (AWaRe 2022). Fluoroquinolon có hại tâm thần, gân, đường huyết (AWaRe 2022) và kéo dài QT (nhãn FDA)."
+    },
+    {
+     "t": "Bắt đầu sertralin 25 mg mỗi sáng 7 ngày rồi 50 mg/ngày (hoặc escitalopram 5 mg rồi 10 mg)",
+     "v": "c",
+     "n": "SSRI đầu tay (mhGAP 2023 ANX1; NICE CG113 1.3.25; WFSBP 2022 Bảng 9). Khởi nửa liều hoặc ít hơn ở người Đông Á (WFSBP 2022 tr. 86), tăng chậm (NICE 1.3.27). Sertralin không thuộc chú thích QT của WFSBP Bảng 7; escitalopram dùng được khi đã ngừng ciprofloxacin, ECG bình thường. Mốc 7 ngày không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Báo trước: vài ngày đầu có thể bồn chồn, buồn nôn hơn; thuốc 4–12 tuần mới đủ tác dụng; không tự ngưng; có ý nghĩ tự hại phải báo ngay",
+     "v": "c",
+     "n": "NICE CG113 1.3.23, 1.3.30; Canada 2014 (4–12 tuần). Dưới 30 tuổi: cảnh báo ý nghĩ tự sát, gặp trong 1 tuần, theo dõi hằng tuần tháng đầu (NICE 1.2.30; mhGAP 2023 ANX1)."
+    },
+    {
+     "t": "Can thiệp tâm lý ngắn tự học có hướng dẫn: tài liệu in, tập thở chậm, thư giãn, vận động, tập quay lại bếp và đường đèo từng nấc",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2–ANX5 (CBT ngắn, tự học, thư giãn, vận động); Canada 2014: khuyến khích tập đối mặt để giảm né tránh. Hợp với người không đến được hằng tuần."
+    },
+    {
+     "t": "Kế hoạch theo dõi gần nhà: y sĩ trạm xã gặp trực tiếp trong tuần đầu, gọi điện ngày 14, 21; tái khám tại phòng khám tuần 4, trước khi hết thuốc; cấp đủ thuốc 4 tuần, giấy dặn kèm số điện thoại",
+     "v": "c",
+     "n": "NICE CG113 1.3.41: xem lại trong 2 tuần, rồi tuần 4, 6, 12; 1.2.30: dưới 30 tuổi gặp trong 1 tuần, theo dõi nguy cơ hằng tuần tháng đầu. Nhờ trạm và gọi điện là cách thích ứng cho người ở xa."
+    },
+    {
+     "t": "Giảm chè đặc, bỏ nước tăng lực, hạn chế rượu, khuyên bỏ thuốc lá",
+     "v": "c",
+     "n": "Cơn hoảng sợ có thể liên quan caffeine và chất kích thích (Canada 2014, mục rối loạn hoảng sợ)."
+    },
+    {
+     "t": "Dặn dấu hiệu phản vệ nếu bị ong đốt lại và đi cấp cứu ngay; dọn tổ ong quanh kho củi phải nhờ người có chuyên môn",
+     "v": "c",
+     "n": "Phản vệ xuất hiện vài giây đến vài giờ: mề đay, phù, khó thở, nôn, ngất (TT 51/2017 Phụ lục I); không chọc phá tổ ong (QĐ 3610/2015)."
+    },
+    {
+     "t": "Được anh đồng ý thì giải thích cho vợ: cơn là thật, chữa được; dặn gia đình không ép cạo gió, cúng bái thay thuốc",
+     "v": "c",
+     "n": "Gia đình là người thúc anh đi khám và là người ở cạnh khi lên cơn (giao tiếp, không cần nguồn)."
+    },
+    {
+     "t": "Chỉ dùng SSRI, hoặc chỉ tâm lý trị liệu ngắn",
+     "v": "a",
+     "n": "Có bằng chứng cho từng cách. Canada 2014 (phần rối loạn hoảng sợ) thấy phối hợp hơn đơn trị và mhGAP 2023 ANX1 khuyên kèm tâm lý khi đủ nguồn lực; WFSBP 2022 Bảng 9 không thấy phối hợp hơn thuốc đơn thuần."
+    },
+    {
+     "t": "Thêm benzodiazepin liều thấp tối đa 3–7 ngày khi cơn quá nặng",
+     "v": "a",
+     "n": "mhGAP 2023 ANX6 không khuyến cáo, chỉ cân nhắc 3–7 ngày khi cấp cứu; NICE CG113 1.3.20 không kê; WFSBP 2022 Bảng 9 và Canada 2014 cho ghép ngắn lúc khởi SSRI. Thận trọng vì anh uống rượu, đi xe đèo."
+    },
+    {
+     "t": "Kê benzodiazepin uống đều hằng ngày, cấp cả tháng cho đỡ phải đi lại",
+     "v": "w",
+     "n": "NICE CG113 1.3.20; mhGAP 2023 ANX6 (khuyến cáo mạnh)."
+    },
+    {
+     "t": "Cho kháng histamin an thần hoặc thuốc chống loạn thần để “giải dị ứng” và ngủ",
+     "v": "w",
+     "n": "NICE CG113 1.3.21: không kê cho rối loạn hoảng sợ. QĐ 2058/2020 Bài 22 nêu hydroxyzin cho lo âu lan tỏa, không phải hoảng sợ."
+    },
+    {
+     "t": "Kê propranolol chữa cơn",
+     "v": "w",
+     "n": "Không hiệu quả trong rối loạn hoảng sợ (WFSBP 2022 Bảng 9; Canada 2014: không khuyến cáo)."
+    },
+    {
+     "t": "Truyền dịch, tiêm corticoid “giải độc nọc ong”",
+     "v": "w",
+     "n": "Prednisolon trong QĐ 3610 là để giảm phù, giảm dần trong 3–5 ngày; bài niệu khi tụt HA hoặc > 10 nốt (QĐ 3610/2015). Không áp dụng sau 6 tuần."
+    },
+    {
+     "t": "Để anh uống nốt kháng sinh cho đủ liều",
+     "v": "w",
+     "n": "Không có ổ nhiễm khuẩn; thêm nguy cơ kích động, QT, gân (AWaRe 2022; nhãn FDA)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ, biểu hiện không điển hình, có cơn ban đêm",
+     "Kèm hành vi né tránh (bếp, kho củi, đường đèo), chưa đủ để kết luận ám ảnh sợ khoảng trống",
+     "Khởi phát quanh sự kiện ong đốt; không phải phản vệ, không còn nhiễm độc nọc",
+     "Đang tự dùng ciprofloxacin không chỉ định; chè đặc, nước tăng lực"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: tả một cơn từ đầu đến cuối → mốc ong đốt và cơn đầu (mấy phút, có mề đay, khó thở rít, tụt HA không) → cơn sau và cơn đêm → gắng sức, kiểu tim nhanh → thuốc tự mua, chè, rượu → cường giáp → đang tránh gì, sợ gì → khí sắc, ý nghĩ tự sát → ai bảo đi khám.",
+     "Vì sao vẫn là rối loạn hoảng sợ dù anh chỉ kể nóng, tê, choáng và né chữ “sợ”: cần ≥ 4 triệu chứng lên đỉnh trong vài phút (Canada 2014 Bảng 11). Anh có tim đập, run, hụt hơi, buồn nôn, choáng, nóng, tê, giải thể nhân cách, sợ mất kiểm soát. Cơn đêm và đợt ít triệu chứng đều gặp trong bệnh (ICD-11 CDDR 2024, 6B01).",
+     "Cái suýt làm lạc hướng: ong đốt ngay trước cơn đầu (nghĩ phản vệ, nọc độc), cách gọi “trúng gió” (ICD-11 nêu riêng ở người Việt), sụt cân và nóng ở bếp (cường giáp), trẻ khỏe nên dễ cho là “yếu bóng vía”.",
+     "Phản vệ: cần da niêm kèm hô hấp hoặc tụt HA, hoặc ≥ 2/4 nhóm biểu hiện, trong vài giây đến vài giờ sau tiếp xúc (TT 51/2017 Phụ lục I). Cơn đầu chỉ có hụt hơi chủ quan, SpO₂ 99%, HA 134/84; cơn đêm nhiều tuần sau càng không phù hợp.",
+     "Khám và cận lâm sàng: khám bình thường; ECG, TSH/FT4, đường huyết đủ để loại các bệnh cơ thể chính. Không có X-quang không ảnh hưởng: không có triệu chứng phổi, SpO₂ 98%, phổi nghe bình thường.",
+     "HEART: bệnh sử 0, ECG 0, tuổi 0, yếu tố nguy cơ 1 (hút thuốc), troponin 0 = 1 điểm; nhóm 0–3 có MACE 6 tuần 1,7% (Backus 2013). Thang được kiểm định ở người đau ngực tại cấp cứu, ở đây chỉ hỗ trợ."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về có kế hoạch: không có dấu cấp cứu, không ý nghĩ tự sát, bệnh điều trị được ở tuyến đầu (mhGAP 2023 ANX1–ANX6). Ở xa nên làm trọn trong một lần: xét nghiệm, giải thích, thuốc, tài liệu, lịch gọi, giấy gửi trạm.",
+     "Chọn sertralin liều khởi đầu thấp: đầu tay, liều đích 50–200 mg (WFSBP 2022 Bảng 7; cùng khoảng liều QĐ 2058/2020 Bài 22 nêu cho lo âu lan tỏa); người bệnh hoảng sợ dễ bỏ thuốc vì bồn chồn lúc đầu (WFSBP 2022 tr. 86).",
+     "Kháng sinh không rõ phải truy ra tên: ciprofloxacin liên quan kéo dài QT và ức chế chuyển hóa caffeine (nhãn FDA), có thể gây bồn chồn, kích động (AWaRe 2022). Ngừng trước khi khởi SSRI; làm ECG đo QTc.",
+     "Benzodiazepin: các nguồn khác nhau (mhGAP, NICE không dùng; WFSBP, Canada cho ghép ngắn). Với người uống rượu, đi đèo, ở xa thì nên không kê.",
+     "Lý do thật (gia đình ép, sợ mất việc) quyết định việc tuân thủ: thống nhất với anh và vợ một mục tiêu cụ thể là đứng được bếp chính và tự đi qua đèo."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "25 mg (nửa viên) × 1 lần/ngày trong 7 ngày, sau đó 50 mg (1 viên) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn",
+      "so_ngay": "28 ngày (25 viên, đủ đến tái khám tuần 4); duy trì ít nhất 6 tháng nếu đáp ứng",
+      "ghi_chu": "Đầu tay (mhGAP 2023 ANX1; NICE CG113 1.3.25); khởi nửa liều (WFSBP 2022 tr. 86); đích 50–200 mg (WFSBP Bảng 7); duy trì ≥ 6 tháng (NICE 1.3.27; mhGAP) hoặc 6–12 tháng sau thuyên giảm (WFSBP tr. 86) hoặc 12–24 tháng (Canada 2014). Thay thế: escitalopram 5 → 10 mg."
+     }
+    ],
+    "dan_do": [
+     "Ngừng hẳn kháng sinh trong túi. Lần sau mua thuốc phải giữ vỏ có tên.",
+     "Khi lên cơn: ngồi xuống chỗ an toàn (xa bếp lửa, dừng xe), thở chậm; cơn lên đỉnh rồi tự hạ trong ít phút (ICD-11 CDDR 2024).",
+     "Uống sertralin mỗi sáng, kể cả ngày không có cơn; 4–12 tuần mới đủ tác dụng (Canada 2014).",
+     "Gọi ngay hoặc ra trạm nếu buồn chán tăng, bồn chồn không chịu nổi, hay có ý nghĩ làm hại mình (NICE CG113 1.2.30).",
+     "Gọi thẳng 115 nếu đau ngực kiểu tim: khi gắng sức, kéo dài, kèm vã mồ hôi, khó thở (ESC 2023 ACS mục 4.1.4). Tim đập nhanh bật lên rồi tắt đột ngột thì đến cơ sở y tế ghi ECG ngay trong cơn (ESC 2019 SVT mục 8). Bị ong đốt rồi mề đay, khó thở, choáng hay ngất thì cấp cứu ngay (TT 51/2017 Phụ lục I).",
+     "Lịch: y sĩ trạm gặp ngày 7; phòng khám gọi ngày 14, 21; tái khám tuần 4, mang vỉ thuốc và sổ ghi cơn (NICE CG113 1.2.30, 1.3.41)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Anh Thuận, 28 tuổi, rối loạn hoảng sợ, điều trị 8 tuần. Y sĩ trạm đã gặp tuần 1, phòng khám gọi tuần 2 và 3. Tuần 4 anh không xuống được; phòng khám gọi điện, tăng sertralin lên 100 mg, vợ xuống lấy thuốc. Hôm nay vợ và anh trai đưa xuống vì “không đỡ”. Sinh hiệu: mạch 96 l/p, HA 128/82 mmHg, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh về với đơn cũ, hẹn một tháng. Điều anh chưa tự nói ra không ai theo dõi, anh tiếp tục ở nhà và uống mỗi tối. Người rối loạn lo âu có nguy cơ tự sát tăng kể cả khi không kèm trầm cảm, kèm rối loạn khí sắc thì tăng rõ (Canada 2014), và đường đèo khiến gia đình khó đưa đi kịp. Anh đã qua hai can thiệp mà còn triệu chứng đáng kể, đúng mốc chuyển (NICE CG113 1.3.35).",
+    "theo_doi": "Giữ anh lại phòng khám vài giờ rồi cho về không giải quyết được gì: phòng khám không có bác sĩ tâm thần, vài giờ không đủ đánh giá nguy cơ hay đổi điều trị. Anh về nhà với cùng phác đồ, không được đánh giá lại toàn diện và lập kế hoạch nguy cơ ở chuyên khoa (NICE CG113 1.3.35, 1.3.36).",
+    "cap_cuu": "Đưa anh đi cấp cứu ngay trong đêm khi anh không có ý định hay kế hoạch là quá mức: chuyển khẩn dành cho nguy cơ tức thì (NICE NG222 1.2.9). Anh dễ nghĩ mình bị “đưa vào trại”, từ đó giấu ý nghĩ của mình và bỏ điều trị. Nếu xuất hiện ý định, kế hoạch hoặc không cam kết an toàn được thì mới đi ngay.",
+    "nhap_vien": "Cho anh nằm lại giường lưu để truyền dịch, ngủ cho khỏe: phòng khám không có chuyên khoa tâm thần nên không điều trị được thêm gì, anh càng tin bệnh ở thân thể. Cái anh cần là chuyên khoa đánh giá lại khí sắc, rượu, nguy cơ và điều trị (NICE CG113 1.3.36; NICE NG222 1.2.12)."
+   },
+   "loi_mo": "Bác sĩ ơi, em uống đủ mà chẳng đỡ. Cơn vẫn thế, giờ em nghỉ bếp rồi. Hay tại thuốc không đúng? Đường xuống xa quá, bác sĩ đổi thuốc khác mạnh hơn cho em mang về.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "128/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cơn không giảm, tuần này 4 cơn. Nghỉ việc ở bếp 2 tuần nay. Muốn đổi thuốc mạnh hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đáp ứng, mất chức năng"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Đếm vỉ khớp: uống đủ, quên 2 lần. Đã lên 100 mg được 4 tuần. Buồn nôn vài ngày đầu rồi hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ tốt, liều 100 mg mới 4 tuần"
+    },
+    {
+     "id": "cbt",
+     "noi_dung": "Có tờ hướng dẫn, tập thở được hơn một tuần rồi bỏ, chưa tập đối mặt lần nào. Sóng yếu nên các cuộc gọi hay đứt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Can thiệp tâm lý thực tế chưa làm được"
+    },
+    {
+     "id": "con_moi",
+     "noi_dung": "Cơn vẫn kiểu cũ, không do gắng sức, không ngất, không đau ngực kiểu mới. Không bị ong đốt thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu bệnh cơ thể mới"
+    },
+    {
+     "id": "ne_tranh",
+     "noi_dung": "Không ra khỏi nhà một mình, không ngồi xe qua đèo nếu không có người nhà. Chủ homestay đã thuê bếp khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Né tránh lan rộng, ảnh hưởng nặng"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Khoảng 3 tuần nay tối nào cũng uống 3–4 chén to rượu ngô (chừng 3–4 đơn vị) mới ngủ được, tháng một hai lần có cỗ thì từ 6 đơn vị trở lên. Sáng không run, không vã mồ hôi, không uống sáng. Chấm AUDIT-C được 7 điểm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi ngủ ra sao, làm gì cho ngủ được, uống bao nhiêu chén. Hỏi “có uống rượu không” thì nói “thỉnh thoảng”.",
+     "k": 1,
+     "y": "Uống rượu nguy cơ mới tăng"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Hơn 2 tuần nay buồn, chán, không muốn chơi với con, thấy mình vô dụng vì không nuôi được vợ con, ăn kém, 3 giờ sáng đã thức.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi khí sắc, hứng thú, cảm nghĩ về bản thân.",
+     "k": 1,
+     "y": "Triệu chứng trầm cảm mới"
+    },
+    {
+     "id": "y_nghi",
+     "noi_dung": "Mấy lần nghĩ “giá ngủ luôn đừng dậy cho vợ con đỡ khổ”. Không định làm gì, không có kế hoạch, chưa từng tự làm hại mình. Nghĩ đến con thì thôi. Chịu để vợ biết và đi tỉnh khám.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi được hỏi riêng, hỏi thẳng về ý nghĩ không muốn sống, không phán xét.",
+     "k": 1,
+     "y": "Ý nghĩ chết thụ động, chưa có ý định"
+    },
+    {
+     "id": "hung_phan",
+     "noi_dung": "Chưa từng có đợt phấn chấn, ít ngủ mà không mệt, tiêu pha quá tay.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Sàng lọc hưng cảm"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống lại kháng sinh, không thuốc ngủ, không lá. Chè còn 1–2 ấm mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không thêm thuốc"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Anh trai nhận đưa lên tỉnh. Anh sợ bị “đưa vào trại tâm thần” rồi cả bản biết. Mẹ vẫn muốn mời thầy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rào cản chuyển tuyến và nguồn hỗ trợ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, mắt trũng nhẹ, người thoảng mùi thuốc lá. Cân 61 kg.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Râu không cạo, ngồi cúi, nói chậm. Khí sắc trầm, lo. Không hoang tưởng, không ảo giác. Có ý nghĩ chết thụ động, không ý định, không kế hoạch. Nhận thức đủ, đồng ý đi khám chuyên khoa khi được giải thích.",
+     "k": 1,
+     "hien": "Râu không cạo, ngồi cúi, nói nhỏ và chậm, ít nhìn bác sĩ."
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ, không ran. Nhịp thở 18 l/p.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, thông khí đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không lồi mắt.",
+     "k": 0
+    },
+    "run_nghi": {
+     "a": "Không run khi nghỉ và khi giơ tay. Không vã mồ hôi, không kích thích.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu khu trú, không tăng phản xạ, không rung giật.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 94 l/p, PR 150 ms, QTc 422 ms, không ST–T bất thường.",
+     "n": "Không bắt buộc. Có ích để gửi kèm phiếu chuyển khi tuyến trên có thể đổi thuốc (chú thích QT, WFSBP 2022 Bảng 7)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 38 · ALT 34 U/L.",
+     "n": "Uống rượu hằng tối; không trì hoãn chuyển để chờ kết quả."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Không cần lặp lại.",
+     "n": "TSH, FT4 bình thường 8 tuần trước, không có triệu chứng mới gợi ý."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Không cần làm.",
+     "n": "Không đau ngực kiểu mới."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không cần làm.",
+     "n": "Không đổi quyết định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ chưa đáp ứng, né tránh lan rộng (cần đánh giá ám ảnh sợ khoảng trống)",
+     "ok": 1,
+     "n": "Cơn cùng kiểu, không có dữ kiện bệnh cơ thể mới. Né ra khỏi nhà, đi xe; kèm ám ảnh sợ khoảng trống thì nặng và tiên lượng xấu hơn (ICD-11 CDDR 2024)."
+    },
+    {
+     "t": "Triệu chứng trầm cảm mới, có ý nghĩ chết thụ động (cần chuyên khoa đánh giá giai đoạn trầm cảm)",
+     "ok": 1,
+     "n": "Buồn, mất hứng thú, tự ti, mất ngủ cuối đêm hơn 2 tuần. Phải hỏi trực tiếp ý nghĩ và ý định tự sát (NICE NG222 1.2.8)."
+    },
+    {
+     "t": "Uống rượu nguy cơ (AUDIT-C 7), chưa đủ dữ kiện kết luận rối loạn sử dụng rượu",
+     "ok": 1,
+     "n": "AUDIT-C 5–7 là nguy cơ trung bình cho rối loạn sử dụng rượu (Canada 2023, Box 1). Chưa có dấu hiệu cai."
+    },
+    {
+     "t": "Chẩn đoán ban đầu sai (cường giáp, loạn nhịp, hội chứng vành)",
+     "n": "Kiểu cơn không đổi, không gắng sức, không ngất; ECG, TSH trước đó bình thường; mạch 96 lúc đang lo."
+    },
+    {
+     "t": "Thất bại thuốc hoàn toàn",
+     "n": "Mới 4 tuần ở 100 mg, tổng 8 tuần; đổi nhóm khi không cải thiện sau 12 tuần (NICE CG113 1.3.28). Đang có rượu, chưa có CBT thực chất."
+    },
+    {
+     "t": "Rối loạn lưỡng cực",
+     "n": "Không có tiền sử giai đoạn khí sắc tăng (NICE NG222 1.2.7 nhắc phải hỏi)."
+    },
+    {
+     "t": "Kích động do sertraline",
+     "n": "Không bồn chồn tăng sau lên liều; ý nghĩ xuất hiện cùng mất việc và uống rượu. Vẫn phải theo dõi sát vì dưới 30 tuổi (NICE CG113 1.2.30)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng, thẳng về ý nghĩ tự sát, ý định, kế hoạch, lần làm hại mình trước đây và điều giữ anh lại",
+     "v": "c",
+     "n": "NICE NG222 1.2.8; Canada 2014 (đánh giá nguy cơ ở người rối loạn lo âu). Hỏi thẳng và ghi nguyên văn."
+    },
+    {
+     "t": "Chuyển khám chuyên khoa tâm thần tuyến tỉnh trong vài ngày tới, gọi báo trước và hẹn được ngày",
+     "v": "c",
+     "n": "NICE CG113 1.3.35: sau hai can thiệp mà còn triệu chứng đáng kể thì chuyển chuyên khoa; thêm ý nghĩ chết, triệu chứng trầm cảm, rượu (NICE NG222 1.2.12; Canada 2014). Mốc “vài ngày” là quyết định lâm sàng, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Lập kế hoạch an toàn viết tay: dấu hiệu báo trước, việc tự làm, người gọi, số trạm y tế và 115; vợ và anh trai cùng giữ, cất những thứ có thể gây hại",
+     "v": "c",
+     "n": "mhGAP 2023 (SUI1: can thiệp kiểu kế hoạch an toàn kèm theo dõi, khuyến cáo có điều kiện); NICE NG222 1.2.11: dặn gia đình theo dõi thay đổi khí sắc."
+    },
+    {
+     "t": "Đi cấp cứu ngay nếu xuất hiện ý định, kế hoạch, hành vi tự hại hoặc gia đình không giữ an toàn được",
+     "v": "c",
+     "n": "NICE NG222 1.2.9: nguy cơ tức thì thì chuyển khẩn."
+    },
+    {
+     "t": "Tiếp tục sertralin 100 mg, không ngưng đột ngột, không tự tăng; vợ giữ thuốc, cấp 14 ngày",
+     "v": "c",
+     "n": "Không ngưng đột ngột (NICE CG113 1.3.30). Không bỏ thuốc chống trầm cảm vì nguy cơ tự sát; hạn chế lượng thuốc giữ trong nhà (NICE NG222 1.2.12)."
+    },
+    {
+     "t": "Nói chuyện về rượu không phán xét, thống nhất giảm và ngừng uống để ngủ; chuyên khoa đánh giá rối loạn sử dụng rượu",
+     "v": "c",
+     "n": "Canada 2023 KC 4 (tư vấn ngắn cho người sàng lọc dương tính uống nguy cơ cao). Nếu chẩn đoán rối loạn sử dụng rượu, KC 13 không khuyến cáo SSRI cho lo âu kèm theo, trừ người đã có lợi rõ thì tiếp tục kèm theo dõi sát."
+    },
+    {
+     "t": "Viết phiếu chuyển: diễn biến, liều và ngày dùng, ECG, TSH, AUDIT-C, nguyên văn ý nghĩ, kế hoạch an toàn",
+     "v": "c",
+     "n": "Chuyên khoa cần đánh giá lại điều trị trước đó, chất dùng, chức năng, nguy cơ (NICE CG113 1.3.36, 1.3.39)."
+    },
+    {
+     "t": "Giải thích cho anh và người nhà, nhắn cả mẹ: đi chuyên khoa không phải “vào trại”; mục đích là CBT có người hướng dẫn và chỉnh thuốc",
+     "v": "c",
+     "n": "Gỡ rào cản để anh thực sự đi; CBT tại nhà nếu đi lại khó là một lựa chọn ở tuyến chuyên khoa (NICE CG113 1.3.38)."
+    },
+    {
+     "t": "Đổi sang SSRI khác hoặc venlafaxin, thêm thuốc ngay tại phòng khám",
+     "v": "w",
+     "n": "Chưa đủ 12 tuần ở liều tối ưu (NICE CG113 1.3.28); đổi thuốc lúc có ý nghĩ chết và không theo dõi sát được là rủi ro."
+    },
+    {
+     "t": "Kê benzodiazepin hoặc thuốc ngủ cho ngủ được, mang về cả tháng",
+     "v": "w",
+     "n": "Đang uống rượu hằng tối và có ý nghĩ chết; NICE CG113 1.3.20, mhGAP 2023 ANX6. WFSBP 2022 Bảng 9 chỉ nêu cho ca kháng trị không có tiền sử rối loạn dùng chất hoặc một số tình huống riêng (có cả người có ý tưởng tự sát), không phải để cấp cả tháng mang về khi đang uống rượu."
+    },
+    {
+     "t": "Kê amitriptylin cho ngủ",
+     "v": "w",
+     "n": "Thuốc ba vòng có nguy cơ cao nhất khi uống quá liều (NICE CG113 1.3.22)."
+    },
+    {
+     "t": "Hẹn lại 4 tuần, động viên tập thở tiếp, chưa chuyển",
+     "v": "w",
+     "n": "Bỏ sót ý nghĩ chết, trầm cảm và rượu; quá mốc chuyển (NICE CG113 1.3.35)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ chưa đáp ứng, né tránh lan rộng, mất việc",
+     "Triệu chứng trầm cảm mới; ý nghĩ chết thụ động, chưa có ý định, kế hoạch",
+     "Uống rượu nguy cơ để ngủ (AUDIT-C 7)",
+     "Lý do chuyển: không đủ đáp ứng sau hai can thiệp, có nguy cơ tự sát, bệnh kèm, ở xa khó theo dõi"
+    ],
+    "phan_tich_chan_doan": [
+     "Gặp “không đỡ” thì đi hết quy trình thất bại điều trị trước khi đổi thuốc: chẩn đoán còn đúng không → có uống thuốc không → liều và thời gian đủ chưa → CBT có làm không → có chất duy trì (rượu, chè) → có bệnh kèm, biến chứng (trầm cảm, né tránh, tự sát).",
+     "Chẩn đoán đích không đổi: cơn cùng kiểu, không gắng sức, không dấu thực thể; không cần làm lại toàn bộ xét nghiệm.",
+     "Thuốc: tuân thủ tốt nhưng 100 mg mới 4 tuần, chưa tới mốc 12 tuần để gọi là thất bại (NICE CG113 1.3.28, 1.3.42). Phần thiếu là CBT: chỉ tập thở hơn một tuần.",
+     "Ba điều mới chỉ lộ khi hỏi: rượu mỗi tối, triệu chứng trầm cảm, ý nghĩ chết. Câu hỏi nên dùng: “Có lúc nào anh thấy không muốn sống nữa, hay nghĩ đến chuyện tự làm hại mình không?” Hỏi như vậy, riêng tư, rồi hỏi ý định và kế hoạch.",
+     "Bệnh kèm trầm cảm và rượu làm diễn tiến lâu dài xấu hơn (ICD-11 CDDR 2024, 6B01)."
+    ],
+    "phan_tich_xu_tri": [
+     "Vì sao chuyển lúc này dù chưa đủ 12 tuần: quyết định chuyển dựa trên nguy cơ và mức ảnh hưởng, không chỉ thời gian thuốc. Đã có hai can thiệp (thuốc, tự học) mà còn triệu chứng nặng (NICE CG113 1.3.35), thêm ý nghĩ chết, trầm cảm, rượu; ở xa nên không theo dõi hằng tuần trực tiếp được.",
+     "Không phải cấp cứu vì không có ý định, kế hoạch hay hành vi, có gia đình ở cạnh (NICE NG222 1.2.8–1.2.9). Mốc đổi sang cấp cứu phải nói rõ cho cả nhà.",
+     "Chuẩn bị chuyển: gọi báo trước, hẹn ngày, phiếu chuyển theo SBAR (tình huống, bệnh sử, đánh giá, đề nghị), anh trai đưa đi, không để anh tự chạy xe qua đèo.",
+     "Giữ sertralin, không thêm thuốc ngủ; rượu và thuốc an thần đều ức chế thần kinh. Đổi thuốc hay phối hợp để chuyên khoa quyết sau khi đánh giá (NICE CG113 1.3.36, 1.3.38)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "50 mg/viên",
+      "lieu": "100 mg (2 viên) × 1 lần/ngày, giữ nguyên",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn",
+      "so_ngay": "14 ngày (28 viên), vợ giữ; chuyên khoa quyết định tiếp",
+      "ghi_chu": "Liều trong khoảng 50–200 mg (WFSBP 2022 Bảng 7); không ngưng đột ngột (NICE CG113 1.3.30); giới hạn lượng thuốc khi có nguy cơ (NICE NG222 1.2.12). Không kê thêm thuốc ngủ."
+     }
+    ],
+    "dan_do": [
+     "Đi khám chuyên khoa đúng ngày hẹn, có anh trai đi cùng; mang phiếu chuyển, vỉ thuốc, sổ ghi cơn.",
+     "Vợ giữ thuốc, cất những thứ có thể gây hại, không để anh ở một mình lâu trong vài ngày tới (NICE NG222 1.2.11, 1.2.12).",
+     "Gọi 115 hoặc đưa đến bệnh viện ngay nếu anh nói muốn chết, có kế hoạch, chuẩn bị phương tiện, hay đột ngột kích động (NICE NG222 1.2.9).",
+     "Ngừng uống rượu để ngủ; nếu ngừng mà run, vã mồ hôi, ảo giác, co giật thì đi cấp cứu: đó là dấu hiệu cai (Canada 2023, câu hỏi sàng lọc cai), cai nặng không được theo dõi có thể nguy hiểm tính mạng (Canada 2023, KC 5).",
+     "Tuần này trạm y tế xã đến nhà hoặc gọi; phòng khám gọi lại ngay sau ngày khám chuyên khoa."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba ngày sau, anh trai đưa Thuận lên bệnh viện tâm thần tỉnh. Chuyên khoa xác nhận rối loạn hoảng sợ kèm ám ảnh sợ khoảng trống và một giai đoạn trầm cảm mức vừa, không phải nhập viện; chỉnh điều trị, sắp xếp trị liệu nhận thức hành vi qua gọi video có chuyên viên, hẹn phối hợp với trạm xã. Sau 3 tháng anh không còn nghĩ đến cái chết, cơn còn 1–2 lần mỗi tháng, tự đi xe qua đèo được và xin lại việc ở một bếp gần nhà; rượu chỉ còn vào dịp cỗ. Chuyển đúng lúc, trước khi ý nghĩ thành ý định.",
+ "nhieu": [
+  "Ong đốt ngay trước cơn đầu và niềm tin “nọc còn trong máu”, “trúng gió”, vết cạo gió trên lưng.",
+  "Sụt 2 kg, nóng, vã mồ hôi ở bếp: giống cường giáp, nhưng do ăn kém và môi trường; TSH bình thường.",
+  "Túi kháng sinh không nhãn: không phải nguyên nhân khởi đầu cơn nhưng phải truy tên và ngừng.",
+  "Lượt 2, anh chỉ xin “thuốc mạnh hơn”; rượu, khí sắc và ý nghĩ chết phải hỏi mới ra."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: khi người bệnh tả nóng, tê, buồn nôn, lâng lâng mà không nói “sợ”, vẫn hỏi đỉnh cơn, cơn đêm, cơn bất chợt và hành vi né tránh.",
+  "Cơn khởi sau côn trùng đốt phải soi lại cơn đầu theo tiêu chuẩn phản vệ, rồi nhìn xem cơn sau có cần dị nguyên không.",
+  "Kháng sinh “không rõ” phải truy ra tên: nó đổi việc chọn thuốc, chọn xét nghiệm (QT) và lời dặn.",
+  "Ở xa: làm trọn gói trong một lần, theo dõi qua điện thoại và trạm, hạ ngưỡng chuyển khi có nguy cơ.",
+  "“Không đỡ” là lúc hỏi lại chẩn đoán, tuân thủ, liều, thời gian, chất dùng và nguy cơ tự sát, không phải lúc đổi thuốc ngay."
+ ],
+ "diem_nho": [
+  "Cơn hoảng sợ: lên đỉnh trong vài phút, ≥ 4/13 triệu chứng; rối loạn khi có cơn bất chợt tái diễn và ≥ 1 tháng lo hoặc đổi hành vi (Canada 2014 Bảng 11, 12).",
+  "SSRI khởi liều thấp (nửa liều ở người Đông Á, WFSBP 2022), đủ 4–12 tuần; dưới 30 tuổi theo dõi hằng tuần tháng đầu (NICE CG113 1.2.30).",
+  "Không kê benzodiazepin dài ngày (NICE CG113 1.3.20; mhGAP 2023 ANX6).",
+  "Hai can thiệp mà còn triệu chứng đáng kể: chuyển chuyên khoa (NICE CG113 1.3.35).",
+  "Người rối loạn lo âu nào cũng cần hỏi thẳng ý nghĩ tự sát (Canada 2014)."
+ ],
+ "nguon": [
+  "NICE CG113 – Generalised anxiety disorder and panic disorder in adults (2011, cập nhật 2020) – TL-0598 – mục 1.2.30, 1.3.6–1.3.43.",
+  "WHO mhGAP guideline 2023 – TL-0573 – ANX1–ANX6, SUI1.",
+  "WFSBP 2022, Part I (World J Biol Psychiatry 2022;24:79-117) – TL-0587 – Bảng 7, Bảng 9, mục Duration và Dosing (tr. 86–87).",
+  "Canadian anxiety guidelines 2014 (Katzman) – TL-0596 – nguyên tắc chẩn đoán, Bảng 7, 11, 12, phần rối loạn hoảng sợ.",
+  "WHO ICD-11 CDDR 2024 – TL-0571 – 6B01 Panic disorder.",
+  "NICE NG222 Depression in adults 2022 – TL-0585 – mục 1.2.7–1.2.12.",
+  "Canadian guideline for high-risk drinking and AUD (CMAJ 2023) – TL-0579 – Box 1, KC 4, 5, 13.",
+  "BYT, QĐ 2058/QĐ-BYT 2020, một số rối loạn tâm thần thường gặp – Bài 22 (rối loạn lo âu lan tỏa; không có bài riêng cho rối loạn hoảng sợ).",
+  "BYT, Thông tư 51/2017/TT-BYT (phản vệ) – TL-0014 – Điều 2, Phụ lục I.",
+  "BYT, QĐ 3610/QĐ-BYT 2015, Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – bài Ong đốt.",
+  "ESC 2023 ACS – TL-0069 – Hình 5, mục 4.1.4. ESC 2019 SVT – TL-0687 – mục 7, 8, 9.",
+  "ATA 2016 cường giáp – TL-0324 – mục B2.",
+  "HEART: Backus 2013 (Int J Cardiol 168:2153) – TL-0110.",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – chú thích fluoroquinolon, thông điệp cho người bệnh.",
+  "Nguồn bổ sung tự tìm: nhãn thuốc ciprofloxacin viên (FDA, DailyMed) – mục cảnh báo QT, tâm thần và tương tác caffeine – https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58388197-82f4-0953-e063-6294a90ac52a ; nhãn CIPRO (FDA 2016), mục 5.11 – https://www.accessdata.fda.gov/drugsatfda_docs/Label/2016/019537s086lbl.pdf"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-25). Đã đọc: TL-0598 mục 1.2.30–1.3.45; TL-0573 ANX1–ANX7, SUI1; TL-0587 Bảng 7, 9, tr. 86–87; TL-0596 Bảng 7, 11, 12, phần hoảng sợ; TL-0571 6B01; TL-0585 1.2.7–1.2.12; TL-0579 Box 1, KC 4, 5, 13; QĐ 2058 Bài 22; TL-0014; TL-0035 Ong đốt; TL-0018; TL-0069; TL-0687; TL-0324; TL-0110.",
+  "Không có trong tài liệu đã tải: mốc 7 ngày tăng liều sertralin; thời hạn cụ thể cho chuyển chuyên khoa khi có ý nghĩ chết thụ động; ngưỡng QTc trước khi dùng SSRI; bài riêng rối loạn hoảng sợ trong QĐ 2058.",
+  "Cảnh báo QT (nhãn CIPRO, accessdata.fda.gov) và tâm thần, caffeine (nhãn ciprofloxacin, DailyMed) đọc qua công cụ tải trang, chỉ xem được từng đoạn ngắn.",
+  "Các điểm nguồn khác nhau đã ghi cả hai cách: benzodiazepin ghép ngắn hạn (a); SSRI và/hoặc CBT (đơn trị a); phối hợp CBT với thuốc; thời gian duy trì SSRI; SSRI ở người rối loạn sử dụng rượu."
+ ]
+}
