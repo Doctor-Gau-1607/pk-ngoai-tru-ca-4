@@ -1,0 +1,825 @@
+{
+ "ma_ca": "PK-0048",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – 2026-12-26",
+ "benh": "PK_roi_loan_kinh_nguyet",
+ "so_cai": {
+  "chuyen_khoa": "Phụ khoa - thai sớm",
+  "chan_doan_dich": "Rối loạn kinh nguyệt",
+  "chan_doan_phai_loai_tru": [
+   "Có thai",
+   "Bệnh tuyến giáp",
+   "PCOS",
+   "U xơ"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Xe ôm",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ"
+ },
+ "benh_nhan": {
+  "ten": "Trương Thị Kim Xuyến",
+  "tuoi": 36,
+  "gioi": "Nữ",
+  "nghe": "Chạy xe ôm công nghệ",
+  "can_nang": 64,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi 'chị Xuyến'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Người miền Tây lên thành phố chạy xe, nói thẳng, nhanh, sợ mất cuốc. Ít hiểu y khoa: gọi prednisolon là 'thuốc khớp', siêu âm đa nang là 'bị nang'.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: dè dặt, hay nói 'em đi ba chỗ rồi', trả lời cụt khi bị hỏi chung chung. Chịu kể kỹ khi bác sĩ xem giấy tờ cũ, nói rõ vì sao hỏi và không chê nơi khám trước.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a47e",
+   "toc": "#1f1714",
+   "kieuToc": "buoc",
+   "ao": "#4f7a5b",
+   "aoKieu": "phong",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Kinh nguyệt không đều, đợt này ra máu hơn một tuần chưa dứt; đã khám ba nơi",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am",
+   "xquang"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên xét nghiệm, siêu âm, X-quang. Còn que thử thai, que nước tiểu, đường huyết mao mạch, điện tim."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối thứ Hai, 19 giờ 30",
+   "tiep_don": "Nữ 36 tuổi, chạy xe ôm, đến sau cuốc cuối buổi chiều. Than kinh nguyệt không đều, đợt này ra máu chưa dứt. Phòng khám ngoài giờ: không có kỹ thuật viên xét nghiệm, siêu âm, X-quang.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị Xuyến bị chuyển đi ngay trong đêm dù mạch, huyết áp còn giữ khi đứng và chưa phải thay băng dồn dập. Không sai về an toàn nhưng chưa cần: chưa có dấu hiệu nặng thì bắt đầu cầm máu được và hẹn sản phụ khoa có kế hoạch (NICE NG88 mục 1.5.3, 1.5.6; QĐ 315/2015, Rong kinh rong huyết mục 3.2). Chị mất thu nhập và coi đây là thêm một lần bị đẩy đi.",
+    "nhap_vien": "Chị Xuyến được cho nằm viện theo dõi dù không rối loạn huyết động, chưa có dấu hiệu thiếu máu nặng cần truyền máu (QĐ 315/2015 mục 3.2.4). Hai con ở nhà không ai đón, mất cuốc xe, tốn kém; chị có thể ký về giữa đêm và không quay lại.",
+    "cap_cuu": "Chị Xuyến bị đặt đường truyền, tiêm thuốc cầm máu như cấp cứu trong khi mạch 88 và huyết áp không tụt khi đứng. Ra máu cấp cần can thiệp ngay là khi lượng máu nhiều tới mức phải ngăn mất thêm (FIGO 2018 mục 2); chị chưa ở mức đó. Chị thêm tốn kém mà câu hỏi vì sao ra máu vẫn còn nguyên."
+   },
+   "loi_mo": "Bác sĩ ơi, em đi ba chỗ rồi mà kinh cứ loạn hoài, đợt này ra cả chục ngày chưa dứt. Chắc tại bữa ăn ốc với bún mắm ngoài lề đường đó. Bác sĩ cho em thuốc gì uống một lần cho dứt đi.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "138/88",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dot_nay",
+     "noi_dung": "Đợt này ra máu 10 ngày rồi. Trước đó tắt gần 7 tuần, tự nhiên ra lại, hai ngày sau khi ăn ốc, bún mắm lề đường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ra máu kéo dài 10 ngày sau đợt trễ kinh"
+    },
+    {
+     "id": "tieu_chay",
+     "noi_dung": "Ăn xong em đi lỏng ba lần trong một ngày rồi hết. Không sốt, không ói.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "chu_ky",
+     "noi_dung": "Hồi trước đều lắm, 28–30 ngày, ra 4–5 ngày. Năm tháng nay loạn: khi 6 tuần, khi 2 tuần, có đợt ra tới mười mấy ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chu kỳ từng đều, mới rối loạn khoảng 5 tháng"
+    },
+    {
+     "id": "luong_mau",
+     "noi_dung": "Ngày thay 4–5 miếng, miếng nào cũng gần đầy, lâu lâu có cục nhỏ bằng đầu ngón tay. Chưa tới mức mỗi giờ một miếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng máu nhiều vừa, chưa ồ ạt"
+    },
+    {
+     "id": "choang",
+     "noi_dung": "Đứng lên lẹ thì hơi xây xẩm một chút rồi hết. Chưa té, chưa xỉu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chóng mặt nhẹ, chưa ngất"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Chỗ đầu cho thuốc cầm máu ba ngày. Chỗ hai siêu âm, nói bị nang, cho thuốc ngừa thai, em uống nửa vỉ nhức đầu nên bỏ. Chỗ ba hốt thuốc nam điều kinh một tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã khám 3 nơi, chưa nơi nào theo dõi tiếp"
+    },
+    {
+     "id": "sieu_am_cu",
+     "noi_dung": "Tờ siêu âm 3 tháng trước: tử cung kích thước bình thường, không thấy u xơ, nội mạc 9 mm, hai buồng trứng nhiều nang nhỏ, 'theo dõi đa nang'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Siêu âm cũ: không u xơ; nhãn 'đa nang' từ một lần siêu âm"
+    },
+    {
+     "id": "thuoc_khop",
+     "noi_dung": "Em đau lưng, đau gối do ngồi xe cả ngày nên mua 'thuốc khớp' ở tiệm gần bến: viên trắng, vỉ ghi Prednisolon 5 mg. Sáng 2 viên, tối 1 viên, gần 6 tháng nay. Uống vô hết đau, ăn ngon. Ba chỗ kia không ai hỏi nên em không nói.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'có bệnh gì, đang uống thuốc gì không' thì chị đáp 'có mỗi cái kinh'. Chỉ kể khi bác sĩ hỏi cụ thể thuốc đau nhức, thuốc mua ở tiệm, hoặc xin xem thuốc trong túi.",
+     "y": "Prednisolon 15 mg/ngày gần 6 tháng, tự mua"
+    },
+    {
+     "id": "tang_can",
+     "noi_dung": "Năm tháng lên 9 ký, mặt tròn ra, bụng to, nổi mụn lưng, va nhẹ cũng bầm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng cân, mặt tròn, mụn, dễ bầm"
+    },
+    {
+     "id": "mat_ngu",
+     "noi_dung": "Thiệt ra em muốn xin thuốc ngủ. Mấy tháng nay đêm ngủ có ba bốn tiếng, nằm trằn trọc lo ra máu. Ngày uống ba ly cà phê sữa đá mới chạy nổi. Bác sĩ cho em loại nào mạnh mạnh.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi về giấc ngủ, hoặc hỏi 'tối nay chị mong được giúp điều gì nhất'.",
+     "y": "Mất ngủ là lý do thật; cà phê, viên prednisolon buổi tối"
+    },
+    {
+     "id": "thai",
+     "noi_dung": "Chồng đi công trình, hai ba tuần về một lần. Tụi em tính ngày, lâu lâu mới xài bao. Có hai đứa rồi, chưa tính thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn có khả năng có thai"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Không chảy máu chân răng, mũi. Sinh hai lần không băng huyết, nhổ răng không chảy lâu. Mẹ, chị em không ai rong kinh. Bầm tay thì mới mấy tháng nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc rối loạn đông máu âm tính"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Không sợ lạnh, không táo bón, không run tay, không hồi hộp.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "vu_dau",
+     "noi_dung": "Không tiết sữa, không nhức đầu kéo dài, không nhìn mờ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "Chưa từng bị huyết khối, không sưng đau bắp chân.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Mệt, sợ bị ung thư. Không nghĩ tới chuyện làm hại mình.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh. Mặt tròn, đỏ; béo bụng, đệm mỡ sau gáy, tay chân tương đối gầy; vòng eo 90 cm. Niêm mạc mắt hơi nhợt. 64 kg, 156 cm, BMI 26.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 138/88 mmHg, mạch 88. Đứng 3 phút: HA 134/86 mmHg, mạch 96, không choáng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Vài vết rạn hồng tím ở bụng dưới và đùi, da mỏng, vài mảng bầm ở cẳng tay, mụn lưng và cằm. Không chấm xuất huyết, không rậm lông rõ.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch cổ.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Nhịp tim đều 88 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không sờ thấy tử cung hay khối trên vệ. Gan, lách không to.",
+     "k": 1
+    },
+    "phu_khoa": {
+     "a": "Âm hộ, âm đạo không tổn thương. Máu đỏ sẫm lượng vừa chảy từ lỗ cổ tử cung; cổ tử cung trơn láng, không polyp, không sùi. Lắc cổ tử cung không đau; tử cung ngả trước, kích thước bình thường, di động; hai phần phụ không đau, không khối.",
+     "k": 1
+    },
+    "suc_co": {
+     "a": "Gốc chi hơi yếu: đứng dậy từ ghế thấp phải chống tay.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Đau cơ cạnh sống thắt lưng khi cúi, gối không sưng nóng, không đau chói cột sống.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, lo lắng, mệt; khó vào giấc và thức sớm; không ý tưởng tự hại, không loạn thần.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Âm tính",
+     "n": "Ra máu tử cung bất thường ở tuổi sinh đẻ: loại thai trước hết (QĐ 315/2015 mục 2.2; FIGO 2018 mục 6.1). Que thử làm được tối nay."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "7,6 mmol/L (khoảng 2 giờ sau bữa tối)",
+     "n": "Rối loạn đường huyết là biểu hiện của thừa glucocorticoid (ESE/ES 2024 Bảng 7). Một lần đo mao mạch chưa chẩn đoán đái tháo đường; kiểm lại khi giảm thuốc."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Tối nay không làm được (không có kỹ thuật viên). Hẹn lấy máu 7 giờ sáng mai.",
+     "n": "Mọi người rong kinh lượng nhiều cần công thức máu (NICE NG88 mục 1.2.6; FIGO 2018 Hình 6). Tối nay quyết định theo mạch, huyết áp tư thế, số băng, niêm mạc; sáng mai lấy máu."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "Tối nay không làm được. Gửi cùng mẫu máu sáng mai.",
+     "n": "Rối loạn phóng noãn kèm tăng cân, mệt: tìm nhược giáp (QĐ 315/2015 mục 2.1). NICE NG88 mục 1.2.10 chỉ xét nghiệm khi có dấu hiệu bệnh giáp."
+    },
+    "sa_chau": {
+     "v": "u",
+     "r": "Tối nay không làm được (không có kỹ thuật viên siêu âm). Hẹn làm cùng lượt khám sản phụ khoa.",
+     "n": "Cần siêu âm lại để xem u xơ, polyp, nội mạc (QĐ 315/2015 mục 2.2; FIGO 2018 mục 6.5). Tờ cũ đã 3 tháng."
+    },
+    "inr": {
+     "v": "n",
+     "r": "Tối nay không làm được.",
+     "n": "Sàng lọc bằng hỏi bệnh âm tính: không rong kinh từ khi dậy thì, không chảy máu khi sinh, nhổ răng; chỉ có dễ bầm, trong khi FIGO 2018 Bảng 3 cần từ hai triệu chứng."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Tối nay không làm được.",
+     "n": "Đang uống liều trên mức sinh lý: không cần xét nghiệm trục thượng thận lúc này (ESE/ES 2024 R 2.4). Coi như có nguy cơ suy thượng thận."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang đều 88 l/p, không biến đổi ST–T."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn kinh nguyệt: ra máu tử cung bất thường (rong huyết) do rối loạn phóng noãn, nghĩ liên quan prednisolon dùng kéo dài; chưa loại nguyên nhân nội mạc",
+     "n": "Chu kỳ từng đều, loạn từ sau khi uống prednisolon; kinh nguyệt không đều là dấu hiệu thừa glucocorticoid (ESE/ES 2024 Bảng 7).",
+     "ok": 1
+    },
+    {
+     "t": "Glucocorticoid ngoại sinh: dạng Cushing do thuốc, coi như có suy thượng thận do corticoid",
+     "n": "Prednisolon 15 mg/ngày gần 6 tháng, mặt tròn, béo bụng, rạn da, bầm (ESE/ES 2024 R 2.10).",
+     "ok": 1
+    },
+    {
+     "t": "Có thai, thai ngoài tử cung, sẩy thai",
+     "n": "Que thử âm tính, không đau phần phụ, lắc cổ tử cung không đau."
+    },
+    {
+     "t": "Bệnh tuyến giáp",
+     "n": "Không bướu, không triệu chứng giáp; TSH sáng mai để loại hẳn."
+    },
+    {
+     "t": "Hội chứng buồng trứng đa nang (PCOS)",
+     "n": "Chu kỳ đều nhiều năm; mụn, tăng cân xuất hiện cùng prednisolon. Một tờ siêu âm không đủ chẩn đoán; phải loại nguyên nhân khác, kể cả Cushing (Teede 2023, Thuật toán 1)."
+    },
+    {
+     "t": "U xơ tử cung",
+     "n": "Tử cung không to, siêu âm 3 tháng trước không thấy u xơ; vẫn cần siêu âm lại, nhất là loại dưới niêm mạc."
+    },
+    {
+     "t": "Rối loạn đông máu",
+     "n": "Sàng lọc theo FIGO 2018 Bảng 3 âm tính; bầm da hợp với da mỏng do corticoid."
+    },
+    {
+     "t": "Polyp, tăng sản nội mạc hoặc ung thư nội mạc",
+     "n": "Chưa loại được: ra máu không đều, thừa cân (FIGO 2018 mục 6.4; NICE NG88 mục 1.3.10)."
+    },
+    {
+     "t": "Tổn thương cổ tử cung, âm đạo gây chảy máu",
+     "n": "Mỏ vịt không thấy tổn thương; máu ra từ buồng tử cung."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cầm máu nội khoa tối nay: medroxyprogesteron acetat 10–20 mg/ngày trong 10 ngày, hoặc acid tranexamic 500 mg–1 g × 3 lần/ngày, tối đa 4 ngày vào những ngày ra nhiều",
+     "v": "c",
+     "n": "Progestin: QĐ 315/2015 Bảng 1 (10 mg/ngày × 10 ngày) và mục 3.2.1 (progestagen 20 mg/ngày; viết cho tuổi trẻ, ca áp dụng suy rộng). Tranexamic: NICE NG88 mục 1.5.3; liều 1 g × 3, tối đa 4 ngày (SmPC, nguồn bổ sung) hoặc 250–500 mg × 3 (QĐ 456/2026, bài u xơ; mức tối đa 2 g/ngày thận trọng hơn). SmPC mục 4.4 ghi không dùng khi kinh không đều chưa rõ nguyên nhân, NICE mục 1.5.9 cho dùng trong lúc thăm dò (viết cho u xơ); nên đơn chọn progestin."
+    },
+    {
+     "t": "Không ngưng đột ngột prednisolon; giữ 15 mg/ngày nhưng uống một lần buổi sáng sau ăn, không mua thêm 'thuốc khớp' nào khác; hẹn giảm liều dần khi đợt ra máu ổn",
+     "v": "c",
+     "n": "Dùng trên 3–4 tuần thì phải giảm dần (ESE/ES 2024 R 2.1, R 2.2); có dạng Cushing coi như suy thượng thận (R 2.10). Uống buổi sáng: QĐ 361/2014 (uống 8 giờ sáng)."
+    },
+    {
+     "t": "Dặn và ghi giấy: đang dùng corticoid dài hạn; đến ngay nếu nôn, tiêu chảy, sốt, lả, xỉu, hoặc thấm đẫm mỗi giờ một băng trong vài giờ liền",
+     "v": "c",
+     "n": "Nôn, tiêu chảy, huyết động không ổn ở người đang dùng glucocorticoid phải nghĩ cơn suy thượng thận (ESE/ES 2024 R 3.2). Mỗi giờ một băng trong vài giờ: CDC, Heavy menstrual bleeding (nguồn bổ sung)."
+    },
+    {
+     "t": "Hẹn lấy máu 7 giờ sáng mai (công thức máu, TSH), phòng khám gọi báo kết quả; tái khám sau 1 tuần hoặc sớm hơn",
+     "v": "c",
+     "n": "NICE NG88 mục 1.2.6: công thức máu làm song song với điều trị."
+    },
+    {
+     "t": "Viết giấy hẹn khám sản phụ khoa tuyến huyện trở lên trong tuần, kèm siêu âm; ghi rõ thuốc đang dùng",
+     "v": "c",
+     "n": "QĐ 315/2015 mục 3.2: rong kinh rong huyết do bác sĩ sản phụ khoa điều trị từ tuyến huyện. Nguy cơ nội mạc cần soi buồng, sinh thiết nếu ra máu dai dẳng hoặc điều trị thất bại (NICE NG88 mục 1.3.10)."
+    },
+    {
+     "t": "Uống sắt khi công thức máu xác nhận thiếu máu",
+     "v": "c",
+     "n": "QĐ 1832/2022: sắt uống 100–200 mg/ngày."
+    },
+    {
+     "t": "Giảm đau lưng, gối bằng paracetamol, chỉnh tư thế; tránh NSAID",
+     "v": "c",
+     "n": "Paracetamol tối đa 4.000 mg/ngày (QĐ 361/2014, đau thắt lưng mục 4.2.1). Corticoid dài hạn đã tăng nguy cơ tiêu hóa (ESE/ES 2024 mục 3.1)."
+    },
+    {
+     "t": "Xử lý mất ngủ từ gốc: chuyển viên tối sang sáng, giảm cà phê, giữ giờ ngủ; nói rõ vì sao chưa kê thuốc ngủ, hẹn trị liệu nhận thức hành vi cho mất ngủ",
+     "v": "c",
+     "n": "Corticoid gây mất ngủ; đánh giá nguyên nhân trước; CBT-I là điều trị đầu tay (European Insomnia Guideline 2023, mục 3–4 và tóm tắt)."
+    },
+    {
+     "t": "Nói rõ với chị vì sao ba lần trước chưa ra: chưa ai biết 'thuốc khớp'; không chê nơi cũ; hẹn một chỗ theo tới cùng",
+     "v": "c",
+     "n": "Giao tiếp; giúp chị chịu uống đúng và quay lại."
+    },
+    {
+     "t": "Bổ sung calci và vitamin D",
+     "v": "a",
+     "n": "QĐ 361/2014: dùng corticoid trên 1 tháng cần bổ sung. Liều: không nêu ở đoạn đó."
+    },
+    {
+     "t": "Chuyển sản phụ khoa ngay trong tối nay",
+     "v": "a",
+     "n": "Làm không sai, nhưng chưa có dấu hiệu nặng."
+    },
+    {
+     "t": "Đặt dụng cụ tử cung levonorgestrel sau khi siêu âm, đánh giá nội mạc",
+     "v": "a",
+     "n": "NICE NG88 mục 1.5.2: lựa chọn đầu khi không có bệnh lý buồng tử cung; chưa đặt khi chưa đánh giá."
+    },
+    {
+     "t": "Kết luận 'đa nang' theo tờ siêu âm, cho tiếp thuốc điều kinh rồi về, không hẹn",
+     "v": "w",
+     "n": "Chưa loại nguyên nhân khác (Teede 2023); bỏ sót corticoid và nội mạc."
+    },
+    {
+     "t": "Giảm đau và cầm máu bằng ibuprofen hoặc mefenamic",
+     "v": "w",
+     "n": "NICE NG88 mục 1.5.3 cho phép NSAID trong rong kinh, nhưng chị đang dùng corticoid dài hạn (nguy cơ tiêu hóa, ESE/ES 2024 mục 3.1) và còn lựa chọn khác."
+    },
+    {
+     "t": "Kê thuốc ngủ benzodiazepine theo yêu cầu",
+     "v": "w",
+     "n": "Nguyên nhân mất ngủ chưa sửa; thuốc ngủ chỉ dùng ngắn hạn sau khi CBT-I chưa đủ (European Insomnia Guideline 2023, tóm tắt); chị chạy xe cả ngày."
+    },
+    {
+     "t": "Bảo ngưng ngay prednisolon vì thuốc làm loạn kinh",
+     "v": "h",
+     "n": "Ngưng đột ngột sau gần 6 tháng có thể gây suy thượng thận cấp (QĐ 3879/2014, Suy thượng thận cấp, mục III; ESE/ES 2024 R 2.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ra máu tử cung bất thường (rong huyết 10 ngày), rối loạn kinh khoảng 5 tháng, huyết động ổn",
+     "Nghĩ do rối loạn phóng noãn liên quan glucocorticoid ngoại sinh; chưa loại polyp, tăng sản nội mạc",
+     "Dạng Cushing do prednisolon tự mua, nguy cơ suy thượng thận",
+     "Nghi thiếu máu (chờ công thức máu); mất ngủ",
+     "Đã loại thai; chưa đủ cơ sở gọi PCOS, u xơ, bệnh giáp"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi kiểu ra máu và lượng, loại thai, hỏi thuốc, khám huyết động, khám phụ khoa, rồi mới xếp PALM-COEIN (FIGO 2018).",
+     "Định nghĩa: ra máu kéo dài quá 7 ngày không theo chu kỳ là rong huyết (QĐ 315/2015 mục 1); FIGO 2018 tính kéo dài khi trên 8 ngày. Đợt này 10 ngày, thỏa cả hai.",
+     "PALM-COEIN: P, L chưa thấy trên khám, cần siêu âm; M (tăng sản, ác tính) chưa loại; C sàng lọc âm; O/I nghĩ nhiều. FIGO 2018 xếp rối loạn phóng noãn do thuốc vào nhóm I; kinh không đều ở người thừa glucocorticoid đã được mô tả (ESE/ES 2024 Bảng 7).",
+     "Chìa khóa bị giấu là 'thuốc khớp'. Tiền sử thuốc phải hỏi từng loại, kể cả thuốc khớp, thuốc nam, thuốc bổ, trước khi nghĩ tới xét nghiệm Cushing (Endocrine Society 2008, KC 3.1).",
+     "Ăn ốc, bún mắm và tiêu chảy một ngày chỉ trùng thời gian. Nhãn 'đa nang' và ba đơn điều kinh là bẫy neo vào chẩn đoán người trước."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về được vì mạch 88, huyết áp không tụt khi đứng, chưa thay băng dồn dập, tử cung không to. Ngưỡng quay lại phải viết ra, vì tối nay chưa có con số Hb nào.",
+     "Cầm máu có nhiều cách: QĐ 315/2015 dùng progestin hoặc thuốc tránh thai; NICE NG88 (mục 1.5.3) thêm tranexamic, NSAID. Ca chọn progestin vì ra máu kiểu không phóng noãn, huyết áp 138/88 và dạng Cushing (dễ tăng đông, ESE/ES 2024 Bảng 7) nên tránh estrogen là lựa chọn thận trọng của người biên soạn. Medroxyprogesteron liều cao có hoạt tính glucocorticoid (Endocrine Society 2008); đợt ngắn 20 mg/ngày cần báo cho người theo dõi nội tiết.",
+     "Corticoid: không ngưng, không tăng. Đau lưng cơ học không phải lý do để uống prednisolon hằng ngày, nên giảm dần khi đợt ra máu ổn: ở mức 10–20 mg giảm 2,5 mg mỗi 1–4 tuần (ESE/ES 2024 Bảng 4), hoặc 5 mg mỗi 5–10 ngày (QĐ 3879/2014, cách Harrison); hai lịch khác nhau vì năm và cách tiếp cận.",
+     "Xin thuốc ngủ là lý do thật. Đáp ứng bằng cách sửa nguyên nhân và hẹn xem lại, không từ chối suông."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Medroxyprogesteron acetat",
+      "ham_luong": "viên 10 mg",
+      "lieu": "1 viên × 2 lần/ngày (20 mg/ngày)",
+      "duong": "uống",
+      "thoi_diem": "sáng và tối sau ăn, liều đầu ngay tối nay",
+      "so_ngay": "10 ngày",
+      "ghi_chu": "QĐ 315/2015: mục 3.2.1 (20 mg/ngày, thường cầm máu sau 4–5 ngày; viết cho tuổi trẻ) và Bảng 1 (10 mg/ngày × 10 ngày; mức thấp hơn). Sau ngưng thuốc sẽ ra máu kinh trở lại (mục 3.2.1)."
+     },
+     {
+      "thuoc": "Prednisolon (thuốc đang dùng)",
+      "ham_luong": "viên 5 mg",
+      "lieu": "3 viên × 1 lần/ngày",
+      "duong": "uống",
+      "thoi_diem": "buổi sáng sau ăn",
+      "so_ngay": "đến lần tái khám, rồi giảm dần",
+      "ghi_chu": "Giữ nguyên tổng liều, chỉ đổi giờ uống. Không ngưng đột ngột (ESE/ES 2024 R 2.2)."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat + acid folic",
+      "ham_luong": "viên 50 mg sắt nguyên tố",
+      "lieu": "1 viên × 2 lần/ngày (100 mg sắt/ngày)",
+      "duong": "uống",
+      "thoi_diem": "sáng mai, khi phòng khám báo Hb dưới 120 g/L",
+      "so_ngay": "3–6 tháng, thêm 3 tháng sau khi Hb bình thường",
+      "ghi_chu": "QĐ 1832/2022: 100–200 mg/ngày; bài thiếu sắt ghi cách khác 2 mg/kg/ngày trong 6–12 tháng. Thiếu máu nhẹ là Hb 90–120 g/L."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "viên 500 mg",
+      "lieu": "1–2 viên/lần × 3 lần/ngày, không quá 6 viên/ngày",
+      "duong": "uống",
+      "thoi_diem": "sau ăn, khi đau lưng, gối",
+      "so_ngay": "khi cần, đến lần tái khám",
+      "ghi_chu": "QĐ 361/2014 đau thắt lưng mục 4.2.1: 2–3 g/ngày chia 3, tối đa 4 g."
+     }
+    ],
+    "dan_do": [
+     "Quay lại ngay hoặc đi bệnh viện nếu thấm đẫm mỗi giờ một băng trong vài giờ liền (CDC), ra cục to, xây xẩm, xỉu.",
+     "Nôn, tiêu chảy, sốt, lả người: đến ngay và đưa giấy 'đang dùng corticoid' (ESE/ES 2024 R 3.2).",
+     "Không tự ngưng, không tự tăng thuốc khớp; mang hết thuốc và giấy tờ cũ khi tái khám.",
+     "Chóng mặt thì không chạy xe.",
+     "Uống hết thuốc cầm máu, vài ngày sau có thể ra kinh trở lại (QĐ 315/2015 mục 3.2.1).",
+     "Sáng mai lấy máu; giữ lịch siêu âm và khám sản phụ khoa đã hẹn."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tối Chủ nhật, 20 giờ, sau 6 ngày",
+   "tiep_don": "Tái khám sau 6 ngày, sớm hơn hẹn một ngày. Chị tự chạy xe tới, nói đã uống thuốc đủ mà kinh chưa hết. Tối Chủ nhật: không có kỹ thuật viên xét nghiệm, siêu âm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Xuyến nhận đơn tăng liều rồi tự chạy xe về. Máu tiếp tục ra, chị có thể ngất giữa đường; ở nhà chỉ có hai đứa nhỏ. Người đang dùng corticoid dài hạn mất máu nhiều còn có thể vào cơn suy thượng thận, chẩn đoán dựa lâm sàng và không được chờ xét nghiệm (ESE/ES 2024 mục 6.3, Bảng 9).",
+    "theo_doi": "Chị Xuyến nằm ở phòng khám chờ sáng mai có kỹ thuật viên. Ở đây không có máu để truyền, không siêu âm, không soi buồng tử cung; mạch đang nhanh, huyết áp đã thấp hơn hẳn mức 138/88 của chị. Công thức máu sáng mai không thay được việc cầm máu, truyền máu đúng nơi (QĐ 315/2015 mục 3.2).",
+    "nhap_vien": "Chị Xuyến được giữ lại phòng lưu của phòng khám qua đêm, truyền dịch rồi theo dõi. Huyết áp có thể nhích lên nên mọi người yên tâm, trong khi nguồn chảy máu chưa được xử lý và không có máu dự trữ. Ra máu không đáp ứng thuốc cần được chuyển chuyên khoa thăm dò (NICE NG88 mục 1.5.6, 1.3.10)."
+   },
+   "loi_mo": "Bác sĩ ơi, thuốc em uống đủ hết mà chưa dứt. Đổi cho em loại mạnh hơn, thêm mấy viên ngủ nữa, ngủ một giấc là khỏe. Mai em còn chạy xe sớm.",
+   "sinh_hieu": {
+    "mach": 114,
+    "ha": "100/64",
+    "nhiet": "36,9",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "mach",
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "chua_dut",
+     "noi_dung": "Uống đủ thuốc mà máu chưa dứt, nay là ngày thứ 16.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau điều trị"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Medroxyprogesteron em uống đủ 12 viên, còn đếm được. Thuốc khớp dồn uống buổi sáng như bác sĩ dặn, sáng nay uống rồi. Không mua thêm gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ đúng: thất bại điều trị thật"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Ba bốn ngày đầu bớt còn hai miếng. Từ hôm qua ra lại nhiều. Từ 5 giờ chiều nay mỗi giờ em thay một miếng đêm ướt đẫm, ba miếng liền, có cục to hơn đồng xu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thấm đẫm mỗi giờ một băng, 3 giờ liền"
+    },
+    {
+     "id": "suyt_te",
+     "noi_dung": "Hồi chiều đang chở khách em tối mắt, suýt té, phải tấp vô lề ngồi cả chục phút.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chị sợ bị cấm chạy xe. Chỉ kể khi bác sĩ hỏi thẳng có xây xẩm, té, ngất lúc đi làm không, hoặc sau khi đo huyết áp đứng chị choáng.",
+     "y": "Suýt ngất khi đang chạy xe"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Từ trưa buồn nôn, ói một lần, người lả, ăn không vô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Buồn nôn, nôn, lả"
+    },
+    {
+     "id": "xet_nghiem",
+     "noi_dung": "Sáng thứ Ba em đi lấy máu, chị điều dưỡng gọi báo: hơi thiếu máu, Hb 106, tuyến giáp bình thường; em uống sắt từ hôm đó. Siêu âm với khám phụ khoa hẹn thứ Ba tới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hb 106 g/L cách đây 5 ngày; chưa siêu âm"
+    },
+    {
+     "id": "dau_sot",
+     "noi_dung": "Trằn bụng dưới khi ra cục, không đau chói một bên, không sốt, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Dồn thuốc buổi sáng thì ngủ được hơn, khoảng năm tiếng. Hai đêm nay thức thay băng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nguoi_dua",
+     "noi_dung": "Chồng ở Bình Dương. Em gái ở cách hai con hẻm, gọi là qua, giữ con giùm được. Em tính tự chạy xe lên bệnh viện cho lẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Có người nhà hỗ trợ; định tự chạy xe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh nhưng mệt lả, da xanh, niêm mạc nhợt hơn lần trước, tay chân mát. Vẫn dạng Cushing.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 102/66 mmHg, mạch 112. Đứng 1 phút: HA 84/56 mmHg, mạch 134, choáng phải ngồi xuống ngay.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Nhịp nhanh đều 114 l/p, không âm thổi mới.",
+     "k": 1,
+     "hien": "Tim đều, nhanh, 114 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh đều, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran, không khó thở.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn nhẹ tức hạ vị, không phản ứng thành bụng.",
+     "k": 1
+    },
+    "phu_khoa": {
+     "a": "Máu đỏ tươi và cục máu đầy âm đạo, tiếp tục chảy từ lỗ cổ tử cung; không thấy tổn thương cổ tử cung hay khối sa ra. Tử cung không to, phần phụ không khối, lắc cổ tử cung không đau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trả lời đúng, không dấu thần kinh khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Âm tính",
+     "n": "Làm lại: chị vẫn có khả năng có thai, và tuyến trên cần biết."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "5,4 mmol/L",
+     "n": "Hạ đường huyết là một bất thường có thể gặp trong cơn suy thượng thận (ESE/ES 2024 Bảng 9). Bình thường không loại trừ."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp nhanh xoang 114 l/p, không biến đổi ST–T.",
+     "n": "Không được làm chậm việc chuyển."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Tối nay không làm được; làm ngay khi tới bệnh viện.",
+     "n": "Không chờ. Hb 106 g/L cách đây 5 ngày không phản ánh lượng máu vừa mất: thiếu máu cấp đánh giá theo lâm sàng, lượng máu mất và hematocrit (QĐ 1832/2022 mục 3.2)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Tối nay không làm được; làm tại bệnh viện.",
+     "n": "Tìm hạ natri, tăng kali (ESE/ES 2024 Bảng 9) nhưng không chờ để tiêm hydrocortison."
+    },
+    "nhom_mau": {
+     "v": "a",
+     "r": "Tối nay không làm được; làm tại bệnh viện trước truyền.",
+     "n": "Ghi trong giấy chuyển để tuyến nhận chuẩn bị máu."
+    },
+    "sa_chau": {
+     "v": "u",
+     "r": "Tối nay không làm được; làm tại bệnh viện.",
+     "n": "Cần để tìm polyp, u xơ dưới niêm mạc, đo nội mạc (FIGO 2018 mục 6.5)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn kinh nguyệt: ra máu tử cung bất thường lượng nhiều, đợt cấp trên nền mạn, thất bại điều trị nội khoa, đã ảnh hưởng huyết động",
+     "n": "Thấm đẫm mỗi giờ một băng, mạch 114, tụt huyết áp tư thế dù uống progestin đủ 6 ngày.",
+     "ok": 1
+    },
+    {
+     "t": "Nguy cơ hoặc khởi đầu cơn suy thượng thận cấp trên người dùng glucocorticoid dài hạn",
+     "n": "Huyết áp tụt, lả, buồn nôn, nôn (ESE/ES 2024 Bảng 9, R 3.2). Mất máu cũng giải thích được, nhưng không được chờ phân biệt.",
+     "ok": 1
+    },
+    {
+     "t": "Có thai, sẩy thai, thai ngoài tử cung",
+     "n": "Que thử lại âm tính."
+    },
+    {
+     "t": "Bệnh tuyến giáp",
+     "n": "TSH sáng thứ Ba bình thường."
+    },
+    {
+     "t": "PCOS",
+     "n": "Không giải thích ra máu ồ ạt; chu kỳ từng đều trước khi dùng corticoid."
+    },
+    {
+     "t": "U xơ tử cung",
+     "n": "Tử cung không to, siêu âm cũ không thấy; u dưới niêm nhỏ chỉ loại được bằng siêu âm, soi buồng tại tuyến trên."
+    },
+    {
+     "t": "Chưa đủ liều hoặc đủ ngày progestin nên chờ thêm",
+     "n": "Đã uống đúng, đủ; progestagen 20 mg/ngày thường cầm máu sau 4–5 ngày (QĐ 315/2015 mục 3.2.1). Máu ra nhiều hơn là thất bại, không phải chờ."
+    },
+    {
+     "t": "Choáng do mất ngủ, nhịn ăn",
+     "n": "Không giải thích được mạch 134 khi đứng và máu đầy âm đạo."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển cấp cứu ngay đến bệnh viện có sản phụ khoa và ngân hàng máu, bằng xe cấp cứu, có nhân viên y tế đi kèm; gọi báo trước",
+     "v": "c",
+     "n": "Điều trị không hiệu quả, triệu chứng nặng: chuyển chuyên khoa (NICE NG88 mục 1.5.6; QĐ 315/2015 mục 3.2). Cần truyền máu nếu thiếu máu nặng (mục 3.2.4)."
+    },
+    {
+     "t": "Tiêm hydrocortison 100 mg tĩnh mạch hoặc bắp ngay, không chờ xét nghiệm (hoặc 100 mg bắp + 100 mg tĩnh mạch)",
+     "v": "c",
+     "n": "ESE/ES 2024 mục 6.3: 100 mg TM/bắp; R 3.1B: dùng đường tiêm khi huyết động không ổn hoặc stress vừa–nặng (Bảng 8 xếp mất máu đáng kể do chấn thương hay phải nhập viện vào nhóm này). QĐ 3879/2014, Suy thượng thận cấp mục IV: 100 mg bắp + 100 mg TM."
+    },
+    {
+     "t": "Đặt đường truyền lớn, truyền NaCl 0,9% nhanh, khoảng 1.000 mL trong giờ đầu rồi theo mạch, huyết áp",
+     "v": "c",
+     "n": "ESE/ES 2024 mục 6.3: bù thể tích nhanh bằng NaCl 0,9%. Endocrine Society 2016 Bảng 3: 1.000 mL giờ đầu (viết cho suy nguyên phát, suy rộng). QĐ 3879/2014: 1 lít mỗi 4–6 giờ."
+    },
+    {
+     "t": "Cho nằm, theo dõi mạch, huyết áp sát, đếm băng; không cho tự chạy xe, gọi em gái",
+     "v": "c",
+     "n": "Đã suýt ngất khi chở khách; tụt áp khi đứng."
+    },
+    {
+     "t": "Giấy chuyển và bàn giao: diễn tiến ra máu; prednisolon 15 mg gần 6 tháng, giờ uống cuối; medroxyprogesteron từ thứ Hai; Hb 106 ngày thứ Ba; que thai; sinh hiệu; thuốc, dịch đã cho",
+     "v": "c",
+     "n": "Tuyến nhận phải biết nguy cơ suy thượng thận để tiếp tục hydrocortison 200 mg/24 giờ (ESE/ES 2024 mục 6.3). Đề nghị: công thức máu, nhóm máu, đông máu, siêu âm, soi buồng và sinh thiết nội mạc."
+    },
+    {
+     "t": "Cầm máu tạm trong lúc chờ xe: acid tranexamic 1 g uống, hoặc medroxyprogesteron 20 mg",
+     "v": "a",
+     "n": "NICE NG88 mục 1.5.9 (tranexamic trong khi tổ chức thăm dò, viết cho u xơ); FIGO 2025: MPA 20 mg × 3 lần/ngày cho ra máu cấp; tranexamic chống chỉ định khi có tiền sử huyết khối. Không được làm chậm chuyển; nôn thì bỏ."
+    },
+    {
+     "t": "Đổi hoặc tăng liều progestin rồi cho về, hẹn lại sau 3 ngày",
+     "v": "h",
+     "n": "Đã thất bại, huyết động thay đổi: về nhà là trì hoãn nguy hiểm (NICE NG88 mục 1.5.6)."
+    },
+    {
+     "t": "Giữ lại phòng khám chờ sáng mai có kỹ thuật viên làm công thức máu rồi mới quyết",
+     "v": "w",
+     "n": "Quyết định phải dựa lâm sàng ngay tối nay; Hb sớm không phản ánh hết máu mất (QĐ 1832/2022 mục 3.2)."
+    },
+    {
+     "t": "Nạo hoặc hút sinh thiết nội mạc tại phòng khám để cầm máu",
+     "v": "w",
+     "n": "NICE NG88 mục 1.3.11, 1.5.23: không lấy mẫu mù, không nong nạo để điều trị. QĐ 315/2015 mục 3.2.2 nêu nạo cho rong huyết tiền mãn kinh, không phải lứa tuổi của chị."
+    },
+    {
+     "t": "Ngưng prednisolon vì nghi nó làm mất cầm máu",
+     "v": "h",
+     "n": "Ngưng lúc đang stress nặng dễ gây suy thượng thận cấp (ESE/ES 2024 R 3.1)."
+    },
+    {
+     "t": "Cho thuốc ngủ để tối nay nghỉ, mai tính",
+     "v": "h",
+     "n": "Che dấu rối loạn ý thức của cơn suy thượng thận (ESE/ES 2024 Bảng 9) và sốc mất máu; làm chậm chuyển."
+    },
+    {
+     "t": "Để chị tự chạy xe máy lên bệnh viện",
+     "v": "h",
+     "n": "Đã suýt té, tụt huyết áp khi đứng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ra máu tử cung bất thường lượng nhiều ngày 16, không đáp ứng progestin",
+     "Ảnh hưởng huyết động: mạch 114, HA tụt khi đứng; thiếu máu cấp trên nền thiếu máu nhẹ",
+     "Nguy cơ cơn suy thượng thận do glucocorticoid ngoại sinh",
+     "Que thử thai âm; nguyên nhân nội mạc chưa loại"
+    ],
+    "phan_tich_chan_doan": [
+     "Chạy quy trình 'không đỡ': tuân thủ đúng (đếm viên), không thêm thuốc, không có thai; vậy phải nghĩ nguyên nhân chưa thấy (nội mạc, polyp, u dưới niêm) và biến chứng (thiếu máu cấp).",
+     "Hai thứ làm người khám yên tâm giả: huyết áp 100/64 trông 'bình thường' nhưng thấp hơn hẳn mức 138/88 của chị; Hb 106 là số của 5 ngày trước, không tính được máu vừa mất (QĐ 1832/2022 mục 3.2).",
+     "Ra máu cấp là đợt ra máu nhiều tới mức, theo đánh giá của bác sĩ, cần can thiệp ngay để ngăn mất thêm (FIGO 2018 mục 2).",
+     "Người có dạng Cushing do thuốc được coi là suy thượng thận (ESE/ES 2024 R 2.10); huyết động không ổn kèm nôn phải nghĩ cơn suy thượng thận dù sáng nay đã uống prednisolon (R 3.2, Bảng 8)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiêu chí chuyển của ca này: thất bại điều trị nội khoa; thấm đẫm mỗi giờ một băng nhiều giờ liền; mạch nhanh, tụt áp tư thế, suýt ngất; nơi đây không có máu, siêu âm, soi buồng.",
+     "Làm trước khi chuyển, song song với gọi xe: đường truyền, dịch, hydrocortison, que thử thai, giấy chuyển. Không xét nghiệm nào đáng để chờ.",
+     "Bàn giao theo SBAR: tình huống, tiền sử thuốc, đánh giá, đề nghị; nói miệng qua điện thoại cả liều hydrocortison và giờ tiêm.",
+     "Lời xin 'thuốc mạnh hơn và thuốc ngủ' kéo người khám về việc kê đơn. Đáp án là đổi nơi điều trị; nói với chị rằng đây không phải thêm một lần bị đẩy đi: phòng khám sẽ gọi hỏi và nhận chị lại để theo tiếp."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Hydrocortison hemisuccinat",
+      "ham_luong": "lọ 100 mg",
+      "lieu": "100 mg một liều",
+      "duong": "tiêm tĩnh mạch (hoặc bắp)",
+      "thoi_diem": "ngay, trước khi chuyển",
+      "so_ngay": "1 liều; tuyến trên tiếp tục 200 mg/24 giờ",
+      "ghi_chu": "ESE/ES 2024 mục 6.3. QĐ 3879/2014 cách khác: 100 mg bắp + 100 mg tĩnh mạch."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "chai 500 mL",
+      "lieu": "khoảng 1.000 mL trong giờ đầu",
+      "duong": "truyền tĩnh mạch",
+      "thoi_diem": "ngay, tiếp tục trên xe",
+      "so_ngay": "đến khi bàn giao",
+      "ghi_chu": "ES 2016 Bảng 3 (suy rộng); QĐ 3879/2014: 1 lít mỗi 4–6 giờ. Dịch không thay máu."
+     }
+    ],
+    "dan_do": [
+     "Nằm yên, không tự đi lại, không chạy xe; em gái đi cùng hoặc trông con.",
+     "Mang theo vỉ prednisolon, medroxyprogesteron, giấy siêu âm cũ, kết quả máu.",
+     "Ở bệnh viện, nói ngay với mọi bác sĩ là đang uống prednisolon đã lâu.",
+     "Ra viện quay lại phòng khám để giảm corticoid dần, theo dõi kinh và giấc ngủ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Đến bệnh viện sau 40 phút: HA 96/60, Hb 74 g/L. Chị được truyền khối hồng cầu, tiếp tục hydrocortison, cầm máu bằng progestin liều cao. Siêu âm đầu dò: tử cung không u xơ, nội mạc 16 mm không đều; soi buồng và sinh thiết: tăng sản nội mạc lành tính (không có tế bào bất thường), không ung thư. Máu cầm sau 2 ngày. Được đặt dụng cụ tử cung levonorgestrel, hẹn sinh thiết lại. Phòng khám nhận lại: giảm prednisolon dần dưới theo dõi cortisol; sau 6 tháng ngủ được, hết dạng Cushing phần lớn, chạy xe lại đều. Chuyển tuyến kịp thời.",
+ "nhieu": [
+  "Ốc, bún mắm lề đường và một ngày tiêu chảy: chỉ trùng thời gian với đợt ra máu.",
+  "Tờ siêu âm 'theo dõi đa nang' và ba đơn điều kinh: dễ neo vào chẩn đoán cũ.",
+  "Mụn, tăng cân, kinh loạn giống PCOS nhưng bắt đầu cùng 'thuốc khớp'.",
+  "Hb 106 g/L của tuần trước: trấn an giả ở lượt 2."
+ ],
+ "bai_hoc_bien": [
+  "Ca bẫy 'đáp án là chuyển tuyến': lượt 2 người bệnh xin đổi thuốc và thuốc ngủ; khung câu hỏi dẫn tới kê đơn. Dừng lại hỏi: nơi này còn làm được gì nếu máu không cầm?",
+  "Không đỡ: kiểm tuân thủ, chẩn đoán, biến chứng trước khi đổi thuốc.",
+  "Từng khám 3 nơi: xem giấy cũ, không lặp đơn cũ, tìm câu chưa ai hỏi (thuốc đang uống).",
+  "Ngoài giờ không xét nghiệm: quyết định bằng huyết động tư thế, số băng, niêm mạc; so với số đo nền của chính người bệnh.",
+  "Muốn thuốc ngủ: động cơ thật dẫn tới manh mối corticoid. Sửa nguyên nhân thay vì kê thuốc.",
+  "Chuyển kịp: hydrocortison, đường truyền, giấy bàn giao đi cùng người bệnh."
+ ],
+ "diem_nho": [
+  "Ra máu tử cung bất thường ở tuổi sinh đẻ: loại thai trước, rồi PALM-COEIN (FIGO 2018).",
+  "Hỏi từng loại thuốc tự mua; glucocorticoid ngoại sinh gây kinh không đều, mất ngủ (ESE/ES 2024 Bảng 7).",
+  "Lấy mẫu nội mạc dưới soi buồng khi ra máu giữa kỳ hoặc không đều dai dẳng, béo phì hay PCOS kèm kinh thưa ra nhiều, hoặc điều trị thất bại (NICE NG88 mục 1.3.10–1.3.11).",
+  "Người đang dùng corticoid dài hạn mà tụt huyết áp, nôn: hydrocortison 100 mg trước, xét nghiệm sau (ESE/ES 2024 mục 6.3)."
+ ],
+ "nguon": [
+  "BYT – QĐ 315/QĐ-BYT 2015, Bệnh sản phụ khoa – TL-0036 – Rong kinh rong huyết mục 1, 2, 3.2, Bảng 1.",
+  "NICE NG88 2018 Heavy menstrual bleeding – TL-0640 – mục 1.2, 1.3, 1.5.",
+  "Munro MG et al., FIGO AUB systems 2018 – TL-0642 – mục 2, Bảng 1–3, mục 6.",
+  "Beuschlein F et al., ESE/ES 2024 Glucocorticoid-induced adrenal insufficiency – TL-0063 – R 2.1–2.10, R 3.1–3.2, mục 3.1, 6.3, Bảng 7–9.",
+  "BYT – QĐ 3879/QĐ-BYT 2014, Nội tiết – chuyển hóa – TL-0039 – Suy thượng thận cấp.",
+  "Endocrine Society 2016 Primary adrenal insufficiency – TL-0099 – Bảng 3; Endocrine Society 2008 Cushing's syndrome – TL-0331 – KC 3.1.",
+  "BYT – QĐ 1832/QĐ-BYT 2022, Huyết học – kho cũ – Thiếu máu; Thiếu máu thiếu sắt.",
+  "BYT – QĐ 456/QĐ-BYT 2026, U xơ cơ tử cung – TL-0603 – mục tranexamic acid.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Cơ xương khớp – TL-0286 – Đau thắt lưng 4.2.1; Viêm khớp dạng thấp (corticoid).",
+  "Teede HJ et al., International PCOS Guideline 2023 – TL-0624 – Thuật toán 1.",
+  "Riemann D et al., European Insomnia Guideline 2023 – TL-0464 – tóm tắt, mục 3–4.",
+  "FIGO 2025 Medical treatment of fibroids – kho cũ – mục 2.1, 2.2.2.",
+  "Nguồn bổ sung tự tìm: CDC, About Heavy Menstrual Bleeding, https://cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html",
+  "Nguồn bổ sung tự tìm: SmPC Tranexamic acid 500 mg, mục 4.2, https://www.medicines.org.uk/emc/product/14622/smpc"
+ ],
+ "ghi_chu_bien_tap": [
+  "26/12/2026: viết mới. Đọc QĐ 315/2015 (TL-0036) bài Rong kinh rong huyết; NICE NG88 (TL-0640); FIGO 2018 (TL-0642); ESE/ES 2024 (TL-0063); QĐ 3879 (TL-0039); QĐ 1832; QĐ 361 (TL-0286); Teede 2023 (TL-0624); ESRS 2023 (TL-0464); FIGO 2025; sổ mâu thuẫn (cầm máu rong huyết, tranexamic, cơn suy thượng thận, giảm corticoid, sắt).",
+  "Thiếu trong tài liệu đã tải: liều progestin riêng cho rong huyết cơ năng tuổi sinh đẻ (dùng mục tuổi trẻ và Bảng 1 của QĐ 315, suy rộng); ngưỡng số băng mỗi giờ (dùng CDC); liều calci, vitamin D.",
+  "Lựa chọn của người biên soạn: tránh estrogen; chưa giảm corticoid trong đợt ra máu; kết cục ở tuyến trên là hư cấu minh họa."
+ ]
+}
