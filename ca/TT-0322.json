@@ -1,0 +1,860 @@
+{
+ "ma_ca": "TT-0322",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Rối loạn lo âu bệnh tật",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn lo âu bệnh tật",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh thực thể"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Thợ sơn",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Thị Thanh Nga",
+  "tuoi": 48,
+  "gioi": "Nữ",
+  "nghe": "Thợ sơn nhà và công trình (lăn sơn, sơn dầu cửa sắt pha dung môi, hay đứng giàn giáo)",
+  "can_nang": 55,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi là 'chị Nga'. Chị xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Tháo vát, nói nhanh, quen lo cho cả nhà. Khi lo thì nói dồn, chìa điện thoại cho xem ảnh vết bầm và bài đọc trên mạng; sĩ diện, ngại bị coi là 'lo quá'. Học hết lớp 9, đọc tin trên mạng thạo.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: mua 'thuốc đau vai' ở tiệm gần công trình (thực ra là meloxicam) và tự bỏ thuốc loãng máu khi thấy chảy máu. Chị không coi đó là chuyện cần kể; chỉ nói khi hỏi cụ thể thuốc giảm đau, thuốc mua ở tiệm và có bỏ liều nào không.",
+  "nguoi_nha": "Chồng (chỉ đi cùng ở lượt 2)",
+  "ten_nguoi_nha": "Anh Khải",
+  "ngoai_hinh": {
+   "da": "#b07c57",
+   "toc": "#1d1612",
+   "kieuToc": "bui",
+   "ao": "#5d7258",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Bầm tím, chảy máu chân răng; xin thử máu, chụp chiếu hết người",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT; muốn chụp phải chuyển bệnh viện, chỉ khi có chỉ định."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Đinh Thị Thanh Nga, 48 tuổi, thợ sơn, đến một mình. Chị vén tay áo chỉ một vết bầm ở cẳng tay và xin thử máu, chụp chiếu 'cho hết'. Sổ khám bệnh viện tỉnh ghi đang dùng rivaroxaban (thuốc kháng đông). Điều dưỡng Linh đo: mạch 88 l/p, HA 128/80 mmHg, nhiệt độ 36,7 °C, nhịp thở 17 l/p, SpO₂ 98%, cân 55 kg, cao 156 cm. Phòng khám không có máy CT.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện để 'tìm bệnh máu' là quá tay: chị Nga sinh hiệu ổn, vết bầm ở chỗ va chạm, đang dùng kháng đông kèm thuốc giảm đau, chưa có dấu chảy máu nặng. Nằm viện làm chị càng tin mình mắc bệnh nghiêm trọng, mất công làm và có thể mất công trình. Người lo bệnh bị khám, xét nghiệm lặp lại không cần thiết thì quan hệ thầy thuốc – người bệnh xấu đi và chị sẽ tiếp tục đi khám nhiều nơi (ICD-11 CDDR 2024 mục 6B23, tr. 319).",
+    "chuyen_tuyen": "Gửi chị lên tuyến trên để chụp CT toàn thân hoặc làm tủy đồ 'cho chắc' thì không có chỉ định: không sốt, không sụt cân, không hạch, không gan lách to. Chuyến đi tốn một, hai ngày công và còn làm chị hiểu rằng chính bác sĩ cũng nghi ung thư. Mỗi lần thăm dò bình thường thường chỉ yên được vài hôm rồi lại lo (ICD-11 CDDR 2024 mục 6B23: nỗi lo dai dẳng dù đã khám và trấn an).",
+    "theo_doi": "Giữ chị lại theo dõi vài giờ ở phòng khám không thay đổi được gì: chảy máu lợi đã tự cầm, mạch và huyết áp ổn. Thời gian đó nên dùng để hỏi kỹ thuốc đã uống, giải thích và lập kế hoạch. Chị ngồi chờ lâu mà không được giải thích thì càng suy diễn, bỏ về và tiếp tục tự xử trí ở nhà."
+   },
+   "loi_mo": "Bác sĩ coi giùm mấy vết bầm này. Mấy hôm nay đánh răng còn chảy máu. Bác sĩ cho tôi thử máu, chụp cắt lớp hết người luôn được không, chứ để vầy tôi không yên.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "128/80",
+    "nhiet": "36,7",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy vết bầm ở tay, đùi, cẳng chân và chảy máu chân răng khi đánh răng khoảng 4 ngày nay.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "vet_bam",
+     "noi_dung": "Vết ở cẳng tay có sau khi va vào ống giàn giáo 3 hôm trước; vết ở đùi, cẳng chân do tì thang, kê thùng sơn. Vết đổi màu rồi tan dần trong một, hai tuần. Không thấy vết nổi ở lưng, bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bầm ở chỗ va chạm, tự tan"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Chảy máu chân răng tự cầm sau vài phút. Không chảy máu cam, không phân đen, không tiểu đỏ. Kinh còn đều, lượng như trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không chảy máu nặng"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Không sốt, không sụt cân, không đổ mồ hôi đêm, không đau xương, không nổi hạch, không hay bị nhiễm trùng. Ăn vẫn được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng toàn thân"
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "Hai năm trước bị huyết khối tĩnh mạch sâu chân trái và thuyên tắc phổi nhỏ, không rõ vì sao. Bác sĩ dặn uống thuốc kháng đông lâu dài. Từ đó chân không sưng lại, không khó thở. Trước khi đổi thuốc đã thử kháng phospholipid âm tính (có ghi trong sổ).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử huyết khối, chỉ định kháng đông kéo dài"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "Khoảng 4 tháng trước bác sĩ tỉnh đổi warfarin sang rivaroxaban 10 mg ngày 1 viên vì INR cứ lên xuống. Từ đó không phải thử máu hằng tháng nữa. Chị thấy 'không còn ai canh máu cho mình', đọc tờ thuốc thấy chữ 'chảy máu' thì sợ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát tăng lo: đổi thuốc"
+    },
+    {
+     "id": "khoi_phat_lo",
+     "noi_dung": "Nỗi lo bắt đầu khoảng 7 tháng trước, khi anh Sang thợ sơn cùng đội được báo bạch cầu cấp rồi mất hai tháng sau đó. Đổi thuốc xong thì lo tăng hẳn, gần như ngày nào cũng nghĩ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sự kiện khởi phát, kéo dài nhiều tháng"
+    },
+    {
+     "id": "noi_lo",
+     "noi_dung": "Sợ mình bị ung thư máu do làm sơn hít dung môi, vết bầm là dấu hiệu đầu tiên. Lúc hoảng thì tin chắc; lúc bình tĩnh cũng nhận 'chắc tại thuốc loãng máu', nhưng không yên được lâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nội dung lo sợ, mức hiểu biết"
+    },
+    {
+     "id": "hanh_vi",
+     "noi_dung": "Sáng tối cởi áo soi đèn điện thoại khắp người, chụp và đo vết bầm, so ảnh hôm trước. Đêm tra mạng 2–3 giờ về bạch cầu cấp. Hỏi chồng 'cái này mới phải không' cả chục lần mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểm tra cơ thể, tìm thông tin, tìm trấn an"
+    },
+    {
+     "id": "da_kham",
+     "noi_dung": "Hai tháng nay đã thử công thức máu 3 lần ở 3 nơi (lần gần nhất cách đây 2 tuần), lần nào cũng được bảo bình thường; yên được 2–3 ngày rồi lại lo. Còn giữ 3 tờ phiếu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo dai dẳng dù đã khám, trấn an"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Ngủ chập chờn, tháng này nghỉ làm 6–7 ngày, không dám nhận phần sơn trên cao, hay gắt với chồng con.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Suy giảm chức năng"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Không buồn chán kéo dài, vẫn thích nấu ăn, chơi với cháu. Không có ý nghĩ tự hại. Không có cơn tim đập, khó thở, hoảng hốt đột ngột. Chuyện tiền bạc, con cái thì lo như mọi người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc trầm cảm, hoảng sợ, lo lan tỏa, tự hại"
+    },
+    {
+     "id": "thuoc_dau_vai",
+     "noi_dung": "5 ngày nay đau vai gáy vì sơn trần, ra tiệm gần công trình mua 'thuốc đau vai', người bán đưa meloxicam 7,5 mg, ngày uống 2 viên. Tiệm không hỏi đang uống thuốc gì. Chị chìa ra vỉ thuốc còn lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' chỉ kể rivaroxaban. Chỉ kể khi hỏi cụ thể thuốc giảm đau, thuốc mua ngoài tiệm, hoặc mấy ngày nay uống thêm gì.",
+     "k": 1,
+     "y": "Meloxicam (NSAID) 5 ngày làm tăng chảy máu"
+    },
+    {
+     "id": "bo_lieu",
+     "noi_dung": "Thấy chảy máu chân răng nên 2 hôm nay chị không uống rivaroxaban 'cho đỡ ra máu'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể có uống đủ không, có quên hay tự ngưng liều nào, với giọng không trách.",
+     "k": 1,
+     "y": "Tự ngưng kháng đông – nguy cơ tái phát huyết khối"
+    },
+    {
+     "id": "giay_ksk",
+     "noi_dung": "Chủ thầu vừa nhận sơn một chung cư 12 tầng, thợ phải nộp giấy khám sức khỏe trong 2 tuần. Chị muốn bác sĩ ký luôn 'đủ sức khỏe' hôm nay, vì sợ đi khám chính thức sẽ lòi ra bệnh nặng hoặc bị loại vì thuốc loãng máu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị mong gì ở lần khám này, công việc sắp tới, hoặc có cần giấy tờ gì không.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không tăng huyết áp, tiểu đường, bệnh gan, thận. Không dị ứng thuốc. Không rượu, không thuốc lá. Trong nhà không ai bị bệnh máu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Sơn nước và sơn dầu có pha dung môi, đeo khẩu trang vải; chưa bao giờ xem nhãn hay phiếu an toàn của dung môi.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm mạc hồng, không vàng da, không phù. BMI 22,6.",
+     "k": 1
+    },
+    "da": {
+     "a": "Cẳng tay: dải mảng bầm phẳng đỏ tím ngả nâu chạy chéo, dài chừng 6 cm, kèm vài đốm nhỏ lân cận. Đùi và cẳng chân vài vết vàng xanh nhỏ ở mặt trước. Không chấm xuất huyết, không khối máu tụ, lưng – bụng không có vết.",
+     "k": 1,
+     "hien": "Cẳng tay: dải mảng phẳng đỏ tím ngả nâu dài chừng 6 cm, vài đốm nhỏ bên cạnh. Đùi, cẳng chân mặt trước: vài vết vàng xanh nhỏ. Không thấy chấm li ti, không sờ thấy khối.",
+     "media": [
+      {
+       "vi_tri": "Cẳng tay",
+       "id": "HA-DA-0529",
+       "chu": "Dải mảng bầm phẳng đỏ tím ngả nâu chạy chéo ở cẳng tay, vài đốm nhỏ lân cận."
+      }
+     ]
+    },
+    "rang_ham_mat": {
+     "a": "Cao răng, viền lợi hơi đỏ, chạm nhẹ một chỗ rỉ máu rồi tự cầm. Không phì đại lợi, không bọng máu niêm mạc.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, thượng đòn. Tuyến giáp không to.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không sờ thấy, không điểm đau.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Hai chân cân đối, không phù, bắp chân mềm không đau, không sưng một bên.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng cơ thang hai bên, ấn đau, vận động cổ vai còn đủ biên độ. Không yếu, không tê kiểu rễ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực di động đều, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, tiếp xúc tốt, nói nhanh, liên tục đưa ảnh vết bầm. Khí sắc lo âu, còn phản ứng cảm xúc. Tư duy bận tâm về ung thư máu, không hoang tưởng (khi trấn tĩnh nhận 'có thể do thuốc'), không ảo giác. Định hướng đủ. Không ý tưởng tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "e",
+     "r": "Bạch cầu 6,4 G/L (công thức bình thường) · Hb 128 g/L · Tiểu cầu 252 G/L",
+     "n": "Có chảy máu mới ở người dùng kháng đông kèm NSAID: kiểm Hb, tiểu cầu (thiếu máu, chảy máu trước đó là yếu tố nguy cơ chảy máu – ESC 2019 thuyên tắc phổi mục 8.2). Làm một lần vì có lý do mới, không phải để trấn an.",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 58.0,
+      "neu": 3.71,
+      "lym_pct": 33.0,
+      "lym": 2.11,
+      "mono_pct": 6.0,
+      "mono": 0.38,
+      "eos_pct": 2.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.36,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 89.4,
+      "mch": 29.4,
+      "mchc": 328,
+      "rdw": 13.1,
+      "plt": 252
+     }
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,6 mmol/L · Creatinin 66 µmol/L · eGFR 99 mL/ph/1,73m²",
+     "n": "Người dùng kháng đông kéo dài cần đánh giá lại định kỳ chức năng thận, gan và nguy cơ chảy máu (ESC 2019 mục 8.4, I-C); vừa uống NSAID.",
+     "bang": {
+      "ure": 4.6,
+      "creat": 66,
+      "egfr": 99
+     }
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 24 U/L · ALT 21 U/L",
+     "n": "Đánh giá định kỳ chức năng gan khi dùng kháng đông kéo dài (ESC 2019 mục 8.4); loại bệnh gan kèm."
+    },
+    "phet_mau": {
+     "v": "a",
+     "r": "Hình thái hồng cầu, bạch cầu, tiểu cầu bình thường; không thấy tế bào non.",
+     "n": "Chấp nhận nếu làm kèm công thức máu; không bắt buộc khi công thức máu bình thường và khám không gợi ý."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Không hồng cầu, không protein.",
+     "n": "Tìm tiểu máu ở người dùng kháng đông có chảy máu niêm mạc; chấp nhận."
+    },
+    "inr": {
+     "v": "n",
+     "r": "PT/INR 1,1.",
+     "n": "Thuốc kháng đông đường uống trực tiếp không cần theo dõi đông máu thường quy (ESC 2024 rung nhĩ mục 6.2); INR không trả lời câu hỏi nào ở đây."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH, FT4 trong giới hạn bình thường.",
+     "n": "QĐ 2058/2020 Bài 25 mục 3.1.2 liệt kê hormon giáp khi loại trừ thực thể; không bắt buộc."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Gan, lách không to.",
+     "n": "Khám bụng bình thường, không có chỉ định."
+    },
+    "doppler_tm_chi": {
+     "v": "n",
+     "r": "Không thấy huyết khối mới.",
+     "n": "Chân không sưng, không đau."
+    },
+    "ct_bung": {
+     "v": "n",
+     "n": "Phòng khám không có CT; chụp toàn thân để tìm ung thư không có chỉ định, không chuyển đi chỉ để chụp."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "n": "Không khó thở, SpO₂ 98%: không chụp, không chuyển tuyến để chụp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lo âu bệnh tật (ICD-11 6B23.0, hiểu biết khá đến tốt), chủ đề 'ung thư máu'; bầm tím, chảy máu lợi giải thích được bởi rivaroxaban cộng meloxicam và va chạm",
+     "ok": 1,
+     "n": "Sợ dai dẳng mắc bệnh máu ác tính, soi người, tra mạng, hỏi trấn an nhiều lần, giảm chức năng (ICD-11 CDDR 2024 mục 6B23 tr. 317); vẫn lo dù 3 lần công thức máu bình thường (tr. 319). Tương ứng ICD-10 F45.2."
+    },
+    {
+     "t": "Bệnh thực thể: bệnh máu ác tính, giảm tiểu cầu",
+     "n": "Công thức máu nhiều lần bình thường, không sốt, sụt cân, hạch, gan lách to; vết bầm ở chỗ va chạm."
+    },
+    {
+     "t": "Bệnh thực thể: bệnh gan, suy thận làm dễ chảy máu",
+     "n": "AST, ALT, creatinin bình thường."
+    },
+    {
+     "t": "Chảy máu nặng hoặc huyết khối tái phát liên quan thuốc kháng đông",
+     "n": "Chỉ chảy máu nhỏ, Hb 128 g/L, chân và phổi bình thường; nhưng phải sửa hai nguyên nhân: meloxicam và tự bỏ liều."
+    },
+    {
+     "t": "Rối loạn lo âu lan tỏa",
+     "n": "Nỗi lo tập trung vào mắc bệnh nặng, không lan sang nhiều chuyện (ICD-11 CDDR 2024 mục 6B23, ranh giới)."
+    },
+    {
+     "t": "Rối loạn trầm cảm",
+     "n": "Không khí sắc trầm, không mất hứng thú (ICD-11 CDDR 2024 mục 6B23, ranh giới)."
+    },
+    {
+     "t": "Rối loạn hoảng sợ",
+     "n": "Không có cơn hoảng sợ bất ngờ (ICD-11 CDDR 2024 mục 6B23, ranh giới)."
+    },
+    {
+     "t": "Rối loạn ám ảnh – cưỡng chế",
+     "n": "Ám ảnh và hành vi chỉ xoay quanh việc mắc bệnh, không có chủ đề khác (ICD-11 CDDR 2024 mục 6B23, ranh giới)."
+    },
+    {
+     "t": "Rối loạn hoang tưởng (thể cơ thể)",
+     "n": "Còn chấp nhận cách giải thích khác khi bình tĩnh, nội dung hợp lý về y học, không loạn thần."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích rõ và đồng cảm: công nhận nỗi sợ sau chuyện anh Sang; bầm và chảy máu lợi giải thích được bởi thuốc loãng máu cộng thuốc đau vai và va chạm; công thức máu bình thường; gọi tên tình trạng lo âu về bệnh tật là vấn đề có thật, điều trị được",
+     "v": "c",
+     "n": "Người lo bệnh hay thấy mình không được xem trọng, quan hệ xấu đi và đi khám khắp nơi (ICD-11 CDDR 2024 mục 6B23 tr. 319). Liệu pháp tâm lý kết hợp điều trị triệu chứng cơ thể (QĐ 2058/2020 Bài 25 mục 4.1)."
+    },
+    {
+     "t": "Ngưng meloxicam và mọi thuốc kháng viêm không steroid; giảm đau vai gáy bằng paracetamol khi cần, chỉnh tư thế làm việc, tập cổ vai",
+     "v": "c",
+     "n": "NSAID làm tăng nguy cơ chảy máu khi dùng kháng đông, nên tránh (ESC 2019 mục 8.2; ESC 2024 rung nhĩ Hình 10: thay thuốc giảm đau). Không dùng thuốc: giáo dục, tư thế, tập (QĐ 361/2014 Hội chứng cổ – vai – cánh tay mục 4.2.1)."
+    },
+    {
+     "t": "Uống lại rivaroxaban 10 mg ngày 1 viên ngay hôm nay, không tự ngưng; nhắn bác sĩ đang theo dõi kháng đông",
+     "v": "c",
+     "n": "Thuyên tắc phổi không rõ yếu tố thúc đẩy: kháng đông vô thời hạn nên cân nhắc (ESC 2019 mục 8.4, IIa-A), liều giảm rivaroxaban 10 mg sau 6 tháng (IIa-A); ngưng thì tái phát khoảng 4,5%/năm (mục 8.1)."
+    },
+    {
+     "t": "Giới thiệu liệu pháp nhận thức – hành vi (CBT) cho lo âu bệnh tật làm nền tảng (chuyên viên tâm lý hoặc chuyên khoa tâm thần, buổi hằng tuần); chưa cần thuốc tâm thần ngay, hoặc phối hợp thêm SSRI nếu người bệnh muốn",
+     "v": "c",
+     "n": "CBT điều chỉnh cho lo bệnh (5–10 buổi) cải thiện kéo dài ở bệnh nhân nội khoa (Tyrer 2014, Lancet). Canada 2014: không phối hợp thường quy CBT và thuốc ngay từ đầu (viết cho rối loạn lo âu); QĐ 2058/2020 Bài 25 mục 4.2 ghi hóa dược kèm tâm lý (viết cho rối loạn cơ thể hóa). Cả hai đều được."
+    },
+    {
+     "t": "Thỏa thuận giảm hành vi duy trì lo: soi người không quá 1 lần/ngày, bỏ đo và chụp ảnh; tra mạng gói trong một khung ngắn, không tra ban đêm; chồng không trả lời trấn an lặp lại",
+     "v": "c",
+     "n": "Kiểm tra cơ thể, tìm thông tin, tìm trấn an là phần cốt lõi của rối loạn (ICD-11 CDDR 2024 mục 6B23 tr. 317). Con số giới hạn là thiết kế của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không chụp CT toàn thân, không tủy đồ, không làm lại công thức máu chỉ để trấn an; ghi rõ khi nào sẽ xét nghiệm lại",
+     "v": "c",
+     "n": "Khám và xét nghiệm lặp lại không cần thiết nuôi vòng lo (ICD-11 CDDR 2024 mục 6B23 tr. 319); đi khám nhiều nơi gây tốn kém, thêm lo âu, trầm cảm (QĐ 2058/2020 Bài 25 mục 5)."
+    },
+    {
+     "t": "Chưa ký giấy chứng nhận sức khỏe ở lượt khám này; hướng dẫn khám sức khỏe đúng quy trình tại cơ sở khám sức khỏe, khai trung thực tiền sử huyết khối và thuốc kháng đông",
+     "v": "c",
+     "n": "Khám bệnh ngoại trú không phải khám sức khỏe (TT 32/2023/TT-BYT Điều 30 khoản 2a); khám sức khỏe phải đủ nội dung theo mẫu (TT 32/2023 Điều 36, sửa bởi TT 25/2026). Không hứa trước kết quả."
+    },
+    {
+     "t": "Dặn an toàn: đi cấp cứu khi chấn thương đầu, đau đầu đột ngột dữ dội, yếu liệt, nôn ra máu, phân đen, chảy máu không cầm, khó thở, đau sưng chân; đội mũ, đeo đai khi làm trên cao và bàn với bác sĩ kháng đông về công việc giàn giáo",
+     "v": "c",
+     "n": "Đang dùng kháng đông bị chấn thương đầu phải đến khoa cấp cứu (NICE NG232 2023 mục 1.2.4). Hạn chế công việc nguy hiểm khi dùng kháng đông (ESC 2024 rung nhĩ Hình 10, viết cho rung nhĩ). Đau đầu đột ngột, dấu thần kinh là cờ đỏ (SNNOOP10 2019)."
+    },
+    {
+     "t": "Hẹn tái khám cố định sau 6 tuần, gặp đúng lịch dù đang lo hay không",
+     "v": "c",
+     "n": "Theo dõi đáp ứng và kháng đông (ESC 2019 mục 8.4: đánh giá lại định kỳ). Khoảng 6 tuần là thiết kế của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trao đổi bảo hộ khi sơn (thông gió, mặt nạ lọc hơi dung môi, đọc nhãn sản phẩm) và khám bệnh nghề nghiệp nếu đơn vị có tổ chức",
+     "v": "a",
+     "n": "Không phủ nhận nguy cơ nghề: benzen gây bạch cầu cấp dòng tủy (IARC, bảng phân loại theo vị trí ung thư); nhiễm độc benzen và đồng đẳng là bệnh nghề nghiệp được bảo hiểm (TT 60/2025/TT-BYT). Sơn của chị có benzen hay không thì chưa biết."
+    },
+    {
+     "t": "Tập thư giãn, vận động thể lực đều, giữ giờ ngủ",
+     "v": "a",
+     "n": "Thư giãn có tác dụng (QĐ 2058/2020 Bài 25 mục 4.3); mhGAP 2023 ANX4, ANX5 cho lo âu lan tỏa, hoảng sợ (ngoại suy)."
+    },
+    {
+     "t": "Kê SSRI ngay (ví dụ sertralin khởi liều thấp, tăng dần) cùng với CBT",
+     "v": "a",
+     "n": "QĐ 2058/2020 Bài 25 mục 4.1, 4.3 (đơn trị, khởi liều thấp; sertralin 50–200 mg/24 giờ); fluoxetin có hiệu quả hơn giả dược trên thang lo bệnh (Fallon 2017). Đang dùng kháng đông: SSRI tăng nguy cơ chảy máu (NICE CG113 1.2.29)."
+    },
+    {
+     "t": "Kê benzodiazepin hoặc thuốc ngủ dùng hằng ngày để bớt lo",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6 không khuyến cáo (lo âu cấp nặng tối đa 3–7 ngày); QĐ 2058/2020 Bài 25 mục 4.1 hạn chế giải lo âu gây nghiện; chị còn làm trên giàn giáo."
+    },
+    {
+     "t": "Trấn an qua loa 'không sao đâu, đừng lo' rồi cho về, không hẹn",
+     "v": "w",
+     "n": "Lo dai dẳng dù đã được trấn an (ICD-11 CDDR 2024 mục 6B23 tr. 319); bỏ sót meloxicam, việc bỏ liều kháng đông và nỗi lo thật."
+    },
+    {
+     "t": "Ký luôn 'đủ sức khỏe' làm việc trên cao cho chị kịp nộp",
+     "v": "w",
+     "n": "Không đúng quy trình (TT 32/2023 Điều 30 khoản 2a, Điều 36 sửa bởi TT 25/2026), chưa khám đủ; bỏ qua việc đang dùng kháng đông là mất an toàn cho chính chị."
+    },
+    {
+     "t": "Đồng ý cho ngưng rivaroxaban vì đang bầm, chảy máu lợi",
+     "v": "h",
+     "n": "Chảy máu nhỏ do NSAID sửa được; ngưng kháng đông sau thuyên tắc phổi không rõ yếu tố thì nguy cơ tái phát cao (ESC 2019 mục 8.1, 8.4)."
+    },
+    {
+     "t": "Cho tiếp meloxicam hoặc đổi sang NSAID khác vì vai còn đau",
+     "v": "h",
+     "n": "NSAID trên nền kháng đông làm tăng chảy máu (ESC 2019 mục 8.2; ESC 2024 rung nhĩ Hình 10)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn lo âu bệnh tật (ICD-11 6B23.0, hiểu biết khá đến tốt; ICD-10 F45.2), khởi phát sau tin đồng nghiệp bị bạch cầu cấp, tăng từ khi đổi thuốc kháng đông",
+     "Bầm tím, chảy máu lợi do rivaroxaban cộng meloxicam tự mua 5 ngày và va chạm nghề nghiệp; chưa thấy bệnh máu, gan, thận",
+     "Tiền sử huyết khối tĩnh mạch sâu và thuyên tắc phổi không rõ yếu tố, đang chỉ định kháng đông kéo dài, tự bỏ liều 2 ngày",
+     "Đau vai gáy do tư thế sơn trần; nhu cầu giấy khám sức khỏe để nhận công trình"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự hỏi: vết bầm (ở đâu, sau gì, tan không) → chảy máu nơi khác và phân đen → triệu chứng toàn thân → tiền sử huyết khối, thuốc đang dùng → thuốc mua thêm và liều bỏ → chị lo nhất điều gì → việc làm vì lo (soi, tra, hỏi, đi thử máu) → ảnh hưởng công việc → khí sắc, tự hại → mong gì ở lần khám.",
+     "Khám: da toàn thân (vị trí và kiểu xuất huyết), lợi, hạch, gan lách, hai chân, tâm thần. Công thức máu làm vì có chảy máu mới, không vì người bệnh đòi.",
+     "Đủ tiêu chuẩn ICD-11: bận tâm dai dẳng về bệnh nặng, hành vi lặp lại, suy giảm chức năng (CDDR 2024 mục 6B23 tr. 317). Vì chị có nguy cơ thật (đang dùng kháng đông, tiếp xúc dung môi), ngưỡng chẩn đoán phải cao: chỉ kết luận khi lo và hành vi rõ ràng quá mức so với nguy cơ (tr. 319).",
+     "Hiểu biết khá đến tốt: phần lớn thời gian còn chấp nhận khả năng khác, chỉ mất khi quá lo (6B23.0, tr. 318).",
+     "Hai thứ làm nhiễu: meloxicam làm vết bầm và chảy máu nhiều hơn (nhìn như bệnh máu) và việc tự bỏ rivaroxaban (nguy cơ thật, lớn hơn chuyện chị đang sợ). Chỉ lộ khi hỏi cụ thể.",
+     "Phân biệt trong lo âu lan tỏa, trầm cảm, hoảng sợ, ám ảnh – cưỡng chế, hoang tưởng theo ranh giới ICD-11 (tr. 320–321)."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự ưu tiên: an toàn trước (bỏ NSAID, uống lại kháng đông, dấu hiệu cấp cứu), sau đó giải thích và điều trị lo âu, cuối cùng là giấy tờ.",
+     "Kháng đông: chỉ định kéo dài sau thuyên tắc phổi không rõ yếu tố (ESC 2019 mục 8.4, IIa-A), liều rivaroxaban 10 mg sau 6 tháng (IIa-A), đánh giá lại dung nạp, tuân thủ, gan, thận, nguy cơ chảy máu định kỳ (I-C).",
+     "Điều trị lo bệnh: CBT là nền tảng; Tyrer 2014 (444 bệnh nhân nội khoa, 5–10 buổi) cải thiện điểm lo bệnh hơn chăm sóc thường ở 1 năm; thử nghiệm Fallon 2017 cho tỉ lệ đáp ứng 47,2% khi phối hợp fluoxetin với CBT, 41,8% khi dùng một trong hai, 29,6% với giả dược (từng cách đơn độc không khác giả dược có ý nghĩa; CBT đơn độc không hơn giả dược trên thang Whiteley). Đang dùng kháng đông nên chưa vội thêm SSRI. Tài liệu đã tải không có hướng dẫn điều trị riêng cho lo âu bệnh tật.",
+     "Hai nguồn khác nhau về phối hợp thuốc ngay: Canada 2014 không khuyến cáo phối hợp thường quy từ đầu (dữ liệu các rối loạn lo âu); QĐ 2058/2020 Bài 25 mục 4.2 ghi hóa dược kèm tâm lý (rối loạn cơ thể hóa). Khác bệnh và cách tổng hợp bằng chứng; ca chấp nhận cả hai.",
+     "Giấy sức khỏe: nói thẳng đây là khám bệnh, không phải khám sức khỏe (TT 32/2023 Điều 30 khoản 2a). Hẹn đi khám đúng nơi, mang sổ khám, khai đủ; việc làm trên cao bàn thêm với bác sĩ kháng đông. Tiêu chuẩn sức khỏe làm việc trên cao không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Rivaroxaban (đang dùng)",
+      "ham_luong": "10 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định mỗi ngày, bắt đầu lại hôm nay",
+      "so_ngay": "Dài hạn; bác sĩ kháng đông đánh giá lại định kỳ",
+      "ghi_chu": "Giữ nguyên liều đang dùng; ESC 2019 mục 8.4 (liều giảm 10 mg sau 6 tháng, IIa-A)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên mỗi lần, cách 6–8 giờ; tối đa 3 g/ngày (thận trọng hơn) hoặc 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau vai gáy",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Thay meloxicam. 500–1.000 mg/lần, không quá 4 g/24 giờ (QĐ 361/2014 Phụ lục thuốc giảm đau mục 3.1) hoặc không quá 3 g/ngày (QĐ 3610/2015, Ngộ độc paracetamol mục 6)."
+     }
+    ],
+    "dan_do": [
+     "Bỏ vỉ thuốc đau vai; mua thuốc ở đâu cũng nói: 'tôi đang uống thuốc loãng máu'. Không uống thuốc đau xương khớp không rõ tên.",
+     "Uống lại rivaroxaban 10 mg hôm nay, mỗi ngày 1 viên; muốn ngưng vì bất cứ lý do gì thì hỏi bác sĩ trước (ESC 2019 mục 8.4).",
+     "Bầm nhỏ ở chỗ va chạm là chuyện có thể gặp khi uống thuốc loãng máu; đến ngay cấp cứu nếu đập đầu, nhức đầu đột ngột dữ dội, yếu tay chân, nôn ra máu, phân đen, chảy máu không cầm, khó thở, chân sưng đau.",
+     "Soi người tối đa 1 lần/ngày, không đo, không chụp; không tra bệnh ban đêm (mức giới hạn là thiết kế của ca, không có trong tài liệu đã tải). Ghi vào sổ mỗi lần muốn kiểm tra và điều gì làm mình muốn kiểm tra.",
+     "Đi buổi CBT hằng tuần; tái khám sau 6 tuần, mang sổ (khoảng hẹn là thiết kế của ca, không có trong tài liệu đã tải).",
+     "Giấy khám sức khỏe: đến cơ sở khám sức khỏe, mang sổ khám bệnh, khai thật."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 6 tuần",
+   "tiep_don": "Chị Nga đến đúng hẹn, anh Khải (chồng) đi cùng. Sổ ghi: rivaroxaban uống đều, đã ngưng thuốc đau vai, đã dự 4 buổi CBT hằng tuần. Ba hôm nay chị nhức đầu và lại xin thử máu, 'chụp cái đầu'. Điều dưỡng Linh đo: mạch 80 l/p, HA 124/78 mmHg, nhiệt độ 36,6 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Gọi xe cấp cứu vì 'người uống thuốc loãng máu bị nhức đầu' là quá mức khi đau từ từ, không chấn thương, thần kinh bình thường, huyết áp ổn (không có cờ đỏ theo SNNOOP10 2019). Chị sẽ tin mình vừa thoát chảy máu não và mọi cơn nhức đầu sau này đều thành cấp cứu. Công CBT sáu tuần qua bị xóa, gia đình tốn kém, chỗ cấp cứu bị chiếm vô ích.",
+    "chuyen_tuyen": "Chuyển tuyến chỉ để chụp CT đầu vì phòng khám không có CT thì không đúng chỉ định: không đập đầu, không đột ngột, không dấu thần kinh. Chị tốn một ngày công, và kết quả bình thường cũng chỉ yên được vài hôm rồi tìm thứ khác để lo (ICD-11 CDDR 2024 mục 6B23 tr. 319).",
+    "nhap_vien": "Nhập viện vì nhức đầu và lo lắng, hay coi 6 tuần còn lo là điều trị thất bại, đều không đúng: chị đang đi làm, ngủ khá hơn, không có ý nghĩ tự hại. Nằm viện cắt mạch CBT hằng tuần và củng cố niềm tin mình bệnh nặng. Đỡ một phần sau 4 buổi là lúc cần đi tiếp liệu trình (Tyrer 2014: 5–10 buổi)."
+   },
+   "loi_mo": "Đỡ nhiều rồi bác sĩ, mà ba hôm nay nhức đầu quá. Uống thuốc loãng máu, tôi sợ máu chảy trong đầu. Cho tôi chụp cái hình với thử máu lại lần nữa thôi.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "124/78",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nhức đầu 3 hôm nay, sợ chảy máu trong đầu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do lượt này"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Đau siết như đội nón chật hai bên thái dương và gáy, mức vừa, tăng về chiều sau khi ngửa cổ sơn trần ngoài nắng; không đột ngột, đi lại không tăng, không nôn, không nhìn mờ, không yếu tê, không sốt. Nghỉ và uống 1 viên paracetamol thì đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu căng thẳng, không cờ đỏ"
+    },
+    {
+     "id": "chan_thuong",
+     "noi_dung": "Không ngã, không đập đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không chấn thương đầu"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Từ khi bỏ thuốc đau vai thì lợi hết chảy máu, vết bầm ít hẳn. Không phân đen, không chảy máu cam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết chảy máu"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Rivaroxaban đủ từng ngày. Paracetamol 2–3 ngày mỗi tuần, ngày không quá 3 viên. Không mua thêm thuốc ngoài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ"
+    },
+    {
+     "id": "tien_bo",
+     "noi_dung": "Soi người từ hàng chục lần còn 1–2 lần/ngày, tra mạng còn chừng 2 đêm/tuần, ngủ 6–7 giờ, tháng này đi làm gần đủ, đã lên giàn giáo tầng thấp có đeo đai. Tự chấm lo từ 8 còn 5 trên 10.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "con_lo",
+     "noi_dung": "Mỗi lần nhức đầu hay bầm mới vẫn tin mình bị gì đó vài giờ. Tuần trước định đi thử máu nhưng nhớ lời dặn nên ghi sổ rồi hoãn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn triệu chứng, đã có kỹ năng"
+    },
+    {
+     "id": "chong_ke",
+     "noi_dung": "Anh Khải: tối vẫn hỏi 'có sao không' vài lần, anh quen miệng trả lời 'không sao'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trấn an lặp lại còn tiếp diễn"
+    },
+    {
+     "id": "cbt",
+     "noi_dung": "Đủ 4 buổi, có ghi nhật ký; hiểu vòng 'thấy dấu hiệu → sợ → kiểm tra → yên chốc lát → sợ hơn'. Buổi sau tập chịu đựng cảm giác chưa chắc chắn mà không kiểm tra.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ liệu pháp"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Không buồn chán, không ý nghĩ tự hại. Không muốn uống thêm thuốc 'vì đã uống thuốc loãng máu rồi'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "An toàn; ý muốn về thuốc"
+    },
+    {
+     "id": "giay_tom_tat",
+     "noi_dung": "Chị lỡ đợt nộp giấy đầu; chủ thầu cho làm phần tầng thấp và hẹn nộp ở đợt cuối tháng này. Chị đã đến bệnh viện huyện đăng ký khám sức khỏe, chưa nộp tờ khai tiền sử; nơi đó dặn ai đang điều trị bệnh thì mang giấy tóm tắt của bác sĩ. Chị ngập ngừng hỏi: ghi 'khỏe bình thường', khỏi ghi huyết khối với thuốc loãng máu được không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chuyện khám sức khỏe, công trình mới, hoặc còn cần gì thêm.",
+     "k": 1,
+     "y": "Vẫn là chuyện giấy chứng nhận sức khỏe"
+    }
+   ],
+   "kham": {
+    "than_kinh": {
+     "a": "Tỉnh, đồng tử đều, phản xạ ánh sáng tốt; không yếu liệt, cảm giác và phản xạ cân đối, dáng đi bình thường; cổ mềm.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Gai thị bờ rõ, không phù, không xuất huyết võng mạc.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Cơ thang và cơ cạnh cổ co cứng, ấn đau, ấn cơ quanh sọ tái hiện cơn đau.",
+     "k": 1
+    },
+    "da": {
+     "a": "Còn vài vết nhỏ vàng nhạt ở cẳng chân; vết ở tay đã hết. Không chấm xuất huyết.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không sưng, không đau bắp chân.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không phù.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, không âm thổi.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Bớt căng, nói chậm hơn, kể được vòng lo của mình; vẫn hỏi 'chắc không bác sĩ'. Hiểu biết tốt. Không ý tưởng tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "Không thay đổi so với 6 tuần trước.",
+     "n": "Không có chảy máu mới, công thức máu vừa bình thường: làm lại lúc này chỉ là trấn an (ICD-11 CDDR 2024 mục 6B23 tr. 319)."
+    },
+    "creat": {
+     "v": "n",
+     "r": "Không thay đổi.",
+     "n": "Vừa đánh giá 6 tuần trước; theo lịch định kỳ của bác sĩ kháng đông (ESC 2019 mục 8.4)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Phòng khám không có CT. Không chấn thương đầu, đau tăng dần, thần kinh bình thường: không chuyển tuyến để chụp."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "Không thấy bất thường.",
+     "n": "Không có dấu báo động (SNNOOP10 2019)."
+    },
+    "inr": {
+     "v": "n",
+     "r": "PT/INR 1,2.",
+     "n": "Không cần theo dõi đông máu thường quy với rivaroxaban (ESC 2024 rung nhĩ mục 6.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lo âu bệnh tật đáp ứng một phần sau 4 buổi CBT; đau đầu có lẽ kiểu căng thẳng, không dấu báo động",
+     "ok": 1,
+     "n": "Hành vi kiểm tra và suy giảm chức năng giảm rõ nhưng chưa hết. Đau hai bên, siết, mức vừa, không tăng khi vận động thường, không nôn phù hợp đặc điểm đau đầu căng thẳng (ICHD-3 mục 2), chưa đủ số cơn để phân loại."
+    },
+    {
+     "t": "Xuất huyết nội sọ do thuốc kháng đông (bệnh thực thể)",
+     "n": "Không chấn thương, khởi phát không đột ngột, không dấu thần kinh, không phù gai."
+    },
+    {
+     "t": "Đau đầu thứ phát khác (bệnh thực thể)",
+     "n": "Không sốt, không dấu toàn thân, không đổi theo tư thế, không tiến triển (SNNOOP10 2019)."
+    },
+    {
+     "t": "Điều trị thất bại, cần đổi phương án ngay",
+     "n": "Tần suất soi, tra, mất ngủ, nghỉ làm đều giảm sau mới 4 buổi; CBT còn đang giữa liệu trình."
+    },
+    {
+     "t": "Giai đoạn trầm cảm mới xuất hiện",
+     "n": "Không khí sắc trầm, không mất hứng thú."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đánh giá cờ đỏ đau đầu bằng hỏi và khám, giải thích kết quả; xử trí đau đầu bằng nghỉ, uống đủ nước, tư thế, tập cổ vai, paracetamol khi cần; không NSAID",
+     "v": "c",
+     "n": "Sàng cờ đỏ theo SNNOOP10 2019 (dấu thần kinh, đột ngột, sau chấn thương, phù gai…). Paracetamol 500–1.000 mg/lần, không quá 4 g/ngày (QĐ 361/2014 Phụ lục giảm đau mục 3.1) hoặc 3 g/ngày (QĐ 3610/2015 mục 6); NSAID tránh khi dùng kháng đông (ESC 2019 mục 8.2)."
+    },
+    {
+     "t": "Xác nhận đỡ một phần là tiến bộ thật; tiếp tục CBT cho đủ liệu trình, đưa cơn nhức đầu vào bài tập không kiểm tra, không đổi phương án vội",
+     "v": "c",
+     "n": "CBT cho lo bệnh 5–10 buổi, lợi ích còn thấy ở 2 năm (Tyrer 2014). Thử thuốc khi không lợi hoặc đáp ứng hạn chế sau CBT (Canada 2014, mục phối hợp tâm lý và thuốc); mới 4 buổi thì chưa kết luận."
+    },
+    {
+     "t": "Hướng dẫn anh Khải không trả lời trấn an lặp lại: nghe, nhắc lại kế hoạch đã thống nhất, khen khi chị hoãn được việc kiểm tra",
+     "v": "c",
+     "n": "Tìm trấn an lặp lại là hành vi duy trì (ICD-11 CDDR 2024 mục 6B23 tr. 317). Cách đáp cụ thể là thiết kế của ca."
+    },
+    {
+     "t": "Viết giấy tóm tắt bệnh trung thực cho nơi khám sức khỏe (tiền sử huyết khối, rivaroxaban đang dùng, tình trạng hiện tại, lưu ý làm trên cao); không ghi 'bình thường' để giấu, không tự phân loại sức khỏe",
+     "v": "c",
+     "n": "Phân loại sức khỏe do cơ sở khám sức khỏe thực hiện theo mẫu, đủ nội dung (TT 32/2023 Điều 32, Điều 36 sửa bởi TT 25/2026). Hạn chế việc nguy hiểm khi dùng kháng đông (ESC 2024 rung nhĩ Hình 10)."
+    },
+    {
+     "t": "Duy trì rivaroxaban và lịch đánh giá lại với bác sĩ kháng đông",
+     "v": "c",
+     "n": "Đánh giá định kỳ dung nạp, tuân thủ, gan, thận, nguy cơ chảy máu (ESC 2019 mục 8.4, I-C)."
+    },
+    {
+     "t": "Hẹn tái khám sau 6 tuần; dặn lại dấu hiệu cấp cứu, nhất là chấn thương đầu",
+     "v": "c",
+     "n": "NICE NG232 2023 mục 1.2.4 (chấn thương đầu khi dùng kháng đông); khoảng hẹn là thiết kế của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bàn thêm SSRI nếu sau liệu trình vẫn còn lo nhiều hoặc chị đổi ý, cân nhắc nguy cơ chảy máu, thuốc bảo vệ dạ dày",
+     "v": "a",
+     "n": "Canada 2014: thử thuốc khi CBT đáp ứng hạn chế; SSRI tăng chảy máu tiêu hóa trên, nhất là kèm NSAID; NICE CG113 1.2.29 xét thuốc bảo vệ dạ dày khi có thuốc ảnh hưởng đông máu."
+    },
+    {
+     "t": "Coi là thất bại, thêm ngay thuốc hướng thần liều cao và ngưng CBT",
+     "v": "w",
+     "n": "Đang đáp ứng; CBT còn giữa liệu trình (Tyrer 2014). Thuốc khởi đầu liều thấp, tăng dần (QĐ 2058/2020 Bài 25 mục 4.1)."
+    },
+    {
+     "t": "Cho thử lại công thức máu và gửi chụp CT đầu 'để chị yên tâm'",
+     "v": "w",
+     "n": "Không có chỉ định; mỗi lần làm theo nỗi lo lại dạy chị rằng phải kiểm tra mới an toàn (ICD-11 CDDR 2024 mục 6B23 tr. 317, 319)."
+    },
+    {
+     "t": "Kê benzodiazepin vài tuần cho hết nhức đầu, mất ngủ",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6 không khuyến cáo (lo âu cấp nặng tối đa 3–7 ngày); QĐ 2058/2020 Bài 25 mục 5: biến chứng do lạm dụng thuốc giải lo âu; công việc trên cao."
+    },
+    {
+     "t": "Ghi giấy 'sức khỏe bình thường', bỏ qua huyết khối và thuốc kháng đông theo ý chị",
+     "v": "h",
+     "n": "Thông tin sai cho người phân việc trên cao, nguy hiểm khi ngã, đập đầu (NICE NG232 2023 mục 1.2.4)."
+    },
+    {
+     "t": "Cho tạm ngưng rivaroxaban đến khi hết nhức đầu, hoặc dùng NSAID giảm đau",
+     "v": "h",
+     "n": "Không có chảy máu; ngưng thì tăng nguy cơ tái phát thuyên tắc (ESC 2019 mục 8.1, 8.4), NSAID làm tăng chảy máu (mục 8.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn lo âu bệnh tật (ICD-11 6B23.0) đáp ứng một phần sau 6 tuần, 4 buổi CBT",
+     "Đau đầu có lẽ kiểu căng thẳng, không dấu báo động",
+     "Đang dùng rivaroxaban đều, hết chảy máu sau khi ngưng meloxicam",
+     "Cần giấy tóm tắt bệnh trung thực cho khám sức khỏe"
+    ],
+    "phan_tich_chan_doan": [
+     "So với lượt 1: soi người, tra mạng, mất ngủ, nghỉ làm đều giảm; còn tin mình bệnh vài giờ mỗi khi có cảm giác mới và còn hỏi trấn an. Đó là đỡ một phần, không phải thất bại sớm.",
+     "Phân biệt hồi phục chậm bình thường với thất bại: xem hướng thay đổi của hành vi và chức năng, không chỉ việc còn lo hay không; kiểm liệu trình đã đủ chưa (4/5–10 buổi).",
+     "Nhức đầu ở người dùng kháng đông phải được hỏi, khám nghiêm túc: chấn thương, kiểu khởi phát, dấu thần kinh, đáy mắt. Làm đúng bước này mới được phép không chụp.",
+     "Kiểu hiểu sai thảm họa (đau đầu căng thẳng thành bệnh nguy hiểm) là đặc điểm thường gặp của rối loạn (ICD-11 CDDR 2024 mục 6B23 tr. 318)."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ kế hoạch: CBT đủ liệu trình, người nhà bớt trấn an, lịch khám cố định. Chỉ thêm SSRI khi đáp ứng hạn chế sau liệu trình hoặc người bệnh muốn (Canada 2014), có tính nguy cơ chảy máu (NICE CG113 1.2.29).",
+     "Nếu dùng SSRI: khởi đầu thấp, tăng dần (QĐ 2058/2020 Bài 25 mục 4.1), tác dụng sau khoảng 2–8 tuần, đủ sau 12 tuần hoặc hơn, duy trì ít nhất 12–24 tháng ở phần lớn người, không ngưng đột ngột (Canada 2014).",
+     "Giấy tờ: bác sĩ điều trị chỉ tóm tắt sự thật; phân loại do cơ sở khám sức khỏe (TT 32/2023 Điều 32, Điều 36 sửa bởi TT 25/2026). Nói với chị vì sao giấu thuốc loãng máu là hại chính mình."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Rivaroxaban (đang dùng)",
+      "ham_luong": "10 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Giờ cố định",
+      "so_ngay": "Dài hạn, đánh giá lại định kỳ",
+      "ghi_chu": "Giữ nguyên; ESC 2019 mục 8.4."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên/lần, cách 6–8 giờ; tối đa 3 g/ngày (thận trọng hơn) hoặc 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau đầu, vai gáy",
+      "so_ngay": "Khi cần; báo bác sĩ nếu phải uống gần như mỗi ngày",
+      "ghi_chu": "Không quá 4 g/24 giờ (QĐ 361/2014 Phụ lục thuốc giảm đau mục 3.1) hoặc không quá 3 g/ngày (QĐ 3610/2015 mục 6)."
+     }
+    ],
+    "dan_do": [
+     "Chị đang đi đúng hướng; còn lo từng lúc là bình thường ở giai đoạn này. Đi nốt các buổi CBT.",
+     "Khi muốn thử máu hay soi người: ghi sổ, đợi 30 phút, làm việc đã hẹn với chuyên viên tâm lý (thời gian chờ là thiết kế của ca).",
+     "Đến cấp cứu ngay nếu đập đầu, nhức đầu đột ngột dữ dội, yếu tê, nói khó, nhìn mờ, nôn nhiều, lơ mơ, phân đen.",
+     "Mang giấy tóm tắt đến nơi khám sức khỏe; trên giàn giáo luôn đội mũ, đeo đai.",
+     "Tái khám sau 6 tuần cùng anh Khải (khoảng hẹn là thiết kế của ca, không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Nga học đủ 8 buổi CBT trong khoảng ba tháng, không cần dùng SSRI. Sáu tháng sau chị không còn đi thử máu ngoài lịch, không còn soi người hằng ngày, ngủ được và làm đủ công; khi có vết bầm mới chị xem một lần rồi thôi. Nơi khám sức khỏe kết luận theo quy trình sau khi có đủ hồ sơ, chủ thầu xếp chị phần việc ở thấp theo trao đổi với bác sĩ kháng đông. Chị vẫn uống rivaroxaban, không tái phát huyết khối, không chảy máu đáng kể; bác sĩ ghi nhận đã hết tiêu chuẩn rối loạn, hẹn quay lại nếu nỗi lo trở lại.",
+ "nhieu": [
+  "Meloxicam mua ở tiệm 5 ngày: làm vết bầm, chảy máu lợi tăng lên, trông giống 'bệnh máu'.",
+  "Ba phiếu công thức máu bình thường: dễ khiến bác sĩ kết luận 'không sao' rồi cho về, bỏ sót cả nỗi lo lẫn thuốc.",
+  "Nghề sơn và cái chết của anh Sang: nguy cơ nghề có thật, không được gạt đi, cũng không biến thành lý do làm tủy đồ.",
+  "Đổi warfarin sang rivaroxaban: hết thử INR nhưng không phải 'hết ai theo dõi'.",
+  "Nhức đầu ở lượt 2 trên nền kháng đông: phải loại cờ đỏ trước khi gọi là lo."
+ ],
+ "bai_hoc_bien": [
+  "Đổi thuốc là thời điểm dễ khởi phát lo bệnh: khi đổi kháng đông nên nói trước vì sao hết phải thử máu và cái gì vẫn được theo dõi.",
+  "Người 'tự uống thuốc trước 5 ngày' thường không gọi đó là thuốc: hỏi riêng thuốc đau, thuốc tiệm, và liều tự bỏ.",
+  "Phòng khám không có CT không phải là lý do chuyển tuyến; chỉ định mới là lý do. Chấn thương đầu khi dùng kháng đông thì phải đến cấp cứu.",
+  "Người xin giấy khám sức khỏe có thể giấu thông tin để giữ việc: giải thích quy trình và viết đúng sự thật.",
+  "Đỡ một phần giữa liệu trình: đo bằng hành vi và chức năng, đừng đổi thuốc vội."
+ ],
+ "diem_nho": [
+  "ICD-11 6B23: sợ dai dẳng mắc bệnh nặng kèm kiểm tra, tìm thông tin, tìm trấn an hoặc né tránh, gây đau khổ hoặc suy giảm chức năng (CDDR 2024 tr. 317).",
+  "Người có nguy cơ thật (bệnh kèm, phơi nhiễm) thì ngưỡng chẩn đoán phải cao (CDDR 2024 tr. 319).",
+  "CBT là nền tảng (Tyrer 2014); fluoxetin có bằng chứng (Fallon 2017); đang dùng kháng đông thì tính nguy cơ chảy máu khi thêm SSRI.",
+  "Dùng kháng đông: tránh NSAID (ESC 2019 mục 8.2); không tự ngưng; đánh giá lại định kỳ (mục 8.4).",
+  "Khám bệnh ngoại trú không thay khám sức khỏe (TT 32/2023 Điều 30 khoản 2a)."
+ ],
+ "nguon": [
+  "WHO – ICD-11 CDDR 2024 – TL-0571 – mục 6B23 (tr. 317–321), bảng đối chiếu ICD-10 (F45.2).",
+  "BYT – QĐ 2058/QĐ-BYT 2020 – TL-0443 – Bài 25 (mục 3.1.2, 4.1–4.3, 5).",
+  "ESC 2019 thuyên tắc phổi cấp – TL-0089 – mục 8.1, 8.2, 8.4.",
+  "ESC 2024 rung nhĩ – TL-0303 – mục 6.2, Hình 10 (viết cho rung nhĩ, ngoại suy).",
+  "WHO mhGAP 2023 – TL-0573 – ANX4, ANX5, ANX6.",
+  "Canada 2014 – hướng dẫn rối loạn lo âu, PTSD, OCD – TL-0596 – phần điều trị tâm lý và thuốc, an toàn, theo dõi.",
+  "NICE CG113 – rối loạn lo âu lan tỏa và hoảng sợ – mục 1.2.29.",
+  "BYT – QĐ 361/QĐ-BYT 2014 – TL-0286 – Hội chứng cổ – vai – cánh tay (mục 4.2.1); Phụ lục thuốc giảm đau (mục 3.1).",
+  "BYT – TT 32/2023/TT-BYT – TL-0669 – Điều 30, 32, 36; TT 25/2026/TT-BYT – sửa Điều 36.",
+  "BYT – QĐ 3610/QĐ-BYT 2015 – TL-0035 – Ngộ độc paracetamol mục 6.",
+  "ICHD-3 (2018) – TL-0480 – mục 2 đau đầu kiểu căng thẳng; SNNOOP10 2019 – TL-0476.",
+  "Nguồn bổ sung tự tìm: Tyrer P và cs. Lancet 2014;383:219-25. https://doi.org/10.1016/S0140-6736(13)61905-4",
+  "Nguồn bổ sung tự tìm: Fallon BA và cs. Am J Psychiatry 2017;174:756-64. https://doi.org/10.1176/appi.ajp.2017.16020189",
+  "Nguồn bổ sung tự tìm: NICE NG232 (chấn thương đầu, 2023) – https://www.nice.org.uk/guidance/ng232/chapter/recommendations",
+  "Nguồn bổ sung tự tìm: IARC Monographs, bảng phân loại theo vị trí ung thư – https://monographs.iarc.who.int/wp-content/uploads/2019/07/Classifications_by_cancer_site.pdf",
+  "Nguồn bổ sung tự tìm: TT 60/2025/TT-BYT (danh mục bệnh nghề nghiệp), qua bài VnEconomy – https://vneconomy.vn/chi-tiet-35-benh-nghe-nghiep-duoc-huong-bao-hiem-xa-hoi-tu-1522026.htm"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-25. Đã đọc: TL-0571 mục 6B23; TL-0443 Bài 25; TL-0089 mục 8.1–8.4; TL-0303 mục 6.2, Hình 9–10; TL-0573 ANX1–7; TL-0596 phần điều trị; TL-0286; TL-0669 Điều 30–36 và TT 25/2026; TL-0476; TL-0480; TL-0035 (ngộ độc paracetamol mục 6); NICE CG113 mục 1.2.29; PubMed 24139977, 28877841, 28659038.",
+  "Không có trong tài liệu đã tải: hướng dẫn điều trị riêng cho lo âu bệnh tật; khoảng cách tái khám; con số giới hạn soi người/tra mạng; tiêu chuẩn sức khỏe làm việc trên cao; xử trí cụ thể khi quên hoặc bỏ liều rivaroxaban.",
+  "Mức khuyến cáo về kháng đông lấy từ ESC 2019 cho thuyên tắc phổi; ESC 2024 rung nhĩ chỉ dùng cho nguyên tắc chảy máu và theo dõi (ngoại suy).",
+  "Ảnh HA-DA-0529 (SCIN, vết bầm cẳng tay ở người dùng kháng đông) dùng lại từ kho."
+ ]
+}

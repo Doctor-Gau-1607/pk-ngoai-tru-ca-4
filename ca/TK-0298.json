@@ -1,0 +1,866 @@
+{
+ "ma_ca": "TK-0298",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TK_viem_than_kinh_tien_dinh",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Rối loạn tiền đình ngoại biên (viêm TK tiền đình)",
+  "chan_doan_phai_loai_tru": [
+   "Đột quỵ",
+   "BPPV"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Điều dưỡng (khoa Ngoại chấn thương, trực đêm, bế đỡ người bệnh)",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục (tối thứ Sáu; khoảng 3 giờ sáng thức dậy thì chóng mặt)",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài (500 mg, 8 viên mỗi ngày, gần 5 tháng, vì đau lưng)",
+  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản (8 tháng chưa có con; sợ paracetamol và cơn chóng mặt sau quan hệ)",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Lưu Quang Đạt",
+  "tuoi": 31,
+  "gioi": "Nam",
+  "nghe": "Điều dưỡng",
+  "can_nang": 68,
+  "chieu_cao": 171,
+  "xung_ho": "Bác sĩ gọi anh là 'anh'. Anh xưng 'em', gọi bác sĩ là 'bác sĩ'. Vợ (Uyên) gọi chồng là 'anh Đạt', xưng 'em'.",
+  "tinh_cach": "Điềm tĩnh, hay dùng từ chuyên môn, tự đo huyết áp và đường huyết trước khi đi khám. Sợ bị coi là yếu, sợ mất ca trực, ngại khám ở bệnh viện mình nên đến phòng khám tư.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: nói 'hơi choáng', 'đi lại được', 'nôn một hai lần', trả lời câu hỏi cảm giác bằng 'ổn'. Chỉ nói đúng mức khi được hỏi theo chức năng (đi vệ sinh thế nào, nôn mấy lần, chạy xe được không, đọc điện thoại được không); vợ sửa lại khi bác sĩ hỏi vợ.",
+  "nguoi_nha": "Vợ",
+  "ten_nguoi_nha": "Tạ Thu Uyên",
+  "ngoai_hinh": {
+   "da": "#d9a882",
+   "toc": "#1f1a17",
+   "kieuToc": "ngan",
+   "ao": "#4a6fa5",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#e2b592",
+    "toc": "#2b211c",
+    "kieuToc": "dai",
+    "ao": "#c46a6a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Hơi chóng mặt từ sáng thứ Bảy, xin thuốc để kịp ca trực; vợ đưa đi",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám đa khoa tư nhân ở thị trấn chỉ làm xét nghiệm cơ bản (công thức máu, đường huyết, ure – creatinin, điện giải, AST – ALT, tổng phân tích nước tiểu) và điện tim. Không có X-quang, siêu âm, CT, MRI, đo thính lực, đo chức năng tiền đình, tinh dịch đồ hay nội tiết tố."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · Chủ nhật, khoảng 30 giờ sau khởi phát",
+   "tiep_don": "Chủ nhật, 9 giờ. Anh Lưu Quang Đạt, 31 tuổi, điều dưỡng, đến cùng vợ. Anh tự đi vào, vợ đỡ hờ khuỷu tay, quay người chậm và giữ đầu thẳng. Anh ghi phiếu: 'hơi chóng mặt, xin thuốc'.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Đạt 31 tuổi, HINTS và nghe đều ngoại biên, tự đứng được: chẩn đoán viêm thần kinh tiền đình không cần hình ảnh (GRACE-3 2023, khuyến cáo 2, 3, tr. 447 và 457). Nằm viện không chữa được dây tiền đình nhanh hơn, vì thiếu hụt giảm dần qua vài tuần (Bárány AUVP 2022, mục 4.7.1). Anh tốn thêm chi phí, mất ca trực, còn điều anh lo nhất vẫn chưa được hỏi tới.",
+    "chuyen_tuyen": "Chuyển tuyến tỉnh chụp CT/MRI khi khám đã ngoại biên không làm anh an toàn hơn: GRACE-3 khuyên không chụp CT và không lấy MRI làm xét nghiệm đầu tay (khuyến cáo 5, 6, tr. 447). Anh phải ngồi xe xa khi đang nôn, tốn tiền, và một phim 'bình thường' không thay được lời giải thích và tập phục hồi.",
+    "cap_cuu": "Gọi xe cấp cứu theo quy trình đột quỵ là quá mức: không dấu thần kinh khu trú, không đau đầu hay cổ, HINTS ngoại biên; MRI theo quy trình đột quỵ dành cho HINTS trung ương hoặc không rõ (GRACE-3 2023, khuyến cáo 7, tr. 447). Anh và vợ sẽ tin là tai biến, hoảng hơn, và chiếm nguồn lực của người cần thật sự."
+   },
+   "loi_mo": "Chào bác sĩ. Em hơi choáng từ hôm qua thôi, chắc mất ngủ sau mấy ca trực. Em làm điều dưỡng, đo huyết áp với đường huyết ở nhà rồi, bình thường. Bác sĩ cho em ít thuốc chóng mặt để tối mai em còn đi trực.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "124/78",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Choáng từ sáng hôm qua, muốn có thuốc để tối mai đi trực.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám nói ra"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Tối thứ Sáu khoảng 22 giờ vợ chồng gần nhau, lúc đó bình thường, rồi ngủ. Khoảng 3 giờ sáng thứ Bảy thức dậy thấy trần nhà quay, quay liên tục đến giờ. Nằm yên bớt nhưng không hết; quay đầu, trở mình thì nặng lên. Không phải từng cơn vài chục giây.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hội chứng tiền đình cấp liên tục hơn 24 giờ, không phải cơn theo tư thế; mốc khởi phát sau quan hệ"
+    },
+    {
+     "id": "muc_do",
+     "noi_dung": "Hôm qua nôn sáu lần, uống nước cũng ói. Đi vệ sinh phải men tường, người cứ đổ sang phải, va vai vào khung cửa. Nhìn điện thoại thì chữ nhảy. Sáng nay không chạy xe được, vợ chở; mới húp được nửa chén cháo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể đủ khi bác sĩ hỏi theo chức năng (đi vệ sinh, đi lại, nôn mấy lần, ăn uống, đọc điện thoại, chạy xe) hoặc hỏi vợ. Hỏi 'có nặng không' thì đáp 'cũng được, em chịu được'.",
+     "k": 1,
+     "y": "Mức độ thật: vừa đến nặng, nôn nhiều, mất vững"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không đau đầu, không đau cổ gáy (lúc gần vợ cũng không đau đầu đột ngột). Không nhìn đôi, nói khó, nuốt sặc, tê hay yếu tay chân, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc đột quỵ, bóc tách động mạch"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Hai tai nghe như nhau, không ù, không đầy tai, không đau, không chảy tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng thính giác"
+    },
+    {
+     "id": "truoc_day",
+     "noi_dung": "Trước giờ chưa từng chóng mặt kiểu này, chưa từng có cơn quay ngắn khi nằm xuống. Không bị đau nửa đầu. Không chấn thương đầu cổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại tái phát, migraine tiền đình, chấn thương"
+    },
+    {
+     "id": "cam",
+     "noi_dung": "Khoảng mười ngày trước sổ mũi, đau họng nhẹ ba ngày rồi tự hết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễm siêu vi trước đó"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Không tăng huyết áp, đái tháo đường, bệnh tim; không hút thuốc; bia một hai lon cuối tuần. Bố mẹ khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ mạch máu thấp"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Paracetamol 500 mg: sáng 2, trưa 2, chiều 2, ca đêm thêm 2 viên; 8 viên mỗi ngày gần 5 tháng nay, chưa hôm nào quá 8 viên. Không uống thêm thuốc cảm hay thuốc phối hợp. Tự mua ở quầy thuốc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' thì đáp 'không có gì, thỉnh thoảng giảm đau'. Kể đủ khi hỏi cụ thể thuốc giảm đau: tên, mỗi ngày mấy viên, bao lâu.",
+     "k": 1,
+     "y": "Paracetamol 4 g/ngày kéo dài"
+    },
+    {
+     "id": "dau_lung",
+     "noi_dung": "Đau thắt lưng từ 6 tháng, từ khi về khoa chấn thương hay bế đỡ người bệnh. Đau âm ỉ, đứng lâu, cúi thì đau hơn, nằm nghỉ đỡ; không lan xuống chân, không sốt, không sụt cân, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do dùng thuốc: đau lưng cơ học, không cờ đỏ"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc tim, kháng sinh, kháng nấm hay thuốc gì khác; không dị ứng thuốc; không bệnh gan.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà chống chỉ định trước khi kê chống nôn"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Cưới một năm rưỡi, thả để có con 8 tháng nay chưa được. Uyên canh ngày rụng trứng nên tối thứ Sáu mới gần nhau. Em đọc paracetamol làm yếu tinh trùng, giờ quan hệ xong lại chóng mặt, em sợ mình bị gì ở não hay nội tiết rồi không có con được.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi anh lo nhất điều gì, vì sao sợ, hoặc hỏi kế hoạch con cái.",
+     "k": 1,
+     "y": "Lý do thật: lo về sinh sản"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Cương và xuất tinh bình thường, không đau bìu, không tiết dịch niệu đạo; chỉ quan hệ với vợ. Chưa khám hiếm muộn lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Trực đêm hai đến ba ca mỗi tuần, đẩy cáng, đỡ người bệnh; đi xe máy 12 km đến viện.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nguy cơ khi làm việc, đi xe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, niêm mạc hồng, lưỡi hơi khô, không vàng da.",
+     "k": 0
+    },
+    "hints_van_nhan": {
+     "a": "Nhìn thẳng: rung giật nhãn cầu ngang kèm xoay nhẹ, pha nhanh sang trái, không đổi chiều ở mọi hướng nhìn, mạnh hơn khi nhìn trái, giảm khi nhìn cố định ngón tay. Đẩy đầu nhanh sang phải: mắt trượt khỏi mục tiêu rồi giật bắt kịp; sang trái: giữ được mục tiêu. Che mắt luân phiên: không lệch dọc. Kết hợp nghe hai tai không giảm: HINTS plus ngoại biên, hợp tổn thương tiền đình phải (GRACE-3 2023, Bảng 4, tr. 460; Bárány AUVP 2022, mục 3.1 tiêu chí B, C).",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Nói thầm và cọ ngón tay: nghe rõ, đều hai tai.",
+     "k": 1
+    },
+    "am_thoa": {
+     "a": "Weber ở giữa; Rinne dương tính hai bên.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Ống tai, màng nhĩ hai bên bình thường; không mụn nước vành tai, không mủ. Họng không đỏ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Glasgow 15. Không sụp mi, không liệt mặt, nói rõ, nuốt tốt. Sức cơ, cảm giác tứ chi bình thường; ngón tay chỉ mũi, gót–gối đúng tầm. Cổ mềm, xoay gập không đau.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Ngồi vững không cần tựa. Tự đứng, tự đi được không cần đỡ, chân đế hơi rộng, lệch dần sang phải; Romberg ngả sang phải. Mất vững độ 1 theo GRACE-3 2023, Bảng 3 (tr. 458): mất thăng bằng nhẹ đến vừa, vẫn tự đi được.",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Dix–Hallpike hai bên và lăn ngang: không có rung giật kịch phát xoay – hướng lên; rung giật ngang sẵn có tăng nhẹ khi đổi tư thế nhưng không đổi chiều. Không có BPPV.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 122/78 mmHg, mạch 82; đứng 3 phút 116/76 mmHg, mạch 92. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng nhẹ cơ cạnh sống thắt lưng, ấn đau cơ hai bên L4–L5, Lasègue âm tính. Cột sống cổ bình thường.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không to, không đau hạ sườn phải.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực di động đều hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 5,6 mmol/L.",
+     "n": "Hạ đường máu là một trong các tình trạng dễ nhầm với đột quỵ (QĐ 5331/2020, Chương 2 mục I.4); anh nôn nhiều, ăn ít."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang đều 84 l/p, trục trung gian, QTc 410 ms, không rung nhĩ, không biến đổi ST–T.",
+     "n": "Trước khi kê domperidon: chống chỉ định khi QT kéo dài hoặc bệnh tim (CV 9234/QLD-ĐK 2015)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 138 · K 3,7 · Cl 99 mmol/L.",
+     "bang": {
+      "na": 138,
+      "k": 3.7,
+      "cl": 99
+     },
+     "n": "Nôn nhiều; rối loạn điện giải đáng kể là chống chỉ định của domperidon (CV 9234/QLD-ĐK 2015)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 31 U/L · ALT 36 U/L (trị số phòng xét nghiệm < 40 U/L).",
+     "n": "Dùng 4 g/ngày gần 5 tháng, nay lại nôn và ăn kém (nhịn đói là nguy cơ cao, QĐ 3610/2015, Ngộ độc paracetamol, mục Dùng quá liều điều trị nhiều lần); domperidon chống chỉ định khi suy gan vừa và nặng (CV 9234)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 6,1 mmol/L · creatinin 86 µmol/L · eGFR 107.",
+     "bang": {
+      "ure": 6.1,
+      "creat": 86,
+      "egfr": 107
+     }
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Công thức máu trong giới hạn bình thường.",
+     "bang": {
+      "wbc": 9.8,
+      "neu_pct": 71,
+      "neu": 7.0,
+      "lym_pct": 22,
+      "lym": 2.2,
+      "mono_pct": 6,
+      "mono": 0.6,
+      "eos_pct": 1,
+      "eos": 0.1,
+      "rbc": 5.1,
+      "hgb": 152,
+      "hct": 0.45,
+      "mcv": 88,
+      "mch": 30,
+      "mchc": 338,
+      "plt": 248
+     }
+    },
+    "ua": {
+     "v": "a",
+     "r": "Nước tiểu cô đặc, ceton (+).",
+     "bang": {
+      "u_sg": 1.028,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "1+",
+      "u_ery": "Âm tính"
+     },
+     "n": "Cho thấy mất nước nhẹ, ăn kém; không đổi chẩn đoán."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "(Phòng khám không có CT.)",
+     "n": "GRACE-3 2023, khuyến cáo 5 (tr. 447): không dùng CT sọ để phân biệt trung ương – ngoại biên."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "(Phòng khám không có MRI.)",
+     "n": "HINTS ngoại biên, nghe bình thường, tự đứng được: không cần (GRACE-3 2023, khuyến cáo 6, tr. 447 và tr. 457)."
+    },
+    "thinh_luc_do": {
+     "v": "n",
+     "r": "(Phòng khám không đo thính lực.)",
+     "n": "Không có triệu chứng hay dấu nghe kém."
+    },
+    "paracetamol_mau": {
+     "v": "n",
+     "r": "(Phòng khám không làm được.)",
+     "n": "Chưa uống quá 4 g/ngày, không phải ngộ độc cấp."
+    },
+    "tinh_dich_do": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở cơ sở nam khoa/hiếm muộn.)",
+     "n": "Chưa đủ 12 tháng mong con (WHO vô sinh 2025, mục 1.1): không gấp, có thể làm nếu hai vợ chồng muốn, sau khi khỏi đợt này."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm dây thần kinh tiền đình phải (bệnh lý tiền đình ngoại biên một bên cấp)",
+     "ok": 1,
+     "n": "Đủ Bárány AUVP 2022, mục 3.1: chóng mặt liên tục ≥ 24 giờ, rung giật ngoại biên một chiều, HIT bất thường bên phải, không dấu trung ương hay thính giác."
+    },
+    {
+     "t": "Đột quỵ tuần hoàn sau (kể cả bóc tách động mạch đốt sống)",
+     "n": "Không dấu khu trú, không đau đầu – cổ, HINTS ngoại biên, nghe bình thường, tự đứng được, không yếu tố nguy cơ; không đạt tiêu chuẩn Bárány mạch máu 2022, mục 2.1.2."
+    },
+    {
+     "t": "Chóng mặt tư thế kịch phát lành tính (BPPV)",
+     "n": "BPPV gây cơn < 1 phút khi nằm xuống, trở mình (Bárány BPPV 2015, mục 2.1); anh quay liên tục 30 giờ, Dix–Hallpike không điển hình."
+    },
+    {
+     "t": "Bệnh Ménière hoặc viêm mê nhĩ",
+     "n": "Không nghe kém, ù, đau tai; màng nhĩ bình thường. Ménière cần ít nhất hai cơn kèm triệu chứng ốc tai (HNO 2025, tr. S365)."
+    },
+    {
+     "t": "Migraine tiền đình",
+     "n": "Không tiền sử đau nửa đầu; chẩn đoán cần ít nhất 5 cơn (HNO 2025, tr. S365)."
+    },
+    {
+     "t": "Chóng mặt do kiệt sức, thiếu ngủ sau trực",
+     "n": "Cách anh tự giải thích; không giải thích được rung giật nhãn cầu và HIT bất thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Khám HINTS ba thành phần, nghe hai tai, dáng đi và hỏi đau đầu cổ trước khi kết luận ngoại biên",
+     "v": "c",
+     "n": "GRACE-3 2023, khuyến cáo 2, 3, 4 (tr. 447), cho người đã được huấn luyện; đau đầu cổ mới mức vừa – nặng gợi ý bóc tách hoặc đột quỵ tuần hoàn sau (Bárány mạch máu 2022, mục 2.1.3 ghi chú 4)."
+    },
+    {
+     "t": "Không chụp CT, MRI; không chuyển viện khi khám ngoại biên đủ",
+     "v": "c",
+     "n": "GRACE-3 2023, khuyến cáo 5, 6 (tr. 447) và tr. 457: chẩn đoán viêm thần kinh tiền đình không cần hình ảnh khi dấu mắt đều ngoại biên, không nghe kém, đứng được không cần đỡ."
+    },
+    {
+     "t": "Giải thích chẩn đoán: viêm dây tiền đình (nghi do virus), không phải đột quỵ, không phải do chuyện vợ chồng; diễn tiến nhiều ngày đến nhiều tuần",
+     "v": "c",
+     "n": "Nguyên nhân virus nghĩ nhiều nhưng chưa chứng minh (Bárány AUVP 2022, mục 4.8). Thiếu hụt tĩnh giảm dần qua vài tuần (mục 4.7.1). Quan hệ tình dục là nguyên nhân: các tài liệu đã đọc không nêu."
+    },
+    {
+     "t": "Chống nôn ngắn ngày (domperidon, ondansetron hoặc metoclopramid), tối đa 2–3 ngày hoặc không quá 3–5 ngày, sau khi rà điện tim, điện giải, gan, thuốc đang dùng",
+     "v": "c",
+     "n": "HNO 2025, Bảng 3 (tr. S366) và tr. S363: tối đa 2–3 ngày; GRACE-3 2023 (tr. 444): không quá 3–5 ngày. Domperidon 10 mg tối đa 30 mg/ngày (CV 9234/QLD-ĐK 2015)."
+    },
+    {
+     "t": "Vài giờ đầu còn nôn thì nằm yên nơi yên tĩnh, rồi ngồi dậy, đi lại và tập phục hồi tiền đình sớm (tờ hướng dẫn, video; giấy giới thiệu vật lý trị liệu tiền đình)",
+     "v": "c",
+     "n": "QĐ 5643/2015, Chóng mặt, mục 4.1a (cơn cấp: phòng yên tĩnh); GRACE-3 2023 (tr. 444): mọi người viêm thần kinh tiền đình cần phục hồi tiền đình dù có dùng steroid hay không; HNO 2025, Bảng 3: tự tập tại nhà."
+    },
+    {
+     "t": "Thôi uống cố định 8 viên paracetamol mỗi ngày; khi đau mới dùng, tổng không quá 3 g/ngày (hoặc không quá 4 g/24 giờ); xử trí đau lưng bằng tư thế bế đỡ đúng, tập lưng – bụng, bơi",
+     "v": "c",
+     "n": "QĐ 3610/2015, Ngộ độc paracetamol, mục 6: không quá 3 g/ngày; QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1: không quá 4 g/24 giờ (3 g thận trọng hơn). Đau lưng: QĐ 361/2014, Hội chứng đau thắt lưng, mục 4.2.1 và 5."
+    },
+    {
+     "t": "Trả lời mối lo sinh sản: 8 tháng chưa đủ gọi là vô sinh; bằng chứng paracetamol – tinh trùng mới ở mức quan sát; đủ 12 tháng chưa có thai thì khám cả hai vợ chồng",
+     "v": "c",
+     "n": "WHO vô sinh 2025, mục 1.1 (12 tháng) và 3.2 (đánh giá đồng thời hai người). Smarr 2016, 2017: liên quan với nồng độ paracetamol niệu, chưa chứng minh nhân quả. Viêm thần kinh tiền đình và sinh sản: các tài liệu đã đọc không nêu."
+    },
+    {
+     "t": "Giấy nghỉ: chưa trực đêm, chưa chạy xe máy, chưa đẩy cáng, đỡ người bệnh cho đến khi đi vững",
+     "v": "c",
+     "n": "Số ngày nghỉ và điều kiện lái xe: các tài liệu đã đọc không nêu; chọn theo mất vững đang có và nguy cơ ngã."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu ngay; hẹn tái khám sau 2 tuần",
+     "v": "c",
+     "n": "Dấu đột quỵ (QĐ 5331/2020, Chương 5 mục I); nghe kém đột ngột là cờ đỏ, chuyển đơn vị đột quỵ (HNO 2025, Bảng 1, tr. S362). HNO 2025, Bảng 3: tái khám sau 2–4 tuần."
+    },
+    {
+     "t": "Corticoid ngắn ngày sau khi cùng anh cân nhắc lợi – hại (đến trong 3 ngày)",
+     "v": "a",
+     "n": "GRACE-3 2023, khuyến cáo 14 (tr. 447, thảo luận tr. 472–473): quyết định chung, bằng chứng rất thấp. HNO 2025, Bảng 3: cân nhắc. Dùng hay không đều đúng."
+    },
+    {
+     "t": "Cinnarizin ± dimenhydrinat tối đa 2–3 ngày, hoặc thuốc khác theo QĐ 5643",
+     "v": "a",
+     "n": "HNO 2025, Bảng 3 (tr. S366); QĐ 5643/2015, Chóng mặt, mục 4.1a (huyết thanh ngọt ưu trương, tanganil, seduxen)."
+    },
+    {
+     "t": "Kê thuốc chóng mặt uống hai tuần cho anh kịp đi trực tối mai",
+     "v": "w",
+     "n": "Ức chế tiền đình kéo dài cản bù trừ trung ương (HNO 2025, tr. S363; GRACE-3 2023, tr. 473); trực đêm khi còn đổ nghiêng là không an toàn."
+    },
+    {
+     "t": "Dặn nằm nghỉ bất động, hạn chế quay đầu cho đến khi hết hẳn",
+     "v": "w",
+     "n": "Trái khuyến cáo phục hồi tiền đình sớm (GRACE-3 2023, tr. 444; HNO 2025, Bảng 3). Nghỉ yên chỉ cho giai đoạn cơn cấp."
+    },
+    {
+     "t": "Cho tiếp tục paracetamol 8 viên mỗi ngày như cũ vì men gan bình thường",
+     "v": "w",
+     "n": "Vượt mức khuyên không quá 3 g/ngày (QĐ 3610/2015, mục 6) lúc đang nhịn đói vì nôn (mục Dùng quá liều điều trị nhiều lần: nhịn đói là nhóm nguy cơ cao); đau thắt lưng chỉ cần 4–6 viên 500 mg/ngày (QĐ 361/2014, mục 4.2.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm dây thần kinh tiền đình phải (bệnh lý tiền đình ngoại biên một bên cấp), mất vững độ 1",
+     "Đã loại trừ trên lâm sàng đột quỵ tuần hoàn sau / bóc tách động mạch đốt sống; không phải BPPV",
+     "Nôn nhiều, mất nước nhẹ, đã uống được lại",
+     "Đau thắt lưng cơ học; dùng paracetamol 4 g/ngày gần 5 tháng, men gan bình thường",
+     "Lo lắng về sinh sản: mong con 8 tháng, chưa đủ tiêu chuẩn vô sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: (1) thời gian và yếu tố khởi phát – liên tục hơn 24 giờ hay từng cơn theo tư thế (HNO 2025, Khuyến cáo 2); (2) chức năng thay cho cảm giác: đi vệ sinh, nôn mấy lần, chạy xe, đọc điện thoại, vì anh nói giảm; (3) dấu thần kinh, đau đầu cổ; (4) tai; (5) thuốc, hỏi đúng từng loại và số viên; (6) anh lo nhất điều gì.",
+     "Khám: HINTS → nghe → tai → thần kinh, tiểu não → ngồi, đứng, đi. Cả bốn dấu lành (rung giật một chiều, HIT có giật bắt kịp, không lệch dọc, không giảm nghe) phải cùng có mới kết luận viêm thần kinh tiền đình (GRACE-3 2023, Bảng 4, tr. 460).",
+     "Đột quỵ: tuổi trẻ và không nguy cơ chỉ làm giảm xác suất; khởi phát sau quan hệ khiến phải hỏi kỹ đau đầu, đau cổ (Bárány mạch máu 2022, mục 2.1.3 ghi chú 4). Không đứng hoặc ngồi được khi không đỡ gợi ý mạnh trung ương (HNO 2025, tr. S359) – anh không có.",
+     "BPPV: tư thế khi gần vợ dễ làm nghĩ tới, nhưng cơn BPPV ngắn dưới 1 phút, do đổi tư thế (Bárány BPPV 2015, mục 2.1); anh quay liên tục, có rung giật tự phát.",
+     "Cận lâm sàng chỉ để an toàn kê thuốc (đường huyết, điện giải, điện tim, men gan); không xét nghiệm nào ở đây chẩn đoán được viêm thần kinh tiền đình."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về được vì đứng, đi được không cần đỡ, hết nôn đủ để uống, HINTS ngoại biên. Có thể lưu vài giờ uống chống nôn rồi về.",
+     "Thuốc chỉ là phần nhỏ: chống nôn vài ngày; phần chính là vận động sớm và phục hồi tiền đình.",
+     "Corticoid: đến trong 3 ngày nên nêu lợi – hại để anh chọn (khuyến cáo 14); liều: các tài liệu đã đọc không nêu.",
+     "Paracetamol: 4 g/ngày chạm mức trần của QĐ 361/2014 và vượt lời khuyên 3 g của QĐ 3610/2015; chưa tới định nghĩa dùng quá liều nhiều lần (> 4 g/ngày, QĐ 3610/2015, mục Dùng quá liều điều trị nhiều lần) nên chưa cần thuốc giải độc.",
+     "Lý do thật quyết định việc anh có nghe lời không: nói rõ cơn này không phải tai biến; các tài liệu đã đọc không nói nó ảnh hưởng khả năng có con; đưa mốc 12 tháng và việc khám cả hai người."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Domperidon (hoặc ondansetron, metoclopramid)",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg/lần, tối đa 3 lần/ngày (30 mg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Khi buồn nôn; liều đầu tại phòng khám",
+      "so_ngay": "2–3 ngày (HNO 2025) hoặc không quá 3–5 ngày (GRACE-3 2023); nhãn thuốc không quá 1 tuần",
+      "ghi_chu": "CV 9234/QLD-ĐK 2015: liều, chống chỉ định (QT dài, bệnh tim, thuốc ức chế CYP3A4, suy gan vừa – nặng). HNO 2025, Bảng 3, tr. S366. Liều ondansetron, metoclopramid cho chóng mặt cấp: các tài liệu tiền đình đã đọc không nêu."
+     },
+     {
+      "thuoc": "Paracetamol (giảm liều)",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên/lần, cách 6–8 giờ; tối đa 6 viên (3 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi đau lưng, sau ăn",
+      "so_ngay": "Khi cần, đánh giá lại lúc tái khám",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1 (liều, khoảng cách, không quá 4 g/24 giờ); QĐ 3610/2015, mục 6 (không quá 3 g/ngày, con số thận trọng hơn). Không dùng thêm thuốc khác chứa paracetamol."
+     }
+    ],
+    "dan_do": [
+     "Uống chống nôn tối đa vài ngày, hết nôn thì ngừng; không tự uống thêm thuốc chóng mặt của đồng nghiệp.",
+     "Bớt nôn thì uống nước từng ngụm nhỏ, rải đều, rồi ăn lại dần.",
+     "Hết nôn thì ngồi dậy, đi lại trong nhà có chỗ vịn, tập mắt – đầu và thăng bằng hằng ngày theo tờ hướng dẫn; choáng nhẹ khi tập là bình thường.",
+     "Chưa chạy xe, chưa trực đêm, chưa đỡ người bệnh cho đến khi đi vững.",
+     "Đi cấp cứu ngay nếu: tê yếu mặt – tay – chân, nói khó, mất thị lực hoặc nhìn đôi, lơ mơ, đau đầu hay đau cổ dữ dội, không đứng được, nghe kém đột ngột (QĐ 5331/2020, Chương 5 mục I; Bárány mạch máu 2022, ghi chú 4; HNO 2025, Bảng 1); ù tai mới thì khám lại ngay.",
+     "Paracetamol chỉ khi đau, không quá 6 viên/ngày.",
+     "Chuyện con cái: chưa cần làm gì gấp; hẹn khám cả hai vợ chồng khi đủ 12 tháng chưa có thai (WHO vô sinh 2025, mục 1.1, 3.2).",
+     "Tái khám sau 2 tuần (HNO 2025, Bảng 3: 2–4 tuần), hoặc sớm hơn nếu nặng lên."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 2 tuần (ngày thứ 16)",
+   "tiep_don": "Anh Đạt tái khám đúng hẹn, vợ chở đến. Anh nói đã đỡ nhiều, xin giấy để tối mai đi trực đêm lại. Anh đi chậm, quay cả người thay vì quay đầu.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh không có dấu thần kinh mới, ăn uống được: nằm viện không làm thiếu hụt tiền đình hồi phục nhanh hơn, vốn giảm dần qua vài tuần (Bárány AUVP 2022, mục 4.7.1). Trên giường bệnh anh càng ít quay đầu, càng được cấp thuốc ức chế tiền đình, đúng hai điều đang kìm anh lại. Thêm chi phí, thêm ngày nghỉ, anh càng tin mình bệnh nặng.",
+    "chuyen_tuyen": "Chuyển tuyến chụp MRI chỉ vì 'không đỡ' mà chưa gỡ nguyên nhân tại chỗ là đi đường vòng: khám vẫn ngoại biên thì MRI không phải xét nghiệm đầu tay (GRACE-3 2023, khuyến cáo 6, tr. 447). Một phim bình thường không làm anh bớt chóng mặt; thuốc vẫn uống, người vẫn nằm. Giấy giới thiệu phục hồi tiền đình theo hẹn (GRACE-3, tr. 444) thì làm được ngay tại đây.",
+    "cap_cuu": "Không có gì của hôm nay là cấp cứu: diễn tiến hai tuần, không nặng thêm, không dấu trung ương. Đưa anh đi cấp cứu làm anh và vợ tin bác sĩ nghĩ tới tai biến, tăng đúng nỗi sợ đang giữ anh nằm yên; MRI đột quỵ dành cho HINTS trung ương hoặc không rõ (GRACE-3 2023, khuyến cáo 7, tr. 447)."
+   },
+   "loi_mo": "Bác sĩ, em đỡ nhiều rồi, còn hơi lơ mơ chút xíu. Bác sĩ ghi giấy cho em đi trực lại nha, khoa thiếu người lắm.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "118/74",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "xin_truc",
+     "noi_dung": "Đỡ nhiều, hết nôn, muốn đi trực lại từ tối mai.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Yêu cầu nói ra"
+    },
+    {
+     "id": "khong_do",
+     "noi_dung": "Đêm dậy đi tiểu vẫn phải bật đèn, vịn tường. Quay đầu nhanh thì cảnh vật trôi, choáng. Chưa dám chạy xe, vợ chở. Đi ngoài đường đọc bảng hiệu không được. Gần như không hơn so với ngày thứ 4–5.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ lộ khi hỏi theo chức năng (đi trong tối, quay đầu, chạy xe, đỡ người bệnh, so với tuần trước làm thêm được gì) hoặc hỏi vợ.",
+     "k": 1,
+     "y": "Không đỡ thật sự: còn suy giảm chức năng"
+    },
+    {
+     "id": "kieu_hien_tai",
+     "noi_dung": "Không còn quay dữ. Khó chịu khi đầu hoặc người cử động, ngồi yên thì ổn. Không có cơn quay ngắn riêng khi nằm xuống, trở mình hay ngửa cổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không phải BPPV, hợp bù trừ chưa đủ"
+    },
+    {
+     "id": "dau_moi",
+     "noi_dung": "Không đau đầu, đau cổ, không nhìn đôi, nói khó, tê yếu. Hai tai nghe như cũ, không ù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng mới"
+    },
+    {
+     "id": "thuoc_uc_che",
+     "noi_dung": "Domperidon uống hai ngày rồi ngừng. Từ ngày thứ 3 nhờ đồng nghiệp lấy cinnarizin, uống ngày 3 lần, ra đường thêm dimenhydrinat, đến sáng nay. Uống vào lơ mơ, buồn ngủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi cụ thể ngoài đơn có uống thêm thuốc gì, thuốc chóng mặt, thuốc ngủ; hỏi 'còn uống thuốc theo đơn không' thì chỉ đáp 'em uống đúng rồi'.",
+     "k": 1,
+     "y": "Ức chế tiền đình gần hai tuần cản bù trừ"
+    },
+    {
+     "id": "tap",
+     "noi_dung": "Tập được hai ngày thì quay, buồn nôn nên bỏ. Phần lớn nằm phòng tối, kê cao đầu, ít quay cổ, sợ 'vận động mạnh vỡ mạch'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không tập, ít vận động"
+    },
+    {
+     "id": "paracetamol_2",
+     "noi_dung": "Đã bỏ uống đều; đau lưng mới uống, 2–4 viên mỗi ngày, có hôm không uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ phần paracetamol"
+    },
+    {
+     "id": "sinh_san",
+     "noi_dung": "Từ hôm đó không dám gần vợ, sợ quay lại. Đọc trên mạng 'chóng mặt sau quan hệ là đột quỵ'. Lo lỡ luôn đợt rụng trứng tới.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi còn lo gì, chuyện vợ chồng, chuyện con cái.",
+     "k": 1,
+     "y": "Mối lo sinh sản chưa được giải tỏa"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Hơi buồn, bứt rứt vì ở nhà, ngủ chập chờn; vẫn thích xem đá banh, không nghĩ chuyện làm hại bản thân.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "hints_van_nhan": {
+     "a": "Nhìn cố định: không còn thấy rung giật rõ khi nhìn thẳng. Che một mắt hoặc nhìn sang trái: còn rung giật ngang nhẹ, pha nhanh sang trái, một chiều. Đẩy đầu sang phải vẫn có giật bắt kịp; sang trái bình thường. Không lệch dọc. Vẫn là kiểu ngoại biên, nhẹ hơn lượt trước.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Nghe đều hai tai.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Dây sọ, sức cơ, cảm giác, phối hợp tay chân bình thường.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi thẳng được không cần đỡ; lệch phải khi quay nhanh, đi nối gót chao. Romberg mở mắt vững, nhắm mắt ngả nhẹ phải.",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Dix–Hallpike hai bên và lăn ngang: không rung giật kịch phát, anh chỉ khó chịu nhẹ. Không có BPPV lúc này.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 118/74, đứng 114/74 mmHg; không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Màng nhĩ hai bên bình thường.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, lo âu nhẹ về công việc và chuyện con cái; không trầm cảm nặng, không ý tưởng tự hại.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "a",
+     "r": "AST 24 U/L · ALT 27 U/L.",
+     "n": "Đã giảm liều; làm lại chỉ để xác nhận, không bắt buộc."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,3 mmol/L."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Na 139 · K 4,1 · Cl 101 mmol/L.",
+     "bang": {
+      "na": 139,
+      "k": 4.1,
+      "cl": 101
+     },
+     "n": "Hết nôn từ lâu."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Công thức máu bình thường.",
+     "n": "Không gợi ý nhiễm khuẩn."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "(Phòng khám không có CT.)",
+     "n": "GRACE-3 2023, khuyến cáo 5 (tr. 447)."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "(Phòng khám không có MRI.)",
+     "n": "Không dấu trung ương mới; chỉ đặt ra khi có dấu mới hoặc khám không còn hợp ngoại biên (GRACE-3 2023, khuyến cáo 7, tr. 447)."
+    },
+    "thinh_luc_do": {
+     "v": "n",
+     "r": "(Phòng khám không đo thính lực.)",
+     "n": "Nghe không đổi."
+    },
+    "tinh_dich_do": {
+     "v": "a",
+     "r": "(Phòng khám không làm được; làm ở cơ sở nam khoa/hiếm muộn.)",
+     "n": "Không gấp; chu kỳ sinh tinh khoảng 74 ngày (WHO vô sinh 2025, mục 5.7)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình phải, bù trừ chậm do tự uống thuốc ức chế tiền đình kéo dài và ít vận động",
+     "ok": 1,
+     "n": "Khám vẫn ngoại biên, nhẹ đi, không dấu mới; hai yếu tố cản hồi phục đều tìm thấy trong bệnh sử."
+    },
+    {
+     "t": "Đột quỵ tiểu não – thân não bị bỏ sót",
+     "n": "Hai tuần không dấu thần kinh mới, HINTS vẫn ngoại biên, đi được không cần đỡ, nghe không đổi."
+    },
+    {
+     "t": "BPPV thứ phát sau viêm thần kinh tiền đình",
+     "n": "Phải nghĩ tới (Bárány AUVP 2022, mục 4.1) nhưng không có cơn ngắn theo tư thế, Dix–Hallpike âm tính."
+    },
+    {
+     "t": "Bệnh Ménière hoặc migraine tiền đình (chẩn đoán đầu sai)",
+     "n": "Không có cơn tái phát, không triệu chứng tai, không đau nửa đầu."
+    },
+    {
+     "t": "Chóng mặt tư thế – tri giác dai dẳng (PPPD)",
+     "n": "Chỉ đặt ra khi kéo dài từ 3 tháng (HNO 2025, tr. S365); nay mới 16 ngày."
+    },
+    {
+     "t": "Lo âu đơn thuần",
+     "n": "Góp phần làm anh né vận động, không giải thích được HIT bất thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rà có hệ thống trước khi gọi là thất bại: triệu chứng mới, HINTS, nghe, Dix–Hallpike, thuốc tự uống, việc tập",
+     "v": "c",
+     "n": "Triệu chứng hoặc dấu mới thì xét lại chẩn đoán (Bárány AUVP 2022, mục 3.1); cơn theo tư thế thì tìm BPPV (mục 4.1)."
+    },
+    {
+     "t": "Ngừng cinnarizin, dimenhydrinat và mọi thuốc ức chế tiền đình; không thay bằng thuốc khác",
+     "v": "c",
+     "n": "Tối đa 2–3 ngày (HNO 2025, tr. S363) hoặc không quá 3–5 ngày (GRACE-3 2023, tr. 444); anh đã dùng gần hai tuần."
+    },
+    {
+     "t": "Tập phục hồi tiền đình hằng ngày, tăng dần dù còn choáng nhẹ; đi bộ ngoài trời có người đi cùng; viết giấy giới thiệu vật lý trị liệu tiền đình / tai mũi họng theo hẹn",
+     "v": "c",
+     "n": "GRACE-3 2023 (tr. 444): chuyển mọi người bệnh đi phục hồi tiền đình; nơi không có chuyên khoa thì chuyên viên vật lý trị liệu được đào tạo tiền đình. HNO 2025, Bảng 3: tập tại nhà theo tờ hướng dẫn, video."
+    },
+    {
+     "t": "Giải thích vì sao chưa đỡ (thuốc, nằm yên) và rằng vận động không làm vỡ mạch máu",
+     "v": "c",
+     "n": "Thiếu hụt động của phản xạ tiền đình – mắt cần não bù trừ (Bárány AUVP 2022, mục 4.7.2); thuốc kéo dài cản quá trình này (GRACE-3 2023, tr. 473)."
+    },
+    {
+     "t": "Chưa đi trực đêm, chưa chạy xe máy, chưa đỡ người bệnh; gia hạn giấy nghỉ và hẹn trở lại từng bước",
+     "v": "c",
+     "n": "Còn chao khi quay nhanh, nối gót chưa vững. Mốc trở lại việc và lái xe: các tài liệu đã đọc không nêu."
+    },
+    {
+     "t": "Nói chuyện vợ chồng và con cái: không phải tránh gần vợ; chóng mặt đợt này không phải đột quỵ; giữ mốc khám hiếm muộn 12 tháng",
+     "v": "c",
+     "n": "WHO vô sinh 2025, mục 1.1, 3.2. Quan hệ tình dục làm nặng viêm thần kinh tiền đình: các tài liệu đã đọc không nêu."
+    },
+    {
+     "t": "Dặn quay lại ngay nếu có cơn quay ngắn khi nằm xuống, trở mình; dấu thần kinh, tai mới thì đi cấp cứu; hẹn lại sau 2–4 tuần",
+     "v": "c",
+     "n": "BPPV ống sau có thể xuất hiện sau viêm thần kinh tiền đình (Bárány AUVP 2022, mục 4.1); HNO 2025, Bảng 3; QĐ 5331/2020, Chương 5 mục I."
+    },
+    {
+     "t": "Đo chức năng tiền đình (vHIT, nghiệm pháp nhiệt) nếu ngừng thuốc, tập đủ mà vẫn không đỡ",
+     "v": "a",
+     "n": "HNO 2025, Bảng 3: chuyển chuyên khoa để đánh giá tiền đình chi tiết; Bárány AUVP 2022, mục 4.4: HIT tại giường kém tin cậy."
+    },
+    {
+     "t": "Ký giấy cho đi trực đêm từ tối mai theo yêu cầu",
+     "v": "w",
+     "n": "Đang chao, còn uống thuốc gây buồn ngủ: nguy cơ ngã cho anh và người bệnh."
+    },
+    {
+     "t": "Tăng liều hoặc đổi thêm một thuốc chóng mặt vì 'chưa đỡ'",
+     "v": "w",
+     "n": "Chính thuốc đang cản bù trừ (HNO 2025, tr. S363; GRACE-3 2023, tr. 473)."
+    },
+    {
+     "t": "Cho một đợt corticoid lúc này",
+     "v": "w",
+     "n": "GRACE-3 2023 (TL-0072), khuyến cáo 14 chỉ bàn cho người đến trong 3 ngày; nay là ngày 16."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình phải, ngày thứ 16, còn mất bù chức năng",
+     "Cản hồi phục: cinnarizin, dimenhydrinat tự uống gần hai tuần; bỏ tập, nằm nhiều",
+     "Chưa có BPPV thứ phát, không dấu đột quỵ",
+     "Đã giảm paracetamol; đau lưng còn, không cờ đỏ",
+     "Lo âu về đột quỵ và sinh sản khiến anh né vận động, né quan hệ"
+    ],
+    "phan_tich_chan_doan": [
+     "Anh nói 'đỡ nhiều' nhưng chức năng gần như đứng yên từ ngày 4–5: hỏi việc làm được, đừng hỏi cảm giác.",
+     "Quy trình khi không đỡ: chẩn đoán đúng không (khám lại HINTS, nghe, Dix–Hallpike) → có biến chứng không (BPPV) → có làm đúng không (thuốc tự mua, tập) → còn gì duy trì (lo sợ, mất ngủ, việc trực).",
+     "Vẫn thấy HIT bất thường là phù hợp: thiếu hụt động có thể không hồi phục hẳn và cần não bù trừ (Bárány AUVP 2022, mục 4.7.2); không phải bằng chứng bệnh khác.",
+     "Nhân viên y tế cũng tự kê, tự lấy thuốc; hỏi cụ thể như với mọi người bệnh."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc có tác dụng nhất hôm nay là bỏ thuốc và tập, không phải thêm thuốc hay thêm phim.",
+     "Giao mục tiêu đo được: tập mỗi ngày vài lượt ngắn, ghi lại quãng đi bộ, khi nào quay đầu không còn choáng. Số lượt, thời lượng cụ thể: các tài liệu đã đọc không nêu, theo người hướng dẫn phục hồi.",
+     "Từ chối giấy đi trực kèm lý do an toàn và một lộ trình trở lại, để anh không tự đi làm.",
+     "Không kê thêm thuốc chóng mặt là một phần của điều trị."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ngừng cinnarizin và dimenhydrinat",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Ngừng từ hôm nay",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "HNO 2025, tr. S363; GRACE-3 2023, tr. 444, 473. Lịch giảm dần: các tài liệu đã đọc không nêu."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên/lần, cách 6–8 giờ; tối đa 6 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi đau lưng",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục mục 3.1; QĐ 3610/2015, mục 6."
+     }
+    ],
+    "dan_do": [
+     "Bỏ cinnarizin, dimenhydrinat; không xin thuốc ở khoa.",
+     "Tập mắt – đầu, thăng bằng, đi bộ mỗi ngày; choáng nhẹ khi tập thì giảm tốc độ, đừng bỏ.",
+     "Ngủ đủ giờ, mở đèn lối đi ban đêm; chưa chạy xe, chưa trực đêm.",
+     "Cơn quay ngắn khi nằm, trở mình: quay lại để làm nghiệm pháp tư thế, không tự uống thuốc.",
+     "Tê yếu, nói khó, nhìn đôi, đau đầu cổ dữ dội, không đứng được, nghe kém đột ngột: đi cấp cứu ngay (QĐ 5331/2020, Chương 5 mục I; HNO 2025, Bảng 1).",
+     "Vợ chồng sinh hoạt lại khi thấy thoải mái; đủ 12 tháng chưa có thai thì cả hai đi khám (WHO vô sinh 2025, mục 1.1, 3.2).",
+     "Tái khám sau 2–4 tuần (HNO 2025, Bảng 3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau lượt 2 anh Đạt ngừng cinnarizin, dimenhydrinat và tập mỗi ngày; khoảng ba tuần thì đi vững, chạy xe được, rồi trực đêm lại. Gần hai tháng sau khởi phát, một sáng trở mình sang phải, trần nhà quay chưa đến một phút, rồi lặp lại mỗi lần nằm nghiêng phải. Nhớ lời dặn, anh quay lại ngay thay vì tự uống thuốc: Dix–Hallpike bên phải dương tính – BPPV ống bán khuyên sau phải sau viêm thần kinh tiền đình (Bárány AUVP 2022, mục 4.1; tiêu chuẩn Bárány BPPV 2015, mục 2.1). Làm nghiệm pháp Epley (GRACE-3 2023, khuyến cáo 15, tr. 448) thì hết cơn; nghe và khám thần kinh bình thường. Anh được dặn BPPV có thể tái phát, khoảng 15–20% trong 12 tháng (HNO 2025, tr. S365). Paracetamol anh không còn uống hằng ngày; hai vợ chồng hẹn cùng đi khám nếu đủ 12 tháng chưa có thai.",
+ "nhieu": [
+  "Phủ nhận triệu chứng nặng: 'hơi choáng', 'đỡ nhiều rồi' trong khi phải men tường; chỉ hỏi chức năng hoặc hỏi vợ mới ra mức thật.",
+  "Tự giải thích 'mất ngủ sau trực' và đã tự đo huyết áp, đường huyết bình thường, dễ khiến bác sĩ bỏ qua khám mắt.",
+  "Khởi phát sau quan hệ tình dục: kéo suy nghĩ sang đột quỵ do gắng sức hoặc BPPV do tư thế.",
+  "Là điều dưỡng: ít được hỏi kỹ về thuốc; paracetamol tự mua và thuốc chóng mặt xin đồng nghiệp chỉ lộ khi hỏi đích danh."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng nặng: thay câu 'còn chóng mặt không' bằng câu hỏi chức năng, ở cả lượt đầu và tái khám.",
+  "Lý do thật (sợ không có con) quyết định anh né vận động và né vợ; trả lời trung thực, kể cả phần chưa có bằng chứng.",
+  "Chỉ có xét nghiệm cơ bản: chẩn đoán dựa vào HINTS, nghe, dáng đi; xét nghiệm chỉ phục vụ kê thuốc an toàn.",
+  "Paracetamol liều cao kéo dài là việc phải xử lý dù không liên quan chóng mặt.",
+  "Tái phát: sau viêm thần kinh tiền đình có thể gặp BPPV; dặn trước để người bệnh quay lại đúng lúc."
+ ],
+ "diem_nho": [
+  "Viêm thần kinh tiền đình: chóng mặt liên tục ≥ 24 giờ, rung giật một chiều, HIT bất thường, không dấu trung ương hay nghe (Bárány AUVP 2022, mục 3.1).",
+  "Không CT; MRI không phải đầu tay khi người được huấn luyện khám được HINTS (GRACE-3 2023, khuyến cáo 5, 6).",
+  "Ức chế tiền đình vài ngày rồi ngừng; ai cũng cần phục hồi tiền đình.",
+  "Không đỡ: khám lại, hỏi thuốc tự uống và việc tập trước khi nghĩ tới phim."
+ ],
+ "nguon": [
+  "GRACE-3 2023 – Edlow JA và cs., Guidelines for reasonable and appropriate care in the emergency department 3: acute dizziness and vertigo. Acad Emerg Med 2023;30:442-486, doi 10.1111/acem.14728 – TL-0072 – tr. 444, khuyến cáo 1–15 (tr. 447–448), tr. 457, Bảng 3 (tr. 458), Bảng 4 (tr. 460), tr. 472–473.",
+  "Bárány AUVP 2022 – Strupp M và cs., Acute unilateral vestibulopathy/vestibular neuritis: diagnostic criteria. J Vestib Res 2022, doi 10.3233/VES-220201 – TL-0465 – mục 3.1, 3.4.1, 4.1, 4.4, 4.7.1, 4.7.2, 4.8.",
+  "HNO 2025 – Tarnutzer AA và cs., Diagnosis and treatment of vertigo and dizziness: interdisciplinary guidance paper. HNO 2025;73(Suppl 3):S357-S369 – TL-0451 – Khuyến cáo 2, tr. S359, S363, S365, Bảng 1 (tr. S362), Bảng 3 (tr. S366).",
+  "Bárány BPPV 2015 – von Brevern M và cs., Benign paroxysmal positional vertigo: diagnostic criteria. J Vestib Res 2015;25:105-117, doi 10.3233/VES-150553 – TL-0487 – mục 2.1.",
+  "Bárány mạch máu 2022 – Vascular vertigo and dizziness: diagnostic criteria. J Vestib Res 2022 – TL-0468 – mục 2.1.2, 2.1.3 (ghi chú 4).",
+  "BYT – QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – TL-0130 – bài Chóng mặt, mục 4.1a.",
+  "BYT – QĐ 5331/QĐ-BYT 2020, Hướng dẫn chẩn đoán và xử trí đột quỵ não – TL-0030 – Chương 2 mục I.4; Chương 5 mục I.",
+  "BYT – QĐ 3610/QĐ-BYT 2015, Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – Ngộ độc paracetamol, mục Dùng paracetamol quá liều điều trị nhiều lần; mục 6 Phòng tránh.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp – TL-0286 – Hội chứng đau thắt lưng mục 4.2.1, 5; Phụ lục thuốc giảm đau mục 3.1.",
+  "WHO vô sinh 2025 – Guideline for the prevention, diagnosis and treatment of infertility – TL-0500 – mục 1.1, 3.2, 5.7.",
+  "Công văn 9234/QLD-ĐK ngày 25/5/2015, Cục Quản lý Dược, cập nhật thông tin thuốc chứa domperidon (nguồn bổ sung tự tìm): https://vnras.com/cong-van-9234-qld-dk/",
+  "Smarr MM và cs. Urinary paracetamol and time-to-pregnancy. Hum Reprod 2016;31:2119-27 (PubMed; nguồn bổ sung tự tìm): https://doi.org/10.1093/humrep/dew172",
+  "Smarr MM và cs. Male urinary paracetamol and semen quality. Andrology 2017;5:1082-8 (PubMed; nguồn bổ sung tự tìm): https://doi.org/10.1111/andr.12413"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-25 (bản 1). Tài liệu đã đọc: TL-0072 GRACE-3; TL-0465; TL-0451; TL-0487 mục 2.1; TL-0468 mục 2.1.2–2.1.3; TL-0130 bài Chóng mặt; TL-0030 Chương 2, 5; TL-0035 Ngộ độc paracetamol; TL-0286 đau thắt lưng và phụ lục giảm đau; TL-0500 mục 1.1, 3.2, 5.7; TL-0036 bài Vô sinh nam (đọc, không trích).",
+  "Các tài liệu đã đọc không nêu (ca không đặt số): liều ondansetron, metoclopramid, cinnarizin, dimenhydrinat, corticoid cho viêm TK tiền đình; số lượt tập phục hồi tiền đình; thời gian nghỉ việc, lái xe; liên hệ quan hệ tình dục – viêm TK tiền đình; viêm TK tiền đình – sinh sản.",
+  "Mâu thuẫn: dùng các mục đã có trong sổ (thời gian thuốc ức chế tiền đình TK-0267; trần paracetamol 3 g/4 g; cơn cấp nằm yên so với tập sớm). Anh 31 tuổi nên Beers 2023 không áp dụng. Không ảnh da. Chóng mặt kiểu quay: không ảnh hưởng chấm."
+ ]
+}
