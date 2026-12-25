@@ -1,0 +1,870 @@
+{
+ "ma_ca": "PK-0189",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – 2026-12-25",
+ "benh": "PK_rong_kinh_rong_huyet_dap_ung_mot_phan_o_xa",
+ "so_cai": {
+  "chuyen_khoa": "Phụ khoa - thai sớm",
+  "chan_doan_dich": "Rong kinh / rong huyết",
+  "chan_doan_phai_loai_tru": [
+   "U xơ TC",
+   "Ung thư nội mạc",
+   "Rối loạn đông máu"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Kỹ sư cơ khí",
+  "yeu_to_khoi_phat": "Sau lao động ngoài trời nặng",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm"
+ },
+ "benh_nhan": {
+  "ten": "Đàm Thị Quế Chi",
+  "tuoi": 43,
+  "gioi": "Nữ",
+  "nghe": "Kỹ sư cơ khí, giám sát lắp đặt và chạy thử tổ máy ở công trường thủy điện nhỏ",
+  "can_nang": 54,
+  "chieu_cao": 158,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nói gọn, thẳng, quen ghi số liệu trong điện thoại, hay hỏi 'cái đó để làm gì, hết bao nhiêu'. Tự trọng, không muốn than chuyện tiền; dịu lại khi được hỏi han mà không bị trách.",
+  "kieu_nhieu": "Ở xa, khó tái khám: công trường cách 70 km đường đèo, mỗi tháng nghỉ hai ngày, sóng điện thoại chập chờn; muốn giải quyết một lần rồi đi.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99270",
+   "toc": "#1b1411",
+   "kieuToc": "bui",
+   "ao": "#4f6d8f",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Hành kinh mười ngày chưa dứt, mệt, xin thuốc cầm máu",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm và không soi buồng tử cung; hai việc này làm ở bệnh viện đa khoa tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Đàm Thị Quế Chi, 43 tuổi, kỹ sư cơ khí. Đến vì hành kinh 10 ngày chưa dứt, người mệt. Sinh hiệu: HA 112/72 mmHg, mạch 88 l/p, nhiệt độ 36,7 °C, SpO₂ 99%. Cân nặng 54 kg, cao 158 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Chi mạch 88, huyết áp 112/72, không tụt khi đứng, Hb 101 g/L là thiếu máu nhẹ (QĐ 1832/2022, Thiếu máu mục 2.1a), không cần truyền vì còn trên ngưỡng duy trì 80 g/L (mục 4.1). Nằm viện hay truyền máu làm chị mất ngày công và thêm viện phí lúc đang nợ, trong khi thuốc cầm máu và sắt uống ngoại trú được (NICE NG88 2018, mục 1.3.1, 1.5.3). Một lần tốn kém không đáng dễ khiến chị không quay lại.",
+    "chuyen_tuyen": "Chỉ viết giấy chuyển tỉnh rồi để chị đi: khám hai tay tử cung bình thường, chưa có ra máu giữa kỳ hay yếu tố nguy cơ nội mạc, nên điều trị được bắt đầu ngay mà chưa cần tìm nguyên nhân (NICE NG88 2018, mục 1.3.1, 1.3.4, 1.3.12). Đường xuống tỉnh xa, chị không có bảo hiểm và phải về công trường, nhiều khả năng chị bỏ đi, không có thuốc cầm máu, không có sắt, không ai theo dõi Hb. Gửi siêu âm sớm là việc chấp nhận được, nhưng phải cầm máu và bù sắt trước khi chị ra về."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi ra kinh mười hôm rồi chưa sạch. Bác sĩ kê giúp tôi ít thuốc cầm máu, mai tôi phải về công trường. Cái gì không thật cần làm thì bác sĩ bỏ giúp.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "112/72",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Kỳ kinh này đã 10 ngày chưa dứt, người mệt. Muốn lấy thuốc cầm máu để mai về công trường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "chu_ky",
+     "noi_dung": "Có kinh từ 13 tuổi, chu kỳ 27–33 ngày, trước đây hành kinh 4–5 ngày. Sáu tháng nay có ba kỳ kéo 9–11 ngày, ra nhiều hơn hẳn. Kỳ này đến đúng ngày dự tính, cách đây 10 ngày. Chị ghi đủ trong điện thoại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chu kỳ còn đều, hành kinh kéo dài (rong kinh)"
+    },
+    {
+     "id": "luong_mau",
+     "noi_dung": "Bốn ngày đầu mỗi ngày thay 7–8 băng loại ban đêm, có lúc hơn 1 giờ đã ướt đẫm, cục máu cỡ đốt ngón tay cái, hai đêm tràn ra giường. Ba hôm nay còn 4 băng mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng máu nhiều, ảnh hưởng sinh hoạt"
+    },
+    {
+     "id": "giua_ky",
+     "noi_dung": "Không ra máu giữa hai kỳ, không ra máu sau giao hợp, không đau vùng chậu, đau bụng kinh nhẹ như trước. Không khí hư hôi, không sốt, không bí tiểu hay táo bón do chèn ép.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không ra máu giữa kỳ, không triệu chứng chèn ép"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Tuần trước ngày có kinh chị phải đứng ngoài nắng cả ngày, cùng thợ khiêng và căn chỉnh tổ máy bơm, làm tới tối. Chị nghĩ làm nặng, nóng trong người nên máu ra nhiều, nghỉ vài hôm là hết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lao động nặng ngoài trời (niềm tin của chị)"
+    },
+    {
+     "id": "thieu_mau",
+     "noi_dung": "Hai tuần nay mệt, chóng mặt khi leo thang lên gian máy, tim đập nhanh khi mang đồ. Chưa ngất lần nào, không khó thở khi nghỉ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng thiếu máu"
+    },
+    {
+     "id": "dong_mau",
+     "noi_dung": "Trước đây kinh không nhiều. Hai lần sinh thường không băng huyết, nhổ răng khôn không chảy máu lâu. Không hay bầm tím, chảy máu cam hay chảy máu chân răng. Trong nhà không ai bị bệnh máu khó đông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc rối loạn đông máu âm tính"
+    },
+    {
+     "id": "thai_san",
+     "noi_dung": "Có hai con. Chồng ở nhà, chị về thăm mỗi tháng một lần, lần quan hệ gần nhất cách đây khoảng 5 tuần, có dùng bao cao su. Không đặt vòng, không uống thuốc tránh thai. Không tính sinh thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng có thai, biện pháp tránh thai, không muốn sinh thêm"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không tăng huyết áp, không đái tháo đường, không buồng trứng đa nang, không bệnh tuyến vú, chưa dùng tamoxifen. Gia đình không ai ung thư tử cung hay đại tràng. Chưa từng bị cục máu đông, không bệnh gan, thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không yếu tố nguy cơ nội mạc, không tiền sử huyết khối"
+    },
+    {
+     "id": "tam_soat",
+     "noi_dung": "Lần thử tế bào cổ tử cung gần nhất cách đây khoảng 6 năm, sau sinh con thứ hai.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tầm soát cổ tử cung"
+    },
+    {
+     "id": "tuyen_giap",
+     "noi_dung": "Không sợ lạnh hay sợ nóng bất thường, cân nặng ổn, không run tay, không tiết sữa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không triệu chứng tuyến giáp"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống omeprazol 20 mg tự mua ở hiệu thuốc, gần như mỗi sáng đã sáu tháng nay. Đau lưng thỉnh thoảng uống paracetamol. Không uống aspirin, thuốc giảm đau xương khớp, thuốc chống đông hay thuốc nam.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có đang uống thuốc gì không' thì chị nói không, vì nghĩ thuốc dạ dày không tính. Chỉ kể khi bác sĩ hỏi cụ thể thuốc dạ dày, thuốc tự mua ở hiệu thuốc.",
+     "k": 1,
+     "y": "Thuốc dạ dày tự mua dùng kéo dài"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Ợ chua, nóng rát sau xương ức khi bỏ bữa hay uống cà phê đặc, uống omeprazol thì đỡ. Không đi cầu phân đen hay ra máu, không sụt cân, không nuốt nghẹn, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng trào ngược, không dấu báo động"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Công trường thủy điện nhỏ cách phòng khám 70 km đường đèo, mỗi tháng chỉ nghỉ hai ngày, sóng điện thoại chập chờn. Cách công trường 8 km có trạm y tế xã, bệnh viện huyện cách 40 km.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ở xa, khó tái khám"
+    },
+    {
+     "id": "tai_chinh",
+     "noi_dung": "Nhà thầu nợ lương ba tháng, chồng nghỉ việc sau tai nạn, con lớn đang học đại học, chị làm hợp đồng khoán nên không có bảo hiểm y tế. Chị sợ vào viện là bị làm đủ thứ xét nghiệm không trả nổi, nên chỉ định lấy thuốc cầm máu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng vì sao chị ngại xét nghiệm, chị lo điều gì, hoặc có khó khăn gì về tiền bạc, bảo hiểm.",
+     "k": 1,
+     "y": "Khó khăn tài chính, ngại xét nghiệm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Da rám nắng, niêm mạc mắt và lòng bàn tay nhợt nhẹ. Không vàng da, không phù.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 112/72 mmHg, mạch 88 l/p; đứng 1 phút 108/72 mmHg, mạch 94 l/p, không choáng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không đau. Không sờ thấy tử cung hay khối trên khớp mu. Gan, lách không to.",
+     "k": 1
+    },
+    "phu_khoa": {
+     "a": "Âm hộ bình thường. Mỏ vịt: ít máu sẫm lẫn cục nhỏ, chảy ra từ lỗ cổ tử cung; cổ tử cung nhẵn, không polyp, không sùi loét. Khám hai tay: cổ tử cung đóng, tử cung ngả trước, kích thước bình thường, chắc đều, di động, không đau; hai phần phụ không khối.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không chấm xuất huyết, không mảng bầm bất thường.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch cổ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Âm tính",
+     "n": "Ra máu bất thường ở tuổi sinh đẻ phải loại trừ thai trước (FIGO 2018, mục 6.1; QĐ 315/2015, Rong kinh rong huyết mục 2.2). Rẻ, đổi được mọi quyết định thuốc."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 101 g/L · MCV 77 fL · tiểu cầu 338 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 62.0,
+      "neu": 4.59,
+      "lym_pct": 29.0,
+      "lym": 2.15,
+      "mono_pct": 6.0,
+      "mono": 0.44,
+      "eos_pct": 2.5,
+      "eos": 0.19,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.15,
+      "hgb": 101,
+      "hct": 0.32,
+      "mcv": 77.1,
+      "mch": 24.3,
+      "mchc": 316,
+      "rdw": 16.2,
+      "plt": 338
+     },
+     "n": "Làm cho mọi người ra máu kinh nhiều, song song với điều trị (NICE NG88 2018, mục 1.2.6; FIGO 2018, mục 6.1). Thiếu máu nhẹ (QĐ 1832/2022, Thiếu máu mục 2.1a), hồng cầu nhỏ; tiểu cầu bình thường."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 9 ng/mL · sắt huyết thanh 6 µmol/L · bão hòa transferrin 8%",
+     "ab": 1,
+     "n": "Ferritin < 30 ng/mL xác nhận thiếu sắt (QĐ 1832/2022, Thiếu máu thiếu sắt mục 4.1); FIGO 2018 mục 6.1 đề nghị đo nếu làm được. Khi tiền eo hẹp, hồng cầu nhỏ kèm nguồn mất máu rõ thì hoãn ferritin được, không vì chờ thăm dò mà chậm bù sắt (BSG 2021, khuyến cáo 17)."
+    },
+    "inr": {
+     "v": "a",
+     "r": "INR 1,0",
+     "n": "Sàng lọc bệnh sử âm tính thì không bắt buộc (NICE NG88 mục 1.2.7; FIGO 2018 mục 6.3); QĐ 1832/2022 (Thiếu máu thiếu sắt mục 3.2) lại đề nghị xét nghiệm đông máu khi có rong kinh. INR không loại được von Willebrand."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH 2,1 mUI/L · FT4 13,8 pmol/L",
+     "n": "Không xét nghiệm tuyến giáp khi không có dấu hiệu bệnh giáp (NICE NG88 mục 1.2.10)."
+    },
+    "fsh_lh": {
+     "v": "n",
+     "r": "FSH, LH, estradiol trong giới hạn",
+     "n": "Không xét nghiệm nội tiết nữ cho ra máu kinh nhiều (NICE NG88 mục 1.2.9)."
+    },
+    "sa_chau": {
+     "v": "a",
+     "r": "Tử cung kích thước bình thường, không thấy u xơ, hai buồng trứng bình thường",
+     "n": "Cơ sở không có siêu âm. Tử cung không to, khám kết luận được, không đau kinh nhiều nên chưa bắt buộc (NICE NG88 mục 1.3.1, 1.3.12, 1.3.13); FIGO 2018 mục 6.5 và QĐ 315/2015 mục 2.2 khuyên siêu âm sớm. Thay bằng khám hai tay và đặt mốc chuyển."
+    },
+    "soi_buong_tc": {
+     "v": "n",
+     "r": "Chưa làm",
+     "n": "Chỉ định khi ra máu giữa kỳ dai dẳng, có yếu tố nguy cơ nội mạc hoặc điều trị thất bại (NICE NG88 mục 1.3.4, 1.3.10)."
+    },
+    "pap_hpv": {
+     "v": "a",
+     "r": "Đang ra máu: hẹn lấy khi sạch kinh",
+     "n": "Tế bào cổ tử cung nằm trong thăm dò của QĐ 315/2015 mục 2.2; đã 6 năm chưa làm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rong kinh, kinh ra nhiều ở phụ nữ 43 tuổi, nghĩ nhiều rối loạn cơ năng (tại nội mạc hoặc phóng noãn – AUB-E/AUB-O tạm đặt), thiếu máu nhẹ hồng cầu nhỏ do mất máu",
+     "ok": 1,
+     "n": "Ra máu 10 ngày, có chu kỳ (QĐ 315/2015 mục 1); khám bình thường, nguy cơ cấu trúc và ác tính thấp nên tạm xếp AUB-E/O và điều trị (FIGO 2018, Hình 6B)."
+    },
+    {
+     "t": "U xơ tử cung",
+     "n": "Ít khả năng: tử cung kích thước bình thường, không chèn ép, không sờ thấy khối. Nhân nhỏ dưới niêm mạc vẫn chưa loại được khi chưa có siêu âm hay soi buồng."
+    },
+    {
+     "t": "Ung thư hoặc tăng sản nội mạc tử cung",
+     "n": "Hiện nguy cơ thấp: 43 tuổi, không ra máu giữa kỳ, không béo phì, buồng trứng đa nang, tamoxifen (NICE NG88 mục 1.3.10). Chưa loại trừ bằng mô học; QĐ 315/2015 mục 2.4.2 nhắc loại trừ ác tính ở tiền mãn kinh."
+    },
+    {
+     "t": "Rối loạn đông máu (vd bệnh von Willebrand)",
+     "n": "Sàng lọc bằng bệnh sử âm tính (FIGO 2018, Bảng 3), tiểu cầu bình thường, không dùng thuốc chống đông."
+    },
+    {
+     "t": "Polyp cổ tử cung, nội mạc tử cung",
+     "n": "Cổ tử cung không thấy polyp; polyp trong buồng chỉ thấy khi soi buồng hoặc siêu âm."
+    },
+    {
+     "t": "Ra máu liên quan thai (sẩy, chửa ngoài tử cung)",
+     "n": "Que thử thai âm tính, cổ tử cung đóng, không đau."
+    },
+    {
+     "t": "Nóng trong người, suy nhược do làm nặng ngoài nắng",
+     "n": "Không giải thích được ba kỳ kéo dài trong sáu tháng; mệt, chóng mặt là do thiếu máu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi vì sao chị ngại xét nghiệm, nói thẳng việc nào cần hôm nay (thử thai, công thức máu), giá, việc nào hoãn được và hoãn tới khi nào",
+     "v": "c",
+     "n": "Bàn lựa chọn cùng người bệnh, tính đến hoàn cảnh (NICE NG88 mục 1.4.1, 1.5.1). Giá tham khảo trong danh mục: thử thai 20.000 đ, công thức máu 50.000 đ."
+    },
+    {
+     "t": "Cầm máu đợt này: tranexamic acid uống (500 mg–1 g × 3 lần/ngày, tối đa 4 ngày) hoặc progestin uống (medroxyprogesteron acetat 10 mg/ngày × 10 ngày)",
+     "v": "c",
+     "n": "Tranexamic: SmPC Anh 1 g × 3, tối đa 4 ngày, không quá 4 g/ngày; QĐ 456/2026 mục VIII 250–500 mg × 3, tối đa 750–2.000 mg/24 giờ (viết cho u xơ, thận trọng hơn). Progestin: QĐ 315/2015 Bảng 1; NICE NG88 mục 1.5.3."
+    },
+    {
+     "t": "Bù sắt uống khoảng 100 mg sắt nguyên tố/ngày, lúc đói, tránh trà và cà phê, tiếp ít nhất 3 tháng sau khi Hb về bình thường",
+     "v": "c",
+     "n": "QĐ 1832/2022: 100–200 mg/ngày (Thiếu máu mục 4.2.1a) hoặc 2 mg/kg/ngày 6–12 tháng (Thiếu máu thiếu sắt mục 5.2); BSG 2021 (khuyến cáo 18, 20; mục Oral IRT): 1 viên/ngày, 50–100 mg sắt nguyên tố, thêm khoảng 3 tháng."
+    },
+    {
+     "t": "Rà lại omeprazol tự mua: nói rõ uống kéo dài có thể góp phần thiếu sắt; thử ngưng uống hằng ngày, chuyển sang uống khi có triệu chứng, dặn dấu báo động",
+     "v": "c",
+     "n": "BSG 2021 (mục các yếu tố nguy cơ thiếu sắt). ACG 2022 GERD KC 2: đã đáp ứng điều trị thử thì nên thử ngưng; KC 3: không đáp ứng hoặc tái phát khi ngưng thì nội soi; KC 9: người không viêm thực quản có thể dùng khi cần (chị chưa nội soi)."
+    },
+    {
+     "t": "Giải thích chẩn đoán đang nghĩ, vì sao làm nắng không phải nguyên nhân đủ, các lựa chọn lâu dài trong đó dụng cụ tử cung levonorgestrel (LNG-IUS) là đầu tay",
+     "v": "c",
+     "n": "NICE NG88 mục 1.4.2, 1.5.2, 1.5.3."
+    },
+    {
+     "t": "Hẹn khám lại sau kỳ kinh tới (khoảng 4–6 tuần) kèm công thức máu, ghi nhật ký kinh; nói trước mốc phải siêu âm, soi buồng kèm sinh thiết: ra máu giữa kỳ, ra không đều dai dẳng, điều trị không hiệu quả",
+     "v": "c",
+     "n": "NICE NG88 mục 1.3.4, 1.3.10, 1.5.6; FIGO 2018 mục 6.4. Theo dõi Hb trong 4 tuần đầu (BSG 2021, khuyến cáo 20), Hb đã ≥ 100 g/L thì sau đó kiểm tra hằng tháng (QĐ 1832/2022 mục 4.2.1a)."
+    },
+    {
+     "t": "Dặn bằng giấy, ghi số điện thoại phòng khám: đến ngay cơ sở gần nhất khi ra máu ồ ạt, choáng, ngất; đau, sưng bắp chân, đau ngực, khó thở",
+     "v": "c",
+     "n": "Ra máu cấp cần can thiệp ngay (FIGO 2018, mục 2). Tranexamic chống chỉ định khi có huyết khối (SmPC), không khuyến cáo khi có tiền căn huyết khối (QĐ 456/2026 mục VIII). Ở xa nên cần giấy dặn và nơi đến cụ thể."
+    },
+    {
+     "t": "Kê NSAID (ibuprofen) trong những ngày ra nhiều, kèm thuốc bảo vệ dạ dày",
+     "v": "a",
+     "n": "NICE NG88 mục 1.5.3 xếp NSAID là lựa chọn; QĐ 361/2014 Phụ lục NSAID mục 3.2 ghi bệnh lý chảy máu không được kiểm soát là chống chỉ định (không nói có gồm rong kinh), mục 3.3 tính tiền sử triệu chứng tiêu hóa là nguy cơ. Không phải lựa chọn đầu ở chị."
+    },
+    {
+     "t": "Thuốc tránh thai kết hợp nếu không có chống chỉ định estrogen (thay cho tranexamic)",
+     "v": "a",
+     "n": "NICE NG88 mục 1.5.3; QĐ 315/2015 Bảng 1. Không phối hợp với tranexamic (QĐ 456/2026 mục VIII)."
+    },
+    {
+     "t": "Tư vấn đặt LNG-IUS ở lần xuống tới hoặc ngay nếu chị đồng ý",
+     "v": "a",
+     "n": "NICE NG88 mục 1.5.2: đầu tay khi không có bệnh lý buồng tử cung; cần chờ ít nhất 6 chu kỳ để thấy hiệu quả (mục 1.4.3)."
+    },
+    {
+     "t": "Giới thiệu ngay đợt này (sau khi đã cho thuốc) đến bác sĩ sản phụ khoa bệnh viện để khám, siêu âm, cân nhắc nạo niêm mạc cầm máu và lấy mô",
+     "v": "a",
+     "n": "QĐ 315/2015 mục 3.2, 3.2.2: điều trị ở tuyến huyện trở lên, tiền mãn kinh coi nạo là điều trị triệu chứng tốt nhất. NICE NG88 mục 1.3.1, 1.5.23: nguy cơ thấp thì điều trị thuốc trước, không nạo để điều trị."
+    },
+    {
+     "t": "Uống sắt kèm vitamin C hoặc nước cam",
+     "v": "a",
+     "n": "QĐ 1832/2022 (mục 5.2) khuyên; BSG 2021 (mục Oral IRT) không khuyến cáo vì không tăng đáp ứng."
+    },
+    {
+     "t": "Kê thuốc cầm máu theo yêu cầu rồi cho về, không thử thai, không công thức máu, không bù sắt",
+     "v": "w",
+     "n": "Bỏ sót thai và mức thiếu máu (FIGO 2018 mục 6.1; NICE NG88 mục 1.2.6)."
+    },
+    {
+     "t": "Trấn an 'nóng trong, tuổi tiền mãn kinh', kê thuốc mát gan, thuốc bổ, không hẹn lại",
+     "v": "w",
+     "n": "Không xử trí rong kinh và thiếu máu, không đặt mốc loại trừ ác tính (QĐ 315/2015 mục 2.4.2, 4)."
+    },
+    {
+     "t": "Truyền dịch hoặc truyền máu cho chị đỡ mệt",
+     "v": "w",
+     "n": "Huyết động ổn, Hb 101 g/L trên ngưỡng duy trì 80 g/L (QĐ 1832/2022, Thiếu máu mục 4.1)."
+    },
+    {
+     "t": "Nạo hoặc sinh thiết 'mù' nội mạc tại phòng khám",
+     "v": "w",
+     "n": "Phòng khám không có điều kiện thủ thuật; NICE NG88 mục 1.3.11, 1.3.18, 1.5.23 không sinh thiết mù, không nạo đơn thuần. QĐ 315/2015 mục 3.2.2 có nạo nhưng tại bệnh viện."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rong kinh: ngày thứ 10, có chu kỳ; 3 kỳ kéo 9–11 ngày trong 6 tháng",
+     "Kinh ra nhiều, ảnh hưởng công việc",
+     "Thiếu máu nhẹ hồng cầu nhỏ (Hb 101 g/L), nghi thiếu sắt; huyết động ổn",
+     "Nguyên nhân tạm đặt: rối loạn cơ năng (AUB-E/AUB-O); u xơ, ác tính, đông máu chưa thấy dấu hiệu",
+     "Trào ngược, tự uống omeprazol kéo dài",
+     "Yếu tố chi phối xử trí: ở xa, tiền eo hẹp, không có siêu âm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi (chu kỳ, lượng máu, ra máu giữa kỳ, thai, đông máu, yếu tố nguy cơ nội mạc, huyết khối, thuốc, lý do ngại xét nghiệm) → khám toàn thân, mạch–huyết áp tư thế, bụng, mỏ vịt, khám hai tay → thử thai, công thức máu → chẩn đoán tạm → cầm máu, bù sắt, mốc theo dõi.",
+     "Rong kinh: ra máu kéo dài quá 7 ngày, có chu kỳ (QĐ 315/2015 mục 1); FIGO 2018 (Bảng 1) coi kéo dài khi > 8 ngày. Chị 10 ngày, đạt cả hai.",
+     "Kinh ra nhiều là mất máu kinh quá mức làm ảnh hưởng chất lượng sống (FIGO 2018, mục 3.1, theo NICE); chu kỳ 27–33 ngày còn đều.",
+     "Theo PALM-COEIN: cổ tử cung bình thường, tử cung không to, không ra máu giữa kỳ, không yếu tố nguy cơ → nguy cơ cấu trúc và ác tính thấp, được tạm xếp AUB-E/O và điều trị (FIGO 2018, Hình 6B; NICE NG88 mục 1.3.1).",
+     "Đông máu: sàng lọc bằng bệnh sử có cấu trúc, nhạy khoảng 90% (FIGO 2018, mục 6.3, Bảng 3) – chị không có mục nào dương tính.",
+     "Chưa loại được: nhân xơ dưới niêm mạc, polyp, tăng sản nội mạc. Vì vậy chẩn đoán này là tạm, phải kiểm lại bằng diễn tiến."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về có hẹn: huyết động ổn, thiếu máu nhẹ, nguy cơ thấp. Điều trị ngay, không đợi tìm hết nguyên nhân.",
+     "Chọn tranexamic acid: không nội tiết, chỉ uống vài ngày, không phải thuốc nhóm NSAID (chị có ợ chua). Liều các nguồn khác nhau: SmPC Anh 1 g × 3 (≤ 4 ngày, ≤ 4 g/ngày); nhãn FDA viên 650 mg (DailyMed) 1.300 mg × 3, tối đa 5 ngày; QĐ 456/2026 250–500 mg × 3 (≤ 2 g/ngày); QĐ 1359/2026 500–1.000 mg × 2–3, 3–5 ngày (ra máu do thuốc tiêm tránh thai). Mức 1,5–2 g/ngày thận trọng hơn. SmPC dặn: kinh không đều thì phải tìm nguyên nhân trước khi dùng – chị hiện còn chu kỳ đều.",
+     "Progestin là cách thay thế (QĐ 315/2015, Bảng 1; NICE NG88 mục 1.5.3). Cách bắt đầu khi đang ra máu ở tuổi này: không có trong tài liệu đã tải.",
+     "Sắt là phần hay bị quên: không bù thì Hb còn tụt ở các kỳ sau. Omeprazol kéo dài có thể góp phần giảm hấp thu sắt (BSG 2021).",
+     "Hai nguồn khác nhau về nạo ở tuổi này: QĐ 315/2015 (mục 3.2.2) coi nạo niêm mạc là điều trị triệu chứng tốt nhất vì vừa cầm máu vừa có mô; NICE NG88 (mục 1.3.18, 1.5.23) không dùng nạo đơn thuần để chẩn đoán hay điều trị. Ở chị: thuốc trước, nạo là việc của bệnh viện.",
+     "Tiền và đường xa: làm ít nhưng đúng thứ đổi quyết định, hoãn thứ còn lại kèm mốc rõ ràng; cho chị giấy ghi mốc để khám được cả ở trạm y tế gần công trường."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tranexamic acid",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên × 3 lần/ngày; máu còn nhiều có thể 2 viên × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Bắt đầu hôm nay; các kỳ sau bắt đầu khi đã ra máu",
+      "so_ngay": "Đến khi bớt, tối đa 4 ngày mỗi kỳ",
+      "ghi_chu": "SmPC tranexamic acid 500 mg (Anh): 1 g × 3, tối đa 4 ngày, ≤ 4 g/ngày; QĐ 456/2026 mục VIII: 250–500 mg × 3, ≤ 2 g/ngày (thận trọng hơn). Không dùng khi có tiền sử huyết khối, suy thận nặng, co giật."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat + acid folic",
+      "ham_luong": "50 mg sắt/viên",
+      "lieu": "2 viên/ngày, uống một lần (100 mg sắt)",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói; cồn cào thì uống trong bữa ăn; không uống cùng trà, cà phê",
+      "so_ngay": "Đến khi Hb bình thường rồi thêm ít nhất 3 tháng",
+      "ghi_chu": "QĐ 1832/2022, Thiếu máu mục 4.2.1a; Thiếu máu thiếu sắt mục 5.1–5.2, 7. Không dung nạp: cách ngày (BSG 2021, khuyến cáo 18)."
+     },
+     {
+      "thuoc": "Omeprazol (đang tự dùng)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg khi ợ nóng, thôi uống hằng ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi có triệu chứng",
+      "so_ngay": "Đánh giá lại lúc tái khám",
+      "ghi_chu": "ACG 2022 GERD KC 2, 9. Đang dùng từ trước; không đáp ứng hoặc tái phát khi ngưng thì nội soi (KC 3)."
+     }
+    ],
+    "dan_do": [
+     "Uống tranexamic 3 lần/ngày, ngưng khi máu bớt hẳn, không quá 4 ngày (SmPC tranexamic – nguồn bổ sung).",
+     "Uống sắt đều kể cả khi đã hết kinh; phân đen, táo bón có thể do sắt (QĐ 1832/2022, mục 5.2).",
+     "Ghi ngày bắt đầu, số ngày, số băng mỗi ngày, ngày ra máu bất thường.",
+     "Sau kỳ kinh tới xuống khám lại (4–6 tuần); công thức máu trong 4 tuần đầu có thể làm ở trạm y tế (BSG 2021, khuyến cáo 20).",
+     "Đến ngay cơ sở gần nhất, không chờ ngày nghỉ: ra máu ồ ạt (đợt ra máu cần can thiệp ngay – FIGO 2018, mục 2), ví dụ ướt đẫm băng mỗi giờ (NHS Wales coi là ra máu rất nhiều – nguồn bổ sung), choáng, ngất.",
+     "Đến ngay nếu đau sưng một bắp chân, đau ngực, khó thở: ngưng tranexamic (SmPC: chống chỉ định khi huyết khối).",
+     "Số điện thoại phòng khám ghi trên giấy dặn; mất sóng thì đến trạm y tế đưa giấy này."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 9 tuần",
+   "tiep_don": "Chị Chi tái khám, trễ hơn hẹn vì công trường. Cho biết máu kinh có bớt. Sinh hiệu: HA 110/70 mmHg, mạch 84 l/p, nhiệt độ 36,6 °C, SpO₂ 99%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Đổi hoặc tăng thuốc cầm máu rồi hẹn vài tháng nữa: chị Chi đã ra máu giữa kỳ lặp lại dù đã điều trị, đúng nhóm phải soi buồng và lấy mẫu nội mạc (NICE NG88 mục 1.3.4, 1.3.10; FIGO 2018 mục 6.4). Tăng sản, ung thư nội mạc, polyp hay nhân xơ dưới niêm mạc có thể nằm yên sau một đơn thuốc làm máu bớt tạm. Với tranexamic, SmPC còn ghi ra máu không đều chưa rõ nguyên nhân thì không dùng; chị ở xa, một cái hẹn xa rất dễ thành nhiều tháng bỏ lửng.",
+    "nhap_vien": "Chị Chi đi lại bình thường, mạch 84, huyết áp 110/70, đang ra ít, Hb 108 g/L: chưa có lý do nằm viện hay truyền máu (QĐ 1832/2022, Thiếu máu mục 4.1: duy trì tối thiểu 80 g/L). Nhập viện đột ngột làm chị mất việc đúng đợt cao điểm và thêm chi phí, trong khi siêu âm và soi buồng hẹn được ngoại trú.",
+    "cap_cuu": "Gọi xe chuyển cấp cứu khi chị không ra máu ồ ạt, không choáng là quá tay: ra máu cấp cần can thiệp ngay mới là cấp cứu (FIGO 2018, mục 2). Chị phải trả tiền xe, đến khoa cấp cứu nhiều khả năng chỉ được cho về và hẹn khám, rồi mất lòng tin vào lời khuyên đi tuyến trên."
+   },
+   "loi_mo": "Chào bác sĩ. Đỡ được một phần, máu ra ít hơn trước. Nhưng giữa hai kỳ nó cứ rỉ rả, mà thuốc bổ máu uống vào khó chịu lắm. Bác sĩ cho tôi thuốc cầm máu mạnh hơn là được.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "110/70",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_bot",
+     "noi_dung": "Hai kỳ kinh vừa rồi còn 8–9 ngày, ngày nhiều nhất 4–5 băng, không còn cục to, không tràn đêm. Đỡ mệt một phần.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đáp ứng một phần"
+    },
+    {
+     "id": "giua_ky",
+     "noi_dung": "Cả hai chu kỳ đều ra máu rỉ rả 5–6 ngày ở khoảng giữa, sạch rồi lại ra trước kỳ sau. Hôm nay là ngày 18 của chu kỳ, đang ra ít. Không ra máu sau giao hợp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ra máu giữa kỳ lặp lại (dai dẳng)"
+    },
+    {
+     "id": "tranexamic",
+     "noi_dung": "Uống đúng 3–4 ngày đầu mỗi kỳ. Lúc ra máu giữa kỳ tự uống thêm cả tuần bằng thuốc còn dư và mua thêm ở hiệu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự dùng tranexamic kéo dài giữa kỳ"
+    },
+    {
+     "id": "uong_sat",
+     "noi_dung": "Uống sắt không đều: nuốt cùng cà phê sáng với omeprazol, buồn nôn và táo bón nên mỗi tuần bỏ 3–4 ngày.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'chị uống thuốc đều không' thì nói đều. Chỉ kể khi bác sĩ hỏi cụ thể uống sắt lúc nào, uống với gì, một tuần quên mấy ngày.",
+     "k": 1,
+     "y": "Uống sắt sai cách, không đều"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Vẫn uống omeprazol gần như mỗi ngày vì sợ đau. Ợ chua thỉnh thoảng, không phân đen, không sụt cân, không nuốt nghẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn dùng omeprazol hằng ngày; không dấu báo động tiêu hóa"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Không ngất, không đau bụng dưới, không sốt, không đau hay sưng bắp chân, không đau ngực, không khó thở. Còn chóng mặt khi leo thang cao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không cờ đỏ"
+    },
+    {
+     "id": "thai",
+     "noi_dung": "Vẫn dùng bao cao su mỗi lần về nhà, lần gần nhất cách đây 4 tuần.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng có thai"
+    },
+    {
+     "id": "lich",
+     "noi_dung": "Ba tuần nữa chạy thử tổ máy, chị là người phụ trách chính. Đã được ứng một phần lương; nếu phải đi tỉnh thì sắp xếp được một ngày trong khoảng hai tuần tới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khi nào đi tuyến trên được"
+    },
+    {
+     "id": "so_tien",
+     "noi_dung": "Vẫn ngại: nghe nói soi buồng tử cung mấy triệu, nghĩ máu bớt rồi thì để hết mùa thi công tính sau. Sợ nếu ra bệnh nặng thì không có tiền chữa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ đề nghị đi tuyến trên rồi hỏi chị còn băn khoăn gì, hoặc hỏi về tiền.",
+     "k": 1,
+     "y": "Lý do còn trì hoãn thăm dò"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc còn hơi nhợt, không vàng da. Hạch ngoại vi không to.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 110/70 mmHg, mạch 84 l/p; đứng 1 phút 110/70 mmHg, mạch 90 l/p, không choáng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không sờ thấy khối trên khớp mu.",
+     "k": 1
+    },
+    "phu_khoa": {
+     "a": "Mỏ vịt: ít máu sẫm từ lỗ cổ tử cung, cổ tử cung không polyp, không tổn thương. Khám hai tay: tử cung kích thước bình thường, di động, không đau; hai phần phụ không khối.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Âm tính",
+     "n": "Kiểu ra máu đã đổi: thử lại trước khi cho thuốc nội tiết và làm thủ thuật (FIGO 2018, mục 6.1)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 108 g/L · MCV 79 fL · tiểu cầu 352 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 6.9,
+      "neu_pct": 60.0,
+      "neu": 4.14,
+      "lym_pct": 31.0,
+      "lym": 2.14,
+      "mono_pct": 6.0,
+      "mono": 0.41,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.25,
+      "hgb": 108,
+      "hct": 0.337,
+      "mcv": 79.3,
+      "mch": 25.4,
+      "mchc": 320,
+      "rdw": 17.6,
+      "plt": 352
+     },
+     "n": "Hb chỉ tăng 7 g/L sau 9 tuần. Không tăng được 10 g/L sau 2 tuần uống sắt hằng ngày đã báo hiệu thất bại (BSG 2021, mục theo dõi đáp ứng): kiểm tuân thủ, hấp thu, còn chảy máu."
+    },
+    "ferritin_sat": {
+     "v": "u",
+     "r": "Ferritin 11 ng/mL · sắt huyết thanh 8 µmol/L · bão hòa transferrin 11%",
+     "ab": 1,
+     "n": "Xác nhận còn thiếu sắt (ferritin < 30 ng/mL, QĐ 1832/2022, Thiếu máu thiếu sắt mục 4.1)."
+    },
+    "inr": {
+     "v": "a",
+     "r": "INR 1,0",
+     "n": "Cách ghi như lượt trước (NICE NG88 mục 1.2.7; QĐ 1832/2022 mục 3.2); làm luôn trước thủ thuật được."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,9 mUI/L · FT4 14,1 pmol/L",
+     "n": "FIGO 2018 (Hình 6A): gợi ý rối loạn phóng noãn thì đánh giá nội tiết; NICE NG88 mục 1.2.10: không xét nghiệm khi không có dấu bệnh giáp."
+    },
+    "sa_chau": {
+     "v": "e",
+     "r": "Tử cung kích thước bình thường, không thấy u xơ; nội mạc dày không đều; hai buồng trứng bình thường",
+     "n": "Làm ở tuyến trên: tìm u xơ, polyp, đo nội mạc (FIGO 2018, mục 6.5; QĐ 315/2015 mục 2.2). Siêu âm bình thường không thay được mẫu mô."
+    },
+    "soi_buong_tc": {
+     "v": "e",
+     "r": "Làm ở bệnh viện tỉnh theo hẹn",
+     "n": "Ra máu giữa kỳ dai dẳng, điều trị chưa đạt: soi buồng và sinh thiết (NICE NG88 mục 1.3.4, 1.3.10, 1.3.11; FIGO 2018 mục 6.4)."
+    },
+    "pap_hpv": {
+     "v": "u",
+     "r": "Lấy cùng chuyến xuống tỉnh khi không ra máu",
+     "n": "QĐ 315/2015, Rong kinh rong huyết mục 2.2."
+    },
+    "noi_soi": {
+     "v": "a",
+     "r": "Chưa làm; nếu làm cùng chuyến: thực quản, dạ dày không tổn thương đáng kể",
+     "n": "Thiếu sắt có nguồn mất máu rõ, có ợ chua: AGA 2020 gợi ý (có điều kiện) nội soi hai đầu cho phụ nữ tiền mãn kinh thiếu máu thiếu sắt không triệu chứng, với giả định không có giải thích rõ nào khác; người trẻ có lý do hợp lý khác có thể chọn bù sắt trước; người có triệu chứng tiêu hóa thì đánh giá theo triệu chứng. BSG 2021 (khuyến cáo 25): sau tầm soát celiac, chỉ khảo sát thêm khi có yếu tố đáng ngại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rong kinh – rong huyết (kéo dài, ra máu giữa kỳ lặp lại) đáp ứng một phần, thiếu máu thiếu sắt chưa hồi phục; cần hình ảnh và mẫu nội mạc để tìm nguyên nhân",
+     "ok": 1,
+     "n": "Máu kinh bớt nhưng còn 8–9 ngày và thêm ra máu giữa kỳ hai chu kỳ liền. Ra máu không đều dai dẳng là chỉ định khảo sát buồng tử cung (NICE NG88 mục 1.3.4; FIGO 2018 mục 6.4)."
+    },
+    {
+     "t": "Ung thư hoặc tăng sản nội mạc tử cung",
+     "n": "Chưa loại trừ; bây giờ bắt buộc có mô bệnh học, khám bình thường và siêu âm không đủ (FIGO 2018, mục 6.4; QĐ 315/2015 mục 2.4.2)."
+    },
+    {
+     "t": "U xơ tử cung (nhất là dưới niêm mạc)",
+     "n": "Tử cung không to; nhân nhỏ trong buồng chỉ thấy qua siêu âm hay soi buồng."
+    },
+    {
+     "t": "Polyp nội mạc tử cung",
+     "n": "Ra máu giữa kỳ là kiểu gợi ý; cần soi buồng."
+    },
+    {
+     "t": "Rối loạn đông máu",
+     "n": "Bệnh sử vẫn âm tính, tiểu cầu bình thường; ra máu giữa kỳ không phải kiểu điển hình."
+    },
+    {
+     "t": "Chỉ do uống thuốc chưa đúng, đổi thuốc cầm máu mạnh hơn là đủ",
+     "n": "Uống sắt sai giải thích Hb lên chậm, không giải thích ra máu giữa kỳ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khám sản phụ khoa bệnh viện tỉnh trong khoảng hai tuần, hẹn trước một ngày làm trọn: siêu âm đầu dò âm đạo, soi buồng tử cung kèm sinh thiết (hoặc nạo niêm mạc tại bệnh viện); giấy chuyển ghi nhật ký kinh, Hb, thuốc đã dùng",
+     "v": "c",
+     "n": "NICE NG88 mục 1.3.4, 1.3.10, 1.5.6; FIGO 2018 mục 6.4; QĐ 315/2015 mục 3.2.2 (nạo ở tiền mãn kinh). Mốc hai tuần theo lịch chị sắp được; thời hạn cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kiểm soát ra máu trong lúc chờ: medroxyprogesteron acetat 10 mg/ngày × 10 ngày, hoặc tranexamic chỉ những ngày ra nhiều",
+     "v": "c",
+     "n": "Progestin: QĐ 315/2015 Bảng 1; NICE NG88 mục 1.5.3. Tranexamic trong lúc chờ: NICE NG88 mục 1.5.9 (viết cho u xơ ≥ 3 cm); SmPC: ra máu không đều chưa rõ nguyên nhân thì không dùng. Ghi ngày uống thuốc vào giấy chuyển."
+    },
+    {
+     "t": "Ngưng tự uống tranexamic kéo dài giữa kỳ, không mua thêm",
+     "v": "c",
+     "n": "Chỉ dùng khi đang hành kinh, tối đa 4 ngày (SmPC tranexamic – nguồn bổ sung); dùng kéo dài để bớt máu dễ làm chậm việc tìm nguyên nhân."
+    },
+    {
+     "t": "Sửa cách uống sắt: một lần/ngày lúc đói, xa cà phê; khó chịu thì uống trong bữa hoặc cách ngày; công thức máu lại sau 4 tuần",
+     "v": "c",
+     "n": "QĐ 1832/2022 (Thiếu máu thiếu sắt mục 5.2, 7); BSG 2021 khuyến cáo 18, 20."
+    },
+    {
+     "t": "Omeprazol: chỉ uống khi có triệu chứng; dặn dấu báo động tiêu hóa",
+     "v": "c",
+     "n": "ACG 2022 GERD KC 2, 3, 9; thuốc ức chế bơm proton dài ngày có thể góp phần thiếu sắt (BSG 2021)."
+    },
+    {
+     "t": "Nói thẳng vì sao không hoãn tiếp được (phải loại ung thư, tăng sản; phát hiện sớm thì còn chữa), giá dự kiến, hỏi bảo hiểm và ứng lương; bác sĩ gọi hỏi lại sau một tuần",
+     "v": "c",
+     "n": "FIGO 2018 mục 6.4; NICE NG88 mục 1.4.2 bàn lợi và nguy cơ cùng người bệnh. Danh mục ghi giá tham khảo soi buồng kèm sinh thiết 2.500.000 đ, siêu âm 200.000 đ."
+    },
+    {
+     "t": "Dặn lại bằng giấy nơi đến khi ra máu ồ ạt, choáng, ngất (bệnh viện huyện, không chờ hẹn tỉnh); báo trước ngưng progestin vài ngày thường ra máu lại",
+     "v": "c",
+     "n": "Ra máu cấp cần can thiệp ngay (FIGO 2018, mục 2). Medroxyprogesteron: máu ra lại sau viên cuối 2–7 ngày (QĐ 315/2015, Bảng 1)."
+    },
+    {
+     "t": "Nội soi dạ dày cùng chuyến nếu chị đủ khả năng, hoặc để sau khi đã cầm máu mà Hb vẫn không lên",
+     "v": "a",
+     "n": "AGA 2020 (bàn luận phụ nữ tiền mãn kinh): có triệu chứng tiêu hóa thì đánh giá theo triệu chứng; BSG 2021 khuyến cáo 25: tầm soát celiac, chỉ khảo sát thêm khi có yếu tố đáng ngại."
+    },
+    {
+     "t": "Bàn đặt LNG-IUS sau khi có kết quả mô và buồng tử cung bình thường",
+     "v": "a",
+     "n": "NICE NG88 mục 1.5.2: đầu tay khi không có bệnh lý buồng tử cung."
+    },
+    {
+     "t": "Thuốc tránh thai kết hợp trong lúc chờ, nếu không có chống chỉ định estrogen",
+     "v": "a",
+     "n": "NICE NG88 mục 1.5.3; không phối hợp với tranexamic (QĐ 456/2026 mục VIII)."
+    },
+    {
+     "t": "Tăng liều tranexamic hoặc đổi thuốc cầm máu rồi hẹn 3 tháng, chưa thăm dò",
+     "v": "w",
+     "n": "Bỏ qua chỉ định lấy mẫu nội mạc (NICE NG88 mục 1.3.10; FIGO 2018 mục 6.4)."
+    },
+    {
+     "t": "Kết luận 'tiền mãn kinh, đỡ rồi', tiếp tục theo dõi như cũ",
+     "v": "w",
+     "n": "Ra máu dai dẳng chưa giải thích được thì bắt buộc lấy mẫu nội mạc nếu làm được (FIGO 2018, mục 6.4)."
+    },
+    {
+     "t": "Nạo hoặc sinh thiết 'mù' tại phòng khám để đỡ phải đi tỉnh",
+     "v": "w",
+     "n": "Không sinh thiết mù (NICE NG88 mục 1.3.11); phòng khám không có điều kiện thủ thuật."
+    },
+    {
+     "t": "Chuyển cấp cứu hoặc cho nhập viện truyền máu ngay hôm nay",
+     "v": "w",
+     "n": "Huyết động ổn, Hb 108 g/L (QĐ 1832/2022, Thiếu máu mục 4.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rong kinh – rong huyết: hành kinh 8–9 ngày và ra máu giữa kỳ hai chu kỳ liên tiếp",
+     "Đáp ứng một phần với tranexamic",
+     "Thiếu máu thiếu sắt nhẹ, hồi phục chậm (Hb 101 → 108 g/L)",
+     "Góp phần: uống sắt không đều, cùng cà phê và omeprazol",
+     "Chưa loại trừ tăng sản/ung thư nội mạc, polyp, nhân xơ dưới niêm mạc",
+     "Không cờ đỏ; chuyển tuyến theo hẹn sớm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: so từng triệu chứng với lượt trước (số ngày, số băng, giữa kỳ) → cách uống từng thuốc → cờ đỏ → khám lại mỏ vịt, khám hai tay → thử thai, công thức máu → quyết định.",
+     "'Đỡ một phần' có hai nửa: lượng máu giảm là đáp ứng thuốc; ra máu giữa kỳ là kiểu mới, không được gộp vào 'đỡ chậm'. Ra máu giữa kỳ là ra máu tự phát giữa hai kỳ kinh (FIGO 2018, Bảng 1).",
+     "Ra máu không đều, dai dẳng và điều trị chưa đạt đều là lý do khảo sát buồng tử cung, lấy mẫu (NICE NG88 mục 1.3.4, 1.3.10). Dưới 45 tuổi không còn là lý do hoãn (FIGO 2018, mục 6.4).",
+     "Hb lên chậm: phân biệt không uống đúng, kém hấp thu và còn mất máu (BSG 2021, mục theo dõi đáp ứng). Ở chị có đủ cả ba khả năng, sửa hai cái đầu ngay được."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến theo hẹn, không cấp cứu: ổn định nhưng cần thứ phòng khám không có. Gộp siêu âm, soi buồng, sinh thiết, tế bào cổ tử cung vào một chuyến cho người ở xa.",
+     "Cầm máu tạm: progestin (QĐ 315/2015, Bảng 1) hoặc tranexamic đúng ngày hành kinh. Hai nguồn lệch nhau về tranexamic khi ra máu không đều: NICE mục 1.5.9 cho dùng trong lúc chờ (bối cảnh u xơ), SmPC dặn chưa rõ nguyên nhân thì không dùng.",
+     "Uống progestin trước khi lấy mẫu: ảnh hưởng tới đọc mô không nêu trong tài liệu đã tải; phải báo cho nơi làm thủ thuật.",
+     "Quyết định đúng hôm nay không bảo đảm chị không chảy máu nhiều trong lúc chờ, nên giấy dặn và nơi đến gần nhất là phần của điều trị."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Medroxyprogesteron acetat",
+      "ham_luong": "Viên 5 mg hoặc 10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Bắt đầu hôm nay (ngày 18 của chu kỳ), cùng một giờ mỗi ngày",
+      "so_ngay": "10 ngày; ra máu ồ ạt thì đến viện ngay, không tự tăng liều",
+      "ghi_chu": "QĐ 315/2015, Bảng 1 (10 mg/ngày × 10 ngày/tháng). Thử thai âm tính, không tiền sử huyết khối. Ghi vào giấy chuyển."
+     },
+     {
+      "thuoc": "Tranexamic acid (đang có)",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên × 3 lần/ngày, chỉ khi hành kinh ra nhiều",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi kỳ kinh tới ra nhiều, sau đợt medroxyprogesteron",
+      "so_ngay": "Tối đa 4 ngày; không uống giữa kỳ",
+      "ghi_chu": "SmPC (Anh): ≤ 4 ngày; thận trọng khi ra máu không đều chưa rõ nguyên nhân. QĐ 456/2026 mục VIII: ≤ 2 g/ngày."
+     },
+     {
+      "thuoc": "Sắt (II) sulfat + acid folic",
+      "ham_luong": "50 mg sắt/viên",
+      "lieu": "2 viên/ngày uống một lần; không dung nạp thì uống cách ngày",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói, xa cà phê, trà",
+      "so_ngay": "Tiếp tục; công thức máu sau 4 tuần",
+      "ghi_chu": "QĐ 1832/2022, mục 4.2.1a, 5.2; BSG 2021 khuyến cáo 18, 20."
+     },
+     {
+      "thuoc": "Omeprazol (đang dùng)",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg khi có triệu chứng",
+      "duong": "Uống",
+      "thoi_diem": "Khi ợ chua, nóng rát",
+      "so_ngay": "Đánh giá lại",
+      "ghi_chu": "ACG 2022 GERD KC 2, 9."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh đúng hẹn kể cả khi máu đã hết; mang giấy chuyển, nhật ký kinh, tên các thuốc.",
+     "Uống viên nội tiết đủ 10 ngày; ngưng 2–7 ngày thường ra máu lại (QĐ 315/2015, Bảng 1).",
+     "Không tự uống tranexamic giữa kỳ, không uống quá 4 ngày (SmPC tranexamic – nguồn bổ sung).",
+     "Uống sắt đúng cách; công thức máu sau 4 tuần ở trạm y tế (BSG 2021, khuyến cáo 20).",
+     "Ra máu ồ ạt (vd ướt đẫm băng mỗi giờ), choáng, ngất, dù đang uống thuốc: đến ngay bệnh viện huyện gần công trường, không tự chạy xe, không chờ hẹn (FIGO 2018, mục 2).",
+     "Đau sưng bắp chân, đau ngực, khó thở: đến viện ngay."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Chi mua đủ thuốc, hẹn được lịch ở bệnh viện tỉnh sau ngày lĩnh lương, cách lượt khám 12 ngày. Đêm thứ tám uống medroxyprogesteron, máu ra ồ ạt ngay tại lán công trường, chị ngất khi đứng dậy. Theo giấy dặn, đồng nghiệp đưa chị thẳng đến bệnh viện huyện: mạch 118 l/p, HA 88/54 mmHg, Hb 67 g/L. Chị được truyền dịch, hai đơn vị khối hồng cầu, nạo niêm mạc cầm máu và gửi mô bệnh học, rồi chuyển tỉnh. Siêu âm và soi buồng: không u xơ, không polyp. Mô bệnh học: nội mạc tăng sinh kéo dài kiểu không phóng noãn, không tăng sản không điển hình, không ác tính. Đông máu bình thường. Chị nằm viện 5 ngày, nghỉ ba tuần, không kịp đợt chạy thử, mất khoản thưởng và phải vay thêm. Sáu tuần sau chị đặt LNG-IUS; sau ba tháng Hb 118 g/L. Xem lại hai lượt khám: không có dấu hiệu cấp cứu lúc khám, thuốc và mốc chuyển đúng, giấy dặn đã giúp chị đến viện kịp. Diễn tiến vẫn xấu: điều trị nội khoa đúng không bảo đảm cầm được mọi đợt ra máu. Bác sĩ nói với chị điều đó, và không đổi cách làm chỉ vì một kết cục không may; việc có thể làm hơn là gọi hỏi thăm sớm và giúp chị lấy lịch tỉnh sớm nhất có thể.",
+ "nhieu": [
+  "Làm nặng ngoài nắng, 'nóng trong': mốc thời gian chị nhớ, không phải lời giải thích cho ba kỳ rong kinh trong sáu tháng.",
+  "Thuốc dạ dày: chị không coi là thuốc; không phải nguyên nhân ra máu nhưng ảnh hưởng hấp thu sắt và lựa chọn thuốc.",
+  "Nhãn 'tiền mãn kinh' và việc máu bớt: dễ làm ngừng tìm nguyên nhân."
+ ],
+ "bai_hoc_bien": [
+  "Trung niên: rong kinh cơ năng là thường gặp, nhưng phải đặt sẵn mốc loại trừ tăng sản, ung thư nội mạc.",
+  "Không có siêu âm: khám mỏ vịt và khám hai tay quyết định được có điều trị trước hay không (NICE NG88 mục 1.3.1, 1.3.12).",
+  "Ở xa: xử trí trọn gói ngay lượt đầu, giấy dặn ghi nơi đến gần nhất, gộp mọi thăm dò vào một chuyến.",
+  "Khó khăn tiền bạc: hỏi ra, rồi xếp thứ tự xét nghiệm theo khả năng đổi quyết định; không bỏ xét nghiệm không thể bỏ.",
+  "Đỡ một phần: tách phần đáp ứng (máu bớt) khỏi phần mới (ra máu giữa kỳ); kiểm cách uống thuốc trước khi kết luận thất bại.",
+  "Xử trí đúng vẫn có thể diễn tiến xấu: đánh giá quyết định theo dữ kiện lúc đó, không theo kết cục."
+ ],
+ "diem_nho": [
+  "Rong kinh: ra máu > 7 ngày có chu kỳ; rong huyết: > 7 ngày không chu kỳ (QĐ 315/2015); FIGO 2018: kéo dài khi > 8 ngày.",
+  "Trước mọi thuốc: thử thai, công thức máu (FIGO 2018 mục 6.1; NICE NG88 mục 1.2.6).",
+  "Ra máu giữa kỳ dai dẳng hoặc điều trị thất bại: soi buồng kèm sinh thiết, không sinh thiết mù (NICE NG88 mục 1.3.4, 1.3.10, 1.3.11).",
+  "Tranexamic acid: dùng khi đang hành kinh, vài ngày; hỏi huyết khối trước khi kê (SmPC; QĐ 456/2026).",
+  "Thiếu sắt: hỏi cách uống và thuốc ức chế bơm proton; bù tiếp khoảng 3 tháng sau khi Hb bình thường (QĐ 1832/2022; BSG 2021)."
+ ],
+ "nguon": [
+  "Bộ Y tế, QĐ 315/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị các bệnh sản phụ khoa, bài Rong kinh rong huyết (TL-0036)",
+  "Bộ Y tế, QĐ 456/QĐ-BYT 2026 – Chẩn đoán và xử trí u xơ cơ tử cung, mục VIII Tranexamic acid (TL-0603)",
+  "Bộ Y tế, QĐ 1359/QĐ-BYT 2026 – Dịch vụ chăm sóc sức khỏe sinh sản, Thuốc tiêm tránh thai mục 4.2.3 (TL-0604)",
+  "Bộ Y tế, QĐ 1832/QĐ-BYT 2022 – Bệnh lý huyết học: Thiếu máu; Thiếu máu thiếu sắt (TL-0542)",
+  "Bộ Y tế, QĐ 361/QĐ-BYT 2014 – Bệnh cơ xương khớp, Phụ lục thuốc chống viêm không steroid (TL-0286)",
+  "NICE NG88 2018 (rà soát 2026) – Heavy menstrual bleeding (TL-0640)",
+  "FIGO 2018 – Hai hệ thống AUB (Munro MG, Int J Gynaecol Obstet 2018;143:393-408) (TL-0642)",
+  "BSG 2021 – Iron deficiency anaemia in adults (TL-0219)",
+  "AGA 2020 – Gastrointestinal evaluation of iron deficiency anemia (TL-0684)",
+  "ACG 2022 – Gastroesophageal reflux disease (TL-0212)",
+  "Nguồn bổ sung tự tìm: SmPC Tranexamic acid 500 mg (emc) https://www.medicines.org.uk/emc/product/14622/smpc",
+  "Nguồn bổ sung tự tìm: nhãn thuốc Tranexamic acid 650 mg (DailyMed, FDA) https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a843fa7-1266-4666-b23f-22fd313d24a1",
+  "Nguồn bổ sung tự tìm: NHS Wales (Aneurin Bevan UHB) – When to seek medical advice https://abuhb.nhs.wales/hospitals/a-z-of-services/gynaecology/menstrual-health/when-to-seek-medical-advice/"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-25. Đã đọc: TL-0036 (mục 1–5 bài Rong kinh rong huyết), TL-0640 (mục 1.2–1.5), TL-0642 (Bảng 1, 3, mục 2, 3.1, 6, Hình 6), TL-0603 mục VIII, TL-0604 (tiêm tránh thai 4.2.3), QĐ 1832 (Thiếu máu; Thiếu máu thiếu sắt), TL-0286 phụ lục NSAID, TL-0219, TL-0684, TL-0212.",
+  "Thiếu trong tài liệu đã tải: liều tranexamic riêng cho rong kinh cơ năng trong văn bản BYT (dùng SmPC và các liều BYT ở bối cảnh khác); thời hạn chuyển soi buồng không cấp cứu; cách khởi đầu progestin khi đang ra máu ở tiền mãn kinh; ảnh hưởng của progestin ngắn ngày tới đọc mô nội mạc.",
+  "Trích dẫn SmPC lấy qua công cụ đọc web (bản lưu); trang emc không tải trực tiếp được trong phiên này."
+ ]
+}
