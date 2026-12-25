@@ -1,0 +1,967 @@
+{
+ "ma_ca": "TK-0273",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_viem_than_kinh_tien_dinh",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Rối loạn tiền đình ngoại biên (viêm TK tiền đình)",
+  "chan_doan_phai_loai_tru": [
+   "Đột quỵ",
+   "BPPV"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Nhân viên bán thuốc ở nhà thuốc tư",
+  "yeu_to_khoi_phat": "Sau gắng sức nặng (khiêng gần ba mươi thùng hàng lên gác lửng chiều hôm trước)",
+  "thuoc_dang_dung": "Thuốc ho thảo dược (siro ho có cao cam thảo, uống từng ngụm nhiều lần trong ngày, khoảng ba tuần)",
+  "ly_do_that_su_den_kham": "Sợ mắc lao (đồng nghiệp đứng chung quầy vừa được chẩn đoán lao phổi)",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Trịnh Thị Thu Nga",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Nhân viên bán thuốc",
+  "can_nang": 54,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi 'chị'. Chị xưng 'chị' hoặc 'tui', gọi 'bác sĩ'; nói giọng miền Tây.",
+  "tinh_cach": "Nhanh miệng, quen tư vấn thuốc cho khách, hay tự xử trí trước khi đi khám; ngại bị nói 'làm nhà thuốc mà vậy'. Lo nhiều cho con nhưng ít nói ra.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi thẳng 'chị có bệnh gì không, huyết áp sao' thì trả lời 'tui bình thường'; chỉ kể chuyện tăng huyết áp đã bỏ thuốc khi được hỏi cụ thể, không phán xét. Chuyện sợ lao cũng giấu cho tới khi được hỏi điều đang lo.",
+  "nguoi_nha": "Chồng",
+  "ten_nguoi_nha": "Anh Tấn",
+  "ngoai_hinh": {
+   "da": "#d9a97f",
+   "toc": "#24190f",
+   "kieuToc": "bui",
+   "ao": "#e6e9ef",
+   "aoKieu": "somi",
+   "kinh": true,
+   "nep": 1,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#c49169",
+    "toc": "#1d140c",
+    "kieuToc": "ngan",
+    "ao": "#4d6b57",
+    "aoKieu": "somi"
+   }
+  }
+ },
+ "ly_do_kham": "Chóng mặt quay, nôn từ sáng thứ Hai",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám làm được xét nghiệm cơ bản, điện tim, X-quang, siêu âm và gửi đờm làm Xpert; không có CT và MRI. Bệnh viện tỉnh có CT, MRI, cách khoảng 30 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày thứ hai",
+   "tiep_don": "Sáng thứ Ba. Chị Trịnh Thị Thu Nga, 47 tuổi, nhân viên nhà thuốc, được chồng chở đến vì chóng mặt quay và nôn từ sáng thứ Hai. Chị ngồi dựa tường, hạn chế xoay đầu, ôm bọc nôn, thỉnh thoảng ho vài tiếng. Sinh hiệu lúc tiếp đón: mạch 92 l/p, HA 146/92 mmHg, nhiệt 36,8 °C, nhịp thở 18, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Nga nằm viện dù khám vận nhãn mang đủ đặc điểm ngoại biên, còn đứng đi được và giữ được nước sau thuốc chống nôn. GRACE-3 2023 (Box 1, tr. 447) không khuyên chụp ảnh thường quy khi người khám được huấn luyện HINTS thấy ngoại biên. Chị tốn viện phí, dễ nằm bất động nhiều ngày trong khi phục hồi tiền đình cần làm sớm, còn cơn ho chưa rõ nguyên nhân lại nằm chung phòng với người khác.",
+    "chuyen_tuyen": "Chị Nga đi 30 km lên bệnh viện tỉnh giữa lúc đang nôn để 'chụp CT loại đột quỵ'. CT không tiêm thuốc bỏ sót phần lớn nhồi máu hố sau (độ nhạy 10–41% so với MRI, GRACE-3 2023, tr. 463), phim bình thường dễ làm yên tâm giả. Chị tốn tiền, mất buổi; việc cần làm tại chỗ (đánh giá cơn ho, hướng dẫn tập tiền đình, theo dõi huyết áp) bị bỏ lại.",
+    "cap_cuu": "Chị Nga được chuyển cấp cứu như nghi đột quỵ: xe cấp cứu, cả nhà hoảng, chi phí cao. Chị không có dấu thần kinh khu trú, khám vận nhãn ngoại biên, nghe hai tai như nhau và đứng đi được (GRACE-3 2023, Box 1 tr. 447 và Bảng 4 tr. 460). Sau một ngày chờ, chị ra về mà vẫn chưa được hướng dẫn tập, chưa đánh giá cơn ho."
+   },
+   "loi_mo": "Trời ơi bác sĩ, từ sáng hôm qua tới giờ nhà cửa quay mòng mòng, chị ói quá trời. Nhúc nhích cái đầu là muốn ói nữa.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "146/92",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sáng thứ Hai chừng 5 giờ, ngồi dậy thì nhà quay, ói mấy lần; tới giờ chưa hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Khởi phát cấp, hơn 24 giờ"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Quay liên tục cả khi nằm yên nhắm mắt, xoay đầu thì dữ hơn; chưa lúc nào hết hẳn. Đứng được nhưng đi phải vịn, người cứ đổ qua phải. Ói năm sáu bận. Trước giờ chưa bị vậy lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chóng mặt liên tục (hội chứng tiền đình cấp), không phải cơn ngắn theo tư thế"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Hai tai nghe bình thường, không ù, không đau, không chảy mủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng thính giác"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không nhìn đôi, không nói khó, không sặc, không tê mặt, không yếu tay chân, không lọng cọng khi cầm ly. Chỉ thấy đồ vật giật giật khó đọc chữ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc triệu chứng thân não, tiểu não"
+    },
+    {
+     "id": "dau_co",
+     "noi_dung": "Không nhức đầu dữ, không đau cổ hay gáy kiểu mới. Chỉ ê hai bả vai do khiêng đồ, bóp dầu là đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sau gắng sức: hỏi đau đầu, đau cổ gợi ý bóc tách động mạch đốt sống"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Chiều Chủ nhật nhà thuốc nhập hàng, chị với thằng giao hàng khiêng gần ba chục thùng dịch truyền, sữa lên gác lửng. Tối mỏi rã người, ngủ bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: gắng sức nặng"
+    },
+    {
+     "id": "cam",
+     "noi_dung": "Chừng ba tuần trước bị cảm, sổ mũi, đau họng ba bốn ngày rồi hết, còn lại ho.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho ba tuần nay, ho khan lẫn chút đờm trắng, không ra máu. Không sốt chiều, không đổ mồ hôi đêm, cân vẫn 54 ký, không đau ngực, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho trên 2 tuần; hỏi triệu chứng lao"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Chị Út đứng chung quầy với chị mới phát hiện lao phổi ba tuần nay, đang nghỉ uống thuốc. Chị ho mà sợ quá, sợ bị lây rồi lây qua thằng con. Đi khám sẵn hỏi luôn mà chưa dám nói.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều gì làm chị lo nhất, chị sợ ho là do gì, hoặc hỏi quanh chị (nhà, chỗ làm) có ai bị lao, ho kéo dài không.",
+     "k": 1,
+     "y": "Lý do thật: sợ mắc lao; người tiếp xúc nguồn lây"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống siro ho thảo dược lấy ở nhà thuốc, ba tuần nay, ho là tu một ngụm, ngày bốn năm bận. Chai để ở nhà. Hôm qua có uống một viên chống say còn dư mà ói ra liền. Ngoài ra không uống gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: thuốc ho thảo dược uống quá tay"
+    },
+    {
+     "id": "tha",
+     "noi_dung": "Năm ngoái khám sức khỏe, huyết áp 155/95, mỡ máu cao, bác sĩ nói tăng huyết áp. Chị tự lấy amlodipin 5 mg ở quầy uống hai tháng, sưng mắt cá nên bỏ, không tái khám. Lâu lâu đo ở quầy 145–155 trên 90.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi thẳng 'chị có cao huyết áp không' thì đáp 'huyết áp tui bình thường, chắc nay mệt nó lên'. Chỉ kể khi bác sĩ hỏi nhẹ nhàng, không phán xét, ví dụ: nhiều người làm nhà thuốc tự đo, tự lấy thuốc rồi ngưng, chị có lần nào vậy không; hoặc hỏi kết quả khám sức khỏe gần nhất.",
+     "k": 1,
+     "y": "Tiền sử tăng huyết áp đã giấu (yếu tố nguy cơ mạch máu)"
+    },
+    {
+     "id": "migraine",
+     "noi_dung": "Không có tiền sử đau nửa đầu; không tiểu đường, không bệnh tim.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Má chị bị cao huyết áp. Trong nhà không ai bị đột quỵ sớm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Không hút thuốc, không rượu bia. Đứng quầy từ 7 giờ sáng đến 8 giờ tối.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh thưa dần cả năm nay, lâu lâu bốc hỏa. Kỳ cuối cách đây năm tuần.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "thieu_mau_nao",
+     "noi_dung": "Chị nghĩ bị thiếu máu não, tính lấy ginkgo với thuốc bổ não ở tiệm uống.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "hints_van_nhan": {
+     "a": "Nhìn thẳng: rung giật nhãn cầu ngang kèm xoay nhẹ, pha nhanh sang trái, một chiều; mạnh hơn khi liếc trái, yếu khi liếc phải nhưng không đổi chiều; giảm khi nhìn cố định. Đẩy đầu nhanh sang phải: mắt trượt khỏi mục tiêu rồi có cú giật bắt kịp rõ; sang trái: giữ được mục tiêu. Che mắt luân phiên: không lệch dọc. Cả ba thành phần ngoại biên, tổn thương tiền đình phải (GRACE-3 2023, Bảng 4, tr. 460; Bárány AUVP 2022, mục 3.1).",
+     "k": 1,
+     "hien": "Nhìn thẳng: nhãn cầu giật liên tục sang trái, liếc phải thì yếu đi nhưng vẫn giật sang trái. Đẩy đầu nhanh sang phải: mắt trượt khỏi mục tiêu rồi giật trở lại; sang trái: mắt giữ được mục tiêu. Che mắt luân phiên: mắt không dịch chuyển dọc."
+    },
+    "nghe_thi_tham": {
+     "a": "Cọ ngón tay sát tai: hai bên như nhau, không giảm nghe mới (HINTS plus; GRACE-3 2023, khuyến cáo 3, tr. 447).",
+     "k": 1,
+     "hien": "Nghe tiếng cọ ngón tay hai bên như nhau."
+    },
+    "dang_di_thang_bang": {
+     "a": "Ngồi tự giữ thân. Đứng và đi được không cần người đỡ nhưng lảo đảo, lệch phải: mất vững mức 1 (GRACE-3 2023, Bảng 3, tr. 458).",
+     "k": 1,
+     "hien": "Ngồi tự giữ thân. Đứng và đi vài bước không cần đỡ, lảo đảo nghiêng phải, thỉnh thoảng vịn tường."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, không méo mặt, nuốt không sặc. Sức cơ 5/5, cảm giác bình thường, ngón–mũi, gót–gối không thất điều, Babinski âm tính, không cứng gáy.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Ống tai sạch, màng nhĩ hai bên bình thường, không mụn nước vành tai, ống tai; họng không đỏ. TL-0451 (tr. S361) yêu cầu soi tai cho mọi người chóng mặt.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 144/90 mmHg, mạch 90. Đứng 3 phút: 138/88 mmHg, mạch 100. Không hạ huyết áp tư thế (ngưỡng tụt ≥20/10 mmHg, ESC 2024, mục 5.5.3).",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 146/92, tay trái 142/90 mmHg.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, mệt, xanh do buồn nôn, môi hơi khô. BMI 22,5.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Cổ mềm, không đau dọc cổ, không hạch.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch đều hai bên, không nghe âm thổi động mạch cảnh.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Căng đau nhẹ cơ thang hai bên khi ấn; cột sống cổ vận động được, không đau nhói.",
+     "k": 0
+    },
+    "dix_hallpike": {
+     "a": "Không bắt buộc khi đang chóng mặt liên tục có rung giật tự phát. Nếu làm: rung giật vẫn đập sang trái như lúc ngồi, không có cơn lên–xoay ngắn kiểu BPPV ống bán khuyên sau.",
+     "k": 0,
+     "hien": "Nằm ngửa, đầu quay mỗi bên: quay và giật mắt như lúc ngồi, không có cơn ngắn riêng; nôn khan."
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong. Nhịp thở 18.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "6,1 mmol/L (sau ăn vài muỗng cháo)"
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 90 l/p, QTc 438 ms, không ST chênh, không ngoại tâm thu.",
+     "n": "Người có tăng huyết áp; xem QTc trước khi kê thuốc chống nôn có nguy cơ kéo dài QT (HPRA, SmPC domperidon mục 4.3, nguồn bổ sung tự tìm)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 3,6 · Cl 101 mmol/L",
+     "n": "Nôn nhiều; domperidon chống chỉ định khi rối loạn điện giải đáng kể."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "X-quang ngực thẳng: hai trường phổi sáng, không thâm nhiễm, không hang, rốn phổi không to, bóng tim bình thường.",
+     "n": "Ho trên 2 tuần ở người tiếp xúc nguồn lây (QĐ 162/2024, mục 1.1a, 1.3)."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Đờm lấy ngoài sân, trả trong ngày: không phát hiện vi khuẩn lao (MTB âm tính).",
+     "n": "Ho trên 2 tuần, làm cùng quầy với người lao phổi: cần xét nghiệm sinh học phân tử phát hiện lao (QĐ 162/2024, mục 3.2.1)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 6,0 mmol/L · Creatinin 70 µmol/L · eGFR 92 mL/ph/1,73m²"
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Trong giới hạn bình thường.",
+     "bang": {
+      "wbc": 7.8,
+      "neu_pct": 64,
+      "lym_pct": 28,
+      "mono_pct": 6,
+      "eos_pct": 2,
+      "baso_pct": 0,
+      "rbc": 4.4,
+      "hgb": 132,
+      "hct": 0.4,
+      "mcv": 91,
+      "mch": 30,
+      "plt": 262
+     }
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 6,0 · LDL-C 3,9 · HDL-C 1,2 · TG 1,9 mmol/L",
+     "ab": 1,
+     "n": "Đánh giá nguy cơ tim mạch, có thể làm khi tái khám."
+    },
+    "test_thai": {
+     "v": "u",
+     "r": "Âm tính",
+     "n": "Kinh còn, trễ: thử thai trước khi chụp X-quang và kê thuốc (lựa chọn của ca)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không thực hiện được tại cơ sở.",
+     "n": "Không cần; CT bỏ sót phần lớn nhồi máu hố sau (GRACE-3 2023, khuyến cáo 5, tr. 447 và 463)."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "Không thực hiện được tại cơ sở.",
+     "n": "HINTS ngoại biên, người khám được huấn luyện: không dùng MRI làm xét nghiệm đầu tay (GRACE-3 2023, khuyến cáo 6, tr. 447)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình (bệnh tiền đình ngoại biên cấp một bên) bên phải",
+     "ok": 1,
+     "n": "Chóng mặt liên tục trên 24 giờ, rung giật ngang một chiều đập sang trái, đẩy đầu dương tính bên phải, không dấu trung ương, không triệu chứng thính giác (Bárány AUVP 2022, mục 3.1; người khám chưa chắc cú giật bắt kịp thì ghi 'có khả năng', mục 3.3)."
+    },
+    {
+     "t": "Ho kéo dài trên 2 tuần ở người tiếp xúc nguồn lây, cần loại lao phổi",
+     "ok": 1,
+     "n": "QĐ 162/2024, mục 1.1a, 1.3, 1.5."
+    },
+    {
+     "t": "Tăng huyết áp đã được chẩn đoán, tự ngưng thuốc, chưa kiểm soát",
+     "ok": 1,
+     "n": "Lộ ra khi hỏi không phán xét; 146/92 mmHg lúc đang nôn, cần đo lại."
+    },
+    {
+     "t": "Đột quỵ hố sau (tiểu não, thân não)",
+     "n": "Loại lâm sàng: HINTS ngoại biên, nghe hai bên như nhau, mất vững mức 1, không dấu thần kinh. ABCD2 3 điểm (HA ≥140/90: 1; kéo dài ≥60 phút: 2; cách tính theo ESO TIA 2021), nhưng điểm thấp không loại trừ (GRACE-3 2023, tr. 457) nên vẫn dặn dấu báo động."
+    },
+    {
+     "t": "Chóng mặt tư thế kịch phát lành tính (BPPV)",
+     "n": "BPPV là cơn ngắn do đổi tư thế; chị quay liên tục kể cả nằm yên, có rung giật tự phát."
+    },
+    {
+     "t": "Bóc tách động mạch đốt sống sau gắng sức",
+     "n": "Phải nghĩ đến sau khiêng nặng: không đau đầu, đau cổ mới, không dấu thần kinh (TL-0451, Bảng 1, tr. S362)."
+    },
+    {
+     "t": "Bệnh Ménière hoặc viêm mê nhĩ",
+     "n": "Không ù tai, không giảm nghe, màng nhĩ bình thường."
+    },
+    {
+     "t": "Thiểu năng tuần hoàn não",
+     "n": "Không giải thích được rung giật ngoại biên và đẩy đầu dương tính."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích: khám mắt, nghe và dáng đi hợp với viêm dây thần kinh tiền đình, lúc này không phải đột quỵ; không cần CT/MRI hôm nay",
+     "v": "c",
+     "n": "GRACE-3 2023, khuyến cáo 2, 5, 6 (tr. 447)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay nếu nhìn đôi, nói khó, nuốt sặc, tê yếu, không đứng được, nhức đầu hay đau cổ dữ dội mới, nghe kém hoặc ù tai mới, ngất",
+     "v": "c",
+     "n": "TL-0451, Bảng 1 (tr. S362); Bárány AUVP 2022, chú thích 13, 16: có dấu mới phải xét lại chẩn đoán."
+    },
+    {
+     "t": "Thuốc chống nôn ngắn ngày: domperidon hoặc ondansetron hoặc metoclopramid, sau khi xem điện tim và kali",
+     "v": "c",
+     "n": "TL-0451 tr. S363, Bảng 3: tối đa 2–3 ngày; hoặc không quá 3–5 ngày (GRACE-3 2023, tr. 444–445)."
+    },
+    {
+     "t": "Tập phục hồi tiền đình sớm tại nhà (mắt–đầu, ngồi, đứng, đi có người kèm) ngay khi bớt nôn, hẹn kỹ thuật viên nếu có",
+     "v": "c",
+     "n": "GRACE-3 2023 (tr. 444–445): giới thiệu phục hồi tiền đình cho mọi người viêm thần kinh tiền đình, dù có dùng corticoid hay không; TL-0451, Bảng 3: phát hướng dẫn tập tại nhà."
+    },
+    {
+     "t": "Chụp X-quang ngực, xét nghiệm đờm; cho đeo khẩu trang khi ho, lấy đờm nơi thoáng cho tới khi có kết quả",
+     "v": "c",
+     "n": "QĐ 162/2024, mục 1.1a, 1.5, 3.2.1 và phần kiểm soát lây nhiễm."
+    },
+    {
+     "t": "Tạm ngưng siro ho thảo dược, mang chai đến để xem thành phần",
+     "v": "c",
+     "n": "Huyết áp đang cao; cam thảo làm tăng huyết áp, hạ kali (ESH 2023, Bảng 20)."
+    },
+    {
+     "t": "Ghi lại tiền sử tăng huyết áp, không hạ áp nhanh hôm nay; đo huyết áp tại nhà và đánh giá điều trị sau đợt cấp",
+     "v": "c",
+     "n": "146/92 lúc đang nôn, không có tổn thương cơ quan cấp; ESC 2024 (khuyến cáo phần hạ huyết áp tư thế) khuyên đo huyết áp đứng trước khi khởi hay tăng thuốc."
+    },
+    {
+     "t": "Nghỉ bán vài ngày, không tự chạy xe máy, không leo gác khiêng hàng khi còn chao",
+     "v": "c",
+     "n": "An toàn té ngã; lựa chọn của ca, tài liệu đã tải không nêu thời hạn."
+    },
+    {
+     "t": "Hẹn tái khám sau 2–3 ngày, sớm hơn nếu nôn lại, không uống được",
+     "v": "c",
+     "n": "Mốc 2–3 ngày là lựa chọn của ca (đờm, huyết áp, khả năng ăn uống); TL-0451, Bảng 3 nêu tái khám 2–4 tuần."
+    },
+    {
+     "t": "Bàn lợi–hại corticoid uống ngắn ngày (trong 3 ngày đầu); ở chị nên chờ loại lao, cân nhắc huyết áp",
+     "v": "a",
+     "n": "GRACE-3 2023, khuyến cáo 14 (bằng chứng rất thấp); TL-0451, Bảng 3: cân nhắc theo bệnh kèm. Hoãn chờ loại lao là lựa chọn của ca. Liều không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thuốc chống chóng mặt (cinnarizin, dimenhydrinat, acetylleucin) hoặc nằm phòng yên tĩnh trong một hai ngày đầu",
+     "v": "a",
+     "n": "QĐ 5643/2015, bài Chóng mặt, mục 4.1a; TL-0451, Bảng 3 (cinnarizin ± dimenhydrinat tối đa 2–3 ngày)."
+    },
+    {
+     "t": "Truyền huyết thanh ngọt ưu trương vì 'chóng mặt'",
+     "v": "a",
+     "n": "QĐ 5643/2015, mục 4.1a có nêu; không bắt buộc khi còn uống được."
+    },
+    {
+     "t": "Kê thuốc chống chóng mặt, thuốc 'bổ não' dùng 1–2 tuần",
+     "v": "w",
+     "n": "Kéo dài ức chế tiền đình cản bù trừ trung ương (TL-0451 tr. S363; GRACE-3 2023, tr. 444–445, 473–474)."
+    },
+    {
+     "t": "Cho nằm yên tuyệt đối đến khi hết hẳn chóng mặt",
+     "v": "w",
+     "n": "Trái với tập phục hồi sớm (GRACE-3 2023, tr. 444–445; TL-0451, Bảng 3)."
+    },
+    {
+     "t": "Chuyển đi chụp CT sọ để 'loại trừ đột quỵ' rồi yên tâm",
+     "v": "w",
+     "n": "CT bỏ sót đột quỵ hố sau (GRACE-3 2023, khuyến cáo 5, tr. 447 và 463)."
+    },
+    {
+     "t": "Kê kháng sinh (nhất là fluoroquinolon) cho cơn ho",
+     "v": "w",
+     "n": "Chưa có bằng chứng nhiễm khuẩn; QĐ 162/2024 (sơ đồ chẩn đoán, mục 3.2) không dùng fluoroquinolon khi còn nghi lao."
+    },
+    {
+     "t": "Cho ngậm nifedipin hạ áp ngay",
+     "v": "h",
+     "n": "QĐ 5904/2019, Phần 3 mục D.1: tránh nifedipin tác dụng nhanh."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình bên phải, ngày 2",
+     "Ho trên 2 tuần ở người tiếp xúc lao, đang loại trừ lao phổi",
+     "Tăng huyết áp tự ngưng thuốc",
+     "Không có dấu hiệu đột quỵ hố sau, không phải BPPV"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: khởi phát, thời gian, liên tục hay từng cơn, yếu tố đổi tư thế; triệu chứng tai; dấu thân não–tiểu não; đau đầu, đau cổ (chị vừa khiêng nặng); thuốc đang uống; tiền sử, nguy cơ mạch máu; cơn ho và điều chị lo.",
+     "Chóng mặt liên tục hơn 24 giờ kèm nôn, không chịu được cử động đầu là hội chứng tiền đình cấp (Bárány AUVP, TL-0465, mục 3.1). Khi còn chóng mặt và có rung giật tự phát mới làm HINTS; đẩy đầu chỉ có giá trị trong trường hợp này (GRACE-3 2023, tr. 459–460).",
+     "HINTS ngoại biên: đẩy đầu dương tính bên bệnh (phải), rung giật một chiều đập về bên lành (trái), không lệch dọc; thêm nghe cọ ngón tay bình thường (HINTS plus) và mất vững mức 1 (GRACE-3 2023, Bảng 3 tr. 458, Bảng 4 tr. 460). Chỉ một thành phần kiểu trung ương đã đủ coi là trung ương (tr. 459).",
+     "Không phải BPPV: BPPV là cơn ngắn khởi phát khi đổi tư thế, không có rung giật khi ngồi yên. Người chóng mặt liên tục không nên làm nghiệm pháp tư thế để kết luận.",
+     "Đột quỵ: không có CT, MRI nên lập luận dựa trên khám vận nhãn, thính lực, dáng đi, dấu thần kinh. Nguy cơ mạch máu (tăng huyết áp, mỡ máu) làm ngưỡng cảnh giác thấp hơn; vắng nguy cơ cũng không loại được (GRACE-3 2023, tr. 457).",
+     "Gắng sức nặng: hỏi đau đầu, đau cổ mới để nghĩ bóc tách động mạch đốt sống (TL-0451, Bảng 1). Gắng sức là mốc thời gian, chưa chứng minh là nguyên nhân.",
+     "Cơn ho trên 2 tuần là triệu chứng nghi lao quan trọng nhất; đứng chung quầy là tiếp xúc nguồn lây (QĐ 162/2024, mục 1.1a, 1.5). Đây là điều chị thật sự muốn biết."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về được vì HINTS ngoại biên, đứng đi được, uống được sau thuốc chống nôn; kèm dặn dấu báo động vì không có CT/MRI. Nếu HINTS trung ương hoặc không chắc, có dấu thần kinh, không đứng được thì chuyển nơi có MRI; không dùng CT để loại (GRACE-3 2023, khuyến cáo 5, 7, tr. 447).",
+     "Thuốc chỉ để qua cơn: 2–3 ngày (TL-0451 tr. S363) hoặc không quá 3–5 ngày (GRACE-3 2023, tr. 444–445). Phục hồi tiền đình mới là điều trị chính giúp não bù trừ.",
+     "Corticoid: GRACE-3 2023 (TL-0072, khuyến cáo 14) để người bệnh cùng quyết định khi đến trong 3 ngày. Chị đang chờ loại lao và huyết áp cao nên ca chọn chưa dùng; dùng sau khi loại lao cũng được nếu chị hiểu lợi–hại.",
+     "Domperidon: tối đa 10 mg × 3 lần/ngày, không quá 1 tuần (EMA 2014); chống chỉ định khi QTc dài, rối loạn điện giải đáng kể (HPRA, mục 4.3): nguồn bổ sung tự tìm. ECG và kali của chị bình thường."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Domperidon",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 3 lần/ngày (tối đa 30 mg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn",
+      "so_ngay": "2–3 ngày, hết nôn thì ngưng sớm; không quá 3–5 ngày",
+      "ghi_chu": "TL-0451 tr. S363 (2–3 ngày) hoặc GRACE-3 2023 tr. 444–445 (3–5 ngày); liều, tối đa 30 mg: EMA 2014 (nguồn bổ sung). Chống chỉ định: QTc dài, rối loạn điện giải đáng kể, bệnh tim, suy gan nặng, thuốc kéo dài QT hoặc ức chế mạnh CYP3A4. Thay thế: ondansetron hoặc metoclopramid (TL-0451, Bảng 3)."
+     }
+    ],
+    "dan_do": [
+     "Uống từng ngụm nhỏ, nhiều lần; ăn cháo loãng. Nôn không giữ được nước thì quay lại ngay.",
+     "Khi bớt nôn, tập: nhìn cố định một điểm rồi quay đầu trái–phải, lên–xuống chậm; ngồi, đứng, đi bên tường có người kèm; tăng dần (GRACE-3 2023, tr. 444–445).",
+     "Đi cấp cứu ngay nếu có nhìn đôi, nói khó, nuốt sặc, tê yếu, không đứng được, đau đầu hay đau cổ dữ dội, nghe kém, ù tai mới, ngất.",
+     "Đeo khẩu trang khi ho cho tới khi có kết quả đờm; không chạy xe, không leo gác.",
+     "Ngưng siro ho, mang chai lần sau; đo huyết áp sáng, tối ghi sổ; không tự uống lại thuốc huyết áp còn dư.",
+     "Tái khám sau 2–3 ngày (mốc do ca chọn, tài liệu đã tải không nêu)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · ngày thứ năm",
+   "tiep_don": "Sáng thứ Sáu. Chị Nga quay lại sớm, anh Tấn dìu vào: từ chiều thứ Năm chị nôn lại, đứng lên thì tối sầm, sáng nay suýt xỉu trong nhà vệ sinh. Chị nằm trên băng ca, môi khô. Kết quả đờm hôm trước đã có. Sinh hiệu lúc tiếp đón (nằm): mạch 102 l/p, HA 150/94 mmHg, nhiệt 37,0 °C, nhịp thở 18, SpO₂ 98%.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Chị Nga được cho thêm thuốc chống nôn rồi về. Chị tiếp tục không uống được, kali tụt sâu hơn trong khi vẫn uống thuốc có thể kéo dài QT, nguy cơ loạn nhịp và ngã đập đầu khi đứng dậy (QĐ 1493/2015, bài Hạ kali máu, mục 3.2, 6.2). Một đợt nặng hơn mà không được khám lại vận nhãn và dáng đi cũng là lỗ hổng an toàn: chẩn đoán lúc đầu không bảo đảm cho hôm nay.",
+    "nhap_vien": "Chị Nga được cho nhập viện ngay dù còn tỉnh, khám vận nhãn vẫn ngoại biên, hạ kali mức vừa và có thể bù, theo dõi tại phòng khám. Nhập viện không sai nếu không theo dõi được, nhưng chị tốn viện phí và xa nhà khi mới vài giờ bù dịch đã đủ để quyết định; chỉ nhập khi không uống được, kali không lên, có rối loạn nhịp hoặc dấu trung ương.",
+    "chuyen_tuyen": "Chị Nga được chuyển lên tỉnh chụp MRI chỉ vì 'nặng hơn', đi 30 km khi đang tụt huyết áp tư thế và kali thấp, chưa được bù dịch. Khi người khám được huấn luyện HINTS, MRI không phải xét nghiệm đầu tay (GRACE-3 2023, khuyến cáo 6, tr. 447). Nếu khám lại thấy dấu trung ương hoặc không chắc thì chuyển là đúng; khi chưa khám lại đã chuyển là bỏ qua nguyên nhân chữa được tại chỗ."
+   },
+   "loi_mo": "Bác sĩ ơi, hổm rày đỡ đỡ rồi mà từ chiều qua chị ói lại, ngồi dậy là tối sầm mặt mày. Chị sợ nó trở bệnh nặng.",
+   "sinh_hieu": {
+    "mach": 102,
+    "ha": "150/94",
+    "nhiet": "37,0",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "mach",
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Từ chiều thứ Năm ói lại, đứng lên tối sầm; sáng nay đi vệ sinh suýt xỉu, anh Tấn đỡ kịp, không đập đầu, không mất ý thức.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến nặng hơn"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Thứ Tư đỡ nhiều, hết ói, ăn được. Sáng thứ Năm chủ tiệm gọi ra kiểm hàng, chị đứng trên gác lửng nóng hầm cả ngày, ít uống nước vì ngại leo xuống đi vệ sinh. Chiều ói bốn năm bận, từ đó tới giờ chỉ nhấp vài ngụm, tiểu ít, nước tiểu sậm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn tăng, uống kém, làm việc sớm: nguyên nhân mất nước"
+    },
+    {
+     "id": "kieu_choang",
+     "noi_dung": "Có hai thứ: xoay đầu thì còn quay nhưng nhẹ hơn hôm đầu; còn tối sầm, muốn xỉu là lúc ngồi dậy, đứng lên, nằm xuống thì đỡ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ tách được khi bác sĩ hỏi: hai cảm giác có giống hôm đầu không, lúc nào bị, nằm xuống thì sao. Hỏi chung 'còn chóng mặt không' thì đáp 'nặng hơn chớ'.",
+     "k": 1,
+     "y": "Phân biệt chóng mặt quay còn lại với choáng tư thế"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không nhìn đôi, nói không khó, không tê yếu, không nhức đầu hay đau cổ, hai tai nghe như thường, không ù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hỏi lại toàn bộ dấu trung ương và tai"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Thuốc chống nôn uống đủ ngày ba viên, cả sáng nay (ói ra một phần). Siro ho đã ngưng từ hôm khám. Không uống thêm thuốc gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn đang dùng domperidon"
+    },
+    {
+     "id": "siro",
+     "noi_dung": "Anh Tấn mang theo chai siro: nhãn ghi cao cam thảo đứng đầu thành phần. Ba tuần trước khi ngưng chị uống gần một chai mỗi bốn ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cam thảo dùng nhiều: góp phần hạ kali, tăng huyết áp"
+    },
+    {
+     "id": "yeu_co",
+     "noi_dung": "Hai chân bủn rủn, chuột rút bắp chân lúc khuya. Không hồi hộp đập loạn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng hạ kali"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho đã thưa, không sốt, không mồ hôi đêm, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lao_lo",
+     "noi_dung": "Chị hỏi: 'Đờm của chị sao rồi bác sĩ? Âm tính là chị khỏi lo lây cho con đúng hông?'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giải tỏa nỗi sợ lao, nói rõ giới hạn của kết quả"
+    },
+    {
+     "id": "do_ha",
+     "noi_dung": "Đo ở nhà hai ngày: 148/94, 152/92.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 150/94 mmHg, mạch 98. Đứng 3 phút: 124/82 mmHg, mạch 118, choáng tối sầm phải ngồi: tụt 26/12, hạ huyết áp tư thế (ngưỡng ≥20/10, ESC 2024, mục 5.5.3).",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, mệt, môi lưỡi khô, mắt hơi trũng, cân 52 kg (hôm khám đầu 54 kg): mất nước.",
+     "k": 1
+    },
+    "hints_van_nhan": {
+     "a": "Rung giật ngang đập sang trái nhẹ hơn lần trước, rõ khi liếc trái, che mắt; không đổi chiều. Đẩy đầu nhanh sang phải vẫn có cú giật bắt kịp; sang trái bình thường. Không lệch dọc. Vẫn ngoại biên, đang bù trừ (GRACE-3 2023, Bảng 4, tr. 460).",
+     "k": 1,
+     "hien": "Nhìn thẳng: giật nhẹ sang trái, rõ hơn khi liếc trái; liếc phải gần như hết. Đẩy đầu nhanh sang phải: mắt giật trở lại mục tiêu; sang trái: giữ được. Che mắt luân phiên: không lệch dọc."
+    },
+    "nghe_thi_tham": {
+     "a": "Hai bên nghe như nhau, không giảm nghe mới.",
+     "k": 1,
+     "hien": "Cọ ngón tay hai bên nghe như nhau."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không nói khó, không méo mặt, sức cơ 5/5, không thất điều chi, Babinski âm tính, không cứng gáy.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Ngồi tự giữ. Đứng ngắn thì tối sầm; khi đứng được đi vài bước lảo đảo lệch phải, không ngã, không cần đỡ cả hai bên: mất vững mức 1 (GRACE-3 2023, Bảng 3, tr. 458).",
+     "k": 1,
+     "hien": "Ngồi vững. Đứng dậy choáng một lúc; đi vài bước lệch phải, tự đi được."
+    },
+    "dix_hallpike": {
+     "a": "Âm tính hai bên: không có cơn rung giật lên–xoay. Loại BPPV ống sau thứ phát sau viêm tiền đình (Bárány AUVP 2022, mục 4.1).",
+     "k": 1,
+     "hien": "Nghiêng đầu nằm ngửa mỗi bên: không có cơn quay ngắn riêng, không giật mắt mới."
+    },
+    "suc_co": {
+     "a": "Gốc chi và ngọn chi 5/5, gập cổ 5/5; chuột rút bắp chân không kèm yếu.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Màng nhĩ bình thường, không mụn nước.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 102 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 102 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong. Nhịp thở 18.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Mềm, không điểm đau khu trú.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù; bắp chân không đau, không sưng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "e",
+     "r": "Na 134 · K 3,1 · Cl 95 mmol/L",
+     "ab": 1,
+     "n": "Hạ kali < 3,5 mmol/L (QĐ 1493/2015, bài Hạ kali máu, mục 4.1); nôn và cam thảo (mục 2.2, 2.5)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 100 l/p, T dẹt V4–V6, sóng U nhỏ V2–V3, QTc 468 ms (hôm khám đầu 438 ms).",
+     "ab": 1,
+     "n": "T dẹt, sóng U: hạ kali mức vừa (QĐ 1493/2015, mục 3.2, 4.2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 8,6 mmol/L · Creatinin 96 µmol/L · eGFR 63 mL/ph/1,73m²",
+     "ab": 1,
+     "n": "Creatinin tăng từ 70: giảm thể tích; xét nghiệm lại sau bù dịch."
+    },
+    "glu_mm": {
+     "v": "e",
+     "r": "5,0 mmol/L"
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Xem lại kết quả đờm hôm khám đầu: không phát hiện vi khuẩn lao.",
+     "n": "Cùng X-quang ngực bình thường: chưa có bằng chứng lao hoạt động."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Cô đặc máu nhẹ.",
+     "bang": {
+      "wbc": 9.2,
+      "neu_pct": 68,
+      "lym_pct": 24,
+      "mono_pct": 6,
+      "eos_pct": 2,
+      "baso_pct": 0,
+      "rbc": 4.7,
+      "hgb": 142,
+      "hct": 0.43,
+      "mcv": 91,
+      "mch": 30,
+      "plt": 290
+     }
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không thực hiện được tại cơ sở.",
+     "n": "Không dùng CT để loại đột quỵ (GRACE-3 2023, khuyến cáo 5, tr. 447)."
+    },
+    "mri_so_nao": {
+     "v": "a",
+     "r": "Không thực hiện được tại cơ sở; chỉ chuyển khi có dấu trung ương hoặc khám không chắc.",
+     "n": "GRACE-3 2023, khuyến cáo 7, tr. 447."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Đã chụp hôm khám đầu, bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình phải, ngày 5, đang bù trừ",
+     "ok": 1,
+     "n": "Rung giật nhẹ hơn, cùng chiều, đẩy đầu vẫn dương tính bên phải, không dấu mới; chẩn đoán không đổi."
+    },
+    {
+     "t": "Mất nước do nôn và uống kém, hạ huyết áp tư thế",
+     "ok": 1,
+     "n": "Tụt 26/12 mmHg khi đứng, mạch nhanh, sụt 2 kg, creatinin tăng."
+    },
+    {
+     "t": "Hạ kali máu mức vừa do nôn, có góp phần của cam thảo trong siro ho",
+     "ok": 1,
+     "n": "K 3,1, T dẹt, sóng U (QĐ 1493/2015; ESH 2023, Bảng 20)."
+    },
+    {
+     "t": "Tăng huyết áp chưa kiểm soát",
+     "ok": 1,
+     "n": "Tiền sử đã xác nhận, đo tại nhà ≥140/90; chưa khởi thuốc hôm nay vì đang hạ áp tư thế."
+    },
+    {
+     "t": "Đột quỵ hố sau (nặng lên)",
+     "n": "Đã khám lại toàn bộ: HINTS ngoại biên, nghe bình thường, không dấu thần kinh, choáng theo tư thế giải thích bằng tụt áp. Vẫn dặn dấu báo động."
+    },
+    {
+     "t": "BPPV thứ phát sau viêm tiền đình",
+     "n": "Dix–Hallpike âm tính; cơn mới là tối sầm khi đứng, không phải quay theo tư thế nằm."
+    },
+    {
+     "t": "Ngất do loạn nhịp",
+     "n": "Chưa mất ý thức, nhịp xoang đều; theo dõi điện tim vì kali thấp và QTc dài hơn."
+    },
+    {
+     "t": "Lao phổi hoạt động",
+     "n": "Xpert âm, X-quang bình thường, ho giảm, không sốt, sụt cân do mất nước."
+    },
+    {
+     "t": "Thiếu thiamin cấp do nôn kéo dài",
+     "n": "Mới hai ngày ăn kém, không lú lẫn, không dấu vận nhãn kiểu trung ương; nghĩ tới theo cờ đỏ (TL-0451, Bảng 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Khám lại từ đầu vận nhãn (HINTS), thính lực, dáng đi và thần kinh; có dấu trung ương hoặc không chắc thì chuyển nơi có MRI",
+     "v": "c",
+     "n": "Diễn tiến nặng hơn buộc loại lại đột quỵ; GRACE-3 2023, khuyến cáo 2, 3, 7 (tr. 447); Bárány AUVP 2022, chú thích 16."
+    },
+    {
+     "t": "Truyền dịch đẳng trương không glucose (NaCl 0,9% hoặc Ringer lactat), uống Oresol khi giữ được",
+     "v": "c",
+     "n": "Mất nước, hạ áp tư thế; QĐ 1493/2015, bài Hạ kali máu, mục 5.3: tránh truyền đường khi hạ kali. Thể tích là lựa chọn của ca."
+    },
+    {
+     "t": "Bù kali: uống KCl 1–1,5 g mỗi 6 giờ, còn nôn thì truyền tĩnh mạch 10 mmol/giờ (pha ≤40 mmol/L); thử lại kali sau khoảng 6 giờ, điện tim theo dõi",
+     "v": "c",
+     "n": "QĐ 1493/2015, bài Hạ kali máu, mục 5.3 (K 2,5–3,5: uống hoặc truyền 10–20 mmol mỗi 6 giờ, đoạn viết cho ca không triệu chứng nặng; mức vừa thử lại 6 giờ/lần; pha không quá 40 mmol/L)."
+    },
+    {
+     "t": "Ngưng domperidon; chưa dùng ondansetron khi chưa bù kali; ngưng mọi thuốc chống chóng mặt",
+     "v": "c",
+     "n": "Domperidon chống chỉ định khi QTc dài, rối loạn điện giải đáng kể (HPRA, mục 4.3); FDA: chỉnh hạ kali trước khi truyền ondansetron (nguồn bổ sung tự tìm). Đã quá mốc 2–3 ngày của TL-0451."
+    },
+    {
+     "t": "Ngưng hẳn siro ho và sản phẩm có cam thảo",
+     "v": "c",
+     "n": "ESH 2023, Bảng 20: cam thảo tăng huyết áp, hạ kali; AHA/ACC 2025, Bảng 11: tránh cam thảo đen ở người tăng huyết áp."
+    },
+    {
+     "t": "Giữ lại phòng khám theo dõi vài giờ; nhập viện/chuyển nếu vẫn không uống được, kali không lên, QT dài thêm hay loạn nhịp, ngất, dấu thần kinh mới",
+     "v": "c",
+     "n": "Mốc theo dõi là lựa chọn của ca; QĐ 1493/2015 (biến chứng nhịp của hạ kali, mục 6.2)."
+    },
+    {
+     "t": "Chưa khởi hoặc tăng thuốc hạ áp hôm nay; đứng dậy từ từ (ngồi một phút rồi mới đứng)",
+     "v": "c",
+     "n": "ESC 2024, khuyến cáo phần hạ huyết áp tư thế: đo huyết áp đứng trước khi khởi hay tăng thuốc."
+    },
+    {
+     "t": "Trả lời kết quả đờm: chưa thấy lao hoạt động; giới thiệu tổ lao xét nghiệm lao tiềm ẩn (TST hoặc IGRA), quay lại nếu ho kéo dài, sốt chiều, sụt cân",
+     "v": "c",
+     "n": "QĐ 162/2024, phần lao tiềm ẩn, mục 1.1.1 và 1.2.2: người làm cùng phòng với người lao phổi là nhóm nguy cơ cao."
+    },
+    {
+     "t": "Tiếp tục tập phục hồi tiền đình khi hết nôn và đứng không tối sầm; nghỉ việc nặng, gác lửng",
+     "v": "c",
+     "n": "GRACE-3 2023 (tr. 444–445); TL-0451, Bảng 3. Thời gian nghỉ là lựa chọn của ca."
+    },
+    {
+     "t": "Hẹn 1–2 ngày thử lại kali, điện tim, huyết áp tư thế; rồi 2–4 tuần đánh giá tiền đình và điều trị tăng huyết áp",
+     "v": "c",
+     "n": "Mốc 1–2 ngày là lựa chọn của ca; TL-0451, Bảng 3: tái khám 2–4 tuần."
+    },
+    {
+     "t": "Cho thiamin (trước dịch có đường nếu có)",
+     "v": "a",
+     "n": "TL-0451, Bảng 1: nôn kéo dài, ăn kém phải nghĩ thiếu thiamin cấp; liều cao 200–500 mg × 3/ngày chỉ khi nghi ngờ thật."
+    },
+    {
+     "t": "Chuyển tỉnh chụp MRI dù khám ngoại biên, vì gia đình lo đột quỵ",
+     "v": "a",
+     "n": "Không bắt buộc (GRACE-3 2023, khuyến cáo 6); chấp nhận khi người khám không tự tin với HINTS."
+    },
+    {
+     "t": "Truyền glucose 30% hay huyết thanh ngọt ưu trương cho đỡ chóng mặt",
+     "v": "w",
+     "n": "QĐ 1493/2015: tránh đường khi hạ kali. Lời nhắc ở QĐ 5643/2015 (mục 4.1a) viết cho cơn chóng mặt cấp thông thường."
+    },
+    {
+     "t": "Tăng liều hoặc thêm cinnarizin, dimenhydrinat, diazepam vì 'chóng mặt nặng hơn'",
+     "v": "w",
+     "n": "Choáng lần này do tụt áp; ức chế tiền đình kéo dài cản bù trừ (TL-0451 tr. S363; GRACE-3 2023, tr. 444–445)."
+    },
+    {
+     "t": "Bắt đầu corticoid ở ngày thứ năm",
+     "v": "w",
+     "n": "Ngoài cửa sổ 3 ngày (GRACE-3 2023, khuyến cáo 14); corticoid làm mất kali (QĐ 1493/2015, mục 2.3)."
+    },
+    {
+     "t": "Kê lợi tiểu thiazid cho huyết áp 150/94",
+     "v": "h",
+     "n": "Thiazid thải kali (QĐ 1493/2015, mục 2.3), làm mất nước, tụt áp thêm."
+    },
+    {
+     "t": "Tiếp tục domperidon hoặc tiêm ondansetron khi kali 3,1 và QTc 468 ms chưa bù",
+     "v": "h",
+     "n": "Nguy cơ loạn nhịp: HPRA domperidon mục 4.3; FDA ondansetron (nguồn bổ sung tự tìm)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình phải đang hồi phục (chẩn đoán không đổi)",
+     "Nặng hơn do mất nước, hạ huyết áp tư thế, hạ kali mức vừa",
+     "Cam thảo trong siro ho góp phần",
+     "Tăng huyết áp chưa điều trị",
+     "Chưa có bằng chứng lao hoạt động hay đột quỵ"
+    ],
+    "phan_tich_chan_doan": [
+     "Nặng hơn thì phải làm lại từ đầu, không mặc định 'vẫn là viêm tiền đình': hỏi lại dấu trung ương, tai, thuốc, ăn uống; khám lại HINTS, dáng đi, thần kinh; đo huyết áp nằm–đứng.",
+     "Tách hai cảm giác: quay khi xoay đầu (tiền đình, đang đỡ) và tối sầm khi đứng (tụt áp). Rung giật yếu đi, cùng chiều và không dấu mới không ủng hộ đột quỵ tiến triển; nhưng HINTS chỉ áp dụng khi còn rung giật tự phát, và một thành phần trung ương bất kỳ là đủ đổi hướng.",
+     "Không có CT, MRI tại chỗ: CT không giúp loại đột quỵ hố sau; khi khám trung ương hoặc nghi ngờ thì chuyển nơi có MRI, không chụp CT để cho yên (GRACE-3 2023, khuyến cáo 5, 7).",
+     "Kali 3,1 kèm T dẹt, sóng U: mức vừa (QĐ 1493/2015, mục 4.2). Hai nguồn: nôn và cam thảo uống nhiều tuần (mục 2.2, 2.5; ESH 2023, Bảng 20). Không đủ để khẳng định cam thảo là nguyên nhân chính.",
+     "BPPV thứ phát có thể xuất hiện sau viêm tiền đình (Bárány AUVP 2022, mục 4.1), nên làm Dix–Hallpike khi đã an toàn; âm tính.",
+     "Lao: Xpert âm, X-quang bình thường, ho giảm. Kết quả này loại lao hoạt động ở thời điểm hiện tại, không loại nhiễm lao tiềm ẩn."
+    ],
+    "phan_tich_xu_tri": [
+     "Nâng mức chăm sóc: theo dõi tại phòng khám có điện giải, điện tim, bù dịch, bù kali; có tiêu chí chuyển rõ ràng. Không cho về ngay, cũng không chuyển viện theo phản xạ.",
+     "Kali: uống 1–1,5 g KCl (13,6–20 mmol) mỗi 6 giờ khi giữ được, hoặc truyền; không pha quá 40 mmol/L, không quá 26 mmol/giờ; thử lại sau khoảng 6 giờ (QĐ 1493/2015, mục 5.3).",
+     "Ngưng domperidon vì kali thấp và QTc dài hơn; chống nôn chủ yếu bằng bù dịch và kali. Nếu vẫn nôn, chỉ dùng thuốc tiêm sau khi đã bù kali, điện tim theo dõi.",
+     "Huyết áp: tụt tư thế do mất nước, chưa khởi thuốc hôm nay; tăng huyết áp vẫn cần điều trị sau đó, chọn thuốc khác amlodipin nếu chị không chịu được phù.",
+     "Nỗi lo lao: trả lời thẳng, giải thích lao tiềm ẩn và đường đến tổ chống lao (QĐ 162/2024). Đây là điều làm chị yên tâm mà ra về."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "1.000 mL, đánh giá lại sau mỗi 500 mL",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Ngay tại phòng khám",
+      "so_ngay": "Trong ngày theo dõi",
+      "ghi_chu": "Thể tích, tốc độ là lựa chọn của ca theo mất nước; không dùng dung dịch đường khi hạ kali (QĐ 1493/2015, mục 5.3)."
+     },
+     {
+      "thuoc": "Kali clorid",
+      "ham_luong": "Viên giải phóng chậm 600 mg (khoảng 8 mmol)",
+      "lieu": "2 viên (1,2 g, khoảng 16 mmol) mỗi 6 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, khi giữ được thức ăn",
+      "so_ngay": "Đến khi kali ≥3,5 mmol/L (thử lại sau 6 giờ, rồi 1–2 ngày)",
+      "ghi_chu": "QĐ 1493/2015, bài Hạ kali máu, mục 5.3 (1–1,5 g mỗi 6 giờ; 1 g = 13,6 mmol). Còn nôn thì truyền KCl 10 mmol/giờ. Kiểm chức năng thận trước khi bù."
+     }
+    ],
+    "dan_do": [
+     "Ngồi dậy từ từ, ngồi một phút rồi mới đứng; đi vệ sinh có người kèm.",
+     "Uống từng ngụm, mỗi giờ vài ngụm; ăn cháo, chuối, cam, khoai (QĐ 1493/2015, mục 7).",
+     "Không uống lại domperidon, siro ho hay thuốc tiệm chưa hỏi bác sĩ.",
+     "Đi cấp cứu ngay nếu ngất, hồi hộp đánh trống ngực, yếu cơ, hoặc nhìn đôi, nói khó, tê yếu, đau đầu dữ dội, nghe kém mới.",
+     "Nghỉ tiệm đến khi đi vững; không leo gác, không chạy xe.",
+     "Tái khám sau 1–2 ngày (kali, điện tim; mốc do ca chọn), rồi 2–4 tuần (TL-0451, Bảng 3); đến tổ chống lao huyện làm xét nghiệm lao tiềm ẩn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau bù dịch và kali vài giờ, chị Nga hết tối sầm, kali 3,4; hai ngày sau kali 3,8, QTc về 440 ms. Chị tập phục hồi tiền đình đều, sau khoảng ba tuần đi vững, trở lại đứng quầy, chưa khiêng hàng thêm một tháng. Ho hết sau khoảng sáu tuần từ lúc bắt đầu; xét nghiệm lao tiềm ẩn làm ở tổ chống lao. Huyết áp tại nhà vẫn trên ngưỡng, chị chịu uống thuốc khác amlodipin và tái khám đều.",
+ "nhieu": [
+  "Giấu tiền sử: tăng huyết áp đã bỏ thuốc và nỗi sợ lao chỉ lộ khi hỏi cụ thể, không phán xét; câu 'huyết áp tui bình thường' dễ làm bác sĩ bỏ qua nguy cơ mạch máu.",
+  "Gắng sức khiêng hàng, mỏi vai gáy, kinh thưa bốc hỏa, lời tự chẩn đoán 'thiếu máu não' làm lệch hướng: cần kiểm đau cổ và khám vận nhãn thay vì đoán.",
+  "Lượt 2: 'chóng mặt nặng hơn' gộp hai cảm giác; dễ đổ cho tiền đình và thêm thuốc ức chế."
+ ],
+ "bai_hoc_bien": [
+  "Hội chứng tiền đình cấp liên tục: HINTS cộng nghe và dáng đi, không dùng CT để loại đột quỵ (GRACE-3 2023, khuyến cáo 2, 3, 5, 6; tr. 447).",
+  "Viêm thần kinh tiền đình: thuốc chỉ vài ngày, tập phục hồi tiền đình là chính; corticoid là quyết định chung trong 3 ngày.",
+  "Diễn tiến nặng hơn: đánh giá lại từ đầu, tìm nguyên nhân chữa được (mất nước, hạ kali, thuốc) rồi mới kết luận do bệnh.",
+  "Thuốc thảo dược cũng là thuốc: xem nhãn; cam thảo làm tăng huyết áp, hạ kali.",
+  "Hỏi điều người bệnh lo: cơn ho và nỗi sợ lao là lý do thật đến khám (QĐ 162/2024)."
+ ],
+ "diem_nho": [
+  "Ngoại biên: đẩy đầu dương tính bên bệnh, rung giật một chiều đập về bên lành, không lệch dọc, nghe bình thường (GRACE-3 2023, Bảng 4).",
+  "HINTS chỉ dùng khi đang chóng mặt liên tục có rung giật tự phát; một thành phần trung ương là đủ (GRACE-3 2023, tr. 459–460).",
+  "Domperidon, ondansetron: xem kali và QT trước; hạ kali không truyền đường."
+ ],
+ "nguon": [
+  "SAEM GRACE-3 2023 – Edlow JA và cs., Acad Emerg Med 2023;30:442-486 – TL-0072 – tr. 444–448, Bảng 3 (tr. 458), Bảng 4 (tr. 460), tr. 457, 459–460, 463, khuyến cáo 14.",
+  "Bárány Society 2022 – Strupp M và cs., AUVP/vestibular neuritis diagnostic criteria, J Vestib Res 2022;32:389-406 – TL-0465 – mục 3.1, 3.3, chú thích 13, 16; mục 4.1.",
+  "Tarnutzer và cs. 2025 – HNO 2025;73(Suppl 3):357-369 – TL-0451 – tr. S361–S363, Bảng 1 (tr. S362), Bảng 3 (tr. S366).",
+  "BYT – QĐ 5643/QĐ-BYT 2015 (TL-0130), bài Chóng mặt, mục 4.1a.",
+  "BYT – QĐ 162/QĐ-BYT ngày 19/01/2024, Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao (TL-0123), mục 1.1a, 1.3, 1.5, 3.2; phần lao tiềm ẩn mục 1.",
+  "BYT – QĐ 1493/QĐ-BYT 2015, Hướng dẫn hồi sức tích cực (TL-0034), bài Hạ kali máu.",
+  "BYT – QĐ 5904/QĐ-BYT 2019, Phần 3 mục D.1.",
+  "ESO 2021, TIA (TL-0081): thành phần thang ABCD2.",
+  "ESH 2023 (TL-0312), Bảng 20; ESC 2024 (TL-0305), mục 5.5.3; AHA/ACC 2025 (TL-0297), Bảng 11.",
+  "Nguồn bổ sung tự tìm: EMA/CMDh, hạn chế domperidon (2014) https://ema.europa.eu/en/documents/press-release/cmdh-confirms-recommendations-restricting-use-domperidone-containing-medicines_en.pdf ; HPRA SmPC domperidon mục 4.3 https://assets.hpra.ie/products/Human/19932/Licence_PA0711-046-001_27012026170014.pdf ; FDA Drug Safety Communication ondansetron https://www.fda.gov/drugs/drugsafety/ucm310190.htm"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 26/12/2026 (bản 1). Đã đọc: TL-0072 (tóm tắt, Box 1, Bảng 3–4, mục CT/MRI, khuyến cáo 14); TL-0465 (mục 3.1–3.4, chú thích, 4.1–4.3); TL-0451 (Bảng 1, 3, phần khuyến cáo); TL-0130 bài Chóng mặt; TL-0123 (mục 1.1–1.5, 3.2, lao tiềm ẩn, kiểm soát lây nhiễm); TL-0034 bài Hạ kali máu; TL-0305 mục 5.5.3; TL-0312 Bảng 20; TL-0297 Bảng 11.",
+  "Thiếu trong kho: liều corticoid cho viêm thần kinh tiền đình; thể tích, tốc độ bù dịch cho người lớn nôn; thời hạn nghỉ việc, lái xe; mốc hẹn 1–3 ngày (lựa chọn của ca). Liều domperidon và chống chỉ định QT lấy từ nguồn bổ sung tự tìm.",
+  "Thiết kế: L1 cho về (ngày 2, còn trong cửa sổ corticoid 3 ngày); L2 nặng hơn do mất nước, hạ kali (nôn + cam thảo), hạ áp tư thế; chẩn đoán đích không đổi. Khóa nhóm 'ct' (gồm MRI). Không ảnh da. Mâu thuẫn: dùng mục cũ (thời gian chống nôn/ức chế tiền đình; chống nôn dưới 65 tuổi), không có mục mới."
+ ]
+}
