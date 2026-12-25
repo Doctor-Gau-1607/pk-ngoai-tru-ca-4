@@ -1,0 +1,584 @@
+{
+ "ma_ca": "TT-0181",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TT_roi_loan_hoang_so",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn hoảng sợ",
+  "chan_doan_phai_loai_tru": [
+   "Hội chứng vành cấp",
+   "Cường giáp",
+   "Loạn nhịp"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Thợ mộc",
+  "yeu_to_khoi_phat": "Sau dùng thực phẩm chức năng",
+  "thuoc_dang_dung": "Kháng sinh đã dùng 3 ngày",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Hồ Văn Kiên",
+  "tuoi": 29,
+  "gioi": "Nam",
+  "nghe": "Thợ mộc (có xưởng nhỏ ở nhà, đóng tủ bếp, cửa gỗ)",
+  "can_nang": 64,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi 'anh'. Anh xưng 'em', gọi 'bác sĩ'. Chị Thảo xưng 'em', gọi chồng là 'ảnh'.",
+  "tinh_cach": "Thật thà, ít nói, không muốn người ta nghĩ mình yếu. Nói kiểu miền Tây: \"dạ\", \"hổng sao\", \"coi bộ\". Tin vào tay nghề và hay tra điện thoại lúc tối.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: nói \"chắc hơi hồi hộp\", \"vẫn làm bình thường\", giấu việc né máy cưa, leo cao, mất mối. Hỏi cảm giác thì anh gạt; hỏi việc cụ thể đã bỏ, hỏi vợ hoặc hỏi đêm ngủ thì mới lộ.",
+  "nguoi_nha": "Vợ, chị Thảo, 27 tuổi, bán tạp hóa tại nhà; lo nhưng để chồng nói, chỉ chen khi được hỏi (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Vợ (chị Thảo)",
+  "ngoai_hinh": {
+   "da": "#c9926a",
+   "toc": "#1c1612",
+   "kieuToc": "ngan",
+   "ao": "#6b7280",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#e0ab84",
+    "toc": "#241a14",
+    "kieuToc": "dai",
+    "ao": "#7a8f6b",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tim đập mạnh, tức ngực tối nay; muốn đo điện tim",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám buổi tối, kỹ thuật viên đã về: không làm được xét nghiệm máu, X-quang, siêu âm tối nay; mẫu máu gửi sáng thứ Hai, kết quả trong ngày. Còn dùng được: ống nghe, huyết áp kế, nhiệt kế, máy đo SpO₂; điều dưỡng Linh đo được điện tim và đường huyết mao mạch."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Thứ Bảy 26/12/2026, 21 giờ. Anh Hồ Văn Kiên, 29 tuổi, thợ mộc, vợ chở đến vì tim đập mạnh, tức ngực khoảng 45 phút trước. Kỹ thuật viên đã về. Sinh hiệu lúc tiếp đón: mạch 92 l/p, HA 128/80 mmHg, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Gọi xe cấp cứu đưa anh Kiên lên bệnh viện tỉnh trong đêm vì sợ nhồi máu hay loạn nhịp là quá mức: đau không kiểu mạch vành, ECG và QTc bình thường, huyết động ổn. Anh bị lấy máu, nằm theo dõi, tốn tiền giữa mùa hàng Tết, và càng tin tim mình hỏng nên tìm thêm trên mạng. NICE CG113 1.3.6 nói người đến vì cơn hoảng chỉ cần thăm dò tối thiểu để loại cấp cứu thực thể, không thường nhập viện.",
+    "nhap_vien": "Nhập viện theo dõi đêm không thêm thông tin gì ngoài những điều ECG và lâm sàng đã cho, anh lại mất vài ngày công và nghĩ mình bị bệnh tim nặng. Cơn hoảng không thường cần giường nội trú (NICE CG113 1.3.6), trong khi việc cần làm là giải thích, chữa né tránh, hẹn TSH và tái khám.",
+    "chuyen_tuyen": "Chuyển thẳng khoa tim mạch hay tâm thần tuyến tỉnh ngay, không bắt đầu gì: anh phải chờ lịch nhiều tuần, cơn vẫn đến, né việc nhiều hơn và thu nhập tiếp tục giảm. Rối loạn hoảng sợ được xử trí bậc đầu ở tuyến cơ sở; chuyển chuyên khoa khi đã qua 2 can thiệp chưa đỡ hoặc có nguy cơ cao (NICE CG113 1.3.7–1.3.9, 1.3.35)."
+   },
+   "loi_mo": "Dạ chào bác sĩ, tối nay tim em đập thình thịch, tức ngực quá, chắc do em làm ráng. Bác sĩ đo điện tim coi giùm em cái tim có sao không.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "128/80",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tối nay tim đập thình thịch, tức ngực, hụt hơi. Em chỉ muốn đo điện tim coi tim có sao không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám: cơn hồi hộp, tức ngực"
+    },
+    {
+     "id": "noi_nhe",
+     "noi_dung": "Chắc hơi hồi hộp chút thôi bác sĩ, tại em làm ráng hàng Tết. Em vẫn khỏe, vẫn đi làm bình thường mà.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lời nói giảm nhẹ; cần hỏi việc cụ thể anh còn làm và đã bỏ"
+    },
+    {
+     "id": "mo_ta_con",
+     "noi_dung": "Trong cơn: tim đập mạnh và nhanh, tức nặng giữa ngực, hụt hơi, nghẹn cổ, vã mồ hôi, run, tê hai bàn tay và quanh miệng, choáng, thấy như sắp chết hoặc phát điên. Dữ nhất sau chừng 5–10 phút, cả cơn 20–30 phút rồi tự lui.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm cơn: nhiều triệu chứng, đỉnh trong vài phút, sợ chết"
+    },
+    {
+     "id": "khong_bao_truoc",
+     "noi_dung": "Có cơn lúc em đang ăn cơm, đang ngồi vẽ bản tủ, hai lần đang ngủ thì bật dậy lúc 2–3 giờ sáng. Không có gì chọc giận hay dọa em hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn không báo trước, kể cả lúc nghỉ và đang ngủ"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Cơn đầu khoảng cuối tháng 10, tức 8 tuần trước. Từ đó chừng 2–3 cơn mỗi tuần, gần hai chục cơn. Hai tuần nay 5 cơn, trong đó 2 cơn nửa đêm. Trước đó em chưa từng bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian và tần suất: cơn tái diễn trên 1 tháng"
+    },
+    {
+     "id": "kieu_nhip",
+     "noi_dung": "Tim đập dồn lên từ từ trong vài phút rồi dịu dần, không phải bật một cái rồi tắt cái rụp. Chưa ngất, chưa xỉu lần nào. Khuân gỗ, leo thang lúc không có cơn thì không đau, không mệt hơn trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu khởi phát và kết thúc nhịp, ngất, liên quan gắng sức"
+    },
+    {
+     "id": "nhoi_nguc",
+     "noi_dung": "Còn kiểu nhói nhói ngực trái, chỉ một chỗ, vài giây, hay bị sau hôm bào gỗ, đẩy cưa nhiều. Lấy tay ấn vô thì đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau nhói kiểu thành ngực, khác cơn"
+    },
+    {
+     "id": "tpcn",
+     "noi_dung": "Giữa tháng 10 em mua trên mạng hộp viên 'Bền Sức' cho tỉnh, làm khuya: ghi guarana, chiết xuất trà xanh, nhân sâm, vitamin nhóm B, không ghi bao nhiêu cà phê. Em uống 2 viên sáng 1 viên chiều, thêm 2 ly cà phê đá mỗi ngày. Uống chừng một tuần thì bị cơn đầu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ hỏi có uống thuốc bổ, thực phẩm chức năng, tăng lực, cà phê, chất kích thích gì không",
+     "k": 1,
+     "y": "Yếu tố khởi phát: thực phẩm chức năng chứa chất kích thích và cà phê"
+    },
+    {
+     "id": "ngung_tpcn",
+     "noi_dung": "Sau cơn thứ hai, đầu tháng 11 em bỏ hẳn viên đó, cà phê còn một ly nhỏ buổi sáng. Vậy mà cơn vẫn tới, có đêm chẳng uống gì cũng bị.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ hỏi đã ngưng viên bổ sung chưa và từ đó cơn có còn không",
+     "k": 1,
+     "y": "Cơn vẫn tái diễn 7 tuần sau khi ngưng chất kích thích"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Đau rát họng từ thứ Năm, không sốt, không ho nhiều. Hôm đó em ra tiệm thuốc tây mua 'azithro' 500 mg, uống ngày 1 viên, đủ 3 ngày, viên cuối sáng nay. Họng đỡ nhiều rồi. Tiệm có đưa kèm viên ngậm, không có thuốc nghẹt mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh đã dùng 3 ngày: azithromycin, tự mua, viên cuối sáng nay"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "(Ngập ngừng) Thiệt ra hơn một tháng nay em không dám đứng máy cưa đĩa một mình, sợ lên cơn cụt tay. Lắp cửa, đóng trần trên cao em giao thằng phụ. Có mối đóng tủ bếp ở xã bên em từ chối vì không dám chạy xe xa một mình. Thu nhập giảm chừng một phần ba, lúc nào cũng canh coi tim đập ra sao.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi câu cụ thể về việc anh đã bỏ, né hay nhờ người khác làm từ khi có cơn (hỏi cảm giác chung thì anh nói vẫn bình thường)",
+     "k": 1,
+     "y": "Né tránh và suy giảm chức năng: mức độ nặng hơn lời kể"
+    },
+    {
+     "id": "vo_ke",
+     "noi_dung": "(Chị Thảo kể thêm) Đêm ảnh bật đèn ngủ, bắt em ngồi kế lúc ảnh cưa. Có hôm ảnh nằm ôm ngực bảo em gọi xe, mà tới sáng thì chối là không sao.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ hỏi chị Thảo thấy gì, hoặc hỏi về giấc ngủ, đêm, lúc làm việc",
+     "k": 1,
+     "y": "Người nhà xác nhận mức độ cơn và né tránh"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chiều tối nay em đọc trên mạng thấy viết azithromycin gây rối loạn nhịp chết người, rồi thêm bài thanh niên đột tử do nước tăng lực. Em sợ viên Bền Sức làm hư tim rồi, giờ uống thêm kháng sinh nữa. Đọc xong chừng 15 phút thì lên cơn. Ở xóm chú Năm thợ mộc mới bị nhồi máu cơ tim.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi anh lo nhất điều gì, hoặc anh đã đọc, nghe gì về tim mà sợ",
+     "k": 1,
+     "y": "Lý do thật đến khám: đọc thông tin trên mạng, sợ thuốc hại tim, đột tử"
+    },
+    {
+     "id": "tu_sat",
+     "noi_dung": "Không, em chưa bao giờ nghĩ tới chuyện tự làm hại mình hay muốn chết. Em sợ chết thì có.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá an toàn: không có ý nghĩ tự sát"
+    },
+    {
+     "id": "tram_ngu",
+     "noi_dung": "Buồn thì không, vẫn muốn làm cho xong hàng, vẫn chơi với con. Ngủ chập chờn vì canh cơn, hai tuần nay dậy giữa đêm mấy lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát trầm cảm kèm: không có khí sắc buồn hay mất hứng thú; ngủ kém"
+    },
+    {
+     "id": "ruou_ma_tuy",
+     "noi_dung": "Cuối tuần lai rai 3–4 lon với anh em thợ, hai tuần nay không uống vì sợ. Không uống buổi sáng, ngưng không run tay, không co giật. Không xài ma túy, không thuốc 'tỉnh ngủ' dạng tiêm hít, không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát rượu, chất kích thích: không có hội chứng cai, không ma túy"
+    },
+    {
+     "id": "cuong_giap",
+     "noi_dung": "Không sụt cân, không sợ nóng hơn mọi khi, không đi tiêu nhiều lần, tay không run lúc bình thường. Mẹ em mổ bướu cổ lành 5 năm trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc cường giáp; tiền sử gia đình bướu giáp"
+    },
+    {
+     "id": "tim_gd",
+     "noi_dung": "Không tăng huyết áp, tiểu đường, mỡ máu (đo ở trạm y tế năm ngoái bình thường). Trong nhà không ai đột tử, ngất vô cớ hay bệnh tim sớm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ tim mạch và tiền sử gia đình đột tử: không có"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không hen, không động kinh, không bệnh thận gan. Chưa từng khám tâm thần, chưa từng có đợt nào thức mấy đêm không mệt, nói nhiều, tiêu xài bất thường; nhà không ai bệnh lưỡng cực. Không đang uống thuốc gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát hưng cảm trước khi kê thuốc chống trầm cảm; thuốc đang dùng"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Thuốc mà không gây nghiện, không hại tim, không làm buồn ngủ lúc đứng máy thì em chịu uống. Tập thở, học cách xử cơn cũng được, mà nhà xa chỗ tư vấn, em cần học được tại nhà.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ bàn hướng điều trị hoặc hỏi anh muốn gì",
+     "k": 1,
+     "y": "Mong muốn và ưu tiên điều trị"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, ngồi bồn chồn, lòng bàn tay hơi ẩm. Da niêm hồng, không phù. Cân 64 kg, cao 1,68 m (BMI 22,7).",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân, không âm thổi; không lồi mắt, không co cơ mi; hạch cổ không to.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng hơi đỏ, amidan không sưng, không mủ, không giả mạc; không nghẹt mũi.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Mỏm tim đúng vị trí, nhịp đều 92 l/p, T1 T2 rõ, không âm thổi, không T3, không click.",
+     "k": 1,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran, không rít.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau nhẹ, khu trú ở khớp sức sườn 3–4 bên trái, đau tăng khi đẩy hai tay vào tường; cột sống ngực không đau. Phù hợp đau thành ngực do bào, cưa; không giải thích được cơn kèm sợ chết.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay hai bên đều, rõ; không phù, bắp chân không sưng đau.",
+     "k": 0
+    },
+    "run_nghi": {
+     "a": "Không run khi nghỉ; giữ tư thế run mịn rất nhẹ, hết khi nói chuyện, không run đầu ngón điển hình cường giáp.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, hợp tác sau khi được trấn an; lo âu rõ, nói nhanh, hỏi đi hỏi lại về tim. Khí sắc không trầm, còn hứng thú. Tư duy mạch lạc, không hoang tưởng, không ảo giác. Định hướng đúng. Phủ nhận ý nghĩ tự sát, tự hại.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú; phản xạ gân xương bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 92 l/p, trục trung gian, PR 148 ms, không sóng delta, QRS 88 ms, QT 340 ms, QTc (Bazett) 421 ms. Không ST chênh, không T đảo, không dạng Brugada, không ngoại tâm thu.",
+     "n": "Đau ngực, hồi hộp: ghi ECG 12 chuyển đạo, đọc trong 10 phút (ESC 2023, mục 3.2). ECG cần cả để tìm tiền kích thích, loạn nhịp (ESC SVT 2019, Bảng 7) và đo QTc vì vừa dùng azithromycin (FDA 2013, 2026). ECG ngoài cơn bình thường chưa loại được loạn nhịp kịch phát."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "5,6 mmol/L (đo ngón tay, khoảng 2 giờ sau ăn).",
+     "n": "Rẻ, có ngay; hạ đường huyết là một bệnh cảnh giống cơn hoảng (Canada 2014, phần Panic disorder, chẩn đoán phân biệt)."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "Tối nay không làm được (ngoài giờ). Mẫu gửi sáng thứ Hai 28/12: TSH 1,8 mUI/L, FT4 15 pmol/L (bình thường).",
+     "n": "Loại cường giáp: TSH là xét nghiệm sàng lọc đầu tay khi nghi nhiễm độc giáp (ATA 2016, mục B2); Canada 2014 Bảng 7 đưa TSH vào xét nghiệm nền. Không lâm sàng nào gợi ý nên không cần chờ tối nay; nếu còn uống viên có biotin liều cao thì ngưng ít nhất 2 ngày trước khi thử lại (ATA 2016, mục B2)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Tối nay không làm được. Mẫu gửi sáng thứ Hai 28/12: Na 140, K 4,1, Cl 103 mmol/L.",
+     "n": "Hữu ích kèm TSH vì hạ kali, magie làm tăng nguy cơ QT kéo dài khi dùng azithromycin (FDA 2013). Không cần cấp cứu tối nay khi ECG có QTc 421 ms và không nôn, tiêu chảy."
+    },
+    "trop": {
+     "v": "a",
+     "r": "(Phòng khám không làm được tối nay.)",
+     "n": "Không chỉ định khi không nghi hội chứng vành cấp: đau nhói hoặc chỉ trong cơn, không gắng sức, 29 tuổi, không yếu tố nguy cơ, ECG bình thường. ESC 2023 yêu cầu hs-cTn cho mọi người NGHI hội chứng vành cấp: nếu nghi thật (đau đè ép kéo dài, ECG thay đổi) thì phải chuyển ngay, không chờ ở đây."
+    },
+    "ma_tuy_nt": {
+     "v": "a",
+     "r": "Âm tính (amphetamin, opioid, THC, benzodiazepin).",
+     "n": "Canada 2014 Bảng 7: nước tiểu tìm chất chỉ khi có chỉ định. Anh phủ nhận; chỉ làm nếu lời kể không khớp."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Tối nay không làm được.",
+     "n": "Canada 2014 Bảng 7 liệt kê công thức máu trong xét nghiệm nền; có thể làm cùng TSH sáng thứ Hai."
+    },
+    "holter_ecg": {
+     "v": "n",
+     "r": "(Chưa cần.)",
+     "n": "Cơn khởi phát và hết từ từ, không ngất, ECG bình thường. Chỉ cần khi cơn đột ngột bật – tắt, ngất, hoặc ECG bất thường (ESC SVT 2019, mục 8, Bảng 7)."
+    },
+    "echo": {
+     "v": "n",
+     "r": "(Phòng khám không làm được, chưa cần.)",
+     "n": "Không âm thổi, không khó thở khi gắng sức, ECG bình thường. ESC SVT 2019 Bảng 7 xếp siêu âm tim trong đánh giá người đã có nhịp nhanh trên thất, không phải cơn chưa rõ loạn nhịp như ca này."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "(Không làm được tối nay, không cần.)",
+     "n": "Không sốt, không ho, phổi trong, SpO₂ 99%."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ (ICD-10 F41.0; ICD-11 6B01; DSM-5)",
+     "ok": 1,
+     "n": "Cơn sợ dữ dội tái diễn, đạt đỉnh trong vài phút, từ 4 triệu chứng trở lên, có cơn không báo trước (cả khi đang ngủ); sau cơn ít nhất 1 tháng lo cơn tái diễn, né đứng máy, leo cao, giảm chức năng; không do chất hay bệnh nội khoa (ICD-11 6B01; Canada 2014, Bảng 11–12)."
+    },
+    {
+     "t": "Lo âu hoặc cơn hoảng do chất kích thích (viên Bền Sức, cà phê)",
+     "n": "Là yếu tố khởi phát nhưng cơn vẫn tái diễn 7 tuần sau khi ngưng; ICD-11 6B01 đòi triệu chứng không do tác dụng trực tiếp của chất (cà phê, cocain), Canada 2014 cũng nêu cơn hoảng có thể do thuốc kích thích, caffeine."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Ít khả năng: 29 tuổi, không yếu tố nguy cơ, đau nhói điểm hoặc chỉ đi theo cơn, không do gắng sức, ECG bình thường. Không có troponin nên lâm sàng cộng ECG là đánh giá, không phải chứng minh loại trừ (ESC 2023; Backus 2013 Bảng 1)."
+    },
+    {
+     "t": "Cường giáp (nhiễm độc giáp)",
+     "n": "Không sụt cân, không sợ nóng, không bướu, không lồi mắt, không run điển hình; mẹ mổ bướu lành. Loại bằng TSH thứ Hai (ATA 2016, mục B2)."
+    },
+    {
+     "t": "Loạn nhịp (nhịp nhanh trên thất kịch phát, rung nhĩ, QT kéo dài do azithromycin)",
+     "n": "Nhịp tăng và giảm từ từ, không ngất; ECG xoang, không sóng delta, QTc 421 ms. Nhịp nhanh trên thất có thể giống cơn hoảng (ESC SVT 2019, mục 8) nên dặn đo ECG ngay trong cơn nếu kiểu cơn khác đi. Cơn có từ 8 tuần, trước azithromycin."
+    },
+    {
+     "t": "Đau thành ngực do gắng sức tay (bào, cưa)",
+     "n": "Giải thích được cái nhói khu trú, ấn đau; không giải thích được cơn sợ chết, đêm, nhiều hệ cơ quan. Là chi tiết đi kèm, không thay chẩn đoán chính."
+    },
+    {
+     "t": "Rối loạn lo âu bệnh tật (sợ bệnh tim)",
+     "n": "Có nỗi sợ sau khi đọc mạng, nhưng nổi bật là các cơn kịch phát, không báo trước; đó là rối loạn hoảng sợ, nỗi sợ là phần lo về ý nghĩa của cơn (ICD-11 6B01)."
+    },
+    {
+     "t": "Trầm cảm kèm theo",
+     "n": "Không khí sắc buồn, không mất hứng thú, không ý nghĩ tự sát. Vẫn theo dõi vì rối loạn hoảng sợ hay kèm trầm cảm (NICE CG113 1.3.4)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói rõ chẩn đoán làm việc và giải thích cơn: cơ thể báo động quá mức, đau thành ngực là chuyện khác; kết quả ECG, QTc bình thường; trả lời thẳng nỗi lo azithromycin và viên tăng tỉnh táo, không gạt đi \"không sao đâu\"",
+     "v": "c",
+     "n": "NICE CG113 1.3.1 (tư vấn có cấu trúc), 1.3.6 (cơn hoảng: làm thăm dò tối thiểu, không thường nhập viện, chuyển về chăm sóc ban đầu và phát thông tin bằng văn bản)."
+    },
+    {
+     "t": "Ngưng viên Bền Sức, không dùng lại sản phẩm tăng tỉnh táo; hạn chế cà phê, nước tăng lực",
+     "v": "c",
+     "n": "Canada 2014 (chẩn đoán phân biệt cơn hoảng: chất kích thích, caffeine); ICD-11 6B01 (không do chất). Ngưng rồi mà vẫn cơn nên đây không đủ là điều trị."
+    },
+    {
+     "t": "Liệu pháp tâm lý ngắn theo nguyên tắc CBT: tài liệu tự học có hướng dẫn hoặc trực tuyến, chuyển chuyên viên khi cần; gồm bài tập thở, thư giãn và quay lại dần việc đang né (tiếp xúc có bậc)",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2 (mạnh), ANX3 (hình thức: tự học có hướng dẫn, trực tuyến), ANX4; NICE CG113 1.3.9, 1.3.13–1.3.18; Canada 2014 (CBT có tiếp xúc hiệu quả). Chỉ CBT đơn thuần cũng chấp nhận được (xem mục SSRI)."
+    },
+    {
+     "t": "Kê SSRI liều khởi thấp: sertralin 25 mg/ngày, bắt đầu sau khi TSH bình thường và đã cách viên azithromycin cuối vài ngày (hẹn 2/1/2027), tăng 25–50 mg mỗi tuần khi cần và dung nạp, tối đa 200 mg/ngày",
+     "v": "c",
+     "n": "mhGAP 2023 ANX1, WFSBP 2022 Bảng 7, 9 (sertralin 50–200 mg; hàng đầu); khởi 25 mg và chỉnh tuần: FDA Zoloft 2023; NICE CG113 1.3.27 (khởi thấp, tăng chậm). Chỉ SSRI, hoặc chỉ CBT, cũng là lựa chọn được (NICE CG113 1.3.12) và chấm chấp nhận. Lý do đợi: azithromycin thải chậm (t½ 68 giờ) và FDA khuyên tránh phối hợp thuốc kéo dài QT với sertralin; đây là lựa chọn thận trọng của ca."
+    },
+    {
+     "t": "Dặn trước khi uống: lúc đầu có thể bứt rứt, lo tăng, buồn nôn; tác dụng sau vài tuần; không ngưng đột ngột; báo ngay nếu có ý nghĩ tự hại (người dưới 30 tuổi), đánh giá hàng tuần trong tháng đầu",
+     "v": "c",
+     "n": "NICE CG113 1.2.30 (người dưới 30 tuổi: cảnh báo, gặp trong 1 tuần, theo dõi hàng tuần tháng đầu; 1.3.22 áp dụng sang rối loạn hoảng sợ), 1.3.23–1.3.24, 1.3.31; mhGAP ANX1."
+    },
+    {
+     "t": "Hẹn lấy máu TSH (kèm điện giải) sáng thứ Hai 28/12 và báo kết quả cho anh",
+     "v": "c",
+     "n": "Kết quả không về tối nay nên quyết định cho về dựa trên lâm sàng và ECG; TSH đóng câu hỏi cường giáp (ATA 2016, mục B2)."
+    },
+    {
+     "t": "Tái khám thứ Bảy 2/1/2027, rồi mỗi tuần trong tháng đầu dùng thuốc, xem lại ở tuần 2, 4, 6 và 12",
+     "v": "c",
+     "n": "NICE CG113 1.3.41 (rà soát trong 2 tuần, rồi tuần 4, 6, 12), 1.2.30 (dưới 30 tuổi: gặp trong 1 tuần, theo dõi hàng tuần tháng đầu); mhGAP ANX1 (gặp trong 1 tuần đầu nếu được)."
+    },
+    {
+     "t": "Dặn dấu hiệu đến ngay hoặc gọi 115: đau ngực đè ép hoặc kéo dài trên 15 phút hay tái phát trong 1 giờ, ngất, tim bật nhanh rồi tắt đột ngột hoặc đập bất thường, khó thở khác cơn quen, ý nghĩ tự sát",
+     "v": "c",
+     "n": "ESC 2023 (dấu báo động đau ngực >15 phút, tái phát trong 1 giờ); ESC SVT 2019 mục 8 (khởi phát/kết thúc đột ngột gợi ý vòng vào lại)."
+    },
+    {
+     "t": "Duy trì thuốc khi có hiệu quả: ít nhất 6 tháng (NICE CG113, mhGAP 2023), hoặc 6–12 tháng (WFSBP 2022), hoặc 12–24 tháng (Canada 2014), rồi giảm liều dần",
+     "v": "c",
+     "n": "NICE CG113 1.3.27; mhGAP ANX1; WFSBP 2022 mục Duration; Canada 2014 (phần điều trị). Khác nhau do mốc tính và năm; cả ba đều được."
+    },
+    {
+     "t": "Benzodiazepin ngắn hạn tối đa 3–7 ngày khi cơn rất nặng, kèm cảnh báo không đứng máy cưa",
+     "v": "a",
+     "n": "mhGAP 2023 ANX6 (chỉ cấp cứu, 3–7 ngày); WFSBP 2022 Bảng 9 (có thể ghép vài tuần đầu). Anh không cần: thợ mộc, dễ buồn ngủ, nguy cơ tai nạn máy."
+    },
+    {
+     "t": "Vận động thể lực đều (đi bộ nhanh, đạp xe 150 phút/tuần)",
+     "v": "a",
+     "n": "mhGAP 2023 ANX5 (có điều kiện); NICE CG113 1.3.11."
+    },
+    {
+     "t": "Lúc còn đang lên cơn hoặc mới uống thuốc thấy chóng mặt thì nhờ người đứng kế khi cưa, leo cao; không bỏ hẳn việc",
+     "v": "a",
+     "n": "An toàn lao động là lựa chọn của ca; tránh né tránh kéo dài vì nó nuôi rối loạn (CBT tiếp xúc, Canada 2014)."
+    },
+    {
+     "t": "Khuyên lần sau không tự mua kháng sinh khi đau họng: phần lớn do virus",
+     "v": "a",
+     "n": "WHO AWaRe 2022, chương Pharyngitis (hầu hết không cần kháng sinh). Đợt này đã hết thuốc, không thêm, không đổi."
+    },
+    {
+     "t": "Chuyển chuyên khoa tâm thần nếu đã qua 2 can thiệp mà còn triệu chứng đáng kể, hoặc có nguy cơ tự hại",
+     "v": "a",
+     "n": "NICE CG113 1.3.35; nguy cơ tự hại thì đánh giá và chuyển ngay (Canada 2014, mục Suicide risk: rối loạn lo âu cần hỏi rõ tự sát)."
+    },
+    {
+     "t": "Kê thuốc chẹn beta (propranolol) như thuốc điều trị rối loạn hoảng sợ",
+     "v": "w",
+     "n": "WFSBP 2022 Bảng 9 (propranolol không hiệu quả, A-); Canada 2014 không khuyến cáo."
+    },
+    {
+     "t": "Kê benzodiazepin uống đều hằng ngày hoặc kéo dài",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6 (mạnh); NICE CG113 1.3.20; thêm nguy cơ tai nạn khi đứng máy."
+    },
+    {
+     "t": "Kê citalopram hoặc escitalopram tối nay khi vừa uống xong azithromycin",
+     "v": "w",
+     "n": "Cả hai kéo dài QTc phụ thuộc liều, nhất là khi cùng thuốc kéo dài QT khác (WFSBP 2022, chú thích Bảng 7); FDA: azithromycin kéo dài QT."
+    },
+    {
+     "t": "Kê thêm kháng sinh khác hoặc kéo dài azithromycin cho họng",
+     "v": "w",
+     "n": "Họng đã đỡ, không sốt, không mủ; đau họng phần lớn không cần kháng sinh (WHO AWaRe 2022, Pharyngitis), thêm macrolid còn tăng nguy cơ kéo dài QT (FDA 2013)."
+    },
+    {
+     "t": "Bảo \"tim bình thường, chắc do làm nhiều, không sao đâu\" rồi cho về không hẹn",
+     "v": "w",
+     "n": "Bỏ sót rối loạn hoảng sợ có suy giảm chức năng; cơn sẽ tái diễn, quay lại cấp cứu nhiều lần (ICD-11 6B01: hay khám cấp cứu, thăm dò lặp lại)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ (F41.0 / 6B01), mức ảnh hưởng vừa: khoảng 18 cơn trong 8 tuần, có cơn đêm, né đứng máy và leo cao",
+     "Yếu tố khởi phát: sản phẩm tăng tỉnh táo có guarana, trà xanh và cà phê; yếu tố duy trì: né tránh, canh nhịp tim, đọc tin trên mạng",
+     "Không có ý nghĩ tự sát, không trầm cảm kèm, không lạm dụng rượu hay ma túy",
+     "Đã đánh giá: chưa thấy hội chứng vành cấp, loạn nhịp trên ECG (QTc 421 ms); cường giáp chờ TSH",
+     "Đau thành ngực khu trú đi kèm; viêm họng đã đỡ, đã dùng azithromycin 3 ngày"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: xác nhận sinh hiệu ổn, ghi ECG ngay, rồi hỏi kiểu đau và kiểu nhịp, chất và thuốc, chức năng; sau cùng khám giáp, tim phổi, thành ngực và tâm thần.",
+     "Tiêu chuẩn: cơn hoảng tái diễn, ít nhất một phần không báo trước, rồi ít nhất 1 tháng lo tái diễn hoặc đổi hành vi (Canada 2014, Bảng 11–12 theo DSM-5; ICD-11 6B01). Triệu chứng không do chất hay bệnh nội khoa và gây suy giảm chức năng.",
+     "Bẫy lời nói: anh giảm nhẹ (\"vẫn làm bình thường\"). Câu hỏi cảm giác không bắt được mức nặng; phải hỏi \"từ khi có cơn, việc gì anh không làm nữa?\" và hỏi chị Thảo.",
+     "Về thực phẩm chức năng: cơn đầu đến sau khi mới uống nên đó có thể là mồi, nhưng ngưng đã lâu mà cơn vẫn đến, kể cả lúc đêm khuya, nên không còn giải thích được bằng chất (ICD-11 6B01).",
+     "Azithromycin không gây ra bệnh: cơn có trước 7 tuần. Nhưng nó là lý do tối nay đến và ảnh hưởng chọn thuốc: t½ 68 giờ (FDA Zithromax 2026), kéo dài QT, nên đo QTc và tránh citalopram, escitalopram lúc này.",
+     "Hội chứng vành cấp: HEART phần H-E-A-R = 0 (tuổi ≤45, không yếu tố nguy cơ, ECG bình thường, bệnh sử ít nghi). Thang gốc cần troponin (Backus 2013, Bảng 1) nên đây là đánh giá lâm sàng, không phải bằng chứng loại trừ. Nếu đau đè ép, kéo dài, ECG đổi: chuyển cấp cứu vì ESC 2023 cần hs-cTn.",
+     "Loạn nhịp: nhịp nhanh trên thất có thể nhầm là hoảng sợ (ESC SVT 2019, mục 8). Ở đây khởi phát và lui từ từ, không ngất, ECG không tiền kích thích. Vẫn dặn ghi ECG trong cơn nếu kiểu cơn đổi.",
+     "Cường giáp: khám không gợi ý, nhưng tiền sử mẹ mổ bướu và tim đập nhanh đủ lý do để làm TSH; không cần giữ anh lại chờ.",
+     "Dừng lại trước khi chốt: dữ kiện nào chẩn đoán chính chưa giải thích (cái nhói ấn đau, họng đỏ)? Nếu mình sai thì nguy hiểm nhất là gì (loạn nhịp, QT)? Đã có ECG, dặn dò và hẹn."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn lại: sinh hiệu ổn, ECG và QTc bình thường, không ý nghĩ tự sát, không dấu báo động. NICE CG113 1.3.6: cơn hoảng làm thăm dò tối thiểu, không thường nhập viện, chuyển về chăm sóc ban đầu.",
+     "Ngoài giờ không troponin, TSH, công thức máu: nói rõ cái gì chưa biết, hẹn làm thứ Hai, và điều kiện đến lại ngay. Troponin không chỉ định khi không nghi hội chứng vành cấp; nếu nghi thì phải chuyển chứ không hẹn.",
+     "Điều trị đầu tay là CBT và/hoặc SSRI (mhGAP ANX1, ANX2; WFSBP 2022 Bảng 9); ca này kết hợp vì né tránh đã làm giảm thu nhập. Kết hợp có hơn thuốc đơn thuần không thì hai nguồn khác nhau: Canada 2014 cho là hơn, WFSBP 2022 Bảng 9 cho là không hơn; cả hai đều chấp nhận.",
+     "Vì sao sertralin và chưa uống tối nay: liều khởi 25 mg giảm bứt rứt ban đầu (WFSBP 2022: người bệnh hoảng sợ nhạy với tác dụng phụ; FDA Zoloft); đợi vài ngày cho azithromycin giảm và có TSH. Bắt đầu ngay tối nay không sai hẳn (QTc bình thường) nhưng kém thận trọng hơn.",
+     "Không benzodiazepin đều đặn: kết quả dài hạn kém, lệ thuộc (NICE CG113 1.3.20; mhGAP ANX6), lại đứng máy cưa. Không propranolol (WFSBP 2022, Canada 2014).",
+     "An toàn tâm thần: hỏi tự sát ngay cả khi không trầm cảm vì rối loạn lo âu làm tăng nguy cơ (Canada 2014, mục Suicide risk); thêm người dưới 30 tuổi bắt đầu SSRI (NICE CG113 1.2.30).",
+     "Lý do thật (đọc trên mạng): giải quyết bằng số liệu của chính anh (ECG, QTc 421 ms, thuốc đã hết) và hẹn, không chê anh \"tin mạng\".",
+     "Nghề thợ mộc: hỏi việc cụ thể, giữ an toàn tạm thời nhưng đẩy quay lại dần; đó cũng là thước đo đáp ứng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertralin",
+      "ham_luong": "viên 50 mg (bẻ đôi)",
+      "lieu": "25 mg × 1 lần/ngày trong 7 ngày; nếu dung nạp, tăng 50 mg/ngày; chỉnh thêm 25–50 mg mỗi tuần khi đáp ứng chưa đủ, tối đa 200 mg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn; bắt đầu từ lần khám 2/1/2027 khi TSH bình thường (không uống tối nay)",
+      "so_ngay": "Kê ngắn để theo dõi, mỗi lần tối đa 30 ngày (F41 trong Phụ lục VII được tối đa 90 ngày khi ổn định, TT 26/2025 Điều 6); duy trì ít nhất 6 tháng (NICE, mhGAP), 6–12 tháng (WFSBP) hoặc 12–24 tháng (Canada 2014) rồi giảm dần",
+      "ghi_chu": "Liều khởi 25 mg và chỉnh tuần: FDA Zoloft 2023. Khoảng 50–200 mg/ngày: WFSBP 2022 Bảng 7. Theo dõi ý nghĩ tự sát tuần đầu và hàng tuần tháng đầu (NICE CG113 1.2.30). Hỏi tiền sử lưỡng cực, hưng cảm trước khi kê (FDA Zoloft 2023; đã hỏi: không). Không phối hợp thuốc kéo dài QT (FDA Zoloft mục 7.1)."
+     }
+    ],
+    "dan_do": [
+     "Khi lên cơn: ngồi xuống, đặt tay lên bụng, thở chậm (hít 4 nhịp, thở ra 6 nhịp), tự nhủ \"cơn này lên đỉnh rồi sẽ lui\"; không bỏ chạy, không gọi người chở đi chỉ vì cơn giống mọi lần. Nhịp thở này là hướng dẫn thực hành của ca.",
+     "Đến ngay hoặc gọi 115 khi đau ngực đè ép, kéo dài trên 15 phút hay tái phát trong 1 giờ, ngất, tim bật nhanh – tắt đột ngột, khó thở khác hẳn, hoặc có ý nghĩ tự sát (ESC 2023; ESC SVT 2019 mục 8).",
+     "Nếu được, nhờ đo điện tim ngay trong lúc đang cơn, mang theo số đo đồng hồ.",
+     "Ngưng hẳn viên Bền Sức; cà phê tối đa một ly nhỏ buổi sáng (mức này là lựa chọn của ca); không uống nước tăng lực.",
+     "Sáng thứ Hai 28/12 đi lấy máu TSH, điện giải; phòng khám gọi báo trong ngày.",
+     "Tái khám thứ Bảy 2/1/2027. Mang theo hộp viên đã uống, ghi số cơn mỗi tuần và việc nào còn né.",
+     "Tra mạng thì hỏi lại bác sĩ: cảnh báo về azithromycin chủ yếu cho người có QT dài, kali/magie thấp, nhịp chậm, đang dùng thuốc chống loạn nhịp (FDA 2013); điện tim tối nay của anh bình thường và thuốc đã hết.",
+     "Chưa bỏ việc: tập quay lại từng bậc (đứng gần máy có người kèm, rồi tự làm) theo bài tập được hướng dẫn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "TSH và điện giải ngày 28/12 bình thường. Ngày 2/1/2027 anh bắt đầu sertralin 25 mg, tuần đầu bứt rứt, buồn nôn nhẹ rồi hết, tăng 50 mg từ ngày 9/1; học bài CBT tự học có hướng dẫn và 6 buổi trực tuyến. Tuần 6 còn 1 cơn nhẹ mỗi tuần; tuần 12 đã 4 tuần không cơn, tự đứng máy cưa và leo lắp tủ. Anh tiếp tục thuốc, sẽ giảm dần sau ít nhất 6 tháng ổn định; không đi cấp cứu lần nào nữa.",
+ "nhieu": [
+  "\"Chắc do làm ráng hàng Tết\": câu kéo cuộc khám về mệt và thiếu ngủ, che việc đã bỏ đứng máy và leo cao.",
+  "Uống azithromycin và đọc cảnh báo QT: nghe như thủ phạm, nhưng cơn đã có từ 8 tuần trước.",
+  "Viên Bền Sức: mồi khởi phát thật, nhưng ngưng rồi cơn vẫn còn nên không giải thích hết.",
+  "Mẹ mổ bướu cổ và chú Năm nhồi máu: làm người bệnh và bác sĩ nghĩ ngay đến tuyến giáp, tim.",
+  "Cái nhói khu trú ấn đau do bào gỗ: thật nhưng khác cơn."
+ ],
+ "bai_hoc_bien": [
+  "Rối loạn hoảng sợ điển hình vẫn phải làm đủ trình tự: ECG, hỏi kiểu nhịp, chất, chức năng, tự sát rồi mới chốt.",
+  "Người trẻ hay bị gán \"trẻ nên không sao\" hoặc ngược lại \"tim có vấn đề\"; cả hai đều phải dựa vào dữ kiện.",
+  "Phủ nhận triệu chứng nặng: thay câu hỏi cảm giác bằng câu hỏi việc làm; người nhà là nguồn đối chiếu.",
+  "Ngoài giờ: quyết định trước khi có kết quả bằng lâm sàng và ECG, ghi rõ việc còn chờ, điều kiện quay lại.",
+  "Thực phẩm chức năng: đọc nhãn, tính caffeine ẩn (guarana, trà xanh), và kiểm cơn có hết khi ngưng không.",
+  "Kháng sinh macrolid gần đây: đo QTc, cân nhắc khi chọn SSRI.",
+  "Đỡ cơn chưa đủ: thước đo là anh đứng máy, leo cao lại được."
+ ],
+ "diem_nho": [
+  "Cơn hoảng: từ 4 triệu chứng trở lên, đỉnh trong vài phút (Canada 2014, Bảng 11).",
+  "Rối loạn hoảng sợ: cơn không báo trước tái diễn và ít nhất 1 tháng lo tái diễn hoặc đổi hành vi (Canada 2014, Bảng 12).",
+  "Phải loại chất (cà phê, guarana, cai rượu) và bệnh nội khoa trước khi chốt (ICD-11 6B01).",
+  "SSRI: sertralin khởi 25 mg, tăng 25–50 mg mỗi tuần (FDA Zoloft 2023); người dưới 30 tuổi: theo dõi ý nghĩ tự sát hàng tuần tháng đầu (NICE CG113 1.2.30).",
+  "Không benzodiazepin đều đặn (mhGAP ANX6; NICE CG113 1.3.20).",
+  "Đối chiếu: nếu triệu chứng chỉ bám theo một biến cố căng thẳng và không có cơn kịch phát không báo trước thì nghĩ tới chẩn đoán khác, ví dụ rối loạn thích ứng."
+ ],
+ "nguon": [
+  "BYT – QĐ 2058/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp (không có bài riêng cho rối loạn hoảng sợ).",
+  "WHO – ICD-11 Clinical Descriptions and Diagnostic Requirements 2024, 6B01 Panic disorder.",
+  "WHO – mhGAP guideline 2023 (ấn bản 3), ANX1–ANX6.",
+  "Canada 2014 (Katzman và cs.), Canadian clinical practice guidelines for anxiety, posttraumatic stress and obsessive-compulsive disorders, BMC Psychiatry 14(S1).",
+  "WFSBP 2022, Guidelines for anxiety disorders, phần I (Bảng 7, 9; mục Duration).",
+  "NICE CG113 (2011, cập nhật 2020) – 1.2.30, 1.3.1–1.3.43.",
+  "ESC 2023 Acute coronary syndromes, mục 3; ESC 2019 Supraventricular tachycardia, mục 8 và Bảng 7.",
+  "ATA 2016 Hyperthyroidism guidelines, mục B2.",
+  "Six AJ, Backus BE và cs., HEART score (Int J Cardiol 2013, Bảng 1).",
+  "WHO AWaRe antibiotic book 2022, chương Pharyngitis.",
+  "BYT – Thông tư 26/2025/TT-BYT, Điều 6 và Phụ lục VII.",
+  "Nguồn bổ sung tự tìm: FDA Zoloft PI 2023 https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s108%2C20990s062lbl.pdf",
+  "Nguồn bổ sung tự tìm: FDA Zithromax PI 2026 https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050710s054lbl.pdf",
+  "Nguồn bổ sung tự tìm: FDA Drug Safety Communication azithromycin 2013 https://www.fda.gov/Drugs/DrugSafety/ucm341822.htm"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-26. Đã đọc: TL-0571 (ICD-11 6B01); TL-0573 ANX1–ANX6 và phần thực hành ANX1; TL-0596 (Baseline assessment, Bảng 7, 11, 12, Suicide risk, Panic disorder); TL-0587 Bảng 7, 9, mục Duration, chú thích QTc; TL-0598 1.2.30, 1.3; TL-0069 mục 3; TL-0110 Bảng 1; TL-0324 B2; TL-0687 mục 8, Bảng 7; TL-0018 Pharyngitis; TL-0004 Điều 6, Phụ lục VII; QĐ 2058/2020.",
+  "Không có trong tài liệu đã tải: cơ chế và hàm lượng caffeine của sản phẩm; liều, khoảng chờ sau azithromycin trước khi khởi SSRI (lựa chọn của ca); nhịp thở 4–6 và giới hạn một ly cà phê (lựa chọn của ca); tương tác azithromycin–sertralin chỉ suy từ cảnh báo QT chung trên nhãn FDA.",
+  "QĐ 2058/2020 không có bài riêng rối loạn hoảng sợ. Thời gian duy trì SSRI và CBT phối hợp: theo mục đã có trong sổ mâu thuẫn (TT-0192, TT-0176)."
+ ]
+}
