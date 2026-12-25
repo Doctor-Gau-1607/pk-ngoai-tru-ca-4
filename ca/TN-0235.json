@@ -1,0 +1,997 @@
+{
+ "ma_ca": "TN-0235",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết 25/12/2026",
+ "benh": "TN_viem_tuyen_tien_liet",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Viêm tuyến tiền liệt",
+  "chan_doan_phai_loai_tru": [
+   "BPH",
+   "Ung thư TLT",
+   "Áp xe"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Tiểu thương chợ",
+  "yeu_to_khoi_phat": "Côn trùng đốt",
+  "thuoc_dang_dung": "Tự mua kháng sinh không rõ",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Tịnh",
+  "tuoi": 67,
+  "gioi": "Nam",
+  "nghe": "Tiểu thương bán đồ nhựa, rổ rá ở chợ xã",
+  "can_nang": 60,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'chú'. Ông tự xưng 'tui', gọi bác sĩ là 'bác sĩ' hoặc 'bác'. Vợ gọi ông là 'ổng'.",
+  "tinh_cach": "Chất phác, hay gạt đi, tiếc từng phiên chợ, ngại nói chuyện đi tiểu. Trả lời ngắn; được hỏi đúng thì kể thật.",
+  "kieu_nhieu": "Ở xa, khó tái khám và hạ thấp triệu chứng: nhà ở xã cách 28 km, xe buýt ngày hai chuyến; đổ hết cho ong đốt, chỉ nói chuyện đường tiểu, thuốc tự mua khi được hỏi cụ thể.",
+  "nguoi_nha": "Vợ, bà Ngô Thị Duyên, 64 tuổi, cùng bán ở chợ. Người ép ông đi khám, nhớ rõ giờ giấc, thuốc men, hay nói chen; biết ông đêm đi tiểu nhiều nhưng không biết hết.",
+  "ten_nguoi_nha": "Bà Duyên (vợ)",
+  "ngoai_hinh": {
+   "da": "#c99572",
+   "toc": "#8d8781",
+   "kieuToc": "ngan",
+   "ao": "#6d8a9e",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d6a47f",
+    "toc": "#3a2e27",
+    "kieuToc": "bui",
+    "ao": "#a3655a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nóng sốt, mệt sau khi bị ong đốt; vợ ép đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang, nên cũng không có CT và nội soi."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chú Huỳnh Văn Tịnh, 67 tuổi, bán đồ nhựa – rổ rá ở chợ xã, vợ đưa đến vì nóng sốt, mệt; chú nói do bị ong đốt ở chân hơn một tuần trước. Tiền sử: tăng huyết áp đang uống amlodipine. Sinh hiệu: nhiệt độ 38,2 °C, mạch 94 l/p, HA 138/82 mmHg, nhịp thở 18 l/p, SpO₂ 97%, cân nặng 60 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chú Tịnh tỉnh, HA 138/82, mạch 94, chưa bí tiểu, uống được: nhiễm khuẩn mức vừa này điều trị ngoại trú được khi uống thuốc tin cậy và theo dõi sát (EAU 2026 mục 3.7.3.a.3). Nằm viện ngay khiến chú mất nhiều phiên chợ, vợ phải bỏ sạp theo chăm, tốn kém trong khi chưa có dấu nặng. Chú vốn đã bị ép mới chịu đi, dễ từ chối hoặc lần sau không quay lại.",
+    "chuyen_tuyen": "Chuyển tuyến ngay hôm nay là quá mức: chưa có dấu nhiễm khuẩn huyết, bí tiểu hay áp xe, và liều kháng sinh đầu, cấy nước tiểu làm được tại phòng khám (EAU 2026 mục 3.7.3.a.3). Chú phải đi xa, chờ đông, có khi bị cho về đơn tương tự mà không ai hẹn gọi lại, còn mẫu cấy trước kháng sinh có thể bị bỏ lỡ."
+   },
+   "loi_mo": "Bác sĩ coi giùm tui cái chỗ ong đốt ở chân, chắc nọc còn trong người nên nó hành nóng. Tui đâu có muốn đi, bả cứ hăm không phụ dọn hàng nên tui mới xuống.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "138/82",
+    "nhiet": "38,2",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hơn một tuần trước bị ong đốt ở cẳng chân trái lúc dọn kho sạp. Mấy bữa nay người nóng, mệt, ăn kém. Vợ bắt đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và điều chú tự cho là nguyên nhân"
+    },
+    {
+     "id": "ong_dot",
+     "noi_dung": "Ong đốt 9 ngày trước: sưng đỏ, ngứa, đau 2–3 ngày rồi xẹp. Lúc đốt không khó thở, không nổi mề đay toàn thân. Nay còn một nốt đỏ nhỏ, không chảy mủ, không đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vết đốt đã yên, không phải ổ sốt"
+    },
+    {
+     "id": "sot_run",
+     "noi_dung": "Hâm hấp từ 3 ngày trước, tối qua lạnh run phải đắp mền, vợ sờ thấy nóng hầm hập. Không đo nhiệt độ ở nhà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt, rét run"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Bốn ngày nay tiểu buốt, tiểu rắt, mắc tiểu là phải đi liền; tối qua dậy đi tiểu 5 lần. Nước tiểu đục hơn, không thấy máu.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Ngại, không tự kể. Chỉ nói khi bác sĩ hỏi cụ thể chuyện đi tiểu (buốt, rắt, đêm mấy lần, nước tiểu ra sao).",
+     "y": "Triệu chứng đường tiểu dưới cấp"
+    },
+    {
+     "id": "dau_day_chau",
+     "noi_dung": "Đau tức nặng ở khoảng giữa bìu và hậu môn, ngồi ghế đẩu bán hàng là đau, đi cầu rặn cũng tức. Bắt đầu cùng lúc với tiểu buốt.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có đau vùng dưới, đau giữa bìu và hậu môn, đau khi ngồi hay khi đi cầu.",
+     "y": "Đau tầng sinh môn: gợi ý tuyến tiền liệt"
+    },
+    {
+     "id": "tia_tieu",
+     "noi_dung": "Từ khi bệnh, tia tiểu yếu hơn, phải đứng rặn một lúc mới ra; vẫn tiểu được, không bị bí hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tắc nghẽn tăng, chưa bí tiểu"
+    },
+    {
+     "id": "tieu_nen",
+     "noi_dung": "Khoảng 2 năm nay đêm dậy tiểu 1–2 lần, tia yếu hơn hồi trẻ, tiểu xong còn cảm giác chưa hết. Chưa đi khám, nghĩ tuổi già ai cũng vậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rối loạn tiểu nền (gợi ý tăng sinh lành tính)"
+    },
+    {
+     "id": "lieu_thuoc",
+     "noi_dung": "Lúc bị ong đốt, ra tiệm thuốc chợ mua 'liều' 5 ngày: mấy viên cắt rời bỏ trong bịch ni lông, người bán nói có trụ sinh, thuốc chống ngứa, thuốc đau. Uống 3 ngày thấy xẹp thì ngưng. Hai hôm trước thấy nóng lại lấy phần còn lại (2 ngày) uống cho hết. Không biết tên thuốc.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' thì chỉ kể thuốc huyết áp. Chỉ kể khi bác sĩ hỏi thuốc tự mua, trụ sinh, thuốc chích ong, thuốc ở tiệm đã uống.",
+     "y": "Đã tự dùng kháng sinh không rõ và viên chống dị ứng"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc nào trước giờ. Uống liều thuốc đó cũng không nổi mẩn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử dị ứng trước khi tiêm kháng sinh"
+    },
+    {
+     "id": "tha",
+     "noi_dung": "Tăng huyết áp 5 năm, uống amlodipine 5 mg mỗi sáng, huyết áp ở nhà khoảng 130/80. Thỉnh thoảng đau gối uống paracetamol. Không tiểu đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, thuốc đang dùng"
+    },
+    {
+     "id": "dau_hong",
+     "noi_dung": "Không đau hông lưng, không nôn, vẫn uống được nước, ăn được chút cháo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý viêm thận – bể thận; uống thuốc được"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không lơ mơ, không ngất, không choáng khi đứng dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu nhiễm khuẩn huyết"
+    },
+    {
+     "id": "nieu_dao",
+     "noi_dung": "Không chảy mủ, không ra dịch ở đầu dương vật, không đau bìu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý viêm niệu đạo, mào tinh"
+    },
+    {
+     "id": "thu_thuat",
+     "noi_dung": "Chưa từng đặt ống tiểu, soi bàng quang hay sinh thiết tuyến tiền liệt. Chưa bị nhiễm trùng tiểu lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ung_thu",
+     "noi_dung": "Không sụt cân, không đau xương. Chưa thử PSA bao giờ. Trong nhà không ai bị ung thư tuyến tiền liệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc gợi ý ung thư"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Bán hàng ngoài chợ, không có nhà vệ sinh gần nên hay nhịn tiểu, uống ít nước.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Nhà ở xã cách phòng khám 28 km, xe buýt ngày hai chuyến; con cái đi làm xa. Chợ xã mỗi sáng. Có điện thoại, vợ ở cùng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ở xa, khó tái khám: cần dặn trọn gói"
+    },
+    {
+     "id": "noi_lo",
+     "noi_dung": "Ông Bảy sạp bên hồi trước cũng tiểu khó rồi ra ung thư. Chú sợ mình bị vậy nên không muốn đi khám, cứ đổ cho ong đốt; đi vì vợ dọa không phụ dọn hàng.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chú lo nhất điều gì, hoặc vì sao trước đó không muốn đi khám.",
+     "y": "Lý do thật: vợ ép; nỗi sợ ung thư"
+    },
+    {
+     "id": "vo_ke",
+     "noi_dung": "(Vợ kể) Ổng giấu chuyện đi tiểu, đêm qua tui nghe ổng đi ra đi vô mấy lần, run lập cập mà sáng vẫn đòi ra chợ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng, mệt, mặt đỏ, da nóng, môi hơi khô. Da niêm hồng, chi ấm, không vã mồ hôi lạnh. BMI 22,6.",
+     "k": 1
+    },
+    "da": {
+     "a": "Cẳng chân trái: một nốt đỏ tròn khoảng 1 cm, giữa có chấm trắng nhỏ, không nóng, không quầng đỏ lan, không mủ, ấn không đau – vết ong đốt đang lành, không phải viêm mô tế bào. Không có vết loét vảy đen (gợi ý sốt mò – QĐ 5642/2015, Bệnh sốt mò mục 3.1), không phát ban, hạch bẹn không to.",
+     "k": 1,
+     "hien": "Cẳng chân trái: một nốt nổi đỏ tròn khoảng 1 cm, giữa có chấm trắng nhỏ; sờ không nóng hơn xung quanh, ấn không đau, không chảy dịch. Khám da toàn thân không thấy chỗ nào khác bất thường.",
+     "media": [
+      {
+       "vi_tri": "Cẳng chân trái",
+       "id": "HA-DA-1170",
+       "chu": "Một nốt đỏ tròn khoảng 1 cm, giữa có chấm trắng nhỏ, da xung quanh không đỏ lan."
+      }
+     ]
+    },
+    "truc_trang": {
+     "a": "Thăm khám nhẹ nhàng, không xoa bóp: tuyến tiền liệt to vừa, mềm căng, nóng, ấn rất đau; bề mặt nhẵn, không nhân cứng, không vùng bập bềnh. Cơ thắt bình thường, găng không máu.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ trên khớp mu, không phản ứng thành bụng, không sờ thấy cầu bàng quang sau khi đi tiểu.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Chạm thận, bập bềnh thận hai bên âm tính; không cầu bàng quang.",
+     "k": 1
+    },
+    "bui_tinh_hoan": {
+     "a": "Bìu không sưng đỏ; tinh hoàn, mào tinh, thừng tinh không sưng đau.",
+     "k": 1
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Miệng sáo không đỏ, vắt niệu đạo không ra dịch.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "e",
+     "r": "Bạch cầu 3+, nitrit dương tính, hồng cầu 1+, protein vết, glucose âm tính.",
+     "ab": 1,
+     "bang": {
+      "u_sg": 1.025,
+      "u_ph": 6.0,
+      "u_leu": "3+",
+      "u_nit": "Dương tính",
+      "u_ery": "1+",
+      "u_pro": "Vết",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính"
+     },
+     "n": "Que thử nitrit, bạch cầu khi nghi viêm tuyến tiền liệt cấp: giá trị tiên đoán dương 95%, âm 70% (EAU Urological Infections 2026, mục 3.11.4.c, h)."
+    },
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Đã lấy nước tiểu giữa dòng trước liều kháng sinh đầu và gửi cấy. Kết quả kèm kháng sinh đồ sau khoảng 48–72 giờ.",
+     "n": "Xét nghiệm quan trọng nhất trong viêm tuyến tiền liệt cấp (EAU 2026 mục 3.11.4.d; QĐ 3931/2015, Viêm tuyến tiền liệt cấp mục 2b). Chú đã uống kháng sinh tự mua nên vẫn phải cấy và đọc thận trọng."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Đã lấy 2 chai cấy máu trước liều kháng sinh đầu, gửi đi; kết quả sau vài ngày.",
+     "n": "Cấy máu và công thức máu ở viêm tuyến tiền liệt cấp (EAU 2026 mục 3.11.4.h, khuyến cáo yếu); khi sốt cao hoặc nghi nhiễm khuẩn huyết (QĐ 3931/2015 mục 2b)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Bạch cầu 13,8 G/L, neutrophil 82%.",
+     "ab": 1,
+     "n": "Công thức máu khi viêm tuyến tiền liệt cấp (EAU 2026 mục 3.11.4.h).",
+     "bang": {
+      "wbc": 13.8,
+      "neu_pct": 82,
+      "neu": 11.32,
+      "lym_pct": 11,
+      "lym": 1.52,
+      "mono_pct": 6,
+      "mono": 0.83,
+      "eos_pct": 0.8,
+      "eos": 0.11,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 4.6,
+      "hgb": 139,
+      "hct": 0.41,
+      "mcv": 89.1,
+      "mch": 30.2,
+      "mchc": 339,
+      "rdw": 13.2,
+      "plt": 268
+     }
+    },
+    "crp": {
+     "v": "u",
+     "r": "86 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 86
+     },
+     "n": "Mốc nền để so khi khám lại."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,8 mmol/L · Creatinin 92 µmol/L · eGFR 79 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.8,
+      "creat": 92,
+      "egfr": 79
+     },
+     "n": "Cần biết chức năng thận trước khi chọn liều kháng sinh ở người 67 tuổi (độ thanh thải creatinin ước tính theo Cockcroft–Gault khoảng 58 mL/phút)."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "6,9 mmol/L (sau ăn sáng)",
+     "n": "Đái tháo đường là yếu tố làm nhiễm khuẩn tiết niệu nặng hơn hoặc thất bại điều trị (EAU 2026 mục 3.1.1)."
+    },
+    "sa_tlt": {
+     "v": "u",
+     "r": "Qua thành bụng: tuyến tiền liệt khoảng 42 mL, thành bàng quang hơi dày, nước tiểu tồn lưu 70 mL, không ứ nước thận, không thấy ổ tụ dịch (đường bụng khó thấy ổ nhỏ).",
+     "ab": 1,
+     "n": "Siêu âm là hình ảnh đầu tiên để tìm bí tiểu, ứ nước, áp xe (EAU 2026 mục 3.7.2.e). Siêu âm không dùng để chẩn đoán viêm tuyến tiền liệt (mục 3.11.4.f); ở người trên 40 tuổi có tuyến to thì khó đánh giá (QĐ 3931/2015 mục 2b)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan, mật, thận hai bên bình thường, không ứ nước, không sỏi.",
+     "n": "Siêu âm bàng quang – tuyến tiền liệt trả lời câu hỏi chính; chỉ thêm khi nghi sỏi, ứ nước."
+    },
+    "psa": {
+     "v": "n",
+     "r": "18,6 ng/mL",
+     "ab": 1,
+     "n": "Không đo PSA khi đang viêm: PSA tăng trong viêm tuyến tiền liệt cấp và không giúp chẩn đoán (EAU 2026 mục 3.11.4.g.3, h); con số này dễ làm chú và gia đình hoảng vì tưởng ung thư."
+    },
+    "naat_sti": {
+     "v": "n",
+     "r": "C. trachomatis âm tính · N. gonorrhoeae âm tính.",
+     "n": "Không có dịch niệu đạo, bệnh cảnh của nhiễm khuẩn đường ruột ở người có rối loạn tiểu."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tuyến tiền liệt cấp do vi khuẩn (NIH loại I), đã tự dùng kháng sinh không rõ, trên nền rối loạn tiểu nghi do tăng sinh lành tính; chưa bí tiểu, chưa có dấu nhiễm khuẩn huyết",
+     "ok": 1,
+     "n": "Sốt, rét run, tiểu buốt rắt, đau tầng sinh môn, tuyến tiền liệt nóng căng đau, nitrit và bạch cầu niệu dương (EAU 2026 mục 3.11.4; QĐ 3931/2015 mục 2)."
+    },
+    {
+     "t": "Tăng sinh lành tính tuyến tiền liệt (BPH)",
+     "n": "Rối loạn tiểu 2 năm trước đợt này: bệnh nền đi kèm, không giải thích được sốt và đau. Đánh giá sau khi hết nhiễm khuẩn (IPSS, thể tích tuyến, tồn lưu – EAU male LUTS 2026)."
+    },
+    {
+     "t": "Ung thư tuyến tiền liệt",
+     "n": "Tuyến nhẵn, không nhân cứng, bệnh cảnh cấp. Chưa loại được hẳn: khám lại và đo PSA khi hết nhiễm khuẩn (QĐ 3130/2020 mục 2.2.3a)."
+    },
+    {
+     "t": "Áp xe tuyến tiền liệt",
+     "n": "Không vùng bập bềnh, siêu âm đường bụng chưa thấy ổ. Nếu không đỡ sau 48–72 giờ phải siêu âm qua trực tràng (EAU 2026 mục 3.7.2.e, 3.11.4.h)."
+    },
+    {
+     "t": "Sốt do vết ong đốt (viêm mô tế bào hoặc nọc ong)",
+     "n": "Vết đốt nhỏ, không nóng đỏ lan, không đau; đã hơn một tuần."
+    },
+    {
+     "t": "Sốt mò",
+     "n": "Không có vết loét đặc hiệu, hạch không to (QĐ 5642/2015, Bệnh sốt mò mục 3.1)."
+    },
+    {
+     "t": "Viêm bàng quang cấp đơn thuần",
+     "n": "Sốt, rét run, tuyến đau: là nhiễm khuẩn tiết niệu toàn thân, không phải viêm bàng quang (EAU 2026 mục 3.7.1)."
+    },
+    {
+     "t": "Viêm thận – bể thận cấp",
+     "n": "Không đau hông lưng, chạm thận âm tính."
+    },
+    {
+     "t": "Viêm mào tinh – tinh hoàn",
+     "n": "Bìu, tinh hoàn, mào tinh không sưng đau."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Lấy nước tiểu giữa dòng (và máu nếu được) để cấy, làm kháng sinh đồ TRƯỚC liều kháng sinh đầu",
+     "v": "c",
+     "n": "EAU 2026 mục 3.7.2.b, 3.11.4.d; QĐ 3931/2015 mục 2b. Đây là chìa khóa để đổi thuốc khi không đỡ."
+    },
+    {
+     "t": "Tiêm ceftriaxone 2 g tĩnh mạch liều đầu tại phòng khám sau khi hỏi tiền sử dị ứng",
+     "v": "c",
+     "n": "Không loại được chú đã uống fluoroquinolon trong liều tự mua; có liều tiêm phổ rộng ban đầu (EAU 2026 mục 3.11.5.a; Bảng 6 liều chuẩn 2 g/24 giờ, viết cho viêm thận – bể thận; QĐ 3931 mục 3b cho phối hợp quinolon với cephalosporin thế hệ 3)."
+    },
+    {
+     "t": "Uống kháng sinh từ hôm nay đủ ít nhất 14 ngày, chỉnh theo kháng sinh đồ: levofloxacin 500 mg/ngày, HOẶC trimethoprim-sulfamethoxazol 160/800 mg × 2 / cefpodoxim 200 mg × 2 lần/ngày",
+     "v": "c",
+     "n": "QĐ 3931/2015 mục 3b ưu tiên quinolon khi chưa có cấy; EAU 2026 mục 3.7.3.a.3 ưu tiên ciprofloxacin, levofloxacin cho ngoại trú nhưng mục 3.7.4 cấm fluoroquinolon theo kinh nghiệm nếu đã dùng trong 6 tháng, khi đó dùng TMP-SMX hoặc cefpodoxim sau liều tiêm (mục 3.6.3.a, Bảng 5, viết cho viêm thận – bể thận). Chưa biết tên thuốc trong liều nên cả hai cách đều chấp nhận."
+    },
+    {
+     "t": "Ngưng các gói thuốc tự mua, nhất là viên chống ngứa; nhờ vợ hỏi tiệm thuốc tên từng viên trong liều",
+     "v": "c",
+     "n": "Kháng histamin thế hệ 1 kháng cholinergic mạnh, người cao tuổi nên tránh; thuốc kháng cholinergic mạnh làm giảm dòng tiểu, gây bí tiểu ở nam có rối loạn tiểu (AGS Beers 2023, Bảng 2 và Bảng 3). Tên kháng sinh đã dùng quyết định lựa chọn (EAU 2026 mục 3.7.3.a.1)."
+    },
+    {
+     "t": "Paracetamol hạ sốt giảm đau (dưới 3 g/ngày), uống đủ nước (nước tiểu khoảng 2 lít/ngày), đừng nhịn tiểu",
+     "v": "c",
+     "n": "Người cao tuổi, tăng huyết áp: paracetamol dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID); đủ nước, nước tiểu khoảng 2 lít/24 giờ (QĐ 3931/2015 mục 3c; EAU 2026 mục 3.11.5.a)."
+    },
+    {
+     "t": "Dặn (giấy + số điện thoại) phải đến viện ngay nếu rét run nặng, lơ mơ, choáng, không tiểu được, đau tăng; ghi sẵn nơi đến gần nhất",
+     "v": "c",
+     "n": "Viêm tuyến tiền liệt cấp có thể gây nhiễm khuẩn huyết (QĐ 3931/2015), khoảng 10% bí tiểu (EAU 2026 mục 3.11.5.d). Nhà ở xa nên dặn trọn gói."
+    },
+    {
+     "t": "Gọi điện ngày thứ hai, khám lại sau 48–72 giờ khi có kết quả cấy",
+     "v": "c",
+     "n": "Người bệnh ngoại trú cần được theo dõi trực tiếp hoặc qua điện thoại trong 48–72 giờ (EAU 2026 mục 3.7.3.a.6, viết cho viêm thận – bể thận); còn triệu chứng sau 48–72 giờ phải đánh giá thêm."
+    },
+    {
+     "t": "Giải thích cho chú và vợ: sốt do tuyến tiền liệt, không phải nọc ong; hiện chưa nghĩ tới ung thư, sẽ kiểm tra lại khi hết viêm",
+     "v": "c",
+     "n": "Trả lời đúng nỗi lo thật và giúp chú uống đủ thuốc."
+    },
+    {
+     "t": "NSAID ngắn ngày nếu đau nhiều, cân nhắc huyết áp và chức năng thận",
+     "v": "a",
+     "n": "QĐ 3931/2015 mục 3c cho NSAID nếu cần; QĐ 361/2014 khuyên người cao tuổi, tăng huyết áp tránh NSAID nếu có thể."
+    },
+    {
+     "t": "Tamsulosin 0,4 mg/ngày giúp dễ tiểu, dặn đứng dậy từ từ",
+     "v": "a",
+     "n": "Chẹn α1 có thể gây hạ huyết áp tư thế, nhất là khi dùng cùng thuốc hạ áp (EAU male LUTS 2026, mục 5.2.1); chỉ định riêng trong viêm tuyến tiền liệt cấp không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhập viện ngay để tiêm kháng sinh vì tuổi cao, nhà xa",
+     "v": "a",
+     "n": "EAU 2026 mục 3.11.5.e ưu tiên đường tiêm cho người toàn trạng nặng; QĐ 3931 mục 3a: sốt cao nên tiêm tĩnh mạch (ngưỡng 'sốt cao' không nêu). Chú còn ổn, uống được: ngoại trú được (EAU mục 3.7.3.a.3)."
+    },
+    {
+     "t": "Kê kháng sinh 5–7 ngày như viêm bàng quang",
+     "v": "w",
+     "n": "Nam nhiễm khuẩn tiết niệu toàn thân: 7 ngày kém hơn 14 ngày (EAU 2026 mục 3.7.3.a.4); nghi viêm tuyến tiền liệt cấp có thể cần 10–14 ngày (IDSA 2025), tối thiểu 14 ngày (QĐ 3931)."
+    },
+    {
+     "t": "Cho nitrofurantoin hoặc fosfomycin uống",
+     "v": "w",
+     "n": "Không dùng cho nhiễm khuẩn tiết niệu toàn thân (EAU 2026 mục 3.6.3.c, viết cho viêm thận – bể thận)."
+    },
+    {
+     "t": "Đo PSA hoặc hẹn sinh thiết ngay để tìm ung thư",
+     "v": "w",
+     "n": "PSA tăng do viêm (EAU 2026 mục 3.11.4.g.3); không sinh thiết khi viêm chưa điều trị vì nguy cơ nhiễm khuẩn huyết (mục 3.11.4.e)."
+    },
+    {
+     "t": "Kê thêm viên chống dị ứng (chlorpheniramine) cho vết ong đốt",
+     "v": "w",
+     "n": "Kháng cholinergic mạnh, dễ gây bí tiểu (AGS Beers 2023); vết đốt đã lành."
+    },
+    {
+     "t": "Đặt thông tiểu để lấy nước tiểu",
+     "v": "w",
+     "n": "Chú tự tiểu được; QĐ 3931/2015 mục 3c tránh đặt thông vì nguy cơ nhiễm khuẩn huyết."
+    },
+    {
+     "t": "Xoa bóp tuyến tiền liệt lấy dịch đem cấy",
+     "v": "h",
+     "n": "Chống chỉ định trong viêm tuyến tiền liệt cấp: gây du khuẩn huyết, nhiễm khuẩn huyết (EAU 2026 mục 3.11.4.c, h – khuyến cáo mạnh)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tuyến tiền liệt cấp do vi khuẩn (NIH loại I)",
+     "Đã tự uống kháng sinh không rõ tên: nguy cơ kháng thuốc, cấy có thể bị ảnh hưởng",
+     "Rối loạn tiểu nền nghi do tăng sinh lành tính; chưa bí tiểu (tồn lưu 70 mL)",
+     "Chưa có dấu nhiễm khuẩn huyết; chưa thấy áp xe; chưa nghĩ tới ung thư nhưng sẽ kiểm tra lại",
+     "Bệnh kèm: tăng huyết áp dùng amlodipine; vết ong đốt đã lành, không liên quan"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: chú đổ cho ong đốt nên phải tự hỏi đường tiểu và vùng đáy chậu. Sốt kèm tiểu buốt, rắt, đau tầng sinh môn ở nam là nhiễm khuẩn tiết niệu toàn thân; thăm trực tràng bắt buộc (EAU 2026 mục 3.7.2.a).",
+     "Tuyến tiền liệt to, nóng, rất đau là dấu điển hình (EAU 2026 mục 3.11.4.c; QĐ 3931/2015 mục 2a: thăm khám nhẹ nhàng). Que thử nitrit, bạch cầu ủng hộ.",
+     "Tăng sinh lành tính đi kèm: tiểu đêm, tia yếu 2 năm trước đó. Đây là nền làm ứ đọng và khiến viên chống dị ứng dễ gây khó tiểu (AGS Beers 2023).",
+     "Ung thư: không nhân cứng; PSA lúc này không đọc được (EAU 2026 mục 3.11.4.g.3). QĐ 3130/2020 yêu cầu đo lại PSA khi không còn nhiễm trùng tiểu.",
+     "Áp xe: chưa có vùng bập bềnh; mốc 48–72 giờ không đỡ là lúc mở lại câu hỏi này (EAU 2026 mục 3.7.3.a.4).",
+     "Vết ong đốt: nhỏ, không viêm lan, không vết loét kiểu sốt mò. Kiểm tra da là để trả lời thẳng nỗi lo của chú, không dừng ở đó."
+    ],
+    "phan_tich_xu_tri": [
+     "Cấy trước, kháng sinh sau, nhưng không chờ kết quả mới cho thuốc (EAU 2026 mục 3.7.3, 3.11.5.a).",
+     "Ngoại trú được: nhiễm khuẩn mức vừa, tỉnh, huyết động ổn, uống được (EAU 2026 mục 3.7.3.a.3). Vì nhà xa và đã dùng kháng sinh không rõ, cho một liều ceftriaxone tiêm ngay tại phòng khám.",
+     "Thuốc uống: QĐ 3931/2015 ưu tiên quinolon; EAU 2026 cấm fluoroquinolon theo kinh nghiệm nếu đã dùng trong 6 tháng. Chưa biết liều tự mua có gì nên chấp nhận cả levofloxacin (sau liều tiêm) lẫn TMP-SMX/cefpodoxim.",
+     "Thời gian, ba nguồn khác nhau: QĐ 3931/2015 levofloxacin 500 mg/ngày 14–28 ngày; EAU 2026 sau khi chỉ số nhiễm khuẩn về bình thường chuyển uống, tổng 2–4 tuần (mục 3.11.5.a), Bảng 5 (viết cho viêm thận – bể thận) levofloxacin 500 mg 1 lần (chuẩn) hoặc 2 lần/ngày (liều cao); IDSA 2025: nam sốt nghi viêm tuyến tiền liệt cấp có thể cần 10–14 ngày. Khác vì năm, đối tượng (IDSA viết cho nhiễm khuẩn tiết niệu phức tạp nói chung) và bằng chứng. Kê đủ tới lần khám lại, tổng tối thiểu 14 ngày.",
+     "Fluoroquinolon ở người cao tuổi: dặn ngưng và báo ngay nếu đau gân, lú lẫn, hạ đường huyết, tê bì (WHO AWaRe 2022, chú thích về fluoroquinolon).",
+     "An toàn khi ở xa: dặn bằng giấy, hẹn gọi điện, hẹn khám lại 48–72 giờ (EAU 2026 mục 3.7.3.a.6); không để 'đỡ thì thôi'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxone",
+      "ham_luong": "1 g/lọ",
+      "lieu": "2 g một liều",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Ngay tại phòng khám, sau khi lấy mẫu cấy",
+      "so_ngay": "1 liều",
+      "ghi_chu": "EAU 2026 Bảng 6 (liều chuẩn 2 g mỗi 24 giờ, viết cho viêm thận – bể thận); mục 3.11.5.a. Hỏi dị ứng trước tiêm."
+     },
+     {
+      "thuoc": "Levofloxacin",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Bắt đầu hôm nay, giờ cố định",
+      "so_ngay": "Ít nhất 14 ngày (tới 28 ngày/4 tuần tùy đáp ứng); chỉnh theo kháng sinh đồ",
+      "ghi_chu": "QĐ 3931/2015 mục 3b; EAU 2026 Bảng 5 (liều viết cho viêm thận – bể thận). Nếu xác định đã dùng fluoroquinolon trong 6 tháng: thay bằng TMP-SMX 160/800 mg × 2 lần/ngày hoặc cefpodoxim 200 mg × 2 lần/ngày (EAU 2026 mục 3.7.4, Bảng 5)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500–1.000 mg mỗi lần, cách 6–8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt, đau",
+      "so_ngay": "Vài ngày; tổng dưới 3 g/ngày",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1; Phụ lục NSAID (người cao tuổi, tăng huyết áp)."
+     },
+     {
+      "thuoc": "Amlodipine (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng tiếp",
+      "ghi_chu": "Giữ nguyên; nếu thêm chẹn α1 thì dặn hạ huyết áp tư thế (EAU male LUTS 2026 mục 5.2.1)."
+     }
+    ],
+    "dan_do": [
+     "Uống kháng sinh đúng giờ, đủ ngày, kể cả khi đã hết sốt; không tự mua thêm liều, không uống viên chống ngứa.",
+     "Uống đủ nước để nước tiểu khoảng 2 lít/ngày, đi tiểu khi mắc, không nhịn khi đang bán hàng (QĐ 3931/2015 mục 3c).",
+     "Paracetamol khi sốt, đau; không quá 3 g một ngày (QĐ 361/2014).",
+     "Đau gân (nhất là gót), lú lẫn, hạ đường huyết, tê bỏng rát tay chân khi uống levofloxacin: ngưng và gọi phòng khám (WHO AWaRe 2022).",
+     "Đến viện ngay nếu rét run nặng, lơ mơ, choáng, không tiểu được, đau tăng nhiều.",
+     "Phòng khám gọi chú vào ngày mốt; 3 ngày nữa chú xuống khám lại, nhờ vợ mang theo gói thuốc còn và hỏi tiệm tên thuốc (EAU 2026 mục 3.7.3.a.6)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Tái khám sau 3 ngày, vợ đưa đến. Đã tiêm liều đầu và uống thuốc theo đơn, vẫn sốt, tiểu khó hơn, đau đáy chậu tăng. Sinh hiệu: nhiệt độ 38,4 °C, mạch 96 l/p, HA 130/78 mmHg, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chú Tịnh nghe lời đem thuốc mạnh hơn về: vi khuẩn kháng cả fluoroquinolon, ceftriaxone nên sốt, đau không lui, nguy cơ áp xe tuyến tiền liệt và nhiễm khuẩn huyết tăng (QĐ 3931/2015; EAU 2026 mục 3.7.2.e). Nhà cách xa, chú ngại đi viện nên khi quay lại có thể đã bí tiểu hoặc choáng nhiễm khuẩn, phải cấp cứu và nằm viện lâu, tốn hơn nhiều so với đi hôm nay.",
+    "theo_doi": "Giữ chú lại phòng khám theo dõi vài giờ rồi mới tính không giải quyết được gì: thuốc ở đây không trúng vi khuẩn, không có siêu âm qua trực tràng để tìm áp xe (EAU 2026 mục 3.11.4.h). Mất nửa ngày, con rể không chở được nữa thì việc chuyển bị lùi sang mai.",
+    "cap_cuu": "Gọi xe cấp cứu, truyền dịch ồ ạt cho một người tỉnh, huyết áp ổn, không nôn là quá mức; chú tốn tiền xe và có thể bị phân vào luồng cấp cứu chờ lâu vì không nặng. Cần chuyển sớm, có giấy đầy đủ (kết quả cấy, thuốc đã dùng) để bệnh viện chọn đúng kháng sinh (EAU 2026 mục 3.7.3.a.4)."
+   },
+   "loi_mo": "Bác sĩ ơi, tui uống đủ hết mà bữa nay còn nóng, cái chỗ đó ngồi không nổi. Bác cho tui thuốc mạnh hơn đem về đi, nhà xa mà mai phiên chợ.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "130/78",
+    "nhiet": "38,4",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Ba ngày rồi mà vẫn nóng, chiều hôm qua lạnh run. Đau giữa bìu và hậu môn nặng hơn, ngồi phải ngồi ghé một bên.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 72 giờ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Mũi tiêm hôm đó xong, thuốc về uống đúng giờ; vợ giữ vỉ, số viên còn lại đúng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ tốt: không phải lý do thất bại"
+    },
+    {
+     "id": "tieu_2",
+     "noi_dung": "Tia yếu hơn nữa, rặn nhiều, mỗi lần ra ít, tiểu xong vẫn tức; đêm dậy 6 lần. Vẫn còn tiểu được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tắc nghẽn nặng dần, chưa bí hẳn"
+    },
+    {
+     "id": "tiem_thuoc",
+     "noi_dung": "(Vợ kể) Tui ra tiệm hỏi rồi: liều hôm ong đốt có trụ sinh ciprofloxacin 500 mg, viên chống ngứa chlorpheniramine với viên giảm đau. Ổng uống tổng cộng 5 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã dùng fluoroquinolon trong 6 tháng"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Từ hôm khám không uống thêm gói nào, không uống thuốc dạ dày hay canxi chung với thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có tương tác hay thuốc ngoài đơn"
+    },
+    {
+     "id": "canh_bao_2",
+     "noi_dung": "Không lơ mơ, không ngất, không choáng, vẫn uống nước được, không nôn, không đau hông lưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa nhiễm khuẩn huyết"
+    },
+    {
+     "id": "vet_dot_2",
+     "noi_dung": "Chỗ ong đốt mờ dần, không đau.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "di_chuyen",
+     "noi_dung": "Hôm nay con rể nghỉ, chở được lên bệnh viện đa khoa tỉnh (45 km) nếu cần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Có phương tiện chuyển ngay"
+    },
+    {
+     "id": "so_nam_vien",
+     "noi_dung": "Chú sợ nằm viện mất phiên chợ, sợ tốn tiền, và sợ 'mổ ung thư'. Chỉ muốn bác sĩ cho thuốc mạnh hơn đem về.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chú ngại điều gì khi đi viện.",
+     "y": "Rào cản chuyển tuyến cần gỡ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng, mệt hơn lần trước, da nóng, môi khô. Chi ấm, không nổi vân tím.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Thăm nhẹ: tuyến tiền liệt căng to và đau hơn lần trước, nóng, không nhân cứng; không xác định được vùng bập bềnh (không loại được ổ áp xe nhỏ).",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, tức trên khớp mu; sau khi đi tiểu vẫn gõ đục nhẹ trên khớp mu, chưa thành cầu bàng quang căng.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Chạm thận âm tính hai bên.",
+     "k": 1
+    },
+    "bui_tinh_hoan": {
+     "a": "Bìu, tinh hoàn, mào tinh không sưng đau.",
+     "k": 0
+    },
+    "da": {
+     "a": "Nốt ong đốt đã nhạt, không nóng đỏ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, phổi không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Mẫu lấy lần khám đầu: Escherichia coli ≥ 10⁵ CFU/mL, sinh ESBL. Kháng ciprofloxacin, levofloxacin, ceftriaxone, cefpodoxim, TMP-SMX. Nhạy ertapenem, meropenem, amikacin, nitrofurantoin, fosfomycin.",
+     "ab": 1,
+     "n": "Vi khuẩn kháng cả liều tiêm lẫn thuốc uống đã dùng. Trước khi đổi kháng sinh cần cấy lại (EAU 2026 mục 3.7.3.a.6); 'nhạy' nitrofurantoin, fosfomycin không có nghĩa dùng được cho nhiễm khuẩn toàn thân (mục 3.6.3.c, viết cho viêm thận – bể thận)."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Cấy máu lấy lần đầu: chưa mọc vi khuẩn sau 72 giờ.",
+     "n": "Đọc kết quả cùng kết quả nước tiểu; cấy máu đã lấy sau khi chú đã uống kháng sinh nên âm không loại trừ."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Bạch cầu 3+, nitrit dương tính, hồng cầu 1+.",
+     "ab": 1,
+     "bang": {
+      "u_leu": "3+",
+      "u_nit": "Dương tính",
+      "u_ery": "1+"
+     }
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bạch cầu 15,4 G/L, neutrophil 84% (lần trước 13,8 G/L).",
+     "ab": 1,
+     "bang": {
+      "wbc": 15.4,
+      "neu_pct": 84,
+      "neu": 12.94,
+      "lym_pct": 9,
+      "lym": 1.39,
+      "mono_pct": 6.3,
+      "mono": 0.97,
+      "eos_pct": 0.5,
+      "eos": 0.08,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 4.55,
+      "hgb": 137,
+      "hct": 0.405,
+      "mcv": 89.0,
+      "mch": 30.1,
+      "mchc": 338,
+      "rdw": 13.3,
+      "plt": 281
+     }
+    },
+    "crp": {
+     "v": "u",
+     "r": "128 mg/L (lần trước 86)",
+     "ab": 1,
+     "bang": {
+      "crp": 128
+     }
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,4 mmol/L · Creatinin 98 µmol/L · eGFR 73 mL/ph/1,73m²",
+     "bang": {
+      "ure": 6.4,
+      "creat": 98,
+      "egfr": 73
+     },
+     "n": "Theo dõi thận khi tồn lưu tăng, chuẩn bị chọn kháng sinh tiêm."
+    },
+    "sa_tlt": {
+     "v": "e",
+     "r": "Qua thành bụng: tuyến khoảng 48 mL (lần trước 42), hồi âm không đều; nước tiểu tồn lưu 180 mL (lần trước 70); không ứ nước thận. Không đánh giá được ổ áp xe nhỏ.",
+     "ab": 1,
+     "n": "Không đỡ sau 48–72 giờ phải tìm biến chứng và tắc nghẽn (EAU 2026 mục 3.7.2.e, 3.7.3.a.4); áp xe cần siêu âm qua trực tràng (mục 3.11.4.h), tại bệnh viện."
+    },
+    "ct_bung": {
+     "v": "u",
+     "r": "CT tiểu khung (tại bệnh viện): tuyến tiền liệt to, ngấm thuốc không đều, chưa thấy ổ tụ dịch.",
+     "thay_the": "sa_tlt",
+     "n": "Còn triệu chứng sau 48–72 giờ điều trị thì nên chụp CT/MRI (EAU 2026 mục 3.7.2.e); phòng khám không có, chuyển tuyến để làm siêu âm qua trực tràng hoặc CT."
+    },
+    "psa": {
+     "v": "n",
+     "r": "24 ng/mL",
+     "ab": 1,
+     "n": "Tăng do viêm, không đọc được lúc này (EAU 2026 mục 3.11.4.g.3)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "7,4 mmol/L (không nhịn đói)"
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tuyến tiền liệt cấp do E. coli sinh ESBL, thất bại điều trị sau 72 giờ vì vi khuẩn kháng thuốc đã dùng; cần loại trừ áp xe; tồn lưu tăng nhưng chưa bí tiểu, chưa nhiễm khuẩn huyết",
+     "ok": 1,
+     "n": "Tuân thủ tốt, cấy cho thấy kháng cả ceftriaxone lẫn fluoroquinolon; vợ xác nhận đã dùng ciprofloxacin."
+    },
+    {
+     "t": "Áp xe tuyến tiền liệt",
+     "n": "Chưa loại trừ được: sốt, đau tăng sau 72 giờ; cần siêu âm qua trực tràng (EAU 2026 mục 3.11.4.h)."
+    },
+    {
+     "t": "Thất bại do không tuân thủ",
+     "n": "Vợ giữ thuốc, số viên đúng; không có thuốc làm giảm hấp thu."
+    },
+    {
+     "t": "Tăng sinh lành tính tuyến tiền liệt (BPH)",
+     "n": "Đi kèm, làm tồn lưu nặng hơn khi tuyến viêm; không phải lý do sốt."
+    },
+    {
+     "t": "Ung thư tuyến tiền liệt",
+     "n": "Không giải thích diễn biến nhiễm khuẩn; PSA để sau."
+    },
+    {
+     "t": "Viêm thận – bể thận hoặc viêm mào tinh kèm theo",
+     "n": "Không đau hông lưng, bìu bình thường."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện đa khoa tỉnh ngay hôm nay: có kháng sinh tiêm cho vi khuẩn sinh ESBL và siêu âm qua trực tràng",
+     "v": "c",
+     "n": "Không còn thuốc uống phù hợp; không đỡ sau 48–72 giờ phải tìm biến chứng (EAU 2026 mục 3.7.3.a.4, 3.7.3.a.6, 3.11.4.h). Con rể chở được hôm nay."
+    },
+    {
+     "t": "Giấy chuyển ghi đủ: kết quả cấy và kháng sinh đồ, thuốc đã dùng (kể cả ciprofloxacin, chlorpheniramine trong liều tự mua, ceftriaxone, kháng sinh uống), khám trực tràng, tồn lưu; gọi báo trước",
+     "v": "c",
+     "n": "Bệnh viện chọn thuốc theo kháng sinh đồ; mang theo phiếu cấy (EAU 2026 mục 3.7.3.a.4)."
+    },
+    {
+     "t": "Lấy lại nước tiểu cấy trước khi đổi kháng sinh (hoặc ghi giấy chuyển để bệnh viện lấy ngay khi nhận)",
+     "v": "c",
+     "n": "Không đỡ: cấy lại và đổi thuốc theo kết quả (EAU 2026 mục 3.7.3.a.6)."
+    },
+    {
+     "t": "Giải thích cho chú và vợ: vi khuẩn kháng thuốc uống, cần tiêm; chưa phải ung thư, không phải mổ ung thư; bàn người trông sạp",
+     "v": "c",
+     "n": "Gỡ đúng rào cản thì chú mới đi hôm nay."
+    },
+    {
+     "t": "Dặn trên đường đi và theo dõi trước khi rời phòng khám: mạch, huyết áp, nhiệt độ, lượng tiểu; bí tiểu, rét run, lơ mơ thì dừng ở cơ sở gần nhất",
+     "v": "c",
+     "n": "Nguy cơ nhiễm khuẩn huyết (QĐ 3931/2015) và bí tiểu (EAU 2026 mục 3.11.5.d)."
+    },
+    {
+     "t": "Tiêm một liều ertapenem 1 g trước khi chuyển nếu phòng khám có sẵn, không vì chờ thuốc mà hoãn chuyển",
+     "v": "a",
+     "n": "Ertapenem 1 g/ngày cho Enterobacteriaceae sinh ESBL (QĐ 708/2015, Bảng II.10, bài Nhiễm khuẩn huyết); người đang nặng lên trên thuốc hiện tại nên dùng carbapenem (EAU 2026 mục 3.7.3.a.2)."
+    },
+    {
+     "t": "Đổi sang nitrofurantoin hoặc fosfomycin uống theo kháng sinh đồ rồi cho về",
+     "v": "w",
+     "n": "Khuyến cáo không dùng viết cho viêm thận – bể thận (EAU 2026 mục 3.6.3.c); viêm tuyến tiền liệt cấp được điều trị như nhiễm khuẩn tiết niệu toàn thân (mục 3.11.5.e)."
+    },
+    {
+     "t": "Tăng liều levofloxacin hoặc thêm một kháng sinh uống khác, hẹn 1 tuần",
+     "v": "w",
+     "n": "Vi khuẩn đã kháng; trì hoãn khi có thể đang hình thành áp xe (EAU 2026 mục 3.7.2.e)."
+    },
+    {
+     "t": "Đặt thông niệu đạo ngay tại phòng khám",
+     "v": "w",
+     "n": "Chú còn tiểu được. Nếu bí hẳn: QĐ 3931/2015 tránh thông niệu đạo, mở thông trên xương mu; EAU 2026 cho cả hai đường (mục 3.11.5.d) – để bệnh viện quyết."
+    },
+    {
+     "t": "Xoa bóp tuyến tiền liệt để mủ thoát ra",
+     "v": "h",
+     "n": "Gây nhiễm khuẩn huyết (EAU 2026 mục 3.11.4.c)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tuyến tiền liệt cấp do E. coli sinh ESBL, kháng fluoroquinolon, ceftriaxone, TMP-SMX",
+     "Thất bại điều trị sau 72 giờ; tuân thủ tốt",
+     "Chưa loại trừ áp xe tuyến tiền liệt",
+     "Tồn lưu tăng 70 → 180 mL trên nền tăng sinh lành tính; chưa bí hẳn",
+     "Chưa có dấu nhiễm khuẩn huyết: chuyển tuyến sớm, không phải cấp cứu"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ thì đi theo thứ tự: uống thuốc đúng không, đúng chẩn đoán không, có kháng thuốc không, có biến chứng không. Tuân thủ tốt, bệnh cảnh vẫn khớp; vấn đề là kháng thuốc và có thể biến chứng.",
+     "Đã dùng ciprofloxacin trong liều tự mua 5 ngày: đúng tình huống phải phủ ESBL theo kinh nghiệm (EAU 2026 mục 3.7.4, tóm tắt bằng chứng: tăng khả năng ESBL khi đã dùng kháng sinh).",
+     "Áp xe: còn sốt, đau tăng sau 48–72 giờ; khám tay và siêu âm đường bụng không đủ để loại trừ. Áp xe dưới 1 cm có thể điều trị bảo tồn, lớn hơn thường cần chọc hút hay dẫn lưu (EAU 2026 mục 3.11.5.d).",
+     "PSA và ung thư: chưa đến lúc. Đo khi hết nhiễm khuẩn (QĐ 3130/2020 mục 2.2.3a)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển ngay hôm nay: không còn lựa chọn uống, cần thuốc tiêm và siêu âm qua trực tràng; ở xa mà chờ hẹn thì dễ nhập viện muộn khi đã nhiễm khuẩn huyết.",
+     "Chưa phải cấp cứu: tỉnh, huyết áp ổn, không nôn, không bí hẳn. Đi bằng xe nhà được, kèm dặn dấu nặng.",
+     "Thuốc tiêm tại bệnh viện theo kháng sinh đồ: ertapenem 1 g/ngày hoặc carbapenem khác (QĐ 708/2015 Bảng II.10; EAU 2026 mục 3.7.3.a.2). Tổng thời gian: tối thiểu 14 ngày (QĐ 3931/2015), 2–4 tuần (EAU 2026 mục 3.11.5.a) hoặc 10–14 ngày (IDSA 2025), tính từ ngày dùng thuốc có hiệu lực.",
+     "Kết quả 'nhạy' nitrofurantoin, fosfomycin là bẫy: hai thuốc này không dùng cho nhiễm khuẩn tiết niệu toàn thân như viêm thận – bể thận, viêm tuyến tiền liệt cấp (EAU 2026 mục 3.6.3.c, 3.11.5.e)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ertapenem (nếu có sẵn trước khi chuyển)",
+      "ham_luong": "1 g/lọ",
+      "lieu": "1 g",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Sau khi cấy lại nước tiểu, không làm trễ chuyển",
+      "so_ngay": "1 liều; bệnh viện dùng tiếp theo kháng sinh đồ",
+      "ghi_chu": "QĐ 708/2015, Bảng II.10."
+     },
+     {
+      "thuoc": "Levofloxacin",
+      "ham_luong": "500 mg",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ lúc này",
+      "so_ngay": "Ngưng",
+      "ghi_chu": "Vi khuẩn kháng theo cấy, đổi theo kháng sinh đồ (EAU 2026 mục 3.7.3.a.4). Nếu lượt trước dùng TMP-SMX hoặc cefpodoxim thì cũng ngưng."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500–1.000 mg mỗi lần, cách 6–8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt, đau",
+      "so_ngay": "Tổng dưới 3 g/ngày",
+      "ghi_chu": "Ghi giờ uống vào giấy chuyển. QĐ 361/2014, Phụ lục."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh ngay hôm nay, mang giấy chuyển, phiếu cấy, gói thuốc tự mua còn lại.",
+     "Trên đường rét run nhiều, choáng, lơ mơ, không tiểu được: ghé cơ sở y tế gần nhất, gọi phòng khám.",
+     "Không tự uống thêm kháng sinh, không uống viên chống ngứa.",
+     "Sau khi ra viện: tái khám để xem rối loạn tiểu (bảng điểm IPSS), tuyến tiền liệt, và đo PSA khi đã hết nhiễm khuẩn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Con rể chở chú lên bệnh viện đa khoa tỉnh ngay chiều đó, mang giấy chuyển, phiếu cấy. Siêu âm qua trực tràng: tuyến tiền liệt khoảng 46 mL, không có ổ áp xe; cấy máu ở bệnh viện không mọc; tồn lưu giảm dần khi viêm đỡ, không phải đặt dẫn lưu. Bệnh viện dùng ertapenem theo kháng sinh đồ: hết sốt sau 2 ngày, đỡ đau dần, ra viện rồi tiếp tục tiêm ở trung tâm y tế huyện cho đủ đợt. Sáu tuần sau chú khám lại: hết buốt, đêm dậy 2 lần như trước, bảng điểm IPSS mức trung bình; hai tháng sau nữa PSA 2,1 ng/mL. Chú được hẹn theo dõi tuyến tiền liệt và không tự mua 'liều' nữa. Nhờ chuyển đúng lúc, nhiễm khuẩn chưa thành áp xe hay nhiễm khuẩn huyết.",
+ "nhieu": [
+  "Ong đốt: chú cho là nguyên nhân sốt; vết đốt đã lành, khám da chỉ để loại trừ, không dừng ở đó.",
+  "'Liều thuốc' tự mua: có kháng sinh (ciprofloxacin) làm chọn lọc vi khuẩn kháng và chlorpheniramine làm khó tiểu thêm.",
+  "Tiểu đêm 2 năm: là bệnh nền, không phải toàn bộ câu chuyện của đợt sốt.",
+  "PSA cao khi đang viêm: không phải bằng chứng ung thư.",
+  "Siêu âm qua bụng không thấy ổ không có nghĩa đã loại áp xe."
+ ],
+ "bai_hoc_bien": [
+  "Người cao tuổi đổ sốt cho chuyện vừa xảy ra (ong đốt): hỏi lại đường tiểu, đáy chậu trước khi tin.",
+  "Tự mua kháng sinh không rõ: hỏi tiệm thuốc tên thuốc; chưa biết thì coi như có thể đã dùng fluoroquinolon.",
+  "Ở xa: cho liều tiêm đầu, dặn bằng giấy, hẹn gọi, và quyết định chuyển khi còn phương tiện.",
+  "Không đỡ sau 72 giờ: rà tuân thủ, chẩn đoán, kháng thuốc, biến chứng.",
+  "Gia đình ép đi khám: hỏi điều người bệnh sợ, ở đây là ung thư và mất phiên chợ.",
+  "Tiểu thương chợ: nhịn tiểu, uống ít nước, tiếc phiên chợ: dặn dò và chuyển viện phải tính tới sạp hàng.",
+  "Không có X-quang, CT: siêu âm bụng chỉ đo được tồn lưu, ứ nước; muốn loại áp xe phải gửi đi siêu âm qua trực tràng."
+ ],
+ "diem_nho": [
+  "Nam sốt, tiểu buốt, đau tầng sinh môn: thăm trực tràng nhẹ, không xoa bóp (EAU 2026 mục 3.11.4.c).",
+  "Cấy nước tiểu trước kháng sinh; không đo PSA lúc đang viêm (EAU 2026 mục 3.11.4.h).",
+  "Đã dùng fluoroquinolon trong 6 tháng thì không dùng lại theo kinh nghiệm (EAU 2026 mục 3.7.4).",
+  "Viêm tuyến tiền liệt cấp: tối thiểu 14 ngày kháng sinh (QĐ 3931/2015), 2–4 tuần (EAU 2026), 10–14 ngày (IDSA 2025).",
+  "Không đỡ sau 48–72 giờ: tìm áp xe, bí tiểu, kháng thuốc (EAU 2026 mục 3.7.2.e, 3.11.4.h).",
+  "Kháng histamin thế hệ 1 dễ gây bí tiểu ở nam có tuyến tiền liệt to (AGS Beers 2023)."
+ ],
+ "nguon": [
+  "EAU Guidelines on Urological Infections 2026 – TL-0512 – mục 3.1.1, 3.6.3, 3.7, 3.11, Bảng 5, 6",
+  "BYT QĐ 3931/2015 – một số bệnh thận – tiết niệu – TL-0285 – bài Viêm tuyến tiền liệt cấp mục 2, 3",
+  "IDSA 2025 – cUTI, thời gian kháng sinh – TL-0518 – khuyến cáo I, II (phần Comments)",
+  "EAU male LUTS 2026 – TL-0504 – mục 5.2.1; IPSS mục 4.2.1",
+  "EAU Prostate Cancer 2026 – TL-0507 – mục 5.2.2; BYT QĐ 3130/2020 – ung thư tuyến tiền liệt – mục 2.2.3a",
+  "AGS Beers 2023 – TL-0022 – Bảng 2, 3",
+  "BYT QĐ 361/2014 – TL-0286 – Phụ lục thuốc giảm đau mục 3.1, Phụ lục NSAID",
+  "BYT QĐ 708/2015 – TL-0015 – Nhiễm khuẩn huyết, Bảng II.10; BYT QĐ 5642/2015 – TL-0038 – Bệnh sốt mò mục 3.1",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – chú thích tác dụng phụ fluoroquinolon",
+  "Không có trong tài liệu đã tải: kháng sinh kinh nghiệm riêng cho viêm tuyến tiền liệt sau khi tự dùng thuốc không rõ tên; vai trò chẹn alpha trong viêm tuyến tiền liệt cấp; liều chỉnh levofloxacin theo thận; kết cục bệnh viện là số liệu dựng cho ca."
+ ],
+ "ghi_chu_bien_tap": [
+  "25/12/2026: viết mới. Đọc EAU Urological Infections 2026 (TL-0512) mục 3.1.1, 3.6.3, 3.7, 3.11; QĐ 3931/2015 (TL-0285) bài 14; IDSA 2025 (TL-0518); Beers 2023; EAU PCa/LUTS 2026; QĐ 3130/2020.",
+  "Mâu thuẫn thời gian kháng sinh và dẫn lưu khi bí tiểu: ghi theo mục TN-0233 trong tai-lieu/mau_thuan.md.",
+  "Thiết kế: 'côn trùng đốt' → mua liều (kháng sinh + kháng histamin) → chọn lọc E. coli ESBL, khó tiểu thêm; không có chuyện quan hệ tình dục trong ca.",
+  "Phần hậu quả EAU về theo dõi/ngoại trú viết cho viêm thận–bể thận, áp dụng cho viêm tuyến tiền liệt vì EAU khuyến cáo điều trị viêm tuyến tiền liệt cấp như nhiễm khuẩn tiết niệu toàn thân (mục 3.11.5.e).",
+  "Chú ý: ảnh da HA-DA-1170 cần khai vào danh mục media (tệp TN-0235_media.json)."
+ ]
+}
