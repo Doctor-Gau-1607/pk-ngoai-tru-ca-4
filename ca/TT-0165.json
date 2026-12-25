@@ -1,0 +1,869 @@
+{
+ "ma_ca": "TT-0165",
+ "phien_ban_kho": "0.3",
+ "benh": "TT_roi_loan_hoang_so",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn hoảng sợ",
+  "chan_doan_phai_loai_tru": [
+   "Hội chứng vành cấp",
+   "Cường giáp",
+   "Loạn nhịp"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Sai lầm của người đi trước",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Xe ôm",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Ngô Thanh Sang",
+  "tuoi": 28,
+  "gioi": "Nam",
+  "nghe": "Chạy xe ôm (công nghệ và bến xe)",
+  "can_nang": 63,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi là 'anh Sang' hoặc 'em'. Sang xưng 'em', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Thật thà, nói nhanh, hơi cộc khi mệt. Đã đi ba nơi mà không hết nên nửa tin nửa ngờ, sợ bị làm lại xét nghiệm tốn tiền. Sợ nhất là đang chở khách thì lên cơn. Ít hiểu biết y khoa, gọi chung mọi viên uống giảm đau là 'thuốc đau lưng'.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: mở đầu bằng kết luận của nơi khám gần nhất ('em bị cường giáp'), muốn đổi thuốc cho nhanh; hỏi lan man thì gắt 'chỗ trước hỏi rồi'. Chịu kể kỹ khi bác sĩ công nhận cơn là có thật, hỏi từng lần khám và xin xem giấy, túi thuốc.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99470",
+   "toc": "#1f1612",
+   "kieuToc": "ngan",
+   "ao": "#3f7d4f",
+   "aoKieu": "khoac",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Hồi hộp, khó thở từng cơn; đang uống thuốc tuyến giáp mà không đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám buổi tối, kỹ thuật viên đã về: không chạy được xét nghiệm máu, không X-quang, không siêu âm; mẫu máu lấy 7 giờ 30 sáng mai, trả kết quả trong ngày, nên tối nay phải quyết định khi chưa có kết quả. Còn dùng được: ống nghe, huyết áp kế, nhiệt kế, máy đo SpO₂; điều dưỡng Linh đo được điện tim và đường huyết mao mạch."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "19 giờ 30. Anh Ngô Thanh Sang, 28 tuổi, chạy xe ôm, đến vì hay hồi hộp, khó thở từng cơn. Anh nói đang uống thuốc cường giáp do một phòng khám kê khoảng 4 tuần nay. Sinh hiệu: HA 124/78 mmHg, mạch 80 l/p, nhiệt độ 36,6 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Sang không đau ngực lúc này, sinh hiệu và điện tim bình thường, không có dấu hiệu cường giáp nặng hay suy thượng thận cấp: nhập viện không cần, người lên cơn hoảng thường không nên nhận vào giường nội trú (NICE CG113 2011, khuyến cáo 1.3.6). Anh mất thu nhập chạy xe, tốn thêm tiền và càng tin mình mắc bệnh tim hay bệnh giáp nặng, trong khi việc cần làm làm được ngoại trú.",
+    "chuyen_tuyen": "Chuyển ngay sang tim mạch hoặc nội tiết khi chưa hỏi lại từ đầu thì anh có thêm một nơi khám thứ tư, mang theo nguyên kết luận 'cường giáp' và thuốc đang uống. Nơi nhận dễ lặp lại điện tim, men tim, rồi điều trị tiếp theo nhãn cũ; anh đi lại tốn kém và mất thêm niềm tin. FT4, T3 làm được ngay tại đây sáng mai.",
+    "cap_cuu": "Gọi xe cấp cứu vì nghi hội chứng vành cấp là quá tay: anh 28 tuổi, cơn đến lúc nghỉ, gắng sức không đau, điện tim bình thường, đã làm men tim bình thường 8 tuần trước. Người có cơn hoảng chỉ cần làm xét nghiệm tối thiểu để loại trừ bệnh cấp (NICE CG113 2011, 1.3.6); thêm một đêm cấp cứu sẽ làm nỗi sợ 'sắp chết' nặng thêm."
+   },
+   "loi_mo": "Chào bác sĩ. Em bị cường giáp, uống thuốc gần tháng nay mà cơn vẫn lên, tim đập thình thịch, thở không nổi. Đi ba chỗ rồi đó, bác sĩ đổi thuốc mạnh hơn giúp em với.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "124/78",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng hai tháng rưỡi nay hay lên cơn hồi hộp, khó thở. Phòng khám tư nói bị cường giáp, uống thuốc 4 tuần mà không đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và chẩn đoán mang theo"
+    },
+    {
+     "id": "con",
+     "noi_dung": "Đang yên thì trong vài phút: tim đập dồn, thở không ra hơi, tê quanh miệng và hai bàn tay, vã mồ hôi, run, nôn nao, choáng, tưởng mình sắp chết. Nặng nhất sau 5–10 phút, lui dần trong 20–30 phút. Tim nhanh lên từ từ rồi chậm lại từ từ, không bật tắt đột ngột; không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm cơn: nhiều triệu chứng, đỉnh nhanh, tự lui"
+    },
+    {
+     "id": "bat_ngo",
+     "noi_dung": "Khoảng 3–4 cơn mỗi tuần, có cơn lúc ngồi chờ khách ở bến, có cơn đang ngủ thì bật dậy. Không do gắng sức: khuân hành lý, leo 4 tầng lầu không đau ngực, không mệt hơn trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn không báo trước, không liên quan gắng sức"
+    },
+    {
+     "id": "lo_lang",
+     "noi_dung": "Giữa các cơn lúc nào cũng canh xem tim đập thế nào, sợ cơn nữa tới, sợ đột quỵ khi đang chạy xe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo dai dẳng về cơn tiếp theo"
+    },
+    {
+     "id": "ne_tranh",
+     "noi_dung": "Bỏ chạy đêm, không nhận cuốc xa hay qua cầu lớn, không dám ăn hàng quán. Thu nhập còn chừng một nửa, đang trả góp xe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hành vi né tránh, ảnh hưởng nghề nghiệp"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Cơn đầu cách đây 10 tuần, khoảng 22 giờ, sau khi ăn tô bún ốc vỉa hè rồi chạy xe về. Không tiêu chảy, không nôn thật, không sốt; hai người bạn ăn cùng không sao. Mấy cơn sau xảy ra cả khi ăn cơm nhà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: sau ăn thức ăn đường phố (không phải ngộ độc)"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Nơi 1 (phòng mạch, 10 tuần trước): 'trúng thực, rối loạn tiêu hóa', cho men tiêu hóa, thuốc chống nôn. Nơi 2 (cấp cứu bệnh viện huyện, 8 tuần trước): điện tim, men tim, đường máu bình thường, ghi 'rối loạn thần kinh thực vật'. Nơi 3 (phòng khám tư, 4 tuần trước): mạch 104, 'theo dõi cường giáp'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba lần khám trước và kết quả đã có"
+    },
+    {
+     "id": "giay_tsh",
+     "noi_dung": "Đưa tờ xét nghiệm nơi 3: TSH 0,18 mUI/L (bình thường 0,4–4,0). Chỉ làm mỗi TSH, không có FT4, T3; bác sĩ hẹn quay lại làm thêm mà em bận chạy xe nên chưa đi. Chưa siêu âm cổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chẩn đoán cường giáp chỉ dựa trên TSH"
+    },
+    {
+     "id": "thuoc_giap",
+     "noi_dung": "Đang uống thiamazol 5 mg ngày 2 lần và propranolol 20 mg ngày 2 lần, khá đều, từ 4 tuần nay. Không sốt, không đau họng, không nổi ban, không vàng da.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang dùng thiamazol, propranolol; chưa có tác dụng phụ"
+    },
+    {
+     "id": "corticoid",
+     "noi_dung": "Thuốc đau lưng mua ở hiệu thuốc: prednisolon 5 mg sáng 1 viên, chiều 1 viên, kèm paracetamol; uống gần như mỗi ngày, khoảng 7 tuần nay (bắt đầu sau cơn đầu chừng 3 tuần). Không khai với phòng khám tư vì tưởng chỉ là thuốc đau lưng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' chỉ kể thuốc giáp. Kể ra khi bác sĩ hỏi cụ thể thuốc đau lưng/xương khớp, thuốc mua ở hiệu thuốc, corticoid, hoặc xin xem túi thuốc.",
+     "k": 1,
+     "y": "Corticoid tự mua: làm TSH thấp, nguy cơ suy thượng thận"
+    },
+    {
+     "id": "lung",
+     "noi_dung": "Đau mỏi thắt lưng sau nhiều giờ ngồi xe, nằm nghỉ đỡ; không lan xuống chân, không tê chân, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "caffein",
+     "noi_dung": "Trước uống 3 ly cà phê đá và 2 lon nước tăng lực mỗi ngày. 5 tuần nay bỏ nước tăng lực, chỉ còn 1 ly cà phê sáng mà cơn vẫn vậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Caffein không giải thích được cơn"
+    },
+    {
+     "id": "ruou_chat",
+     "noi_dung": "Hút nửa gói thuốc mỗi ngày; chừng 3 tối mỗi tuần uống 2 lon bia cho dễ ngủ, không uống tới say. Không dùng ma túy.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "giap_am",
+     "noi_dung": "Không sụt cân, không sợ nóng, không đi cầu nhiều lần, không thấy lồi mắt hay to cổ. Lúc không lên cơn tim đập bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng cường giáp giữa các cơn"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Chưa từng đau ngực khi gắng sức, chưa từng ngất. Không tăng huyết áp, không tiểu đường. Nhà không ai đột tử hay bệnh tim sớm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có nguy cơ tim mạch ngoài hút thuốc"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Bực và chán vì tiền bạc, nhưng vẫn thích đá banh cuối tuần, ăn được, không thấy mình vô dụng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Được hỏi thẳng: chưa bao giờ nghĩ đến chuyện chết hay làm hại bản thân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc an toàn: âm tính"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Đêm là khổ nhất, sợ ngủ. Bạn chạy xe chung cho mấy viên diazepam 5 mg, hai tuần nay uống 3 viên thì ngủ được. Hôm nay muốn bác sĩ kê 'thuốc ngủ loại mạnh' để đêm khỏi lên cơn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi em mong bác sĩ giúp gì nhất, hỏi kỹ giấc ngủ, hoặc hỏi có uống thuốc ngủ, thuốc người khác cho không.",
+     "k": 1,
+     "y": "Động cơ thật: xin thuốc ngủ; đang dùng diazepam không kê đơn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, ngồi không yên, BMI 22,3. Không mặt tròn, không rạn da tím, không teo yếu cơ gốc chi. Không phù, da không nóng ẩm.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không sờ thấy nhân, không âm thổi, không đau. Không hạch cổ.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Không lồi mắt, không co kéo mi, kết mạc không đỏ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p (đang uống propranolol), T1, T2 rõ, không âm thổi, không tiếng ngựa phi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "run_nghi": {
+     "a": "Không run khi đưa thẳng tay (đang uống chẹn beta nên có thể bị che).",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Phản xạ gân xương bình thường hai bên, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không to.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Co cứng nhẹ cơ cạnh sống thắt lưng, Lasègue âm tính hai bên.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 122/78, đứng 118/76 mmHg, không choáng.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tiếp xúc tốt, nói nhanh, khí sắc lo lắng. Tư duy liên tục, không hoang tưởng, không ảo giác; lo xoay quanh cơn kế tiếp và chết đột ngột. Không có ý tưởng tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 78 l/p, PR 150 ms, QRS 88 ms, không sóng delta, QTc 410 ms, không ST chênh, không đổi T, không ngoại tâm thu",
+     "n": "Loại trừ dấu thiếu máu cơ tim (ESC 2023 ACS: điện tim trong 10 phút đầu khi nghi) và tìm tiền kích thích hay bất thường khác gợi ý nhịp nhanh trên thất (ESC 2019 SVT mục 8). Điện tim ngoài cơn bình thường không loại trừ hẳn SVT."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "Mẫu 7 giờ 30 sáng mai: TSH 0,92 mUI/L (0,4–4,0) · FT4 12,1 pmol/L",
+     "n": "Trước khi gọi là cường giáp cần TSH cùng FT4 và T3 (ATA 2016, đánh giá sinh hóa); TSH thấp đơn độc còn phải loại tác động của thuốc (ATA 2016, phần cường giáp dưới lâm sàng), và glucocorticoid làm thấp TSH (USPSTF 2015). Tối nay không làm được: hẹn lấy máu sáng mai."
+    },
+    "ft3": {
+     "v": "e",
+     "r": "FT3 4,3 pmol/L (bình thường)",
+     "n": "Cường giáp nhẹ có thể chỉ tăng T3 (ATA 2016). ATA ưu tiên T3 toàn phần hơn FT3."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 6,8 G/L (trung tính 3,9) · Hb 146 g/L · TC 245 G/L",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 57,
+      "neu": 3.9,
+      "lym_pct": 32,
+      "hgb": 146,
+      "plt": 245
+     },
+     "n": "Đang uống thiamazol: kiểm bạch cầu, công thức bạch cầu vì mất bạch cầu hạt hiếm nhưng nguy hiểm (ATA 2016, mục E3; khuyến cáo 15)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 26 · ALT 30 U/L",
+     "n": "ATA 2016 khuyến cáo 15 lấy chức năng gan nền trước thuốc kháng giáp; anh đã uống 4 tuần mà chưa thử."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "6,4 mmol/L (sau ăn khoảng 2 giờ)",
+     "n": "Đang uống prednisolon 10 mg/ngày: theo dõi đường máu (QĐ 361/2014, Hướng dẫn sử dụng glucocorticoid mục 1)."
+    },
+    "trop": {
+     "v": "n",
+     "r": "(đã bình thường 8 tuần trước)",
+     "n": "Không đau ngực lúc này, điện tim bình thường, đã đo 8 tuần trước: không lặp lại (NICE CG113 2011, 1.3.6: chỉ làm tối thiểu để loại trừ bệnh cấp)."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "(chưa đo)",
+     "n": "Đang dùng liều trên sinh lý (10 mg prednisolon/ngày): trục thượng thận chắc chắn bị ức chế, chưa nên thử (ESE/ES 2024, R 2.4, R 2.7). Đo khi đã giảm về 4–6 mg."
+    },
+    "trab": {
+     "v": "a",
+     "r": "Chưa cần gửi",
+     "n": "Chỉ cần khi FT4 hoặc T3 cao, cần tìm nguyên nhân."
+    },
+    "sa_giap": {
+     "v": "n",
+     "r": "Tuyến giáp bình thường, không nhân",
+     "n": "Tuyến giáp không to, không nhân; chưa chứng minh được cường giáp."
+    },
+    "holter_ecg": {
+     "v": "a",
+     "r": "Nhịp xoang, không rối loạn nhịp đáng kể",
+     "n": "ESC 2019 SVT Bảng 7 xếp theo dõi điện tim 24 giờ là tùy chọn. Cơn của anh tăng và lui từ từ, không ngất: chưa cần; làm nếu cơn đổi kiểu."
+    },
+    "ma_tuy_nt": {
+     "v": "a",
+     "r": "Dương tính benzodiazepine; âm tính các chất khác",
+     "n": "Hỏi thẳng là đủ; khớp với diazepam anh đã uống."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ, có né tránh (chờ FT4, T3 xác nhận không cường giáp); TSH thấp đơn độc nhiều khả năng do prednisolon; đang uống thiamazol khi chưa đủ cơ sở; dùng prednisolon tự mua trên 3–4 tuần (nguy cơ suy thượng thận nếu ngưng đột ngột); đau lưng cơ học; tự dùng diazepam",
+     "ok": 1,
+     "n": "Cơn đột ngột, đỉnh trong vài phút, nhiều triệu chứng, có cơn không báo trước và cơn đêm, lo dai dẳng hàng tuần, né tránh, ảnh hưởng việc làm (ICD-11 6B01)."
+    },
+    {
+     "t": "Cường giáp (Basedow hoặc viêm giáp)",
+     "n": "Chỉ có TSH thấp, lại đang dùng corticoid; không sụt cân, không sợ nóng, giáp không to. Cần FT4, T3 (ATA 2016)."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "28 tuổi, chỉ hút thuốc, cơn lúc nghỉ, gắng sức không đau, điện tim bình thường, men tim đã bình thường."
+    },
+    {
+     "t": "Loạn nhịp (cơn nhịp nhanh trên thất)",
+     "n": "SVT có thể giả rối loạn hoảng sợ (ESC 2019 mục 8). Ở đây tim nhanh lên, chậm lại từ từ, điện tim không tiền kích thích, không ngất."
+    },
+    {
+     "t": "Ngộ độc thực phẩm, rối loạn tiêu hóa",
+     "n": "Bạn ăn cùng không sao, không tiêu chảy, cơn tái diễn suốt 10 tuần kể cả khi ăn cơm nhà."
+    },
+    {
+     "t": "Lo âu do chất hoặc thuốc (caffein, corticoid)",
+     "n": "Cơn có trước khi uống prednisolon 3 tuần; bỏ nước tăng lực 5 tuần vẫn lên cơn. Corticoid có thể làm mất ngủ thêm."
+    },
+    {
+     "t": "Rối loạn lo âu lan tỏa",
+     "n": "Lo tập trung vào cơn hoảng, không lan khắp mọi việc (ICD-11, ranh giới giữa 6B00 và 6B01)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Công nhận cơn là có thật, giải thích cơn hoảng sợ và vì sao tim, thở như vậy; nói rõ còn chờ FT4, T3; không chê các nơi khám trước",
+     "v": "c",
+     "n": "Giải thích cơ chế lo âu trước điều trị (WFSBP 2022, General principles). Nơi 3 không được biết anh uống corticoid."
+    },
+    {
+     "t": "Tạm ngưng thiamazol từ tối nay; hẹn 7 giờ 30 sáng mai lấy máu TSH, FT4, T3, công thức máu",
+     "v": "c",
+     "n": "Chưa có FT4, T3 thì chưa chẩn đoán được cường giáp (ATA 2016, đánh giá sinh hóa); không nên nhận thêm nguy cơ mất bạch cầu hạt (ATA 2016 mục E3). Nếu FT4 hoặc T3 cao thì gọi lại điều trị."
+    },
+    {
+     "t": "Giảm dần propranolol rồi ngưng, không ngưng đột ngột",
+     "v": "c",
+     "n": "Tránh ngưng chẹn beta đột ngột (AHA/ACC 2025 HA, Bảng 13). Propranolol không hiệu quả cho rối loạn hoảng sợ (WFSBP 2022 Bảng 9). Lịch 10 mg × 2 lần/ngày trong 1 tuần là lựa chọn của ca, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không ngưng prednisolon đột ngột: gộp một liều buổi sáng, giảm dần về 5 mg (8 – 7 – 6 – 5 mg, mỗi tuần một bậc, hoặc xuống thẳng 5 mg), đo cortisol 8 giờ sáng khi ở liều sinh lý",
+     "v": "c",
+     "n": "Dùng trên 3–4 tuần thì phải giảm liều (ESE/ES 2024 R 2.1, R 2.2). Cách A: bậc 2,5 mg ở 10–20 mg, 1 mg ở 5–10 mg, mỗi 1–4 tuần (ESE/ES 2024 Bảng 4). Cách B: giảm 5 mg mỗi 5–10 ngày, còn 5–7,5 mg thì có thể ngừng sau kiểm tra cortisol (QĐ 3879/2014, Suy thượng thận do dùng corticoid, mục 2.1). Cách A thận trọng hơn."
+    },
+    {
+     "t": "Khởi sertraline liều thấp 25 mg/ngày, sau 1 tuần lên 50 mg, uống hằng ngày",
+     "v": "c",
+     "n": "SSRI đầu tay (mhGAP 2023 ANX1; NICE CG113 1.3.25; WFSBP 2022 Bảng 9); cơn kéo dài hơn 2 tháng, mất nửa thu nhập: mức vừa đến nặng (NICE 1.3.12). Bắt đầu nửa liều cho người Đông Á (WFSBP 2022, Dosing)."
+    },
+    {
+     "t": "Liệu pháp nhận thức hành vi ngắn (chuyển tâm lý hoặc tự học có hướng dẫn), tập thư giãn, vận động đều",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2 (mạnh), ANX3–ANX5; NICE CG113 1.3.9, 1.3.12."
+    },
+    {
+     "t": "Dặn trước: vài ngày đầu sertraline có thể bồn chồn hơn, 2–6 tuần mới rõ tác dụng; dưới 30 tuổi nếu xuất hiện ý nghĩ tự hại thì báo ngay; tái khám sau 1 tuần",
+     "v": "c",
+     "n": "NICE CG113 1.3.23–1.3.24; 1.2.30 và mhGAP 2023 ANX1 (người dưới 30 tuổi: xem lại trong 1 tuần, theo dõi hằng tuần tháng đầu); thời gian tiềm tàng 2–6 tuần (WFSBP 2022, bảng ưu nhược điểm thuốc)."
+    },
+    {
+     "t": "Không kê thuốc ngủ benzodiazepin; ngưng uống diazepam người khác cho, nhất là khi còn chạy xe",
+     "v": "c",
+     "n": "mhGAP 2023 ANX6 (mạnh): không dùng cho rối loạn hoảng sợ; NICE CG113 1.3.20: kết quả dài hạn kém hơn. Nguy cơ khi lái xe (mhGAP ANX6, phần thực hiện). WFSBP 2022 Bảng 9 cho ghép ngắn vài tuần đầu; mhGAP chỉ cho cấp cứu lo âu nặng, tối đa 3–7 ngày."
+    },
+    {
+     "t": "Đau lưng: paracetamol, chỉnh tư thế, nghỉ xen kẽ, tập cơ lưng bụng; không mua 'thuốc đau lưng' không rõ",
+     "v": "c",
+     "n": "QĐ 361/2014, Hội chứng đau thắt lưng mục 4.2.1, 5: phác đồ đau lưng cơ học không có corticoid uống. Chọn paracetamol, tránh NSAID vì đang dùng corticoid và SSRI (nguy cơ chảy máu, mhGAP 2023 ANX1)."
+    },
+    {
+     "t": "Dặn đến ngay: đau ngực khi gắng sức, ngất, tim bật nhanh rồi dừng đột ngột; mệt lả, nôn, choáng khi đứng (thượng thận); sốt, đau họng (đã uống thiamazol)",
+     "v": "c",
+     "n": "ESC 2019 SVT mục 8 (khởi, dứt đột ngột); ESE/ES 2024 Bảng 5 và R 3.1; ATA 2016 (tác dụng phụ thuốc kháng giáp)."
+    },
+    {
+     "t": "Uống tiếp thiamazol đến khi có FT4 sáng mai rồi mới quyết",
+     "v": "a",
+     "n": "Nguy cơ thêm một đêm thấp, nhưng tối nay không có dấu hiệu nào đòi điều trị kháng giáp."
+    },
+    {
+     "t": "Thêm thuốc ức chế bơm proton trong lúc còn dùng corticoid cùng SSRI",
+     "v": "a",
+     "n": "QĐ 361/2014 nêu bảo vệ dạ dày khi prednisolon > 10 mg/ngày hoặc > 1 tháng; SSRI tăng nguy cơ chảy máu (mhGAP 2023 ANX1)."
+    },
+    {
+     "t": "Giữ chẩn đoán cường giáp, tăng liều thiamazol hoặc đổi thuốc kháng giáp mạnh hơn",
+     "v": "w",
+     "n": "Neo vào chẩn đoán cũ: chưa có FT4, T3; tăng độc tính mà cơn không hết."
+    },
+    {
+     "t": "Kê diazepam hoặc alprazolam uống mỗi tối cho khỏi lên cơn",
+     "v": "w",
+     "n": "Trái mhGAP 2023 ANX6 và NICE CG113 1.3.20; lệ thuộc, buồn ngủ khi chạy xe."
+    },
+    {
+     "t": "Kê hydroxyzin hoặc thuốc kháng histamin an thần để dễ ngủ",
+     "v": "w",
+     "n": "NICE CG113 1.3.21: không kê cho rối loạn hoảng sợ (QĐ 2058/2020 chỉ nêu hydroxyzin cho lo âu lan tỏa)."
+    },
+    {
+     "t": "Truyền dịch, tiêm canxi, vitamin cho lại sức",
+     "v": "w",
+     "n": "Không có chỉ định trong tài liệu đã tải cho rối loạn hoảng sợ; củng cố niềm tin mình bệnh thể chất."
+    },
+    {
+     "t": "Ngưng ngay prednisolon từ tối nay",
+     "v": "h",
+     "n": "Đã dùng khoảng 7 tuần: ngưng đột ngột có thể gây suy thượng thận (ESE/ES 2024 R 2.1, R 2.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ (F41.0; ICD-11 6B01), kèm né tránh, mức vừa đến nặng",
+     "Cường giáp chưa được chứng minh: TSH thấp đơn độc, nhiều khả năng do corticoid; chờ FT4, T3",
+     "Đã dùng prednisolon tự mua khoảng 7 tuần: nguy cơ suy thượng thận do glucocorticoid",
+     "Không phải hội chứng vành cấp; chưa có bằng chứng loạn nhịp",
+     "Đau thắt lưng cơ học; tự dùng diazepam"
+    ],
+    "phan_tich_chan_doan": [
+     "Xây lại bệnh sử như chưa ai khám: cơn đỉnh trong vài phút với tim đập dồn, khó thở, tê, vã mồ hôi, run, sợ chết; có cơn không báo trước và cơn đêm; lo dai dẳng; bỏ chạy đêm, cuốc xa (ICD-11 6B01).",
+     "ICD-11 6B01 còn đòi loại trừ bệnh nội khoa và tác động của chất, thuốc: đó là lý do phải đóng hồ sơ cường giáp bằng FT4, T3 và hỏi corticoid, caffein, thuốc an thần. QĐ 2058/2020 không có bài riêng cho rối loạn hoảng sợ; bài rối loạn lo âu thực tổn nêu nhiễm độc giáp phải loại.",
+     "TSH 0,18 không đủ: chẩn đoán chính xác hơn khi có cả TSH, FT4, T3 (ATA 2016); TSH bị glucocorticoid làm thấp (USPSTF 2015). Anh uống prednisolon 10 mg/ngày khoảng 3 tuần trước khi thử máu.",
+     "Hội chứng vành cấp: điện tim bình thường, đã có men tim bình thường, không đau gắng sức. Thang HEART cần troponin mới đủ; bốn phần còn lại thấp (tuổi ≤ 45, điện tim bình thường, bệnh sử ít gợi ý, một yếu tố nguy cơ là hút thuốc; Six 2008), cộng men tim bình thường trước đó.",
+     "Loạn nhịp: cơn nhịp nhanh vào lại thường khởi và dứt đột ngột, đều; SVT có thể bị nhầm thành rối loạn hoảng sợ (ESC 2019 mục 8). Ghi điện tim trong cơn nếu được.",
+     "Bữa bún ốc chỉ là hoàn cảnh cơn đầu. Sau đó anh né ăn hàng quán: sự né tránh chứ không phải thức ăn mới là vấn đề (ICD-11 6B01, đặc điểm thêm)."
+    ],
+    "phan_tich_xu_tri": [
+     "Mỗi nơi khám trước xử trí một mảnh: tiêu hóa, thần kinh thực vật, rồi cường giáp. Bẫy là đi tiếp theo nhãn mới nhất (đổi, tăng thuốc giáp).",
+     "Việc an toàn tối nay: ngưng thiamazol, giảm dần propranolol, KHÔNG ngưng prednisolon đột ngột, hẹn máu sáng mai.",
+     "Corticoid giảm theo một trong hai cách: ESE/ES 2024 Bảng 4 (chậm hơn, thận trọng hơn) hoặc QĐ 3879/2014 mục 2.1 (5 mg mỗi 5–10 ngày); cortisol 8 giờ sáng đo sau khi ngưng liều 24 giờ (ESE/ES 2024 R 2.7).",
+     "Điều trị chính: SSRI cộng CBT ngắn (mhGAP 2023 ANX1, ANX2). Canada 2014 cho phối hợp hơn đơn trị; WFSBP 2022 Bảng 9 cho rằng thêm CBT vào thuốc không hơn thuốc đơn thuần nhưng phối hợp hơn CBT đơn thuần.",
+     "Yêu cầu thuốc ngủ: nói thật vì sao không kê, đưa phương án thay: điều trị cơn thì đêm sẽ ngủ được; giờ ngủ cố định, bớt bia, bớt cà phê.",
+     "Cho về vì không đau ngực, không ý tưởng tự hại, sinh hiệu ổn (NICE CG113 1.3.6: người lên cơn hoảng thường không nhập viện)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertraline",
+      "ham_luong": "50 mg",
+      "lieu": "25 mg (nửa viên) × 1 lần/ngày trong 7 ngày, sau đó 50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, sau ăn, mỗi ngày (không uống 'khi cần')",
+      "so_ngay": "Cấp đủ đến lần tái khám; nếu đáp ứng dùng tiếp ít nhất 6 tháng (NICE, mhGAP) hoặc 6–12 tháng sau thuyên giảm (WFSBP), 12–24 tháng (Canada 2014)",
+      "ghi_chu": "Khoảng liều 50–200 mg, người Đông Á khởi nửa liều (WFSBP 2022 Bảng 7, Dosing); NICE CG113 1.3.27. Buổi sáng là lựa chọn của ca."
+     },
+     {
+      "thuoc": "Prednisolon (giảm liều, không kê thêm để trị đau)",
+      "ham_luong": "5 mg và 1 mg",
+      "lieu": "Gộp 1 lần/ngày: tuần 1 8 mg, tuần 2 7 mg, tuần 3 6 mg, từ tuần 4 5 mg (hoặc xuống thẳng 5 mg theo QĐ 3879)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Đến khi đánh giá trục thượng thận",
+      "ghi_chu": "ESE/ES 2024 R 2.2, Bảng 4 (bậc tối đa 2,5 mg ở trên 10 mg, 1 mg ở 5–10 mg); QĐ 3879/2014 mục 2.1. Không uống buổi tối (ESE/ES 2024, sau R 2.5)."
+     },
+     {
+      "thuoc": "Propranolol (đang dùng, giảm để ngưng)",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "7 ngày rồi ngưng nếu FT4, T3 bình thường",
+      "ghi_chu": "AHA/ACC 2025 Bảng 13 (không ngưng đột ngột); lịch giảm cụ thể không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1–2 viên × tối đa 3 lần/ngày (không quá 6 viên)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, khi đau lưng",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, đau thắt lưng mục 4.2.1 (0,5 g × 4–6 viên/24 giờ, chia 3 lần). Bỏ gói paracetamol cũ để khỏi trùng."
+     }
+    ],
+    "dan_do": [
+     "Ngưng thiamazol từ tối nay; 7 giờ 30 sáng mai lấy máu. Phòng khám gọi ngay nếu FT4 hoặc T3 cao (ATA 2016, đánh giá sinh hóa).",
+     "Đừng tự ngưng prednisolon. Khi sốt, chấn thương, nôn nhiều phải đi khám và báo đang giảm corticoid, có thể cần tăng liều tạm (ESE/ES 2024 R 3.1).",
+     "Khi lên cơn: dừng xe vào lề, ngồi, thở chậm, nhắc mình cơn sẽ qua; không tự uống thuốc ngủ của người khác.",
+     "Đến ngay nếu đau ngực khi gắng sức, ngất, tim bật nhanh rồi tắt đột ngột, mệt lả, choáng khi đứng, sốt đau họng, hoặc có ý nghĩ tự hại.",
+     "Tái khám sau 1 tuần (NICE CG113 1.2.30; mhGAP 2023 ANX1); mang theo mọi thuốc đang có."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "4 tuần sau, 19 giờ. Kết quả sáng hôm sau lần đầu: TSH 0,92 mUI/L, FT4 12,1 pmol/L, FT3 4,3 pmol/L, công thức máu, men gan bình thường. Đã ngưng thiamazol, propranolol; tái khám tuần 1 ổn định, không ý nghĩ tự hại. Được kê sertraline, hướng dẫn giảm prednisolon. Nay anh đến vì cơn vẫn còn. Sinh hiệu: HA 122/76 mmHg, mạch 82 l/p, nhiệt độ 36,5 °C, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chuyên khoa với ghi chú 'kháng trị' khi chưa hỏi anh uống thuốc ra sao thì nơi nhận dễ đổi thuốc hoặc thêm thuốc trên nền chưa thử đủ. NICE CG113 2011 (1.3.35) đặt chuyển tuyến sau khi đã có hai can thiệp mà còn triệu chứng đáng kể; anh chờ lịch, mất thêm ngày chạy xe và thấy mình lại bị đẩy đi.",
+    "nhap_vien": "Không có ý nghĩ tự hại, không loạn thần, không dấu suy thượng thận cấp: nhập viện không giúp cơn hết nhanh hơn, người lên cơn hoảng thường không nên nhận nội trú (NICE CG113 2011, 1.3.6). Anh mất thu nhập đang cần để trả góp xe và càng tin mình bệnh nặng không chữa nổi.",
+    "cap_cuu": "Cơn hiện tại giống hệt trước, lúc khám sinh hiệu ổn, gắng sức không đau ngực: chuyển cấp cứu chỉ lặp lại vòng 'cấp cứu, làm xét nghiệm, cho về' mà anh đã trải qua. Điều đó củng cố hành vi tìm bảo đảm và nỗi sợ chết đột ngột, không sửa được lý do thuốc chưa có tác dụng."
+   },
+   "loi_mo": "Bác sĩ ơi, máu nói em không bị tuyến giáp, vậy sao cơn vẫn y chang? Chắc thuốc này không hợp em. Đổi thuốc khác, không thì cho em thuốc ngủ đi.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "122/76",
+    "nhiet": "36,5",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "con_l2",
+     "noi_dung": "Vẫn khoảng 3 cơn mỗi tuần, kiểu y như cũ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ"
+    },
+    {
+     "id": "sertraline",
+     "noi_dung": "Uống nửa viên đủ tuần đầu, lên 1 viên được 2 ngày thì thấy bồn chồn, buồn nôn nên từ đó chỉ uống 1 viên vào hôm nào thấy sắp lên cơn, như thuốc ngủ. Thuốc còn lại quá nửa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc không' thì đáp 'có uống'. Kể thật khi bác sĩ hỏi uống mấy viên mỗi ngày, lúc nào, có ngày nào không uống, hoặc xin đếm thuốc còn lại, và không trách.",
+     "k": 1,
+     "y": "Không tuân thủ: uống SSRI khi cần"
+    },
+    {
+     "id": "diazepam_l2",
+     "noi_dung": "Bạn lại cho 5 viên diazepam, đã uống 3; một sáng chạy xe còn lơ mơ, suýt quẹt người ta.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi thẳng có uống thuốc ngủ hay thuốc người khác cho nữa không, hoặc hỏi đêm ngủ bằng cách nào.",
+     "k": 1,
+     "y": "Lại dùng diazepam; nguy cơ tai nạn"
+    },
+    {
+     "id": "cbt",
+     "noi_dung": "Đọc tờ tự học được 2 trang rồi bỏ vì không biết làm; chưa đi gặp tâm lý vì sợ tốn tiền, sợ bạn bè nói bị 'khùng'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa được làm liệu pháp tâm lý"
+    },
+    {
+     "id": "pred",
+     "noi_dung": "Giảm đúng lịch: 8, 7, 6 mg mỗi nấc một tuần, rồi 5 mg buổi sáng tuần này. Mỏi người, nhức cơ khớp nhẹ, sáng hơi mệt. Không mua thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang ở liều sinh lý, triệu chứng nhẹ kiểu cai corticoid"
+    },
+    {
+     "id": "suy_tt_am",
+     "noi_dung": "Không nôn, không đau bụng, không choáng khi đứng, không sụt cân, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu suy thượng thận"
+    },
+    {
+     "id": "ne_tranh_l2",
+     "noi_dung": "Vẫn chưa chạy đêm. Một lần lên cơn giữa đường đã tấp vào lề ngồi chờ cho qua, không đi cấp cứu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "caffein_l2",
+     "noi_dung": "Tuần qua thức khuya nên uống lại 2 lon nước tăng lực mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Caffein tăng lại"
+    },
+    {
+     "id": "tim_am_l2",
+     "noi_dung": "Không đau ngực khi gắng sức, không ngất, không có cơn tim bật tắt đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không xuất hiện dấu hiệu tim mạch mới"
+    },
+    {
+     "id": "an_toan_l2",
+     "noi_dung": "Không có ý nghĩ tự hại; nản nhưng còn muốn chữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc an toàn lại: âm tính"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cân 63 kg, không đổi. Không mặt tròn, không sạm da, không mất nước.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 122/76, đứng 118/74 mmHg, mạch không tăng đáng kể, không choáng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Nản, bực, lo cơn kế tiếp. Không hoang tưởng, không ảo giác, không ý tưởng tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "cortisol_sang": {
+     "v": "a",
+     "r": "Mẫu 8 giờ sáng mai, sau khi ngưng prednisolon 24 giờ: 240 nmol/L (8,7 µg/dL)",
+     "n": "Hợp lý khi đã ở liều sinh lý (ESE/ES 2024 R 2.6, R 2.7). 150–300 nmol/L: giữ liều sinh lý, đo lại sau vài tuần đến vài tháng; QĐ 3879/2014: 3–20 µg/dL làm nghiệm pháp kích thích hoặc giảm tiếp."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,4 mUI/L · FT4 13,5 pmol/L",
+     "n": "Hợp lý nhưng không bắt buộc: lần đo trước là khi vừa ngưng thiamazol. TSH lúc đó bình thường đã đi ngược cường giáp, vì TSH còn bị ức chế nhiều tháng sau khi bắt đầu điều trị (ATA 2016). Mốc kiểm lại không có trong tài liệu đã tải."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang đều 82 l/p, không bất thường",
+     "n": "Cơn không đổi kiểu, điện tim 4 tuần trước bình thường."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,2 mmol/L",
+     "n": "Kiểm khi mệt đang giảm corticoid cũng hợp lý: hạ đường huyết có thể gặp ở suy thượng thận (ESE/ES 2024 Bảng 5)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn hoảng sợ chưa đáp ứng vì sertraline uống ngắt quãng, chưa làm CBT, còn tự dùng diazepam và nước tăng lực; đang giảm prednisolon ở liều sinh lý, chưa có dấu suy thượng thận; cường giáp đã loại",
+     "ok": 1,
+     "n": "Chạy lại quy trình thất bại: chẩn đoán vẫn khớp, vấn đề ở thuốc chưa được dùng đúng."
+    },
+    {
+     "t": "Rối loạn hoảng sợ kháng thuốc, cần đổi thuốc",
+     "n": "Chưa uống đều đủ thời gian; NICE CG113 1.3.28 xét đổi khi không cải thiện sau đợt 12 tuần."
+    },
+    {
+     "t": "Cường giáp bị bỏ sót",
+     "n": "TSH, FT4, FT3 bình thường dù đo khi vừa ngưng thiamazol; cường giáp thật thì TSH thường còn bị ức chế nhiều tháng sau khi bắt đầu thuốc (ATA 2016)."
+    },
+    {
+     "t": "Suy thượng thận do giảm corticoid",
+     "n": "Mỏi, nhức cơ khớp hợp hội chứng cai glucocorticoid hơn (ESE/ES 2024 Bảng 5); không tụt huyết áp, không nôn, không sụt cân. Vẫn phải canh."
+    },
+    {
+     "t": "Loạn nhịp",
+     "n": "Không cơn khởi, dứt đột ngột, không ngất, điện tim trước bình thường."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Không đau ngực gắng sức, cơn không đổi kiểu."
+    },
+    {
+     "t": "Giai đoạn trầm cảm",
+     "n": "Nản vì chưa khỏi nhưng còn hứng thú, không ý tưởng tự hại; theo dõi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không trách; giải thích sertraline phải uống mỗi ngày, không phải thuốc cắt cơn, vài ngày đầu khó chịu là thường gặp; giữ nguyên chẩn đoán, chưa đổi thuốc",
+     "v": "c",
+     "n": "Uống đúng như kê (NICE CG113 1.3.29); tác dụng phụ đầu đợt gồm lo tăng thoáng qua (1.3.23); tiềm tàng 2–6 tuần (WFSBP 2022)."
+    },
+    {
+     "t": "Uống lại sertraline 25 mg mỗi sáng 1–2 tuần rồi 50 mg mỗi ngày",
+     "v": "c",
+     "n": "Khởi thấp, tăng chậm (NICE CG113 1.3.27; WFSBP 2022 Dosing)."
+    },
+    {
+     "t": "Sắp xếp CBT thật sự: hẹn người làm tâm lý hoặc tự học có người hướng dẫn, có bài tập tiếp xúc với cảm giác cơ thể và tình huống đang né",
+     "v": "c",
+     "n": "mhGAP 2023 ANX2, ANX3; WFSBP 2022 (CBT, tiếp xúc cảm giác nội thể); NICE CG113 1.3.12–1.3.18."
+    },
+    {
+     "t": "Ngưng hẳn diazepam, trả lại thuốc cho bạn; không chạy xe khi còn buồn ngủ; bỏ nước tăng lực",
+     "v": "c",
+     "n": "mhGAP 2023 ANX6; NICE CG113 1.3.20; caffein phải được loại khi chẩn đoán (ICD-11 6B01)."
+    },
+    {
+     "t": "Giữ prednisolon 5 mg sáng, hẹn cortisol 8 giờ sau ngưng liều 24 giờ, hoặc giảm tiếp chậm có theo dõi lâm sàng",
+     "v": "c",
+     "n": "ESE/ES 2024 R 2.6 (hai cách đều được), R 2.7; QĐ 3879/2014 cũng đo cortisol ở liều sinh lý."
+    },
+    {
+     "t": "Nhắc dấu hiệu suy thượng thận và việc cần bổ sung corticoid khi ốm, chấn thương (kể cả té xe)",
+     "v": "c",
+     "n": "ESE/ES 2024 R 3.1, Bảng 5; QĐ 3879/2014 dặn bù corticoid khi bệnh, chấn thương trong 1 năm sau ngừng."
+    },
+    {
+     "t": "Hẹn tái khám 2 tuần, rồi tuần 6 và 12 sau khi uống lại thuốc",
+     "v": "c",
+     "n": "NICE CG113 1.3.41 (2 tuần, 4, 6, 12 tuần), 1.3.42 (đánh giá ở tuần 12); mhGAP ANX1: xem lại đều trong 3 tháng đầu."
+    },
+    {
+     "t": "Đổi ngay sang SSRI khác (ví dụ escitalopram)",
+     "v": "a",
+     "n": "Được cân nhắc nếu không dung nạp dù đã khởi thấp; chưa phải vì thất bại điều trị (NICE CG113 1.3.28)."
+    },
+    {
+     "t": "Chuyển chuyên khoa tâm thần ngay",
+     "v": "a",
+     "n": "NICE CG113 1.3.35: chuyển khi đã hai can thiệp mà còn triệu chứng đáng kể; ở đây cả hai chưa được làm đúng."
+    },
+    {
+     "t": "Kiểm lại TSH, FT4 sáng mai, cùng lần lấy máu cortisol",
+     "v": "a",
+     "n": "Hợp lý vì lần đo trước khi vừa ngưng thiamazol; đừng để việc này thay cho sửa điều trị."
+    },
+    {
+     "t": "Tăng sertraline lên 100 mg vì 'không đỡ'",
+     "v": "w",
+     "n": "Liều đang kê chưa được uống đều; tăng khi liều thấp, trung bình đã thất bại (WFSBP 2022, Dosing)."
+    },
+    {
+     "t": "Kê diazepam uống khi lên cơn",
+     "v": "w",
+     "n": "mhGAP 2023 ANX6, NICE CG113 1.3.20; anh đã suýt tai nạn."
+    },
+    {
+     "t": "Quay lại hướng cường giáp và kê lại thiamazol",
+     "v": "w",
+     "n": "Xét nghiệm đã loại; neo trở lại chẩn đoán cũ."
+    },
+    {
+     "t": "Ngưng hẳn prednisolon ngay hôm nay mà không đánh giá",
+     "v": "h",
+     "n": "Chưa chứng minh trục thượng thận hồi phục (ESE/ES 2024 R 2.6, R 2.7, R 3.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn hoảng sợ chưa đáp ứng do không tuân thủ (SSRI uống khi cần), chưa làm CBT",
+     "Tự dùng diazepam, có nguy cơ tai nạn khi chạy xe; nước tăng lực dùng lại",
+     "Đang giảm prednisolon, ở liều sinh lý; chưa có suy thượng thận rõ",
+     "Cường giáp đã loại trừ"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ thì hỏi lần lượt: sai chẩn đoán, sai thuốc, không tuân thủ, biến chứng, bệnh kèm. Ở đây là không tuân thủ: anh hiểu sertraline như thuốc ngủ.",
+     "Cơn không đổi kiểu, khám tim, huyết áp tư thế bình thường: chưa có lý do mở lại hồ sơ tim hay giáp.",
+     "Mỏi, nhức khi giảm corticoid: hội chứng cai và suy thượng thận chồng lấp, không phân biệt chắc bằng lâm sàng (ESE/ES 2024 Bảng 5), nên vẫn dặn và kiểm cortisol."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa đúng chỗ hỏng trước khi đổi thuốc: uống hằng ngày, khởi lại liều thấp, hẹn gần.",
+     "CBT không phải tờ giấy phát tay: cần người hướng dẫn và lịch cụ thể (NICE CG113 1.3.14–1.3.18: CBT do người được đào tạo, 7–14 giờ, hằng tuần, xong trong 4 tháng).",
+     "Cortisol: nếu sáng mai ra 240 nmol/L (8,7 µg/dL, vùng giữa) thì ESE/ES 2024 giữ liều sinh lý, đo lại sau; QĐ 3879/2014 gợi ý nghiệm pháp kích thích hoặc giảm tiếp.",
+     "Báo trước: khỏi chậm hơn dự kiến không có nghĩa là chẩn đoán sai. Đánh giá lại ở tuần 12 của đợt uống đều (NICE CG113 1.3.42)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Sertraline",
+      "ham_luong": "50 mg",
+      "lieu": "25 mg/ngày trong 1–2 tuần, rồi 50 mg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng sau ăn, mỗi ngày",
+      "so_ngay": "Đến tái khám; duy trì ít nhất 6 tháng (NICE, mhGAP) hoặc 6–12 tháng (WFSBP), 12–24 tháng (Canada 2014) rồi giảm dần",
+      "ghi_chu": "NICE CG113 1.3.27, 1.3.30; WFSBP 2022 Bảng 7. Không tự ngưng đột ngột."
+     },
+     {
+      "thuoc": "Prednisolon (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "Giữ 5 mg/ngày (nghỉ 24 giờ trước khi lấy máu cortisol)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Đến khi có kết quả và hẹn lại",
+      "ghi_chu": "ESE/ES 2024 R 2.6, R 2.7."
+     }
+    ],
+    "dan_do": [
+     "Uống sertraline mỗi sáng kể cả ngày không lên cơn; đánh dấu lịch, mang vỉ thuốc đi tái khám.",
+     "Không uống diazepam, không nước tăng lực; buồn ngủ thì không chạy xe.",
+     "Tập thở chậm, đi bộ hoặc đá banh đều; tập quay lại từng bước các cuốc đang né theo bài CBT.",
+     "Sốt, chấn thương, té xe, nôn: đi khám ngay, báo đang giảm corticoid (ESE/ES 2024 R 3.1).",
+     "Khám ngay khi có ý nghĩ tự hại, ngất, đau ngực gắng sức. Hẹn lại 2 tuần (NICE CG113 1.3.41)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Sang uống đều và bắt đầu CBT từ tuần thứ 7 (kể từ lần khám đầu). Cơn thưa còn khoảng 1 lần/tuần ở tuần 14, chậm hơn mong đợi; sertraline được tăng lên 100 mg vì đáp ứng một phần sau đợt uống đều (WFSBP 2022). Cortisol đo lại sau 3 tháng hồi phục và ngưng được prednisolon. Đến tháng thứ 6 anh hết cơn, chạy đêm lại, không dùng diazepam, không thuốc giáp.",
+ "nhieu": [
+  "Bữa bún ốc vỉa hè: hoàn cảnh của cơn đầu, không phải ngộ độc.",
+  "TSH 0,18: kết quả thật nhưng bị corticoid chi phối, không đủ chẩn đoán cường giáp.",
+  "Đau lưng: cơ học, chỉ quan trọng vì là lý do dùng prednisolon.",
+  "Caffein và nước tăng lực: làm nặng thêm nhưng không giải thích được cơn."
+ ],
+ "bai_hoc_bien": [
+  "Sai lầm của người đi trước: 'theo dõi cường giáp' dần thành 'bị cường giáp' (neo và quán tính chẩn đoán). Gỡ bằng cách xem lại dữ liệu gốc: đã đo gì, đo lúc đang uống gì. Đồng nghiệp quyết định với thông tin họ có; anh Sang không khai corticoid và không quay lại làm FT4.",
+  "Ba nơi khám: đừng lặp lại men tim, điện tim nhiều lần; xin xem giấy, làm đúng xét nghiệm còn thiếu.",
+  "Corticoid tự mua hay bị giấu dưới tên 'thuốc đau lưng': hỏi theo công dụng, xem túi thuốc.",
+  "Ngoài giờ: quyết định theo lâm sàng và điện tim, ngưng cái có nguy cơ, giữ cái không được ngưng đột ngột, hẹn máu sáng mai.",
+  "Khỏi chậm hơn dự kiến: hỏi tuân thủ trước khi đổi chẩn đoán hay đổi thuốc."
+ ],
+ "diem_nho": [
+  "Rối loạn hoảng sợ (ICD-11 6B01): cơn hoảng tái diễn, có cơn không báo trước, lo hoặc né tránh nhiều tuần, không do bệnh khác hay chất, thuốc.",
+  "TSH thấp đơn độc chưa phải cường giáp: cần FT4, T3; glucocorticoid làm thấp TSH (ATA 2016; USPSTF 2015).",
+  "Dùng glucocorticoid trên 3–4 tuần: không ngưng đột ngột, giảm dần (ESE/ES 2024 R 2.1, R 2.2).",
+  "Rối loạn hoảng sợ: SSRI và CBT; không benzodiazepin kéo dài (mhGAP 2023 ANX1, ANX2, ANX6; NICE CG113 1.3.20).",
+  "Chẹn beta không ngưng đột ngột (AHA/ACC 2025 Bảng 13); propranolol không trị được rối loạn hoảng sợ (WFSBP 2022)."
+ ],
+ "nguon": [
+  "WHO mhGAP guideline 2023 (TL-0573): ANX1–ANX6.",
+  "NICE CG113 2011 (TL-0598): 1.2.30, 1.3.6, 1.3.9, 1.3.12–1.3.44.",
+  "WFSBP 2022, lo âu (TL-0587): General principles, Bảng 7, Dosing, Bảng 9.",
+  "Canada 2014 (TL-0596): rối loạn hoảng sợ.",
+  "ICD-11 CDDR 2024 (TL-0571): 6B01.",
+  "BYT QĐ 2058/QĐ-BYT 2020: rối loạn lo âu thực tổn; không có bài riêng cho rối loạn hoảng sợ.",
+  "ATA 2016 cường giáp (TL-0324): đánh giá sinh hóa, khuyến cáo 15, mục E3, khuyến cáo 75–77.",
+  "USPSTF 2015, tầm soát rối loạn chức năng giáp (TL-0697).",
+  "ESE/Endocrine Society 2024, suy thượng thận do glucocorticoid (TL-0063): R 2.1–2.7, R 3.1, Bảng 4, 5.",
+  "BYT QĐ 3879/QĐ-BYT 2014 (TL-0039): Suy thượng thận do dùng corticoid.",
+  "BYT QĐ 361/QĐ-BYT 2014 (TL-0286): Hội chứng đau thắt lưng; Hướng dẫn sử dụng glucocorticoid.",
+  "ESC 2019 SVT (TL-0687): mục 8, Bảng 7.",
+  "ESC 2023 ACS (TL-0069): đánh giá ban đầu.",
+  "Six AJ và cs., HEART score (TL-0110).",
+  "AHA/ACC 2025 tăng huyết áp (TL-0297): Bảng 13."
+ ],
+ "phien_ban_ca": "1 (2026-12-25)",
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Mức benzodiazepin, SSRI cộng CBT, thời gian duy trì SSRI, lịch giảm prednisolon, ngưỡng cortisol: theo các mục đã có trong sổ mâu thuẫn (TT-0177, TT-0176, TT-0192, MT-1038, NT-0103), ghi cả hai cách.",
+  "Không có trong tài liệu đã tải: lịch giảm propranolol, giờ uống sertraline, mốc kiểm lại TSH sau ngưng thiamazol khi chưa từng chứng minh cường giáp, bài riêng của Bộ Y tế cho rối loạn hoảng sợ.",
+  "QĐ 361/2014 có nêu benzodiazepin cho mất ngủ khi dùng glucocorticoid: khác bối cảnh, không áp cho người rối loạn hoảng sợ đang chạy xe."
+ ]
+}
