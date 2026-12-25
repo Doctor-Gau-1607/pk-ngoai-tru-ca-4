@@ -1,0 +1,610 @@
+{
+ "ma_ca": "TN-0410",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-26)",
+ "benh": "TN_viem_mao_tinh",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Viêm mào tinh - tinh hoàn",
+  "chan_doan_phai_loai_tru": [
+   "Xoắn tinh hoàn",
+   "U tinh hoàn"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Công nhân thủy sản",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát"
+ },
+ "benh_nhan": {
+  "ten": "Lê Đình Vượng",
+  "tuoi": 46,
+  "gioi": "Nam",
+  "nghe": "Công nhân khâu cấp đông, xưởng chế biến tôm (ca ngày và đêm luân phiên)",
+  "can_nang": 63,
+  "chieu_cao": 166,
+  "xung_ho": "Bác sĩ gọi là 'anh Vượng' hoặc 'anh'. Anh tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Ít lời, lì, quen chịu lạnh chịu mỏi, coi đau là chuyện thường. Tính tiền kỹ vì nuôi hai con đang học. Nói thẳng, được giải thích rõ và không bị ép thì nghe.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi cảm giác ('đau không', 'sốt không') thì anh gạt đi: 'sơ sơ', 'không, lạnh thôi'. Chỉ lộ mức độ thật khi hỏi việc làm được hay không, đêm ngủ thế nào, có ớn lạnh run phải đắp chăn không. Không tự kể thuốc gói.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b9855e",
+   "toc": "#1f1a17",
+   "kieuToc": "ngan",
+   "ao": "#3e5c76",
+   "aoKieu": "khoac",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Tức đau bìu trái bốn ngày",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 46 tuổi, công nhân khâu cấp đông xưởng chế biến tôm, đi một mình, mặc áo khoác dày, bước chậm, hai chân hơi dạng. Khai tức đau bìu trái bốn ngày, sau đợt gió mùa. Sinh hiệu: mạch 94 l/p, HA 134/84 mmHg, nhiệt độ 37,9 °C, nhịp thở 18 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Giữ anh Vượng nằm theo dõi vài giờ rồi mới quyết thì không thêm được gì: hỏi, khám và que thử đã đủ để điều trị, kháng sinh phải cho ngay (CDC STI 2021 tr. 99). Anh đang sốt ruột vì ca tối, dễ bỏ về trước khi nhận thuốc và lời dặn. Việc cần làm là uống liều đầu, về nghỉ và hẹn lại 48–72 giờ (CDC STI 2021 tr. 100).",
+    "nhap_vien": "Anh tỉnh, uống được, huyết động ổn, sốt 37,9 °C, khám không có dấu áp xe hay nhiễm khuẩn toàn thân: đa số viêm mào tinh điều trị ngoại trú (CDC STI 2021 tr. 99). Nằm viện, anh mất công, mất chuyên cần, lại bị mời lấy máu nhiều lần là điều anh đang sợ, dễ trốn về khi mới được vài liều thuốc. Nhập viện dành cho đau dữ dội, sốt, áp xe, bệnh toàn thân hoặc không dùng được thuốc (EAU Urological Infections 2026 mục 3.12.3; CDC STI 2021 tr. 99).",
+    "chuyen_tuyen": "Chuyển khoa tiết niệu ngay khi hỏi và khám không gợi xoắn hay u thì anh phải đi xa, tốn tiền, chờ đợi, liều kháng sinh đầu bị lùi. Anh vốn ngại tốn kém, nhiều khả năng cầm giấy rồi không đi và uống tiếp thuốc gói. Chuyển gấp là cho bìu đau đột ngột nghi xoắn (EAU Urological Infections 2026 Hình 2); chuyển sau là cho ca không đỡ hoặc còn khối sau đợt thuốc (CDC STI 2021 tr. 100).",
+    "cap_cuu": "Gọi xe đưa đi cấp cứu vì sợ xoắn tinh hoàn là quá tay: đau tăng từ từ bốn ngày, không nôn, tinh hoàn trục dọc, phản xạ da bìu còn, nâng bìu đỡ đau (EAU Paediatric Urology 2026 mục 8.2). Anh tốn tiền xe, mất cả đêm chờ, có thể bị làm thêm thủ thuật không cần và mất lòng tin vào phòng khám. Nếu đau đột ngột dữ dội thì ngược lại, không được giữ lại một phút (EAU Urological Infections 2026 Hình 2)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi bị tức tức ở bên dưới mấy bữa nay, chắc lạnh quá nó vậy. Đau sơ sơ thôi, bác sĩ coi cho cái để tôi còn đi ca.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "134/84",
+    "nhiet": "37,9",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tức tức bên bìu trái mấy bữa nay, từ hồi trở gió mùa. Chắc là bị lạnh ngấm vào thôi, đau sơ sơ, chịu được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Lý do khám; tự giảm nhẹ mức độ"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Bốn hôm trước, giữa ca đêm, tôi thấy ê ẩm ở bìu trái, phía dưới đằng sau. Qua hôm sau mới sưng, đau tăng từ từ. Không có lúc nào đau nhói bất thần, không đang ngủ mà bật dậy vì đau, không buồn nôn, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát từ từ, không nôn (không giống xoắn tinh hoàn)"
+    },
+    {
+     "id": "con_truoc",
+     "noi_dung": "Trước giờ tôi chưa bị cơn đau bìu nào đau rồi tự hết. Không bị đá, va đập hay vật gì đè vào chỗ đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có cơn đau tự hết trước đó (xoắn từng lúc), không chấn thương"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Chiều qua tôi phải xin tổ trưởng về sớm vì đứng không nổi hết ca. Đi phải dạng chân, mặc quần bảo hộ chật là không chịu được. Đêm phải kê cái khăn dưới bìu mới chợp mắt được.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'đau nhiều không, mấy điểm' thì chỉ đáp 'sơ sơ'. Kể ra khi hỏi việc cụ thể: có làm hết ca không, đi đứng, ngồi, mặc quần, ngủ ra sao.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Mức độ thật qua chức năng: bỏ ca, đi dạng chân, mất ngủ"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Hai đêm nay tôi ớn lạnh run người, đắp hai cái chăn mới đỡ, gần sáng thì vã mồ hôi ướt áo. Không đo nhiệt độ. Tôi tưởng do đứng phòng cấp đông về nó ngấm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có sốt không' thì đáp 'không, lạnh thôi'. Chỉ kể khi hỏi cụ thể có ớn lạnh run, đắp mấy chăn, vã mồ hôi về đêm không.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Sốt, ớn lạnh bị giảm nhẹ thành 'lạnh'"
+    },
+    {
+     "id": "sung",
+     "noi_dung": "Bìu trái to hơn bên phải thấy rõ, sờ nóng. Lúc tắm sờ thấy chỗ cứng, đau ở phía dưới đằng sau hòn dái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sưng nóng một bên, đau phía sau dưới (mào tinh)"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Chừng năm hôm nay đái hơi buốt, đi lắt nhắt hơn, nước đái đục đục, không đỏ. Gần một năm nay tia hơi yếu, đêm dậy đi một lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rối loạn đi tiểu trước khi sưng; tia yếu, tiểu đêm"
+    },
+    {
+     "id": "nhin_tieu",
+     "noi_dung": "Trời lạnh, mặc mấy lớp áo với yếm ủng, cởi ra phiền lắm nên cả ca tôi cố nhịn, cũng ít uống nước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhịn tiểu, uống ít trong đợt lạnh"
+    },
+    {
+     "id": "nieu_dao",
+     "noi_dung": "Không chảy mủ, không rỉ dịch đầu dương vật, không loét, không mụn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dịch niệu đạo (ít khả năng lậu)"
+    },
+    {
+     "id": "tinh_duc",
+     "noi_dung": "Tôi chỉ có bà xã, trước giờ không đi đâu, không quan hệ đằng sau. Bà ấy đặt vòng nên không dùng bao, cũng không kêu gì.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Trả lời khi bác sĩ hỏi riêng, giải thích vì sao cần biết.",
+     "k": 1,
+     "y": "Nguy cơ lây qua đường tình dục thấp (hỏi riêng tư)"
+    },
+    {
+     "id": "thuoc_goi",
+     "noi_dung": "Từ hôm trở gió người ê ẩm, tôi ra tiệm thuốc đầu chợ mua thuốc gói 'đau nhức cảm lạnh'. Mỗi gói bốn năm viên đủ màu, không vỏ, không tên. Ngày uống hai gói, tới trưa nay. Còn một gói trong túi áo.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'có bệnh gì đang uống thuốc không' thì đáp 'không, khỏe'. Kể khi hỏi có mua thuốc ở tiệm, thuốc cảm, thuốc đau nhức mấy hôm nay không.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Thuốc gói không rõ thành phần: che sốt, che đau; có thể có corticoid, NSAID, kháng sinh"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Trước giờ chưa khám nên không biết huyết áp, đường máu ra sao. Không bệnh thận, không đau dạ dày, không đau gân gót, chưa từng co giật. Chưa dị ứng thuốc gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng, bệnh thận, dạ dày, co giật, gân trước khi kê thuốc"
+    },
+    {
+     "id": "thu_thuat",
+     "noi_dung": "Chưa đặt ống thông đái, chưa soi, chưa mổ vùng bẹn bìu, chưa triệt sản. Không ho kéo dài. Đợt này không sưng má, mang tai.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thủ thuật tiết niệu, lao, quai bị"
+    },
+    {
+     "id": "u_tinh",
+     "noi_dung": "Trước đợt này tôi không sờ thấy cục cứng không đau nào ở hòn dái. Hồi nhỏ hai hòn đủ cả. Nhà không ai bị u chỗ đó. Không sụt cân, ngực không to ra.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có khối không đau, tinh hoàn ẩn hay tiền sử gia đình"
+    },
+    {
+     "id": "ruou_thuoc_la",
+     "noi_dung": "Thuốc lá chừng nửa gói một ngày. Tan ca đêm làm vài chén rượu cho ấm người.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rượu, thuốc lá"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Tôi làm khâu cấp đông, đứng tám mười tiếng, bê khay tôm cỡ hai chục ký, chân đi ủng nước. Nghỉ một bữa là mất chuyên cần cả tháng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nghề: đứng lâu, bê nặng, lạnh ẩm, khó nghỉ"
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Thôi, lấy máu thì không. Đang lạnh người mà lấy máu là mất sức, mà tốn tiền, chờ kết quả lại trễ ca. Đái vào cái que thử ngay đây thì được. Còn không làm mấy cái kia thì có sao không, bác sĩ nói thẳng tôi nghe.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói ra khi bác sĩ đề nghị xét nghiệm.",
+     "k": 1,
+     "y": "Từ chối xét nghiệm: lý do, phần chấp nhận, muốn biết rủi ro"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Thật ra tôi muốn bác sĩ coi tổng thể một lượt. Thằng cùng tổ, bằng tuổi, tháng trước đi khám mới hay bị u gan. Tôi bốn mươi sáu rồi chưa khám đàng hoàng lần nào, lại uống thuốc gói, sợ hại gan hại thận.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi hỏi còn lo gì nữa, muốn hỏi thêm gì, hay vì sao hôm nay mới đi khám.",
+     "k": 1,
+     "y": "Lý do thật: muốn kiểm tra tổng quát, lo bệnh ẩn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, da niêm hồng, môi hơi khô, da ấm. Đi chậm, hai chân hơi dạng, ngồi ghé một bên. Không vàng da, không phù. Cân 63 kg, cao 166 cm.",
+     "k": 1
+    },
+    "bui_tinh_hoan": {
+     "a": "Bìu trái to hơn bìu phải, da hơi đỏ, ấm. Hai tinh hoàn nằm trục dọc; bên trái không bị kéo cao, không nằm ngang. Mào tinh trái to, chắc, ấn rất đau, nhất là ở đuôi (phía sau dưới); còn sờ tách được với tinh hoàn. Tinh hoàn trái to nhẹ, đau ít, mặt nhẵn, không có nhân cứng. Thừng tinh trái hơi dày, ấn đau. Ít dịch quanh tinh hoàn trái. Phản xạ da bìu còn hai bên. Nâng nhẹ bìu trái thì đỡ đau. Bên phải bình thường. Ho không phồng khối ở bẹn; vài hạch bẹn nhỏ, mềm.",
+     "k": 1
+    },
+    "duong_vat_nieu_dao": {
+     "a": "Không loét, không sùi. Miệng sáo không đỏ, vuốt dọc niệu đạo không ra dịch.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, không sờ thấy khối, gan lách không to, không có cầu bàng quang.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đau, chạm thận âm tính, bàng quang không căng.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Tuyến tiền liệt to nhẹ, chắc đều, nhẵn, rãnh giữa còn, không nóng, không đau, không nhân.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, hạch thượng đòn. Tuyến mang tai hai bên không sưng. Họng không đỏ.",
+     "k": 1
+    },
+    "vu": {
+     "a": "Hai tuyến vú không to, không sờ thấy khối.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không vết loét, không chấm xuất huyết.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, không âm thổi, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran. Nhịp thở 18 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "e",
+     "r": "Que thử nước tiểu đầu dòng (anh đồng ý làm): bạch cầu esterase 2+, nitrit dương tính, hồng cầu vết, protein vết, glucose âm tính.",
+     "ab": 1,
+     "bang": {
+      "u_leu": "++",
+      "u_nit": "Dương tính",
+      "u_ery": "Vết",
+      "u_pro": "Vết",
+      "u_glu": "Âm tính"
+     },
+     "n": "Cần bằng chứng viêm khách quan; bạch cầu esterase dương ở nước tiểu đầu dòng là một cách làm tại chỗ (CDC STI 2021 tr. 99). Nitrit niệu dương gợi nhiễm khuẩn đường tiểu (QĐ 3931/2015, Viêm bàng quang cấp, cận lâm sàng)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Anh không chịu ngồi chờ phòng xét nghiệm; đã dùng que thử tại chỗ.",
+     "n": "Que thử tại chỗ là phương án anh chấp nhận."
+    },
+    "cay_nuoc_tieu": {
+     "v": "e",
+     "r": "Anh lắc đầu: 'Chờ mấy ngày mới có, lại tốn tiền. Thôi bác sĩ.' (Ghi nhận từ chối.)",
+     "n": "Cấy nước tiểu giữa dòng trước kháng sinh là khuyến cáo mạnh (EAU Urological Infections 2026 mục 3.12.2, 3.12.6; CDC STI 2021 tr. 99: cấy cho mọi nam viêm mào tinh). Vẫn phải đề nghị; anh từ chối thì ghi lại và đề nghị lại khi tái khám."
+    },
+    "naat_sti": {
+     "v": "e",
+     "r": "Anh từ chối: 'Cái đó mắc tiền, mà tôi chỉ có bà xã.' (Ghi nhận từ chối.)",
+     "n": "NAAT Chlamydia, lậu cho mọi ca nghi viêm mào tinh (CDC STI 2021 tr. 99; EAU Urological Infections 2026 mục 3.12.2). Nam lớn tuổi không có nguy cơ tình dục thì chỉ cần phủ Enterobacterales, nhưng tiền sử âm tính không loại trừ hẳn nhiễm lây qua đường tình dục (EAU Urological Infections 2026 mục 3.12.6); levofloxacin phủ cả Chlamydia."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Anh từ chối lấy máu. (Ghi nhận từ chối.)",
+     "n": "Tuổi, sốt, CRP cao có thể báo bệnh nặng hơn (CDC STI 2021 tr. 99). Ngưỡng cụ thể: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "Anh từ chối lấy máu. (Ghi nhận từ chối.)",
+     "n": "CDC STI 2021 tr. 99: CRP cao gợi bệnh nặng hơn."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Anh từ chối lấy máu. (Ghi nhận từ chối.)",
+     "n": "Levofloxacin phải chỉnh liều khi độ thanh thải creatinin dưới 50 mL/phút (nhãn thuốc levofloxacin, DailyMed mục 2.3, nguồn bổ sung tự tìm); hỏi bệnh thận trước khi kê, xin làm lại khi tái khám."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "'Chích đầu ngón tay cũng là máu, để hết bệnh tính.' Anh không đồng ý.",
+     "n": "Đái tháo đường làm tăng khả năng bệnh nặng (CDC STI 2021 tr. 99). Que nước tiểu không có đường; đề nghị lại khi tái khám."
+    },
+    "giang_mai": {
+     "v": "u",
+     "r": "Anh từ chối lấy máu hôm nay, hứa tính sau khi đỡ.",
+     "n": "Mọi nam viêm mào tinh cấp nên xét nghiệm HIV và giang mai (CDC STI 2021 tr. 100)."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "Anh từ chối lấy máu hôm nay, hứa tính sau khi đỡ.",
+     "n": "HIV: CDC STI 2021 tr. 100. HBsAg, anti-HCV không phải xét nghiệm của viêm mào tinh, để khám định kỳ."
+    },
+    "sa_bui": {
+     "v": "a",
+     "r": "Anh đồng ý vì không lấy máu: mào tinh trái to, giảm âm không đều, tăng tưới máu; tinh hoàn trái to nhẹ, còn dòng máu, không khối trong tinh hoàn, không ổ tụ dịch; ít dịch màng tinh hoàn, thành bìu trái dày; thừng tinh không thấy xoắn; bên phải bình thường.",
+     "ab": 1,
+     "n": "CDC STI 2021 tr. 99: siêu âm dành cho khi nghi xoắn hoặc không chẩn đoán được bằng lâm sàng. EAU Urological Infections 2026 mục 3.12.2: siêu âm chính xác hơn tổng phân tích nước tiểu và giúp loại bệnh khác. Làm hay không đều được; không được để siêu âm làm chậm mổ khi nghi xoắn."
+    },
+    "sa_tlt": {
+     "v": "n",
+     "r": "Không làm hôm nay.",
+     "n": "Nhiễm Enterobacterales có thể cần tìm bất thường đường tiểu dưới (EAU Urological Infections 2026 mục 3.12.2): xét khi tái khám sau khi hết viêm."
+    },
+    "psa": {
+     "v": "n",
+     "n": "Không làm khi đang nhiễm khuẩn đường tiểu (EAU Urological Infections 2026 mục 3.11.4.h, nguyên tắc ở viêm tuyến tiền liệt)."
+    },
+    "hba1c": {
+     "v": "n",
+     "n": "Tầm soát đường máu từ 35 tuổi (ADA 2026 KC 2.12b): để khám tổng quát sau khi hết bệnh."
+    },
+    "lipid": {
+     "v": "n",
+     "n": "Để khám tổng quát sau khi hết bệnh; không giúp gì cho bìu đau hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mào tinh – tinh hoàn cấp bên trái, nhiều khả năng do vi khuẩn đường ruột (tiểu buốt, nitrit dương) sau đợt nhịn tiểu, uống ít; đã loại trừ xoắn tinh hoàn trên lâm sàng, không sờ thấy khối u",
+     "ok": 1,
+     "n": "Đau, sưng, nóng mào tinh một bên, nặng dần vài ngày, lan sang tinh hoàn (EAU Urological Infections 2026 mục 3.12.1); đau ở mào tinh, đuôi trước (CDC STI 2021 tr. 99); que thử có bạch cầu và nitrit."
+    },
+    {
+     "t": "Xoắn tinh hoàn",
+     "n": "Phải nghĩ tới ở mọi ca (CDC STI 2021 tr. 99). Ở anh: khởi phát từ từ bốn ngày, không nôn, không cơn đau tự hết trước đó, tinh hoàn trục dọc, phản xạ da bìu còn, nâng bìu đỡ đau, đau ở mào tinh, có sốt (dấu phân biệt theo EAU Paediatric Urology 2026 mục 8.2, nguyên tắc từ trẻ em)."
+    },
+    {
+     "t": "U tinh hoàn",
+     "n": "Thường là khối không đau (EAU Testicular Cancer 2026 mục 5.1). Anh không sờ thấy khối trước đợt này, tinh hoàn nhẵn, không nhân cứng, chỗ sưng ở mào tinh; khối mào tinh đa số là nang hoặc viêm (EAU Testicular Cancer 2026 mục 8.3.5). Đau không loại trừ u (EAU Testicular Cancer 2026 mục 5.1): phải khám lại khi hết viêm, còn cứng thì siêu âm."
+    },
+    {
+     "t": "Viêm mào tinh do lậu, Chlamydia",
+     "n": "Chỉ quan hệ với vợ, không dịch niệu đạo: lậu ít khả năng; chưa làm NAAT nên không loại trừ được hẳn (EAU Urological Infections 2026 mục 3.12.6)."
+    },
+    {
+     "t": "Thoát vị bẹn nghẹt",
+     "n": "Anh bê nặng nhưng không có khối ở bẹn, ho không phồng, không nôn, bụng mềm."
+    },
+    {
+     "t": "Viêm tinh hoàn do quai bị",
+     "n": "Nghĩ khi sưng hai bên, có tiền triệu virus, sưng tuyến nước bọt (EAU Urological Infections 2026 mục 3.12.1); anh không có."
+    },
+    {
+     "t": "Viêm tuyến tiền liệt cấp",
+     "n": "Tuyến tiền liệt không nóng, không đau; triệu chứng tập trung ở bìu."
+    },
+    {
+     "t": "Lao mào tinh",
+     "n": "Thường là viêm mạn, hay rò ra da bìu (EAU Urological Infections 2026 mục 3.12.1); anh mới bốn ngày, không ho kéo dài, không lỗ rò."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Loại trừ xoắn tinh hoàn trước: hỏi khởi phát, nôn, cơn đau tự hết trước đó; khám trục tinh hoàn, chỗ đau, phản xạ da bìu, nâng bìu. Nếu đau đột ngột dữ dội hoặc còn nghi ngờ thì chuyển ngoại tiết niệu mổ thăm dò ngay, không chờ siêu âm",
+     "v": "c",
+     "n": "CDC STI 2021 tr. 99: xoắn là cấp cứu, đau một bên dữ dội khởi phát đột ngột thì chuyển tiết niệu ngay; EAU Urological Infections 2026 Hình 2: mổ thăm dò khẩn. EAU Paediatric Urology 2026 mục 8.1–8.2: cửa sổ khoảng 4–6 giờ; còn dòng máu trên Doppler không loại trừ xoắn."
+    },
+    {
+     "t": "Levofloxacin 500 mg uống 1 lần/ngày, liều đầu ngay hôm nay: 10 ngày (CDC) hoặc 10–14 ngày (EAU), đánh giá lại theo đáp ứng",
+     "v": "c",
+     "n": "Ít nguy cơ lậu (không viêm niệu đạo, không dịch): một thuốc phủ Enterobacterales và C. trachomatis là levofloxacin 10–14 ngày (EAU Urological Infections 2026 mục 3.12.4 phác đồ 1A). CDC STI 2021 tr. 99: chỉ do vi khuẩn đường ruột thì levofloxacin 10 ngày; CDC muốn loại lậu bằng nhuộm trước khi dùng đơn độc (anh không có dịch niệu đạo để nhuộm, lâm sàng ít nghi). Điều trị ngay, không chờ kết quả (CDC STI 2021 tr. 99)."
+    },
+    {
+     "t": "Đề nghị cấy nước tiểu, NAAT, xét nghiệm máu (kể cả HIV, giang mai), nói rõ mỗi thứ để làm gì, giá bao nhiêu, không làm thì thiếu gì; anh vẫn từ chối thì tôn trọng, ghi hồ sơ và cho anh ký cam kết",
+     "v": "c",
+     "n": "EAU Urological Infections 2026 mục 3.12.6 (cấy, NAAT: mạnh); CDC STI 2021 tr. 100 (HIV, giang mai). Luật Khám bệnh, chữa bệnh 2023: được giải thích rồi lựa chọn (Điều 11 khoản 1), không bị ép (Điều 10 khoản 4), được từ chối nhưng cam kết tự chịu trách nhiệm bằng văn bản sau khi được tư vấn (Điều 13 khoản 1; áp cho từ chối xét nghiệm là cách hiểu của ca). Mẫu cam kết: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Phương án B: làm phần anh chấp nhận (que thử nước tiểu đầu dòng, khám niệu đạo), chọn kháng sinh theo lâm sàng, hẹn khám lại sớm và đề nghị xét nghiệm lần nữa",
+     "v": "c",
+     "n": "Bạch cầu esterase dương là bằng chứng viêm làm được tại chỗ (CDC STI 2021 tr. 99). Kháng sinh kinh nghiệm chọn theo tác nhân dễ gặp nhất (EAU Urological Infections 2026 mục 3.12.3)."
+    },
+    {
+     "t": "Ngừng ngay thuốc gói, không uống gói còn lại; mang gói đó đi hỏi tiệm thành phần; không tự mua thêm thuốc trộn",
+     "v": "c",
+     "n": "Không biết trong gói có gì. Không dùng cùng lúc hai thuốc chống viêm không steroid (QĐ 361/2014, Nguyên tắc dùng NSAID). Nếu gói có corticoid thì dùng chung quinolon tăng nguy cơ đứt gân (QĐ 708/2015 mục 8.2). Corticoid dùng dưới 3–4 tuần ngưng không cần giảm dần (ESE/ES 2024 R 2.1)."
+    },
+    {
+     "t": "Giảm đau, hạ sốt bằng paracetamol (QĐ 361/2014) hoặc thuốc chống viêm không steroid ngắn ngày (CDC, EAU), chỉ dùng loại biết rõ tên, liều",
+     "v": "c",
+     "n": "CDC STI 2021 tr. 99–100 và EAU Urological Infections 2026 mục 3.12.3 dùng NSAID hỗ trợ đến khi hết sốt, bớt viêm. QĐ 361/2014 (mục 3.2 phần NSAID) xếp nhiễm trùng đang tiến triển vào nhóm thận trọng, nên paracetamol cũng là lựa chọn đúng (mục 3.1 phần thuốc giảm đau, không quá 4 g/24 giờ). Hai nguồn khác nhau vì một bên viết riêng cho viêm mào tinh, một bên cho bệnh khớp."
+    },
+    {
+     "t": "Nghỉ ngơi, mặc quần lót ôm nâng bìu, chườm mát đến khi hết sốt và bớt sưng; tạm không đứng ca dài, không bê nặng",
+     "v": "c",
+     "n": "CDC STI 2021 tr. 99–100: nghỉ giường, nâng bìu đến khi hết sốt và viêm; EAU Urological Infections 2026 mục 3.12.3: chườm lạnh, nâng bìu. Số ngày nghỉ làm: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn khám lại sau 48–72 giờ: khám bìu, đo nhiệt độ, đề nghị xét nghiệm lại; không đỡ thì xét lại chẩn đoán, siêu âm, chuyển tuyến",
+     "v": "c",
+     "n": "CDC STI 2021 tr. 100: triệu chứng không đỡ trong 72 giờ phải đánh giá lại chẩn đoán và điều trị."
+    },
+    {
+     "t": "Khám lại khi hết đợt thuốc; còn sưng cứng thì siêu âm bìu và chuyển tiết niệu để loại u, áp xe, nhồi máu, lao",
+     "v": "c",
+     "n": "CDC STI 2021 tr. 100: còn sưng đau sau khi hết kháng sinh phải tìm nguyên nhân khác, gồm ung thư tinh hoàn; EAU Testicular Cancer 2026 mục 5.2.1: siêu âm tần số cao."
+    },
+    {
+     "t": "Dặn quay lại cấp cứu ngay khi đau đột ngột dữ dội, nôn, sưng đỏ lan nhanh, da bìu tím đen, sốt cao rét run, lơ mơ; ngừng thuốc và báo nếu đau gân gót",
+     "v": "c",
+     "n": "Đau dữ dội khởi phát đột ngột là nghi xoắn (EAU Urological Infections 2026 Hình 2); đau dữ dội, sốt, áp xe, nhiễm khuẩn toàn thân cần nhập viện truyền kháng sinh (EAU Urological Infections 2026 mục 3.12.3); viêm gân, đứt gân gót do quinolon (QĐ 708/2015 mục 8.2)."
+    },
+    {
+     "t": "Hỏi ra điều anh thật sự muốn (kiểm tra tổng quát), nói rõ hôm nay xử lý bìu trước, hẹn một buổi khám tổng quát sau khi khỏi",
+     "v": "c",
+     "n": "Đáp đúng nỗi lo giúp anh quay lại và chịu làm xét nghiệm. Có chủ trương khám sức khỏe định kỳ hoặc sàng lọc miễn phí ít nhất 1 lần/năm (CV 5008/BYT-KCB 2026); tầm soát đái tháo đường từ 35 tuổi (ADA 2026 KC 2.12b)."
+    },
+    {
+     "t": "Thêm ceftriaxone một liều (1 g theo EAU và WHO 2024, 500 mg theo CDC, 250 mg theo QĐ 5165/2021) kèm thuốc phủ Chlamydia",
+     "v": "a",
+     "n": "Dành cho khi nhiều khả năng do lậu (EAU Urological Infections 2026 mục 3.12.4, 3.12.6; CDC STI 2021 tr. 99; WHO 2024 Bảng 1; QĐ 5165/2021 mục 3.2.1). Anh không dịch niệu đạo, nguy cơ thấp nên không bắt buộc."
+    },
+    {
+     "t": "Doxycyclin cộng trimethoprim–sulfamethoxazol 10–14 ngày thay levofloxacin",
+     "v": "a",
+     "n": "EAU Urological Infections 2026 mục 3.12.4 phác đồ 1B; thay thế khi không dùng được quinolon, uống hai thứ nên khó theo hơn."
+    },
+    {
+     "t": "Khuyên tạm kiêng quan hệ đến khi khỏi vì chưa làm được NAAT",
+     "v": "a",
+     "n": "CDC STI 2021 tr. 100 khuyên kiêng khi nghi hoặc xác nhận lậu, Chlamydia; anh ít nghi, nhưng tiền sử âm tính không loại trừ (EAU Urological Infections 2026 mục 3.12.6)."
+    },
+    {
+     "t": "Siêu âm Doppler bìu ngay hôm nay",
+     "v": "a",
+     "n": "CDC STI 2021 tr. 99 dành siêu âm cho nghi xoắn hoặc chưa rõ chẩn đoán; EAU Urological Infections 2026 mục 3.12.2 nói siêu âm giúp chẩn đoán và loại bệnh khác."
+    },
+    {
+     "t": "Không kê kháng sinh, hoặc chờ anh chịu làm xét nghiệm rồi mới kê",
+     "v": "w",
+     "n": "Điều trị kinh nghiệm ngay tại buổi khám để khỏi biến chứng, lây lan (CDC STI 2021 tr. 99; EAU Urological Infections 2026 mục 3.12.6: khuyến cáo mạnh cho kháng sinh ban đầu). Người bệnh không bị ép làm xét nghiệm (Luật KBCB 2023 Điều 10 khoản 4)."
+    },
+    {
+     "t": "Tin lời 'đau sơ sơ, chắc bị lạnh', không khám bìu, cho thuốc cảm và dầu nóng rồi về",
+     "v": "w",
+     "n": "Bỏ sót nhiễm khuẩn và xoắn: mọi ca đau bìu đều phải nghĩ xoắn (CDC STI 2021 tr. 99); viêm mào tinh cần kháng sinh (EAU Urological Infections 2026 mục 3.12.3)."
+    },
+    {
+     "t": "Cho uống tiếp thuốc gói cùng đơn mới vì anh thấy uống vào đỡ",
+     "v": "h",
+     "n": "Thành phần không rõ: có thể chồng hai thuốc chống viêm (QĐ 361/2014 cấm phối hợp) hoặc corticoid đi với quinolon (đứt gân, QĐ 708/2015 mục 8.2), và che dấu hiệu nặng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mào tinh – tinh hoàn cấp bên trái, sốt nhẹ 37,9 °C (đang uống thuốc gói), kèm ớn lạnh hai đêm, chưa thấy dấu áp xe",
+     "Tác nhân nghĩ tới nhiều nhất: vi khuẩn đường ruột (Enterobacterales) trên nền nhịn tiểu, uống ít, tia tiểu yếu; chưa loại trừ hẳn Chlamydia vì không làm NAAT",
+     "Đã loại trừ trên lâm sàng: xoắn tinh hoàn, thoát vị bẹn nghẹt; chưa thấy dấu hiệu u tinh hoàn, phải khám lại khi hết viêm",
+     "Đang uống thuốc gói không rõ thành phần",
+     "Người bệnh từ chối xét nghiệm máu, cấy và NAAT (ghi hồ sơ); chấp nhận que thử nước tiểu"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: hỏi khởi phát và tính chất đau (loại xoắn trước) → hỏi bằng việc làm được hay không để đo mức độ thật → ớn lạnh, tiểu tiện, dịch niệu đạo, tình dục (hỏi riêng), thuốc đã uống → khám bìu, niệu đạo, bẹn, trực tràng, hạch → que thử nước tiểu → chẩn đoán → xử trí.",
+     "Loại xoắn tinh hoàn: đau tăng từ từ bốn ngày (xoắn thường đến sớm, đau đột ngột kèm nôn); đau ở mào tinh chứ không phải cả tinh hoàn; tinh hoàn trục dọc; phản xạ da bìu còn; nâng bìu đỡ đau; có sốt (EAU Paediatric Urology 2026 mục 8.2). Tiểu buốt, que thử dương ủng hộ nhiễm khuẩn nhưng nước tiểu bất thường không loại trừ được xoắn (cùng mục). Từng dấu đều có ngoại lệ: mất phản xạ da bìu nhạy 100% nhưng đặc hiệu 66% theo nguồn này, và các dấu rút từ trẻ em. Xoắn hiếm hơn ở người lớn nhưng vẫn phải nghĩ tới (CDC STI 2021 tr. 99).",
+     "Chẩn đoán viêm mào tinh: đau, sưng, nóng một bên nặng dần (EAU Urological Infections 2026 mục 3.12.1); tinh hoàn bị lan sang nên gọi là viêm mào tinh – tinh hoàn, dưới 6 tuần là cấp (CDC STI 2021 tr. 98). Bằng chứng viêm: bạch cầu esterase dương (CDC STI 2021 tr. 99).",
+     "Vì sao nghĩ vi khuẩn đường ruột: nam trung niên không có nguy cơ tình dục, có rối loạn tiểu, nitrit dương; yếu tố thuận lợi gồm tắc đường ra bàng quang do phì đại tuyến tiền liệt và thủ thuật tiết niệu (EAU Urological Infections 2026 mục 3.12.1; CDC STI 2021 tr. 99). Lạnh không phải tác nhân: đợt gió mùa chỉ là lúc anh nhịn tiểu, uống ít; mối liên hệ trực tiếp giữa lạnh và viêm mào tinh không có trong tài liệu đã tải.",
+     "Phủ nhận triệu chứng nặng: câu 'đau nhiều không' chỉ cho đáp án 'sơ sơ'. Hỏi 'hôm qua có làm hết ca không, đêm ngủ kiểu gì, đắp mấy chăn' mới ra bỏ ca, đi dạng chân, ớn lạnh. Thuốc gói còn che bớt sốt và đau.",
+     "U tinh hoàn: thường là khối không đau, nhưng đau cũng gặp và làm chẩn đoán chậm (EAU Testicular Cancer 2026 mục 5.1). Vì vậy 'đã viêm' chưa đủ để gạt u: khám lại sau đợt thuốc, còn khối thì siêu âm (CDC STI 2021 tr. 100; EAU Testicular Cancer 2026 mục 5.2.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh: levofloxacin 500 mg mỗi ngày phủ Enterobacterales và C. trachomatis khi ít nguy cơ lậu (EAU Urological Infections 2026 mục 3.12.4 phác đồ 1A, 10–14 ngày; CDC STI 2021 tr. 99, 10 ngày cho tác nhân đường ruột). Khác nhau: EAU chọn theo nguy cơ lậu trên lâm sàng; CDC muốn loại lậu bằng nhuộm trước khi dùng đơn độc. Cả hai hướng ngày đều chấp nhận: kê 10 ngày, hẹn đánh giá để kéo đến 14 ngày. Kháng fluoroquinolon đang tăng, theo dõi đáp ứng (EAU Urological Infections 2026 mục 3.12.3).",
+     "Vì không có cấy và NAAT nên lịch khám lại là phần của điều trị: 48–72 giờ không đỡ thì xét lại chẩn đoán, siêu âm, cấy (CDC STI 2021 tr. 100).",
+     "Từ chối xét nghiệm: không cãi, không ép, không dọa. Nói từng thứ để làm gì, giá bao nhiêu; hỏi phần nào anh chịu; ghi đúng lời anh vào hồ sơ; cam kết bằng văn bản sau khi tư vấn (Luật KBCB 2023 Điều 13 khoản 1); đề nghị lại lúc tái khám khi anh đã đỡ và tin mình hơn.",
+     "Thuốc gói: ngừng, giữ gói còn lại để hỏi thành phần. Quinolon đi cùng corticoid làm tăng nguy cơ viêm gân, đứt gân gót (QĐ 708/2015 mục 8.2); anh đứng cả ngày nên càng phải dặn.",
+     "Giảm đau: CDC tr. 99–100 và EAU mục 3.12.3 dùng NSAID; QĐ 361/2014 xếp nhiễm trùng đang tiến triển vào nhóm thận trọng với NSAID (tài liệu viết cho bệnh khớp). Đơn này dùng paracetamol trước, ibuprofen ngắn ngày sau ăn khi còn đau, sưng, chỉ sau khi đã ngừng hẳn gói thuốc.",
+     "Ở nhà được vì anh tỉnh, uống được, không có dấu áp xe; nhập viện khi đau dữ dội, sốt, áp xe, nhiễm khuẩn toàn thân (EAU Urological Infections 2026 mục 3.12.3) hoặc không dùng được thuốc uống (CDC STI 2021 tr. 99). Cần nói thẳng: EAU kể sốt trong các lý do nhập viện, CDC xem tuổi và sốt là gợi ý bệnh nặng hơn; anh chỉ sốt nhẹ, chưa áp xe, nên về nhà với hẹn 48–72 giờ, sốt cao hay mệt lả thì nhập viện.",
+     "Lý do thật: muốn khám tổng quát vì bạn cùng tổ phát hiện u gan. Ghi nhận, đo huyết áp, nghe tim phổi hôm nay; hẹn buổi khám tổng quát sau khi khỏi, lúc đó làm đường máu, mỡ máu, gan thận."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Levofloxacin",
+      "ham_luong": "viên 500 mg",
+      "lieu": "500 mg/lần, 1 lần/ngày",
+      "duong": "uống",
+      "thoi_diem": "liều đầu tại phòng khám, sau đó mỗi ngày một giờ cố định",
+      "so_ngay": "10 ngày (CDC) hoặc 10–14 ngày (EAU): phát 10 ngày, đánh giá để kéo đến 14",
+      "ghi_chu": "EAU Urological Infections 2026 mục 3.12.4 phác đồ 1A; CDC STI 2021 tr. 99. Dặn đau gân gót thì ngừng và báo (QĐ 708/2015 mục 8.2). Chưa có creatinin, hỏi không có bệnh thận; nếu sau này biết độ thanh thải creatinin 20–49 mL/phút thì liều đầu 500 mg rồi 250 mg mỗi 24 giờ (nhãn thuốc levofloxacin, DailyMed mục 2.3, nguồn bổ sung tự tìm)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "viên 500 mg",
+      "lieu": "500–1.000 mg/lần, cách 6–8 giờ; không quá 4 g/24 giờ",
+      "duong": "uống",
+      "thoi_diem": "khi đau hoặc sốt",
+      "so_ngay": "khi còn đau, sốt",
+      "ghi_chu": "QĐ 361/2014, Hướng dẫn thuốc giảm đau mục 3.1. Ngừng thuốc gói trước vì trong đó có thể đã có paracetamol: liều đầu cách gói buổi trưa ít nhất 6 giờ."
+     },
+     {
+      "thuoc": "Ibuprofen",
+      "ham_luong": "viên 400 mg",
+      "lieu": "400 mg/lần, 2–3 lần/ngày (không quá 1.200 mg/ngày)",
+      "duong": "uống",
+      "thoi_diem": "sau ăn, khi còn đau, sưng",
+      "so_ngay": "ngắn ngày, đến khi hết sốt và bớt viêm (khoảng 3–5 ngày, mốc ngày do ca chọn)",
+      "ghi_chu": "CDC STI 2021 tr. 99–100; EAU Urological Infections 2026 mục 3.12.3. Liều 400–1.200 mg/24 giờ (QĐ 361/2014, bảng liều NSAID). Anh hút thuốc, uống rượu là yếu tố nguy cơ tiêu hóa trung bình (mục 3.3): liều thấp nhất, ngắn nhất; không dùng cùng NSAID khác; đau thượng vị thì ngừng. Dùng cùng fluoroquinolon, thuốc chống viêm không steroid có thể tăng nguy cơ kích thích thần kinh, co giật (nhãn thuốc levofloxacin, DailyMed mục 7.4, nguồn bổ sung tự tìm; QĐ 708/2015 mục 8.2 cũng kể co giật là tác dụng phụ của quinolon): tiền sử co giật thì chỉ dùng paracetamol; bồn chồn, run, chóng mặt nhiều thì ngừng."
+     },
+     {
+      "thuoc": "Thuốc gói không rõ loại (đang dùng)",
+      "ham_luong": "không rõ",
+      "lieu": "ngừng",
+      "duong": "uống",
+      "thoi_diem": "từ hôm nay",
+      "so_ngay": "ngừng hẳn",
+      "ghi_chu": "Ngừng thuốc đang dùng; mang gói còn lại hỏi thành phần."
+     }
+    ],
+    "dan_do": [
+     "Đây là viêm mào tinh do vi khuẩn, không phải 'trúng lạnh'. Uống đủ số ngày, đỡ đau cũng không bỏ.",
+     "Không uống gói thuốc còn lại, không mua thuốc trộn. Mang gói đó đến lần khám sau.",
+     "Nghỉ vài hôm, mặc quần lót ôm, lúc nằm kê khăn dưới bìu, chườm khăn mát; chưa bê khay nặng, chưa đứng ca dài đến khi hết sốt và bớt sưng (CDC STI 2021 tr. 99–100).",
+     "Tạm bỏ vài chén rượu sau ca trong đợt thuốc (paracetamol có thể hại gan, QĐ 361/2014).",
+     "Uống đủ nước, đừng nhịn tiểu quá 6 giờ, kể cả trời lạnh (QĐ 3931/2015, Viêm bàng quang cấp ở nam).",
+     "Khám lại sau 2–3 ngày (48–72 giờ), và khám lại khi hết thuốc dù đã đỡ. Cảm giác khó chịu có thể còn vài tuần sau khi hết thuốc, nhưng còn sưng đau thì phải khám và siêu âm (CDC STI 2021 tr. 100).",
+     "Vào viện ngay, không chờ sáng, khi: đau bìu đột ngột dữ dội, nôn; bìu sưng đỏ lan nhanh, da tím đen; sốt cao rét run, mệt lả.",
+     "Đau, sưng gân gót: ngừng levofloxacin, gọi bác sĩ (QĐ 708/2015 mục 8.2).",
+     "Nên kiêng quan hệ đến khi khỏi; khi đỡ, quay lại làm xét nghiệm HIV, giang mai và khám tổng quát (CDC STI 2021 tr. 100)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Vượng ngừng thuốc gói, uống levofloxacin ngay hôm đó và xin nghỉ hai ca. Sau ba ngày anh quay lại: hết sốt, đau giảm hơn nửa, nhưng bìu còn sưng; anh vẫn chưa chịu lấy máu. Ngày thứ mười, anh đã đi làm lại nhưng mào tinh còn to, cứng và tức khi đứng lâu. Bác sĩ cho dùng levofloxacin đủ 14 ngày và đề nghị siêu âm: mào tinh còn viêm, không áp xe, tinh hoàn không có khối. Khoảng năm tuần sau khi khám lần đầu, chỗ cứng mới hết hẳn, chậm hơn anh tưởng. Lúc này anh đã đồng ý lấy máu: HIV, giang mai âm tính, đường máu bình thường; anh đăng ký một buổi khám sức khỏe định kỳ tại trạm.",
+ "nhieu": [
+  "'Đau sơ sơ, chắc lạnh quá': lời tự đánh giá làm mức độ có vẻ nhẹ; câu hỏi chức năng cho thấy bỏ ca, đi dạng chân, mất ngủ.",
+  "Ớn lạnh, vã mồ hôi hai đêm được kể thành 'bị lạnh từ phòng cấp đông'.",
+  "Thuốc gói 'đau nhức cảm lạnh' không rõ thành phần: che bớt sốt và đau, thêm rủi ro tương tác.",
+  "Đợt gió mùa: kéo suy nghĩ về 'trúng lạnh' thay vì nhiễm khuẩn đường tiểu.",
+  "Từ chối lấy máu, cấy, NAAT: không biết tác nhân, phải dựa lâm sàng và lịch khám lại."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng: đổi câu hỏi cảm giác thành câu hỏi việc làm được (hết ca không, đi đứng, ngủ, đắp chăn).",
+  "Từ chối xét nghiệm: giải thích, thương lượng phần làm được, ghi hồ sơ và cam kết (Luật KBCB 2023 Điều 13 khoản 1), có phương án B và hẹn lại để đề nghị lần nữa.",
+  "Quỹ đạo hồi phục: phải đỡ sốt, đau trong khoảng 72 giờ (CDC STI 2021 tr. 100); khó chịu có thể còn vài tuần (CDC STI 2021 tr. 100), nhưng còn sưng đau sau đợt thuốc thì phải tìm u, áp xe, lao.",
+  "'Không rõ thuốc gì' là một dữ kiện: hỏi tiệm, hình viên, bắt ngừng, chọn thuốc mới tránh chồng nguy cơ.",
+  "Công nhân lạnh ẩm, khó đi vệ sinh: nhịn tiểu, uống ít là chỗ can thiệp phòng tái phát.",
+  "Yêu cầu khám tổng quát ẩn sau lời khai nhỏ: ghi nhận, xử lý việc cấp trước, hẹn việc còn lại."
+ ],
+ "diem_nho": [
+  "Mọi ca đau bìu cấp: nghĩ xoắn trước; đau đột ngột dữ dội thì chuyển mổ thăm dò (CDC STI 2021 tr. 99; EAU Urological Infections 2026 Hình 2).",
+  "Còn dòng máu trên Doppler không loại trừ xoắn (EAU Paediatric Urology 2026 mục 8.2).",
+  "Nam trung niên không nguy cơ tình dục: chủ yếu Enterobacterales; levofloxacin 500 mg/ngày 10–14 ngày (EAU Urological Infections 2026 mục 3.12.4, 3.12.6; CDC STI 2021 tr. 99: 10 ngày).",
+  "Khám lại 48–72 giờ; còn sưng sau đợt thuốc thì loại u (CDC STI 2021 tr. 100).",
+  "Quinolon kèm corticoid: nguy cơ đứt gân gót (QĐ 708/2015 mục 8.2)."
+ ],
+ "nguon": [
+  "EAU Guidelines on Urological Infections, 2026 (TL-0512) – mục 3.11.4.h, 3.12.1–3.12.6, Hình 2.",
+  "CDC. Sexually Transmitted Infections Treatment Guidelines, 2021 (TL-0370) – Epididymitis, tr. 98–100.",
+  "EAU Guidelines on Paediatric Urology, 2026 (TL-0506) – mục 8.1–8.2 (bìu cấp; nguyên tắc từ trẻ em).",
+  "EAU Guidelines on Testicular Cancer, 2026 (TL-0510) – mục 5.1, 5.2.1, 8.3.5.",
+  "BYT QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh (TL-0015) – mục 8.2.",
+  "BYT QĐ 361/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp (TL-0286) – phần NSAID (mục 2, 3.2, bảng liều), phần thuốc giảm đau mục 3.1.",
+  "BYT QĐ 3931/QĐ-BYT 2015, bệnh thận – tiết niệu (TL-0285) – Viêm bàng quang cấp (cận lâm sàng; viêm bàng quang ở nam).",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 (TL-0007) – Điều 10 khoản 4, Điều 11 khoản 1, Điều 13 khoản 1.",
+  "Công văn 5008/BYT-KCB ngày 06/7/2026 (TL-0666) – khám sức khỏe định kỳ cho người dân.",
+  "ADA Standards of Care in Diabetes 2026 (TL-0674) – KC 2.12b. ESE/ES 2024 suy thượng thận do glucocorticoid (TL-0063) – R 2.1.",
+  "WHO 2024 (TL-0501) – Bảng 1. BYT QĐ 5165/QĐ-BYT 2021, bệnh lậu (TL-0499) – mục 3.2.1.",
+  "Nguồn bổ sung tự tìm: nhãn thuốc levofloxacin viên, DailyMed (NLM), mục 2.3 và 7.4 – https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=19afbe98-484c-c980-e063-6294a90acdc6&type=display"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-26. Đã đọc: TL-0512 mục 3.12, Hình 2; TL-0370 tr. 98–100; TL-0506 mục 8.1–8.3; TL-0510 mục 5.1–5.3, 8.3.5; TL-0015 mục 8.2; TL-0286 phần NSAID và thuốc giảm đau; TL-0007 Điều 10–13; TL-0666; TL-0285 mục viêm bàng quang.",
+  "Mâu thuẫn: theo mục TN-0415 (ceftriaxone 250/500/1.000 mg; vai trò siêu âm bìu) và ghi chú NSAID viêm mào tinh (đề xuất từ TN-0413): gộp một mục c 'paracetamol hoặc NSAID'. Levofloxacin 10 ngày (CDC) và 10–14 ngày (EAU) ghi cả hai. Từ chối xét nghiệm: theo mục TH-0395.",
+  "Không có trong tài liệu đã tải: liên hệ giữa nhiễm lạnh và viêm mào tinh; thành phần thuốc gói; chỉnh liều levofloxacin theo thận và tương tác với NSAID (lấy từ nhãn thuốc trên DailyMed, nguồn bổ sung tự tìm); số ngày nghỉ làm; ngưỡng CRP/bạch cầu nhập viện; mẫu cam kết từ chối; áp dụng dấu hiệu xoắn của trẻ em cho người lớn (chỉ dùng như nguyên tắc).",
+  "Thiết kế: 1 lượt, ve_hen. Người bệnh đồng ý que thử và (nếu được đề nghị) siêu âm, từ chối mọi xét nghiệm lấy máu, cấy, NAAT. Số ngày ibuprofen 3–5 là lựa chọn của ca."
+ ]
+}
