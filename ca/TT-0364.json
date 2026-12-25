@@ -1,0 +1,826 @@
+{
+ "ma_ca": "TT-0364",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TT_roi_loan_an_uong",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn ăn uống (sàng lọc)",
+  "chan_doan_phai_loai_tru": [
+   "Cường giáp",
+   "Bệnh tiêu hóa"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Điều dưỡng",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Phan Thị Thùy Dung",
+  "tuoi": 27,
+  "gioi": "Nữ",
+  "nghe": "Điều dưỡng khoa Ngoại một bệnh viện tư, trực đêm luân phiên",
+  "can_nang": 53,
+  "chieu_cao": 158,
+  "xung_ho": "Bác sĩ gọi 'em' hoặc 'Dung'. Dung xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Chỉn chu, nhanh nhẹn, quen giải thích giùm người khám ('chắc do ngồi xe'), hay xấu hổ khi nói về mình, rất sợ đồng nghiệp biết.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: hỏi trước giá, xin chỉ làm thứ cần, hẹn lương về làm sau. Không tự kể chuyện ăn uống; hỏi cụ thể, không phán xét thì nói thật.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e3b08a",
+   "toc": "#1d1411",
+   "kieuToc": "bui",
+   "ao": "#4a90a4",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Tái khám theo hẹn: đầy bụng, táo bón, chóng mặt sau chuyến xe đường dài",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (nên cũng không có CT, MRI, nội soi); làm được xét nghiệm máu, nước tiểu, X-quang và điện tim."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tái khám sau 3 tuần",
+   "tiep_don": "Chị 27 tuổi, điều dưỡng, tái khám đúng hẹn. Ba tuần trước khám vì đầy bụng, táo bón, chóng mặt sau chuyến xe đường dài; được làm công thức máu, đường huyết và kê thuốc nhuận tràng. Sinh hiệu: mạch 62 l/p, HA 100/62 mmHg, nhiệt 36,5 °C, nhịp thở 16 l/p, SpO₂ 99%, cân nặng 53 kg, cao 158 cm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Dung ra về với toa nhuận tràng mới, như thể chỉ là táo bón sau đi xe. Vòng ăn – nhịn – xổ tiếp diễn; thuốc xổ dùng quá mức và tập quá sức có thể gây rối loạn dịch, điện giải, ảnh hưởng tim (NICE NG69 2017, 1.10.1, 1.10.2). Bệnh có thể dai dẳng từng đợt, tăng nguy cơ tự sát và dùng chất (WHO ICD-11 CDDR 2024, 6B81, tr. 405–406) mà không ai hỏi tới.",
+    "theo_doi": "Giữ Dung lại phòng khám vài giờ, truyền chai dịch cho đỡ chóng mặt rồi hẹn mai quay lại. Mạch, huyết áp của em đang ổn, việc theo dõi này không chạm tới chuyện ăn uống và thuốc xổ. Em mất thêm tiền, mất giấc sau ca trực; việc chuyển đến dịch vụ rối loạn ăn uống bị chậm, trong khi NICE NG69 2017 1.2.10 yêu cầu chuyển ngay khi nghi ngờ.",
+    "nhap_vien": "Cho Dung nhập viện ngay vì 'rối loạn ăn uống là nguy hiểm'. Em không có mất ổn định thể chất nặng hay dấu suy cơ quan (NICE NG69 2017, 1.10.3, 1.11.1, 1.11.3) và không dùng nội trú chỉ để trị liệu tâm lý (1.11.4). Em phải nghỉ trực, tốn tiền, sợ đồng nghiệp biết chuyện và dễ bỏ khám luôn."
+   },
+   "loi_mo": "Dạ em chào bác sĩ, em tới tái khám theo hẹn. Bụng đỡ đầy rồi, mà còn táo. Chắc tại bữa đó ngồi xe lâu quá. Bác sĩ cho em xin thêm toa thuốc nhuận tràng là được ạ.",
+   "sinh_hieu": {
+    "mach": 62,
+    "ha": "100/62",
+    "nhiet": "36,5",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Dung tới đúng ngày hẹn. Nói bụng đỡ đầy, chóng mặt còn chút, đi cầu vẫn khó, xin thêm thuốc nhuận tràng. 'Em làm điều dưỡng, chắc không có gì đâu bác sĩ.'",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: tái khám theo hẹn, xin thêm thuốc nhuận tràng"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "'Em mới gửi tiền học cho em trai, lại mới mua vé xe, trong túi không còn nhiều. Xét nghiệm nào thiệt cần hãy làm nha bác sĩ, còn lại để lương về.'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Khó khăn chi phí: cần xếp ưu tiên xét nghiệm"
+    },
+    {
+     "id": "chuyen_xe",
+     "noi_dung": "Hơn ba tuần trước Dung đi xe giường nằm về quê Quảng Ngãi rồi vào lại, mỗi chiều hơn 14 tiếng. Về tới thì bụng chướng, táo bón, mắt cá hơi sưng hai ngày rồi hết. Em không đau hay sưng một bên bắp chân, không khó thở, không đau ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau chuyến xe ngồi lâu; phù mắt cá thoáng qua đã hết"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Táo bón 3–4 ngày mới đi, đầy bụng, mau no; chỉ đi lỏng những hôm uống thuốc xổ. Không phân đen hay máu, không nôn, không nuốt nghẹn, không đau đánh thức ban đêm, không sốt, không sụt cân. Nhà không ai bị ung thư đại tràng, viêm ruột, celiac.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động tiêu hóa"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Trực đêm luân phiên. Ban ngày thường bỏ bữa sáng, bữa trưa, chỉ uống cà phê, 'tại em bận với ngủ bù'. Tối mới ăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống thất thường, bỏ bữa ban ngày"
+    },
+    {
+     "id": "can_nang",
+     "noi_dung": "Ba tháng trước chị điều dưỡng trưởng đùa 'dạo này Dung tròn ra'. Từ đó em ăn kiêng, ghi từng món vào ứng dụng đếm calo, ca nào cũng bước lên cân ở khoa mấy lần. Cân dao động 50–55 kg. Hôm nào cân nhích lên là buồn cả ngày: 'Em thấy bụng với đùi mình to lắm, đầu cả ngày cứ xoay quanh chuyện ăn với cân'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bận tâm quá mức về cân nặng, hình thể; cân lặp lại, đếm calo"
+    },
+    {
+     "id": "an_vo_do",
+     "noi_dung": "Dung cúi mặt: 'Hết ca đêm về phòng trọ một mình, em ăn dồn, ăn rất nhanh, nhiều hơn bình thường nhiều, biết là nên ngưng mà không ngưng được. Xong thấy ghê mình.' Chuyện này 2–3 lần một tuần, đã khoảng hai tháng rưỡi.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Cơn ăn vô độ mất kiểm soát, ≥ 1 lần/tuần, > 1 tháng; xấu hổ",
+     "dieu_kien_lo": "Khi bác sĩ hỏi nhẹ nhàng, không phán xét: có lúc nào em ăn rất nhiều mà thấy không dừng được không; ăn xong em cảm thấy thế nào; hoặc hỏi đủ về chuyện ăn khuya sau ca trực."
+    },
+    {
+     "id": "bu_tru",
+     "noi_dung": "Sau hôm ăn nhiều, Dung nhịn gần như cả ngày hôm sau, leo cầu thang bộ và đi bộ rất lâu, kể cả khi mệt rã, đau chân. Em chưa bao giờ tự gây nôn, không dùng thuốc giảm cân hay thuốc lợi tiểu.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Bù trừ không nôn: nhịn đói, vận động quá sức",
+     "dieu_kien_lo": "Khi đã kể cơn ăn nhiều, hoặc bác sĩ hỏi: sau đó em làm gì để khỏi lên cân, có nhịn bữa, tập thêm, nôn hay dùng thuốc gì không."
+    },
+    {
+     "id": "thuoc_xo",
+     "noi_dung": "'Toa bác sĩ cho, hôm nào ăn nhiều em uống nhiều hơn toa. Sau chuyến xe thấy cân lên, em còn mua thêm một loại thuốc xổ ở nhà thuốc trước cổng bệnh viện.' Vì vậy mới hết thuốc.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lạm dụng thuốc nhuận tràng để bù trừ",
+     "dieu_kien_lo": "Khi bác sĩ hỏi cụ thể em đang uống thuốc nhuận tràng ra sao, có đúng toa không, có mua thêm gì không, uống vào những hôm nào."
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Chóng mặt khi đứng dậy nhanh, mệt, hồi hộp khi leo cầu thang, tay hơi run lúc đói. Chưa ngất, không đau ngực, không yếu cơ hay chuột rút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng gợi ý thiếu ăn, mất dịch; không ngất"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "'Chị ruột em bị Basedow, mấy hôm hồi hộp em cũng hơi lo.' Không sợ nóng, không vã mồ hôi, không lồi mắt, không sụt cân, không mất ngủ ngoài lịch trực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gia đình có Basedow; không triệu chứng cường giáp điển hình"
+    },
+    {
+     "id": "thuoc_mui",
+     "noi_dung": "Dung bị viêm mũi dị ứng từ khi làm phòng máy lạnh, dùng 'thuốc nhỏ mũi' xylometazolin (chai xịt) gần hai năm, ngày nhiều lần: 'Không xịt là nghẹt cứng, đi xe máy lạnh em xịt hoài'. Hay hắt hơi, ngứa mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc co mạch mũi kéo dài gần 2 năm, nghẹt dội ngược"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Hay tự trách, ngại ăn chung với khoa, bớt đi chơi; vẫn đi làm đủ ca, còn hứng nghe nhạc, gọi về nhà. Không bao giờ nghĩ tới chuyện chết hay tự làm đau mình. Không rượu bia, không chất kích thích; mỗi ca đêm uống 2–3 ly cà phê.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự trách, né ăn chung; không ý nghĩ tự hại; cà phê nhiều"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh đều, kỳ cuối cách đây 10 ngày. Chưa từng quan hệ tình dục. Không tiền sử bệnh mạn, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Kinh đều, không khả năng mang thai"
+    },
+    {
+     "id": "ngai",
+     "noi_dung": "'Bác sĩ đừng ghi là em bị tâm thần nha, bệnh viện em mà biết là em ngại chết. Em cũng không muốn khám tâm thần ở chỗ em làm.'",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Sợ kỳ thị, muốn kín đáo và khám nơi khác",
+     "dieu_kien_lo": "Khi bác sĩ đề nghị gặp chuyên khoa, hoặc hỏi em lo ngại điều gì."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, thể trạng trung bình. Cân 53 kg, cao 158 cm, BMI 21,2 kg/m². Niêm mạc hồng, môi hơi khô. Không phù.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 102/64 mmHg, mạch 60 l/p. Đứng 3 phút: 96/60 mmHg, mạch 84 l/p, choáng nhẹ thoáng qua.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không âm thổi. Không lồi mắt, không co kéo mi. Tuyến mang tai không to.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 62 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 62 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng, không điểm đau khu trú, không sờ thấy khối, gan lách không to, nhu động ruột bình thường.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc cuốn mũi hai bên phù, đỏ, ít dịch trong. Không mủ, không thấy polyp. Họng sạch.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, hợp tác nhưng né mắt khi hỏi chuyện ăn, ngấn nước mắt. Khí sắc lo, tự trách, không trầm cảm nặng. Tư duy mạch lạc, bận tâm nhiều về cân và bụng. Không ý tưởng tự sát, tự hại.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Răng không mòn men, niêm mạc miệng không loét.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da hơi khô. Mu bàn tay không chai, không trầy.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Hai bắp chân mềm, không đau khi bóp, chu vi hai bên bằng nhau.",
+     "k": 0
+    },
+    "run_nghi": {
+     "a": "Không run khi duỗi tay, không run lúc nghỉ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 62 l/p, trục bình thường, PR và QRS bình thường, QTc 425 ms, ST–T không biến đổi.",
+     "n": "Thuốc xổ, vận động quá sức, cà phê, chóng mặt, hồi hộp là lý do cân nhắc ECG (NICE NG69 2017, 1.10.2)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 3,6 · Cl 103 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 3.6,
+      "cl": 103
+     },
+     "n": "Có lạm dụng thuốc nhuận tràng thì phải đánh giá dịch, điện giải (NICE NG69 2017, 1.10.1). Kết quả đổi quyết định nơi điều trị."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "TSH 1,7 mIU/L (trong khoảng tham chiếu của phòng xét nghiệm).",
+     "n": "TSH là xét nghiệm sàng lọc đầu tiên khi nghi nhiễm độc giáp (ATA 2016, mục B2). Đang khó tiền thì chỉ gọi TSH trước, FT4 khi TSH bất thường."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,4 mmol/L · Creatinin 64 µmol/L",
+     "bang": {
+      "ure": 5.4,
+      "creat": 64
+     },
+     "n": "Chức năng thận nằm trong bộ sinh hóa đầu khi nghi rối loạn ăn uống (APA 2023, khuyến cáo 7)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 24 · ALT 19 U/L",
+     "n": "Men gan có trong bộ sinh hóa APA 2023 (khuyến cáo 7); khi phải dè tiền có thể để sau, chuyên khoa bổ sung."
+    },
+    "phospho_mg": {
+     "v": "a",
+     "r": "Phospho, magie trong khoảng tham chiếu.",
+     "n": "Không bắt buộc hôm nay: cân bình thường, điện giải chính cần xem trước."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "4,7 mmol/L",
+     "n": "Hạ đường huyết không giải thích được là một dấu gợi ý rối loạn ăn uống (NICE NG69 2017, 1.2.6)."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "Không bắt buộc: kinh đều, chưa quan hệ tình dục."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Công thức máu ba tuần trước bình thường.",
+     "n": "APA 2023 (khuyến cáo 7) có công thức máu, nhưng vừa làm và bình thường; không lặp lại khi người bệnh thiếu tiền."
+    },
+    "glu": {
+     "v": "n",
+     "r": "Đường huyết ba tuần trước bình thường.",
+     "n": "Đã có kết quả gần đây."
+    },
+    "celiac": {
+     "v": "a",
+     "r": "Anti-tTG IgA âm tính.",
+     "n": "BSG IBS 2021 làm huyết thanh celiac khi lần đầu có triệu chứng kiểu ruột kích thích; ở đây táo bón, đầy bụng có nguyên nhân rõ, có thể hoãn và làm nếu triệu chứng còn sau khi ăn đều."
+    },
+    "calprotectin": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "BSG IBS 2021: calprotectin cho người < 45 tuổi có tiêu chảy; Dung táo bón."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn ăn uống: sàng lọc dương tính, nghĩ nhiều chứng ăn vô độ tâm thần (bulimia nervosa, ICD-11 6B81; ICD-10 F50.2), bù trừ không nôn: nhịn đói, vận động quá sức, thuốc xổ",
+     "n": "Cơn ăn mất kiểm soát 2–3 lần/tuần khoảng 2,5 tháng, bù trừ lặp lại, bận tâm cân nặng, khổ sở, cân bình thường (WHO ICD-11 CDDR 2024, 6B81, tr. 404–405). Chuyên khoa xác nhận.",
+     "ok": 1
+    },
+    {
+     "t": "Táo bón, đầy bụng, chóng mặt do ăn thất thường và lạm dụng thuốc nhuận tràng, nặng lên sau chuyến xe; chưa thấy biến chứng cấp",
+     "n": "Không dấu báo động tiêu hóa; điện tim, điện giải bình thường.",
+     "ok": 1
+    },
+    {
+     "t": "Viêm mũi do thuốc co mạch dùng kéo dài, trên nền nghi viêm mũi dị ứng",
+     "n": "Xịt xylometazolin gần 2 năm, ngưng là nghẹt (EPOS 2020, mục 6.1.10.1).",
+     "ok": 1
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Chị gái bị Basedow, hồi hộp, run khi đói; nhưng mạch 62, giáp không to, không sợ nóng, TSH bình thường."
+    },
+    {
+     "t": "Bệnh tiêu hóa thực thể (ung thư, viêm ruột, celiac, tắc ruột)",
+     "n": "Không máu trong phân, không sụt cân, không khối, không đau đêm (BSG IBS 2021, Box 1); triệu chứng khớp với cách ăn và thuốc xổ."
+    },
+    {
+     "t": "Chán ăn tâm thần (ICD-11 6B80)",
+     "n": "BMI 21,2, không thấp cân. Ăn vô độ kèm bù trừ mà cân không thấp thì nghĩ 6B81 (WHO ICD-11 CDDR 2024, tr. 407)."
+    },
+    {
+     "t": "Rối loạn ăn uống vô độ (ICD-11 6B82)",
+     "n": "Loại: có hành vi bù trừ lặp lại (WHO ICD-11 CDDR 2024, 6B81, tr. 407)."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sau ngồi xe lâu",
+     "n": "Phù mắt cá hai bên thoáng qua đã hết; bắp chân không đau, không chênh chu vi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói rõ, không phán xét: đây là rối loạn ăn uống hay gặp, chữa được, không phải 'thiếu ý chí'; giữ kín thông tin, cùng chọn nơi khám ngoài bệnh viện em làm",
+     "v": "c",
+     "n": "Người bệnh dễ xấu hổ, sợ kỳ thị (NICE NG69 2017, 1.1.1); đánh giá ảnh hưởng của môi trường làm việc (1.1.5); cần điều trị sớm (1.2.1)."
+    },
+    {
+     "t": "Chuyển ngay (viết giấy trong lần khám này) đến dịch vụ rối loạn ăn uống hoặc bác sĩ tâm thần, nhà trị liệu cho người lớn, kèm tóm tắt và kết quả",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.2.10. Đầu tay ở người lớn: tự giúp có hướng dẫn theo CBT cho chứng ăn vô độ (1.5.2, 1.5.3) hoặc CBT chuyên biệt rối loạn ăn uống (APA 2023, khuyến cáo 13)."
+    },
+    {
+     "t": "Hỏi thẳng ý nghĩ tự sát, tự hại; sàng lọc trầm cảm, lo âu, ám ảnh, rượu và chất",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.2.9; chứng ăn vô độ tăng nguy cơ tự sát, dùng chất (WHO ICD-11 CDDR 2024, 6B81, tr. 406)."
+    },
+    {
+     "t": "Giảm dần rồi ngưng thuốc xổ, không cấp thêm toa; giải thích thuốc nhuận tràng không làm giảm hấp thu năng lượng nên không giúp giảm cân",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.10.7. Tốc độ giảm cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng tập bù quá sức; tập lại bữa ăn đều trong ngày, kể cả ca đêm, thay cho nhịn rồi ăn dồn",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.10.8; bước đầu của CBT là lập nếp ăn đều (1.5.5)."
+    },
+    {
+     "t": "Ngưng xylometazolin; thay bằng rửa hoặc xịt nước muối 0,9% và corticoid xịt mũi, báo trước mấy đêm đầu có thể nghẹt hơn",
+     "v": "c",
+     "n": "ARIA-EAACI 2024–2025 (mục 5.2.2): không dùng co mạch mũi quá 5 ngày; EPOS 2020 (mục 6.1.10.1): dùng kéo dài gây viêm mũi do thuốc; QĐ 4235/QĐ-BYT 2012 (bài Ho kéo dài, mục 3.1): nước muối và corticoid xịt; Ostroumova 2020: ngưng thuốc gây bệnh là nền tảng."
+    },
+    {
+     "t": "Xếp ưu tiên theo túi tiền: điện tim, điện giải, TSH làm trước; phần còn lại hoãn hoặc bỏ, và nói rõ vì sao",
+     "v": "c",
+     "n": "Ba xét nghiệm đổi được quyết định hôm nay (NICE NG69 2017, 1.10.1, 1.10.2; ATA 2016, mục B2). Công thức máu, đường huyết vừa làm."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu và hẹn khám lại tại phòng khám sau 1–2 tuần (sinh hiệu, thuốc xổ, mũi, đã đến chuyên khoa chưa)",
+     "v": "c",
+     "n": "Rối loạn điện giải nặng, mất nước nặng, dấu suy cơ quan cần cấp cứu (NICE NG69 2017, 1.10.3). Mốc 1–2 tuần do biên tập chọn."
+    },
+    {
+     "t": "Thuốc ức chế tái hấp thu serotonin (fluoxetin 60 mg/ngày) do chuyên khoa cân nhắc, kèm trị liệu",
+     "v": "a",
+     "n": "APA 2023 (khuyến cáo 13): kê kèm CBT ngay từ đầu hoặc khi trị liệu đơn thuần đáp ứng ít sau 6 tuần. NICE NG69 2017 đặt trị liệu tâm lý làm đầu tay, chỉ cấm dùng thuốc đơn độc (1.5.11). Hai cách đều chấp nhận."
+    },
+    {
+     "t": "Đánh giá dinh dưỡng trong nhóm đa chuyên khoa",
+     "v": "a",
+     "n": "APA 2023 (khuyến cáo 9): kế hoạch điều trị toàn diện, lấy người bệnh làm trung tâm, thường do nhóm đa chuyên khoa. Phụ thuộc khả năng chi trả."
+    },
+    {
+     "t": "Cấp thêm toa nhuận tràng 'cho hết táo' theo yêu cầu rồi hẹn khi nào hết thuốc thì quay lại",
+     "v": "w",
+     "n": "Tiếp tay hành vi bù trừ; NICE NG69 2017 1.10.7 khuyên giảm và ngưng."
+    },
+    {
+     "t": "Khen giữ dáng, khuyên ăn kiêng thêm, hoặc trấn an 'BMI bình thường, SCOFF không nôn nên không sao'",
+     "v": "w",
+     "n": "Không dùng một chỉ số như BMI (NICE NG69 2017, 1.2.8) hay một công cụ sàng lọc đơn độc (1.2.5)."
+    },
+    {
+     "t": "Kê fluoxetin ở phòng khám rồi thôi, không chuyển trị liệu",
+     "v": "w",
+     "n": "Không dùng thuốc làm điều trị duy nhất (NICE NG69 2017, 1.5.11)."
+    },
+    {
+     "t": "Kê tiếp thuốc co mạch mũi vì em quen dùng",
+     "v": "w",
+     "n": "Duy trì nghẹt dội ngược (ARIA-EAACI 2024–2025, mục 5.2.2; EPOS 2020, mục 6.1.10.1)."
+    },
+    {
+     "t": "Kê thuốc lợi tiểu cho đỡ 'nặng người', phù sau đi xe",
+     "v": "h",
+     "n": "Phù đã hết; người đang nhịn, dùng thuốc xổ thêm lợi tiểu dễ rối loạn dịch, điện giải (NICE NG69 2017, 1.10.1); lợi tiểu cũng là một cách bù trừ (WHO ICD-11 CDDR 2024, 6B81, tr. 404)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sàng lọc rối loạn ăn uống dương tính, nghĩ nhiều chứng ăn vô độ tâm thần (ICD-11 6B81; ICD-10 F50.2 'Chứng ăn bừa bãi' theo TT 06/2026/TT-BYT), bù trừ không nôn; cần chuyên khoa xác nhận",
+     "Hiện ổn định thể chất: cân bình thường, mạch 62, điện giải, ECG bình thường; không ý nghĩ tự hại",
+     "Táo bón, đầy bụng, chóng mặt do ăn thất thường và thuốc xổ, khởi lên sau chuyến xe đường dài",
+     "Viêm mũi do thuốc co mạch (xylometazolin gần 2 năm), nghi nền viêm mũi dị ứng",
+     "Đã xét và loại bước đầu: cường giáp, bệnh tiêu hóa thực thể"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao không điển hình: cân bình thường, không nôn, không nói 'sợ béo', đến vì bụng và xin thuốc, lại là điều dưỡng tự giải thích được mọi thứ. Gợi ý nằm ở: xin thêm thuốc xổ, triệu chứng tiêu hóa chưa giải thích được, chóng mặt, bỏ bữa, cân nhiều lần (NICE NG69 2017, 1.2.6).",
+     "Thứ tự hỏi: chuyến xe và triệu chứng bụng → dấu báo động → ăn ngày mấy bữa, ca đêm → cân nặng, cân mấy lần, nghĩ gì về cơ thể → có lúc ăn không dừng được không → sau đó làm gì (nhịn, tập, nôn, thuốc) → đang uống thuốc xổ ra sao → hồi hộp, run, gia đình bệnh giáp → mọi thuốc đang dùng, kể cả thuốc mũi → tâm trạng, ý nghĩ tự hại.",
+     "SCOFF: mất kiểm soát ăn (có) và thức ăn chi phối cuộc sống (có) = 2 điểm, tới ngưỡng nghĩ nhiều (Morgan 1999); câu tự gây nôn trả lời 'không' dễ làm người khám dừng sớm. SCOFF chỉ để gợi nghi ngờ, không để chẩn đoán.",
+     "Tiêu chuẩn 6B81: ăn vô độ lặp lại (ví dụ ≥ 1 lần/tuần trong ≥ 1 tháng), bù trừ không phù hợp (nhịn đói, thuốc xổ, vận động gắng sức đều tính), bận tâm cân nặng có thể chỉ lộ qua việc cân lặp lại, đếm calo; khổ sở hoặc suy giảm chức năng; không đủ tiêu chuẩn chán ăn tâm thần (WHO ICD-11 CDDR 2024, tr. 404). Cốt lõi của cơn ăn là mất kiểm soát, lượng ăn có thể chỉ 'lớn theo cảm nhận' (tr. 405).",
+     "Khám theo mục đích: nhân trắc, mạch và huyết áp tư thế, tuyến giáp, bụng, răng, mũi, bắp chân (sau ngồi xe lâu), tâm thần. Khám bình thường không loại rối loạn ăn uống.",
+     "Loại cường giáp bằng một TSH (ATA 2016, mục B2). Loại bệnh tiêu hóa bằng dấu báo động: máu trong phân, sụt cân, khối, thiếu máu, tuổi (BSG IBS 2021, Box 1); không có dấu nào, công thức máu bình thường, nên chưa cần nội soi. Triệu chứng còn sau khi ăn đều thì xét lại."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là chuyển chuyên khoa ngoại trú ngay, không phải 'hẹn thêm xem sao' (NICE NG69 2017, 1.2.10) và cũng không nhập viện: không rối loạn điện giải nặng, mất nước nặng hay dấu suy cơ quan (1.10.3).",
+     "Phòng khám làm được ngay: gọi tên vấn đề, hỏi an toàn, chặn việc cấp thêm thuốc xổ, đặt lại bữa ăn đều, xử lý thuốc mũi. Trị liệu có cấu trúc: chương trình tự giúp theo CBT kèm 4–9 buổi ngắn trong 16 tuần; không hiệu quả sau 4 tuần thì CBT-ED cá nhân (NICE NG69 2017, 1.5.3, 1.5.4). Trị liệu tâm lý ít tác động lên cân nặng, nên nói trước để em không kỳ vọng giảm cân (1.5.1).",
+     "Thuốc: APA 2023 khuyến cáo SSRI kèm CBT (từ đầu hoặc khi đáp ứng ít sau 6 tuần); NICE không cho dùng đơn độc. Người có rối loạn ăn uống đang dùng thuốc ảnh hưởng tim cần theo dõi ECG (NICE NG69 2017, 1.8.17). Phòng khám không tự khởi trị.",
+     "Không đủ tiền: làm ECG, điện giải, TSH trước; bỏ công thức máu, đường huyết vừa làm; celiac hoãn; không nội soi, không chụp. Nói giá trị của từng thứ để em quyết.",
+     "Thuốc mũi: ngưng thuốc co mạch, dùng corticoid xịt và nước muối. Nếu nghẹt đến không ngủ được, ARIA-EAACI 2024–2025 (mục 5.1.4) cho phép cân nhắc co mạch dưới 5 ngày khi mới bắt đầu corticoid xịt; người đã lệ thuộc thì nên tránh nếu chịu được (nhận xét của biên tập). Cách ngưng dần từng bên: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Xylometazolin xịt mũi (thuốc đang tự dùng) – NGƯNG",
+      "ham_luong": "Theo chai đang dùng",
+      "lieu": "Ngưng",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại kéo dài",
+      "ghi_chu": "ARIA-EAACI 2024–2025, mục 5.2.2 (không quá 5 ngày); EPOS 2020, mục 6.1.10.1; Ostroumova 2020."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% xịt hoặc rửa mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Xịt, rửa hai bên mũi 2–4 lần/ngày",
+      "duong": "Mũi",
+      "thoi_diem": "Trước khi xịt corticoid",
+      "so_ngay": "Đến lần tái khám, dùng tiếp khi còn triệu chứng",
+      "ghi_chu": "QĐ 4235/QĐ-BYT 2012, bài Ho kéo dài, mục 3.1."
+     },
+     {
+      "thuoc": "Fluticason propionat (hoặc budesonid) xịt mũi",
+      "ham_luong": "Dạng xịt mũi, hàm lượng mỗi nhát theo nhãn",
+      "lieu": "1–2 xịt mỗi bên mũi × 2 lần/ngày",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Sáng và tối, sau rửa mũi",
+      "so_ngay": "Đánh giá lại sau 1–2 tuần (mốc biên tập); thời gian tổng không có trong tài liệu đã tải",
+      "ghi_chu": "QĐ 4235/QĐ-BYT 2012, bài Ho kéo dài, mục 3.1 (viêm mũi dị ứng, vận mạch)."
+     },
+     {
+      "thuoc": "Thuốc nhuận tràng (toa cũ và loại tự mua) – giảm dần rồi ngưng",
+      "ham_luong": "—",
+      "lieu": "Không cấp thêm; giảm dần đến ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Bắt đầu từ hôm nay",
+      "so_ngay": "Xem lại sau 1–2 tuần",
+      "ghi_chu": "NICE NG69 2017, 1.10.7. Nhịp giảm không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ăn đều các bữa, đừng bỏ bữa để 'bù'; ngày trực đêm cũng lên bữa trước. Lỡ có một cơn ăn nhiều thì bữa sau vẫn ăn bình thường, không phạt mình.",
+     "Ngưng tập bù, giảm dần rồi bỏ thuốc xổ; thuốc xổ không giúp giảm cân (NICE NG69 2017, 1.10.7, 1.10.8).",
+     "Đừng lên cân ở khoa mỗi ca trực; chuyện cân và ứng dụng đếm calo sẽ bàn cùng nhà trị liệu (lời khuyên thực hành).",
+     "Không xịt thuốc co mạch nữa; rửa mũi, xịt corticoid đều, đừng ngưng sớm vì chưa thấy đỡ ngay.",
+     "Đi cấp cứu nếu ngất, tim đập loạn hoặc đau ngực, yếu cơ, chuột rút nhiều, không ăn uống được; có ý nghĩ làm hại mình thì nói ngay với người thân và đến viện (NICE NG69 2017, 1.2.9, 1.10.3).",
+     "Đến chuyên khoa theo giấy giới thiệu, mang theo kết quả; hẹn lại phòng khám sau 1–2 tuần (mốc biên tập, không lấy từ tài liệu)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau khoảng 8 tuần",
+   "tiep_don": "Chị Dung tái khám theo hẹn, khoảng 8 tuần sau lần trước. Chị đã đến chuyên khoa và đang trị liệu. Sinh hiệu: mạch 68 l/p, HA 104/66 mmHg, nhiệt 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%, cân nặng 53,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển Dung lên tuyến trên soi dạ dày, xét nghiệm lại toàn bộ 'cho chắc'. Không có dấu báo động tiêu hóa để làm thế (BSG IBS 2021, Box 1); em tốn tiền, lỡ buổi trị liệu và dễ nghĩ vấn đề nằm ở ruột chứ không phải ở vòng ăn – bù.",
+    "nhap_vien": "Cho em nằm viện 'theo dõi cho khỏi hẳn' khi sinh hiệu bình thường. Không có tiêu chí nội trú nào (NICE NG69 2017, 1.11.3) và không dùng nội trú chỉ để trị liệu tâm lý (1.11.4). Em mất lương, lộ chuyện ở nơi làm, mất lòng tin và có thể bỏ trị liệu."
+   },
+   "loi_mo": "Bác sĩ ơi, em đỡ nhiều lắm. Bụng êm, hết chóng mặt, mũi cũng thở được rồi. Em tính hỏi bác sĩ vài chuyện.",
+   "sinh_hieu": {
+    "mach": 68,
+    "ha": "104/66",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "tien_trien",
+     "noi_dung": "Sau lần trước, Dung khám tâm thần ở bệnh viện khác, được xác nhận chứng ăn vô độ, làm chương trình tự giúp theo CBT với nhà trị liệu, đã được 6 buổi ngắn. Không dùng thuốc tâm thần.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã xác nhận, đang trị liệu, chưa xong liệu trình"
+    },
+    {
+     "id": "hanh_vi",
+     "noi_dung": "Sáu tuần nay không có cơn ăn mất kiểm soát, không nhịn bù, không tập bù. Ăn đủ bữa, kể cả ca đêm, mang theo đồ ăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết ăn vô độ và bù trừ khoảng 6 tuần"
+    },
+    {
+     "id": "thuoc_xo",
+     "noi_dung": "Bỏ hẳn thuốc xổ sau hai tuần giảm dần. Đi cầu đều, không đầy bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng thuốc nhuận tràng, hết táo bón"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Hết chóng mặt, hết hồi hộp, không run, không yếu cơ, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết triệu chứng cơ thể"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Ngưng xylometazolin từ hôm khám, bốn năm đêm đầu nghẹt khó chịu rồi đỡ dần. Đang xịt fluticason mỗi ngày, mũi thở thông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng co mạch, mũi thông"
+    },
+    {
+     "id": "lo_con",
+     "noi_dung": "Còn vài hôm soi gương thấy không thích bụng mình, muốn bỏ bữa, nhưng nhắn cho nhà trị liệu và vẫn ăn. Không còn cân ở khoa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn ý nghĩ về hình thể: chưa hết nguy cơ"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Vui hơn, ngủ bù được, đã kể cho một người bạn thân. Không ý nghĩ tự hại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tâm trạng cải thiện, không tự hại"
+    },
+    {
+     "id": "du_dinh",
+     "noi_dung": "'Em thấy khỏi rồi, hay em ngưng trị liệu cho đỡ tốn. Với lại cuối tháng em đi xe về quê ăn cưới, bác sĩ cho em xin chai thuốc mũi với ít thuốc xổ mang theo phòng hờ.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Muốn ngưng trị liệu sớm; lo tái phát khi đi xa; xin thuốc dự phòng",
+     "dieu_kien_lo": "Khi bác sĩ hỏi kế hoạch sắp tới, chuyện đi xa, hoặc em muốn hỏi gì."
+    },
+    {
+     "id": "tien",
+     "noi_dung": "'Có phải thử máu, đo tim lại không bác sĩ? Em hỏi trước để tính tiền.'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Vẫn lo chi phí"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh vẫn đều.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Kinh đều"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn. Cân 53,5 kg, BMI 21,4 kg/m². Niêm mạc hồng, môi không khô, không phù.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 104/66 mmHg, mạch 66 l/p. Đứng 3 phút: 102/66 mmHg, mạch 80 l/p, không choáng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 68 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 68 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau, không khối.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi hồng, cuốn mũi hết phù, không chảy máu, không vảy.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to. Tuyến mang tai không to.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Nói chuyện thoải mái, nhìn bác sĩ. Khí sắc ổn, còn bận tâm nhẹ về hình thể. Không ý tưởng tự sát, tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "a",
+     "r": "Na 140 · K 4,1 · Cl 103 mmol/L",
+     "bang": {
+      "na": 140,
+      "k": 4.1,
+      "cl": 103
+     },
+     "n": "Không bắt buộc: đã hết hành vi bù trừ và triệu chứng, lần trước bình thường (NICE NG69 2017, 1.10.1 đánh giá khi còn bù trừ)."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Không chỉ định; ECG 8 tuần trước bình thường.",
+     "n": "Không còn yếu tố nguy cơ (NICE NG69 2017, 1.10.2)."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Không lặp.",
+     "n": "TSH bình thường, triệu chứng đã hết."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không lặp.",
+     "n": "Không có lý do mới."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Chứng ăn vô độ tâm thần đang điều trị, đáp ứng tốt: khoảng 6 tuần không ăn vô độ, không bù trừ; liệu trình chưa xong",
+     "n": "Bệnh diễn tiến thay đổi, có thể từng đợt; thuyên giảm trên 1 năm thì ít tái phát (WHO ICD-11 CDDR 2024, 6B81, tr. 405).",
+     "ok": 1
+    },
+    {
+     "t": "Đã hết táo bón, đầy bụng, chóng mặt, hồi hộp",
+     "n": "Khớp với nguyên nhân ăn thất thường và thuốc xổ.",
+     "ok": 1
+    },
+    {
+     "t": "Viêm mũi do thuốc co mạch đã hồi phục; còn theo dõi nền viêm mũi dị ứng",
+     "n": "Mũi thông sau khi ngưng co mạch.",
+     "ok": 1
+    },
+    {
+     "t": "Cường giáp",
+     "n": "TSH bình thường, triệu chứng hết khi ăn đều."
+    },
+    {
+     "t": "Bệnh tiêu hóa thực thể",
+     "n": "Triệu chứng hết sau khi đổi cách ăn và ngưng thuốc xổ; không dấu báo động."
+    },
+    {
+     "t": "Đã khỏi hẳn, không cần theo dõi",
+     "n": "Mới 6 tuần, còn ý nghĩ bỏ bữa, sắp đi xa; chưa gọi là khỏi (WHO ICD-11 CDDR 2024, 6B81, tr. 405)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ghi nhận tiến bộ; khuyên đi hết liệu trình trị liệu, không ngưng vì đã đỡ",
+     "v": "c",
+     "n": "Tự giúp có hướng dẫn thường 4–9 buổi trong 16 tuần (NICE NG69 2017, 1.5.3); cuối liệu trình giãn buổi và tập trung giữ kết quả, giảm tái phát (1.5.5, viết cho CBT-ED cá nhân)."
+    },
+    {
+     "t": "Cùng lập kế hoạch cho chuyến đi: giữ bữa đều trên xe, mang đồ ăn, không cân ngay khi về, biết nhắn ai khi muốn bỏ bữa hoặc ăn dồn",
+     "v": "c",
+     "n": "Chuẩn bị trước cho tình huống từng làm nặng (NICE NG69 2017, 1.5.5). Các mẹo cụ thể là lời khuyên thực hành, bàn cùng nhà trị liệu."
+    },
+    {
+     "t": "Từ chối cấp thuốc xổ và thuốc co mạch mang theo; giải thích lý do, đưa cách thay thế (nước muối, corticoid xịt; táo bón kéo dài thì khám lại)",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.10.7; ARIA-EAACI 2024–2025, mục 5.2.2."
+    },
+    {
+     "t": "Hỏi lại ý nghĩ tự hại, tâm trạng, hành vi bù trừ ở mỗi lần gặp",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.2.9; WHO ICD-11 CDDR 2024, 6B81, tr. 406."
+    },
+    {
+     "t": "Không làm lại xét nghiệm thường quy; chỉ làm điện giải, ECG khi tái diễn thuốc xổ, nôn, nhịn hoặc có chóng mặt, hồi hộp, yếu cơ",
+     "v": "c",
+     "n": "Đánh giá điện giải khi còn hành vi bù trừ, ECG theo yếu tố nguy cơ (NICE NG69 2017, 1.10.1, 1.10.2)."
+    },
+    {
+     "t": "Hẹn tái khám khi kết thúc liệu trình (khoảng 2 tháng nữa) và sớm hơn nếu có dấu tái phát",
+     "v": "c",
+     "n": "Theo dõi giữ kết quả cuối liệu trình (NICE NG69 2017, 1.5.5). Mốc 2 tháng do biên tập chọn."
+    },
+    {
+     "t": "Gửi tóm tắt cho nhà trị liệu khi em đồng ý, thống nhất ai theo dõi việc gì",
+     "v": "a",
+     "n": "Phối hợp khi nhiều dịch vụ cùng chăm sóc (NICE NG69 2017, 1.1.11)."
+    },
+    {
+     "t": "Đồng ý ngưng trị liệu ngay vì đã hết triệu chứng",
+     "v": "w",
+     "n": "Mới vài tuần; liệu trình thường kéo 16 tuần (NICE NG69 2017, 1.5.3), thuyên giảm phải trên 1 năm mới ít tái phát (WHO ICD-11 CDDR 2024, tr. 405)."
+    },
+    {
+     "t": "Cấp ít thuốc xổ 'phòng hờ' cho chuyến đi",
+     "v": "w",
+     "n": "Mở lại đường bù trừ vừa bỏ (NICE NG69 2017, 1.10.7)."
+    },
+    {
+     "t": "Kê xylometazolin để đi xe máy lạnh",
+     "v": "w",
+     "n": "Nguy cơ lệ thuộc lại (ARIA-EAACI 2024–2025, mục 5.2.2; EPOS 2020, mục 6.1.10.1)."
+    },
+    {
+     "t": "Khen cân đẹp, bàn chế độ giữ dáng trước đám cưới",
+     "v": "w",
+     "n": "Bình phẩm cân nặng chính là thứ đã khơi chuyện; không dùng cân nặng làm thước đo khỏi bệnh (NICE NG69 2017, 1.2.8)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Chứng ăn vô độ tâm thần (ICD-11 6B81) đang điều trị, đáp ứng tốt, khoảng 6 tuần hết ăn vô độ và bù trừ; chưa coi là khỏi",
+     "Hết táo bón, đầy bụng, chóng mặt, hồi hộp; sinh hiệu bình thường",
+     "Viêm mũi do thuốc đã hồi phục, còn nền viêm mũi dị ứng",
+     "Yếu tố tái phát cần dự phòng: chuyến đi xa, bình phẩm cân nặng, ca đêm bỏ bữa"
+    ],
+    "phan_tich_chan_doan": [
+     "Xác nhận 'đỡ hoàn toàn' bằng đúng những gì đã bất thường: cơn ăn, từng cách bù trừ, thuốc xổ, triệu chứng cơ thể, mạch – huyết áp tư thế, mũi, tâm trạng. Cân nặng gần như không đổi và không phải tiêu chí.",
+     "Hết triệu chứng cấp không đồng nghĩa khỏi bệnh: diễn tiến có thể từng đợt thuyên giảm – nặng lại; người giữ được thuyên giảm trên 1 năm thì ít tái phát (WHO ICD-11 CDDR 2024, 6B81, tr. 405).",
+     "Táo bón, chóng mặt, hồi hộp đã hết khi bỏ nguyên nhân, củng cố việc không cần nội soi hay làm lại TSH."
+    ],
+    "phan_tich_xu_tri": [
+     "Về, hẹn lại: ổn định thể chất, đang được điều trị đúng nơi. Giữ liệu trình đến cuối (NICE NG69 2017, 1.5.3, 1.5.5). Nếu trị liệu kém đáp ứng thì CBT-ED cá nhân (1.5.4); APA 2023 (khuyến cáo 13) cân nhắc thêm SSRI. Ở đây đáp ứng tốt nên chưa cần thuốc.",
+     "Khi nào làm lại xét nghiệm dù đã đỡ: tái diễn thuốc xổ, nôn, nhịn kéo dài hoặc có triệu chứng tim, cơ (NICE NG69 2017, 1.10.1, 1.10.2).",
+     "Khi nào ngưng thuốc: thuốc xổ và co mạch mũi đã ngưng, không dùng lại. Corticoid xịt: dùng tiếp khi còn triệu chứng dị ứng; mốc và cách ngưng không có trong tài liệu đã tải, bác sĩ tai mũi họng đánh giá nếu tái nghẹt."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Fluticason propionat (hoặc budesonid) xịt mũi",
+      "ham_luong": "Theo nhãn",
+      "lieu": "Giữ 1–2 xịt mỗi bên × 2 lần/ngày khi còn triệu chứng",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "Đến lần tái khám rồi đánh giá lại",
+      "ghi_chu": "QĐ 4235/QĐ-BYT 2012, bài Ho kéo dài, mục 3.1; không đổi thuốc đang dùng."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% xịt hoặc rửa mũi",
+      "ham_luong": "0,9%",
+      "lieu": "2–4 lần/ngày khi cần, nhất là khi đi xe máy lạnh",
+      "duong": "Mũi",
+      "thoi_diem": "Trong ngày",
+      "so_ngay": "Khi còn triệu chứng",
+      "ghi_chu": "QĐ 4235/QĐ-BYT 2012, bài Ho kéo dài, mục 3.1."
+     }
+    ],
+    "dan_do": [
+     "Đi đủ các buổi trị liệu, kể cả khi thấy ổn.",
+     "Đi xe xa: ăn đúng bữa, không nhịn để 'trừ' cỗ cưới; nặng bụng, sưng nhẹ sau ngồi lâu không phải lý do dùng thuốc (lời khuyên thực hành).",
+     "Quay lại sớm nếu có lại cơn ăn không dừng được, nhịn bù, muốn dùng thuốc xổ, chóng mặt, hồi hộp, hoặc buồn chán kéo dài.",
+     "Đi cấp cứu hoặc nói ngay với người thân nếu ngất, đau ngực, hay có ý nghĩ làm hại mình (NICE NG69 2017, 1.2.9, 1.10.3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Dung đi hết chương trình trị liệu, giãn dần các buổi. Chuyến về quê ăn cưới em giữ được bữa ăn; có một tối ăn nhiều, hôm sau vẫn ăn bình thường và kể lại với nhà trị liệu. Một năm sau em không còn cơn ăn mất kiểm soát hay hành vi bù trừ, không dùng lại thuốc co mạch mũi, vẫn đi làm và ăn trưa cùng khoa.",
+ "nhieu": [
+  "Chuyến xe đường dài: dễ đóng khung 'táo bón, phù do ngồi lâu' rồi cấp thêm thuốc.",
+  "Cân bình thường, không nôn, răng và da bình thường: dễ nghĩ không thể là rối loạn ăn uống.",
+  "Chị gái bị Basedow, hồi hộp, run tay: kéo suy nghĩ sang cường giáp.",
+  "Điều dưỡng tự giải thích triệu chứng, than thiếu tiền: dễ làm buổi khám chỉ còn chuyện toa thuốc và giá xét nghiệm."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình: rối loạn ăn uống ở người cân bình thường hay lộ bằng triệu chứng tiêu hóa, chóng mặt, xin thuốc xổ (NICE NG69 2017, 1.2.6).",
+  "Tái khám theo hẹn không phải lần khám 'cho có': triệu chứng chưa hết là lúc hỏi lại từ đầu.",
+  "Thiếu tiền: chọn xét nghiệm đổi được quyết định (điện giải, ECG, TSH); không lặp thứ vừa làm.",
+  "Không có siêu âm không làm yếu chẩn đoán: rối loạn ăn uống chẩn đoán bằng bệnh sử, không bằng hình ảnh.",
+  "Luôn hỏi mọi thuốc đang dùng, kể cả thuốc xịt mũi: co mạch kéo dài phải ngưng và thay đúng cách.",
+  "Đỡ hết triệu chứng chưa phải khỏi: giữ trị liệu, dự phòng tái phát."
+ ],
+ "diem_nho": [
+  "ICD-11 6B81: ăn vô độ (mất kiểm soát) và bù trừ lặp lại, ví dụ ≥ 1 lần/tuần trong ≥ 1 tháng; bù trừ gồm nôn, nhịn đói, thuốc xổ, lợi tiểu, vận động gắng sức (WHO ICD-11 CDDR 2024, tr. 404).",
+  "SCOFF ≥ 2 gợi ý chán ăn hoặc ăn vô độ (Morgan 1999); không dùng đơn độc (NICE NG69 2017, 1.2.5).",
+  "Nghi rối loạn ăn uống: chuyển ngay dịch vụ phù hợp tuổi (NICE NG69 2017, 1.2.10).",
+  "Ăn vô độ ở người lớn: tự giúp theo CBT → CBT-ED; không dùng thuốc đơn độc (NICE NG69 2017, 1.5.2–1.5.4, 1.5.11). APA 2023: CBT-ED kèm SSRI (ví dụ fluoxetin 60 mg/ngày) từ đầu hoặc khi đáp ứng ít sau 6 tuần.",
+  "Co mạch mũi không quá 5 ngày (ARIA-EAACI 2024–2025, mục 5.2.2)."
+ ],
+ "nguon": [
+  "NICE NG69 2017 (cập nhật 2020), Eating disorders: recognition and treatment – kho tltk-10000-ca (Tâm thần cơ bản/Quốc tế).",
+  "WHO – ICD-11 CDDR 2024 – TL-0571 – 6B81 (tr. 404–407).",
+  "APA 2023, Practice Guideline for the Treatment of Patients With Eating Disorders, Am J Psychiatry 2023;180:167-171 – nguồn bổ sung tự tìm (bản chữ TL-0583 trong kho là nhầm tệp USPSTF): https://psychiatryonline.org/doi/10.1176/appi.ajp.23180001",
+  "Morgan JF và cs., SCOFF, BMJ 1999 – TL-0601.",
+  "ATA 2016, cường giáp – TL-0324 – mục B2.",
+  "BSG 2021, hội chứng ruột kích thích – TL-0220 – Box 1, khuyến cáo xét nghiệm ở tuyến cơ sở.",
+  "ARIA-EAACI 2024–2025, Phần I – TL-0546 – mục 5.1.4, 5.2.2.",
+  "EPOS 2020 – TL-0087 – mục 6.1.10.1.",
+  "BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp – TL-0131 – bài Ho kéo dài, mục 3.1.",
+  "BYT – TT 06/2026/TT-BYT, mã hóa ICD-10 – TL-0001 (F50.2).",
+  "Nguồn bổ sung tự tìm: Ostroumova OD và cs., Rhinitis medicamentosa, Vestn Otorinolaringol 2020;85(3):75-82 (chỉ đọc tóm tắt) – https://doi.org/10.17116/otorino20208503175"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (25/12/2026). Đọc NICE NG69; TL-0571 6B80–6B81; APA 2023 (web); TL-0601; TL-0586; TL-0324 B2; TL-0220; TL-0546 5.1.4, 5.2.2; TL-0087 6.1.10; TL-0130 (co mạch mũi); TL-0131; TL-0443 Bài 26 (chỉ có chán ăn tâm thần, không dùng cho ca này).",
+  "Thiếu tài liệu: BYT chưa có bài về chứng ăn vô độ; nhịp giảm thuốc xổ, cách ngưng thuốc co mạch, thời gian dùng corticoid xịt, mốc tái khám không có nguồn (đã ghi là chọn của biên tập hoặc không có).",
+  "Mâu thuẫn mới: SSRI ở chứng ăn vô độ người lớn (APA 2023 với NICE NG69) – xem TT-0364_mau_thuan.md.",
+  "Cố ý không mô tả cách làm của hành vi bù trừ, không tên hay liều thuốc xổ, không nêu mức năng lượng hay cân nặng cần đạt. Không gắn ảnh da (khám da không then chốt)."
+ ]
+}
