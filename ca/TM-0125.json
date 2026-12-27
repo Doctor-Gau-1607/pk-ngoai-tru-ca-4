@@ -1,0 +1,866 @@
+{
+ "ma_ca": "TM-0125",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 (27/12/2026)",
+ "benh": "NH_viem_tai_giua_cap",
+ "so_cai": {
+  "chuyen_khoa": "Tai mũi họng + Mắt",
+  "chan_doan_dich": "Viêm tai giữa cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm xương chũm",
+   "Zona tai"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Thay đổi thời tiết",
+  "thuoc_dang_dung": "Thuốc nhỏ mắt corticoid",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát"
+ },
+ "benh_nhan": {
+  "ten": "Phan Đăng Khôi",
+  "tuoi": 0.75,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.8,
+  "chieu_cao": 71,
+  "xung_ho": "Bé trai 9 tháng, chỉ bập bẹ, khóc, ê a; mọi câu trả lời là của người nhà. Mẹ (chị Hiên) xưng \"em\", gọi con là \"cháu\" hoặc \"cu Khôi\", gọi bác sĩ là \"bác\"; bác sĩ gọi mẹ là \"chị\". Bà nội (bà Mận) xưng \"tôi\", gọi bác sĩ là \"bác sĩ\", gọi bé là \"thằng cu\".",
+  "tinh_cach": "Chị Hiên 26 tuổi, may gia công ở nhà, hiền, mệt vì thức đêm mấy hôm liền, trả lời thật nhưng hay liếc bà trước khi nói. Bà Mận 58 tuổi, làm ruộng, thương cháu, nói thẳng và to, không còn tin thuốc \"cho có\", tin mọc răng và thiếu chất.",
+  "kieu_nhieu": "Đã đi ba nơi chưa khỏi nên mệt và nghi ngờ: bà cắt lời, so sánh các chỗ, đòi \"thuốc mạnh\", đòi thử máu tổng quát. Chỉ dịu khi được giải thích cụ thể tìm thấy gì và bao lâu thì đỡ. Thuốc nhỏ mắt thì không coi là thuốc nên không tự kể.",
+  "nguoi_nha": "Mẹ bé (chị Hiên) và bà nội (bà Mận) cùng đi; mọi câu hỏi do mẹ hoặc bà trả lời (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Mẹ bé (chị Hiên)",
+  "ngoai_hinh": {
+   "da": "#f2cdac",
+   "toc": "#241810",
+   "kieuToc": "tre",
+   "ao": "#8fc3d8",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "khoc",
+   "nguoiNha": {
+    "da": "#e6b48d",
+    "toc": "#1b120d",
+    "kieuToc": "buoc",
+    "ao": "#8a6f9e",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "met"
+   }
+  }
+ },
+ "ly_do_kham": "Bé sốt, quấy khóc đêm, bú kém; đã khám ba nơi chưa đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản: công thức máu, đường huyết, sinh hóa nền (ure, creatinin, điện giải, CRP) và tổng phân tích nước tiểu. Không nuôi cấy, không xét nghiệm virus, không X-quang, siêu âm, CT, máy đo nhĩ lượng. Còn dùng được: đèn soi tai có bóng bơm hơi, ống nghe, nhiệt kế, máy đo SpO₂, cân trẻ. Bệnh viện huyện có khoa Nhi và phòng khám Tai Mũi Họng, cách khoảng 15 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · khám lần đầu",
+   "tiep_don": "Bé trai 9 tháng, 8,8 kg, mẹ và bà nội bế đến vì sốt, quấy khóc và bú kém; gia đình nói đã đi mấy chỗ mà chưa đỡ. Sinh hiệu: nhiệt 39,2 °C, mạch 150 l/p, nhịp thở 36 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Khôi còn tỉnh, bú được, không có biến chứng; NICE NG91 chỉ chuyển bệnh viện khi nhiễm trùng toàn thân nặng hoặc có biến chứng như viêm xương chũm, viêm màng não, liệt mặt (mục 1.1.14). Nằm khoa nhi mùa gió lạnh, bé lạ chỗ dễ bú kém hơn và có thêm nguy cơ lây chéo, cả nhà tốn công trông (phán đoán). Bà càng tin cháu bệnh rất nặng mà câu hỏi của bà về sức khỏe của cháu vẫn chưa được trả lời.",
+    "chuyen_tuyen": "Gửi ngay lên chuyên khoa Tai Mũi Họng khi chưa thử kháng sinh đủ liều nghĩa là gia đình phải đi thêm chỗ thứ tư, chờ đợi ở bệnh viện huyện trong lúc bé đang sốt và đau. AAP 2013 (Bảng 5) để dành hội chẩn và chọc hút cho khi thất bại hai loại thuốc; QĐ 5643 cho chỉ định chích rạch rộng hơn nên khám sớm không sai hẳn, nhưng liều đầu kháng sinh và thuốc giảm đau phải bắt đầu ngay tại đây (phán đoán)."
+   },
+   "loi_mo": "Bác ơi, cháu nó nóng với khóc cả đêm, bú thì bỏ giữa chừng. Nhà em đi ba chỗ rồi mà không đỡ, bác coi kỹ cho cháu một thể với ạ.",
+   "sinh_hieu": {
+    "mach": 150,
+    "ha": "Không đo",
+    "nhiet": "39,2",
+    "nhip_tho": 36,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cháu sốt, quấy khóc đêm, bú kém. Đã đi ba chỗ mà chưa đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Năm ngày trước gió mùa về, trời trở lạnh, cháu hắt hơi, sổ mũi trong, ho vài tiếng, hâm hấp 38 °C. Từ tối hôm kia sốt hẳn 39–39,4 °C, mũi đặc hơn, đêm nào cũng dậy khóc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc thời gian, yếu tố khởi phát (thay đổi thời tiết)"
+    },
+    {
+     "id": "tai",
+     "noi_dung": "Cứ đưa tay kéo, dụi tai bên phải. Đặt nằm nghiêng bên phải là khóc thét, đang bú cũng nhả ra khóc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau tai ở trẻ chưa biết nói"
+    },
+    {
+     "id": "chay_tai",
+     "noi_dung": "Chưa thấy nước hay mủ gì chảy ra tai, gối khô.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy tai"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Bú còn chừng hai phần ba, bỏ ăn dặm, trớ một lần sau cơn ho. Đi tiểu 5 bỉm một ngày, khóc có nước mắt, đi ngoài bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú, nôn, nước tiểu (mất nước)"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không co giật, không li bì, gọi là dậy, bế lên vẫn nhìn theo mẹ. Không thở mệt, không rít, không trớ tất cả những gì ăn vào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm toàn thân"
+    },
+    {
+     "id": "sau_tai",
+     "noi_dung": "Sau tai không sưng, không đỏ, hai vành tai vẫn áp như mọi khi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát viêm xương chũm"
+    },
+    {
+     "id": "mun_nuoc",
+     "noi_dung": "Không thấy mụn nước ở vành tai hay mặt; khóc thì miệng và hai mắt cân như nhau. Cháu chưa bị thủy đậu, lúc mang thai mẹ cũng không bị thủy đậu hay zona.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát zona tai"
+    },
+    {
+     "id": "ba_cho",
+     "noi_dung": "Chỗ đầu là quầy thuốc đầu ngõ: gói hạ sốt paracetamol 150 mg, ngày cho 3 gói, và siro ho thảo dược. Chỗ hai là phòng khám tư: nói viêm mũi họng, cho xịt mũi nước biển, thuốc long đờm. Chỗ ba là trạm y tế: nghe phổi, xem họng rồi dặn theo dõi. Cả ba chỗ không ai soi tai. Mẹ mang theo vỏ thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khám trước đó, thuốc đã nhận"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Đợt này và cả tháng nay cháu chưa uống kháng sinh nào. Hồi 5 tháng có uống amoxicillin một đợt vì viêm họng, không nổi mẩn gì. Chưa viêm tai lần nào, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh 30 ngày qua, dị ứng, tiền sử viêm tai"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Từ lúc sổ mũi mắt cháu hay chảy nước trong, ngủ dậy có ít ghèn khô ở khóe. Không ghèn vàng xanh, lòng trắng không đỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mắt đi kèm (viêm kết mạc mủ đổi lựa chọn kháng sinh)"
+    },
+    {
+     "id": "thuoc_mat",
+     "noi_dung": "Ba hôm nay mẹ nhỏ cho cháu lọ thuốc mắt mua ở quầy, mỗi mắt một giọt ngày ba lần. Vỏ lọ ghi tobramycin – dexamethason.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Mẹ không coi đó là thuốc. Chỉ kể khi bác sĩ hỏi có đang nhỏ, bôi, uống thêm gì kể cả thuốc nhỏ mắt, nhỏ mũi, hoặc hỏi về mắt rồi hỏi tiếp đã làm gì cho mắt.",
+     "y": "Đang dùng corticoid nhỏ mắt"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Đã tiêm đủ 3 mũi 5 trong 1, uống bại liệt và tiêm 1 mũi bại liệt lúc 5 tháng. Mũi sởi 9 tháng chưa tiêm, mũi bại liệt thứ hai cũng chưa. Phế cầu thì nhà định tiêm dịch vụ mà chưa đưa đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêm chủng"
+    },
+    {
+     "id": "moi_truong",
+     "noi_dung": "Ông nội hút thuốc lào trong nhà. Tối cháu hay nằm ngửa ôm bình sữa bú cho dễ ngủ. Ở nhà với mẹ, không đi nhà trẻ; con nhà bác bên cạnh đang sổ mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ viêm tai giữa"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng 3,1 kg, không sứt môi hở hàm ếch, chưa nằm viện. Bú mẹ, thêm sữa công thức và cháo bột. Đã ngồi vững, đang tập bò, bập bẹ ba ba.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, bệnh nền, phát triển"
+    },
+    {
+     "id": "tong_quat",
+     "noi_dung": "Bà nói: thằng cu hay ốm vặt, tôi sợ nó thiếu chất, thiếu máu. Đã lên đây thì bác sĩ khám tổng quát, thử máu coi nó thiếu cái gì cho tôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật: muốn kiểm tra tổng quát",
+     "nhieu": 1
+    },
+    {
+     "id": "moc_rang",
+     "noi_dung": "Bà bảo chắc cháu nó sốt mọc răng, đang nhú hai cái răng cửa dưới, chảy dãi suốt.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Mọc răng (nhiễu)",
+     "nhieu": 1
+    },
+    {
+     "id": "met_moi",
+     "noi_dung": "Đi ba chỗ tốn tiền mà cháu vẫn khóc; mẹ mấy đêm nay chỉ chợp mắt vài tiếng, bà thì bảo chỗ nào cũng cho thuốc cho có.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mệt mỏi, mất niềm tin",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy khi bị đặt nằm, bế đứng thì nín, còn nhìn theo và với đồ chơi. Khóc có nước mắt, môi lưỡi ướt, thóp trước phẳng, da ấm, đổ đầy mao mạch dưới 2 giây. Nhiệt 39,2 °C.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "TAI PHẢI: ống tai sạch, không mủ, không mụn nước; màng nhĩ phồng mức độ vừa, đỏ rực, đục, mất tam giác sáng, không rõ cán búa; bơm bóng khí gần như không di động. TAI TRÁI: màng nhĩ hơi hồng khi bé khóc, còn bóng, còn tam giác sáng, di động tốt. Mũi nhiều nhầy đục, họng đỏ nhẹ, không mủ. Lợi dưới hơi sưng, đang nhú hai răng cửa.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vùng sau tai hai bên không sưng, không đỏ, không phập phều; vành tai không bị đẩy ra trước; ấn sau tai bé không khóc tăng. Vài hạch góc hàm nhỏ, mềm. Cổ mềm.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc hai mắt không đỏ, không mủ, chảy ít nước mắt trong, giác mạc trong, mi không nề. Ấn vùng túi lệ không trào nhầy mủ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Mặt cân đối khi khóc, hai mắt nhắm kín, nhìn theo vật hai phía, cử động tứ chi đều, trương lực bình thường, không dấu màng não.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết, không mụn nước ở vành tai, cửa tai, mặt, miệng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 36 l/p, không rút lõm lồng ngực, không thở rít. Thông khí đều hai bên, không ran ẩm, không ran rít; chỉ nghe tiếng nghẹt mũi.",
+     "k": 1,
+     "hien": "Nhịp thở 36 l/p. Không rút lõm lồng ngực, không thở rít.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,8 kg, dài 71 cm, vòng đầu 45 cm; so với sổ lúc 4 và 6 tháng, đường cân nặng đi đúng kênh, không tụt. Lòng bàn tay hồng, không phù. Ngồi vững, chuyền đồ vật từ tay này sang tay kia, bập bẹ.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim nhanh đều 150 l/p theo cơn sốt, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 150 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "BC 14,6 G/L, trung tính 58%, Hb 112 g/L, tiểu cầu 360 G/L",
+     "n": "Không cần để chẩn đoán hay chọn thuốc viêm tai giữa chưa biến chứng (AWaRe 2022 mục 5, tr. 38). Bà muốn thử máu xem thiếu chất: giải thích và hẹn khi bé khỏe (phán đoán)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "24 mg/L",
+     "n": "Không đổi quyết định: chẩn đoán dựa vào soi tai (AAP 2013 KAS 1A)."
+    },
+    "ua": {
+     "v": "n",
+     "r": "Bạch cầu âm tính, nitrit âm tính",
+     "n": "Đã thấy ổ nhiễm khuẩn ở tai; bé chưa có dấu hiệu tiết niệu."
+    },
+    "xq_schuller": {
+     "v": "a",
+     "r": "Cơ sở không có máy X-quang. Nơi có máy: thông bào xương chũm còn rõ vách.",
+     "n": "QĐ 5643 gợi ý chụp xương chũm trong khi dùng kháng sinh; AWaRe 2022 chỉ chụp khi nghi biến chứng. Đánh giá sau tai bằng khám là đủ lúc này."
+    },
+    "nhi_luong": {
+     "v": "a",
+     "r": "Cơ sở không có máy đo nhĩ lượng.",
+     "n": "Đã có đèn soi tai bơm khí để đánh giá dịch tai giữa (AAP 2013 KAS 1C)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tai giữa cấp tai phải ở nhũ nhi 9 tháng, thể nặng (sốt ≥ 39 °C), chưa biến chứng, sau viêm mũi họng khi trời trở lạnh; đang tự nhỏ thuốc mắt có corticoid",
+     "ok": 1,
+     "n": "Sổ mũi rồi sốt cao, kéo tai, khóc khi nằm và bú; màng nhĩ phải phồng, đỏ, đục, không di động (AAP 2013 KAS 1A; QĐ 5643, Viêm tai giữa cấp mục 3.1.1). Sốt từ 39 °C xếp thể nặng (AAP 2013 KAS 3A)."
+    },
+    {
+     "t": "Viêm mũi họng do virus, sốt do mọc răng",
+     "n": "Không giải thích được màng nhĩ phải phồng, đỏ, không di động. Mọc răng không được dùng để giải thích sốt 39,2 °C (phán đoán lâm sàng)."
+    },
+    {
+     "t": "Viêm xương chũm cấp",
+     "n": "Sau tai không sưng đỏ, không phập phều, vành tai không bị đẩy (QĐ 5643, Viêm xương chũm cấp trẻ em mục 3.1.1; WHO 2013 mục 6.7.1)."
+    },
+    {
+     "t": "Zona tai (hội chứng Ramsay Hunt)",
+     "n": "Không mụn nước ở vành tai, ống tai, màng nhĩ; không liệt mặt (QĐ 5643, mục 3.2 chẩn đoán phân biệt; QĐ 4416, bài Zona)."
+    },
+    {
+     "t": "Viêm ống tai ngoài",
+     "n": "Ống tai sạch, không nề, tổn thương nằm ở màng nhĩ (QĐ 5643, mục 3.2)."
+    },
+    {
+     "t": "Viêm tai giữa ứ dịch",
+     "n": "Có sốt, đau và màng nhĩ phồng đỏ: là đợt cấp, không phải dịch ứ đơn thuần (AAP 2013 KAS 1A–1C)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Amoxicillin liều cao 80–90 mg/kg/ngày (bé 8,8 kg: 375 mg mỗi 12 giờ, hoặc 250 mg × 3 lần/ngày), 10 ngày",
+     "v": "c",
+     "n": "Nặng (sốt ≥ 39 °C) thì dùng kháng sinh ngay (AAP 2013 KAS 3A; AWaRe 2022 mục 5). Chưa dùng amoxicillin 30 ngày qua, không viêm kết mạc mủ: amoxicillin là thuốc đầu (KAS 4A). 80–90 mg/kg/ngày chia 2 (AAP Bảng 5) hoặc 3 lần (Italian 2025 khuyến cáo 3.3); 10 ngày cho trẻ < 2 tuổi (AAP) hoặc 7–10 ngày (Italian khuyến cáo 4.1)."
+    },
+    {
+     "t": "Giảm đau, hạ sốt: paracetamol 100–125 mg/lần cách ít nhất 6 giờ (hoặc ibuprofen 50 mg/lần mỗi 8 giờ), không cho hai thuốc cùng lúc",
+     "v": "c",
+     "n": "Phải đánh giá và điều trị đau (AAP 2013 KAS 2). Paracetamol 10–15 mg/kg mỗi 6 giờ, 6–<10 kg 100 mg; ibuprofen 5–10 mg/kg (AWaRe 2022 Bảng 5.2). Tối đa paracetamol 60 mg/kg/ngày (QĐ 708). Không dùng hai thuốc đồng thời (NICE NG143 mục 1.6.6)."
+    },
+    {
+     "t": "Ngưng ngay thuốc nhỏ mắt có corticoid; lau rửa mắt bằng nước muối sinh lý; khám lại mắt nếu đỏ hoặc ra ghèn mủ",
+     "v": "c",
+     "n": "Không dùng kháng sinh, corticoid tra mắt bừa bãi (AAO Conjunctivitis PPP 2018). Corticoid tra mắt có thể gây tăng nhãn áp, đục thủy tinh thể (QĐ 40/2015 bệnh về mắt, Viêm kết mạc dị ứng cấp mục 5). Mắt bé hiện không có dấu hiệu viêm cần thuốc."
+    },
+    {
+     "t": "Hẹn đánh giá lại sau 48–72 giờ nếu còn sốt, đau (hoặc theo lịch tái khám 5 ngày nếu đã đỡ); dặn đi ngay khi có dấu hiệu nguy hiểm hoặc sưng đỏ sau tai",
+     "v": "c",
+     "n": "AAP 2013 KAS 4C: đánh giá lại khi nặng lên hoặc không đỡ sau 48–72 giờ; WHO 2013 mục 6.7.2: hẹn sau 5 ngày. Dấu hiệu nguy hiểm toàn thân: không uống được/bỏ bú, nôn tất cả, co giật, li bì (QĐ 2341/2024)."
+    },
+    {
+     "t": "Giải thích rõ cho mẹ và bà: tìm thấy gì ở tai, khi nào mong đỡ; không chê ba nơi trước; trả lời mong muốn khám tổng quát bằng cân đo, phát triển, tiêm chủng và hẹn khám sức khỏe khi bé khỏi",
+     "v": "c",
+     "n": "Phải soi tai mới thấy bệnh (AWaRe 2022: soi tai cần cho chẩn đoán xác định). Trong 24 giờ đầu bé có thể còn quấy, sốt và triệu chứng giảm dần trong 48–72 giờ (AAP 2013, tr. e984)."
+    },
+    {
+     "t": "Tư vấn phòng bệnh: không hút thuốc trong nhà, không cho nằm ngửa ôm bình bú, tiêm phế cầu, cúm; bù mũi sởi và bại liệt khi hết sốt",
+     "v": "c",
+     "n": "AAP 2013 KAS 6A, 6B, 6D và tr. e989 (tránh bú bình nằm ngửa). Sởi và IPV lần 2 khi đủ 9 tháng (TT 10/2024). Hoãn đến khi hết sốt theo khám sàng lọc trước tiêm (phán đoán)."
+    },
+    {
+     "t": "Amoxicillin–clavulanat ngay từ liều đầu",
+     "v": "a",
+     "n": "Chưa có lý do phủ β-lactamase (AAP 2013 KAS 4B), thêm tiêu chảy; không gây hại rõ."
+    },
+    {
+     "t": "Chưa dùng ngay, kê đơn kháng sinh dự phòng dùng nếu sau 2–3 ngày không đỡ",
+     "v": "a",
+     "n": "NICE NG91 mục 1.1.8, 1.1.10 cho phép ở bé một tai, không chảy tai; nhưng AAP 2013 (KAS 3A) và AWaRe 2022 nghiêng về kháng sinh ngay khi sốt từ 39 °C."
+    },
+    {
+     "t": "Gửi chuyên khoa Tai Mũi Họng chích rạch màng nhĩ ngay lượt đầu",
+     "v": "a",
+     "n": "QĐ 5643 mục 4.3.1 chỉ định chích rạch ở trẻ nhỏ sốt, màng nhĩ căng phồng; AAP 2013 (Bảng 5) để cho ca thất bại hai thuốc."
+    },
+    {
+     "t": "Corticoid uống chống viêm",
+     "v": "a",
+     "n": "QĐ 5643 mục 4.3.3 có nhắc. NICE NG91 (phần chứng cứ): một thử nghiệm nhỏ ở trẻ 3 tháng–6 tuổi nguy cơ tái phát không thấy prednisolon cải thiện kết cục. Không bắt buộc."
+    },
+    {
+     "t": "Kê azithromycin vì uống ngày một lần cho tiện",
+     "v": "w",
+     "n": "Macrolid hiệu quả hạn chế với H. influenzae và phế cầu (AAP 2013, tr. e984)."
+    },
+    {
+     "t": "Vẫn nhỏ tiếp thuốc mắt, hoặc nhỏ thêm vào tai cho \"tiêu viêm\"",
+     "v": "w",
+     "n": "Corticoid nhỏ mắt tự dùng không có chỉ định; kháng sinh, corticoid nhỏ tai không điều trị được viêm tai giữa khi màng nhĩ còn kín (phán đoán)."
+    },
+    {
+     "t": "Thêm thuốc co mạch mũi, kháng histamin, thuốc ho cho bé",
+     "v": "w",
+     "n": "Thuốc thông mũi, kháng histamin không giúp triệu chứng viêm tai giữa cấp (NICE NG91 mục 1.1.6)."
+    },
+    {
+     "t": "Chỉ cho hạ sốt, không kháng sinh và không hẹn đánh giá lại",
+     "v": "w",
+     "n": "Bỏ kháng sinh mà không có cơ chế theo dõi là sai ở mọi hướng dẫn (AAP 2013 KAS 3C; NICE NG91 mục 1.1.9)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tai giữa cấp tai phải, màng nhĩ chưa thủng",
+     "Thể nặng: sốt ≥ 39 °C; nhũ nhi 9 tháng",
+     "Chưa biến chứng: không viêm xương chũm, không liệt mặt, không dấu màng não, không mất nước",
+     "Trên nền viêm mũi họng cấp do thời tiết; yếu tố nguy cơ: khói thuốc lào, bú bình nằm",
+     "Đang tự dùng thuốc nhỏ mắt có corticoid (tobramycin–dexamethason), mắt hiện không viêm mủ",
+     "Phát triển bình thường; còn thiếu mũi sởi, bại liệt lần 2 và chưa tiêm phế cầu"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi mốc thời gian từ lúc trời trở lạnh → dấu gợi ý tai ở trẻ chưa biết nói → bú, nước tiểu, dấu nguy hiểm → đã khám ở đâu, uống gì, kháng sinh 30 ngày → mọi thứ đang nhỏ, bôi → khám toàn thân rồi soi CẢ HAI tai, sau tai, mắt, thần kinh. Kháng sinh trong 30 ngày là câu quyết định thuốc (AAP 2013 KAS 4A–4B).",
+     "Chìa khóa là soi tai: màng nhĩ phải phồng vừa, đỏ, đục, không di động (AAP 2013 KAS 1A, 1C). Ba nơi trước không soi tai nên chỉ thấy viêm mũi họng; điều đó không cần nói thành lời chê.",
+     "Viêm xương chũm: phải tìm sưng đỏ, đau, phập phều sau tai và vành tai bị đẩy ra trước (QĐ 5643, VXC mục 3.1.1). Ấn sau tai hơi đau trong viêm tai giữa cấp có thể chỉ là phản ứng xương chũm (QĐ 5643, VTG mục 3.1.1); ở bé không có cả hai.",
+     "Zona tai: cần mụn nước ở vành tai, ống tai, màng nhĩ, có thể kèm liệt mặt, nghe kém (QĐ 5643 mục 3.2; QĐ 4416). Bé không có.",
+     "Mọc răng và \"thiếu chất\" là hai lối giải thích dễ dãi của gia đình. Cân nặng và phát triển đi đúng kênh; ổ bệnh đã tìm thấy ở tai.",
+     "Dừng lại trước khi chốt: còn ổ nhiễm nào khác hay dấu nguy hiểm không; mình có đang đi theo \"viêm mũi họng\" của nơi trước hoặc \"mọc răng\" của gia đình không; đã soi cả hai tai, sờ sau tai và hỏi hết thuốc đang dùng chưa."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh ngay vì sốt 39,2 °C (thể nặng) ở trẻ dưới 2 tuổi; NICE NG91 cho phép chờ hoặc kê dự phòng ở bé một tai, ca này chấm \"chấp nhận\".",
+     "Amoxicillin liều cao đạt nồng độ trong tai giữa đủ diệt phế cầu giảm nhạy (AAP 2013, tr. e982). Chưa uống amoxicillin trong 30 ngày (đợt lúc 5 tháng đã quá lâu), mắt không có mủ: chưa cần clavulanat.",
+     "Thuốc mắt có corticoid không có lý do dùng: ngưng. Hỏi cả thuốc nhỏ mắt, mũi, thuốc bôi vì gia đình không coi đó là thuốc.",
+     "Không xét nghiệm, không X-quang: không đổi điều trị. \"Khám tổng quát\" đáp ứng bằng cân đo, mốc phát triển, sổ tiêm, lời hẹn cụ thể.",
+     "Bú kém là dấu mức trung gian ở trẻ sốt (NICE NG143 Bảng 1, mục 1.2) nên cho về phải kèm lưới an toàn cụ thể: mốc đánh giá lại 48–72 giờ (AAP 2013 KAS 4C) và dấu hiệu phải đi ngay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin (hỗn dịch)",
+      "ham_luong": "250 mg/5 mL",
+      "lieu": "375 mg (7,5 mL) mỗi lần × 2 lần/ngày (750 mg/ngày ≈ 85 mg/kg/ngày); hoặc 250 mg (5 mL) × 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng – tối (hoặc cách 8 giờ); đong bằng xi lanh, lắc kỹ",
+      "so_ngay": "10 ngày (7–10 ngày theo Italian 2025)",
+      "ghi_chu": "AAP 2013 Bảng 5; WHO AWaRe 2022: 80–90 mg/kg/ngày, 6–<10 kg 375 mg mỗi 12 giờ; pha xong để ngăn mát. NICE NG91 (125 mg × 3, 5–7 ngày ≈ 43 mg/kg/ngày) thấp hơn nhiều; AWaRe ghi 5 ngày."
+     },
+     {
+      "thuoc": "Paracetamol (gói hoặc siro)",
+      "ham_luong": "Theo dạng sẵn có",
+      "lieu": "100–125 mg/lần (≈ 11–14 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, quấy hoặc sốt từ 38,5 °C; cách ít nhất 6 giờ",
+      "so_ngay": "Khi còn đau, sốt; không quá 4 lần/24 giờ (≤ 500 mg)",
+      "ghi_chu": "AWaRe 2022 Bảng 5.2; QĐ 708 (≤ 60 mg/kg/ngày = 528 mg); QĐ 3312 (hạ sốt từ 38,5 °C) hoặc NICE NG143 mục 1.6.4 (khi trẻ khó chịu). Gói 150 mg mua ở quầy ≈ 17 mg/kg/lần, cao hơn 10–15 mg/kg: đổi liều, không cho trùng."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Ống nhỏ",
+      "lieu": "Vài giọt mỗi bên mũi, rồi hút nhẹ; dùng riêng ống khác để lau mắt",
+      "duong": "Nhỏ mũi, rửa mắt",
+      "thoi_diem": "Trước bú và trước ngủ",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "Chăm sóc triệu chứng; số lần cụ thể không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Cháu bị viêm tai giữa bên phải. Uống đủ 10 ngày, không ngưng khi vừa hết sốt; thường bắt đầu đỡ trong 48–72 giờ (AAP 2013).",
+     "Bỏ lọ thuốc nhỏ mắt có corticoid; không nhỏ bất kỳ thứ gì vào tai.",
+     "Cho bú nhiều cữ nhỏ, bế đầu cao khi bú; theo dõi số bỉm ướt.",
+     "Đến lại ngay nếu bỏ bú, nôn tất cả, li bì khó đánh thức, co giật, thóp phồng, sưng đỏ sau tai, vành tai vểnh ra, méo miệng.",
+     "Nếu sau 48–72 giờ còn sốt, còn khóc vì đau, hoặc tai chảy nước mủ, mắt đổ ghèn (AAP 2013 KAS 4C): mang theo chai thuốc và xi lanh đến khám lại.",
+     "Có thể tiêu chảy nhẹ, hăm tã khi uống kháng sinh; nặng hoặc có máu thì gọi lại.",
+     "Khi bé khỏi: hẹn khám sức khỏe tổng quát, tiêm mũi sởi, bại liệt còn thiếu, hỏi về vắc xin phế cầu và cúm."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 3 ngày",
+   "tiep_don": "Bé Khôi, 9 tháng, được mẹ và bà nội đưa lại đúng mốc 72 giờ sau khi bắt đầu thuốc. Gia đình báo bé vẫn sốt, bú kém. Sinh hiệu: nhiệt 39,3 °C, mạch 156 l/p, nhịp thở 38 l/p, SpO₂ 98%, cân 8,7 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé vẫn uống được, không nôn tất cả, không li bì, sau tai bình thường: chưa có lý do nằm viện (NICE NG91 mục 1.1.14 dành cho nhiễm trùng toàn thân nặng và biến chứng). Còn thuốc uống đường thứ hai phù hợp hơn kim truyền, và Italian 2025 (khuyến cáo 9) không khuyến cáo đường tiêm cho viêm tai giữa cấp chưa biến chứng. Đặt đường truyền cho bé 9 tháng và nằm viện làm gia đình mệt thêm (phán đoán).",
+    "chuyen_tuyen": "Chuyển tuyến ngay ở lần thất bại đầu khiến việc đổi thuốc chậm thêm nửa ngày đến một ngày, trong khi bé đang đau và sốt. AAP 2013 Bảng 5 để đổi kháng sinh trước, hội chẩn và chọc hút khi thất bại lần hai; QĐ 5643 cho chỉ định chích rạch sớm hơn nên khám chuyên khoa không sai, nhưng phải cho liều thuốc mới trước khi đi (phán đoán). Nếu đã chuyển chỉ vì sợ \"điều trị sai\", gia đình càng mất lòng tin vào phòng khám."
+   },
+   "loi_mo": "Bác ơi, uống đúng thuốc bác dặn rồi mà cháu vẫn nóng. Bà nó đang bảo hay là thuốc nhẹ quá, đem lên chỗ khác tiêm cho nhanh.",
+   "sinh_hieu": {
+    "mach": 156,
+    "ha": "Không đo",
+    "nhiet": "39,3",
+    "nhip_tho": 38,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "sot_con",
+     "noi_dung": "Ba ngày nay cứ 5–6 giờ lại sốt 39–39,4 °C, uống hạ sốt xuống 38 rồi lại lên. Vẫn quấy đêm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 72 giờ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống đúng 7,5 mL sáng và tối, đong bằng xi lanh, chai để ngăn mát, đủ sáu liều. Chỉ trớ một chút ở liều đầu, các liều sau nuốt hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểm tuân thủ trước khi gọi là thất bại"
+    },
+    {
+     "id": "chay_mu",
+     "noi_dung": "Đêm qua cháu khóc ré một lúc rồi gối ướt, sáng ra thấy nước vàng đặc ở tai phải. Từ đó bớt khóc thét nhưng vẫn sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy mủ tai mới (thủng màng nhĩ)"
+    },
+    {
+     "id": "mat_ghen",
+     "noi_dung": "Từ hôm qua hai mắt đổ ghèn vàng, sáng nay dính mi phải lau mới mở được. Lọ thuốc mắt cũ đã cất, không nhỏ vào mắt nữa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm kết mạc mủ mới xuất hiện"
+    },
+    {
+     "id": "tu_nho",
+     "noi_dung": "Sáng nay thấy mủ, bà nội lấy lại lọ thuốc nhỏ mắt nhỏ hai giọt vào tai phải rồi nhét cục bông.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Bà sợ bị mắng. Chỉ kể khi bác sĩ hỏi nhẹ nhàng gia đình đã lau, nhỏ, nhét gì vào tai chưa.",
+     "y": "Tự nhỏ thuốc mắt có corticoid vào tai thủng"
+    },
+    {
+     "id": "an_uong2",
+     "noi_dung": "Bú được khoảng một nửa nhưng uống nước, uống sữa bằng thìa được; 4–5 bỉm ướt. Đi ngoài lỏng 3 lần một ngày, không máu, hơi đỏ mông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất nước, tác dụng phụ kháng sinh"
+    },
+    {
+     "id": "nguy_hiem2",
+     "noi_dung": "Không co giật, không ngủ li bì, hết sốt tạm thì vẫn cười với mẹ, không nôn hết mọi thứ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu nguy hiểm toàn thân"
+    },
+    {
+     "id": "sau_tai2",
+     "noi_dung": "Sau tai không sưng, không đỏ, vành tai không vểnh. Mặt cười khóc vẫn cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát viêm xương chũm, liệt mặt"
+    },
+    {
+     "id": "long_tin",
+     "noi_dung": "Mẹ hỏi có phải lần trước chẩn đoán sai không, sợ cháu bị điếc. Bà muốn xin truyền nước, tiêm thuốc mạnh ở chỗ tư gần nhà.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mất niềm tin sau nhiều nơi",
+     "nhieu": 1
+    },
+    {
+     "id": "moc_rang2",
+     "noi_dung": "Bà vẫn bảo một phần do răng nhú làm cháu nóng.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Mọc răng (nhiễu)",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, quấy nhưng dỗ được, còn nhìn mẹ và cầm đồ chơi. Khóc có nước mắt, môi ướt, thóp phẳng, đổ đầy mao mạch dưới 2 giây. Nhiệt 39,3 °C, cân 8,7 kg (giảm 100 g).",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "TAI PHẢI: cửa tai và ống tai có mủ vàng đặc, không thối, lẫn ít dịch thuốc nhỏ và bông. Thấm khô nhẹ: lỗ thủng nhỏ ở phần trước dưới, bờ đỏ, mủ trào theo nhịp mạch; phần màng nhĩ còn lại đỏ, còn phồng; ống tai không nề, không mụn nước. TAI TRÁI (lượt trước bình thường): màng nhĩ đỏ, đục, phồng nhẹ, kém di động. Mũi nhầy mủ.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Hai mắt: kết mạc cương tụ vừa, nhiều ghèn mủ vàng dính lông mi, mi hơi nề; giác mạc trong; ấn túi lệ không trào mủ.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Sau tai hai bên không sưng, không đỏ, không phập phều, rãnh sau tai còn nguyên; vành tai không bị đẩy; ấn sau tai không khóc tăng. Hạch góc hàm phải nhỏ, di động. Cổ mềm.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Mặt cân đối khi khóc, mắt nhắm kín, cử động tứ chi đều, không dấu màng não, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "da": {
+     "a": "Đỏ nhẹ vùng tã, không loét, không tổn thương vệ tinh. Không mụn nước ở vành tai, mặt. Không ban.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 38 l/p, không rút lõm lồng ngực, không thở rít. Thông khí đều hai bên, không ran ẩm, không ran rít; chỉ nghe tiếng nghẹt mũi.",
+     "k": 1,
+     "hien": "Nhịp thở 38 l/p. Không rút lõm lồng ngực, không thở rít.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 156 l/p theo cơn sốt, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 156 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng nhẹ, không phản ứng, gan lách không to.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 16,8 G/L, trung tính 64%, Hb 110 g/L, tiểu cầu 410 G/L",
+     "n": "Không quyết định việc đổi thuốc; làm được thì góp phần tìm biến chứng (bạch cầu, trung tính tăng trong viêm xương chũm: QĐ 5643, VXC mục 3.1.2). Số này không đủ để kết luận biến chứng."
+    },
+    "crp": {
+     "v": "a",
+     "r": "46 mg/L",
+     "n": "Tham khảo; không thay khám sau tai và thần kinh."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bạch cầu âm tính, nitrit âm tính (lấy bằng túi)",
+     "n": "Sốt dai dẳng: loại thêm ổ tiết niệu là hợp lý (phán đoán), dù tai và mắt đã đủ giải thích."
+    },
+    "xq_schuller": {
+     "v": "a",
+     "r": "Cơ sở không có máy X-quang. Nơi có máy: thông bào chũm hơi mờ, vách còn.",
+     "n": "Không nghi viêm xương chũm trên lâm sàng nên chưa cần; nghi thì chuyển ngay (WHO 2013 mục 6.7.1)."
+    },
+    "ct_xuong_thai_duong": {
+     "v": "n",
+     "r": "Cơ sở không có CT.",
+     "n": "Chỉ khi nghi biến chứng; bé không có dấu hiệu (AWaRe 2022 mục 5)."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Cơ sở không nuôi cấy.",
+     "n": "Cấy máu không cần ở bé không có dấu nhiễm khuẩn huyết."
+    },
+    "phet_ket_mac": {
+     "v": "n",
+     "r": "Cơ sở không nhuộm soi, cấy dịch mắt.",
+     "n": "Viêm kết mạc kèm viêm tai giữa đã định hướng được thuốc (AAP 2013 KAS 4B)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm tai giữa cấp hai bên, thất bại amoxicillin sau 72 giờ (tai phải thủng tự phát), kèm viêm kết mạc mủ (hội chứng viêm kết mạc – viêm tai giữa, nghĩ H. influenzae tiết β-lactamase); chưa viêm xương chũm",
+     "ok": 1,
+     "n": "Uống đủ liều 72 giờ vẫn sốt 39,3 °C, chảy mủ tai mới, tai trái mới phồng. Viêm kết mạc kèm viêm tai giữa thường do H. influenzae không định típ (AAP 2013, tr. e982)."
+    },
+    {
+     "t": "Viêm xương chũm cấp",
+     "n": "Sau tai không sưng đỏ, không phập phều, vành tai không bị đẩy, rãnh sau tai còn (QĐ 5643, VXC mục 3.1.1, 3.2c). Vẫn phải xem lại mỗi lần khám."
+    },
+    {
+     "t": "Zona tai",
+     "n": "Chảy tai nhưng không mụn nước vành tai, ống tai, không liệt mặt (QĐ 5643, mục 3.2)."
+    },
+    {
+     "t": "Viêm ống tai ngoài do mủ hoặc do thuốc nhỏ",
+     "n": "Ống tai không nề, kéo vành tai không đau; mủ đi ra từ lỗ thủng màng nhĩ."
+    },
+    {
+     "t": "Đợt virus kéo dài, amoxicillin vẫn đúng, chờ thêm",
+     "n": "Bỏ qua mủ tai mới, tai thứ hai và mắt mủ; AAP 2013 (KAS 4C) yêu cầu xem lại thuốc khi không đỡ sau 48–72 giờ."
+    },
+    {
+     "t": "Nhiễm khuẩn huyết, viêm màng não",
+     "n": "Tỉnh, uống được, thóp phẳng, cổ mềm, tưới máu tốt; dặn dấu hiệu để quay lại."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đổi sang amoxicillin–clavulanat liều cao: dạng 14:1, 3,25 mL (600 mg/42,9 mg trong 5 mL) mỗi 12 giờ; HOẶC amoxicillin–clavulanat 7:1 liều thường cộng amoxicillin đơn, chia 3 lần; 10 ngày",
+     "v": "c",
+     "n": "Thất bại amoxicillin 48–72 giờ: amoxicillin–clavulanat 90 mg/kg/ngày + clavulanat 6,4 mg/kg/ngày (AAP 2013 Bảng 5); Italian 2025 khuyến cáo 5, 11: 40 mg/kg/ngày dạng phối hợp thêm amoxicillin 50 mg/kg/ngày, chia 3, clavulanat dưới 10 mg/kg/ngày."
+    },
+    {
+     "t": "Tiếp tục giảm đau, hạ sốt paracetamol theo cân nặng",
+     "v": "c",
+     "n": "Đau phải điều trị (AAP 2013 KAS 2); 100–125 mg/lần, không quá 60 mg/kg/ngày (AWaRe 2022; QĐ 708)."
+    },
+    {
+     "t": "Chăm sóc tai thủng: chỉ thấm khô bằng bấc gạc, không nhỏ bất cứ thuốc gì, không nhét bông, không để nước vào tai",
+     "v": "c",
+     "n": "WHO 2013 mục 6.7.2: thấm khô ngày 3 lần đến khi hết mủ, không đặt gì vào tai. Italian 2025 khuyến cáo 10: không kháng sinh nhỏ tai khi thủng tự phát. QĐ 5643 mục 4.3.2 để thầy thuốc hút rửa và nhỏ thuốc: nếu chuyên khoa làm thì theo chuyên khoa."
+    },
+    {
+     "t": "Lau mắt bằng nước muối sinh lý, khăn và ống nhỏ riêng, rửa tay; không dùng lại lọ thuốc có corticoid",
+     "v": "c",
+     "n": "Rửa sạch mủ bằng NaCl 0,9% (QĐ 40/2015 bệnh về mắt, Viêm kết mạc cấp mục 4). Kháng sinh toàn thân đã nhắm vào tác nhân chung của tai và mắt (AAP 2013 KAS 4B). Tránh corticoid tra mắt bừa bãi (AAO 2018)."
+    },
+    {
+     "t": "Hẹn lại sau 48–72 giờ; còn sốt hoặc không đỡ thì ceftriaxone 50 mg/kg tiêm bắp 3 ngày và hội chẩn Tai Mũi Họng; sưng đỏ sau tai, vành tai vểnh, méo mặt, li bì, co giật thì đi cấp cứu ngay",
+     "v": "c",
+     "n": "AAP 2013 Bảng 5 và chú thích b: thất bại thuốc thứ hai thì ceftriaxone 3 ngày hoặc clindamycin ± cephalosporin thế hệ 3, chọc hút hoặc hội chẩn. Biến chứng phải chuyển viện (NICE NG91 mục 1.1.14)."
+    },
+    {
+     "t": "Nói thẳng với gia đình: quyết định lần trước đúng, khả năng thất bại đã được tính từ đầu; nêu dấu hiệu khiến đổi thuốc, mốc mong đỡ; không cần truyền hay tiêm thêm ở chỗ khác",
+     "v": "c",
+     "n": "AAP 2013 (tr. e984): triệu chứng phải đỡ trong 48–72 giờ; không đỡ có thể do vi khuẩn kháng thuốc đã chọn hoặc bội nhiễm virus. Đó là lý do có mốc tái khám."
+    },
+    {
+     "t": "Ceftriaxone 50 mg/kg (≈ 435 mg) tiêm bắp 3 ngày ngay lần này thay thuốc uống",
+     "v": "a",
+     "n": "AAP 2013 Bảng 5 cho phép (3 ngày hơn 1 ngày), hợp khi trẻ nôn; Italian 2025 khuyến cáo 9 không khuyến cáo đường tiêm khi trẻ uống được."
+    },
+    {
+     "t": "Gửi Tai Mũi Họng ngay để hút rửa, lấy mủ cấy",
+     "v": "a",
+     "n": "QĐ 5643 mục 4.3.2–4.3.3 (làm thuốc tai, kháng sinh theo kháng sinh đồ); AWaRe 2022 không dùng cấy mủ từ lỗ thủng để chọn thuốc; AAP để cho thất bại nhiều lần."
+    },
+    {
+     "t": "Thêm kháng sinh nhỏ mắt không có corticoid",
+     "v": "a",
+     "n": "Không bắt buộc khi đã có kháng sinh toàn thân; QĐ 40/2015 (Viêm kết mạc cấp mục 4) có nhóm aminoglycosid, fluoroquinolon cho viêm kết mạc mủ."
+    },
+    {
+     "t": "Giữ nguyên amoxicillin, chờ thêm vài ngày",
+     "v": "w",
+     "n": "Không đỡ sau 72 giờ đủ liều, lại thêm mủ tai, tai thứ hai, mắt mủ: phải đổi thuốc (AAP 2013 KAS 4C)."
+    },
+    {
+     "t": "Đổi sang azithromycin hoặc co-trimoxazol",
+     "v": "w",
+     "n": "Macrolid hiệu quả hạn chế; co-trimoxazol kháng nhiều, không hợp khi amoxicillin thất bại (AAP 2013, tr. e984–e985)."
+    },
+    {
+     "t": "Đồng ý cho tiếp tục nhỏ thuốc mắt có corticoid vào tai cho khô mủ",
+     "v": "w",
+     "n": "Thuốc nhỏ mắt không phải thuốc nhỏ tai; Italian 2025 khuyến cáo 10 không nhỏ kháng sinh khi thủng tự phát."
+    },
+    {
+     "t": "Ngưng kháng sinh vì bé tiêu chảy",
+     "v": "w",
+     "n": "Tiêu chảy nhẹ là tác dụng phụ thường gặp (AAP 2013, tr. e980); bé uống được thì bù dịch, chăm da, theo dõi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm tai giữa cấp HAI bên: tai phải thủng tự phát, chảy mủ; tai trái mới viêm",
+     "Thất bại điều trị với amoxicillin liều đủ sau 72 giờ",
+     "Viêm kết mạc mủ hai mắt: hội chứng viêm kết mạc – viêm tai giữa",
+     "Chưa biến chứng: không viêm xương chũm, không liệt mặt, không dấu nội sọ",
+     "Gia đình tự nhỏ thuốc mắt có corticoid vào tai thủng; tiêu chảy, hăm tã nhẹ do kháng sinh"
+    ],
+    "phan_tich_chan_doan": [
+     "Trước khi gọi là thất bại phải kiểm tuân thủ: liều, cách đong, bảo quản, trớ. Bé uống đủ sáu liều nên thất bại là thật.",
+     "So hai lượt: sốt không giảm, thêm mủ tai, thêm tai trái, thêm mắt mủ. Bớt khóc sau khi vỡ mủ không phải là khỏi: lỗ thủng nhỏ dẫn lưu kém thì sốt, đau, phồng màng nhĩ vẫn còn (QĐ 5643, VTG mục 3.1.1b).",
+     "Mắt đổi từ chảy nước trong sang mủ: chi tiết đổi hướng chọn thuốc sang phủ β-lactamase (AAP 2013 KAS 4B; tr. e982).",
+     "Mỗi lượt tái khám phải khám lại sau tai và thần kinh: viêm xương chũm là biến chứng cấp phổ biến và quan trọng nhất (QĐ 5643, VTG mục 5.2).",
+     "Xử trí đúng vẫn có thể diễn tiến xấu: chất lượng quyết định lượt 1 xét theo dữ kiện lúc đó, không theo kết quả về sau. AAP 2013 (tr. e984) đã tính tới nhóm không đỡ sau 48–72 giờ."
+    ],
+    "phan_tich_xu_tri": [
+     "Đổi sang phủ β-lactamase là bước đã định sẵn khi amoxicillin thất bại; vẫn giữ liều amoxicillin cao cho phế cầu. Dạng 7:1 nếu nhân đủ liều amoxicillin thì clavulanat quá cao, gây tiêu chảy, nên dùng dạng 14:1 hoặc ghép thêm amoxicillin đơn.",
+     "Bé uống được nên ưu tiên thuốc uống; ceftriaxone để dành cho nôn hoặc thất bại tiếp.",
+     "Tai thủng: việc quan trọng nhất là giữ khô và dừng mọi thứ tự nhỏ vào. Hỏi không trách móc thì gia đình mới kể.",
+     "Cho về được vì bé còn uống được, không dấu nguy hiểm, gia đình quay lại đúng hẹn; không còn một trong ba điều đó thì chuyển."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin–clavulanat (tỉ lệ 14:1)",
+      "ham_luong": "600 mg/42,9 mg trong 5 mL",
+      "lieu": "3,25 mL mỗi lần (amoxicillin 390 mg ≈ 90 mg/kg/ngày, clavulanat ≈ 6,4 mg/kg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi 12 giờ",
+      "so_ngay": "10 ngày (7–10 ngày theo Italian 2025)",
+      "ghi_chu": "AAP 2013 Bảng 5. Không có dạng 14:1 (Italian 2025): amoxicillin–clavulanat 400/57 mg/5 mL 1,4 mL + amoxicillin 250 mg/5 mL 2,9 mL, mỗi 8 giờ (amoxicillin ≈ 89, clavulanat ≈ 5,5 mg/kg/ngày). Ngưng chai amoxicillin cũ."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Theo dạng sẵn có",
+      "lieu": "100–125 mg/lần",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sốt; cách ít nhất 6 giờ",
+      "so_ngay": "Khi còn triệu chứng; ≤ 4 lần/24 giờ",
+      "ghi_chu": "AWaRe 2022; QĐ 708."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Ống nhỏ",
+      "lieu": "Lau mắt từ trong ra ngoài, mỗi mắt một gạc; nhỏ mũi trước bú",
+      "duong": "Rửa mắt, nhỏ mũi",
+      "thoi_diem": "Khi có ghèn, nghẹt mũi",
+      "so_ngay": "Đến khi hết ghèn",
+      "ghi_chu": "Rửa mắt mủ bằng NaCl 0,9% (QĐ 40/2015 bệnh về mắt, Viêm kết mạc cấp mục 4). Không nhỏ vào tai."
+     }
+    ],
+    "dan_do": [
+     "Lần trước khám đúng, nhưng vi khuẩn lần này không chịu thuốc đó; nay đổi thuốc khác, bỏ chai cũ.",
+     "Đong đúng vạch, uống đủ 10 ngày dù hết sốt (AAP 2013); tiêu chảy nhẹ thì cho bú nhiều hơn, thay tã sớm.",
+     "Tai phải: thấm khô bên ngoài bằng gạc ngày vài lần; không nhỏ, không nhét, không để nước vào khi tắm.",
+     "Đi cấp cứu ngay khi sưng đỏ sau tai, vành tai vểnh, méo miệng, li bì, co giật, bỏ bú, nôn tất cả.",
+     "Mang bé lại sau 48–72 giờ; còn sốt thì sẽ tiêm thuốc và gửi Tai Mũi Họng (AAP 2013 Bảng 5).",
+     "Khi đỡ vẫn phải khám lại màng nhĩ để xem lỗ thủng liền và dịch trong tai tan chưa."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau 36 giờ dùng amoxicillin–clavulanat bé hết sốt, ngủ được; đến ngày thứ 5 tai khô, mắt hết ghèn, còn đi ngoài phân mềm vài hôm. Khám lại cuối đợt: không sốt, bú như cũ, lỗ thủng tai phải đã liền, hai màng nhĩ không phồng, còn đục nhẹ có ít dịch. Một tháng sau màng nhĩ hai bên sáng, di động, bé quay đầu theo tiếng gọi, cân 9,2 kg: khỏi hoàn toàn. Bà xin khám tổng quát, lần này được hẹn đúng nghĩa: cân đo, mốc phát triển, tiêm mũi sởi và bại liệt còn thiếu.",
+ "nhieu": [
+  "Sốt do mọc răng: răng cửa đang nhú thật nhưng không giải thích được màng nhĩ phồng đỏ.",
+  "\"Cháu thiếu chất nên ốm\": cân nặng, phát triển đúng kênh; xét nghiệm lúc đang sốt không trả lời được câu hỏi này.",
+  "Ba nơi trước chưa khỏi: không phải bệnh hiếm hay thuốc yếu, mà là chưa ai soi tai.",
+  "Mẹ hỏi \"lần trước sai à\" và bà đòi tiêm, truyền ở chỗ khác sau khi diễn tiến xấu."
+ ],
+ "bai_hoc_bien": [
+  "Nhũ nhi không kêu đau tai: hỏi kéo tai, khóc khi nằm và khi bú, rồi soi cả hai tai ở mọi bé sốt sau sổ mũi. Cân nặng quyết định liều, phải tính lại mỗi lượt.",
+  "Đã khám ba nơi: xem vỏ thuốc, hỏi kháng sinh đã dùng, khám lại từ đầu, không lặp xét nghiệm và không chê đồng nghiệp; lấy lại lòng tin bằng việc chỉ rõ cái mình thấy.",
+  "Thuốc nhỏ mắt có corticoid không được gia đình coi là thuốc: hỏi đích danh thuốc nhỏ, bôi; hỏi lại ở mỗi lượt (có thể đã chuyển sang nhỏ vào tai).",
+  "Muốn kiểm tra tổng quát: đáp ứng bằng thăm khám tăng trưởng, phát triển, sổ tiêm và hẹn cụ thể; không chiều bằng bộ xét nghiệm giữa lúc bệnh cấp.",
+  "Chỉ có xét nghiệm cơ bản: viêm tai giữa và biến chứng được chẩn đoán bằng đèn soi tai và khám sau tai; công thức máu không thay được.",
+  "Xử trí đúng mà vẫn xấu: hẹn mốc 48–72 giờ là một phần của điều trị; khi xấu, kiểm tuân thủ, tìm biến chứng, đổi thuốc theo bậc, không tự buộc tội lượt trước và không đổ cho gia đình.",
+  "Tiêu chí đỡ hoàn toàn: hết sốt, hết đau, hết mủ, màng nhĩ hết phồng, lỗ thủng liền. Dịch còn lại sau viêm không phải thất bại và không cần thêm kháng sinh: 60–70% còn dịch sau 2 tuần, 10–25% sau 3 tháng (AAP 2013, tr. e985)."
+ ],
+ "diem_nho": [
+  "Chẩn đoán viêm tai giữa cấp cần màng nhĩ phồng vừa–nặng hoặc chảy mủ mới; phồng nhẹ thì cần đau tai mới < 48 giờ hoặc đỏ rực; không có dịch tai giữa thì không chẩn đoán (AAP 2013 KAS 1A–1C).",
+  "Amoxicillin 80–90 mg/kg/ngày; thêm phủ β-lactamase khi đã uống amoxicillin trong 30 ngày, viêm kết mạc mủ kèm theo, hoặc thất bại 48–72 giờ.",
+  "Chảy mủ tai rồi bớt đau không có nghĩa là khỏi. Mủ còn chảy sau 4 tuần phải tìm viêm mũi xoang, V.A, viêm xương chũm, thể trạng yếu (QĐ 5643 mục 4.3.2).",
+  "Ngưng thuốc khi đủ đợt, không theo lúc hết sốt. Khỏi rồi vẫn cần khám lại màng nhĩ ở trẻ nhỏ, thể nặng; dịch tai giữa kéo dài trên 3 tháng hoặc nghi nghe kém thì đo thính lực, chuyển Tai Mũi Họng (phán đoán, dựa QĐ 5643 Viêm tai ứ dịch).",
+  "Viêm xương chũm: sốt, sưng đỏ đau sau tai, vành tai bị đẩy ra trước – chuyển viện ngay."
+ ],
+ "nguon": [
+  "QĐ 5643/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – TL-0130 – đã đọc: Viêm tai giữa cấp tính trẻ em (mục 1–6, tr. 210–214); Viêm xương chũm cấp tính trẻ em (mục 1–6, tr. 195–197)",
+  "QĐ 4416/QĐ-BYT 2023 – Hướng dẫn chẩn đoán và điều trị bệnh da liễu – đã đọc: Bệnh zona, thể zona hạch gối (Ramsay Hunt) và zona tai",
+  "QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh – TL-0015 – đã đọc: Viêm màng não mủ, chú ý hạ nhiệt (tr. 279)",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em – TL-0037 – đã đọc: Viêm phổi do vi khuẩn ở trẻ em (mục 2.2, hạ sốt)",
+  "QĐ 2341/QĐ-BYT 2024 – Xử trí lồng ghép bệnh trẻ em (IMCI) – đã đọc: Phụ lục 3 (dấu hiệu nguy hiểm toàn thân)",
+  "QĐ 40/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị các bệnh về mắt – TL-0242 – đã đọc: Viêm kết mạc cấp (mục 4), Viêm kết mạc dị ứng cấp (mục 5)",
+  "TT 10/2024/TT-BYT – Danh mục vắc xin bắt buộc – TL-0005 – đã đọc: bảng lịch tiêm (bại liệt, sởi)",
+  "AAP 2013 – The diagnosis and management of acute otitis media. Pediatrics 2013;131(3):e964–99 – TL-0271 – đã đọc: KAS 1A–1C, 2, 3A–3C, 4A–4C, 6A–6D; Bảng 3, 5; tr. e980–e989",
+  "AAO 2018 – Conjunctivitis Preferred Practice Pattern – TL-0266 – đã đọc: Treatment, Bảng 1",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book – TL-0018 – đã đọc: mục 5 Acute otitis media (tr. 36–43)",
+  "WHO 2013 – Pocket book of hospital care for children – TL-0250 – đã đọc: mục 6.7.1–6.7.2 (tr. 182–184)",
+  "NICE NG91 2018 (cập nhật 2022) – Otitis media (acute): antimicrobial prescribing – đã đọc: khuyến cáo 1.1.1–1.1.14, Bảng 1",
+  "NICE NG143 2021 – Fever in under 5s – TL-0262 – đã đọc: mục 1.6.4–1.6.6, 1.7",
+  "Italian Consensus 2025 – Antibiotic treatment of acute and recurrent otitis media in children – đã đọc: khuyến cáo 3.3, 4, 5, 9, 10, 11"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 27/12/2026. Kết cục \"xử trí đúng nhưng diễn tiến xấu\" đặt ở lượt 2 (thất bại thuốc đầu); \"đỡ hoàn toàn khi tái khám\" đặt ở ket_cuc (khám lại cuối đợt và sau 1 tháng).",
+  "Áp dụng sổ mâu thuẫn: liều, số lần chia, thời gian amoxicillin (NH-0355, NH-0548); kháng sinh ngay ở thể nặng một tai dưới 2 tuổi (TM-0097); chích rạch, corticoid uống, X-quang chũm (NH-0355); amoxicillin–clavulanat hai cách (TH-1105); ceftriaxone sau thất bại đầu (NH-0380); tai thủng (NH-0358); mốc tái khám (NH-0317).",
+  "Phạm vi tuổi: AAP 2013 cho 6 tháng–12 tuổi, bé 9 tháng nằm trong phạm vi.",
+  "Thiếu trong tài liệu đã tải: số lần nhỏ rửa mũi; nguồn riêng nói mọc răng không gây sốt cao (ghi là phán đoán); hoãn vắc xin khi sốt (phán đoán)."
+ ]
+}
