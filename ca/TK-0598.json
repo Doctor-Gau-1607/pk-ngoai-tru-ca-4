@@ -1,0 +1,898 @@
+{
+ "ma_ca": "TK-0598",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TK_hoi_chung_chan_khong_yen",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Hội chứng chân không yên",
+  "chan_doan_phai_loai_tru": [
+   "Bệnh TK ngoại biên",
+   "Thiếu sắt"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Bán hàng online",
+  "yeu_to_khoi_phat": "Sau chơi thể thao",
+  "thuoc_dang_dung": "NSAID tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Thị Thu Vân",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Bán quần áo, hàng xách tay online, livestream buổi tối",
+  "can_nang": 58,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị tự xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Hoạt bát, nói nhanh, quen miệng chốt đơn, sốt ruột muốn khỏi ngay; tin vào kinh nghiệm của bạn hàng.",
+  "kieu_nhieu": "Đòi truyền dịch: xin truyền đạm, vitamin ngay từ câu đầu, viện dẫn bạn hàng truyền xong khỏe; được giải thích cụ thể lợi hại và có việc thay thế thì chịu nghe.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a984",
+   "toc": "#2b2420",
+   "kieuToc": "buoc",
+   "ao": "#c96f7c",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Chân mỏi, khó chịu về đêm, mất ngủ; xin truyền đạm",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào và không có máy siêu âm; cần xét nghiệm thì gửi người bệnh sang phòng xét nghiệm tư hoặc bệnh viện huyện."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Lâm Thị Thu Vân, 47 tuổi, bán hàng online. Đến vì hai chân mỏi, khó chịu về đêm, mất ngủ khoảng hai tháng; xin truyền chai đạm cho lại sức. Sinh hiệu: HA 122/78 mmHg, mạch 76 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chị Vân lên khoa thần kinh ngay hôm nay là quá tay: chẩn đoán hội chứng chân không yên dựa vào hỏi bệnh và khám, không có xét nghiệm sinh học nào để chẩn đoán (IRLSSG 2014, mục 5), khám thần kinh của chị bình thường và chị chưa thử điều trị bậc đầu. Chị phải nghỉ bán nhiều ngày, tốn tiền đi lại, chờ lịch hẹn, trong khi meloxicam và cà phê buổi tối vẫn tiếp diễn nếu không ai dặn ngưng.",
+    "nhap_vien": "Nhập viện để 'truyền dịch, làm cho hết xét nghiệm' không có chỉ định: chị tỉnh, huyết động ổn, ăn uống được, không dấu báo động. Nằm viện làm chị mất các buổi livestream đã hẹn, tốn chi phí, khó ngủ hơn vì nằm yên lâu là lúc triệu chứng khởi phát hoặc nặng lên (IRLSSG 2014, Bảng 1, tiêu chuẩn 2), và còn củng cố niềm tin rằng bệnh này cần truyền nước."
+   },
+   "loi_mo": "Chào bác sĩ. Hai tháng nay chân em nó bứt rứt, mỏi trong người, đêm không ngủ được. Chắc tại em đánh pickleball nhiều quá. Bác sĩ truyền cho em chai đạm với vitamin cho lại sức được hông?",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "122/78",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai tháng nay đêm nào chân cũng mỏi, bứt rứt, ngủ không được. Nghĩ là đau cơ do đánh pickleball, muốn truyền đạm cho khỏe.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "cam_giac",
+     "noi_dung": "Cảm giác ở sâu trong hai bắp chân, như kiến bò, rạo rực, 'ngứa trong xương', không tả được. Cái chính là cứ muốn cựa quậy, đạp chân, không để yên được. Không đau nhói, không rát bỏng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thôi thúc phải cử động chân (tiêu chuẩn 1)"
+    },
+    {
+     "id": "khi_nghi",
+     "noi_dung": "Bị lúc ngồi yên livestream hoặc nằm xuống ngủ. Đang đứng làm việc hay đi lại thì không thấy gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát, nặng khi nghỉ (tiêu chuẩn 2)"
+    },
+    {
+     "id": "giam_vd",
+     "noi_dung": "Đứng dậy đi qua đi lại, co duỗi chân là đỡ gần như ngay; đi bao lâu thì đỡ bấy lâu, ngồi xuống một lúc lại bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ khi vận động (tiêu chuẩn 3)"
+    },
+    {
+     "id": "gio",
+     "noi_dung": "Bắt đầu khoảng 8 giờ tối, nặng nhất lúc 1–2 giờ sáng. Buổi sáng hầu như không bị, ngủ bù được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhịp ngày đêm (tiêu chuẩn 4)"
+    },
+    {
+     "id": "tan_suat",
+     "noi_dung": "5–6 đêm mỗi tuần. Trằn trọc tới 2–3 giờ sáng, ngủ được chừng 4 tiếng, ban ngày mệt, hay cáu, chốt đơn nhầm. Mệt nhưng không ngủ gật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tần suất và ảnh hưởng đáng kể"
+    },
+    {
+     "id": "khac_dau_co",
+     "noi_dung": "Đau cơ sau trận thì ấn vào đau, cử động đau hơn, nghỉ một hai ngày là hết. Còn cái khó chịu ban đêm thì hôm không ra sân vẫn bị, cử động lại đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt với đau cơ sau vận động"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Chơi pickleball với nhóm bạn hàng từ hơn hai tháng trước, 4 buổi mỗi tuần, 5–7 giờ chiều. Sau đó vài tuần thì chân bắt đầu khó chịu ban đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau chơi thể thao"
+    },
+    {
+     "id": "tien_su_rls",
+     "noi_dung": "Trước đây đi xe khách đường dài hay ngồi phòng chiếu phim cũng từng bị như vậy, lâu lâu một lần, không để ý.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ ruột cũng hay kêu chân bồn chồn ban đêm, phải dậy đi mới ngủ được; bà tưởng do thiếu canxi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình (đặc điểm hỗ trợ)"
+    },
+    {
+     "id": "chong_than",
+     "noi_dung": "Chồng than là đêm ngủ chị hay đạp chân, giật giật.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nsaid",
+     "noi_dung": "Sáu tuần nay mua meloxicam 7,5 mg ở nhà thuốc đầu ngõ, tối nào cũng uống 2 viên. Đỡ mỏi cơ sau đánh bóng, còn cái bứt rứt ban đêm thì không đỡ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có bệnh gì, uống thuốc gì không' thì chị nói 'em đâu có bệnh gì'. Chỉ kể khi hỏi cụ thể thuốc giảm đau, thuốc tự mua, uống gì cho đỡ mỏi.",
+     "k": 1,
+     "y": "NSAID tự mua (thuốc đang dùng)"
+    },
+    {
+     "id": "caffeine",
+     "noi_dung": "Để tỉnh lúc livestream (9 giờ tối tới sau 12 giờ đêm), 7 giờ tối uống một ly cà phê sữa đá, giữa buổi thêm một lon nước tăng lực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Caffeine buổi tối (yếu tố làm nặng)"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc dị ứng, thuốc cảm, thuốc chống nôn, thuốc trầm cảm hay thuốc ngủ. Không uống viên sắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà thuốc làm nặng khác"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Lâu lâu đi tiệc uống một hai lon bia. Không hút thuốc. Chưa từng lệ thuộc thuốc hay chất gì.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không tê bì, không rát bỏng bàn chân kiểu đi tất, không yếu chân, không đau lưng lan xuống mông đùi. Sau trận nặng có 1–2 lần chuột rút, bắp chân co cục, khác hẳn cảm giác ban đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc bệnh thần kinh ngoại biên, rễ thần kinh, chuột rút"
+    },
+    {
+     "id": "sat",
+     "noi_dung": "Kinh đều, 4 ngày, lượng vừa; kỳ gần nhất cách 2 tuần. Đã thắt ống dẫn trứng sau sinh con thứ hai. Không hiến máu, ăn đủ thịt cá. Chưa từng được nói thiếu máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc nguyên nhân thiếu sắt"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Thỉnh thoảng ợ nóng nhẹ từ khi uống meloxicam. Không đau bụng nhiều, không đi cầu phân đen, không nôn ra máu, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ NSAID, mất máu tiêu hóa"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Khám sức khỏe hai năm trước: đường huyết, chức năng thận bình thường. Không tăng huyết áp, không bệnh thận, không bệnh tuyến giáp.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ngay",
+     "noi_dung": "Chồng không than ngáy to hay ngưng thở khi ngủ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Bực bội, lo mất khách vì mệt. Vẫn vui khi chốt được đơn, không chán sống, không nghĩ tới chuyện tự hại.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Bạn hàng trong nhóm truyền đạm với vitamin xong đánh bóng 'khỏe re'. Chị nghĩ mình mất nước, thiếu chất nên chân mới vậy. Chị vẫn uống đủ nước, ăn uống được.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Đang có hợp đồng livestream 4 buổi mỗi tuần cho một nhãn mỹ phẩm; nghỉ mà không có giấy bác sĩ thì bị trừ tiền. Ngồi ba tiếng trước máy là chân chịu không nổi, chị muốn xin giấy nghỉ ốm một tuần. Chị tự kinh doanh, không đóng bảo hiểm xã hội.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị còn cần gì nữa, vì sao đi khám đợt này, công việc bị ảnh hưởng ra sao.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy nghỉ ốm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói nhanh. Niêm mạc hồng, môi không khô, véo da không chậm. Cân nặng 58 kg, cao 156 cm (BMI 23,8).",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Sức cơ hai chân 5/5. Phản xạ gối, gân gót đều, bình thường hai bên. Cảm giác kim, monofilament 10 g và rung âm thoa 128 Hz ở bàn chân bình thường, không giảm cảm giác kiểu đi tất. Lasègue âm tính.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Khớp gối, cổ chân không sưng nóng đỏ. Cột sống thắt lưng không điểm đau. Bắp chân hơi mỏi khi ấn mạnh, không điểm đau khu trú.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù, không giãn tĩnh mạch, bắp chân mềm, không lệch chu vi.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân, chày sau hai bên bắt rõ.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo lắng về công việc, khí sắc không trầm rõ, tư duy mạch lạc, không có ý tưởng tự hại.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không to.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ferritin_sat": {
+     "v": "e",
+     "r": "Phòng khám không làm được: gửi phòng xét nghiệm tư hoặc bệnh viện huyện (ferritin, sắt huyết thanh, khả năng gắn sắt toàn phần để tính độ bão hòa transferrin).",
+     "n": "Mọi người bệnh chân không yên có ý nghĩa lâm sàng cần ferritin và độ bão hòa transferrin; lấy buổi sáng, tránh viên sắt và thức ăn giàu sắt ít nhất 24 giờ trước (AASM 2025 (TL-0455) GPS 1, tr. 140). Phải gửi nơi khác làm."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Phòng khám không làm được: gửi cùng lần lấy máu.",
+     "n": "Dùng NSAID dài ngày là yếu tố nguy cơ thiếu máu thiếu sắt (BSG 2021 (TL-0219) tr. 8)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Phòng khám không làm được: gửi cùng lần lấy máu.",
+     "n": "Theo dõi thận khi dùng NSAID (QĐ 361/2014, Phụ lục NSAID mục 2)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Phòng khám không làm được: gửi cùng lần lấy máu.",
+     "n": "Tầm soát đái tháo đường từ 35 tuổi (ADA 2026, khuyến cáo 2.12b); đái tháo đường là nguyên nhân bệnh thần kinh ngoại biên cần nghĩ tới."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "Có thể gửi thay glucose đói."
+    },
+    "b12": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "Khám cảm giác, phản xạ bình thường; chỉ làm khi nghi bệnh thần kinh ngoại biên."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Phòng khám không có máy thử đường huyết.",
+     "n": "Không có tại chỗ."
+    },
+    "que_nt": {
+     "v": "n",
+     "r": "Phòng khám không có que thử nước tiểu.",
+     "n": "Không giúp chẩn đoán."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Phòng khám không có que thử.",
+     "n": "Đã thắt ống dẫn trứng; nghi có thai thì mua que thử ở nhà thuốc trước khi dùng thuốc."
+    },
+    "dien_co": {
+     "v": "n",
+     "r": "Phòng khám không có máy điện cơ.",
+     "n": "Khám thần kinh bình thường, triệu chứng hai bên, điển hình; thăm dò thêm khi triệu chứng khu trú hẳn một chi (IRLSSG 2014, mục 7.6)."
+    },
+    "psg": {
+     "v": "n",
+     "r": "Phòng khám không làm được.",
+     "n": "Chẩn đoán dựa vào lâm sàng, không có xét nghiệm sinh học để chẩn đoán (IRLSSG 2014, mục 5)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hội chứng chân không yên (vô căn nhiều khả năng, có tiền sử gia đình), ảnh hưởng đáng kể giấc ngủ; đang có yếu tố làm nặng là caffeine buổi tối; cần xét nghiệm sắt để loại thiếu sắt",
+     "ok": 1,
+     "n": "Đủ 5 tiêu chuẩn IRLSSG 2014 (Bảng 1): thôi thúc cử động chân, nặng khi nghỉ, đỡ khi vận động, nặng về tối đêm, không giải thích được bằng bệnh khác."
+    },
+    {
+     "t": "Đau cơ sau vận động (do chơi pickleball)",
+     "n": "Đau cơ thì đau khi cử động và ấn, đỡ khi nghỉ. Ở đây ngược lại: nghỉ thì bị, đi lại đỡ ngay, hôm không chơi vẫn bị."
+    },
+    {
+     "t": "Bệnh thần kinh ngoại biên",
+     "n": "Không tê bỏng kiểu đi tất, cảm giác, rung, phản xạ gân gót bình thường; triệu chứng đỡ khi vận động (IRLSSG 2014, mục 7.5–7.6)."
+    },
+    {
+     "t": "Chân khó chịu do thiếu sắt đơn thuần",
+     "n": "Thiếu sắt là yếu tố làm nặng, không thay chẩn đoán chân không yên. Chưa loại trừ được khi chưa có ferritin và độ bão hòa transferrin."
+    },
+    {
+     "t": "Chuột rút ban đêm",
+     "n": "Chuột rút là co cứng thành cục, đau; chị chỉ bị 1–2 lần sau trận nặng, khác cảm giác hằng đêm (IRLSSG 2014, Bảng 3)."
+    },
+    {
+     "t": "Bệnh rễ thần kinh thắt lưng",
+     "n": "Không đau lưng lan, Lasègue âm, sức cơ, phản xạ bình thường."
+    },
+    {
+     "t": "Mất ngủ mạn tính đơn thuần",
+     "n": "Mất ngủ là hậu quả: khó vào giấc vì phải cử động chân."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích đây là hội chứng chân không yên chứ không phải đau cơ do đánh bóng; hay kéo dài, kiểm soát được; không bắt buộc bỏ pickleball",
+     "v": "c",
+     "n": "Chẩn đoán theo IRLSSG 2014 (Bảng 1). Vận động gây ra hay làm nặng bệnh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng meloxicam; đau cơ sau đánh bóng thì nghỉ, chườm, khi cần dùng paracetamol ngắn ngày",
+     "v": "c",
+     "n": "NSAID dùng liều thấp nhất, thời gian ngắn nhất (QĐ 361/2014 Phụ lục NSAID mục 2); dùng dài ngày là yếu tố nguy cơ thiếu máu thiếu sắt (BSG 2021 (TL-0219) tr. 8). Meloxicam không phải thuốc trị chân không yên."
+    },
+    {
+     "t": "Bỏ cà phê, nước tăng lực từ buổi chiều; hạn chế bia rượu; hỏi bác sĩ trước khi dùng thuốc cảm, dị ứng, chống nôn, thuốc ngủ",
+     "v": "c",
+     "n": "Bước đầu là xử lý yếu tố làm nặng: rượu, caffeine, thuốc kháng histamin, serotonergic, kháng dopamin, ngưng thở khi ngủ (AASM 2025 (TL-0455) GPS 2, tr. 140)."
+    },
+    {
+     "t": "Gửi chị đi phòng xét nghiệm tư hoặc bệnh viện huyện: ferritin, sắt huyết thanh, độ bão hòa transferrin, công thức máu (kèm creatinin, đường huyết); lấy máu buổi sáng, không uống viên sắt, tránh thức ăn giàu sắt 24 giờ trước; mang kết quả khi tái khám",
+     "v": "c",
+     "n": "AASM 2025 (TL-0455) GPS 1, tr. 140: ferritin và độ bão hòa transferrin quyết định có bù sắt không và bù đường nào. Cơ sở không làm được thì gửi, không bỏ qua."
+    },
+    {
+     "t": "Gabapentin 300 mg (hoặc pregabalin 75 mg) buổi tối, uống đều, 1–2 giờ trước giờ chân thường bắt đầu khó chịu (khoảng 6–7 giờ tối); hẹn chỉnh liều",
+     "v": "c",
+     "n": "Gabapentin, pregabalin: khuyến cáo mạnh (AASM 2025 (TL-0455) khuyến cáo 2, 3). Liều khởi đầu và giờ uống ở người không quá 65 tuổi: Silber 2021 (nguồn bổ sung)."
+    },
+    {
+     "t": "Dặn tác dụng phụ: buồn ngủ, chóng mặt, đi không vững, phù, buồn chán hoặc nghĩ tới tự hại; chưa biết thuốc ảnh hưởng mình ra sao thì không chạy xe",
+     "v": "c",
+     "n": "Silber 2021 (tác dụng phụ nhóm alpha-2-delta); AASM 2025 (TL-0455) tr. 148 (buồn ngủ, chóng mặt, hỏi nguy cơ lạm dụng trước khi kê). Lời dặn chạy xe là thận trọng thực hành."
+    },
+    {
+     "t": "Nói rõ vì sao không truyền đạm, vitamin: không mất nước, không thiếu ăn, truyền không trị chân không yên mà có rủi ro; thay bằng việc làm cụ thể tối nay và xét nghiệm sắt",
+     "v": "c",
+     "n": "Truyền đạm, vitamin để trị chân không yên: không có trong tài liệu đã tải. Dạng 'truyền' duy nhất được khuyến cáo là sắt tĩnh mạch, chỉ khi chỉ số sắt phù hợp (AASM 2025 (TL-0455) khuyến cáo 4, GPS 1)."
+    },
+    {
+     "t": "Về giấy nghỉ: không ghi khống; chị không đóng BHXH nên không cấp giấy nghỉ hưởng BHXH; đưa phiếu khám ghi đúng chẩn đoán, ngày khám, lời khuyên được đứng, đi lại xen kẽ khi làm việc để chị gửi nhãn hàng",
+     "v": "c",
+     "n": "Giấy tờ phải đúng tình trạng sức khỏe (TT 25/2025/TT-BYT Điều 3 khoản 1); cấm lập giấy tờ khống (Luật Khám bệnh, chữa bệnh 2023, Điều 7 khoản 10). Chị vẫn đứng làm việc được."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần kèm kết quả xét nghiệm và nhật ký giấc ngủ; khám sớm hơn nếu yếu, tê chân, phân đen, sưng đau một bắp chân, hoặc có ý nghĩ tự hại",
+     "v": "c",
+     "n": "Mốc 2 tuần là lựa chọn của ca để chỉnh thuốc; Silber 2021: theo dõi theo đáp ứng, lúc đầu ít nhất 3 tháng một lần."
+    },
+    {
+     "t": "Chưa dùng thuốc, chỉ bỏ yếu tố làm nặng và chờ kết quả sắt rồi quyết định",
+     "v": "a",
+     "n": "Hợp lý (AASM 2025 (TL-0455) GPS 2 đặt bước này đầu tiên), nhưng chị mất ngủ gần như mỗi đêm nên nhiều bác sĩ bắt đầu thuốc ngay."
+    },
+    {
+     "t": "Kéo giãn, xoa bóp chân, tắm ấm, làm việc cần tập trung lúc ngồi lâu, giữ giờ ngủ ổn định",
+     "v": "a",
+     "n": "Hỗ trợ; bằng chứng cho các biện pháp này trong tài liệu đã tải rất hạn chế."
+    },
+    {
+     "t": "Đồng vận dopamin (pramipexole, ropinirole) làm thuốc đầu tiên",
+     "v": "a",
+     "n": "AASM 2025 (TL-0455) khuyến cáo 12, 14 đề nghị không dùng thường quy vì nguy cơ bùng phát triệu chứng khi dùng lâu; AAN 2016 (nguồn bổ sung, đọc tóm tắt) ủng hộ hiệu quả. Chấp nhận, không ưu tiên."
+    },
+    {
+     "t": "Cho uống viên sắt thử ngay khi chưa có ferritin",
+     "v": "w",
+     "n": "Quyết định bù sắt dựa trên ferritin và độ bão hòa transferrin (AASM 2025 (TL-0455) GPS 1); uống sắt còn làm sai kết quả lấy sau đó."
+    },
+    {
+     "t": "Truyền đạm, vitamin hoặc dịch theo yêu cầu",
+     "v": "w",
+     "n": "Không có chỉ định trong tài liệu đã tải; chị không mất nước, rủi ro phản ứng khi truyền, tốn tiền, trì hoãn việc cần làm."
+    },
+    {
+     "t": "Truyền sắt tĩnh mạch ngay tại phòng khám khi chưa có chỉ số sắt",
+     "v": "h",
+     "n": "Sắt tĩnh mạch chỉ dùng khi chỉ số sắt phù hợp (AASM 2025 (TL-0455) khuyến cáo 4, GPS 1); có thể gây phản ứng quá mẫn (BSG 2021 (TL-0219) mục sắt đường tiêm)."
+    },
+    {
+     "t": "Đổi sang NSAID mạnh hơn hoặc thêm thuốc giãn cơ vì nghĩ đau cơ",
+     "v": "w",
+     "n": "Sai chẩn đoán; thêm nguy cơ tiêu hóa, thận (QĐ 361/2014 Phụ lục NSAID mục 2)."
+    },
+    {
+     "t": "Kê thuốc ngủ: clonazepam hoặc viên kháng histamin gây buồn ngủ",
+     "v": "w",
+     "n": "AASM 2025 (TL-0455) khuyến cáo 17 đề nghị không dùng clonazepam; kháng histamin làm nặng chân không yên (GPS 2)."
+    },
+    {
+     "t": "Viết giấy nghỉ ốm một tuần theo yêu cầu dù chị vẫn làm việc được",
+     "v": "w",
+     "n": "Giấy không đúng tình trạng thật bị cấm (Luật Khám bệnh, chữa bệnh 2023, Điều 7 khoản 10; TT 25/2025/TT-BYT Điều 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hội chứng chân không yên: đủ 5 tiêu chuẩn IRLSSG",
+     "Diễn tiến: hơn 2 đêm/tuần khi không điều trị; triệu chứng dày mới khoảng 2 tháng nên chưa đủ 1 năm để xếp thể mạn tính dai dẳng (IRLSSG 2014, Bảng 1)",
+     "Có ý nghĩa lâm sàng: mất ngủ, ảnh hưởng công việc",
+     "Yếu tố làm nặng: caffeine buổi tối; yếu tố hỗ trợ: mẹ bị tương tự",
+     "Thiếu sắt: chưa loại trừ, cần xét nghiệm gửi ngoài",
+     "Bệnh thần kinh ngoại biên: không nghĩ tới sau hỏi và khám",
+     "Vấn đề đi kèm: tự uống meloxicam 6 tuần"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: cảm giác gì, lúc nào bị, làm gì thì đỡ, giờ nào nặng, bao nhiêu đêm một tuần. Bốn câu đầu chính là tiêu chuẩn 1–4; tiêu chuẩn 5 là loại bệnh giống (IRLSSG 2014, Bảng 1).",
+     "'Sau chơi thể thao' dẫn người bệnh (và bác sĩ) tới đau cơ. Đỡ ngay khi cử động khác với đáp ứng muộn sau tập luyện (IRLSSG 2014, mục 5.1); đau cơ là một bệnh giống cần loại (Bảng 3).",
+     "Bệnh thần kinh ngoại biên: thường tê, bỏng nông, kiểu đi tất; chân không yên cảm giác sâu ở bắp chân, không theo thứ tự ngọn chi (IRLSSG 2014, mục 7.5–7.6). Khám monofilament 10 g, âm thoa 128 Hz, phản xạ gân gót (cách khám mượn từ đánh giá bệnh thần kinh ở người đái tháo đường, ADA 2026 khuyến cáo 12.18) đều bình thường. Hai bệnh vẫn có thể cùng tồn tại (IRLSSG 2014, Bảng 3).",
+     "Tiêu chí hỗ trợ: tiền sử gia đình bậc một, không buồn ngủ ngày nhiều dù thiếu ngủ (IRLSSG 2014, Bảng 4).",
+     "Thiếu sắt phải tìm ở mọi ca có ý nghĩa lâm sàng, kể cả khi không thiếu máu (AASM 2025 (TL-0455) GPS 1). Meloxicam làm câu hỏi này cấp thiết hơn (BSG 2021 tr. 8), dù chị không phân đen và kinh không nhiều. NSAID có làm nặng chân không yên hay không: không có trong tài liệu đã tải."
+    ],
+    "phan_tich_xu_tri": [
+     "Không có xét nghiệm tại chỗ không có nghĩa là bỏ xét nghiệm: chẩn đoán làm tại phòng khám bằng hỏi và khám, còn ferritin, độ bão hòa transferrin gửi nơi khác, dặn rõ cách chuẩn bị (AASM 2025 (TL-0455) GPS 1).",
+     "Bỏ yếu tố làm nặng trước (AASM 2025 (TL-0455) GPS 2), đồng thời bắt đầu alpha-2-delta vì mất ngủ gần mỗi đêm (khuyến cáo 2, 3).",
+     "Câu nói thay truyền đạm: 'Chân chị như vậy không phải do thiếu nước hay thiếu đạm. Truyền không làm nó hết mà còn thêm rủi ro. Tối nay chị làm ba việc: bỏ cà phê, ngưng meloxicam, uống thuốc đúng giờ; rồi mình xem chất sắt.'",
+     "Giấy nghỉ: hỏi ra lý do thật rồi giải quyết đúng chỗ: phiếu khám đúng sự thật, đề nghị đứng khi livestream; không ghi ngày nghỉ khống.",
+     "Theo dõi: 2 tuần xem đáp ứng, giờ uống, tác dụng phụ, kết quả sắt (mốc 2 tuần là lựa chọn của ca, không có trong tài liệu đã tải)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Gabapentin",
+      "ham_luong": "Viên nang 300 mg",
+      "lieu": "300 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "1–2 giờ trước giờ chân thường khó chịu (khoảng 6–7 giờ tối)",
+      "so_ngay": "14 ngày, 14 viên, đến hẹn",
+      "ghi_chu": "AASM 2025 (TL-0455) khuyến cáo 2; liều, giờ uống theo Silber 2021 (nguồn bổ sung). Có thể thay bằng pregabalin 75 mg (khuyến cáo 3; Silber 2021). Chức năng thận 2 năm trước bình thường."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500–1.000 mg mỗi lần, cách nhau 6–8 giờ, không quá 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau cơ sau vận động",
+      "so_ngay": "Khi cần, ngắn ngày",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1. Thay meloxicam cho đau cơ; không trị chân không yên."
+     },
+     {
+      "thuoc": "Meloxicam (chị đang tự mua)",
+      "ham_luong": "7,5 mg",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng nữa",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 2; BSG 2021 (TL-0219) tr. 8."
+     }
+    ],
+    "dan_do": [
+     "Uống gabapentin mỗi tối vào khoảng 6–7 giờ, không đợi tới lúc chân đã khó chịu hay lúc đi ngủ (Silber 2021).",
+     "Không chạy xe khi buồn ngủ, chóng mặt. Buồn chán, có ý nghĩ tự hại thì gọi ngay.",
+     "Bỏ cà phê, nước tăng lực từ buổi chiều; không tự mua thêm thuốc giảm đau, thuốc ngủ, thuốc dị ứng (AASM 2025 (TL-0455) GPS 2).",
+     "Đi lấy máu buổi sáng ở phòng xét nghiệm tư hoặc bệnh viện huyện; 24 giờ trước không uống viên sắt, tránh thức ăn giàu sắt (AASM 2025 (TL-0455) GPS 1). Cầm kết quả đến hẹn.",
+     "Ghi nhật ký: giờ bắt đầu khó chịu, giờ uống thuốc, số giờ ngủ.",
+     "Đến ngay nếu phân đen, nôn ra máu, yếu hoặc tê chân mới, một bắp chân sưng đau.",
+     "Tái khám sau 2 tuần (mốc hẹn là lựa chọn của ca, không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Tái khám đúng hẹn sau 2 tuần. Chị nói chân vẫn vậy, đêm không ngủ được, lại xin truyền đạm; có cầm theo tờ xét nghiệm làm ở ngoài. Sinh hiệu: HA 118/76 mmHg, mạch 80 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển chị Vân lên khoa thần kinh với nhãn 'kháng trị' lúc này là sớm: kháng trị là không đáp ứng với một thuốc bậc đầu ở liều dung nạp được (Silber 2021), mà chị chưa được dùng cho đúng cách. Tuyến trên cũng sẽ phải hỏi lại giờ uống, thuốc dùng kèm; chị tốn tiền, mất buổi bán, chờ lịch, còn yếu tố đang giữ bệnh vẫn nguyên và chị dễ bỏ điều trị.",
+    "nhap_vien": "Nhập viện vì 'uống thuốc không đỡ' không có chỉ định: không dấu thần kinh mới, huyết động ổn, không có ý tưởng tự hại. Nằm viện không sửa được thói quen dùng thuốc ở nhà, nằm yên lâu còn làm triệu chứng rõ hơn (IRLSSG 2014, Bảng 1), chị mất thu nhập và càng tin rằng mình cần truyền dịch."
+   },
+   "loi_mo": "Bác sĩ ơi, thuốc không ăn thua gì hết, đêm em vẫn đi tới đi lui. Em đi thử máu rồi nè. Lần này cho em chai đạm đi, chứ em hết chịu nổi.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "118/76",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Vẫn khó chịu khoảng 5 đêm mỗi tuần, ngủ chừng 4 tiếng. Kiểu cảm giác y như cũ, đi lại vẫn đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 2 tuần"
+    },
+    {
+     "id": "xet_nghiem",
+     "noi_dung": "Tờ kết quả lấy máu 7 giờ sáng, không uống sắt: ferritin 124 ng/mL; sắt huyết thanh 17 µmol/L; khả năng gắn sắt toàn phần 60 µmol/L (độ bão hòa transferrin 28%); Hb 131 g/L, MCV 89 fL; creatinin 66 µmol/L; glucose đói 5,2 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả sắt gửi ngoài: không thiếu sắt"
+    },
+    {
+     "id": "gio_uong",
+     "noi_dung": "Sợ buồn ngủ lúc livestream nên đợi tắt máy, khoảng 1 giờ sáng mới uống gabapentin. Đêm nào khó chịu nhiều mới uống, 4–5 đêm mỗi tuần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có uống thuốc không' thì chị đáp 'có uống'. Chỉ kể khi hỏi cụ thể uống lúc mấy giờ, đêm nào cũng uống không.",
+     "k": 1,
+     "y": "Uống sai giờ, không đều"
+    },
+    {
+     "id": "hom_uong_som",
+     "noi_dung": "Có hai tối nghỉ live, uống lúc 6 giờ chiều thì gần như ngủ được, chừng 6 tiếng. Sáng hôm sau hơi lâng lâng một lúc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống đúng giờ thì có đáp ứng"
+    },
+    {
+     "id": "vien_pm",
+     "noi_dung": "Đã bỏ meloxicam. Hơn một tuần nay lấy 'viên giảm đau dễ ngủ' trong lô hàng xách tay, hộp ghi chữ PM, tối uống 2 viên. Thành phần in trên hộp mỗi viên: ibuprofen 200 mg, diphenhydramine citrate 38 mg. Chị nghĩ đó là thuốc ngủ, không phải thuốc giảm đau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'còn uống meloxicam không' thì đáp bỏ rồi. Chỉ kể khi hỏi thuốc ngủ, thuốc xách tay, thực phẩm chức năng, còn uống thêm gì khác; chị nhớ thành phần khi được bảo xem vỏ hộp.",
+     "k": 1,
+     "y": "Thuốc ẩn có NSAID và kháng histamin"
+    },
+    {
+     "id": "caffeine2",
+     "noi_dung": "Bỏ nước tăng lực rồi, nhưng 8 giờ tối vẫn một ly cà phê sữa để đỡ buồn ngủ khi live.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Caffeine còn lại"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Không té, không chạy xe lúc buồn ngủ. Không phù, không buồn chán hơn, không nghĩ tới tự hại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ gabapentin"
+    },
+    {
+     "id": "khong_moi",
+     "noi_dung": "Không tê bỏng, không yếu chân, không lan lên tay, giờ bắt đầu khó chịu không sớm hơn trước. Không phân đen, còn ợ nóng nhẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu mới"
+    },
+    {
+     "id": "giay2",
+     "noi_dung": "Nhãn hàng nhận phiếu khám, cho đứng khi live. Chị vẫn muốn hỏi xin thêm giấy nghỉ trọn một tuần cho chắc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "truyen2",
+     "noi_dung": "Vẫn nghĩ truyền đạm hoặc truyền sắt cho nhanh: 'thiếu sắt thì truyền sắt luôn đi bác sĩ'.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không phù, không dấu mất nước. Vẻ mệt vì thiếu ngủ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Sức cơ, phản xạ gân gót, cảm giác kim và rung hai bàn chân bình thường, dáng đi vững. Không khác lần trước.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Sốt ruột, khí sắc không trầm, không có ý tưởng tự hại.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ferritin_sat": {
+     "v": "n",
+     "r": "Phòng khám không làm được; đã có kết quả gửi ngoài.",
+     "n": "Hỏi chị xem tờ kết quả, không gửi làm lại."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Phòng khám không làm được.",
+     "n": "Đã có trong tờ kết quả gửi ngoài."
+    },
+    "b12": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "Không có dấu hiệu thần kinh mới."
+    },
+    "dien_co": {
+     "v": "n",
+     "r": "Phòng khám không có máy điện cơ.",
+     "n": "Khám thần kinh vẫn bình thường."
+    },
+    "psg": {
+     "v": "n",
+     "r": "Phòng khám không làm được.",
+     "n": "Chưa có gì gợi ý rối loạn giấc ngủ khác."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hội chứng chân không yên chưa đáp ứng do dùng thuốc sai giờ, không đều, cộng thêm viên 'PM' (ibuprofen và diphenhydramin) và cà phê buổi tối; không thiếu sắt, không bệnh thần kinh ngoại biên",
+     "ok": 1,
+     "n": "Đủ tiêu chuẩn như cũ; uống đúng giờ thì ngủ được; kháng histamin và caffeine làm nặng (AASM 2025 (TL-0455) GPS 2)."
+    },
+    {
+     "t": "Chân không yên do thiếu sắt cần bù sắt",
+     "n": "Ferritin 124 ng/mL, độ bão hòa transferrin 28%: trên mọi ngưỡng bù sắt cho người lớn bị chân không yên (AASM 2025 (TL-0455) GPS 1)."
+    },
+    {
+     "t": "Bệnh thần kinh ngoại biên",
+     "n": "Khám cảm giác, phản xạ bình thường hai lần; glucose đói 5,2 mmol/L."
+    },
+    {
+     "t": "Chân không yên kháng trị",
+     "n": "Chưa đủ điều kiện gọi là kháng trị khi thuốc bậc đầu chưa được dùng đúng (Silber 2021)."
+    },
+    {
+     "t": "Bùng phát triệu chứng do thuốc (augmentation)",
+     "n": "Hiện tượng gắn với thuốc dopaminergic (AASM 2025 (TL-0455), Introduction); chị không dùng, triệu chứng cũng không sớm hơn hay lan rộng."
+    },
+    {
+     "t": "Chẩn đoán ban đầu sai, thật ra là đau cơ hoặc mất ngủ do stress",
+     "n": "Đặc điểm nghỉ thì bị, đi thì đỡ, nặng về đêm vẫn còn nguyên."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng viên 'PM' (ibuprofen, diphenhydramin); giải thích đó vừa là thuốc giảm đau NSAID vừa là kháng histamin làm chân nặng thêm; không lấy thuốc trong lô hàng để tự uống",
+     "v": "c",
+     "n": "AASM 2025 (TL-0455) GPS 2: thuốc kháng histamin làm nặng chân không yên. NSAID: QĐ 361/2014 Phụ lục NSAID mục 2."
+    },
+    {
+     "t": "Sửa cách uống gabapentin: mỗi tối, khoảng 6 giờ chiều (1–2 giờ trước khi chân khó chịu), không đợi sau livestream",
+     "v": "c",
+     "n": "Silber 2021: bắt đầu uống 1–2 giờ trước giờ triệu chứng thường khởi phát; chị đã ngủ được vào hai tối uống đúng giờ."
+    },
+    {
+     "t": "Tăng dần liều: uống đúng giờ vài ngày mà còn khó chịu thì 600 mg mỗi tối nếu dung nạp được, gọi báo trước khi tăng",
+     "v": "c",
+     "n": "Silber 2021: tăng mỗi vài ngày theo nhu cầu; đa số cần 1.200–1.800 mg/ngày. Mức 600 mg là bước kế của ca."
+    },
+    {
+     "t": "Bỏ nốt ly cà phê buổi tối; thay bằng đứng, đi lại khi live, chuyển buổi live sớm hơn nếu được",
+     "v": "c",
+     "n": "Caffeine làm nặng (AASM 2025 (TL-0455) GPS 2); vận động làm đỡ (IRLSSG 2014, Bảng 1)."
+    },
+    {
+     "t": "Giải thích kết quả: không thiếu sắt nên không uống, không truyền sắt; không truyền đạm",
+     "v": "c",
+     "n": "Bù sắt khi ferritin ≤ 75 ng/mL hoặc độ bão hòa transferrin < 20%; 75–100 ng/mL chỉ sắt tĩnh mạch (AASM 2025 (TL-0455) GPS 1). Chị 124 ng/mL và 28%."
+    },
+    {
+     "t": "Dặn lại buồn ngủ, chóng mặt, không chạy xe khi chưa tỉnh táo; hẹn 2–4 tuần, khi đó không đỡ dù dùng đúng thì hội chẩn hoặc chuyển chuyên khoa",
+     "v": "c",
+     "n": "Tác dụng phụ: Silber 2021. Kháng trị: không đáp ứng một thuốc bậc đầu ở liều dung nạp được (Silber 2021). Mốc 2–4 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Đổi sang pregabalin 75 mg buổi tối đúng giờ",
+     "v": "a",
+     "n": "Cùng được khuyến cáo mạnh (AASM 2025 (TL-0455) khuyến cáo 3); chưa cần đổi khi gabapentin chưa được dùng đúng."
+    },
+    {
+     "t": "Đổi sang pramipexole vì gabapentin 'không hợp'",
+     "v": "a",
+     "n": "AASM 2025 (TL-0455) khuyến cáo 12 đề nghị không dùng thường quy (bùng phát triệu chứng); AAN 2016 (nguồn bổ sung) ủng hộ hiệu quả. Không sai, nhưng chưa giải quyết nguyên nhân không đỡ."
+    },
+    {
+     "t": "Chuyển chuyên khoa thần kinh ngay vì coi là kháng trị",
+     "v": "w",
+     "n": "Chưa dùng đúng thuốc bậc đầu nên chưa phải kháng trị (Silber 2021)."
+    },
+    {
+     "t": "Truyền sắt tĩnh mạch theo yêu cầu",
+     "v": "h",
+     "n": "Ferritin 124 ng/mL, ngoài mọi ngưỡng chỉ định (AASM 2025 (TL-0455) GPS 1); chịu rủi ro quá mẫn mà không có lợi (BSG 2021 (TL-0219) mục sắt đường tiêm)."
+    },
+    {
+     "t": "Truyền đạm, vitamin cho chị yên lòng",
+     "v": "w",
+     "n": "Không có chỉ định trong tài liệu đã tải; không chạm tới nguyên nhân."
+    },
+    {
+     "t": "Thêm clonazepam hoặc thuốc ngủ để ngủ được",
+     "v": "w",
+     "n": "AASM 2025 (TL-0455) khuyến cáo 17 đề nghị không dùng clonazepam; thuốc an thần và gabapentinoid đều thuộc nhóm ức chế thần kinh trung ương có thể làm tăng ức chế hô hấp (AASM 2025 (TL-0455) tr. 149)."
+    },
+    {
+     "t": "Cho uống tiếp viên 'PM' vì 'thuốc ngủ nhẹ'",
+     "v": "w",
+     "n": "Kháng histamin làm nặng chân không yên (AASM 2025 (TL-0455) GPS 2); thêm NSAID hằng ngày (BSG 2021 (TL-0219) tr. 8)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hội chứng chân không yên chưa đáp ứng sau 2 tuần",
+     "Nguyên nhân: gabapentin uống sai giờ, không đều; viên 'PM' chứa diphenhydramin và ibuprofen; cà phê 8 giờ tối",
+     "Đã loại thiếu sắt (ferritin 124 ng/mL, độ bão hòa transferrin 28%)",
+     "Không bệnh thần kinh ngoại biên, không augmentation, chưa phải kháng trị"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ thì rà theo thứ tự: chẩn đoán còn đúng không (hỏi lại 4 đặc điểm, khám lại), có uống đúng thuốc, đúng giờ, đúng liều không, có gì đang làm nặng không, rồi mới tới biến chứng hay kháng trị.",
+     "'Đã bỏ meloxicam' chưa đủ: phải hỏi mọi thứ cho vào miệng, kể cả thuốc ngủ xách tay; tên thương mại che hai hoạt chất, xem vỏ hộp.",
+     "Độ bão hòa transferrin = sắt huyết thanh / khả năng gắn sắt toàn phần = 17/60 = 28% (cách tính theo AASM 2025 (TL-0455) GPS 1). Ferritin 124 cũng trên ngưỡng thiếu sắt 45 µg/L của BSG 2021 (tr. 4).",
+     "Đáp ứng khi uống đúng giờ là gợi ý mạnh rằng vấn đề nằm ở cách dùng, không phải ở thuốc."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa đúng ba chỗ: bỏ viên 'PM', uống gabapentin trước giờ triệu chứng, bỏ cà phê tối; sau đó mới chỉnh liều (Silber 2021; AASM 2025 (TL-0455) GPS 2).",
+     "Chị sợ ngủ gật khi live: thử liều đúng giờ vào tối nghỉ, đứng khi live, dời live sớm; buồn ngủ nhiều thì gọi lại để đổi liều, không tự dời thuốc sang 1 giờ sáng (giờ uống theo Silber 2021).",
+     "Đòi truyền lần hai: đưa tờ kết quả ra mà giải thích; không thiếu thì truyền sắt chỉ có rủi ro.",
+     "Chuyển chuyên khoa khi đã dùng đúng mà vẫn không đỡ hoặc không dung nạp, hoặc xuất hiện dấu thần kinh."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Gabapentin",
+      "ham_luong": "Viên nang 300 mg",
+      "lieu": "300 mg mỗi tối; sau vài ngày uống đúng giờ còn triệu chứng và dung nạp được thì 600 mg × 1 lần mỗi tối",
+      "duong": "Uống",
+      "thoi_diem": "Khoảng 6 giờ chiều, mỗi ngày",
+      "so_ngay": "28 ngày, tối đa 56 viên, hẹn 2–4 tuần",
+      "ghi_chu": "AASM 2025 (TL-0455) khuyến cáo 2; giờ uống, cách tăng theo Silber 2021 (nguồn bổ sung). Creatinin 66 µmol/L, không cần giảm liều. Không tự ngưng rồi uống lại tùy đêm."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500–1.000 mg mỗi lần, cách 6–8 giờ, không quá 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi đau cơ",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1."
+     },
+     {
+      "thuoc": "Viên 'PM' xách tay (ibuprofen 200 mg + diphenhydramin citrat 38 mg)",
+      "ham_luong": "Theo vỏ hộp",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng nữa",
+      "ghi_chu": "AASM 2025 (TL-0455) GPS 2 (kháng histamin); QĐ 361/2014 Phụ lục NSAID mục 2."
+     }
+    ],
+    "dan_do": [
+     "Uống gabapentin lúc khoảng 6 giờ chiều, tối nào cũng uống (Silber 2021). Muốn tăng 600 mg thì gọi báo trước.",
+     "Bỏ viên 'PM' và cà phê buổi tối; thuốc gì định uống thêm, mang vỏ hộp đến hỏi (AASM 2025 (TL-0455) GPS 2).",
+     "Đứng, đi lại khi livestream; không chạy xe khi buồn ngủ, chóng mặt.",
+     "Thuốc trong lô hàng xách tay cũng là thuốc: không tự uống, không giới thiệu cho khách như đồ ngủ ngon.",
+     "Không cần uống hay truyền sắt lúc này; chân nặng lên thì thử lại chỉ số sắt.",
+     "Gọi ngay nếu té, buồn chán, nghĩ tới tự hại, yếu tê chân, phân đen.",
+     "Tái khám sau 2–4 tuần với nhật ký ngủ (mốc hẹn là lựa chọn của ca, không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau khi bỏ viên 'PM', uống gabapentin đúng giờ (dùng 600 mg từ tuần thứ hai), chị ngủ được 6–7 tiếng, chân chỉ còn khó chịu một hai đêm mỗi tuần. Ba tháng sau triệu chứng trở lại gần mỗi đêm: đúng đợt giải pickleball, chị bị sổ mũi, mua thuốc cảm có kháng histamin, uống lại cà phê muộn, và tự bỏ gabapentin từ lúc 'thấy hết rồi'. Chị quay lại khám, mang theo vỏ thuốc. Ngưng thuốc cảm, bỏ cà phê tối, dùng lại gabapentin từ 300 mg đúng giờ, gửi thử lại ferritin và độ bão hòa transferrin (vẫn đủ). Hai tuần sau ổn. Chị được dặn đây là bệnh hay tái lại, cần tái khám định kỳ và hỏi trước khi dùng thuốc mới.",
+ "nhieu": [
+  "Pickleball và đau cơ: giải thích hợp lý nhất theo người bệnh, nhưng đặc điểm nghỉ thì bị, đi thì đỡ không phải đau cơ.",
+  "Xin truyền đạm: che mất câu hỏi quan trọng hơn là thuốc đang dùng và xét nghiệm sắt.",
+  "Chuột rút 1–2 lần sau trận nặng: có thật nhưng không phải lời than chính.",
+  "Lượt 2, 'thuốc không ăn thua': vấn đề ở giờ uống và viên 'PM', không phải thuốc."
+ ],
+ "bai_hoc_bien": [
+  "Sau chơi thể thao: người bệnh tự gán cho đau cơ và tự mua NSAID; hỏi tư thế nào bị, làm gì đỡ.",
+  "NSAID tự mua: dùng dài ngày thì nghĩ tới mất máu, thiếu sắt (BSG 2021 tr. 8); thuốc phối hợp 'PM' giấu cả NSAID lẫn kháng histamin.",
+  "Không có xét nghiệm nào: chẩn đoán bằng lâm sàng, sắt gửi nơi khác kèm lời dặn chuẩn bị mẫu (AASM 2025 GPS 1).",
+  "Không đỡ: rà tuân thủ, giờ uống, thuốc làm nặng, caffeine trước khi đổi thuốc hay chuyển.",
+  "Đòi truyền dịch: từ chối kèm lý do cụ thể và đưa việc thay thế.",
+  "Xin giấy nghỉ: không ghi khống; phiếu khám đúng sự thật và điều chỉnh cách làm việc.",
+  "Tái phát: ngưng thuốc và quay lại thói quen cũ; dặn trước từ lúc còn đang ổn."
+ ],
+ "diem_nho": [
+  "IRLSSG: thôi thúc cử động; nặng khi nghỉ; đỡ khi vận động; nặng về tối; không do bệnh khác.",
+  "Mọi ca có ý nghĩa: ferritin và độ bão hòa transferrin; bù sắt khi ≤ 75 ng/mL hoặc < 20% (AASM 2025 GPS 1).",
+  "Đầu tay: gabapentin, gabapentin enacarbil, pregabalin; không dùng thường quy đồng vận dopamin (AASM 2025).",
+  "Uống alpha-2-delta 1–2 giờ trước giờ triệu chứng (Silber 2021).",
+  "Kháng histamin, caffeine, rượu, serotonergic, kháng dopamin làm nặng (AASM 2025 GPS 2)."
+ ],
+ "nguon": [
+  "AASM 2025 (TL-0455), J Clin Sleep Med 21(1):137–152: Good Practice Statement 1–3 (tr. 140); khuyến cáo 2, 3, 4, 7, 12, 14, 17; Introduction, Discussion (tr. 147–148).",
+  "IRLSSG 2014 (TL-0491), Sleep Med 15:860–873: Bảng 1, 3, 4; mục 5, 5.1, 7.5–7.6.",
+  "BSG 2021 thiếu máu thiếu sắt (TL-0219): định nghĩa ferritin (tr. 4), NSAID (tr. 8), sắt đường tiêm.",
+  "QĐ 361/QĐ-BYT 2014 bệnh cơ xương khớp (TL-0286): Phụ lục NSAID mục 2; Phụ lục thuốc giảm đau mục 3.1.",
+  "ADA 2026 (TL-0296): khuyến cáo 2.12b; khuyến cáo 12.18 (khám bệnh thần kinh ngoại biên).",
+  "Luật Khám bệnh, chữa bệnh 2023 (TL-0007): Điều 7 khoản 10.",
+  "Nguồn bổ sung tự tìm: Silber MH và cs., The Management of RLS: An Updated Algorithm, Mayo Clin Proc 2021;96:1921–1937 – https://rls.org/21Algorithm (DOI 10.1016/j.mayocp.2020.12.026).",
+  "Nguồn bổ sung (theo sổ, trích lại, không mở lại trong lượt này): TT 25/2025/TT-BYT Điều 3 – https://vbpl.vn/TW/Lists/vbpq/Attachments/179729/25_2025_TT-BYT_639240.doc",
+  "AAN 2016 (đồng vận dopamin), theo sổ mâu thuẫn TK-0595, DOI 10.1212/WNL.0000000000003388 (chỉ tóm tắt).",
+  "Không có trong tài liệu đã tải: ảnh hưởng của NSAID và của chơi thể thao lên chân không yên; truyền đạm, vitamin cho bệnh này; mốc hẹn 2 tuần."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 27/12/2026. Đã đọc: TL-0455 (GPS, khuyến cáo 1–28, khuyến cáo 2–7, 12–17, bàn luận), TL-0491 (Bảng 1, 3, 4; mục 5–7), TL-0219 (định nghĩa, Bảng 1, tr. 8, sắt), TL-0286 (Phụ lục NSAID, giảm đau), TL-0007 Điều 7.",
+  "Liều, giờ uống gabapentinoid không có trong AASM 2025: lấy Silber 2021 qua công cụ đọc web (trích câu). Bản cập nhật sau 2021 của thuật toán chưa đọc.",
+  "Lượt 2: không đỡ do cách dùng và thuốc ẩn; thiếu sắt được loại bằng kết quả gửi ngoài (xét nghiệm tại phòng khám bị khóa nên kết quả nằm trong sự thật hỏi bệnh). Kết cục, thành phần viên 'PM' và các số xét nghiệm là dữ kiện dựng cho ca."
+ ]
+}
