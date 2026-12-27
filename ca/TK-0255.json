@@ -1,0 +1,890 @@
+{
+ "ma_ca": "TK-0255",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-27)",
+ "benh": "TK_tien_dinh_ngoai_bien_viem_tk_tien_dinh",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Rối loạn tiền đình ngoại biên (viêm TK tiền đình)",
+  "chan_doan_phai_loai_tru": [
+   "Đột quỵ",
+   "BPPV"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Tiểu thương chợ (bán rau ở chợ huyện)",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu (hành hương, ngồi xe 16 chỗ gần 11 tiếng)",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài (xylometazolin 0,1% khoảng 2 năm), kèm amlodipin 5 mg",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn (lấy thuốc huyết áp)"
+ },
+ "benh_nhan": {
+  "ten": "Võ Thị Năm",
+  "tuoi": 77,
+  "gioi": "Nữ",
+  "nghe": "Bán rau ở chợ huyện",
+  "can_nang": 52,
+  "chieu_cao": 152,
+  "xung_ho": "bà",
+  "tinh_cach": "Lam lũ, tiếc tiền, giấu chuyện mệt vì sợ con không cho đi bán; xưng \"tui\".",
+  "kieu_nhieu": "Kêu không đủ tiền xét nghiệm, chỉ muốn lấy toa thuốc áp; chịu làm khi được giải thích rõ.",
+  "nguoi_nha": "Con gái, bán sạp kế bên",
+  "ten_nguoi_nha": "Chị Hằng",
+  "ngoai_hinh": {
+   "da": "#c99270",
+   "toc": "#cfc8c0",
+   "kieuToc": "bui",
+   "ao": "#6d5f8a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d4a07a",
+    "toc": "#231a15",
+    "kieuToc": "dai",
+    "ao": "#b5654d",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tái khám huyết áp theo hẹn",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (kể cả siêu âm mạch cảnh), cũng không có CT, MRI. Xét nghiệm máu cơ bản và điện tim làm tại chỗ; bệnh viện tỉnh cách 45 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 – tái khám huyết áp đúng hẹn (thứ Ba)",
+   "tiep_don": "Bà Võ Thị Năm, 77 tuổi, bán rau ở chợ huyện, tăng huyết áp đang theo dõi tại phòng khám, đến tái khám đúng hẹn, con gái là chị Hằng đi cùng. Điều dưỡng Linh ghi: bà đi chậm, vào phòng tay vịn khung cửa. Sinh hiệu: HA 156/90 mmHg, mạch 88 l/p, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 97%, cân nặng 52 kg.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Đưa toa huyết áp rồi cho bà về ngay: bà 77 tuổi, đi phải vịn, đang tự uống thuốc say xe mà chưa ai biết – loại thuốc làm tăng nguy cơ ngã, sảng (AGS Beers 2023, Bảng 2). Không lưu lại khám lần nữa thì không biết dấu mắt và dáng đi có nặng lên không, trong khi ABCD2 của bà là 4 (Bárány chóng mặt mạch máu 2022, mục 2.1.2). Cả nhà cũng không biết dấu nào phải quay lại ngay.",
+    "nhap_vien": "Nhập viện ngay dù dấu mắt đều ngoại biên, đi được một mình, không dấu thần kinh: bà tốn tiền giường, xét nghiệm trong khi đang thiếu tiền, dễ nằm yên chờ truyền thuốc và chậm tập. Ở người như vậy GRACE-3 2023 chấp nhận chẩn đoán viêm thần kinh tiền đình không cần chụp hình và điều trị ngoại trú có tập phục hồi.",
+    "chuyen_tuyen": "Chuyển tỉnh ngay để chụp MRI không sai về chuyên môn (TL-0451 HNO 2025, Bảng 1: ABCD2 ≥ 4 thì chuyển đơn vị đột quỵ). Nhưng với bà, đi xe 45 km lúc đang chao, tiền MRI vượt xa số tiền mang theo, dễ bỏ về giữa chừng và lỡ việc quan trọng là ngưng thuốc say xe, tập sớm. Chọn cách này thì phải bàn chi phí và người đưa đi.",
+    "cap_cuu": "Gọi xe cấp cứu như đột quỵ: tài liệu cho người dân có kể chóng mặt, mất thăng bằng là dấu cảnh báo (QĐ 5331/2020, Chương 5), nhưng khám kỹ thì không dấu khu trú, dấu HINTS ngoại biên, đi được một mình. Bà và con gái hoảng, tốn thêm tiền, và nơi nhận vẫn phải làm lại đúng những bước khám này."
+   },
+   "loi_mo": "Tới hẹn thì tui tới lấy thuốc áp huyết. Bác sĩ đo giùm coi, chắc bữa nay nó lên nên trong người sao sao á. Con Hằng cứ đòi tui khai thêm, chớ có gì đâu. Mà đừng bắt thử này thử nọ, tui không dư tiền.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "156/90",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến hẹn lấy thuốc huyết áp. Cho là huyết áp lên nên người khó chịu, muốn bác sĩ tăng thuốc áp.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Chủ nhật đi hành hương Châu Đốc với bạn hàng, đi từ 3 giờ sáng, ngồi xe 16 chỗ cả đi lẫn về gần 11 tiếng, tối 9 giờ mới tới nhà. Lúc đi có uống một viên chống say.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chuyến đi"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Sáng thứ Hai, khoảng 4 giờ dậy đi lấy rau thì thấy người chao, nghiêng. Từ đó tới giờ không lúc nào hết hẳn; quay đầu, đứng lên, ngồi xe máy là tăng, nằm yên bớt nhưng vẫn còn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát, diễn tiến"
+    },
+    {
+     "id": "chong_mat",
+     "noi_dung": "Không thấy nhà cửa quay. Giống như còn ngồi trên xe, người cứ bị kéo nghiêng qua bên trái, đi phải vịn.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Cảm giác chao, nghiêng trái (không quay)",
+     "dieu_kien_lo": "Hỏi về thăng bằng, đi đứng, \"như đang đi xe, đi ghe không\" thay vì chỉ hỏi \"có chóng mặt quay không\"."
+    },
+    {
+     "id": "nga",
+     "noi_dung": "Sáng thứ Hai vẫn ra sạp; đứng lên bê thúng rau thì chao mạnh, bạn hàng đỡ kịp mới không ngã. Chưa dám kể với con gái.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Suýt ngã ở chợ",
+     "dieu_kien_lo": "Hỏi riêng về té ngã hay suýt ngã, trấn an không phải để cấm bà đi bán."
+    },
+    {
+     "id": "non",
+     "noi_dung": "Thứ Hai ói 2 lần, sáng nay ói 1 lần; ăn được nửa chén cháo, uống ít vì sợ ói. Không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn, ăn uống"
+    },
+    {
+     "id": "thuoc_xe",
+     "noi_dung": "Còn dư vỉ thuốc say xe (dimenhydrinat 50 mg): thứ Hai uống 2 viên, sáng nay 1 viên, uống xong buồn ngủ, khô miệng.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tự uống thuốc say xe",
+     "dieu_kien_lo": "Hỏi cụ thể có uống thuốc gì, kể cả thuốc say xe, thuốc mua ở chợ; hoặc hỏi con gái."
+    },
+    {
+     "id": "xit_mui",
+     "noi_dung": "Xịt mũi xylometazolin 0,1% đã chừng 2 năm, ngày 3–4 lần, không xịt là nghẹt không ngủ được. Chị Hằng: \"Má đi đâu cũng thủ chai xịt.\"",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc xịt mũi kéo dài"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Tai nghe như thường, không ù, không đau, không chảy mủ; mấy tuần nay không cảm sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tai, nhiễm trùng"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không đau đầu, không đau cổ gáy, không tê yếu, không méo miệng, nói và nuốt bình thường, không nhìn đôi, không xỉu, không đau ngực hay hồi hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu thần kinh, tim mạch kèm theo"
+    },
+    {
+     "id": "truoc_day",
+     "noi_dung": "Trước giờ chưa bị vậy; chưa từng có cơn ngắn vài chục giây khi nằm xuống, trở mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn tương tự, cơn theo tư thế"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Tăng huyết áp 8 năm, uống amlodipin 5 mg sáng, đều; đo ở đây mấy tháng nay chừng 130–140/80. Không đái tháo đường, chưa từng tai biến, không bệnh tim, gan, thận. Không hút thuốc, không rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, thuốc đang dùng"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Ở nhà với vợ chồng con gái; nhà vệ sinh ở sau, đêm đi tiểu 1–2 lần. Chị Hằng bán sạp kế bên, coi chừng được má.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hoàn cảnh sống, người chăm"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Thẻ bảo hiểm đăng ký chỗ khác nên ở đây trả tiền túi; hôm nay mang hơn hai trăm ngàn tiền bán rau. \"Xét nghiệm chi nữa, tui lấy thuốc áp huyết thôi.\" Nếu bác sĩ nói rõ thử nào để quyết định việc gì thì chịu làm thứ rẻ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Khả năng chi trả"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Tay phải 156/90, tay trái 154/88 mmHg – không chênh.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 150/86, mạch 84. Đứng 1 phút 142/82, 3 phút 140/82, mạch 92: giảm tâm thu khoảng 10, tâm trương 4 mmHg, chưa đạt hạ huyết áp tư thế (≥ 20 và/hoặc ≥ 10 mmHg, ESC 2024 mục 5). Vừa đứng lên bà chao sang trái, phải vịn giường.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, định hướng đúng, vẻ mệt, môi hơi khô, không vàng da, không phù.",
+     "k": 0
+    },
+    "hints_van_nhan": {
+     "a": "Rung giật nhãn cầu ngang, pha nhanh sang PHẢI: nhỏ khi nhìn thẳng, rõ hẳn khi giảm định thị, tăng khi liếc phải, giảm khi liếc trái, không đổi chiều. Đẩy đầu sang TRÁI: mắt trượt theo đầu rồi giật bắt kịp (bất thường); sang phải bình thường. Che mắt luân phiên: không lệch dọc.",
+     "k": 1,
+     "hien": "Làm được cả ba nghiệm pháp; bà nhắm mắt than chao thêm sau khi đẩy đầu."
+    },
+    "nghe_thi_tham": {
+     "a": "Cọ ngón tay và nói thầm: hai tai nghe như nhau.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Ống tai, màng nhĩ hai bên bình thường, không mụn nước vành tai. Cuốn mũi dưới hai bên phù, đỏ, khe thở hẹp, không mủ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không liệt mặt, nói rõ, nuốt được, không song thị. Sức cơ 5/5, cảm giác bình thường, ngón tay chỉ mũi và gót–gối đúng tầm hai bên, không Babinski.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng được không cần đỡ; đi được một mình nhưng chậm, lệch sang trái, quay người phải vịn; Romberg chao sang trái, không ngã. Mất thăng bằng mức nhẹ–vừa, còn đi được (độ 1 theo GRACE-3).",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Làm nhẹ, lót gối dưới vai: hai bên không có cơn rung giật kịch phát; rung giật tự phát sang phải vẫn như cũ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, tần số 88 l/p, T1–T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tiếng T1, T2 bình thường."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường."
+      },
+      {
+       "vi_tri": "Đáy phổi trái",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch cảnh, quay, mu chân đều rõ; không âm thổi động mạch cảnh.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT = 0.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 6,1 mmol/L.",
+     "n": "Loại hạ đường huyết, một bệnh giả đột quỵ (QĐ 5331/2020); cần biết trước khi bàn corticoid (GRACE-3 2023: đái tháo đường kiểm soát kém là chống chỉ định tương đối)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 86 l/p, đều, không rung nhĩ, không ST chênh, QTc 432 ms.",
+     "n": "Rung nhĩ là yếu tố nguy cơ mạch máu (Bárány chóng mặt mạch máu 2022, mục 2.1.2); QT và bệnh tim phải loại trước khi cho domperidon (CV 9234/QLD-ĐK)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 137 · K 3,7 · Cl 101 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 3.7,
+      "cl": 101
+     },
+     "n": "77 tuổi, nôn và uống ít; hạ natri cũng là bệnh giả đột quỵ."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 6,4 mmol/L, creatinin 78 µmol/L, eGFR 67",
+     "bang": {
+      "ure": 6.4,
+      "creat": 78,
+      "egfr": 67
+     },
+     "n": "Không đổi hướng xử trí hôm nay."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Công thức máu trong giới hạn bình thường.",
+     "n": "Không sốt, không nghi thiếu máu; tốn tiền của bà."
+    },
+    "lipid": {
+     "v": "n",
+     "r": "Không đổi quyết định trong đợt cấp.",
+     "n": "Để vào đợt theo dõi huyết áp sau."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 3 mg/L",
+     "n": "Không giúp chẩn đoán viêm thần kinh tiền đình."
+    },
+    "doppler_canh": {
+     "v": "n",
+     "r": "Phòng khám không có siêu âm.",
+     "n": "Khi đã khám HINTS được, GRACE-3 2023 không dùng hình ảnh mạch làm xét nghiệm đầu tay; đừng bắt bà đi tỉnh chỉ để siêu âm."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không làm được tại chỗ. Nếu chụp ở tỉnh: không thấy xuất huyết.",
+     "n": "GRACE-3 2023 khuyến cáo mạnh không dùng CT/CTA thường quy để phân biệt đột quỵ với tiền đình ngoại biên; Độ nhạy CT với nhồi máu não đến sớm có thể chỉ 10% (GRACE-3, tr. 450), nên CT bình thường không loại được."
+    },
+    "mri_so_nao": {
+     "v": "a",
+     "r": "Không làm được tại chỗ. Nếu chuyển đi chụp: DWI không thấy nhồi máu mới ở thân não, tiểu não.",
+     "n": "GRACE-3 2023: không cần MRI đầu tay khi người khám đã được huấn luyện HINTS; TL-0451 2025 (Bảng 1) chuyển chụp khi ABCD2 ≥ 4. DWI có thể âm tính giả trong 24 giờ đầu, tới 16% (Bárány AUVP 2022, mục 4.5.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình trái (bệnh tiền đình ngoại biên một bên cấp), biểu hiện không điển hình ở người 77 tuổi (chao, không quay); tăng huyết áp đang điều trị; viêm mũi do lạm dụng thuốc co mạch; đang tự dùng thuốc say xe",
+     "n": "Hội chứng tiền đình cấp liên tục hơn 24 giờ, rung giật ngang một chiều tăng khi giảm định thị, đẩy đầu trái bất thường, không lệch dọc, không dấu thần kinh, nghe bình thường (Bárány AUVP 2022, mục 3.1, tiêu chuẩn A–F).",
+     "ok": 1
+    },
+    {
+     "t": "Đột quỵ tuần hoàn sau",
+     "n": "Phải nghĩ trước tiên: 77 tuổi, THA, ABCD2 = 4. Ít khả năng vì dấu HINTS đều ngoại biên, nghe không giảm, đi được không cần đỡ (GRACE-3 2023), không dấu thần kinh khu trú. Không loại tuyệt đối bằng yếu tố nguy cơ nên vẫn theo dõi, khám lại, dặn dấu cảnh báo."
+    },
+    {
+     "t": "Chóng mặt tư thế kịch phát lành tính (BPPV)",
+     "n": "Người già có thể chỉ than mất thăng bằng (Age Ageing 2025), nhưng ở đây triệu chứng liên tục, có rung giật tự phát, không cơn ngắn theo tư thế (Bárány BPPV 2015), Dix–Hallpike âm tính."
+    },
+    {
+     "t": "Say xe kéo dài / hội chứng mal de débarquement sau đi xe lâu",
+     "n": "Hội chứng này là cảm giác lắc lư, tạm đỡ khi được đi xe lại (Bárány MdDS 2020); bà đi xe máy lại nặng hơn và có rung giật, đẩy đầu bất thường – không giải thích được bằng say xe."
+    },
+    {
+     "t": "Choáng do tăng huyết áp hoặc \"thiểu năng tuần hoàn não\"",
+     "n": "HA 156/90 lúc đang nôn, chao không giải thích được dấu mắt. QĐ 5643/2015 (mục 2.3a) còn ghi \"thiểu năng tuần hoàn động mạch cột sống – thân nền\" ở người trên 50 tuổi; Bárány 2022 khuyến cáo không dùng thuật ngữ này."
+    },
+    {
+     "t": "Hạ huyết áp tư thế, hạ đường huyết, rối loạn điện giải, tác dụng phụ thuốc",
+     "n": "Đo tư thế không đạt ngưỡng, đường 6,1, điện giải bình thường. Dimenhydrinat gây buồn ngủ, ngã nhưng không tạo rung giật một chiều kèm đẩy đầu bất thường."
+    },
+    {
+     "t": "Bệnh Ménière hoặc viêm mê nhĩ",
+     "n": "Không nghe kém, ù tai, đau tai; màng nhĩ bình thường; chưa có cơn tái diễn."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Theo dõi tại phòng khám, khám lại dấu mắt và đi đứng trước khi về, dặn dấu cấp cứu, chưa chụp MRI ngay HOẶC chuyển ngay nơi có MRI, đơn vị đột quỵ vì ABCD2 = 4",
+     "v": "c",
+     "n": "Hai nguồn khác nhau, cả hai đều được: GRACE-3 2023 (tr. 457) cho chẩn đoán viêm thần kinh tiền đình không cần hình ảnh khi HINTS ngoại biên, không giảm nghe, đứng không cần đỡ; TL-0451 2025 (Bảng 1) chuyển chụp MRI khi nhiều yếu tố nguy cơ, ABCD2 ≥ 4. Khác nhau do người khám được huấn luyện HINTS và nguồn lực. Nếu dấu trung ương hoặc không đứng được thì chỉ còn cách chuyển."
+    },
+    {
+     "t": "Ngưng viên say xe (dimenhydrinat)",
+     "v": "c",
+     "n": "Kháng histamin thế hệ 1, kháng cholinergic mạnh, tăng nguy cơ ngã, sảng – tránh ở người cao tuổi (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Chống nôn khi buồn nôn: domperidon 10 mg (tối đa 30 mg/ngày) hoặc ondansetron, chỉ vài ngày",
+     "v": "c",
+     "n": "Thời gian: 2–3 ngày (TL-0451 2025) hoặc không quá 3–5 ngày (GRACE-3 2023). Domperidon: chống chỉ định bệnh tim, QT dài, suy gan vừa–nặng, thuốc ức chế CYP3A4; người trên 60 tuổi nguy cơ loạn nhịp cao hơn (CV 9234/QLD-ĐK, nguồn bổ sung tự tìm). QĐ 5643/2015 còn kê atropin, metoclopramid, dimenhydrinat – không hợp người 77 tuổi."
+    },
+    {
+     "t": "Uống từng ngụm, ăn lỏng nhiều bữa; không cần truyền dịch khi uống được",
+     "v": "c",
+     "n": "Điện giải bình thường, chỉ hơi khô miệng; hết nôn thì tự bù được."
+    },
+    {
+     "t": "Tập phục hồi tiền đình sớm ngay khi bớt nôn, có người kèm; bài giữ mắt vào đích khi xoay đầu ít nhất 3 lần/ngày, tổng ≥ 12 phút; giới thiệu kỹ thuật viên tiền đình",
+     "v": "c",
+     "n": "APTA 2022, khuyến cáo 6b và 7 (nguồn bổ sung tự tìm); GRACE-3 2023: chuyển tập phục hồi dù có dùng corticoid hay không. QĐ 5643 khuyên phòng tối tránh cử động là cho cơn cấp, không phải cả đợt."
+    },
+    {
+     "t": "An toàn chống ngã: có người đỡ khi đứng dậy, đi tiểu đêm bật đèn; chưa bê rau, chưa tự chạy xe tới khi đi vững",
+     "v": "c",
+     "n": "Đã suýt ngã, đang mất thăng bằng; chao tăng khi quay đầu (Bárány AUVP 2022, mục 4.2)."
+    },
+    {
+     "t": "Trao đổi lợi–hại corticoid ngắn ngày (còn trong 3 ngày đầu) rồi cùng bà quyết",
+     "v": "c",
+     "n": "GRACE-3 2023 khuyến cáo 14 (chứng cứ rất thấp): quyết định chung khi đến trong 3 ngày; tính đái tháo đường kiểm soát kém, rối loạn lưỡng cực có hưng cảm, lo ngại của người bệnh. TL-0451 2025: cân nhắc theo bệnh kèm."
+    },
+    {
+     "t": "Ngưng dần xịt xylometazolin, rửa mũi natri clorid 0,9%, báo trước mũi sẽ nghẹt hơn vài ngày",
+     "v": "c",
+     "n": "ARIA 2024–2025 (mục 5.2.2): không dùng quá 5 ngày, không khuyến khích ở người cao tuổi; EPOS 2020 (6.1.10): dùng lâu gây viêm mũi do thuốc; AHA/ACC 2025 Bảng 11: thuốc thông mũi co mạch ảnh hưởng HA, dùng ngắn nhất, thay bằng nước muối, corticoid mũi."
+    },
+    {
+     "t": "Giữ amlodipin 5 mg, không tăng thuốc áp theo một lần đo lúc đang nôn, chao; đo lại khi ổn",
+     "v": "c",
+     "n": "ESC 2024 (mục 5): đo đúng kỹ thuật, xác nhận bằng đo ngoài phòng khám hoặc lần khám khác."
+    },
+    {
+     "t": "Dặn gọi cấp cứu nếu tê yếu, méo miệng, nói khó, nhìn đôi, đau đầu – cổ dữ dội, nghe kém mới, không đứng được, lơ mơ; hẹn lại 1 tuần",
+     "v": "c",
+     "n": "Dấu cảnh báo đột quỵ (QĐ 5331/2020, Chương 5; GRACE-3 2023 \"deadly Ds\"). TL-0451 gợi ý khám lại sau 2–4 tuần; hẹn sớm hơn vì 77 tuổi, sống nhờ đi bán."
+    },
+    {
+     "t": "Dùng corticoid ngắn ngày sau khi bà đồng ý, theo dõi HA và đường huyết",
+     "v": "a",
+     "n": "Được phép (GRACE-3 2023 KC 14); liều, số ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Không dùng corticoid",
+     "v": "a",
+     "n": "Lựa chọn hợp lý: chứng cứ rất thấp, lợi ích trên triệu chứng chưa rõ, bà 77 tuổi (GRACE-3 2023, tr. 472–473)."
+    },
+    {
+     "t": "Xịt corticoid mũi trong thời gian cai thuốc co mạch",
+     "v": "a",
+     "n": "AHA/ACC 2025 Bảng 11 nêu corticoid mũi là thuốc thay thế; thêm tiền cho bà."
+    },
+    {
+     "t": "Cinnarizin vài ngày, hoặc huyết thanh ngọt ưu trương trong cơn cấp",
+     "v": "a",
+     "n": "TL-0451 2025 (Bảng 3): cinnarizin tối đa 2–3 ngày; QĐ 5643/2015 (mục 4.1a) ghi huyết thanh ngọt ưu trương. Không cần thiết nếu bà uống được."
+    },
+    {
+     "t": "Cao bạch quả EGb 761 hỗ trợ bù trừ",
+     "v": "a",
+     "n": "TL-0451 2025 (Bảng 3); không bắt buộc, tốn thêm tiền."
+    },
+    {
+     "t": "Metoclopramid, dimenhydrinat, meclizin hoặc diazepam để hết chóng mặt",
+     "v": "w",
+     "n": "AGS Beers 2023: tránh ở người cao tuổi (metoclopramid – ngoại tháp; kháng histamin thế hệ 1 – ngã, sảng; benzodiazepin – ngã). GRACE-3 2023 cũng không khuyên meclizin ở người già."
+    },
+    {
+     "t": "Truyền dịch, \"thuốc bổ não\", piracetam theo yêu cầu",
+     "v": "w",
+     "n": "Không có chỉ định trong tài liệu đã tải; tốn tiền, làm bà tưởng là \"thiếu máu não\"."
+    },
+    {
+     "t": "Tăng thuốc huyết áp để trị chao",
+     "v": "w",
+     "n": "Chao không do huyết áp; hạ áp thêm ở người đang nôn, uống ít dễ tụt áp, ngã."
+    },
+    {
+     "t": "Nằm yên trong phòng tối cả tuần",
+     "v": "w",
+     "n": "Cản trở bù trừ tiền đình; chỉ tránh cử động lúc nôn dữ dội (GRACE-3 2023; APTA 2022)."
+    },
+    {
+     "t": "Ngậm nifedipin tác dụng nhanh để hạ áp",
+     "v": "h",
+     "n": "Hạ áp mạnh khó kiểm soát, bị cấm dùng (QĐ 5904/2019, Phần 3 mục D.1); nguy cơ thiếu máu não."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình trái (bệnh tiền đình ngoại biên một bên cấp), ngày thứ 2.",
+     "Thể không điển hình ở người rất cao tuổi: chao, nghiêng, không quay; tưởng là say xe.",
+     "Nguy cơ mạch máu: ABCD2 = 4 (tuổi ≥ 60: 1; HA ≥ 140/90: 1; kéo dài ≥ 60 phút: 2 – cách tính trong ESO TIA 2021).",
+     "Tăng huyết áp đang điều trị; viêm mũi do lạm dụng xylometazolin.",
+     "Nguy cơ ngã; đang dùng thuốc kháng cholinergic."
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: định vị bằng thời gian và yếu tố làm khởi phát chứ đừng dựa vào chữ \"chóng mặt\" (GRACE-3 2023). Ở đây là hội chứng tiền đình cấp liên tục: khởi phát rạng sáng thứ Hai, chưa lúc nào hết, tăng khi cử động đầu.",
+     "Bẫy của ca không nằm ở cấu trúc mà ở lời khai: tới hẹn lấy thuốc áp, \"chắc áp lên\", \"say xe còn lại\". Hỏi thăng bằng, đi đứng, té ngã, thuốc tự uống mới lộ bệnh. Bárány xếp cả cảm giác không quay vào tiêu chuẩn viêm thần kinh tiền đình; QĐ 5643 cũng nhắc người bệnh thường gọi là mất thăng bằng.",
+     "Khám: rung giật ngang một chiều sang phải, tăng khi liếc phải (định luật Alexander), rõ khi bỏ định thị; đẩy đầu trái bất thường; không lệch dọc; nghe đều hai bên; đi lệch về bên tổn thương (Bárány AUVP 2022, mục 3.1, 4.3).",
+     "Đột quỵ: ba dấu HINTS phải cùng lành tính mới chẩn đoán chắc viêm thần kinh tiền đình (GRACE-3 2023, Bảng 4); thêm cọ ngón tay và đánh giá đi đứng. Yếu tố nguy cơ làm tăng khả năng đột quỵ, không có chúng cũng không loại được (tr. 457); ABCD2 ≥ 4 thì Bárány 2022 xếp vào nhóm nguy cơ mạch máu cần lưu ý.",
+     "BPPV: cơn ngắn dưới 1 phút theo tư thế, không có rung giật tự phát – không khớp.",
+     "Cận lâm sàng: chỉ đường huyết, điện tim, (điện giải) đổi được quyết định; CT, siêu âm mạch không thêm gì. Nói rõ lý do từng thử giúp bà chịu làm trong khả năng tiền."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: ngoại trú có khám lại trước khi về, hoặc chuyển chụp MRI – hai nguồn khác nhau, cả hai đều được (GRACE-3 2023 và TL-0451 2025).",
+     "Thuốc: ít thuốc nhất có thể. Thuốc ức chế tiền đình chỉ vài ngày (2–3 ngày theo TL-0451 hoặc không quá 3–5 ngày theo GRACE-3); ở bà thì ngưng hẳn dimenhydrinat, chỉ chống nôn khi cần.",
+     "Tập tiền đình sớm là phần chính của điều trị; tuổi cao không làm giảm khả năng hồi phục (APTA 2022).",
+     "Corticoid: nói thật chứng cứ rất yếu, để bà chọn (GRACE-3 2023 KC 14).",
+     "Nhân tiện: thuốc xịt mũi 2 năm là việc cần sửa, vì thuốc thông mũi co mạch có thể làm tăng huyết áp (AHA/ACC 2025 Bảng 11).",
+     "Tiền ít: nói chi phí trước, chỉ làm thứ đổi quyết định, không kê thuốc \"bổ\"."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Domperidon (hoặc ondansetron)",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "10 mg khi buồn nôn, không quá 3 lần/ngày (30 mg/ngày); liều ondansetron không có trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Khi buồn nôn",
+      "so_ngay": "2–3 ngày (TL-0451) hoặc không quá 3–5 ngày (GRACE-3)",
+      "ghi_chu": "CV 9234/QLD-ĐK: xem chống chỉ định (bệnh tim, QT dài, suy gan, ức chế CYP3A4); trên 60 tuổi thận trọng loạn nhịp."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Đến lần hẹn sau (cấp như mọi tháng)",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "Chai dung dịch 0,9%",
+      "lieu": "Rửa hai bên khi nghẹt (số lần: không có trong tài liệu đã tải)",
+      "duong": "Nhỏ/rửa mũi",
+      "thoi_diem": "Khi nghẹt, trước khi ngủ",
+      "so_ngay": "Trong thời gian cai thuốc xịt co mạch",
+      "ghi_chu": "QĐ 5643/2015 (Ngạt mũi, mục 4.1); AHA/ACC 2025 Bảng 11."
+     }
+    ],
+    "dan_do": [
+     "Ngưng viên say xe, kể cả khi còn dư; không tự mua thuốc chóng mặt ở quầy.",
+     "Tập: nhìn chăm vào chữ trên tờ giấy cầm cách tầm tay, xoay đầu qua lại rồi gật lên xuống, mỗi lần vài phút, ít nhất 3 lần, tổng từ 12 phút mỗi ngày (APTA 2022). Chao nhẹ lúc tập là bình thường; có con gái ngồi cạnh.",
+     "Ngồi dậy từ từ, ngồi một lát rồi mới đứng; bật đèn khi đi tiểu đêm; tạm nghỉ bê vác, không tự chạy xe.",
+     "Gọi cấp cứu ngay: tê yếu, méo miệng, nói khó, nhìn đôi, đau đầu hay cổ dữ dội, nghe kém đột ngột, không tự đứng được, lơ mơ (QĐ 5331/2020).",
+     "Ngưng dần thuốc xịt mũi; vài ngày đầu nghẹt hơn là do cai thuốc.",
+     "Hẹn lại đúng thứ Ba tuần sau, đem theo tất cả thuốc đang uống."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – hẹn sau 1 tuần: \"không đỡ\"",
+   "tiep_don": "Thứ Ba tuần sau, bà Năm đến đúng hẹn, chị Hằng đỡ đứng dậy khỏi ghế chờ. Sinh hiệu: HA 138/82 mmHg, mạch 80 l/p, nhiệt 36,8 °C, nhịp thở 18 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển gấp chỉ vì \"không đỡ\": không có dấu thần kinh hay nghe mới, rung giật đang giảm, đi được một mình; chuyển đi không sửa được thuốc đang uống và việc bỏ tập, lại tốn tiền, thêm một ngày ngồi xe. Nếu gia đình muốn có MRI vì ABCD2 = 4 thì hẹn khám chuyên khoa có kế hoạch là được (TL-0451 2025, Bảng 1).",
+    "nhap_vien": "Nhập viện để truyền thuốc cho khỏe: bà thường nằm yên và được thêm thuốc ức chế tiền đình, trong khi dùng quá vài ngày làm chậm bù trừ (GRACE-3 2023; APTA 2022). Tốn tiền giường, mất chỗ bán lâu hơn mà không đổi chẩn đoán."
+   },
+   "loi_mo": "Không đỡ bác sĩ ơi, cả tuần nay tui nằm nhà, chưa ra chợ được bữa nào. Bác sĩ coi cho thứ thuốc nào mạnh hơn chớ kiểu này mất mối hết.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "138/82",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Vẫn chao khi đi, chưa ra chợ; muốn đổi thuốc mạnh hơn, hỏi có phải truyền nước biển không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do, mong muốn"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Hết ói từ thứ Tư, ăn uống được. Vẫn chao nhiều lúc quay đầu, đi chậm, quay người phải vịn; nằm yên thì gần hết. Không có cơn quay ngắn khi nằm xuống hay trở mình. Chị Hằng: \"Mấy bữa nay má còn lừ đừ hơn.\"",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến triệu chứng"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Vẫn uống viên say xe sáng, chiều, có bữa 3 viên (hết vỉ dư thì mua thêm); từ thứ Năm mua thêm cinnarizin 25 mg ở quầy thuốc ngoài chợ, ngày 3 viên. Sợ bác sĩ rầy nên không nói.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Vẫn dùng thuốc ức chế tiền đình",
+     "dieu_kien_lo": "Bảo đưa bịch thuốc ra xem hoặc hỏi từng loại, không trách."
+    },
+    {
+     "id": "bo_tap",
+     "noi_dung": "Tập được 2 ngày, xoay đầu thấy chao nên sợ, bỏ; gần như nằm cả ngày.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Bỏ tập, nằm nhiều",
+     "dieu_kien_lo": "Hỏi mỗi ngày tập mấy lần, lúc nào, bảo làm lại trước mặt."
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Khô miệng, 3 ngày chưa đi cầu, ban ngày ngủ gật. Không tiểu khó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khô miệng, táo bón, buồn ngủ"
+    },
+    {
+     "id": "nga_dem",
+     "noi_dung": "Tối thứ Sáu dậy đi tiểu, đi không bật đèn, suýt ngã, con rể đỡ; không đập đầu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Suýt ngã ban đêm"
+    },
+    {
+     "id": "am_tinh",
+     "noi_dung": "Không đau đầu, không tê yếu, không nói khó, không nhìn đôi, tai nghe như cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu thần kinh, thính lực mới"
+    },
+    {
+     "id": "xit_mui",
+     "noi_dung": "Nghẹt mũi nhiều mấy hôm đầu, giờ chỉ còn xịt một lần trước khi ngủ; rửa nước muối đều.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cai thuốc xịt mũi"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Thứ Bảy đo ở quầy thuốc 138/84. Uống amlodipin đều.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Huyết áp, thuốc áp"
+    },
+    {
+     "id": "lo",
+     "noi_dung": "Sợ người ta lấy mất chỗ bán; sợ bị tai biến như bà bạn hàng rồi nằm một chỗ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nỗi lo"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh nhưng hơi buồn ngủ, môi lưỡi khô, định hướng đúng.",
+     "k": 1
+    },
+    "hints_van_nhan": {
+     "a": "Rung giật ngang sang phải nhỏ hơn tuần trước, chỉ thấy khi giảm định thị và liếc phải, không đổi chiều. Đẩy đầu sang trái vẫn còn giật bắt kịp. Không lệch dọc.",
+     "k": 1
+    },
+    "nghe_thi_tham": {
+     "a": "Hai tai nghe như nhau.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu khu trú; chỉ mũi, gót–gối đúng tầm.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng được, đi một mình chậm, còn lệch nhẹ sang trái khi quay người; vẫn độ 1, không nặng hơn.",
+     "k": 1
+    },
+    "dix_hallpike": {
+     "a": "Dix–Hallpike (lót gối) và lăn ngang hai bên: không cơn rung giật kịch phát.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 138/82, đứng 3 phút 126/78: chưa đạt hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Màng nhĩ bình thường; cuốn mũi bớt phù đỏ hơn lần trước.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT = 0.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, tần số 80 l/p, T1–T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tiếng T1, T2 bình thường."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,8 mmol/L.",
+     "n": "Rẻ, chấp nhận được; không đổi hướng."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 3,9 · Cl 102 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 3.9,
+      "cl": 102
+     },
+     "n": "Đã ăn uống được, không bắt buộc."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 78 l/p, đều, QTc 428 ms.",
+     "n": "Không cần lặp lại nếu không dùng tiếp domperidon."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Bình thường.",
+     "n": "Không có lý do mới."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không làm được tại chỗ.",
+     "n": "CT không phân biệt được (GRACE-3 2023)."
+    },
+    "mri_so_nao": {
+     "v": "a",
+     "r": "Không làm được tại chỗ. Nếu chụp ở tỉnh: không thấy tổn thương thân não, tiểu não.",
+     "n": "Chụp khi điều trị không đáp ứng hoặc bệnh cảnh không điển hình là hợp lý (TL-0451 2025); ở đây đã có nguyên nhân chậm hồi phục."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thần kinh tiền đình trái đang bù trừ chậm do tiếp tục thuốc ức chế tiền đình, nằm nhiều, bỏ tập; tác dụng phụ kháng cholinergic",
+     "n": "Dấu mắt giảm cho thấy đang hồi phục; triệu chứng kéo dài khớp với thuốc (Beers 2023, GRACE-3, APTA 2022) và không tập.",
+     "ok": 1
+    },
+    {
+     "t": "Đột quỵ tuần hoàn sau",
+     "n": "Không dấu thần kinh, nghe không đổi, rung giật giảm, không đổi chiều, đi không nặng hơn."
+    },
+    {
+     "t": "BPPV thứ phát sau viêm thần kinh tiền đình",
+     "n": "Có thể gặp (Bárány AUVP 2022, mục 4.1) và người già ít than quay (Age Ageing 2025), nên làm Dix–Hallpike và lăn ngang: âm tính."
+    },
+    {
+     "t": "Chóng mặt tư thế – nhận thức kéo dài (PPPD)",
+     "n": "Chưa đủ thời gian: cần triệu chứng hầu hết các ngày từ 3 tháng trở lên (Bárány PPPD 2017)."
+    },
+    {
+     "t": "Hạ huyết áp tư thế hoặc sảng do thuốc",
+     "n": "Đo tư thế chưa đạt ngưỡng; 4AT = 0, nhưng buồn ngủ là tín hiệu phải bỏ thuốc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng hẳn viên say xe và cinnarizin; gom thuốc giao con gái giữ",
+     "v": "c",
+     "n": "Quá thời hạn 2–3 ngày (TL-0451 2025) hoặc 3–5 ngày (GRACE-3 2023); dùng lâu cản trở hồi phục (APTA 2022); dimenhydrinat tránh ở người già (Beers 2023)."
+    },
+    {
+     "t": "Dạy lại bài tập, làm mẫu trước mặt, con gái kèm, ≥ 3 lần/ngày tổng ≥ 12 phút; hẹn kỹ thuật viên tập có giám sát mỗi tuần",
+     "v": "c",
+     "n": "APTA 2022: tập có giám sát (khuyến cáo mạnh); người cao tuổi vẫn hồi phục tốt, có thể chậm hơn (nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Tiếp tục ngoại trú, chưa cần cấp cứu; chưa chụp MRI, theo dõi HOẶC sắp xếp khám thần kinh/tai mũi họng nơi có MRI",
+     "v": "c",
+     "n": "GRACE-3 2023 không đòi hình ảnh khi dấu vẫn ngoại biên; TL-0451 2025 khuyên MRI khi ABCD2 ≥ 4 hoặc ca không điển hình, đáp ứng kém."
+    },
+    {
+     "t": "Đi lại trong ngày tăng dần, đèn đêm, có người kèm; chưa bê vác, chưa chạy xe",
+     "v": "c",
+     "n": "Vận động giúp bù trừ; vừa suýt ngã ban đêm."
+    },
+    {
+     "t": "Giải thích: dấu mắt đã đỡ, không phải tai biến hay \"tuổi già\"; hồi phục tính bằng vài tuần, chao khi tập không có hại",
+     "v": "c",
+     "n": "Các thiếu hụt tĩnh giảm dần qua nhiều tuần (Bárány AUVP 2022, mục 4.7.1); sợ cử động làm bà nằm yên."
+    },
+    {
+     "t": "Tiếp tục bỏ hẳn lần xịt mũi còn lại, rửa nước muối; giữ amlodipin 5 mg",
+     "v": "c",
+     "n": "ARIA 2024–2025 (≤ 5 ngày, tránh ở người già); HA 138/82 không cần đổi thuốc hôm nay."
+    },
+    {
+     "t": "Hẹn lại 2 tuần, sớm hơn nếu có dấu cảnh báo, cơn quay theo tư thế, hoặc đi kém hơn",
+     "v": "c",
+     "n": "TL-0451 2025: khám lại sau 2–4 tuần; dấu cảnh báo theo QĐ 5331/2020."
+    },
+    {
+     "t": "Betahistin vài tuần",
+     "v": "a",
+     "n": "Không có khuyến cáo cho viêm thần kinh tiền đình trong tài liệu đã tải; không thay được việc tập, tốn thêm tiền."
+    },
+    {
+     "t": "Bắt đầu corticoid lúc này",
+     "v": "w",
+     "n": "Quyết định corticoid chỉ đặt ra trong 3 ngày đầu (GRACE-3, KC 14, Acad Emerg Med 2023); nay đã ngày 9."
+    },
+    {
+     "t": "Đổi sang thuốc chóng mặt, an thần \"mạnh hơn\" hoặc kê tiếp nhiều tuần",
+     "v": "w",
+     "n": "Làm chậm bù trừ, tăng ngã, sảng (GRACE-3 2023; APTA 2022; Beers 2023)."
+    },
+    {
+     "t": "Truyền dịch, truyền đạm cho khỏe",
+     "v": "w",
+     "n": "Ăn uống được, không chỉ định; tốn tiền."
+    },
+    {
+     "t": "Dặn nằm nghỉ tới khi hết hẳn chao mới đi lại",
+     "v": "w",
+     "n": "Ngược với phục hồi tiền đình (APTA 2022)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thần kinh tiền đình trái, ngày 9, bù trừ chậm.",
+     "Lạm dụng thuốc ức chế tiền đình; không tuân thủ tập; tác dụng phụ kháng cholinergic.",
+     "Nguy cơ ngã cao; THA ổn hơn; đang cai thuốc co mạch mũi."
+    ],
+    "phan_tich_chan_doan": [
+     "\"Không đỡ\" phải tách ba khả năng: sai chẩn đoán (đột quỵ), bệnh mới chồng lên (BPPV thứ phát), hay điều trị chưa được thực hiện.",
+     "Hỏi: xem bịch thuốc, bảo làm lại bài tập – hai câu này ra nguyên nhân.",
+     "Khám lại đủ HINTS, nghe, thần kinh, đi đứng; thêm Dix–Hallpike và lăn ngang (người già BPPV hay chỉ than mất thăng bằng – Age Ageing 2025).",
+     "Người bệnh thấy không đỡ nhưng rung giật đã nhỏ đi và không đổi chiều: tiền đình đang tự hồi phục, bị thuốc và nằm yên kéo chậm."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc quan trọng nhất là bỏ thuốc và tập lại, không phải thêm thuốc.",
+     "Đáp lại mong muốn \"thuốc mạnh\" bằng giải thích và mục tiêu cụ thể: đi trong nhà không vịn, rồi ra ngõ, rồi ra sạp.",
+     "Táo bón, khô miệng: uống đủ nước, ăn rau; thường bớt khi ngưng thuốc kháng cholinergic.",
+     "MRI: hai cách đều được như lượt 1; chuyển ngay nếu có dấu trung ương."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Đến lần hẹn sau",
+      "ghi_chu": "Thuốc đang dùng, không đổi."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "Chai dung dịch 0,9%",
+      "lieu": "Rửa khi nghẹt (số lần: không có trong tài liệu đã tải)",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Trước khi ngủ, khi nghẹt",
+      "so_ngay": "Đến khi bỏ hẳn thuốc xịt",
+      "ghi_chu": "QĐ 5643/2015 (Ngạt mũi, mục 4.1)."
+     }
+    ],
+    "dan_do": [
+     "Không uống thêm viên nào trị chóng mặt, say xe; đem hết thuốc cho con gái giữ.",
+     "Tập mỗi ngày ít nhất 3 lần, cộng lại từ 12 phút (APTA 2022), ghi vào tờ lịch; chao một lúc rồi hết là đúng bài.",
+     "Mỗi ngày đi bộ thêm một chút, có người đi cạnh; đèn đêm.",
+     "Cấp cứu nếu tê yếu, nói khó, nhìn đôi, đau đầu dữ dội, nghe kém đột ngột, không đứng được (QĐ 5331/2020).",
+     "Hẹn lại 2 tuần (TL-0451 2025: khám lại sau 2–4 tuần)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Hằng giữ hết thuốc, sáng tối ngồi tập cùng má; bà được kỹ thuật viên chỉnh bài mỗi tuần. Sau 2 tuần đi trong nhà không vịn, táo bón và ngủ gật hết. Khoảng 4 tuần bà ngồi sạp lại, con gái lo phần bê rau. Tuần thứ 6 không còn rung giật, bỏ hẳn thuốc xịt mũi, HA quanh 134/80 với amlodipin 5 mg.",
+ "nhieu": [
+  "Chuyến hành hương ngồi xe cả ngày: cả nhà nghĩ \"say xe còn lại\". Say xe không gây đẩy đầu bất thường.",
+  "HA 156/90 và câu \"chắc áp lên\": phản ứng lúc đang mệt, nôn, không phải nguyên nhân chao.",
+  "Nghẹt mũi, xịt mũi lâu: bà con hay nói \"viêm xoang lên tai\"; màng nhĩ, thính lực bình thường.",
+  "Tuổi và \"thiếu máu não\": dễ dẫn tới thuốc bổ não, truyền dịch."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi, không điển hình: chao không quay; hỏi thăng bằng, té ngã, nhìn mắt và dáng đi mới thấy.",
+  "Tái khám theo hẹn: người bệnh mạn đến lấy thuốc vẫn có thể mang theo một bệnh cấp.",
+  "Không đủ tiền: chọn xét nghiệm đổi quyết định (đường huyết, điện tim, điện giải), nói giá và lý do.",
+  "Không có siêu âm: không cần cho ca này; khám HINTS đáng tiền hơn mọi hình ảnh đầu tay.",
+  "Không đỡ: kiểm tra thuốc đang uống và việc tập trước khi đổi chẩn đoán, thêm thuốc.",
+  "Thuốc co mạch mũi kéo dài: bệnh kèm cần cai, ảnh hưởng huyết áp."
+ ],
+ "diem_nho": [
+  "HINTS dùng cho hội chứng tiền đình cấp còn triệu chứng, có rung giật; đủ các dấu lành tính mới yên tâm (GRACE-3 2023).",
+  "Yếu tố nguy cơ (ABCD2) làm tăng khả năng đột quỵ; thiếu chúng không loại được (GRACE-3 2023).",
+  "Thuốc ức chế tiền đình: vài ngày rồi ngưng – 2–3 ngày (TL-0451 2025) hoặc 3–5 ngày (GRACE-3 2023).",
+  "Người già vẫn tập tiền đình hiệu quả (APTA 2022).",
+  "Với người 77 tuổi, tránh dimenhydrinat, meclizin, metoclopramid, diazepam (Beers 2023)."
+ ],
+ "nguon": [
+  "GRACE-3 2023 (Edlow JA và cs., Acad Emerg Med) – TL-0072 – ĐÃ ĐỌC: Box 1 (KC 1–15), Câu hỏi 1, Bảng 3, Bảng 4, phần KC 14 và thuốc ức chế tiền đình (tr. 447–474)",
+  "Bárány Society 2022 – Acute unilateral vestibulopathy/vestibular neuritis – TL-0465 – mục 3.1, 4.1–4.7",
+  "Bárány Society 2022 – Vascular vertigo and dizziness – TL-0468 – mục 2.1.2, ghi chú 6, 18",
+  "TL-0451 HNO 2025 – Diagnosis and treatment of vertigo and dizziness – khuyến cáo 4–6, Bảng 1, Bảng 3",
+  "APTA 2022 – Vestibular rehabilitation for peripheral vestibular hypofunction (Hall CD và cs., J Neurol Phys Ther) – khuyến cáo 6b, 7 – nguồn bổ sung tự tìm (PubMed) https://doi.org/10.1097/NPT.0000000000000382",
+  "Bộ Y tế – QĐ 5643/QĐ-BYT 2015, Tai Mũi Họng – TL-0130 – bài Chóng mặt (mục 1–4.1), bài Ngạt mũi (mục 3.1, 4.1)",
+  "Bộ Y tế – QĐ 5331/QĐ-BYT 2020, Đột quỵ não – TL-0030 – triệu chứng, chẩn đoán phân biệt, Chương 5 mục I",
+  "Bộ Y tế – QĐ 5904/QĐ-BYT 2019 – TL-0284 – Phần 3 mục D.1",
+  "Cục Quản lý Dược – Công văn 9234/QLD-ĐK ngày 25/5/2015 về domperidon – nguồn bổ sung tự tìm https://vnras.com/cong-van-9234-qld-dk/ (bản đăng lại)",
+  "AGS Beers 2023 – TL-0022 – Bảng 2, Bảng 3",
+  "ARIA 2024–2025 (Allergy 2026) – TL-0546 – mục 5.2.2",
+  "EPOS 2020 – TL-0087 – mục 6.1.10",
+  "AHA/ACC 2025 tăng huyết áp – TL-0297 – Bảng 11",
+  "ESC 2024 tăng huyết áp – TL-0305 – mục 5 (đo huyết áp, hạ HA tư thế)",
+  "ESO 2021 TIA – TL-0081 – cách tính ABCD2",
+  "Bárány Society 2015 BPPV – TL-0487; Bárány Society 2017 PPPD – TL-0484",
+  "Age and Ageing 2025 – BPPV in older adults (kho tltk-10000-ca)",
+  "Bárány Society 2020 – Mal de débarquement syndrome (Cha YH và cs., J Vestib Res) – chỉ đọc tóm tắt, nguồn bổ sung tự tìm https://doi.org/10.3233/VES-200714"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 27/12/2026 theo tài liệu trong danh sách nguồn.",
+  "Không có trong tài liệu đã tải: liều corticoid và ondansetron cho viêm thần kinh tiền đình; số lần rửa mũi; vai trò betahistin.",
+  "MRI/ABCD2: theo sổ mâu thuẫn (mục chụp MRI ngay hay không khi ABCD2 ≥ 4). Thuốc chống nôn, thời gian dùng: theo sổ mâu thuẫn.",
+  "Tình tiết nhân vật, giá trị xét nghiệm, khoảng cách tới bệnh viện tỉnh là chi tiết dựng cho ca."
+ ]
+}
