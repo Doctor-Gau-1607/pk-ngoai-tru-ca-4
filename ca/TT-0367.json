@@ -1,0 +1,1024 @@
+{
+ "ma_ca": "TT-0367",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TT_roi_loan_an_uong",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn ăn uống (sàng lọc)",
+  "chan_doan_phai_loai_tru": [
+   "Cường giáp",
+   "Bệnh tiêu hóa"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng (mẹ tự cho em uống thuốc huyết áp của bà ngoại để đỡ hồi hộp)",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng"
+ },
+ "benh_nhan": {
+  "ten": "Mạc Diệu Khuê",
+  "tuoi": 14,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 9 ở một thị trấn",
+  "can_nang": 52,
+  "chieu_cao": 158,
+  "xung_ho": "Bác sĩ gọi em là 'con' hoặc 'Khuê'. Khuê xưng 'con', gọi 'bác sĩ'. Mẹ (chị Quyên) xưng 'tui', gọi con là 'con bé' hoặc 'nó', gọi 'bác sĩ'.",
+  "tinh_cach": "Khuê ít nói, học khá, hay cười gượng, sợ làm mẹ buồn. Mẹ nhanh miệng, thương con, lo gì nói nấy.",
+  "kieu_nhieu": "Kể lể lộn xộn: mẹ nhảy từ má to sang quai bị, bướu cổ, thuốc của bà, chuyện học; Khuê khi kể riêng cũng lẫn mốc ('hồi hè... à không, trước đó'). Muốn rõ phải hỏi từng chuyện, tóm lại rồi hỏi tiếp. Chuyện ăn và nôn em giấu, chỉ nói khi được hỏi riêng, không phán xét.",
+  "nguoi_nha": "Mẹ, chị Quyên, 39 tuổi, bán tạp hóa. Ba đi làm xa. Bà ngoại 67 tuổi ở cùng, đang uống thuốc huyết áp.",
+  "ten_nguoi_nha": "Chị Quyên (mẹ, 39 tuổi)",
+  "ngoai_hinh": {
+   "da": "#e3b48f",
+   "toc": "#1b1311",
+   "kieuToc": "dai",
+   "ao": "#6b7f99",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d6a27c",
+    "toc": "#22160f",
+    "kieuToc": "bui",
+    "ao": "#a4586b",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Hồi hộp, mệt, ợ chua, đau bụng, hai bên má to ra",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản tại chỗ: công thức máu, đường huyết, ure – creatinin, điện giải, AST – ALT, nước tiểu; có máy điện tim. Không làm được TSH/FT4, phospho – magie, bicarbonat, huyết thanh celiac; không có X-quang, siêu âm, CT, nội soi. Mẫu TSH, phospho gửi bệnh viện huyện, khoảng 3 ngày có kết quả."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Em Mạc Diệu Khuê, nữ, 14 tuổi, học sinh lớp 9, mẹ đưa đến vì hồi hộp, mệt, ợ chua, đau bụng và hai bên má \"dạo này to ra\". Sinh hiệu: mạch 60 l/p, HA 98/62 mmHg, nhiệt 36,6 °C, nhịp thở 18 l/p, SpO₂ 99%, cân nặng 52 kg, cao 158 cm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Khuê về với thuốc dạ dày và lời hẹn xét nghiệm bướu cổ, chuyện ăn uống không ai hỏi. Em tiếp tục những buổi tối như cũ, vẫn được mẹ cho uống viên thuốc huyết áp của bà; nôn lặp lại có thể làm hạ kali, kéo dài QTc và gây loạn nhịp (Mehler 2015), răng mòn thêm. Cơ hội điều trị sớm bị bỏ lỡ (NICE NG69 2017, 1.2.1, 1.2.10).",
+    "theo_doi": "Giữ Khuê theo dõi tại phòng khám, hẹn cân mỗi tuần và \"nhắc em ăn cho đàng hoàng\" mà không gửi đi đâu. Em học cách trả lời cho qua, mẹ tưởng con đang được chữa, còn trị liệu gia đình dành cho đúng bệnh này không bắt đầu (NICE NG69 2017, 1.2.10, 1.5.6).",
+    "nhap_vien": "Khuê bị đưa vào khoa nhi dù sinh hiệu, điện giải, điện tim ổn và em vẫn đi học, ăn uống được. Điều mắc cỡ nhất bị nói giữa phòng bệnh đông người, em nghỉ học năm cuối cấp và dễ thôi không kể nữa. Nội trú không dùng chỉ để làm trị liệu tâm lý (NICE NG69 2017, 1.11.3, 1.11.4)."
+   },
+   "loi_mo": "Bác sĩ ơi, coi giùm con bé. Má nó to ra, bà ngoại nói quai bị, mà hổng sốt gì hết. Rồi nó kêu tim đập, tui sợ bướu cổ, bên nội nó có người cổ to... à mà hình như không phải bướu. Ợ chua nữa, học thì tối mịt, ăn uống bữa đực bữa cái, hay là đau bao tử? Khuê, nói đi con.",
+   "sinh_hieu": {
+    "mach": 60,
+    "ha": "98/62",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ kể lẫn lộn: má to, sợ quai bị, sợ bướu cổ, hồi hộp, mệt, ợ chua, đau bụng, học nhiều, ăn thất thường. Khuê cúi mặt: \"Con đau bụng với ợ chua thôi à.\"",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khai ra: triệu chứng cơ thể; em thu hẹp về đau bụng"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Xếp lại từng mốc: ợ chua, rát họng chừng 4 tháng; má to 2–3 tháng, không đau, không đỏ, không sốt, lúc to lúc bớt; hồi hộp, mệt khoảng 1 tháng, hay vào buổi tối. Hai mẹ con không nhớ bắt đầu sau chuyện gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến nhiều tháng, không rõ yếu tố khởi phát; má sưng không hợp quai bị"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Mẹ: \"Tuần trước nó kêu tim đập, tui lấy máy của bà đo thấy 104, tui bẻ nửa viên thuốc huyết áp của bà cho uống mỗi sáng.\" Vỉ thuốc: bisoprolol 2,5 mg. Đã uống 6 ngày, cả sáng nay. Từ đó đứng dậy hay xây xẩm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang dùng thuốc hạ áp (chẹn beta) của người lớn, không được kê"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Ợ chua, rát sau xương ức, đau âm ỉ trên rốn, 2–3 ngày mới đi cầu. Không nuốt nghẹn, không nôn ra máu, không phân đen, không tiêu chảy, không đau thức giấc, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trào ngược, táo bón; không có dấu báo động tiêu hóa khác"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Không sợ nóng, không vã mồ hôi nhiều, không run tay, không tiêu chảy, không sụt cân. Ngủ được. Trong nhà không ai được chẩn đoán bệnh tuyến giáp (người bên nội \"cổ to\" mẹ không rõ là gì).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ít triệu chứng cường giáp"
+    },
+    {
+     "id": "can_nang",
+     "noi_dung": "Sổ khám sức khỏe ở trường năm ngoái: 51 kg, 156 cm, ghi \"bình thường\". Mấy tháng nay cân lên xuống 1–2 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cân đi ngang, không sụt cân nhanh"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Khi ngồi riêng: \"Chiều tối ở nhà một mình, con ăn một lúc nhiều lắm, biết là nhiều mà không ngưng được. Xong con làm cho ói ra, sáng hôm sau nhịn luôn.\" Khoảng 3–4 tối một tuần, chừng 5 tháng nay.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Cơn ăn mất kiểm soát, bù trừ bằng gây nôn và bỏ bữa, ≥ 1 lần/tuần kéo dài trên 1 tháng",
+     "dieu_kien_lo": "Chỉ kể khi mẹ ra ngoài, bác sĩ hỏi nhẹ, không phán xét (vd: \"Có bạn ăn mà không ngưng được rồi thấy xấu hổ, con có khi nào vậy không? Sau đó con làm gì?\")."
+    },
+    {
+     "id": "hinh_the",
+     "noi_dung": "\"Con thấy mặt con bự, người con mập, ai nói không cũng hổng tin.\" Cân 4–5 lần một ngày, mặc áo khoác rộng cả khi trời nóng, hay so mình với ảnh bạn trên mạng.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Bận tâm quá mức về cân nặng, vóc dáng",
+     "dieu_kien_lo": "Kể sau khi đã nói về chuyện ăn, hoặc khi hỏi em nghĩ gì về cân nặng, hình dáng của mình."
+    },
+    {
+     "id": "mac_co",
+     "noi_dung": "\"Con mắc cỡ lắm, con thấy mình dơ. Con sợ mẹ la. Con tính xin thuốc đau bụng cho mẹ đừng để ý. Mà hôm tim đập con cũng sợ thiệt.\"",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật đến khám: giấu triệu chứng vì ngại ngùng; vẫn sợ cho sức khỏe",
+     "dieu_kien_lo": "Kể khi bác sĩ trấn an rằng em không có lỗi, nói rõ điều gì giữ kín được, điều gì cần mẹ biết và hai bên sẽ cùng nói."
+    },
+    {
+     "id": "thanh_loc",
+     "noi_dung": "Không uống thuốc xổ, thuốc giảm cân, thuốc lợi tiểu, không trà giảm cân; không rượu, thuốc lá. Chỉ học thể dục ở trường, không tập thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có các hành vi bù trừ khác, không dùng chất"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "Hỏi riêng, hỏi thẳng: \"Sau mấy lần đó con ghét mình lắm, nhưng chưa bao giờ muốn chết, cũng không làm đau mình.\"",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự trách; không ý nghĩ tự sát, không tự hại"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Có kinh từ 12 tuổi, trước đều; 3 tháng nay thưa, có tháng trễ cả tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rối loạn kinh nguyệt"
+    },
+    {
+     "id": "truong",
+     "noi_dung": "Vẫn đi học, học lực khá; né ăn trước mặt bạn. Không bị bắt nạt; không ai ở nhà hay ở trường làm em sợ. Ba đi làm xa, mẹ bán tạp hóa tới tối.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bối cảnh gia đình, trường học; không dấu hiệu bắt nạt, xâm hại"
+    }
+   ],
+   "kham": {
+    "nhan_tram_tre": {
+     "a": "Cân nặng 52 kg, cao 158 cm, BMI 20,8 kg/m². Sổ trường năm ngoái: 51 kg, 156 cm (BMI 21,0).",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc được, mặc áo khoác rộng. Niêm mạc hồng, môi hơi khô. Không phù, không vàng da. Không thấy dấu tự làm đau trên da.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 100/62 mmHg, mạch 60 l/p. Đứng 3 phút: 94/60 mmHg, mạch 74 l/p, choáng thoáng qua.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến mang tai hai bên to đều, mềm, không đau, da không đỏ. Tuyến giáp không to, không âm thổi. Không lồi mắt, không co kéo mi. Không hạch cổ.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Mặt trong các răng cửa trên mòn, nhẵn bóng; em kêu ê khi uống lạnh. Niêm mạc miệng không loét, lỗ ống Stenon không đỏ, không mủ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng sau đỏ nhẹ, không giả mạc, không mủ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 60 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 60 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn đau nhẹ thượng vị, không phản ứng, không khối, gan lách không to; sờ thấy ít phân ở hố chậu trái.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Không run khi duỗi tay, không run lúc nghỉ.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da hơi khô, không ban, không ẩm nóng.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khi có mẹ: trả lời nhát gừng. Khi ngồi riêng: cúi mặt, khóc khi kể; lo, mắc cỡ, tự trách. Tư duy mạch lạc, không hoang tưởng. Hỏi thẳng: không ý nghĩ tự sát, không tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 3,6 · Cl 99 mmol/L",
+     "n": "Đánh giá dịch, điện giải khi có nôn lặp lại (NICE NG69 2017, 1.10.1).",
+     "bang": {
+      "na": 138,
+      "k": 3.6,
+      "cl": 99
+     }
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 60 l/p, PR 0,16 giây, QTc 425 ms, ST–T bình thường.",
+     "n": "Có nôn lặp lại và đang uống thuốc làm chậm nhịp: cần điện tim (NICE NG69 2017, 1.10.2). Mạch 60 là khi đã uống bisoprolol."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "Phòng khám không làm được. Đã lấy máu gửi bệnh viện huyện, khoảng 3 ngày có kết quả, sẽ gọi báo mẹ.",
+     "n": "TSH là xét nghiệm đầu tiên khi nghi nhiễm độc giáp (ATA 2016, mục B2). Chẹn beta làm giảm triệu chứng cường giáp nên mạch 60 chưa loại được (suy luận từ ATA 2016, khuyến cáo 2)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 6,8 G/L · Hb 128 g/L · TC 270 G/L",
+     "n": "Xét nghiệm máu cơ bản khi đánh giá ban đầu (QĐ 2058/2020 Bài 26 mục 3.1.2, viết cho chán ăn tâm thần).",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 55.0,
+      "neu": 3.74,
+      "lym_pct": 36.0,
+      "lym": 2.45,
+      "mono_pct": 6.0,
+      "mono": 0.41,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.5,
+      "hgb": 128,
+      "hct": 0.385,
+      "mcv": 85.5,
+      "mch": 28.4,
+      "mchc": 332,
+      "rdw": 12.8,
+      "plt": 270
+     }
+    },
+    "glu": {
+     "v": "u",
+     "r": "4,6 mmol/L",
+     "n": "Hạ đường huyết không giải thích được là một dấu gợi ý cần xét (NICE NG69 2017, 1.2.6)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,6 mmol/L · Creatinin 55 µmol/L",
+     "n": "Mức nền về nước và thận (QĐ 2058/2020 Bài 26 mục 3.1.2: xét nghiệm sinh hóa).",
+     "bang": {
+      "ure": 4.6,
+      "creat": 55
+     }
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Tỷ trọng 1,025 · pH 7,0 · ceton âm · còn lại âm tính",
+     "n": "Xét nghiệm nước tiểu (QĐ 2058/2020 Bài 26 mục 3.1.2).",
+     "bang": {
+      "u_sg": 1.025,
+      "u_ph": 7.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     }
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 22 · ALT 16 U/L",
+     "n": "Thuộc sinh hóa cơ bản, không bắt buộc."
+    },
+    "phospho_mg": {
+     "v": "a",
+     "r": "Gửi cùng mẫu TSH (3 ngày): phospho, magie trong giới hạn theo tuổi.",
+     "n": "Hạ phospho là một yếu tố nhập viện (SAHM 2022, Bảng 4). Em không gầy, không nhịn kéo dài nên không bắt buộc (nhận định)."
+    },
+    "bicarbonat": {
+     "v": "a",
+     "r": "Phòng khám không làm được (nơi có: HCO₃⁻ 29 mmol/L).",
+     "n": "Nôn lặp lại có thể gây kiềm chuyển hóa (Mehler 2015, Electrolytes); Na, K, Cl đủ cho quyết định hôm nay.",
+     "thay_the": "lyte"
+    },
+    "celiac": {
+     "v": "n",
+     "r": "Không làm được và không chỉ định.",
+     "n": "Không tiêu chảy, không sụt cân; triệu chứng tiêu hóa đã có lời giải thích."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "Phòng khám không có siêu âm.",
+     "n": "Không khối, không dấu ngoại khoa; không cần chuyển chỉ để siêu âm."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Phòng khám không có nội soi.",
+     "n": "Nôn là tự gây; không nuốt khó, không sụt cân, không chảy máu nên chưa có dấu báo động cần soi (ACG 2022, viết cho người lớn; Mehler 2015, Gastrointestinal)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn ăn uống: sàng lọc dương tính, nghĩ nhiều chứng ăn vô độ tâm thần (bulimia nervosa, ICD-11 6B81; ICD-10 F50.2)",
+     "n": "Ăn mất kiểm soát rồi gây nôn, bỏ bữa 3–4 tối/tuần khoảng 5 tháng; bận tâm quá mức về dáng; khổ sở rõ; cân không thấp (WHO ICD-11 CDDR 2024, 6B81, tr. 404–405). Chuyên khoa xác nhận.",
+     "ok": 1
+    },
+    {
+     "t": "Biến chứng của nôn lặp lại: phì đại tuyến mang tai hai bên, mòn men răng, trào ngược; kèm táo bón, kinh thưa",
+     "n": "Phì đại tuyến nước bọt thường hai bên, ít đau; mòn mặt trong răng trên; triệu chứng trào ngược (Mehler 2015, Dental, Gastrointestinal). Táo bón và kinh thưa: theo dõi tiếp.",
+     "ok": 1
+    },
+    {
+     "t": "Đang dùng thuốc hạ áp chẹn beta của người lớn: mạch 60, choáng nhẹ khi đứng",
+     "n": "Bisoprolol của bà ngoại, 6 ngày. Thuốc làm chậm nhịp ở người đang nôn lặp lại là thêm nguy cơ tim (NICE NG69 2017, 1.8.16, 1.10.2).",
+     "ok": 1
+    },
+    {
+     "t": "Thể chất hiện ổn định, chưa đủ tiêu chí nhập viện",
+     "n": "Mạch 60, HA 98/62, nhiệt 36,6, đứng dậy mạch tăng 14 l/p, K 3,6, điện tim bình thường, không ý nghĩ tự sát (SAHM 2022, Bảng 4; NICE NG69 2017, 1.11.3).",
+     "ok": 1
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Không sụt cân, không sợ nóng, không run, không bướu. Mạch đang bị thuốc che nên chờ TSH để loại (ATA 2016, mục B2)."
+    },
+    {
+     "t": "Bệnh tiêu hóa (trào ngược, viêm loét dạ dày, celiac, viêm ruột, tắc nghẽn)",
+     "n": "Trào ngược là có, nhưng đi sau nôn. Nôn ở trẻ đau bụng là dấu báo động (QĐ 3312/2015, Đau bụng chức năng, Bảng 1) nên phải hỏi nôn tự gây hay tự phát; không chảy máu, sụt cân, sốt, tiêu chảy."
+    },
+    {
+     "t": "Quai bị",
+     "n": "Má to nhiều tháng, không sốt, không đau: không hợp bệnh nhiễm cấp (nhận định)."
+    },
+    {
+     "t": "Chán ăn tâm thần thể ăn – thanh lọc; rối loạn ăn vô độ (ICD-11 6B82)",
+     "n": "Cân không thấp rõ nên không xếp chán ăn tâm thần; có hành vi bù trừ đều nên không phải 6B82 (WHO ICD-11 CDDR 2024, 6B81, Boundaries, tr. 407)."
+    },
+    {
+     "t": "Trầm cảm, rối loạn lo âu đi kèm",
+     "n": "Có tự trách, lo quanh chuyện ăn và dáng; chưa đủ dữ kiện cho chẩn đoán thứ hai. Chuyên khoa đánh giá tiếp (NICE NG69 2017, 1.2.9)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng em, sau đó mời mẹ vào; nói trước điều gì giữ kín, điều gì liên quan an toàn thì phải cho mẹ biết",
+     "v": "c",
+     "n": "Người bệnh hay khó nói, sợ kỳ thị, xấu hổ (NICE NG69 2017, 1.1.1)."
+    },
+    {
+     "t": "Hỏi thẳng ý nghĩ tự sát, tự hại; hỏi bắt nạt, xâm hại, dùng chất",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.1.2, 1.2.9."
+    },
+    {
+     "t": "Ngưng bisoprolol từ hôm nay; dặn mẹ không cho con uống thuốc của người lớn, cất thuốc của bà; đo lại mạch, HA khi tái khám",
+     "v": "c",
+     "n": "Không có chỉ định; thuốc có thể hại tim ở người đang nôn (NICE NG69 2017, 1.8.16, 1.10.2). Mới uống liều thấp 6 ngày nên ngưng luôn (nhận định; tài liệu đã tải không có hướng dẫn riêng)."
+    },
+    {
+     "t": "Cùng em nói với mẹ, không trách ai: đây là rối loạn ăn uống, chữa được; má to, răng ê, ợ chua có liên quan; không phải con hư hay mẹ dở",
+     "v": "c",
+     "n": "Tìm hiểu và gỡ hiểu lầm; gia đình hay thấy có lỗi (NICE NG69 2017, 1.1.3, 1.1.4)."
+    },
+    {
+     "t": "Chuyển ngay (không cấp cứu) đến đơn vị rối loạn ăn uống hoặc bác sĩ tâm thần trẻ em, kèm tóm tắt, điện tim, xét nghiệm; điều trị đầu tay là trị liệu gia đình cho ăn vô độ (FT-BN)",
+     "v": "c",
+     "n": "Nghi rối loạn ăn uống thì chuyển ngay (NICE NG69 2017, 1.2.10); trẻ em, thiếu niên: FT-BN (1.5.6)."
+    },
+    {
+     "t": "Trong lúc chờ: cả nhà giữ bữa ăn đều, ngồi ăn cùng con, không nhịn bù, không canh bắt lỗi, không bình phẩm cân nặng, dáng người",
+     "v": "c",
+     "n": "Hướng của FT-BN: cha mẹ và con cùng lập nếp ăn đều, giảm hành vi bù trừ, không đổ lỗi (NICE NG69 2017, 1.5.7)."
+    },
+    {
+     "t": "Bảo vệ răng: khám nha, khám sức khỏe định kỳ; sau khi nôn không đánh răng ngay, súc miệng bằng nước không có acid; bớt đồ uống, thức ăn chua",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.10.6."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu và hẹn gọi báo TSH, tái khám phòng khám",
+     "v": "c",
+     "n": "Rối loạn điện giải nặng, mất nước nặng, dấu hiệu suy cơ quan cần chăm sóc cấp (NICE NG69 2017, 1.10.3)."
+    },
+    {
+     "t": "Thuốc ức chế bơm proton nếu ợ chua nhiều",
+     "v": "a",
+     "n": "Không bắt buộc, không thay việc chữa nguyên nhân. QĐ 3312/2015 (Trào ngược dạ dày thực quản, Bảng 3): omeprazol 0,7–3,3 mg/kg/ngày cho 2–17 tuổi, trung bình 8–12 tuần."
+    },
+    {
+     "t": "Trao đổi với nhà trường khi em và mẹ đồng ý",
+     "v": "a",
+     "n": "NICE NG69 2017, 1.1.6."
+    },
+    {
+     "t": "Kê thuốc dạ dày, thuốc bướu cổ rồi cho về, không hỏi riêng chuyện ăn",
+     "v": "w",
+     "n": "Bỏ sót rối loạn ăn uống, trì hoãn chuyển (NICE NG69 2017, 1.2.6, 1.2.10)."
+    },
+    {
+     "t": "Cho tiếp tục bisoprolol hay đổi thuốc khác để \"đỡ hồi hộp\"",
+     "v": "w",
+     "n": "Đang choáng khi đứng, chưa có chẩn đoán cần chẹn beta, thêm nguy cơ tim (NICE NG69 2017, 1.8.16)."
+    },
+    {
+     "t": "Khuyên ăn kiêng, tập thêm cho \"khỏi mập\", hoặc khen chê cân nặng để trấn an",
+     "v": "w",
+     "n": "Ăn kiêng và bận tâm cân nặng giữ cơn ăn – bù trừ; FT-BN phải giáo dục về ăn kiêng (NICE NG69 2017, 1.5.7)."
+    },
+    {
+     "t": "Kê thuốc chống trầm cảm hoặc an thần tại phòng khám thay cho trị liệu",
+     "v": "w",
+     "n": "Không dùng thuốc như điều trị duy nhất (NICE NG69 2017, 1.5.11)."
+    },
+    {
+     "t": "Kê thuốc xổ cho táo bón, lợi tiểu cho \"bớt sưng\"",
+     "v": "w",
+     "n": "Đưa thêm công cụ dễ bị lạm dụng; thuốc xổ, lợi tiểu làm rối loạn điện giải (Mehler 2015, Laxative abuse, Bảng 1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sàng lọc rối loạn ăn uống dương tính, nghĩ nhiều ăn vô độ tâm thần (ICD-11 6B81; ICD-10 F50.2), chờ chuyên khoa xác nhận",
+     "Biến chứng do nôn lặp lại: phì đại tuyến mang tai, mòn men răng, trào ngược; kèm táo bón, kinh thưa",
+     "Đang dùng bisoprolol của người lớn: mạch 60, choáng nhẹ khi đứng",
+     "Thể chất ổn định, chưa đủ tiêu chí nhập viện; không ý nghĩ tự sát",
+     "Cường giáp chờ TSH; chưa thấy bệnh tiêu hóa nguyên phát"
+    ],
+    "phan_tich_chan_doan": [
+     "Người kể lộn xộn: nghe hết một lượt, tóm lại (\"mẹ lo bốn chuyện: má, tim, bụng, ăn uống\"), dựng mốc thời gian, hỏi từng chuyện một, rồi tách ra hỏi riêng em (gợi ý giao tiếp).",
+     "Thứ tự hỏi: triệu chứng và mốc → mọi thuốc đang uống, kể cả của người nhà → báo động tiêu hóa, triệu chứng giáp → cân trong sổ trường → ăn thế nào, sau ăn làm gì → nghĩ gì về dáng mình → thuốc xổ, thuốc giảm cân, chất → tự sát, tự hại, bắt nạt → kinh nguyệt. Dấu gợi ý ở em: kinh thưa, triệu chứng tiêu hóa chưa rõ, mòn răng, hồi hộp (NICE NG69 2017, 1.2.6).",
+     "Khám: cân, cao so sổ cũ; mạch, HA nằm – đứng, nhiệt; tuyến mang tai, răng, tuyến giáp, bụng; khám tâm thần riêng. Cân bình thường không loại rối loạn ăn uống; không quyết định bằng một mình BMI (NICE NG69 2017, 1.2.8). Bảng BMI theo tuổi không có trong tài liệu đã tải nên ca so với sổ của chính em, không xếp bách phân vị.",
+     "Tiêu chuẩn ăn vô độ: cơn ăn mất kiểm soát lặp lại và hành vi bù trừ, mỗi thứ ví dụ từ 1 lần/tuần trở lên trong ít nhất 1 tháng; bận tâm quá mức về cân nặng, dáng; khổ sở hoặc suy giảm chức năng; không đủ tiêu chuẩn chán ăn tâm thần (WHO ICD-11 CDDR 2024, 6B81, tr. 404). QĐ 2058/2020 chỉ có bài chán ăn tâm thần (Bài 26), không có bài ăn vô độ.",
+     "SCOFF hỏi riêng: Khuê \"có\" 4/5 câu (từ 2 là gợi ý). Độ chính xác khác nhau theo mẫu: nhạy 100%, đặc hiệu 87,5% ở nữ 18–40 tuổi tại phòng khám chuyên khoa (Morgan 1999); gộp ở người lớn 84% và 80%, một nghiên cứu ở thiếu niên 73% và 78% (USPSTF 2022, tr. 1063). Không dùng làm cách quyết định duy nhất (NICE NG69 2017, 1.2.5).",
+     "Mạch 104 mẹ đo ở nhà chưa rõ lý do: mất nước sau nôn có thể làm tim nhanh, tụt huyết áp khi đứng (Mehler 2015, Cardiac); đó là thêm lý do đo nằm – đứng và thử TSH, không phải lý do uống thuốc hạ nhịp.",
+     "Hai bẫy thường gặp dù ca điển hình: má to nghĩ quai bị, hồi hộp nghĩ bướu cổ. Mạch 60 hôm nay không trấn an được gì về tuyến giáp vì em đang uống chẹn beta.",
+     "Dừng lại kiểm: còn gì chưa được giải thích? Choáng khi đứng (thuốc, nôn), kinh thưa. Nếu TSH bất thường, có sụt cân, chảy máu, nuốt khó, hoặc hết nôn mà vẫn đau thì tìm bệnh thực thể lại (NICE NG69 2017, 1.10.5 với điện giải bất thường kéo dài)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: chuyển chuyên khoa ngoại trú, không cấp cứu (NICE NG69 2017, 1.2.10). Lứa 13–17 tuổi nguy cơ cao nhất (1.2.4), điều trị càng sớm càng tốt (1.2.1).",
+     "Đối chiếu nhập viện (SAHM 2022, Bảng 4): mạch 60 (ngưỡng < 50 ban ngày); HA 98/62 (< 90/45); nhiệt 36,6 (< 35,6); đứng dậy mạch tăng 14 (> 40), HA giảm 6/2 (> 20/10); điện giải, điện tim bình thường; không mất nước, không từ chối ăn, không ngất, không ý tự sát. \"Ăn vô độ, thanh lọc không kiểm soát\" và \"thất bại ngoại trú\": em chưa từng được điều trị, nên chưa coi là đạt (nhận định). % BMI trung vị không tính được vì thiếu bảng chuẩn.",
+     "NICE NG69 2017, 1.11.2–1.11.3 không đặt ngưỡng cân, xét tốc độ sụt cân, dấu nguy cơ (ví dụ mạch < 40 l/p, QT dài), sức khỏe đang xấu đi, gia đình giữ được an toàn không. Hai nguồn khác mốc nhịp chậm (40 và 50) do NICE viết cho mọi tuổi, SAHM nêu mốc cụ thể cho vị thành niên; em 60 nên đạt cả hai cách nhìn là chưa cần nằm viện.",
+     "Thuốc: việc chính hôm nay là ngưng một thuốc, không thêm thuốc. Không thuốc nào được dùng đơn độc cho ăn vô độ (NICE NG69 2017, 1.5.11).",
+     "Nói trước với gia đình: trị liệu tâm lý ít tác động lên cân nặng (NICE NG69 2017, 1.5.1), thường 18–20 buổi trong 6 tháng (1.5.7); không chấp nhận hoặc không hiệu quả thì chuyển liệu pháp nhận thức – hành vi cá nhân (1.5.9)."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Ngưng viên thuốc huyết áp của bà từ hôm nay. Tim đập nhanh lại thì đến đo, đừng tự cho uống thuốc.",
+     "Cả nhà ăn đúng bữa, ngồi ăn cùng con; con lỡ có một tối như vậy thì không la, không bắt nhịn bù; kể lại cho người điều trị (NICE NG69 2017, 1.5.7).",
+     "Sau khi nôn: súc miệng bằng nước không có acid, đừng đánh răng ngay; đi khám răng (NICE NG69 2017, 1.10.6).",
+     "Đi cấp cứu ngay nếu ngất, đau ngực, tim đập loạn, yếu cơ, co giật, nôn ra máu, đau ngực hay bụng dữ dội sau nôn, không ăn uống được, hoặc nói muốn chết, muốn làm đau mình (NICE NG69 2017, 1.10.3; SAHM 2022, Bảng 4; Mehler 2015).",
+     "Mang theo vỉ thuốc, sổ khám trường, kết quả hôm nay khi đến chuyên khoa. Phòng khám gọi báo TSH sau 3 ngày và hẹn gặp lại sau khoảng 3 tuần (mốc do bác sĩ chọn, không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Khuê và mẹ quay lại theo hẹn. Em đã đi khám tâm thần trẻ em ở bệnh viện tỉnh và bắt đầu trị liệu có gia đình. Sinh hiệu: mạch 76 l/p, HA 102/64 mmHg, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 99%, cân nặng 52,4 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Vì \"còn ói\" mà cho Khuê nằm viện khi mạch, huyết áp, kali đều ổn thì buổi trị liệu gia đình vừa khởi động bị đứt, em nghỉ học và hiểu rằng nói thật là bị nhốt. Nội trú không dùng chỉ để trị liệu tâm lý (NICE NG69 2017, 1.11.4).",
+    "chuyen_tuyen": "Chuyển thẳng lên tuyến trung ương vì \"ba tuần chưa khỏi\" làm gia đình mất người trị liệu vừa quen và tốn đường xa, trong khi một đợt trị liệu gia đình thường kéo 18–20 buổi trong 6 tháng (NICE NG69 2017, 1.5.7). Đỡ một phần lúc này là đang đi đúng hướng, chưa phải thất bại.",
+    "theo_doi": "Giữ Khuê lại phòng khám vài giờ, canh em ăn rồi ngồi đợi xem có nôn không. Không chỉ số nào cần theo dõi tại chỗ, còn em thì thấy bị canh như kẻ có lỗi và khó kể thật ở lần sau (NICE NG69 2017, 1.5.7: không đổ lỗi, hợp tác)."
+   },
+   "loi_mo": "Đỡ rồi bác sĩ, hết rồi! Tui canh cửa nhà tắm, dẹp hết bánh, bữa nào ăn xong cũng hỏi có ói hông, sáng nào cũng bắt lên cân. À mà cái cổ, bữa đó gọi nói sao tui quên. Với nó còn bón, còn ợ. Hổng hiểu sao dạo này nó lầm lì với tui.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "102/64",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "chuyen_khoa",
+     "noi_dung": "Phiếu chuyên khoa: ăn vô độ tâm thần; bắt đầu trị liệu gia đình cho ăn vô độ, đã 2 buổi, hẹn hằng tuần; có buổi gặp riêng em.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Chẩn đoán được xác nhận, đang điều trị đúng"
+    },
+    {
+     "id": "tan_so",
+     "noi_dung": "Ngồi riêng: \"Chưa hết đâu. Trước 3–4 tối, giờ còn chừng 2 tối một tuần. Có mẹ ở nhà ăn chung thì con đỡ.\" Bữa sáng ăn lại được gần đủ các ngày.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Đỡ một phần: tần suất giảm, chưa hết",
+     "dieu_kien_lo": "Chỉ nói khi hỏi riêng, hỏi cụ thể \"tuần rồi mấy lần\", không phán xét."
+    },
+    {
+     "id": "canh_giu",
+     "noi_dung": "\"Mẹ đứng ngoài cửa, hỏi hoài, bắt cân. Con sợ mẹ buồn nên nói hết rồi. Mấy hôm bị hỏi ngay bàn ăn thì tối đó con dễ bị lại.\"",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Cách giám sát của mẹ làm em giấu; yếu tố duy trì",
+     "dieu_kien_lo": "Kể khi hỏi điều gì ở nhà làm con dễ hơn, điều gì làm khó hơn."
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Hết xây xẩm sau vài ngày ngưng thuốc; hồi hộp chỉ còn thỉnh thoảng. Ợ chua đỡ nhiều, còn bón, răng còn ê. Đã đi nha khoa một lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng cơ thể cải thiện"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Đã ngưng hẳn thuốc của bà, mẹ cất tủ. Không thêm thuốc nào, không thuốc xổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng thuốc hạ áp, không lạm dụng thuốc mới"
+    },
+    {
+     "id": "an_toan2",
+     "noi_dung": "Hỏi thẳng: \"Có hôm con buồn, thấy mình vô dụng vì lại bị. Không nghĩ tới chết, không làm đau mình.\"",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Buồn, tự trách sau cơn; không ý nghĩ tự sát, tự hại"
+    },
+    {
+     "id": "me_lo",
+     "noi_dung": "Mẹ hỏi nhỏ: \"Tui làm vậy là sai hả bác sĩ? Tui sợ con có bề gì.\" Ba gọi về cứ la mẹ không biết dạy con.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mẹ thấy có lỗi, cần được hỗ trợ"
+    }
+   ],
+   "kham": {
+    "nhan_tram_tre": {
+     "a": "52,4 kg, 158 cm, BMI 21,0.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 102/64 mmHg, mạch 76 l/p. Đứng 3 phút 100/64 mmHg, mạch 90 l/p, không choáng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "toan_than": {
+     "a": "Tỉnh, niêm mạc hồng, không phù.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến mang tai còn to nhẹ. Tuyến giáp không to.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Mòn men mặt trong răng cửa trên như cũ, không tổn thương mới.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, còn ít phân hố chậu trái.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Ngồi riêng thì nói được, mắt đỏ khi nhắc mẹ. Không ý nghĩ tự sát, tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "tsh": {
+     "v": "e",
+     "r": "Mẫu gửi hôm trước: TSH 2,1 mIU/L, FT4 14 pmol/L, trong khoảng tham chiếu của phòng xét nghiệm huyện.",
+     "n": "Phải xem lại và ghi kết quả vào hồ sơ: TSH bình thường, cùng mạch 76 khi đã ngưng chẹn beta, loại cường giáp (ATA 2016, mục B2)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 3,7 · Cl 101 mmol/L",
+     "n": "Vẫn còn nôn nên tiếp tục kiểm điện giải (NICE NG69 2017, 1.10.1).",
+     "bang": {
+      "na": 139,
+      "k": 3.7,
+      "cl": 101
+     }
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 76 l/p, QTc 415 ms.",
+     "n": "Đã ngưng thuốc, K bình thường: không bắt buộc (NICE NG69 2017, 1.10.2)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 127 g/L, BC và tiểu cầu bình thường.",
+     "n": "Không bắt buộc sau 3 tuần."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "Không chỉ định.",
+     "n": "Ợ chua đỡ, không dấu báo động."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ăn vô độ tâm thần (ICD-11 6B81) đã được chuyên khoa xác nhận, đang điều trị, đáp ứng một phần",
+     "n": "Cơn ăn – bù trừ giảm từ 3–4 còn khoảng 2 tối/tuần sau 2 buổi trị liệu; bữa sáng trở lại; chưa thuyên giảm.",
+     "ok": 1
+    },
+    {
+     "t": "Thể chất ổn định; đã ngưng chẹn beta; cường giáp được loại trừ",
+     "n": "Mạch 76, đứng dậy tăng 14, K 3,7, TSH bình thường.",
+     "ok": 1
+    },
+    {
+     "t": "Cách giám sát ở nhà đang làm em giấu triệu chứng",
+     "n": "Canh cửa, hỏi dồn, cân hằng ngày; em báo \"hết\" để mẹ yên.",
+     "ok": 1
+    },
+    {
+     "t": "Thất bại điều trị",
+     "n": "Chưa: mới 2 trong khoảng 18–20 buổi (NICE NG69 2017, 1.5.7) và đã có tiến bộ. Xét đổi hướng khi trị liệu gia đình không được chấp nhận hoặc không hiệu quả (1.5.9)."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Đã loại: TSH, FT4 bình thường."
+    },
+    {
+     "t": "Bệnh tiêu hóa thực thể",
+     "n": "Ợ chua giảm theo số lần nôn; không dấu báo động."
+    },
+    {
+     "t": "Nguy cơ cấp (tự sát, rối loạn điện giải)",
+     "n": "Chưa thấy; hỏi lại ở mọi lần gặp (NICE NG69 2017, 1.2.9)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ghi nhận phần đã đỡ, nói rõ còn cơn là bình thường ở giai đoạn đầu, không phải em thất bại; tiếp tục trị liệu gia đình đúng hẹn",
+     "v": "c",
+     "n": "FT-BN thường 18–20 buổi trong 6 tháng (NICE NG69 2017, 1.5.6, 1.5.7)."
+    },
+    {
+     "t": "Hướng dẫn mẹ thôi canh cửa, hỏi dồn, bắt cân; việc theo dõi cơn ăn theo cách người trị liệu thống nhất với em và gia đình",
+     "v": "c",
+     "n": "FT-BN: hợp tác cha mẹ – con, em tự ghi theo dõi và trao đổi với gia đình, không đổ lỗi (NICE NG69 2017, 1.5.7)."
+    },
+    {
+     "t": "Hỗ trợ mẹ: không phải lỗi của mẹ; mời ba cùng nghe qua điện thoại hoặc dự một buổi",
+     "v": "c",
+     "n": "Gia đình hay thấy có lỗi (NICE NG69 2017, 1.1.4); người không dự trị liệu cũng có thể cần hỗ trợ (1.5.8)."
+    },
+    {
+     "t": "Phòng khám giữ phần thể chất: mạch, HA, cân, điện giải khi còn nôn, răng; gửi kết quả cho chuyên khoa",
+     "v": "c",
+     "n": "Chuyên khoa và các đội chăm sóc khác phối hợp xử lý vấn đề thể chất đi kèm (NICE NG69 2017, 1.8.1); đánh giá dịch, điện giải (1.10.1)."
+    },
+    {
+     "t": "Hỏi lại thẳng ý nghĩ tự sát, tự hại; dặn lại dấu hiệu cấp cứu; hẹn lại",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.2.9, 1.10.3."
+    },
+    {
+     "t": "Táo bón: uống đủ nước, ăn đều, thêm rau quả; không dùng thuốc xổ kích thích",
+     "v": "a",
+     "n": "Thuốc xổ kích thích là thuốc hay bị lạm dụng ở người ăn vô độ (Mehler 2015, Laxative abuse)."
+    },
+    {
+     "t": "Omeprazol nếu ợ chua còn làm em khó chịu",
+     "v": "a",
+     "n": "QĐ 3312/2015 (Trào ngược dạ dày thực quản, Bảng 3): 0,7–3,3 mg/kg/ngày, trung bình 8–12 tuần; không bắt buộc."
+    },
+    {
+     "t": "Thuốc (nếu chuyên khoa thấy cần) chỉ dùng kèm trị liệu",
+     "v": "a",
+     "n": "Không dùng thuốc đơn độc (NICE NG69 2017, 1.5.11)."
+    },
+    {
+     "t": "Tự kê fluoxetin tại phòng khám vì \"ba tuần rồi chưa hết\"",
+     "v": "w",
+     "n": "Không dùng thuốc đơn độc (NICE NG69 2017, 1.5.11); ở trẻ đang trị liệu, thêm thuốc hay không để chuyên khoa quyết (nhận định)."
+    },
+    {
+     "t": "Bảo mẹ canh chặt hơn, cấm món, cân mỗi ngày",
+     "v": "w",
+     "n": "Ngược với cách hợp tác, không đổ lỗi của FT-BN (NICE NG69 2017, 1.5.7) và làm em giấu thêm."
+    },
+    {
+     "t": "Cho ngưng trị liệu vì đã đỡ, chỉ tái khám khi nào nặng",
+     "v": "w",
+     "n": "Đợt trị liệu có giai đoạn cuối phòng tái phát (NICE NG69 2017, 1.5.7)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ăn vô độ tâm thần (ICD-11 6B81; ICD-10 F50.2), đang điều trị, đỡ một phần",
+     "Thể chất ổn định; đã ngưng bisoprolol; loại cường giáp",
+     "Cách canh giữ ở nhà khiến em giấu; mẹ đang tự trách"
+    ],
+    "phan_tich_chan_doan": [
+     "Câu \"hết rồi\" của mẹ không phải dữ kiện: hỏi riêng, hỏi con số trong tuần vừa qua, hỏi cả điều làm khó.",
+     "Đỡ một phần khác thất bại: có giảm số cơn, ăn lại bữa sáng, còn đi trị liệu, thể chất ổn. Dấu hiệu đáng lo là số cơn tăng, bỏ buổi, choáng, ngất, kali hạ, nhắc tới cái chết.",
+     "Điện giải bình thường ở người nôn không loại bệnh: phần lớn người chỉ nôn thỉnh thoảng có điện giải bình thường (Mehler 2015, Electrolytes).",
+     "Kết quả gửi đi phải được đọc lại: TSH bình thường khép chẩn đoán phân biệt cường giáp (ATA 2016, mục B2). Cân 52,4 kg: không bàn con số với gia đình như một thành tích."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ kế hoạch, sửa cái đang cản: cách mẹ giám sát. Mẹ cần việc cụ thể để làm thay cho canh: nấu và ngồi ăn cùng, sau bữa rủ con làm gì đó chung (gợi ý của ca), nói chuyện khác ngoài cân nặng.",
+     "Vai trò phòng khám khi em đã có chuyên khoa: theo dõi thể chất, đọc kết quả, nối thông tin (NICE NG69 2017, 1.8.1).",
+     "Chưa cần đổi sang liệu pháp khác: chỉ khi FT-BN không chấp nhận được, chống chỉ định hoặc không hiệu quả (NICE NG69 2017, 1.5.9).",
+     "Chưa cần nhập viện: không tiêu chí nào ở SAHM 2022, Bảng 4; không sụt cân, không dấu nguy cơ (NICE NG69 2017, 1.11.3)."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Đi đủ buổi trị liệu; lỡ có cơn thì ghi lại, kể ở buổi sau, không nhịn bù hôm sau (NICE NG69 2017, 1.5.7).",
+     "Mẹ cất cân, không hỏi chuyện nôn giữa bữa ăn; muốn hỏi thì theo giờ và cách đã thống nhất với người trị liệu.",
+     "Tiếp tục chăm răng như đã dặn, khám nha định kỳ (NICE NG69 2017, 1.10.6).",
+     "Đi cấp cứu ngay nếu ngất, đau ngực, tim đập loạn, yếu cơ, co giật, nôn ra máu, hoặc nói muốn chết, muốn làm đau mình (NICE NG69 2017, 1.10.3; SAHM 2022, Bảng 4).",
+     "Hẹn lại phòng khám sau khoảng 2–3 tháng, sớm hơn nếu chuyên khoa yêu cầu hoặc số cơn tăng (mốc do bác sĩ chọn, không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau lượt 2 khoảng 10 tuần",
+   "tiep_don": "Khuê tái khám theo hẹn cùng mẹ. Trị liệu gia đình đã gần 3 tháng. Mẹ muốn hỏi có nghỉ được chưa. Sinh hiệu: mạch 74 l/p, HA 104/66 mmHg, nhiệt 36,6 °C, nhịp thở 18 l/p, SpO₂ 99%, cân nặng 53 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Khuê đang ăn đủ bữa, sinh hiệu bình thường; cho nhập viện \"để chắc ăn\" là không có chỉ định (NICE NG69 2017, 1.11.3), làm em mất buổi học và nghĩ mình vẫn bệnh nặng như trước.",
+    "chuyen_tuyen": "Chuyển thêm sang một nơi khác để \"khám lại cho kỹ\" khi đang tiến bộ rõ làm em phải kể lại từ đầu điều mắc cỡ nhất và dễ đứt trị liệu đang hiệu quả. Việc cần làm là giữ em ở lại đến hết đợt và có kế hoạch phòng tái phát (NICE NG69 2017, 1.5.7).",
+    "theo_doi": "Lưu Khuê tại phòng khám để theo dõi thêm trong ngày không trả lời được câu mẹ hỏi và không thêm thông tin gì khi mạch, huyết áp, điện giải đều ổn; điều quyết định là những tháng tới ở nhà."
+   },
+   "loi_mo": "Giờ nó ăn được rồi bác sĩ, má cũng xẹp. Mà chạy lên tỉnh hoài tốn xăng, tui bỏ hàng nữa. Nó sắp thi học kỳ, rồi còn thi lớp 10. Hay nghỉ luôn chỗ trị liệu được chưa? Bà nó thì nói khỏi rồi, cho ăn thuốc bổ.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "104/66",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "tien_trien",
+     "noi_dung": "Ăn ba bữa hầu hết các ngày, cả nhà ăn tối cùng. Trị liệu được 11 buổi. Mẹ đã cất cân, thôi canh cửa.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Nếp ăn đã lập lại, gia đình hợp tác"
+    },
+    {
+     "id": "con_cuoi",
+     "noi_dung": "Ngồi riêng: \"Gần 6 tuần nay con không bị. Lần chót là hôm thi giữa kỳ về, con ăn không ngưng được, có ói. Con kể cô trị liệu rồi.\"",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn một đợt cách 6 tuần khi căng thẳng; biết tìm hỗ trợ"
+    },
+    {
+     "id": "so_nghi",
+     "noi_dung": "\"Con sợ nghỉ rồi bị lại, mà ngại nói vì tốn tiền mẹ.\"",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Ngại nói điều mình cần; muốn tiếp tục trị liệu",
+     "dieu_kien_lo": "Kể khi hỏi riêng em nghĩ sao về đề nghị nghỉ của mẹ."
+    },
+    {
+     "id": "co_the",
+     "noi_dung": "Hết ợ chua, đi cầu đều, không xây xẩm, không hồi hộp. Kinh hai tháng gần đây đều. Răng đã được nha sĩ trám bảo vệ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phục hồi thể chất"
+    },
+    {
+     "id": "an_toan3",
+     "noi_dung": "Hỏi thẳng: không buồn kéo dài, không nghĩ tới chết, không làm đau mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không nguy cơ tự sát, tự hại"
+    },
+    {
+     "id": "thuoc3",
+     "noi_dung": "Không uống thuốc gì; bà muốn mua \"thuốc bổ, thuốc ăn ngon\" cho cháu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không cần thuốc kích thích ăn"
+    }
+   ],
+   "kham": {
+    "nhan_tram_tre": {
+     "a": "53 kg, 159 cm, BMI 21,0.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Tim đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 104/66 mmHg, mạch 74 l/p. Đứng 3 phút 102/66 mmHg, mạch 86 l/p, không choáng.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến mang tai hai bên về bình thường. Tuyến giáp không to.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Răng cửa trên đã trám bảo vệ, không tổn thương mới.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Nhìn thẳng khi nói, cười được; còn hơi lo mùa thi. Không ý nghĩ tự sát, tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "lyte": {
+     "v": "u",
+     "r": "Na 140 · K 4,0 · Cl 103 mmol/L",
+     "n": "Đã 6 tuần không nôn; kiểm một lần để khép theo dõi (NICE NG69 2017, 1.10.1).",
+     "bang": {
+      "na": 140,
+      "k": 4.0,
+      "cl": 103
+     }
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 130 g/L, công thức bình thường.",
+     "n": "Không bắt buộc."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 74 l/p, QTc 410 ms.",
+     "n": "Không còn yếu tố nguy cơ trong 1.10.2 (NICE NG69 2017)."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Không lặp.",
+     "n": "Đã bình thường, không còn triệu chứng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ăn vô độ tâm thần (ICD-11 6B81) cải thiện rõ, khoảng 6 tuần không cơn, đang ở giữa đợt trị liệu",
+     "n": "Chưa gọi là khỏi: diễn tiến có thể tái lại; người thuyên giảm trên 1 năm thì ít tái phát (WHO ICD-11 CDDR 2024, 6B81, tr. 405).",
+     "ok": 1
+    },
+    {
+     "t": "Biến chứng cơ thể đã hồi phục; răng cần theo dõi nha khoa",
+     "n": "Tuyến mang tai, điện giải, kinh nguyệt về bình thường; men răng đã mòn cần bảo vệ tiếp.",
+     "ok": 1
+    },
+    {
+     "t": "Nguy cơ tái phát khi căng thẳng thi cử và nếu ngưng trị liệu sớm",
+     "n": "Đợt gần nhất sau ngày thi; em sợ bị lại.",
+     "ok": 1
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Đã loại ở lượt trước; không triệu chứng mới."
+    },
+    {
+     "t": "Bệnh tiêu hóa thực thể",
+     "n": "Triệu chứng hết khi hết nôn."
+    },
+    {
+     "t": "Đã khỏi hoàn toàn, không cần theo dõi",
+     "n": "Chưa đủ thời gian và chưa hết đợt trị liệu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Khuyên đi hết đợt trị liệu; bàn với chuyên khoa giãn lịch hoặc đổi giờ để đỡ tốn và không trùng thi",
+     "v": "c",
+     "n": "FT-BN thường 18–20 buổi trong 6 tháng, cuối đợt chuẩn bị kết thúc và phòng tái phát (NICE NG69 2017, 1.5.7)."
+    },
+    {
+     "t": "Cùng em và mẹ viết kế hoạch phòng tái phát: tình huống dễ bị (thi cử), dấu sớm (bỏ bữa, muốn cân lại, né ăn chung), làm gì, gọi ai",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.5.7 (giai đoạn cuối: phòng tái phát); 1.5.10 nêu thêm chuẩn bị trước khả năng trượt lại (viết cho CBT-ED)."
+    },
+    {
+     "t": "Hỏi riêng nỗi ngại của em và nói lại với mẹ khi em đồng ý; giữ buổi gặp riêng em",
+     "v": "c",
+     "n": "FT-BN có buổi gặp riêng người bệnh, tăng dần tự lập theo tuổi (NICE NG69 2017, 1.5.7)."
+    },
+    {
+     "t": "Tiếp tục khám răng và kiểm sức khỏe định kỳ; hỏi lại an toàn mỗi lần gặp",
+     "v": "c",
+     "n": "NICE NG69 2017, 1.10.6, 1.2.9."
+    },
+    {
+     "t": "Trao đổi với nhà trường về mùa thi khi em đồng ý",
+     "v": "a",
+     "n": "NICE NG69 2017, 1.1.5, 1.1.6."
+    },
+    {
+     "t": "Cho nghỉ trị liệu vì \"ăn được rồi\"",
+     "v": "w",
+     "n": "Cắt ngang trước giai đoạn phòng tái phát (NICE NG69 2017, 1.5.7)."
+    },
+    {
+     "t": "Kê thuốc kích thích ăn, \"thuốc bổ cho ăn ngon\"",
+     "v": "w",
+     "n": "Vấn đề không phải thiếu thèm ăn; tài liệu đã tải không có chỉ định thuốc này cho ăn vô độ."
+    },
+    {
+     "t": "Dặn mẹ cân con hằng ngày để phát hiện tái phát",
+     "v": "w",
+     "n": "Nuôi lại bận tâm cân nặng, trái hướng FT-BN (NICE NG69 2017, 1.5.7)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ăn vô độ tâm thần (ICD-11 6B81; ICD-10 F50.2) cải thiện rõ, chưa đủ thời gian để gọi là khỏi",
+     "Biến chứng cơ thể đã hồi phục, răng còn theo dõi",
+     "Nguy cơ tái phát khi căng thẳng hoặc bỏ trị liệu"
+    ],
+    "phan_tich_chan_doan": [
+     "Đánh giá tiến bộ bằng: tuần cuối cùng có cơn, nếp ăn, sinh hoạt học đường, suy nghĩ về dáng, thể chất, an toàn. Không chỉ nhìn cân.",
+     "Một đợt trượt lại sau ngày thi là thông tin cho kế hoạch phòng tái phát, chưa phải bệnh quay lại từ đầu (nhận định).",
+     "Bệnh có thể dai dẳng hoặc đợt giảm đợt tăng (WHO ICD-11 CDDR 2024, 6B81, tr. 405), nên nói \"đang tốt lên\", chưa nói \"khỏi\"."
+    ],
+    "phan_tich_xu_tri": [
+     "Lý do mẹ muốn nghỉ là thật (đường xa, mất buổi bán, mùa thi): giải quyết từng cái với chuyên khoa thay vì chỉ bảo \"phải đi\".",
+     "Người cần hỏi về việc nghỉ là cả Khuê: em muốn tiếp nhưng ngại, đúng kiểu giấu từ đầu.",
+     "Không thêm thuốc; không chỉ định nhập viện hay chuyển thêm (NICE NG69 2017, 1.11.3)."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Đi tiếp trị liệu đến khi chuyên khoa kết thúc đợt (NICE NG69 2017, 1.5.7).",
+     "Giữ bữa ăn đều cả mùa thi; bỏ bữa, muốn cân lại hay né ăn chung là lúc nói với mẹ và cô trị liệu.",
+     "Khám răng định kỳ (NICE NG69 2017, 1.10.6).",
+     "Đi cấp cứu ngay nếu ngất, đau ngực, tim đập loạn, nôn ra máu, hoặc nói muốn chết, muốn làm đau mình (NICE NG69 2017, 1.10.3).",
+     "Phòng khám gặp lại sau khoảng 3 tháng, khi đợt trị liệu kết thúc (mốc do bác sĩ chọn, không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khuê đi đủ 20 buổi trị liệu gia đình trong khoảng 7 tháng, giai đoạn cuối giãn lịch và viết kế hoạch phòng tái phát. Mùa thi vào lớp 10 có vài lần muốn bỏ bữa, em tự nói với mẹ và cô trị liệu. Hơn một năm sau lượt 3, em không còn cơn ăn mất kiểm soát hay hành vi bù trừ, ăn cơm chung với bạn, không còn mặc áo khoác giữa trưa nắng; chuyên khoa và phòng khám kết luận khỏi, chỉ còn khám răng và kiểm tra sức khỏe định kỳ.",
+ "nhieu": [
+  "Má to hai bên: cả nhà nghĩ quai bị; thật ra là phì đại tuyến mang tai do nôn lặp lại, kéo dài nhiều tháng, không sốt, không đau.",
+  "Hồi hộp và chuyện người bên nội 'cổ to': kéo về bướu cổ; mạch 60 lại do bisoprolol của bà che đi, nên vẫn phải thử TSH.",
+  "Ợ chua, đau thượng vị: dễ kê thuốc dạ dày rồi cho về.",
+  "Cân nặng bình thường, học khá, mẹ kể rối: dễ không nghĩ tới rối loạn ăn uống."
+ ],
+ "bai_hoc_bien": [
+  "Trẻ cân bình thường vẫn có thể bị rối loạn ăn uống; hỏi riêng 'con có khi nào ăn mà không ngưng được, sau đó làm gì' (NICE NG69 2017, 1.2.8; WHO ICD-11 CDDR 2024, 6B81).",
+  "Người kể lộn xộn: tóm lại, dựng mốc, hỏi từng chuyện; triệu chứng rải rác (má, răng, bụng, tim, kinh) gom lại thành một bệnh.",
+  "Hỏi thuốc phải hỏi cả thuốc của người khác trong nhà.",
+  "Ngại ngùng khiến người bệnh giấu và báo 'hết rồi'; cách gia đình canh giữ có thể làm giấu thêm.",
+  "Đỡ một phần sau vài buổi trị liệu là bình thường; xét thất bại khi không chấp nhận, không hiệu quả hoặc nguy cơ tăng."
+ ],
+ "diem_nho": [
+  "Ăn vô độ (ICD-11 6B81): cơn ăn mất kiểm soát và bù trừ, ví dụ ≥ 1 lần/tuần trong ≥ 1 tháng, bận tâm cân nặng – dáng, khổ sở; không đủ tiêu chuẩn chán ăn tâm thần (WHO ICD-11 CDDR 2024, tr. 404).",
+  "Nghi rối loạn ăn uống thì chuyển ngay (NICE NG69 2017, 1.2.10); trẻ ăn vô độ: FT-BN, 18–20 buổi/6 tháng (1.5.6, 1.5.7); không dùng thuốc đơn độc (1.5.11).",
+  "Nôn lặp lại: đánh giá điện giải (1.10.1), cân nhắc điện tim (1.10.2), chăm răng (1.10.6).",
+  "Nhập viện ở vị thành niên (SAHM 2022, Bảng 4): ≤ 75% BMI trung vị, mất nước, rối loạn điện giải, ECG bất thường, mạch < 50 ngày (< 45 đêm), HA < 90/45, nhiệt < 35,6 °C, đứng dậy mạch tăng > 40 (< 19 tuổi) hoặc HA giảm > 20/10, từ chối ăn, thất bại ngoại trú, ăn vô độ – thanh lọc không kiểm soát, ý tự sát…",
+  "Phì đại tuyến nước bọt hai bên, mòn mặt trong răng trên, trào ngược gợi ý nôn lặp lại (Mehler 2015)."
+ ],
+ "nguon": [
+  "NICE NG69 2017 (cập nhật 2020), Eating disorders: recognition and treatment – kho tltk-10000-ca – 1.1.1–1.1.6, 1.2.1–1.2.10, 1.5.1–1.5.11, 1.8.1, 1.8.16, 1.10.1–1.10.6, 1.11.2–1.11.4.",
+  "WHO – ICD-11 CDDR 2024 (TL-0571) – 6B81, 6B82 (tr. 404–407), bảng đối chiếu ICD-10.",
+  "BYT – QĐ 2058/QĐ-BYT 2020 (TL-0443) – Bài 26 mục 3.1.2.",
+  "BYT – QĐ 3312/QĐ-BYT 2015 (TL-0037) – Đau bụng chức năng Bảng 1; Trào ngược dạ dày thực quản Bảng 3.",
+  "ATA 2016 – cường giáp (TL-0324) – mục B2, khuyến cáo 2.",
+  "ACG 2022 – trào ngược dạ dày thực quản (TL-0212) – khuyến cáo nội soi khi có dấu báo động (người lớn).",
+  "Morgan JF và cs., SCOFF, BMJ 1999 (TL-0601). USPSTF 2022, sàng lọc rối loạn ăn uống (TL-0586).",
+  "Nguồn bổ sung tự tìm: SAHM 2022, Medical management of restrictive eating disorders, J Adolesc Health 2022;71:648-654, Bảng 4 – https://pmc.ncbi.nlm.nih.gov/articles/PMC10864000/ (bản chữ do lượt viết TT-0365 lưu).",
+  "Nguồn bổ sung tự tìm: Mehler PS, Rylander M. Bulimia Nervosa – medical complications. J Eat Disord 2015;3:12 – https://doi.org/10.1186/s40337-015-0044-4 (lấy qua PubMed)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (27/12/2026). Đọc NICE NG69; TL-0571 6B81; TL-0443 Bài 26; TL-0037; TL-0324 B2; TL-0586; TL-0601; TL-0212; SAHM 2022; Mehler 2015.",
+  "Thiếu tài liệu: QĐ 2058 không có bài ăn vô độ; không có bảng BMI theo tuổi; không có hướng dẫn riêng về ngưng chẹn beta dùng nhầm ở trẻ; mốc tái khám phòng khám là lựa chọn của ca.",
+  "Cố ý không mô tả cách nhịn, cách nôn, cách giấu, không nêu số calo hay cân nặng mục tiêu. Không dùng ảnh da."
+ ]
+}
