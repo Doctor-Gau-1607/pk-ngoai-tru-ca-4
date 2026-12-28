@@ -1,0 +1,551 @@
+{
+ "ma_ca": "TK-0466",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-28)",
+ "benh": "TK_run_vo_can_hen_khong_dung_duoc_thuoc_dau_tay_chuyen_tuyen",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Run vô căn",
+  "chan_doan_phai_loai_tru": [
+   "Parkinson",
+   "Cường giáp"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Kỹ sư cơ khí",
+  "yeu_to_khoi_phat": "Sau lao động ngoài trời nặng",
+  "thuoc_dang_dung": "Thuốc dạ dày tự mua",
+  "ly_do_that_su_den_kham": "Khó khăn tài chính, ngại xét nghiệm"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Thị Quế",
+  "tuoi": 49,
+  "gioi": "Nữ",
+  "nghe": "Kỹ sư cơ khí, phụ trách máy bơm ở xí nghiệp thủy lợi huyện",
+  "can_nang": 54,
+  "chieu_cao": 158,
+  "xung_ho": "Bác sĩ gọi 'chị Quế'; chị xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Thẳng, thực tế, quen đo đếm (“lệch nửa ly là hỏng”), tính từng đồng. Nói chuyện máy móc thì rành rọt; nghe tới xét nghiệm, đi viện tỉnh là khoanh tay, gạt đi. Không muốn than chuyện nhà.",
+  "kieu_nhieu": "Ở xa, khó tái khám: chị đòi giải quyết hết trong một lần, xin thuốc mang về. Hỏi 'đang uống thuốc gì' chị đáp 'không có gì đáng kể'; chỉ kể propranolol, primidon khi được hỏi đã chữa run ở đâu; không tự nói lần uống lại tuần trước; coi thuốc dạ dày mua ở hiệu không phải là thuốc.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#a9774f",
+   "toc": "#1b1410",
+   "kieuToc": "buoc",
+   "ao": "#3b5b7a",
+   "aoKieu": "dong_phuc",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Hai tay run nặng lên sau đợt thay bơm ngoài trời; xin thuốc uống cho đỡ run",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (cũng không có CT, nội soi). Ca này không cần: chẩn đoán run vô căn dựa vào lâm sàng, tuyến giáp rà bằng TSH máu."
+ },
+ "luot": [
+  {
+   "ten": "Khám lần đầu",
+   "tiep_don": "Nữ 49 tuổi, kỹ sư cơ khí, đi xe khách một mình từ xã vùng cao xuống, còn mặc áo bảo hộ bạc màu. Ký tên ở quầy, nét bút ngoằn ngoèo, chị phải lấy tay kia đỡ cổ tay. Thỉnh thoảng húng hắng ho. Sinh hiệu lúc tiếp đón: mạch 84 l/p đều, HA 122/76 mmHg, nhiệt độ 36,7 °C, nhịp thở 18 l/p, SpO₂ 97% khí trời.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho chị về uống thuốc tại nhà mà không chuyển: nếu là propranolol hay một chẹn beta, cơn khò khè có thể quay lại, nặng hơn, giữa đêm ở trạm bơm cách bệnh viện tỉnh 130 km; chẹn beta đã liên quan đến một số ca tử vong do hen (GINA 2026, mục 3). Nếu chỉ dặn nghỉ ngơi thì chị vẫn không đo, không viết được, dễ lấy vỉ cũ ra uống trước ngày làm việc quan trọng và có nguy cơ mất vị trí kỹ thuật.",
+    "theo_doi": "Giữ lại theo dõi hoặc hẹn “uống tạm vài tuần rồi tính”: hai thuốc có bằng chứng mạnh nhất (propranolol, primidon – AAN 2011) chị đều không dùng được, còn run vô căn nhiều năm không tự hết sau vài giờ nghỉ. Chị mất thêm ngày công, tiền xe, rốt cuộc vẫn phải đi tỉnh, hoặc nản mà bỏ luôn.",
+    "cap_cuu": "Chuyển cấp cứu bằng xe là quá tay: run nặng dần qua nhiều năm, không yếu liệt, không khởi phát đột ngột; phổi có ran rít nhưng chị nói trọn câu, SpO₂ 97%, nhịp thở 18, chưa có dấu cơn nặng (QĐ 1851/QĐ-BYT 2020, sơ đồ xử trí cơn hen cấp). Tiền xe và ngày công khiến chị càng tin đi viện là tốn kém, lần sau dễ giấu triệu chứng."
+   },
+   "loi_mo": "Bác sĩ cho tôi ít thuốc uống cho đỡ run. Làm máy mà tay cầm cái thước cặp không xong. Tôi ở xa, đi lại tốn lắm, được thì bác sĩ kê luôn hôm nay.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "122/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai tay run lâu rồi, cả tuần nay run dữ: đo trục mà không đọc nổi thước cặp, vặn con vít nhỏ cứ trượt. Tôi muốn xin thuốc uống cho đỡ run.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "thoi_gian",
+     "noi_dung": "Run từ hơn mười năm nay, chừng ba mươi bảy tuổi, hồi đầu chỉ khi mệt. Nặng lên từ từ, hơn một năm nay thì ảnh hưởng công việc rõ. Không phải tự dưng một bữa mà run, cũng không tụt hẳn từng nấc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian, cách tiến triển"
+    },
+    {
+     "id": "tinh_chat",
+     "noi_dung": "Ngồi để tay trên đùi coi tivi thì tay nằm yên. Đưa tay ra, cầm ly, cầm dụng cụ, viết chữ là run, cả hai tay, tay phải nhỉnh hơn. Đầu với giọng nói không run.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Run lúc nào, ở đâu"
+    },
+    {
+     "id": "anh_huong",
+     "noi_dung": "Du xích thước cặp đọc không được, hàn mối nhỏ không nổi, ký biên bản nghiệm thu chữ nguệch ngoạc. Ăn canh hay đổ, cầm bát phải hai tay. Tháng rồi trưởng trạm phải đo lại thay tôi hai lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức ảnh hưởng (gây trở ngại)"
+    },
+    {
+     "id": "lao_dong",
+     "noi_dung": "Tuần trước ba ngày liền thay bơm ở trạm ngoài đồng, nắng gắt, khiêng nặng, ngủ ít, uống chè đặc cho tỉnh. Từ đó run hơn hẳn. Nghỉ vài hôm có bớt chút, nhưng trước đợt đó tôi cũng run rồi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Yếu tố làm nặng"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ tôi run tay từ hồi trung niên, ông cậu cũng vậy. Trong nhà không ai bị Parkinson.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Tôi gần như không uống. Đám cưới nhấp nửa chén thì thấy tay đỡ run một lúc. Không uống để chữa run, sáng dậy cũng không thèm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rượu bia"
+    },
+    {
+     "id": "giap",
+     "noi_dung": "Cân nặng 54 ký mấy năm nay, không sợ nóng hơn người ta, không hồi hộp, ngồi nghỉ không vã mồ hôi, đi cầu bình thường, ngủ được. Chưa thử tuyến giáp lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tuyến giáp"
+    },
+    {
+     "id": "parkinson",
+     "noi_dung": "Đi đứng, làm việc vẫn nhanh như cũ, không cứng người, không lê chân, chữ vẫn to như trước, chỉ là run. Không táo bón, ngửi mùi bình thường, chồng không kêu tôi ngủ mà đạp hay la.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng Parkinson"
+    },
+    {
+     "id": "than_kinh",
+     "noi_dung": "Không yếu tay chân, không tê, không nói khó, không đau đầu, không té, không nhìn đôi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dấu hiệu thần kinh cảnh báo"
+    },
+    {
+     "id": "thuoc_cu",
+     "noi_dung": "Năm tháng trước bác sĩ bệnh viện huyện cho propranolol 40 mg, ngày hai viên. Tay đỡ run hẳn. Uống hơn một tuần thì đêm ho, khò khè, nặng ngực, phải ra trạm y tế phun khí dung; tôi tưởng do bụi xưởng. Ngưng thuốc vài hôm thì hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã dùng propranolol và lý do ngưng"
+    },
+    {
+     "id": "primidon",
+     "noi_dung": "Ba tháng trước lên tỉnh mua phụ tùng, tôi ghé phòng mạch tư, bác sĩ cho primidon 250 mg, tối uống nửa viên. Sáng ra chóng mặt, buồn nôn, đi như say, ngủ gật cả ngày. Được ba hôm tôi bỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã dùng primidon, không chịu được"
+    },
+    {
+     "id": "uong_lai",
+     "noi_dung": "Tuần trước, tối trước hôm cân chỉnh trục bơm, tôi lấy một viên propranolol còn thừa uống cho chắc tay. Nửa đêm khò khè, khó thở, phải xịt nhờ bình của bà hàng xóm. Mấy hôm nay đêm còn ho. Trong túi còn gần một vỉ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi thuốc run cũ còn không, gần đây có uống lại không, gần đây có ho, khò khè, khó thở ban đêm không, hoặc xin xem túi thuốc.",
+     "k": 1,
+     "y": "Uống lại propranolol và khò khè (cờ đỏ)"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Hồi nhỏ má bảo tôi bị suyễn. Lớn lên thưa hẳn, mỗi năm vài lần trở trời hay cảm thì khò khè mấy ngày rồi hết. Không dùng thuốc gì thường xuyên, chưa đo hô hấp bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử hen"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Sau đợt làm ngoài nắng ăn uống thất thường, đầy bụng, buồn nôn, tôi ra hiệu thuốc mua thuốc dạ dày, họ đưa bịch ba loại, có vỉ ghi metoclopramid 10 mg. Ngày uống ba lần, được bốn ngày, sáng nay còn uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc dạ dày tự mua (metoclopramid)"
+    },
+    {
+     "id": "da_day_canh_bao",
+     "noi_dung": "Không đau bụng dữ, không nôn ra máu, không đi cầu phân đen, không sụt cân, không nuốt nghẹn. Giờ bụng đỡ đầy rồi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dấu hiệu báo động tiêu hóa"
+    },
+    {
+     "id": "tai_chinh",
+     "noi_dung": "Chồng tôi bị xe đụng gãy chân, nghỉ làm nửa năm nay; đứa lớn đang học đại học; xí nghiệp nợ lương hai tháng. Tôi không muốn xét nghiệm, càng không muốn đi tỉnh. Trưởng trạm nói tay mà cứ vậy thì chuyển tôi qua coi kho, lương thấp hơn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi vì sao ngại xét nghiệm hay đi viện, gia đình và công việc đang khó gì, mà không trách hay ép.",
+     "k": 1,
+     "y": "Lý do thật: khó khăn tiền bạc, ngại xét nghiệm, sợ mất việc kỹ thuật"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Tôi ở khu nhà trạm bơm xã vùng cao, xuống đây 45 cây số đường đèo, lên bệnh viện tỉnh chừng 130 cây, ngày có hai chuyến xe. Thẻ bảo hiểm y tế của xí nghiệp còn hạn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đường xa, bảo hiểm y tế"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Tôi hết kinh gần hai năm. Không cao huyết áp, không tiểu đường, không bệnh tim, không dị ứng thuốc nào, không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử khác"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, da ấm, không vã mồ hôi. Cao 158 cm, nặng 54 kg (BMI 21,6).",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không sờ thấy nhân, không âm thổi. Mắt không lồi, không co kéo mi. Đầu, cằm, giọng nói không run.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Ran rít rải rác hai phổi, rõ cuối thì thở ra; không ran nổ. Không co kéo cơ hô hấp phụ, nói được trọn câu.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo cơ hô hấp phụ, nói trọn câu, thỉnh thoảng ho khan.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít thì thở ra."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ. Dây sọ bình thường, không rung giật nhãn cầu. Sức cơ 5/5 tứ chi, phản xạ gân xương đều, Babinski âm tính, cảm giác bình thường. Ngón tay–mũi: có run khi vận động, không quá tầm. Không có tư thế loạn trương lực ở cổ hay tay.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Ngồi, tay đặt trên đùi, đếm ngược 100 trừ 7: hai tay không run. Đưa tay ra trước rồi co khuỷu để hai bàn tay trước ngực: run tư thế hai bên, gần cân xứng, phải hơn trái chút, biên độ vừa. Rót nước từ cốc này sang cốc kia: nước sánh ra bàn. Uống nước phải bưng cốc bằng hai tay. Phân tâm không làm run mất hay đổi nhịp.",
+     "k": 1
+    },
+    "mat_giong_chu_viet": {
+     "a": "Nét mặt linh hoạt, chớp mắt bình thường, giọng rõ, không run giọng. Viết một câu và vẽ xoắn ốc: nét răng cưa, chữ run nhưng cỡ chữ đều, không nhỏ dần về cuối dòng.",
+     "k": 1
+    },
+    "dong_tac_cham": {
+     "a": "Gõ ngón cái – ngón trỏ, mở nắm bàn tay, sấp ngửa: nhanh, biên độ giữ nguyên, không khựng, hai bên như nhau.",
+     "k": 1
+    },
+    "tang_truong_luc": {
+     "a": "Trương lực bình thường ở cổ và tứ chi, kể cả khi làm nghiệm pháp tăng cường; không dấu bánh xe răng cưa.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng dậy không chống tay, bước dài, hai tay đung đưa đều, quay người gọn. Đi nối gót thẳng, Romberg âm tính, nghiệm pháp kéo giữ được thăng bằng.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn thượng vị không đau, gan lách không sờ thấy.",
+     "k": 0
+    },
+    "ky_thuat_hit": {
+     "a": "Chưa từng được hướng dẫn: bấm xịt xong mới hít vào, hít nhanh, không nín thở.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "tsh": {
+     "v": "e",
+     "r": "TSH 1,6 mUI/L · FT4 15 pmol/L (trong giới hạn bình thường).",
+     "ab": 0,
+     "n": "Người lớn nghi run vô căn cần kiểm tra chức năng tuyến giáp (NICE NG127 2019, mục 1.15.3, nguồn bổ sung tự tìm). TSH là xét nghiệm đơn lẻ nhạy và đặc hiệu nhất để tầm soát nhiễm độc giáp (ATA 2016, mục B2). Đây là xét nghiệm duy nhất đổi quyết định hôm nay: đáng làm dù chị ngại tốn."
+    },
+    "pef": {
+     "v": "a",
+     "r": "PEF 320 L/phút (lấy lần cao nhất trong 3 lần thổi). Chị chưa đo bao giờ nên không có số cũ để so.",
+     "ab": 0,
+     "n": "Rẻ, nhanh, làm mốc theo dõi hen khi phổi đang có ran rít. Chẩn đoán run không cần."
+    },
+    "ho_hap_ky": {
+     "v": "a",
+     "r": "FEV1/FVC 0,69; sau 400 µg salbutamol FEV1 tăng 15% (320 mL): tắc nghẽn hồi phục được.",
+     "ab": 1,
+     "n": "Xác nhận hen: FEV1 tăng hơn 12% và 200 mL sau giãn phế quản (QĐ 1851/QĐ-BYT 2020, phần chẩn đoán xác định). Có thể làm ở tỉnh cùng ngày khám thần kinh để đỡ một chuyến; chưa làm hôm nay không trừ điểm."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 84 l/p, PR 0,16 giây, không block, không dấu thiếu máu cục bộ.",
+     "ab": 0,
+     "n": "Không kê chẹn beta, mạch đều, không ngất, không hồi hộp nên không có lý do làm thêm; chị đang tính từng đồng."
+    },
+    "sa_giap": {
+     "v": "n",
+     "r": "Nếu làm ở nơi có máy: tuyến giáp kích thước bình thường, không nhân.",
+     "ab": 0,
+     "n": "TSH bình thường và không sờ thấy bướu, nhân: không có lý do đi xa để siêu âm tuyến giáp. Đánh giá run cần chức năng tuyến giáp chứ không cần hình ảnh (NICE NG127 2019, mục 1.15.3).",
+     "thay_the": "tsh"
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không thấy tổn thương nội sọ.",
+     "ab": 0,
+     "n": "Run hai bên hơn mười năm, tiến triển từ từ, khám thần kinh không có dấu khu trú: không có chỉ định chụp. Khởi phát đột ngột hay xấu đi từng bậc mới là điều phải nghĩ khác (MDS 2018, khung tiêu chuẩn loại trừ run vô căn)."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "Không thấy tổn thương.",
+     "ab": 0,
+     "n": "Như CT sọ não: run vô căn là chẩn đoán lâm sàng, chụp chỉ thêm chi phí."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Không thấy tổn thương nhu mô, bóng tim không to.",
+     "ab": 0,
+     "n": "Khò khè sau chẹn beta ở người có tiền sử hen, không sốt, không ran nổ: chưa cần X-quang."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Không có gì bất thường.",
+     "ab": 0,
+     "n": "Không có dấu thiếu máu, nhiễm trùng; không giúp gì cho chẩn đoán run."
+    },
+    "glu": {
+     "v": "n",
+     "r": "Glucose máu đói 5,2 mmol/L.",
+     "ab": 0,
+     "n": "Không có chỉ định ở lần khám này."
+    },
+    "creat": {
+     "v": "n",
+     "r": "Ure, creatinin trong giới hạn bình thường.",
+     "ab": 0,
+     "n": "Không kê thuốc chống run mới ở đây; bác sĩ chuyên khoa sẽ chỉ định theo thuốc họ định chọn."
+    },
+    "liver": {
+     "v": "n",
+     "r": "AST, ALT trong giới hạn bình thường.",
+     "ab": 0,
+     "n": "Không rượu bia đáng kể, không kê thuốc cần theo dõi gan ở lần khám này."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Run vô căn, gây trở ngại nhiều cho công việc và sinh hoạt; propranolol và primidon đều không dùng được",
+     "ok": 1,
+     "n": "Run tay hai bên khi giữ tư thế và làm động tác, hơn 10 năm (đủ mốc 3 năm), không có loạn trương lực, thất điều hay parkinson (MDS 2018, mục Essential Tremor)."
+    },
+    {
+     "t": "Hen phế quản, đang nặng lên nhẹ sau khi uống lại propranolol (co thắt phế quản do chẹn beta không chọn lọc)",
+     "ok": 1,
+     "n": "Tiền sử suyễn từ nhỏ, hai đợt khò khè đều ngay sau uống propranolol, phổi còn ran rít. Chẹn beta có thể gây co thắt phế quản (GINA 2026, mục 3). Nên xác nhận bằng hô hấp ký."
+    },
+    {
+     "t": "Bệnh Parkinson / hội chứng parkinson (kể cả do metoclopramid)",
+     "n": "Không có chậm vận động, không cứng, tay nghỉ không run. Hội chứng parkinson cần chậm vận động kèm run lúc nghỉ hoặc cứng; run tư thế, run động tác đơn thuần không đủ (MDS 2015, mục I). Metoclopramid mới uống 4 ngày nhưng phải ngưng và hỏi lại khi tái khám."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Không sút cân, không sợ nóng, không hồi hộp, tuyến giáp không to, TSH và FT4 bình thường (ATA 2016, mục B2)."
+    },
+    {
+     "t": "Run sinh lý tăng cường do gắng sức, mệt và thuốc (salbutamol mượn, metoclopramid)",
+     "n": "Các yếu tố này làm run nặng thêm tạm thời (mệt, thuốc kích thích beta-2, metoclopramid: MDS 2018, Bảng 2) nhưng không giải thích được run hơn 10 năm; run sinh lý tăng cường thường ngắn hơn 3 năm nhiều (MDS 2018, mục Enhanced physiological tremor)."
+    },
+    {
+     "t": "Run vô căn plus, run loạn trương lực hoặc run chức năng",
+     "n": "Không dấu thần kinh nhẹ kèm theo, không run lúc nghỉ, không tư thế loạn trương lực; phân tâm không làm run đổi (MDS 2018, các mục ET plus, Dystonic tremor, Functional tremor)."
+    },
+    {
+     "t": "Run do tổn thương não (đột quỵ, u)",
+     "n": "Khởi phát từ từ, hai bên, không khu trú, không xấu đi từng bậc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khám chuyên khoa thần kinh ở bệnh viện tỉnh (không cấp cứu, đi ngay trong đợt này), phiếu chuyển ghi rõ thuốc đã thử, liều, tác dụng phụ và bệnh hen",
+     "v": "c",
+     "n": "Run vô căn chỉ chuyển thần kinh khi triệu chứng gây trở ngại nhiều và điều trị đầu tay không hiệu quả hoặc không dung nạp (NICE NG127 2019, mục 1.15.3, nguồn bổ sung tự tìm); chị đủ cả hai. Các lựa chọn còn lại (topiramat, gabapentin mức B; độc tố botulinum, kích thích não sâu, mở đồi thị mức C) (AAN 2011) cần người có chuyên môn chọn và theo dõi."
+    },
+    {
+     "t": "Không kê lại propranolol; ghi “hen – co thắt phế quản do propranolol” vào sổ khám và phiếu chuyển; bảo chị đưa lại hoặc bỏ viên còn thừa",
+     "v": "c",
+     "n": "Chẹn beta có thể gây co thắt phế quản và đã liên quan đến một số ca tử vong do hen (GINA 2026, mục 3). Tránh dùng nếu thuốc làm hen nặng lên (QĐ 1851/QĐ-BYT 2020, mục 3.2.4). Thuốc còn trong túi và chị đã tự uống lại một lần."
+    },
+    {
+     "t": "Làm TSH (± FT4), rà toàn bộ thuốc đang dùng và hỏi rượu bia trước khi chuyển",
+     "v": "c",
+     "n": "Ba việc cần làm ở tuyến đầu khi nghi run vô căn: rà thuốc, kiểm tra tuyến giáp, đánh giá uống rượu bằng AUDIT (NICE NG127 2019, mục 1.15.3)."
+    },
+    {
+     "t": "Ngưng metoclopramid và “thuốc dạ dày” mua theo bịch; không dùng nhờ bình xịt người khác",
+     "v": "c",
+     "n": "Metoclopramid, thuốc kích thích beta-2 nằm trong nhóm thuốc gây run (MDS 2018, Bảng 2). Metoclopramid là thuốc kháng dopamin (IHS 2024, bảng thuốc cắt cơn); thuốc chẹn thụ thể dopamin có thể gây hội chứng parkinson làm rối chẩn đoán (MDS 2015, Bảng 1, tiêu chuẩn loại trừ tuyệt đối). Bụng đã đỡ, không dấu báo động."
+    },
+    {
+     "t": "Điều trị hen: ICS–formoterol liều thấp hít khi cần (GINA 2026) hoặc ICS liều thấp mỗi khi dùng SABA (QĐ 1851/2020); dạy kỹ thuật hít, không để SABA đơn độc",
+     "v": "c",
+     "n": "GINA không khuyến cáo chỉ dùng SABA đơn độc; ICS–formoterol khi cần là cách ưu tiên (GINA 2026, mục 4). QĐ 1851/QĐ-BYT 2020, Bảng 5: triệu chứng dưới 2 lần/tháng dùng ICS–formoterol khi cần hoặc ICS liều thấp mỗi khi dùng SABA. Chọn ICS–formoterol giúp tránh SABA hít nhiều, vốn làm run thêm (MDS 2018, Bảng 2)."
+    },
+    {
+     "t": "Dùng ICS–formoterol liều thấp duy trì kèm cắt cơn một thời gian vì mấy đêm nay còn ho",
+     "v": "a",
+     "n": "Hợp lý nếu hỏi ra chị đang thức giấc vì hen từ 1 lần/tuần trở lên (QĐ 1851/QĐ-BYT 2020, Bảng 5: ICS–formoterol liều thấp vừa cắt cơn vừa kiểm soát). Nếu chỉ thưa, cắt yếu tố khởi phát rồi dùng khi cần là đủ."
+    },
+    {
+     "t": "Nói thẳng chuyện tiền và đường xa: chỉ làm xét nghiệm đổi quyết định, đi theo bảo hiểm y tế với phiếu chuyển, gộp khám thần kinh và đo hô hấp một chuyến, hẹn gọi điện",
+     "v": "c",
+     "n": "Phiếu chuyển cơ sở khám chữa bệnh BHYT theo mẫu Phụ lục VI, giá trị 10 ngày làm việc kể từ ngày ký (TT 01/2025/TT-BYT, Điều 12), nên chị cần đi sớm. Run vô căn không có trong danh mục được dùng phiếu 1 năm (Phụ lục III)."
+    },
+    {
+     "t": "Dặn bằng giấy: dấu hiệu phải đi cấp cứu (cơn hen nặng; yếu liệt, nói khó đột ngột) và giữ an toàn khi làm máy",
+     "v": "c",
+     "n": "Người ở xa cần biết rõ lúc nào không được chờ. Dấu hiệu cơn hen nặng: nói từng từ, co kéo cơ hô hấp phụ, nhịp thở trên 30, SpO₂ dưới 90% (QĐ 1851/QĐ-BYT 2020, sơ đồ xử trí cơn hen cấp)."
+    },
+    {
+     "t": "Kê lại propranolol (kể cả liều thấp) vì “thuốc rẻ, uống đỡ run”",
+     "v": "h",
+     "n": "Chị đã hai lần khò khè sau propranolol, phổi đang ran rít, ở cách bệnh viện tỉnh 130 km. Chẹn beta có thể gây co thắt phế quản, đã liên quan tử vong do hen (GINA 2026, mục 3); QĐ 1851/QĐ-BYT 2020 dặn tránh khi thuốc làm hen nặng lên."
+    },
+    {
+     "t": "Đổi sang atenolol, sotalol hoặc chẹn beta khác tại phòng khám",
+     "v": "w",
+     "n": "Atenolol, sotalol có trong AAN 2011 (mức B) nhưng ở người hen, kê chẹn beta uống phải cân nhắc từng ca và khởi trị dưới giám sát chặt của chuyên khoa (GINA 2026, mục 3, Evidence D). Hen của chị đang nặng lên."
+    },
+    {
+     "t": "Tự thử tiếp thuốc hàng hai (topiramat, gabapentin, alprazolam) ở đây rồi mới tính chuyển",
+     "v": "w",
+     "n": "Đến đây đã hết bước của tuyến đầu: thuốc đầu tay không dung nạp thì chuyển thần kinh (NICE NG127 2019, mục 1.15.3). Các thuốc này chỉ “có lẽ hiệu quả” (AAN 2011, mức B) và cần chỉnh liều, theo dõi, trong khi chị khó quay lại."
+    },
+    {
+     "t": "Cho levodopa hoặc thuốc Parkinson “uống thử”",
+     "v": "w",
+     "n": "Không có hội chứng parkinson (MDS 2015, mục I) nên không có chỉ định; thêm tiền thuốc và làm người bệnh tưởng mình bị Parkinson."
+    },
+    {
+     "t": "Cho thuốc bổ, truyền dịch, dặn nghỉ cho hết “suy nhược sau đợt làm nặng” rồi về",
+     "v": "w",
+     "n": "Run đã hơn 10 năm và đang gây trở ngại nhiều; đợt làm nặng chỉ làm nó trội lên. Khi run gây trở ngại mà thuốc đầu tay không dùng được thì phải chuyển (NICE NG127 2019, mục 1.15.3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Run vô căn (hội chứng run vô căn, MDS 2018): run hai tay khi giữ tư thế và làm động tác, hơn 10 năm, không dấu thần kinh khác; mẹ và cậu cũng run.",
+     "Mức độ: gây trở ngại nhiều (đo, hàn, viết, ăn uống; công việc đang bị đe dọa).",
+     "Thuốc đầu tay không dùng được: propranolol (co thắt phế quản), primidon (chóng mặt, buồn nôn, loạng choạng, bỏ sau 3 ngày).",
+     "CỜ ĐỎ: hen phế quản, co thắt phế quản do propranolol; vừa tự uống lại, còn ran rít, thuốc còn trong túi.",
+     "Yếu tố làm nặng tạm thời: gắng sức ngoài nắng, mệt, thiếu ngủ, chè đặc; metoclopramid 4 ngày; salbutamol mượn.",
+     "Đã loại: hội chứng parkinson (khám), cường giáp (TSH, FT4).",
+     "Hướng xử trí: chuyển chuyên khoa thần kinh; cắt propranolol; xử trí hen; dàn xếp đường xa, tiền bạc."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: run từ bao giờ, tiến triển ra sao; lúc nghỉ hay lúc làm; một hay hai bên; ảnh hưởng gì; gia đình, rượu; đã khám, uống thuốc gì, vì sao ngưng, thuốc còn không; thuốc mua ngoài; triệu chứng giáp, parkinson, dấu thần kinh; hen, tim. Khám: run ba tình huống, chậm vận động, trương lực, dáng đi, tuyến giáp và nghe phổi.",
+     "Run vô căn: run tay hai bên khi vận động, ít nhất 3 năm, có hoặc không run chỗ khác, không loạn trương lực, thất điều, parkinson (MDS 2018, mục Essential Tremor). Uống chút rượu đỡ run và tiền sử gia đình hay gặp nhưng không nằm trong định nghĩa.",
+     "Không phải Parkinson: hội chứng parkinson bắt buộc có chậm vận động cộng run lúc nghỉ hoặc cứng; run tư thế, run động tác đơn thuần không đủ (MDS 2015, mục I). Chị gõ ngón nhanh đều, trương lực mềm, chữ run nhưng không nhỏ dần.",
+     "Không phải cường giáp: không triệu chứng, tuyến giáp không to, TSH và FT4 bình thường (ATA 2016, mục B2).",
+     "Đợt làm nặng, metoclopramid, bình xịt mượn khiến run trội lên (MDS 2018, Bảng 2) nhưng không sinh ra run hơn 10 năm.",
+     "Bẫy 1 – đóng sớm: run lâu năm, có gia đình, khám “đúng sách” nên dễ kê propranolol cho về. Câu phải hỏi trước khi kê bất cứ thứ gì là “đã uống thuốc nào, vì sao ngưng”; việc phải làm là nghe phổi.",
+     "Bẫy 2 – neo theo lời xin: “cho thuốc đỡ run, khỏi xét nghiệm” cộng với việc thuốc cũ từng làm đỡ run dễ kéo bác sĩ kê lại. Chị không tự nối cơn khò khè với viên thuốc run.",
+     "Lý do thật: tiền bạc và nỗi sợ bị đổi việc. Hỏi nhẹ, không phán xét mới nghe được; hiểu ra thì mới bàn được chuyện đi tỉnh."
+    ],
+    "phan_tich_xu_tri": [
+     "Vì sao chuyển: NICE NG127 2019 (mục 1.15.3, nguồn bổ sung tự tìm) giữ run vô căn ở tuyến đầu, chỉ chuyển thần kinh khi triệu chứng gây trở ngại và điều trị đầu tay không hiệu quả hoặc không dung nạp. Chị đủ cả hai. Nếu run nhẹ, hoặc propranolol còn dùng được thì không cần chuyển.",
+     "Vì sao hết bước ở tuyến này: propranolol và primidon là hai thuốc có bằng chứng mức A (AAN 2011); chị không dùng được cả hai. Việc còn lại (thử lại primidon liều thấp hơn, thuốc mức B, thủ thuật) là của chuyên khoa. Bỏ thuốc đầu tay rất thường gặp (56,3% người đã dùng, trong một khảo sát AAN 2011 dẫn lại), không phải lỗi của người bệnh.",
+     "Chuyển không khẩn: không có dấu thần kinh cảnh báo, hen mức nhẹ. Việc làm trước khi chuyển: TSH, ngưng metoclopramid, cắt propranolol, kê thuốc hít, viết phiếu chuyển (chẩn đoán; diễn tiến; thuốc đã thử, liều, tác dụng phụ; hen; kết quả TSH; điều muốn hỏi chuyên khoa).",
+     "Hen: không để chị tiếp tục xịt nhờ SABA; ICS–formoterol khi cần (GINA 2026) hoặc theo QĐ 1851/2020 Bảng 5. Formoterol cũng là thuốc beta-2 nên dặn chị để ý run; dùng nhiều hơn thường lệ thì phải khám lại. Khi gọi điện, nếu đêm nào cũng thức giấc vì hen thì chuyển sang duy trì kèm cắt cơn (QĐ 1851/2020, Bảng 5).",
+     "Ở xa: xử trí trọn gói trong một lần khám, giấy dặn, số điện thoại, hẹn gọi; phiếu chuyển BHYT có giá trị 10 ngày làm việc (TT 01/2025/TT-BYT, Điều 12).",
+     "Xét nghiệm và máy móc thừa (siêu âm giáp, CT, MRI) không đổi quyết định mà làm chị bỏ cuộc vì tiền."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Budesonid–formoterol",
+      "ham_luong": "160/4,5 µg mỗi nhát (bình hít bột khô)",
+      "lieu": "1 nhát khi ho, khò khè, nặng ngực; chưa đỡ sau vài phút thì hít thêm 1 nhát; quá 12 nhát trong 24 giờ phải đi khám ngay",
+      "duong": "Hít (súc miệng sau khi hít)",
+      "thoi_diem": "Khi có triệu chứng",
+      "so_ngay": "Đến khi đo hô hấp ký và được đánh giá lại",
+      "ghi_chu": "GINA 2026, Box 4-7 (Track 1, ICS–formoterol khi cần, tối đa 12 nhát/24 giờ); QĐ 1851/QĐ-BYT 2020, Bảng 5 (cùng hướng; tổng formoterol tối đa 72 µg/ngày)."
+     }
+    ],
+    "dan_do": [
+     "Chị bị “run vô căn”: bệnh run lâu năm, hay có trong gia đình, không phải Parkinson, kết quả tuyến giáp bình thường. Đợt làm ngoài nắng làm run trội lên chứ không sinh ra bệnh.",
+     "Không uống propranolol nữa, kể cả một viên. Đi đâu khám cũng nói “tôi bị hen, uống propranolol thì khò khè”. Đưa lại hoặc bỏ vỉ còn thừa.",
+     "Ngưng metoclopramid. Đừng mua thuốc theo bịch không rõ tên; mua gì cũng giữ vỏ cho bác sĩ xem.",
+     "Bình hít mới: thở ra hết, ngậm kín, hít vào mạnh và sâu, nín một lát rồi thở ra, súc miệng. Hít quá 12 nhát trong 24 giờ thì đi khám ngay (GINA 2026, Box 4-7).",
+     "Đi trạm y tế gần nhất hoặc gọi 115 ngay nếu khó thở đến mức chỉ nói được từng từ, co rút cổ ngực, lơ mơ (QĐ 1851/QĐ-BYT 2020).",
+     "Khám ngay nếu run đột ngột nặng hẳn, run một bên, tay để yên cũng run, người chậm cứng, đi khó, yếu tay chân, nói khó (MDS 2018; NICE NG127 2019, mục 1.15.1).",
+     "Đi khám thần kinh ở bệnh viện tỉnh trong 10 ngày làm việc (hạn phiếu chuyển, TT 01/2025/TT-BYT), mang phiếu chuyển, kết quả TSH, đơn cũ, vỏ thuốc; đo hô hấp ký cùng ngày. Kẹt tiền xe hay không đi được thì gọi lại, đừng tự bỏ.",
+     "Lúc tay run nhiều: không thao tác gần bộ phận đang quay hay điện; phần đo, hàn tinh nhờ đồng nghiệp.",
+     "Ba ngày nữa điều dưỡng Linh gọi hỏi ho, khò khè và lịch đi tỉnh."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Quế làm TSH, bình thường, nộp lại vỉ propranolol và ngưng thuốc dạ dày. Điều dưỡng Linh gọi sau ba ngày: bớt ho, mới hít hai lần; chị còn chần chừ vì tiền xe, được nhắc hạn phiếu chuyển. Trong tuần chị đi bệnh viện tỉnh, gộp khám thần kinh và đo hô hấp một ngày: bác sĩ thần kinh cũng kết luận run vô căn, không thấy hội chứng parkinson, chọn một thuốc hàng hai, tăng liều chậm và hẹn gọi theo dõi; hô hấp ký phù hợp hen, chị giữ thuốc hít và được ghi vào sổ là không dùng chẹn beta. Ba tháng sau tay còn run nhưng đỡ, chị đo và ký biên bản được, vẫn làm kỹ thuật. Không có thêm cơn hen nào phải phun khí dung. Chuyển đúng lúc: trước khi chị uống tiếp vỉ thuốc còn thừa và trước khi bị đổi việc.",
+ "nhieu": [
+  "Đợt thay bơm ngoài nắng: dễ kết luận run do kiệt sức, say nắng, cho nghỉ rồi về; run đã có hơn 10 năm.",
+  "Thuốc dạ dày mua theo bịch có metoclopramid: thuốc gây run và có thể gây hội chứng parkinson; phải ngưng nhưng không phải nguyên nhân chính.",
+  "“Thuốc hồi trước uống đỡ lắm”: lời xin kéo bác sĩ kê lại propranolol; chị không nối cơn khò khè với viên thuốc (tưởng do bụi xưởng).",
+  "Run vô căn “đúng sách”, có gia đình: cảm giác chắc chắn khiến bỏ qua nghe phổi và hỏi tiền sử hen.",
+  "Khó khăn tiền bạc: chị đẩy xét nghiệm và chuyển tuyến; dễ nhượng bộ thành “kê tạm thuốc”.",
+  "Phòng khám không có siêu âm: cám dỗ gửi đi siêu âm tuyến giáp ở xa trong khi TSH đã đủ."
+ ],
+ "bai_hoc_bien": [
+  "Đáp án là chuyển tuyến: chuyển vì đã hết bước ở tuyến mình (thuốc đầu tay không dùng được, triệu chứng gây trở ngại), không phải vì chẩn đoán khó. Phiếu chuyển phải ghi thuốc đã thử, liều, tác dụng phụ.",
+  "Trước khi kê chẹn beta cho bất cứ ai: hỏi hen, nghe phổi, hỏi đã từng uống chưa và vì sao ngưng.",
+  "Người ở xa: xử trí trọn trong một lần, dặn bằng giấy, có số điện thoại, chủ động gọi lại.",
+  "Người ngại tốn: chọn đúng một xét nghiệm đổi quyết định, nói rõ vì sao, gộp các việc vào một chuyến.",
+  "Thuốc “dạ dày” tự mua phải được xem tận vỉ.",
+  "Không có siêu âm không phải lý do chuyển; lý do chuyển nằm ở bệnh sử dùng thuốc."
+ ],
+ "diem_nho": [
+  "Run vô căn: run tay hai bên khi vận động, ≥ 3 năm, không dấu thần kinh khác (MDS 2018).",
+  "Propranolol và primidon mức A; 30–50% người bệnh không đáp ứng với primidon hoặc propranolol (AAN 2011).",
+  "Chuyển thần kinh khi run gây trở ngại và điều trị đầu tay không hiệu quả hoặc không dung nạp (NICE NG127 2019, 1.15.3).",
+  "Chẹn beta có thể gây co thắt phế quản ở người hen (GINA 2026; QĐ 1851/2020).",
+  "Metoclopramid, thuốc kích thích beta-2 làm run (MDS 2018, Bảng 2).",
+  "Phiếu chuyển BHYT thường: 10 ngày làm việc (TT 01/2025/TT-BYT, Điều 12)."
+ ],
+ "nguon": [
+  "MDS 2018 – Consensus Statement on the Classification of Tremors (TL-0478), Mov Disord 2018;33:75–87: Essential Tremor, khung Exclusion criteria, ET plus, Enhanced physiological tremor, Functional tremor, Bảng 2.",
+  "MDS 2015 – Clinical Diagnostic Criteria for Parkinson's Disease (TL-0489): mục I Criteria for Parkinsonism; Bảng 1, tiêu chuẩn loại trừ tuyệt đối.",
+  "AAN 2011 – Evidence-based guideline update: treatment of essential tremor (TL-0494): Abstract, Clinical context.",
+  "ATA 2016 – Hyperthyroidism and other causes of thyrotoxicosis (TL-0324): mục B2.",
+  "GINA 2026 (TL-0137): mục 3 (Avoidance of medications that may make asthma worse), mục 4 (SABA-only), Box 4-7.",
+  "Bộ Y tế – QĐ 1851/QĐ-BYT 2020, hen người lớn và trẻ ≥ 12 tuổi (TL-0127): chẩn đoán, Bảng 5, giáo dục dự phòng, xử trí cơn cấp.",
+  "Bộ Y tế – TT 01/2025/TT-BYT (TL-0003): Điều 12, Phụ lục III, Phụ lục VI.",
+  "IHS 2024 – Acute pharmacological treatment of migraine (kho cũ): bảng thuốc chống nôn (metoclopramid là thuốc kháng dopamin).",
+  "Nguồn bổ sung tự tìm: NICE NG127 – Suspected neurological conditions: recognition and referral (2019), mục 1.15, https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653",
+  "Nguồn bổ sung tự tìm (đối chiếu câu 1.15.3): GPnotebook, Tremor in adults – NICE guidance, https://gpnotebook.com/pages/diabetes-and-endocrinology/tremor-in-adults-nice-guidance-suspected-neurological-conditions-recognition-and-referral",
+  "Không có trong tài liệu đã tải: liều primidon, topiramat cho run vô căn; thời gian hết tác dụng của propranolol, metoclopramid; vai trò của chè, cà phê."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 28/12/2026. Đã đọc: TL-0478, TL-0489 (mục I, Bảng 1), TL-0494, TL-0324 (B2), TL-0137 (mục 3, 4, Box 4-7), TL-0127 (mục 3.2.4, Bảng 5, cơn cấp), TL-0003 (Điều 12).",
+  "NICE NG127 mục 1.15 đọc trích đoạn qua WebFetch; đoạn kết câu 1.15.3 (“không hiệu quả hoặc không dung nạp”) trưởng nhóm đã đối chiếu thêm với bản chép của GPnotebook, khớp ý.",
+  "Không kê thuốc chống run tại phòng khám nên không nêu liều propranolol, primidon trong đơn; liều 40 mg và 125 mg là lời kể thuốc đã dùng nơi khác.",
+  "Thiết kế: cờ đỏ là co thắt phế quản sau tự uống lại propranolol; “sau lao động nặng ngoài trời” làm run trội; thuốc dạ dày là metoclopramid. Chẹn beta ở hen: theo mục MT-0043 trong sổ mâu thuẫn (không chỉ định bắt buộc thì tránh)."
+ ]
+}
