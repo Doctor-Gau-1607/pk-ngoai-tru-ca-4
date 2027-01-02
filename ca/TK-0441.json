@@ -1,0 +1,630 @@
+{
+ "ma_ca": "TK-0441",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_dau_dau_lam_dung_thuoc",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Đau đầu do lạm dụng thuốc giảm đau",
+  "chan_doan_phai_loai_tru": [
+   "Migraine mạn",
+   "U não"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Buôn bán nhỏ (bán hàng xén ở góc chợ xã)",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng (thuốc gói không nhãn mua ở quầy đầu chợ)",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát"
+ },
+ "benh_nhan": {
+  "ten": "Lại Thị Xoan",
+  "tuoi": 81,
+  "gioi": "Nữ",
+  "nghe": "Bán hàng xén ở góc chợ xã",
+  "can_nang": 44,
+  "chieu_cao": 148,
+  "xung_ho": "Bác sĩ gọi người bệnh là 'bà'. Bà xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ', gọi con gái là 'con Liên'. Chị Liên xưng 'em', gọi bà là 'mẹ em'.",
+  "tinh_cach": "Tự lập, tằn tiện, nói ngắn, hay cười xòa cho qua; mê sạp hàng và sợ con bắt nghỉ chợ. Tỉnh táo, nghe được, đọc chữ chậm. Sợ lấy máu và sợ tốn tiền của con.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi 'bà đau nhiều không' thì đáp 'xoàng, già ai chẳng nhức đầu'. Chỉ lộ mức độ thật khi hỏi bằng việc làm (sáng dậy thế nào, có hôm nào không dọn hàng được, một tháng mấy ngày không đau, một ngày mấy gói).",
+  "nguoi_nha": "con gái",
+  "ten_nguoi_nha": "Liên",
+  "ngoai_hinh": {
+   "da": "#b98a63",
+   "toc": "#e3e3e3",
+   "kieuToc": "bui",
+   "ao": "#4f5d75",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#c9966c",
+    "toc": "#2a211c",
+    "kieuToc": "dai",
+    "ao": "#a4574d",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Xin khám sức khỏe tổng quát; con gái nói mấy hôm trời rét bà kêu nặng đầu",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Khám ngoại trú",
+   "tiep_don": "Bà 81 tuổi, bán hàng xén ở chợ xã, con gái đưa đến xin khám tổng quát; mấy hôm trời rét bà kêu nặng đầu. Sinh hiệu lúc tiếp đón: HA 152/86 mmHg, mạch 78 l/p, nhiệt độ 36,6 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Bà Xoan bị đưa thẳng cấp cứu vì 'cụ 81 tuổi nhức đầu, huyết áp cao'. Huyết áp 152/86 mmHg còn xa ngưỡng cơn tăng huyết áp ≥ 180/120 (ICHD-3 mục 10.3.2), không có thiếu sót thần kinh hay đau đột ngột. Bà mất buổi chợ, con tốn tiền, còn gói thuốc trong túi vẫn không ai hỏi đến nên mai bà lại uống.",
+    "nhap_vien": "Bà nằm viện để 'theo dõi và cai thuốc'. Với lạm dụng thuốc giảm đau không phức tạp, cai đột ngột ngoại trú thường hiệu quả (EAN 2020 PICO 5), còn người từ 65 tuổi nằm viện có nguy cơ sảng (NICE CG103 mục 1.2.1). Bà đã không chịu thử máu thì dễ xin về giữa chừng và không quay lại.",
+    "chuyen_tuyen": "Bà được chuyển tuyến tỉnh để chụp não dù khám thần kinh, đáy mắt bình thường và không có cờ đỏ (SNNOOP10 2019). Bà ngại tốn kém nên bỏ về, không được tư vấn ngưng gói, lịch tái khám đứt; đau đầu hằng ngày tiếp diễn, dạ dày và thận tiếp tục chịu thuốc không rõ loại (AGS Beers 2023 Bảng 2)."
+   },
+   "loi_mo": "Bác sĩ khám tổng quát cho tôi một cái. Trời rét nặng đầu tí thôi, mà con Liên cứ lôi đi. Khám qua là được, đừng bày vẽ tốn tiền.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "152/86",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Con gái đưa đi khám. Mười ngày nay gió mùa rét đậm, bà kêu nặng đầu, mỏi gáy nên con giục đi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám; đợt lạnh là mốc nặng lên"
+    },
+    {
+     "id": "kieu_dau",
+     "noi_dung": "Đau hai bên, từ trán, thái dương lan ra gáy, nặng như đội nón chật, âm ỉ, không giật theo mạch. Vẫn đi lại, dọn hàng được, đi lại không làm đau thêm. Không buồn nôn, không sợ ánh sáng, không sợ tiếng ồn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kiểu căng thẳng, không có đặc điểm migraine"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Nhức đầu kiểu này có từ hồi ngoài năm mươi, trước chỉ vài hôm một tháng khi mất ngủ hay gánh hàng nặng, nằm nghỉ là đỡ. Chưa bao giờ có cơn đau một bên giật từng nhịp kèm nôn, phải chui vào chỗ tối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau đầu có từ trước; không có tiền sử migraine"
+    },
+    {
+     "id": "muc_do",
+     "noi_dung": "Thật ra khoảng 6 tháng nay gần như ngày nào cũng nặng đầu, cả tháng chỉ được dăm hôm không đau. Sáng dậy chưa uống gói thì không mở hàng nổi. Đợt rét này có hai hôm phải nằm, con dọn hàng thay.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Đau ≥ 15 ngày/tháng, ảnh hưởng chức năng",
+     "dieu_kien_lo": "Hỏi bằng việc làm hoặc đếm ngày: sáng ngủ dậy thế nào, một tháng mấy ngày không đau, có hôm nào không dọn hàng được. Hỏi 'đau nhiều không' thì chỉ đáp 'xoàng thôi'."
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống 'thuốc gói' mua ở quầy đầu chợ: mỗi gói 4 viên đủ màu đã bóc vỏ, không ghi tên. Hơn một năm trước còn mua khi đau; khoảng 8 tháng nay ngày 1–2 gói, không hôm nào bỏ; mười ngày rét vừa rồi ngày 3 gói. Bà bảo đó không phải 'thuốc', chỉ là 'gói nhức đầu, đau xương'.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Số ngày dùng khoảng 30 ngày/tháng, trên 3 tháng",
+     "dieu_kien_lo": "Hỏi có uống thuốc gì cho đỡ đầu, đỡ khớp; thuốc mua lẻ, thuốc gói; ngày mấy lần, tuần mấy ngày. Câu 'bà có đang uống thuốc gì của bác sĩ không' thì đáp 'không'."
+    },
+    {
+     "id": "goi_thuoc",
+     "noi_dung": "Chị Liên lấy trong túi áo mẹ ra hai gói còn lại: giấy gói trơn, mỗi gói một viên dài trắng, một viên vàng, một viên hồng, một viên nang; không vỉ, không nhãn. Chị đã hỏi, người bán chỉ nói 'nhức đầu với khớp' và không cho biết tên. Chị bảo: 'Sáng nào em cũng thấy mẹ xé gói'.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Không xác định được thành phần (ICHD-3 8.2.7)",
+     "dieu_kien_lo": "Đề nghị đem gói thuốc ra xem, hoặc hỏi con gái về thuốc mẹ đang uống."
+    },
+    {
+     "id": "dau_goi",
+     "noi_dung": "Lúc đầu mua gói vì hai gối đau khi ngồi chợ lâu rồi đứng dậy; gối kêu lục khục, không sưng nóng đỏ; trời rét đau hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau khớp gối là lý do bắt đầu dùng thuốc: nguyên nhân nền"
+    },
+    {
+     "id": "khong_do",
+     "noi_dung": "Không có cơn đau đột ngột dữ dội. Không yếu tê tay chân, không méo miệng, nói khó, không co giật, không nôn vọt. Ho, rặn không làm đau hơn; nằm xuống không đau hơn. Không sốt, không sụt cân, chưa bị ung thư bao giờ. Con gái không thấy mẹ lẫn hay đổi tính.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không cờ đỏ gợi ý u não"
+    },
+    {
+     "id": "khong_gca",
+     "noi_dung": "Nhai cơm, nhai trầu không mỏi hàm; chải đầu không đau da đầu; chưa lần nào mắt tối sầm hay nhìn một thành hai. Giơ tay chải đầu, mặc áo được, sáng dậy không cứng vai, hông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý viêm động mạch tế bào khổng lồ"
+    },
+    {
+     "id": "khong_nga",
+     "noi_dung": "Mấy tháng nay không té, không đụng đầu (chị Liên cũng xác nhận). Không được bác sĩ nào cho thuốc loãng máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ít khả năng tụ máu dưới màng cứng; thuốc trong gói vẫn không rõ"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Mắt nhìn xa mờ vài năm nay, không đổi. Không đau nhức mắt, không đỏ mắt, không thấy quầng xanh đỏ quanh đèn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không gợi ý glôcôm góc đóng cấp"
+    },
+    {
+     "id": "than",
+     "noi_dung": "Trời rét đắp chăn bông, ủ chai nước nóng. Không đốt than, không để bếp than trong buồng đóng kín.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại đau đầu do khí CO mùa lạnh"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ngủ chập chờn, 3 giờ đã dậy sắp hàng. Không uống thuốc ngủ; uống gói vào không buồn ngủ; quên gói thì chỉ nhức đầu thêm, không run, không vã mồ hôi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chưa thấy dấu hiệu gói có thuốc an thần (không chắc chắn)"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Không đau bụng trên, không đi cầu phân đen, không phù, đi tiểu như mọi khi. Không mệt lả hay choáng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chưa có dấu tai biến do NSAID hay suy thượng thận"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ăn trầu, ngày vài chén nước chè xanh, không rượu, không thuốc lá. Ở cùng con gái út là chị Liên, vẫn tự đi chợ bán hàng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bối cảnh sống, còn tự lập"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Bà muốn bác sĩ khám 'tổng quát cả người' rồi nói một câu bà còn khỏe, để con cái thôi bắt nghỉ chợ. Bà sợ xét nghiệm ra bệnh gì thì con dẹp sạp.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật đến khám",
+     "dieu_kien_lo": "Hỏi bà mong gì ở buổi khám hôm nay, điều gì làm bà lo nhất, hoặc vì sao bà ngại xét nghiệm."
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi bác sĩ bàn lấy máu, thử nước tiểu hay chụp đầu, bà xua tay: 'Tôi khám thôi. Già rồi lấy máu là hao, lại tốn tiền con. Có ngã đâu mà chụp.' Giải thích thì bà nghe, nhắc lại đúng ý, nhưng vẫn không chịu hôm nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm, còn đủ hiểu để quyết định"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Ăn vẫn được, vẫn thích ra chợ nói chuyện, không buồn chán, không nghĩ chuyện chết. Chỉ lo phải nghỉ sạp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không thấy bệnh tâm thần nặng kèm: hợp cai bằng tư vấn"
+    },
+    {
+     "id": "hang_xom",
+     "noi_dung": "Bà bán rau sạp bên uống gói ấy mấy năm 'vẫn khỏe'. Bà nghĩ nhức đầu là do trở trời, tăng áp huyết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dữ kiện gây nhiễu"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, gầy (44 kg, cao 1,48 m). Da niêm hồng, không vàng da, không phù. Mặt không tròn, không đỏ, không rạn da tím, không bầm da tự nhiên.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Sau nghỉ 5 phút: tay phải 148/84, tay trái 146/82 mmHg.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 146/84, đứng 3 phút 136/80 mmHg, mạch 78 rồi 84 l/p, không choáng.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Động mạch thái dương hai bên đập rõ, mềm, ấn không đau, không nổi cục. Da đầu không có điểm đau. Khớp thái dương hàm không đau. Không hạch cổ, tuyến giáp không to. Cổ mềm.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Glasgow 15, định hướng đúng. Dây thần kinh sọ bình thường. Sức cơ 5/5, cảm giác đều hai bên, phản xạ gân xương cân đối, Babinski âm tính hai bên. Không dấu màng não, không thất điều.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Soi được hai mắt qua đục thủy tinh thể nhẹ: gai thị bờ rõ, không phù gai, không xuất huyết, không xuất tiết.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ, giác mạc trong, đồng tử đều 3 mm, phản xạ ánh sáng tốt. Đục thủy tinh thể nhẹ hai mắt; thị lực giảm nhẹ hai bên, như bà kể là đã nhiều năm.",
+     "k": 0
+    },
+    "nhan_ap": {
+     "a": "Ước lượng bằng ngón tay: nhãn cầu hai bên mềm như nhau, không căng cứng.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cơ vai gáy hai bên hơi căng, ấn tức nhẹ. Cột sống cổ quay, cúi được; khớp vai vận động hết tầm. Hai gối lạo xạo khi gấp duỗi, không sưng, không nóng đỏ, không tràn dịch.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi chậm nhẹ vì đau gối, không loạng choạng, quay người vững.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT = 0 điểm: tỉnh táo, trả lời đúng tuổi, ngày sinh, nơi đang ở; kể được các tháng ngược.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 nghe rõ, nhịp đều."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran. Nhịp thở 18.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên. Nhịp thở 18 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Nghe hai đáy phổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, thượng vị không đau, gan lách không to.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, mạch mu chân rõ hai bên.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Bà không cho lấy máu: 'Khám thôi, không lấy máu'. Không có kết quả.",
+     "n": "Người 81 tuổi dùng thuốc gói không rõ thành phần hằng ngày: cần creatinin, eGFR vì NSAID có thể gây tổn thương thận (AGS Beers 2023 Bảng 2, 6). Giải thích, mời lại ở lần tái khám."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu; không có kết quả.",
+     "n": "Tìm thiếu máu do chảy máu dạ dày ruột nếu trong gói có NSAID (AGS Beers 2023 Bảng 2: nguy cơ cao ở người trên 75 tuổi)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu; không có kết quả.",
+     "n": "Gói có thể chứa paracetamol, uống nhiều ngày và phối hợp nhiều chế phẩm có thể gây độc gan (QĐ 3610/2015, Ngộ độc paracetamol mục 2)."
+    },
+    "mau_lang": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu; không có kết quả.",
+     "n": "Đau đầu dai dẳng mới xuất hiện ở người trên 60 tuổi phải nghĩ tới viêm động mạch tế bào khổng lồ (ICHD-3 mục 6.4.1); đau của bà có từ lâu, không triệu chứng kèm nên chưa buộc phải làm hôm nay."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu; không có kết quả.",
+     "n": "Cùng mục đích với máu lắng (ICHD-3 mục 6.4.1); làm một trong hai khi bà đồng ý."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu; không có kết quả.",
+     "n": "Không cần để chẩn đoán đau đầu; có thể làm kèm nếu bà đồng ý lấy máu."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Bà rụt tay: 'Chích ngón tay cũng là lấy máu'. Không có kết quả.",
+     "n": "Ít xâm lấn; không bắt buộc cho câu hỏi hôm nay."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu; không có kết quả.",
+     "n": "Kèm creatinin nếu bà đồng ý."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bà lắc đầu: 'Không thử gì hết, bác sĩ khám thôi'. Không có kết quả.",
+     "n": "Không phải lấy máu, đáng mời làm để tìm protein niệu; bà vẫn có quyền từ chối (Luật KBCB 2023 Điều 13 khoản 1)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bà từ chối, không có kết quả.",
+     "n": "Như que thử nước tiểu."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Bà không chịu đo: 'Tim tôi có sao đâu'. Không có kết quả.",
+     "n": "Không cần để chẩn đoán đau đầu; tim đều, không triệu chứng tim."
+    },
+    "cortisol_sang": {
+     "v": "a",
+     "r": "Bà từ chối, không có kết quả.",
+     "n": "Cần khi có dấu Cushing (ESE/ES 2024 R 2.10: coi như đã suy thượng thận do thuốc) hoặc mệt lả, choáng, nôn sau ngưng gói; hiện không có. Nếu xuất hiện thì phải thuyết phục làm."
+    },
+    "paracetamol_mau": {
+     "v": "n",
+     "r": "Bà từ chối, không có kết quả.",
+     "n": "Không có ý định quá liều hay dấu ngộ độc cấp; kết quả không thay đổi xử trí hôm nay."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Bà từ chối: 'Có ngã đâu mà chụp'. Không có kết quả.",
+     "n": "Chưa có chỉ định: khám thần kinh, đáy mắt bình thường, kiểu đau không đổi, khởi phát từ ngoài 50 tuổi, trong khi cờ 'tuổi' của SNNOOP10 là đau đầu khởi phát sau 65 (TL-0476, mục Older age). Khi có cờ đỏ phải giải thích, thuyết phục và chuyển chụp."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "Bà từ chối, không có kết quả.",
+     "n": "Như CT sọ não: chưa có cờ đỏ (SNNOOP10 2019)."
+    },
+    "sa_dm_thai_duong": {
+     "v": "n",
+     "r": "Bà từ chối, không có kết quả.",
+     "n": "Không có dấu hiệu gợi ý viêm động mạch thái dương (ICHD-3 mục 6.4.1)."
+    },
+    "xq_khop": {
+     "v": "n",
+     "r": "Bà từ chối: 'Gối đau thì tôi biết rồi'.",
+     "n": "Không thay đổi xử trí đau gối hôm nay."
+    },
+    "xq_cot_song_co": {
+     "v": "n",
+     "r": "Bà từ chối chụp.",
+     "n": "Cơ vai gáy căng, không dấu thần kinh: không giúp cho quyết định hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau đầu do lạm dụng thuốc giảm đau (thuốc gói nhiều loại không xác định được thành phần), trên nền đau đầu kiểu căng thẳng",
+     "ok": 1,
+     "n": "Đau đầu ≥ 15 ngày/tháng ở người có đau đầu từ trước, uống thuốc cắt đau gần 30 ngày/tháng khoảng 8 tháng (trước khi đau thành hằng ngày), không rõ tên thuốc (ICHD-3 mục 8.2, 8.2.7)."
+    },
+    {
+     "t": "Migraine mạn",
+     "n": "Không có ≥ 5 cơn migraine trong đời, không có ≥ 8 ngày/tháng mang đặc điểm migraine (ICHD-3 mục 1.3): đau hai bên, đè ép, không nôn, không sợ sáng, đi lại không làm nặng."
+    },
+    {
+     "t": "U não",
+     "n": "Không thiếu sót thần kinh, không co giật, không phù gai thị, không đổi kiểu đau, không tiền sử ung thư, không sụt cân (SNNOOP10; ICHD-3 mục 7.4.1). Không đỡ sau cai thì mở lại chẩn đoán."
+    },
+    {
+     "t": "Đau đầu kiểu căng thẳng mạn đơn thuần",
+     "n": "Có nền căng thẳng nhưng tần suất tăng đi đôi với việc uống gói hằng ngày; ICHD-3 mục 2.3 yêu cầu ghi cả hai khi khó phân định, không được bỏ phần lạm dụng thuốc."
+    },
+    {
+     "t": "Viêm động mạch tế bào khổng lồ",
+     "n": "Không đau hàm khi nhai, không đau da đầu, không rối loạn thị giác, động mạch thái dương bình thường (ICHD-3 mục 6.4.1)."
+    },
+    {
+     "t": "Tụ máu dưới màng cứng mạn",
+     "n": "Không té, không đụng đầu, không thuốc chống đông được kê, khám thần kinh bình thường; con gái xác nhận không lẫn."
+    },
+    {
+     "t": "Đau đầu do tăng huyết áp",
+     "n": "HA 146–152/82–86 mmHg, dưới ngưỡng cơn tăng HA gây đau đầu ≥ 180 và/hoặc 120 mmHg (ICHD-3 mục 10.3.2)."
+    },
+    {
+     "t": "Glôcôm góc đóng cấp",
+     "n": "Không đau mắt, mắt không đỏ, đồng tử phản xạ tốt, nhãn cầu không căng (ICHD-3 mục 11.3.1 đòi hỏi tăng nhãn áp)."
+    },
+    {
+     "t": "Đau đầu do ngộ độc khí CO khi sưởi mùa lạnh",
+     "n": "Không đốt than trong buồng kín (ICHD-3 mục 8.1.3 đòi hỏi có phơi nhiễm)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích cho bà (và con gái nếu bà đồng ý): chính việc uống gói hằng ngày đang nuôi cơn nhức đầu; bớt thuốc thì đa số đỡ",
+     "v": "c",
+     "n": "EAN 2020 PICO 3: chỉ cần tư vấn là cách khởi đầu phù hợp cho người lạm dụng thuốc giảm đau đơn giản, không bệnh tâm thần nặng kèm; bác sĩ đa khoa làm được. ICHD-3 mục 8.2: đa số đỡ sau khi ngưng thuốc lạm dụng, lời khuyên đơn giản là phần thiết yếu."
+    },
+    {
+     "t": "Ngưng hẳn thuốc gói từ hôm nay (cai ngoại trú), báo trước đau có thể nặng hơn trong 2–10 ngày đầu",
+     "v": "c",
+     "n": "EAN 2020 Box 3: thuốc giảm đau đơn giản có thể ngưng đột ngột; PICO 6: triệu chứng cai thường 2–10 ngày. Nếu phát hiện gói có opioid, barbiturat, thuốc an thần thì phải giảm dần và chuyển chuyên khoa (EAN PICO 3, Box 3)."
+    },
+    {
+     "t": "Giữ gói thuốc, ghi mô tả vào hồ sơ, nhờ con gái hỏi quầy thuốc tên từng viên; ghi 'chưa xác định được thành phần'",
+     "v": "c",
+     "n": "ICHD-3 mục 8.2.7: khi không xác định được tên, lượng thuốc thì mã theo lạm dụng nhiều nhóm thuốc không xác định; không chờ nhật ký mà trì hoãn cai."
+    },
+    {
+     "t": "Thuốc cứu cánh: paracetamol đơn chất 500 mg khi đau nhiều, tối đa 2 g/ngày, không quá 3 ngày trong tuần đầu, sau đó không quá 2 ngày mỗi tuần; không uống thêm gói nào",
+     "v": "c",
+     "n": "EAN 2020 PICO 6: được dùng thuốc cắt triệu chứng khi cai, tối đa 3 ngày tuần đầu. IHS 2024 (dùng cho migraine, áp dụng tương tự) câu 12: 2–3 ngày/tuần, < 10 ngày/tháng. QĐ 361/2014: Phụ lục thuốc giảm đau 3.1 ghi không quá 4 g/ngày, Phụ lục NSAID ghi người cao tuổi, gầy yếu dùng < 3 g/ngày; chọn mức thận trọng."
+    },
+    {
+     "t": "Lịch đánh dấu ngày đau và ngày uống thuốc (tờ lịch treo tường, con gái giúp)",
+     "v": "c",
+     "n": "EAN 2020 PICO 7: theo dõi lượng thuốc dùng bằng nhật ký giấy có lẽ hiệu quả để phòng tái phát."
+    },
+    {
+     "t": "Giải thích vì sao nên xét nghiệm máu (thận, máu, gan, viêm), mời làm ít nhất creatinin và công thức máu; bà vẫn từ chối thì ghi hồ sơ, xin bà ký cam kết, hẹn hỏi lại",
+     "v": "c",
+     "n": "Luật Khám bệnh, chữa bệnh 2023 Điều 13 khoản 1: được từ chối, cam kết bằng văn bản sau khi được tư vấn; Điều 10 khoản 4: không bị ép buộc. Mẫu cam kết cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đau gối: gel diclofenac bôi tại khớp 2–3 lần/ngày, tập cơ đùi vừa sức, bớt ngồi xổm lâu",
+     "v": "c",
+     "n": "QĐ 361/2014, Thoái hóa khớp gối: thuốc bôi tại khớp đau 2–3 lần/ngày; NICE NG226 1.4.2: NSAID bôi cho thoái hóa khớp gối; AHA/ACC 2025 Bảng 11: ưu tiên NSAID bôi thay đường toàn thân. Không xử lý gối thì bà dễ uống gói lại."
+    },
+    {
+     "t": "Đo lại huyết áp ở trạm hoặc ở nhà sau khi ngưng gói; hôm nay chưa kê thuốc hạ áp",
+     "v": "c",
+     "n": "NSAID (có thể có trong gói) làm tăng huyết áp (AHA/ACC 2025 Bảng 11). Đo lại đúng quy trình: ít nhất 2 lần cách 1–2 phút (QĐ 5904/2019 Phụ lục 1.1 mục 6), lúc hết đau và đã ngưng gói, rồi mới kết luận."
+    },
+    {
+     "t": "Dặn dấu hiệu phải đi cấp cứu hoặc khám ngay, gồm cả mệt lả, choáng, nôn sau khi ngưng gói",
+     "v": "c",
+     "n": "SNNOOP10 (đau đột ngột, thiếu sót thần kinh, sốt, đổi kiểu đau). Gói không rõ có corticoid hay không; glucocorticoid dùng kéo dài phải giảm dần và có thể gây suy thượng thận (ESE/ES 2024 R 2.2, R 2.10)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần, đánh giá kết quả ở 2 tháng, rồi mỗi 2 tháng trong năm đầu (kèm gọi điện)",
+     "v": "c",
+     "n": "EAN 2020 PICO 7: phần lớn tái phát trong năm đầu, theo dõi sát (2 tháng một lần, kể cả điện thoại) cho tỷ lệ tái phát thấp; PICO 3: kết quả cai đánh giá ở 2 tháng. Mốc 2 tuần chọn theo thời gian hội chứng cai 2–10 ngày (PICO 6)."
+    },
+    {
+     "t": "Chưa khởi thuốc dự phòng hôm nay, xem lại sau 2 tháng theo lịch đánh dấu (hoặc khởi song song với cai nếu có chỉ định dự phòng và có thuốc hợp tuổi)",
+     "v": "c",
+     "n": "Hai cách đều chấp nhận: EAN 2020 Box 3, PICO 5 (tư vấn, cai trước; chưa rõ nên thêm sớm hay muộn); IHS 2024 dự phòng migraine Bảng 2 câu 16 (ở người migraine, khởi song song hoặc sau cai). Bà không có migraine; thuốc dự phòng cho đau đầu căng thẳng ở người cao tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê amitriptylin để dự phòng đau đầu và giúp ngủ",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: tránh thuốc chống trầm cảm kháng cholinergic mạnh (gồm amitriptylin) ở người cao tuổi."
+    },
+    {
+     "t": "Kê NSAID uống hằng ngày (diclofenac, meloxicam, naproxen) cho đầu và gối",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: tránh dùng NSAID kéo dài, nhất là trên 75 tuổi; chưa biết chức năng thận (Bảng 6: CrCl < 30 thì tránh). QĐ 361/2014 Phụ lục NSAID: tránh NSAID nếu có thể."
+    },
+    {
+     "t": "Kê thuốc ngủ nhóm benzodiazepin",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: tránh benzodiazepin ở người cao tuổi (té ngã, sảng, lệ thuộc)."
+    },
+    {
+     "t": "Đổi sang thuốc giảm đau phối hợp có codein, tramadol hoặc caffein để uống mỗi ngày",
+     "v": "w",
+     "n": "ICHD-3, IHS 2018, mục 8.2.4, 8.2.5: opioid, thuốc phối hợp gây lạm dụng từ ≥ 10 ngày/tháng; chỉ thay thuốc lạm dụng này bằng thuốc lạm dụng khác."
+    },
+    {
+     "t": "Cho đợt prednisolon 'bắc cầu' cai thuốc",
+     "v": "w",
+     "n": "EAN 2020 PICO 6: prednison uống không hơn giả dược; người 81 tuổi, gói có thể đã có corticoid."
+    },
+    {
+     "t": "Truyền dịch, tiêm 'thuốc bổ não' theo yêu cầu",
+     "v": "w",
+     "n": "Không có chỉ định trong tài liệu đã tải; trong nghiên cứu cai thuốc mà EAN 2020 PICO 6 dẫn, bù dịch chỉ là nhóm giả dược."
+    },
+    {
+     "t": "Nói với bà và con là 'khỏe, không bệnh gì' để bà yên tâm, không bàn đến thuốc gói",
+     "v": "w",
+     "n": "Bỏ sót nguyên nhân: ngưng thuốc lạm dụng là biện pháp hiệu quả để trở lại đau đầu từng cơn (EAN 2020 PICO 5)."
+    },
+    {
+     "t": "Không đồng ý khám tiếp hoặc dọa 'không xét nghiệm thì không chữa'",
+     "v": "w",
+     "n": "Luật KBCB 2023 Điều 10 khoản 4, Điều 13: người bệnh không bị ép buộc; vẫn phải làm phương án dựa trên lâm sàng và theo dõi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau đầu do lạm dụng thuốc, nhiều loại không xác định được thành phần (ICHD-3 8.2.7), do uống 'thuốc gói' hằng ngày khoảng 8 tháng",
+     "Đau đầu nền kiểu căng thẳng (từng cơn trước đây, nay hằng ngày)",
+     "Không có cờ đỏ; đã xét loại migraine mạn, u não, viêm động mạch tế bào khổng lồ, tụ máu dưới màng cứng, glôcôm, tăng huyết áp cấp, ngộ độc CO",
+     "Vấn đề kèm: đau khớp gối nghĩ do thoái hóa (chưa chụp); huyết áp 146–152/82–86 mmHg cần đo lại",
+     "Từ chối xét nghiệm, đã tư vấn và ghi hồ sơ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: kiểu đau và tuổi khởi phát → đếm ngày đau mỗi tháng → đếm ngày uống thuốc và số gói → xem tận mắt gói thuốc → sàng cờ đỏ → điều bà lo. Bà giảm nhẹ nên hỏi bằng việc làm: sáng dậy ra sao, mấy hôm không dọn hàng được, ngày mấy gói.",
+     "Đủ tiêu chuẩn ICHD-3, IHS 2018, mục 8.2: đau ≥ 15 ngày/tháng trên nền đau đầu có sẵn; dùng thuốc cắt đau đều đặn > 3 tháng; không chẩn đoán nào khác giải thích tốt hơn.",
+     "Vì sao mã 8.2.7: giảm đau đơn thuần tính lạm dụng từ ≥ 15 ngày/tháng, thuốc phối hợp từ ≥ 10 ngày/tháng (ICHD-3, IHS 2018, mục 8.2.3, 8.2.5); bà uống khoảng 30 ngày/tháng nên vượt mọi ngưỡng, nhưng không biết trong gói có gì.",
+     "Không phải migraine mạn: tiêu chuẩn 1.3 đòi ≥ 5 cơn migraine trong đời và ≥ 8 ngày/tháng có đặc điểm migraine (ICHD-3, IHS 2018, mục 1.3); bà không có cả hai.",
+     "Không nghĩ u não: đau không đổi kiểu, không thiếu sót thần kinh, không co giật, đáy mắt bình thường. Người có u não hiếm khi chỉ đau đầu đơn độc (2–16%), thiếu sót thần kinh và co giật hay gặp (ICHD-3, IHS 2018, mục 7.4.1).",
+     "Bà 81 tuổi vẫn phải sàng kỹ: đau đầu khởi phát sau 65 tuổi là cờ đỏ (SNNOOP10 2019); đau dai dẳng mới xuất hiện sau 60 tuổi phải nghĩ tới viêm động mạch tế bào khổng lồ (ICHD-3, IHS 2018, mục 6.4.1). Ở bà, đau có từ ngoài 50; uống gói hằng ngày trước (8 tháng), rồi đau mới thành hằng ngày (6 tháng); không có triệu chứng kèm.",
+     "Đợt rét là yếu tố làm nặng (đau gối, vai gáy nên uống thêm gói), không phải nguyên nhân gốc. Huyết áp hơi cao và lời 'trở trời' là dữ kiện gây nhiễu.",
+     "Dừng lại kiểm tra chẩn đoán: đau tiến triển hay đổi kiểu là cờ đỏ (SNNOOP10 2019); ở bà tần suất tăng song song với số gói còn tính chất đau không đổi. Nếu sau khoảng 2 tháng không uống gói mà đau không giảm, chẩn đoán lạm dụng thuốc có thể không đúng (ICHD-3, IHS 2018, mục 1.3, chú thích về người không đỡ sau cai); phải khám lại từ đầu, xét nghiệm và chụp não."
+    ],
+    "phan_tich_xu_tri": [
+     "Cai ngoại trú bằng tư vấn: EAN 2020 Box 3 cho phép quản lý ở phòng khám với MOH không phức tạp. Tư vấn đơn thuần được khuyến cáo cho lạm dụng thuốc giảm đau đơn giản (PICO 3); gói chưa rõ thành phần nên đây là giả định có điều kiện: bà 81 tuổi, hẹn sớm 2 tuần; chuyển chuyên khoa đau đầu/thần kinh nếu gói có opioid hoặc an thần, không ngưng được, tái phát nhiều lần (EAN PICO 3).",
+     "Thuốc cứu cánh: EAN gợi ý dùng nhóm khác thuốc đang lạm dụng (PICO 6); ở đây không biết nhóm nào, không có chỉ định triptan, NSAID uống bất lợi ở tuổi này (AGS Beers 2023), nên chọn paracetamol đơn chất có trần liều và trần số ngày. Vì gói có thể đã chứa paracetamol, phải ngưng hẳn gói trước khi uống.",
+     "Từ chối xét nghiệm không dừng điều trị: nói đúng lợi ích của từng xét nghiệm, đề nghị mức tối thiểu, ghi hồ sơ và cam kết (Luật KBCB 2023 Điều 13 khoản 1). Phương án B: khám thần kinh – đáy mắt, đo HA nhiều lần, lịch đau đầu, hẹn sớm, ngưỡng cờ đỏ rõ; tránh mọi thuốc cần biết chức năng thận.",
+     "Corticoid trộn trong gói: bà không có dấu Cushing nhưng không loại trừ được. Nếu phát hiện dấu Cushing hoặc tên corticoid trong gói thì không ngưng đột ngột phần đó mà giảm dần, đánh giá trục thượng thận (ESE/ES 2024 R 2.2, R 2.10).",
+     "Gắn với điều bà muốn: 'còn bán hàng được' thì phải hết uống gói. Hứa đúng mức: hôm nay khám chưa thấy dấu hiệu nguy hiểm ở não, nhưng chưa thử máu nên chưa biết thận, dạ dày ra sao.",
+     "Người ≥ 75 tuổi: tài liệu đã tải không có khuyến cáo MOH riêng cho tuổi này; áp dụng nguyên tắc chung kèm thận trọng thuốc theo AGS Beers 2023.",
+     "Phòng tái phát: xử lý đau gối, giấc ngủ, nguồn bán gói; lịch đánh dấu; hẹn định kỳ trong năm đầu (EAN 2020 PICO 7)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (đơn chất)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần, cách ít nhất 6 giờ, tối đa 4 viên (2 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi đau nhiều",
+      "so_ngay": "Kê 20 viên; tuần đầu không quá 3 ngày, sau đó không quá 2 ngày/tuần; xem lại sau 2 tuần",
+      "ghi_chu": "Không uống cùng gói nào hay thuốc cảm khác có paracetamol (QĐ 3610/2015). Trần 2 g chọn thấp hơn mốc < 3 g/ngày cho người cao tuổi (QĐ 361/2014 Phụ lục NSAID) và mốc 4 g (QĐ 361 Phụ lục giảm đau 3.1). Số ngày: EAN 2020 PICO 6; IHS 2024 câu 12."
+     },
+     {
+      "thuoc": "Diclofenac gel bôi ngoài da",
+      "ham_luong": "Gel (nồng độ theo chế phẩm; QĐ 361/2014 không ghi)",
+      "lieu": "Bôi một lớp mỏng tại gối đau, 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sáng, tối (thêm trưa nếu đau)",
+      "so_ngay": "2 tuần rồi đánh giá lại",
+      "ghi_chu": "QĐ 361/2014 Thoái hóa khớp gối (thuốc bôi ngoài da); NICE NG226 1.4.2. Rửa tay sau bôi, không bôi lên da trầy xước (lời dặn thực hành, không có trong tài liệu đã tải)."
+     }
+    ],
+    "dan_do": [
+     "Bỏ hẳn thuốc gói, đưa hết gói còn lại cho con giữ để mang đi hỏi tên; không mua gói khác.",
+     "Vài ngày đầu đầu có thể nhức hơn, khó ngủ, bứt rứt, buồn nôn, thường qua trong 2–10 ngày (EAN 2020 PICO 6).",
+     "Đau nhiều: 1 viên paracetamol 500 mg, ngày không quá 4 viên; tuần đầu không quá 3 ngày, sau đó không quá 2 ngày mỗi tuần (EAN 2020 PICO 6; IHS 2024 câu 12).",
+     "Mỗi ngày đánh dấu lên lịch: có đau không, có uống thuốc không. Mang tờ lịch khi tái khám (EAN 2020 PICO 7).",
+     "Đi cấp cứu ngay nếu đau đầu đột ngột dữ dội, yếu tê nửa người, méo miệng, nói khó, lẫn, ngủ li bì, co giật, mất hoặc mờ mắt đột ngột, sốt kèm cứng cổ, đau sau khi ngã đụng đầu (SNNOOP10 2019).",
+     "Đi khám ngay nếu mệt lả, choáng, nôn, bỏ ăn sau khi ngưng gói, đi cầu phân đen, đau bụng trên, tiểu rất ít, đau hàm khi nhai, đau da đầu (ESE/ES 2024 R 2.10; ICHD-3 mục 6.4.1).",
+     "Đo huyết áp ở trạm hoặc ở nhà vài lần trong 2 tuần, mỗi lần đo 2 lượt cách 1–2 phút, ghi lại (QĐ 5904/2019 Phụ lục 1.1). Không đốt than sưởi trong buồng kín (ICHD-3, IHS 2018, mục 8.1.3).",
+     "Tái khám sau 2 tuần cùng con gái, qua giai đoạn cai 2–10 ngày (EAN 2020 PICO 6); lúc đó bàn lại việc thử máu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Hai tuần đầu bà bỏ gói, nhức nhiều khoảng năm ngày rồi dịu dần; sau 2 tháng chỉ còn 5–6 ngày đau mỗi tháng, bà vẫn đi chợ nhưng chưa chịu thử máu. Thấy đỡ, bà bỏ hẹn từ tháng thứ tư. Gió mùa đầu đông năm sau, gối đau lại, chị Liên đi làm xa, tờ lịch bỏ trống; bà quay lại quầy đầu chợ mua gói và hơn một tháng sau lại uống mỗi ngày. Lần khám khi tròn một năm phát hiện tái phát. Nguyên nhân nền chưa giải quyết: đau gối khi trời lạnh, gói thuốc mua dễ ngay cạnh sạp, không còn ai cùng theo dõi và hẹn định kỳ bị bỏ. Cần làm lại tư vấn, xử lý gối, hẹn gần hơn và cân nhắc chuyển chuyên khoa đau đầu vì đã tái lạm dụng (EAN 2020 PICO 3, PICO 7).",
+ "nhieu": [
+  "Trời rét, 'trở trời tăng áp huyết': HA chỉ hơi cao, không giải thích đau đầu gần như hằng ngày đã 6 tháng.",
+  "Bà hàng rau uống gói ấy 'vẫn khỏe': không phải bằng chứng an toàn.",
+  "Mắt mờ vài năm: đục thủy tinh thể nhẹ, không đổi, không liên quan.",
+  "Cơ vai gáy căng khi lạnh: đi kèm đau đầu kiểu căng thẳng, không phải đau đa cơ do thấp (giơ tay được, không cứng buổi sáng)."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng nặng: đổi câu hỏi cảm giác ('đau nhiều không') thành câu hỏi việc làm và đếm ngày, đếm gói; hỏi thêm người nhà khi bà cho phép.",
+  "Thuốc không rõ loại: xem tận mắt, ghi 'chưa xác định thành phần', tìm nguồn bán; nghĩ tới NSAID, paracetamol, caffein, an thần, corticoid trộn trong gói và dặn dấu hiệu theo từng khả năng.",
+  "Từ chối xét nghiệm: quyền của người bệnh; tư vấn, mời mức tối thiểu, ghi hồ sơ, cam kết, phương án B và hỏi lại lần sau.",
+  "Tái phát: cắt được thuốc chưa đủ; phải xử lý lý do người bệnh cần thuốc và giữ lịch theo dõi trong năm đầu."
+ ],
+ "diem_nho": [
+  "MOH: đau đầu ≥ 15 ngày/tháng trên nền đau đầu sẵn có, lạm dụng thuốc cắt đau > 3 tháng (ICHD-3 mục 8.2).",
+  "Ngưỡng ngày dùng: paracetamol, NSAID, aspirin ≥ 15 ngày/tháng; triptan, opioid, thuốc phối hợp ≥ 10 ngày/tháng; không xác định được thuốc: 8.2.7 (ICHD-3 mục 8.2).",
+  "Người già đau đầu: hỏi cờ đỏ, nhìn đáy mắt, sờ động mạch thái dương, hỏi té ngã, thuốc chống đông, sưởi than (SNNOOP10; ICHD-3 mục 6.4.1, 8.1.3).",
+  "Người ≥ 75 tuổi: tránh NSAID kéo dài và amitriptylin (AGS Beers 2023).",
+  "Người bệnh được từ chối xét nghiệm nhưng cam kết bằng văn bản sau tư vấn (Luật KBCB 2023 Điều 13 khoản 1)."
+ ],
+ "nguon": [
+  "International Headache Society – ICHD-3, Cephalalgia 2018 – TL-0480 – mục 1.3, 2.3, 6.4.1, 7.4.1, 8.1.3, 8.2 (8.2.3, 8.2.4, 8.2.5, 8.2.7), 10.3.2, 11.3.1",
+  "EAN guideline on medication-overuse headache 2020 – TL-0473 – PICO 2, 3, 5, 6, 7; Box 3",
+  "Do TP và cs. – SNNOOP10, Neurology 2019 – TL-0476",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2, Bảng 6",
+  "IHS 2024 – Acute pharmacological treatment of migraine – câu 12",
+  "IHS 2024 – Preventive pharmacological treatment of migraine – Bảng 2, câu 16",
+  "QĐ 361/QĐ-BYT 2014 – Bệnh cơ xương khớp – TL-0286 – Thoái hóa khớp gối; Phụ lục NSAID và thuốc giảm đau",
+  "NICE NG226 2022 – Osteoarthritis – TL-0365 – mục 1.4.2",
+  "AHA/ACC 2025 High Blood Pressure Guideline – TL-0297 – Bảng 11",
+  "QĐ 5904/QĐ-BYT 2019 – TL-0284 – Phần 1, Phụ lục 1.1 (quy trình đo huyết áp)",
+  "QĐ 3610/QĐ-BYT 2015 – Chống độc – TL-0035 – Ngộ độc paracetamol",
+  "ESE/Endocrine Society 2024 – Glucocorticoid-induced adrenal insufficiency – TL-0063 – R 2.2, R 2.10",
+  "Luật Khám bệnh, chữa bệnh 2023 (15/2023/QH15) – TL-0007 – Điều 10, 13",
+  "NICE CG103 – Delirium – TL-0108 – mục 1.2.1"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 02/01/2027 (TK-0441). Đọc bản chữ: TL-0480 (mục đã nêu), TL-0473, TL-0476, TL-0022, TL-0286, TL-0365, TL-0297 Bảng 11, TL-0007 Điều 10, 13, TL-0063, TL-0035, TL-0108, IHS 2024 cấp tính.",
+  "Thiếu trong tài liệu đã tải: khuyến cáo MOH riêng cho người ≥ 75 tuổi; thuốc dự phòng cho đau đầu căng thẳng ở người cao tuổi; xử trí thuốc gói trộn không rõ thành phần; mẫu cam kết từ chối xét nghiệm; nồng độ diclofenac gel. Gói có thể trộn corticoid: chưa loại trừ được. Trần 2 g paracetamol, mốc tái khám 2 tuần là lựa chọn thiết kế thận trọng.",
+  "Thời điểm khởi dự phòng khi có MOH: theo mục TK-0447 trong sổ mâu thuẫn (một mục c gồm cả hai cách)."
+ ]
+}
