@@ -1,7 +1,7 @@
 {
  "ma_ca": "TT-0312",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": 1,
+ "phien_ban_ca": 2,
  "benh": "TT_nghien_thuoc_la_thieu_mau",
  "so_cai": {
   "chuyen_khoa": "Tâm thần cơ bản",
@@ -367,6 +367,11 @@
     },
     "nt_probnp": {
      "n": "Không phù, không khó thở khi nằm, tĩnh mạch cổ không nổi."
+    },
+    "hp_ubt": {
+     "v": "a",
+     "r": "Test thở urê tìm H. pylori: dương tính.",
+     "n": "Một test không xâm lấn là đủ. Không đổi việc phải nội soi; diệt H. pylori không làm Hb đáp ứng sắt tốt hơn (BSG 2021 mục Preliminary investigations)."
     }
    },
    "chan_doan": [
@@ -597,6 +602,7 @@
   "Bản 1 (2026-12-09): viết theo đặc tả sổ cái TT-0312. Hai chẩn đoán cùng lúc: nghiện thuốc lá (đích) và thiếu máu thiếu sắt nghi mất máu tiêu hóa; bệnh phổi/tim do thuốc lá được loại trừ bằng hô hấp ký, X-quang ngực, ECG, khám. Bẫy: người đến xin thuốc cai, tự nghĩ 'phổi hỏng'; sau khi biết nghiện thuốc lá dễ đóng hồ sơ.",
   "Cách hiểu biến: choáng sau làm ngoài nắng là lý do khởi phát đi khám; thuốc đang dùng là viên nhai dạ dày tự mua (che triệu chứng); lý do thật là ngại tốn tiền, sợ nằm viện; ở xa nên chuyển trọn gói có người nhà đi cùng; không có siêu âm kéo theo không có CT, nội soi tại phòng khám.",
   "Mâu thuẫn dùng lại mục cũ: FIT ở thiếu máu thiếu sắt (TH-0936, chấm a), ngưỡng ferritin (TQ-0046; ferritin 7 thấp hơn mọi ngưỡng), phân độ Hb nam (TQ-0049; Hb 88 là 'vừa' theo cả WHO 2024 và QĐ 1832/2022). Không có mâu thuẫn thật mới.",
-  "Tài liệu đã đọc: xem mục nguon (kèm vị trí). Chỗ thiếu tài liệu liệt kê ở dòng cuối mục nguon. Không dùng ảnh da và nguồn bổ sung tự tìm."
+  "Tài liệu đã đọc: xem mục nguon (kèm vị trí). Chỗ thiếu tài liệu liệt kê ở dòng cuối mục nguon. Không dùng ảnh da và nguồn bổ sung tự tìm.",
+  "02/01/2027: khai thêm hp_ubt ở lượt 1 để app không trả kết quả mặc định 'âm tính' trái với kết quả H. pylori dương tính trong ca."
  ]
 }
