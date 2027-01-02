@@ -1,0 +1,626 @@
+{
+ "ma_ca": "TT-0370",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "TT_roi_loan_an_uong_an_vo_do_tam_than",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn ăn uống (sàng lọc)",
+  "chan_doan_phai_loai_tru": [
+   "Cường giáp",
+   "Bệnh tiêu hóa"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Tài xế xe tải",
+  "yeu_to_khoi_phat": "Sau chơi thể thao",
+  "thuoc_dang_dung": "NSAID tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Lăng Thị Hải Lý",
+  "tuoi": 26,
+  "gioi": "Nữ",
+  "nghe": "Tài xế xe tải 6 tấn chở rau củ liên tỉnh (bằng C1), chạy đêm 3–4 chuyến mỗi tuần, có hợp đồng lao động và đóng BHXH",
+  "can_nang": 55,
+  "chieu_cao": 160,
+  "xung_ho": "Bác sĩ gọi 'chị Lý' hoặc 'em'; người bệnh xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Nhanh nhẹn, nói thẳng, quen tự xoay xở, không muốn ai thấy mình yếu. Chơi bóng chuyền cho đội công ty, rất hiếu thắng. Dễ ngượng khi nói chuyện ăn uống, cân nặng; bị chê trách là im luôn.",
+  "kieu_nhieu": "Đòi truyền dịch: xin 'chai nước biển hay đạm cho lại sức' ngay từ câu đầu và nhắc lại vài lần (\"truyền xong em đi làm\"). Nghĩ mệt là do đánh bóng nhiều. Không tự kể chuyện ăn uống; chỉ kể khi được hỏi riêng, nhẹ nhàng, không phán xét.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a27c",
+   "toc": "#1e1512",
+   "kieuToc": "bui",
+   "ao": "#2f6f8f",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Mệt, choáng, chuột rút sau trận bóng chuyền; xin truyền dịch",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (máu, nước tiểu, kể cả que thử và đường huyết mao mạch) và không có siêu âm; vì vậy cũng không có X-quang, CT, nội soi. Có máy điện tim 12 chuyển đạo, huyết áp kế, máy đo SpO₂, cân, thước. Bệnh viện tỉnh (có xét nghiệm và chuyên khoa tâm thần) cách 12 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Lăng Thị Hải Lý, 26 tuổi, lái xe tải, tự đến vì mệt, choáng và chuột rút bắp chân sau trận bóng chuyền chiều qua; xin truyền dịch cho lại sức. Sinh hiệu: HA 104/68 mmHg, mạch 64 l/p, nhiệt 36,4 °C, thở 16 l/p, SpO₂ 99%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho chị Lý uống oresol, kê thuốc dạ dày rồi hẹn tuần sau là bỏ lỡ việc đo điện giải ở người đang bù trừ bằng nôn (NICE NG69 1.10.1), trong khi điện tim không đo được kali. Tối nay chị vẫn có thể cầm lái đường dài dù mới tối sầm mắt khi đứng dậy. Vì ngượng, chị dễ không quay lại (NICE NG69 1.1.1: người rối loạn ăn uống có thể khó nói và sợ kỳ thị), bệnh tiếp tục âm thầm.",
+    "theo_doi": "Giữ chị Lý lại truyền chai dịch vài giờ rồi cho về đi làm làm chị tin rằng 'truyền là khỏi', trong khi không đo được kali, không ai xử trí cơn ăn mất kiểm soát và việc nôn. Bù điện giải ở người rối loạn ăn uống ưu tiên đường uống, trừ khi hấp thu kém hoặc rối loạn nặng (NICE NG69 1.10.4). Hết mệt tạm thời càng làm chị yên tâm nhận chuyến tối nay.",
+    "cap_cuu": "Gọi cấp cứu chuyển chị Lý như ca nguy kịch là quá mức: mạch 64 l/p, đứng dậy HA 96/64 mmHg, không ngất, QTc 428 ms, chưa chạm mốc đỏ của MEED CR233 (mạch < 40, HA tâm thu đứng < 90 kèm ngất) và QTc không kéo dài (mốc > 450 ms). Chị cần được đưa đi trong ngày, có người đi cùng, nhưng xe cấp cứu và lời lẽ báo động làm chị hoảng, dễ từ chối cả chuyển tuyến.",
+    "nhap_vien": "Nhập viện nội trú ngay khi chưa có kết quả là không cần: chị cân nặng trong giới hạn bình thường, huyết động ổn; NICE NG69 1.11.1 dành nhập viện cho người thể chất bị đe dọa nặng, 1.11.4 không nhập viện chỉ để trị liệu tâm lý. Chị mất chuyến hàng và thu nhập, dễ né tránh điều trị; nhập viện chỉ đặt ra nếu xét nghiệm ở tuyến trên bất thường nặng."
+   },
+   "loi_mo": "Bác sĩ ơi, chiều qua đánh bóng chuyền xong em choáng, chuột rút quá trời. Bác sĩ truyền cho em chai nước biển hay đạm cho lại sức nha, truyền xong em còn đi làm.",
+   "sinh_hieu": {
+    "mach": 64,
+    "ha": "104/68",
+    "nhiet": "36,4",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt rũ, choáng khi đứng dậy, chuột rút hai bắp chân từ sau trận bóng giao hữu chiều qua; sáng nay vẫn mệt. Muốn được truyền dịch.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "truyen_dich",
+     "noi_dung": "Tài xế trong đội hay truyền 'nước biển, đạm' cho lại sức trước chuyến dài; em nghĩ truyền là khỏi ngay, uống thì lâu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Mong đợi truyền dịch"
+    },
+    {
+     "id": "choang",
+     "noi_dung": "Chiều qua đứng bật dậy thì tối sầm mắt vài giây, đồng đội đỡ; không ngất, không té, không co giật, không đau ngực, không khó thở. Khoảng 2 tuần nay đứng nhanh là choáng, thỉnh thoảng hồi hộp vài phút rồi tự hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Choáng tư thế, không ngất"
+    },
+    {
+     "id": "chuot_rut",
+     "noi_dung": "Hai tuần nay hay chuột rút bắp chân, mỏi cơ, uống nước không đỡ; táo bón nhẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chuột rút, nghĩ tới rối loạn điện giải"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Khoảng 4 tháng nay, 3–4 tối mỗi tuần (sau buổi tập hoặc lúc nghỉ dọc đường) ăn rất nhiều trong thời gian ngắn, cảm giác không dừng lại được, ăn một mình; xong thấy xấu hổ, tội lỗi. Ban ngày thì ăn rất ít, hay bỏ bữa.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng về ăn uống, cảm giác mất kiểm soát khi ăn (vd câu SCOFF), giọng không phán xét. Hỏi kiểu trách ('ăn uống bậy bạ hả?') thì chối.",
+     "k": 1,
+     "y": "Cơn ăn mất kiểm soát"
+    },
+    {
+     "id": "bu_tru",
+     "noi_dung": "Để khỏi lên cân, sau cơn ăn em thường tự gây nôn, khoảng 3 lần một tuần trong 2 tháng gần đây, và chạy bộ thêm dù mệt, đau gối. Ngoài những lần đó thì không tự nôn. Không dùng thuốc xổ, thuốc lợi tiểu, thuốc giảm cân.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể sau khi đã nói về cơn ăn và bác sĩ hỏi nhẹ nhàng em làm gì để bù lại, có nôn, thuốc xổ, lợi tiểu, thuốc giảm cân, tập thêm không.",
+     "k": 1,
+     "y": "Hành vi bù trừ: nôn, tập quá mức"
+    },
+    {
+     "id": "hinh_the",
+     "noi_dung": "Vào đội bóng chuyền khoảng 6 tháng trước để dự hội thao; huấn luyện viên đùa 'nặng người nên bật không cao'. Từ đó em thấy mình béo, cân vài lần mỗi ngày, nghĩ chuyện ăn và cân gần như suốt ngày, cân nhích lên là thấy mình vô dụng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi em nghĩ gì về cân nặng, vóc dáng, chuyện đó bắt đầu từ khi nào, không khen chê vóc dáng.",
+     "k": 1,
+     "y": "Bận tâm quá mức về cân nặng, vóc dáng"
+    },
+    {
+     "id": "can_nang",
+     "noi_dung": "Cân 6 tháng trước 58 kg, 3 tháng trước 57 kg, nay 55 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến cân nặng"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh thưa, thất thường 35–50 ngày; kỳ cuối cách đây 6 tuần. Khi được hỏi riêng, em nói không chắc chắn loại được mang thai, chưa thử que.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kinh nguyệt, khả năng có thai"
+    },
+    {
+     "id": "nsaid",
+     "noi_dung": "Đau gối phải và vai phải do đánh bóng, 3 tuần nay tự mua ibuprofen 400 mg ở hiệu thuốc, uống 2–3 lần/ngày, hay uống lúc bụng đói trước buổi tập.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "NSAID tự mua"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Rát thượng vị khoảng 2 tuần, nhất là lúc đói, sau uống thuốc giảm đau; đau họng rát. Không nôn ra máu, không đi cầu phân đen, không nuốt nghẹn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tiêu hóa, dấu báo động"
+    },
+    {
+     "id": "tuyen_giap",
+     "noi_dung": "Không sợ nóng, không vã mồ hôi nhiều, không run tay, không thấy cổ to; không mau đói suốt ngày mà gầy sút, không tiêu chảy. Nhà không ai bệnh tuyến giáp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc cường giáp"
+    },
+    {
+     "id": "tu_hai",
+     "noi_dung": "Có lúc chán ghét bản thân, nhưng không nghĩ tới chết, không có ý định hay hành vi tự làm đau mình. Nghe hỏi thẳng thì thấy nhẹ người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc ý nghĩ tự hại"
+    },
+    {
+     "id": "tam_trang",
+     "noi_dung": "Dạo này hay buồn và lo, vẫn thích đánh bóng, đi làm bình thường; ngủ ít vì chạy đêm. Bia vài ly khi liên hoan; không dùng chất kích thích khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khí sắc, rượu và chất"
+    },
+    {
+     "id": "cafein",
+     "noi_dung": "Chạy đêm uống 2–3 lon nước tăng lực, thêm cà phê.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Caffein từ nước tăng lực"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Lái xe tải chở rau đi tỉnh; tối nay 21 giờ có chuyến khoảng 12 tiếng, thường đi một mình, mai về.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghề lái xe, chuyến sắp tới"
+    },
+    {
+     "id": "giay_nghi",
+     "noi_dung": "Điều em cần nhất là giấy nghỉ ốm vài ngày: em sợ ngủ gục hoặc choáng sau tay lái, mà quản lý chỉ cho đổi chuyến khi có giấy. Em không muốn nói lý do thật với công ty.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi em mong gì nhất ở lần khám, hoặc hỏi kỹ công việc, lịch chạy, em có lo gì khi đi làm.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy nghỉ ốm"
+    },
+    {
+     "id": "ho_tro",
+     "noi_dung": "Ở trọ một mình gần bãi xe; chị gái ở cách 10 km, thân, có thể đến đưa đi. Đồng ý cho gọi chị nếu được nói trước sẽ nói gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người hỗ trợ, đưa đi"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Trước đây khỏe, chưa từng khám tâm lý, không dị ứng thuốc, không dùng thuốc gì khác ngoài ibuprofen.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, tiếp xúc tốt. Cân 55 kg, cao 160 cm, BMI 21,5 kg/m². Môi hơi khô, mất nước nhẹ. Không phù, không vàng da, niêm mạc hồng. Thân nhiệt 36,4 °C.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 104/68 mmHg, mạch 64 l/p. Đứng 1 phút 98/64 mmHg, mạch 88 l/p; đứng 3 phút 96/64 mmHg, mạch 86 l/p. Choáng nhẹ khi mới đứng, không ngất (mạch tăng 24 l/p, HA tâm thu giảm 8 mmHg).",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến mang tai hai bên hơi to, mềm, không đau. Tuyến giáp không to, không âm thổi; không lồi mắt, không co kéo mi.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Mòn men mặt trong các răng cửa trên, ê khi xịt hơi; niêm mạc họng hơi đỏ, không giả mạc.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không đề kháng, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Nhịp tim đều 64 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 64 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tam_than": {
+     "a": "Ăn mặc gọn, hợp tác; khí sắc lo, dễ ngượng; cúi mặt, tránh nhìn khi nhắc tới ăn uống, cân nặng. Không hoang tưởng, không ảo giác. Không ý tưởng hay kế hoạch tự sát, không tự làm đau. Nhận thức rõ, hiểu giải thích và quyết định được.",
+     "k": 1
+    },
+    "run_nghi": {
+     "a": "Không run tay khi nghỉ và khi duỗi thẳng hai tay.",
+     "k": 0
+    },
+    "suc_co": {
+     "a": "Ngồi xổm đứng dậy không cần vịn, sức cơ bình thường.",
+     "k": 0
+    },
+    "da": {
+     "a": "Vết chai nhỏ ở khớp ngón mu bàn tay phải. Không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, đi đứng bình thường.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau nhẹ quanh gối phải, đau khi dạng vai phải cao; không sưng nóng, vận động được.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 64 l/p, PR 160 ms, QRS 90 ms, QTc 428 ms. Không sóng U rõ, không thay đổi ST–T, không ngoại tâm thu.",
+     "n": "Làm ngay: nôn nhiều, tập quá mức, dùng thuốc, nhiều caffein là yếu tố cần điện tim (NICE NG69 1.10.2); QTc > 450 ms ở nữ trên 18 tuổi là mốc kéo dài (MEED CR233, Bảng 1). Điện tim bình thường không thay được xét nghiệm kali."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "(Phòng khám không làm được xét nghiệm.)",
+     "n": "Có nôn để bù trừ: phải đánh giá dịch và điện giải (NICE NG69 1.10.1); làm ở bệnh viện tỉnh trong ngày (mốc trong ngày là quyết định của ca)."
+    },
+    "phospho_mg": {
+     "v": "u",
+     "r": "(Phòng khám không làm được xét nghiệm.)",
+     "n": "Đi kèm điện giải khi có nôn và ăn thất thường (NICE NG69 1.10.1)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "(Phòng khám không làm được xét nghiệm.)",
+     "n": "Đang uống ibuprofen trong lúc mất dịch: NSAID có thể giảm mức lọc cầu thận (KDIGO 2024, Bảng 31)."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "(Phòng khám không làm được xét nghiệm.)",
+     "n": "TSH là xét nghiệm đầu tiên khi cần loại nhiễm độc giáp (ATA 2016, mục B2); làm cùng đợt ở tuyến trên dù lâm sàng ít gợi ý."
+    },
+    "bhcg": {
+     "v": "e",
+     "r": "(Phòng khám không làm được xét nghiệm.)",
+     "n": "Nôn, kinh trễ, chưa loại được thai: phải thử thai trước khi kết luận (suy luận lâm sàng)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Phòng khám không làm được xét nghiệm.)",
+     "n": "Bạch cầu thấp, thiếu máu nằm trong đánh giá nguy cơ (MEED CR233, Bảng 1); làm cùng đợt ở tuyến trên."
+    },
+    "glu": {
+     "v": "u",
+     "r": "(Phòng khám không làm được xét nghiệm.)",
+     "n": "Hạ đường huyết nằm trong đánh giá nguy cơ sinh hóa (MEED CR233, Bảng 1)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "(Phòng khám không có máy thử đường huyết.)",
+     "n": "Hợp lý nếu có, nhất là khi choáng và bỏ bữa."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "(Phòng khám không có que thử thai.)",
+     "n": "Đổi bằng hỏi kỳ kinh và làm β-hCG ở tuyến trên."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "(Phòng khám không có que thử nước tiểu.)",
+     "n": "Nếu có, ceton và tỷ trọng giúp ước lượng nhịn ăn, mất nước."
+    },
+    "ketone_mm": {
+     "v": "a",
+     "r": "(Phòng khám không có máy thử ketone.)",
+     "n": "Không quyết định hướng xử trí hôm nay."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "(Phòng khám không có siêu âm.)",
+     "n": "Không có chỉ định."
+    },
+    "noi_soi": {
+     "v": "n",
+     "r": "(Phòng khám không có nội soi.)",
+     "n": "Không có dấu báo động: dấu báo động mới cần nội soi bất kể tuổi (VNAGE 2024, đồng thuận về khó tiêu chức năng)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Sàng lọc rối loạn ăn uống dương tính (SCOFF 3/5): nghĩ nhiều chứng ăn vô độ tâm thần (ICD-11 6B81; ICD-10 F50.2), có tự gây nôn và tập quá mức, cân nặng trong giới hạn bình thường; cần chuyên khoa xác định",
+     "ok": 1,
+     "n": "Cơn ăn mất kiểm soát 3–4 lần/tuần và bù trừ khoảng 3 lần/tuần kéo dài trên 1 tháng, tự đánh giá gắn với cân nặng, đau khổ rõ, BMI 21,5 (ICD-11 CDDR 2024, 6B81)."
+    },
+    {
+     "t": "Choáng khi đứng, chuột rút trên nền mất nước nhẹ; chưa loại được rối loạn điện giải, tổn thương thận cấp",
+     "ok": 1,
+     "n": "Nôn lặp lại, ăn thất thường, đang uống NSAID; chỉ xét nghiệm mới trả lời (NICE NG69 1.10.1; KDIGO 2024 Bảng 31)."
+    },
+    {
+     "t": "Khó chịu thượng vị nghĩ do ibuprofen tự mua (thêm kích ứng do nôn), chưa có dấu báo động",
+     "ok": 1,
+     "n": "Rát lúc đói, sau uống NSAID; không xuất huyết, không nuốt nghẹn. Có triệu chứng tiêu hóa, dinh dưỡng kém và stress là yếu tố nguy cơ tiêu hóa mức trung bình (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Bệnh tiêu hóa là nguyên nhân chính (loét, hẹp môn vị, bệnh ruột, kém hấp thu)",
+     "n": "Ít nghĩ: nôn do chủ ý gây ra, không tự phát, không nôn sau mỗi bữa, không xuất huyết, không nuốt nghẹn, không tiêu chảy, cân giảm ít (VNAGE 2024 nêu dấu báo động). Vẫn đánh giá lại nếu đau hoặc nôn còn khi đã ngưng nôn chủ ý và NSAID."
+    },
+    {
+     "t": "Cường giáp",
+     "n": "Ít nghĩ: mạch 64, không run, không sợ nóng, tuyến giáp không to, không mau đói kèm gầy sút và tiêu chảy (QĐ 3879/2014, bài cường giáp mục 3.1). Xác nhận bằng TSH ở tuyến trên."
+    },
+    {
+     "t": "Thai nghén (nôn do nghén)",
+     "n": "Chưa loại được: kinh trễ, cần β-hCG; nhưng cơn ăn và bù trừ có chủ ý đã 2–4 tháng không giải thích bằng nghén."
+    },
+    {
+     "t": "Chán ăn tâm thần kiểu ăn – nôn",
+     "n": "Không đủ: BMI 21,5, không thấp đáng kể (ICD-11 CDDR 2024, ranh giới 6B80/6B81: BMI < 18,5 mới xếp chán ăn)."
+    },
+    {
+     "t": "Rối loạn ăn vô độ (binge-eating disorder, 6B82)",
+     "n": "Không đúng vì có hành vi bù trừ thường xuyên (ICD-11 CDDR 2024, 6B82)."
+    },
+    {
+     "t": "Trầm cảm hoặc nguy cơ tự sát cấp",
+     "n": "Vẫn còn hứng thú, không ý tưởng tự sát, nhưng phải hỏi lại mỗi lần vì nguy cơ tự sát cao hơn ở người ăn vô độ (ICD-11 CDDR 2024, 6B81)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nói chuyện riêng, tôn trọng, không phán xét: đây là rối loạn ăn uống điều trị được, không phải thiếu ý chí; không bàn chuyện ăn kiêng hay khen chê vóc dáng; hỏi chị đồng ý các bước",
+     "v": "c",
+     "n": "Người bệnh có thể khó nói và sợ kỳ thị, cần thông tin phù hợp (NICE NG69 1.1.1); tìm hiểu chị biết gì về bệnh và sửa hiểu lầm (1.1.3)."
+    },
+    {
+     "t": "Chuyển tuyến đến bệnh viện tỉnh ngay trong ngày: điện giải, magie, phospho, ure–creatinin, đường huyết, β-hCG, TSH; giấy chuyển ghi sinh hiệu nằm – đứng, điện tim, ibuprofen, tần suất nôn; chị gái đưa đi",
+     "v": "c",
+     "n": "Đánh giá dịch – điện giải khi có nôn bù trừ (NICE NG69 1.10.1). MEED CR233: điện giải bình thường cũng không loại được nguy cơ nội khoa. Bù điện giải đường uống nếu thiếu mà không nặng (NICE NG69 1.10.4)."
+    },
+    {
+     "t": "Giới thiệu sớm đến chuyên khoa tâm thần để xác định chẩn đoán và trị liệu tập trung rối loạn ăn uống (tự giúp có hướng dẫn theo CBT, rồi CBT-ED)",
+     "v": "c",
+     "n": "Nghi rối loạn ăn uống thì chuyển ngay đến dịch vụ chuyên về rối loạn ăn uống (NICE NG69 1.2.10); người lớn ăn vô độ: tự giúp có hướng dẫn, CBT-ED (1.5.2–1.5.5)."
+    },
+    {
+     "t": "Dặn không lái xe tải, cũng không tự chạy xe máy, hủy chuyến tối nay cho tới khi có kết quả điện giải và hết choáng",
+     "v": "c",
+     "n": "Vừa tối sầm mắt khi đứng, chưa biết kali. Không có mốc lái xe cho tình huống này trong tài liệu đã tải: đây là quyết định an toàn của ca. Tiêu chuẩn sức khỏe lái xe hạng C1 trở lên có mục tâm thần và tim mạch (TT 36/2024/TT-BYT, Phụ lục I)."
+    },
+    {
+     "t": "Cấp giấy nghỉ ốm ngắn ngày (ví dụ 3 ngày) đúng tình trạng thật, ngày bắt đầu là hôm nay; nói trước cho chị giấy ghi những gì; hẹn đánh giá lại",
+     "v": "c",
+     "n": "Giấy phải phù hợp tình trạng sức khỏe (TT 25/2025/TT-BYT, Điều 3); ngày bắt đầu trùng ngày khám, tối đa 30 ngày mỗi lần (Mẫu số 07). Con số 3 ngày là phán đoán của ca."
+    },
+    {
+     "t": "Không truyền dịch; giải thích và cho uống oresol pha đúng, ăn lại thành bữa đều, không nhịn đói bù sau cơn ăn",
+     "v": "c",
+     "n": "Bù điện giải ưu tiên đường uống (NICE NG69 1.10.4); trị liệu bắt đầu bằng ăn đều (1.5.5); không nhịn đói (QĐ 2058/2020, Bài 26 mục 4.3, viết cho chán ăn tâm thần)."
+    },
+    {
+     "t": "Ngưng ibuprofen và mọi thuốc giảm đau chống viêm tự mua; đau gối, vai dùng paracetamol",
+     "v": "c",
+     "n": "NSAID giảm mức lọc cầu thận, paracetamol là lựa chọn thay thế (KDIGO 2024, Bảng 31); triệu chứng dạ dày và dinh dưỡng kém làm tăng nguy cơ tiêu hóa (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Tạm nghỉ bóng chuyền và các buổi chạy thêm cho đến khi được đánh giá",
+     "v": "c",
+     "n": "Người rối loạn ăn uống đang tập quá mức được khuyên ngưng (NICE NG69 1.10.8)."
+    },
+    {
+     "t": "Lập kế hoạch an toàn: hỏi thẳng ý nghĩ tự hại, ai gọi khi khó khăn, dấu hiệu phải đi cấp cứu ngay",
+     "v": "c",
+     "n": "Đánh giá trầm cảm, lo âu, tự hại (NICE NG69 1.2.9); nguy cơ tâm thần cấp thì chăm sóc khủng hoảng hoặc nội trú tâm thần (1.11.5)."
+    },
+    {
+     "t": "Hẹn tái khám trong 3–7 ngày, đo lại mạch – HA nằm đứng, cân, kiểm tra đã đến chuyên khoa chưa",
+     "v": "c",
+     "n": "Mốc 3–7 ngày là quyết định của ca (tài liệu đã tải không nêu cho ăn vô độ); đánh giá nguy cơ phải lặp lại, không dựa một chỉ số (NICE NG69 1.11.3)."
+    },
+    {
+     "t": "Omeprazol 20 mg mỗi ngày một lần, trước ăn sáng 30–60 phút hoặc buổi tối trước ngủ",
+     "v": "a",
+     "n": "Liều chuẩn (VNAGE 2024, Bảng 4; QĐ 361/2014, Phụ lục NSAID mục 3.3). Giờ uống: ACG 2022 GERD khuyến cáo 8 trước ăn, QĐ 361 buổi tối; cả hai đều được."
+    },
+    {
+     "t": "Với sự đồng ý của chị, mời chị gái hỗ trợ đưa đi, đi cùng và theo dõi ăn uống ở mức chị muốn",
+     "v": "a",
+     "n": "Có thể mời người thân quan trọng tham gia hỗ trợ trị liệu cá nhân (NICE NG69 1.5.5)."
+    },
+    {
+     "t": "Dặn khám răng và kiểm tra sức khỏe định kỳ; sau nôn súc miệng bằng dung dịch không acid, chưa chải răng ngay, hạn chế đồ chua",
+     "v": "a",
+     "n": "Giảm hại cho răng trong khi chưa hết nôn (NICE NG69 1.10.6)."
+    },
+    {
+     "t": "Thuốc SSRI (fluoxetin) do chuyên khoa cân nhắc cùng trị liệu tâm lý",
+     "v": "a",
+     "n": "APA 2023 khuyến cáo 13: CBT kèm SSRI (vd fluoxetin 60 mg/ngày) từ đầu hoặc khi đáp ứng kém sau 6 tuần; NICE NG69 mục 1.5 không khuyến cáo thuốc thường quy, không dùng đơn độc (1.5.11). Khác năm và cách cân bằng chứng; chưa khởi trị ở phòng khám."
+    },
+    {
+     "t": "Truyền dịch, truyền đạm cho lại sức theo yêu cầu rồi cho đi làm",
+     "v": "w",
+     "n": "Không có chỉ định: uống được, mất nước nhẹ (NICE NG69 1.10.4); không giải quyết điện giải, không giải quyết bệnh, củng cố niềm tin 'truyền là khỏi'."
+    },
+    {
+     "t": "Kê thuốc chống nôn hoặc viên kali uống theo kinh nghiệm rồi cho về",
+     "v": "w",
+     "n": "Nôn là chủ ý, thuốc không chữa gốc; phải đo điện giải trước (NICE NG69 1.10.1); cân nhắc nguy cơ của thuốc trên người rối loạn ăn uống (1.8.16)."
+    },
+    {
+     "t": "Đổi sang thuốc giảm đau chống viêm khác hoặc tiêm giảm đau cho gối, vai",
+     "v": "w",
+     "n": "Vẫn là NSAID: nguy cơ thận khi mất dịch (KDIGO 2024 Bảng 31) và dạ dày (QĐ 361/2014 Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Khuyên ăn kiêng, giảm cân cho 'bật cao hơn' hoặc kê thuốc giảm cân",
+     "v": "h",
+     "n": "Ăn kiêng dễ kích cơn ăn mất kiểm soát (NICE NG69 1.4.7, viết cho rối loạn ăn vô độ); thuốc giảm cân là một dạng hành vi bù trừ (1.2.6)."
+    },
+    {
+     "t": "Cho nằm nghỉ, uống nước rồi đồng ý chị chạy chuyến 12 giờ tối nay",
+     "v": "h",
+     "n": "Vừa tối sầm mắt, chưa biết kali, đang bù trừ đều: nguy cơ cho chị và người đi đường. Mốc lái xe cho tình huống này không có trong tài liệu đã tải: quyết định an toàn của ca."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Sàng lọc rối loạn ăn uống dương tính (SCOFF 3/5)",
+     "Nghĩ nhiều chứng ăn vô độ tâm thần (ICD-11 6B81; ICD-10 F50.2), có gây nôn và tập quá mức, BMI 21,5",
+     "Choáng tư thế, chuột rút, mất nước nhẹ; chưa loại được rối loạn điện giải, tổn thương thận",
+     "Khó chịu thượng vị do ibuprofen tự mua, chưa có dấu báo động",
+     "Ý nghĩ tự hại: sàng lọc âm tính tại thời điểm khám",
+     "Nguy cơ nội khoa hiện chưa cao, chưa đủ mốc nhập viện; cần xét nghiệm trong ngày",
+     "Chưa đủ an toàn để lái xe"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: bắt đầu từ lý do chị nói (choáng, chuột rút), rồi hỏi riêng và bình thường hóa câu hỏi ('nhiều người chơi thể thao lo chuyện cân nặng, em thì sao?'). Manh mối để hỏi tiếp: rối loạn kinh, triệu chứng tiêu hóa chưa giải thích, choáng, mòn răng, môn thể thao có áp lực vóc dáng (NICE NG69 1.2.6). Chị có thể giấu vì xấu hổ (ICD-11 CDDR 2024, 6B81).",
+     "SCOFF (gây nôn khi no khó chịu; lo mất kiểm soát ăn; sụt trên 1 stone, khoảng 6 kg, trong 3 tháng; tin mình béo khi người khác bảo gầy; thức ăn chi phối cuộc sống): chị 'có' câu 1, 2, 5 = 3 điểm, từ 2 điểm là dương tính (Morgan 1999). Độ nhạy – đặc hiệu: 100% và 87,5% ở mẫu chuyên khoa (Morgan 1999), gộp ở người lớn 84% và 80% (USPSTF 2022). SCOFF chỉ sàng lọc, không thay chẩn đoán (NICE NG69 1.2.5). USPSTF 2022 thấy chưa đủ bằng chứng để khuyên sàng lọc người không có triệu chứng; chị có triệu chứng nên phải đánh giá.",
+     "Đủ nét của ăn vô độ: cơn ăn mất kiểm soát từ 1 lần/tuần trong ít nhất 1 tháng, hành vi bù trừ từ 1 lần/tuần trong ít nhất 1 tháng, bận tâm quá mức về cân nặng, đau khổ hoặc suy giảm chức năng, không đủ tiêu chuẩn chán ăn (ICD-11 CDDR 2024, 6B81). QĐ 2058/2020 chỉ có bài chán ăn tâm thần.",
+     "Khám: tổng trạng, BMI, HA nằm – đứng, tim, tuyến mang tai, men răng, bụng, tâm thần. BMI bình thường không loại được bệnh và không dùng một số đo đơn lẻ để quyết định (NICE NG69 1.2.8).",
+     "Mức nguy hiểm nội khoa theo MEED CR233 (Bảng 1; nguồn bổ sung tự tìm): mạch nghỉ < 40 đỏ, 40–50 cam (chị 64); HA tâm thu đứng < 90 kèm ngất tái diễn và thay đổi tư thế lớn là đỏ (chị 96, không ngất); mạch tăng tới 30 l/p kèm ngất thỉnh thoảng là cam (chị tăng 24, không ngất); QTc kéo dài khi > 450 ms (chị 428); nôn từ 3 lần/tuần là cam (chị khoảng 3). Một đỏ hoặc từ hai cam nên coi là nguy cơ cao; hiện một cam, nhưng kali chưa biết nên chưa thể yên tâm.",
+     "Nhập viện: khi thể chất bị đe dọa nặng, hoặc điện giải nặng, suy dinh dưỡng nặng, mất nước nặng, dấu suy cơ quan; không dùng ngưỡng cân hay BMI tuyệt đối (NICE NG69 1.10.3, 1.11.1–1.11.3). NICE nêu ví dụ mạch < 40 hoặc QT kéo dài. Chị chưa đạt mốc nào trong số đo được.",
+     "Loại trừ: cường giáp (mạch không nhanh, không run, không sợ nóng, không bướu; QĐ 3879/2014 mô tả ăn nhiều, mau đói, gầy sút, nhịp nhanh) – TSH ở tuyến trên; bệnh tiêu hóa (nôn chủ ý, không dấu báo động như nôn dai dẳng không giải thích được, sụt trên 10% không chủ ý, xuất huyết, nuốt khó – VNAGE 2024); thai; chán ăn tâm thần; rối loạn ăn vô độ không bù trừ; trầm cảm, tự sát.",
+     "Cận lâm sàng: điện tim làm tại chỗ; điện giải, magie, phospho, creatinin, β-hCG, TSH không làm được nên chuyển tuyến để có (NICE NG69 1.10.1). Không cần nội soi, siêu âm.",
+     "Hỏi thẳng về rượu, chất và ý nghĩ tự sát vì người ăn vô độ có nguy cơ cao hơn hẳn (ICD-11 CDDR 2024, 6B81)."
+    ],
+    "phan_tich_xu_tri": [
+     "Trọng tâm là giữ được lòng tin: nói đúng tên vấn đề, không dùng từ chê trách, không bàn cân nặng. Trả lời nguyện vọng truyền dịch bằng lời cụ thể: 'Em uống được thì bù bằng đường uống là cách được khuyên; chuyện cần làm hôm nay là đo kali, truyền chai nước không cho biết điều đó.'",
+     "Chuyển tuyến trong ngày vì phòng khám không xét nghiệm được mà người nôn bù trừ phải được đánh giá dịch – điện giải (NICE NG69 1.10.1); đồng thời giới thiệu chuyên khoa rối loạn ăn uống (1.2.10). Không phải cấp cứu: huyết động, điện tim còn trong giới hạn.",
+     "Lý do thật là giấy nghỉ ốm: đáp ứng bằng sự thật, không khống. Tình trạng choáng, mất nước khiến chị không đủ sức khỏe lái xe hôm nay là đúng; ngày bắt đầu trùng ngày khám (TT 25/2025/TT-BYT, Điều 3, Mẫu số 07). Không nói thay chị chuyện ăn uống với công ty.",
+     "Lái xe: TT 36/2024/TT-BYT (Phụ lục I) xếp 'bệnh lý tâm thần đã được điều trị ổn định hoàn toàn nhưng chưa đủ 24 tháng' vào tiêu chuẩn không đủ sức khỏe cho hạng C1 trở lên. Đó là việc của khám sức khỏe lái xe, bác sĩ phòng khám không tự kết luận, cũng không hứa trước; nói với chị rằng nên hỏi chuyên khoa.",
+     "NSAID: ngưng vì đang mất dịch và đau dạ dày; paracetamol thay thế. Thuốc dạ dày chỉ là hỗ trợ; đau vai, gối không đỡ thì khám cơ xương khớp.",
+     "Không làm: truyền dịch theo yêu cầu, kê chống nôn hay kali mò, đổi NSAID, khuyên ăn kiêng, để chị chạy chuyến tối nay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Dung dịch oresol (bù nước – điện giải)",
+      "ham_luong": "Gói pha theo hướng dẫn trên bao bì",
+      "lieu": "Uống từng ngụm rải trong ngày, không thay bữa ăn",
+      "duong": "Uống",
+      "thoi_diem": "Từ lúc khám, cả trên đường đi",
+      "so_ngay": "Hôm nay; sau đó theo kết quả điện giải",
+      "ghi_chu": "Đường uống ưu tiên (NICE NG69 1.10.4); lượng cụ thể cho trường hợp này không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần, tối đa 4 lần/24 giờ (2 g)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối, vai; các lần cách nhau 6–8 giờ",
+      "so_ngay": "Khi cần, đánh giá lại khi tái khám",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1 (500–1.000 mg/lần, 1–4 lần, cách 6–8 giờ)."
+     },
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn sáng 30–60 phút, hoặc buổi tối trước ngủ",
+      "so_ngay": "Khoảng 4 tuần rồi đánh giá lại",
+      "ghi_chu": "VNAGE 2024 Bảng 4; ACG 2022 GERD khuyến cáo 8; QĐ 361/2014 Phụ lục NSAID mục 3.3. Thời gian dùng là lựa chọn của ca (không có trong tài liệu đã tải cho tình huống này)."
+     },
+     {
+      "thuoc": "Ibuprofen (đang tự uống)",
+      "ham_luong": "400 mg",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại khi chưa hỏi bác sĩ",
+      "ghi_chu": "KDIGO 2024 Bảng 31; QĐ 361/2014 Phụ lục NSAID mục 3.3."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh ngay hôm nay, chị gái đưa đi, mang theo giấy chuyển và bản điện tim; không tự chạy xe.",
+     "Ngất, tối sầm mắt nhiều lần, tim đập loạn hoặc kéo dài, yếu cơ, chuột rút nặng, co giật, lú lẫn, nôn ra máu, đi cầu phân đen: gọi cấp cứu 115 ngay (ngất là dấu nguy cơ theo MEED CR233; xuất huyết là dấu báo động theo VNAGE 2024).",
+     "Có ý nghĩ tự làm đau mình hoặc không muốn sống: gọi chị gái, đến cơ sở y tế gần nhất hoặc gọi 115 ngay, không ở một mình.",
+     "Hủy chuyến tối nay, nghỉ lái xe cho tới khi bác sĩ đánh giá lại; giấy nghỉ ốm đã cấp theo đúng tình trạng của chị.",
+     "Ăn lại thành các bữa đều đặn, không nhịn để bù; đừng cân đi cân lại; nếu khó làm, đó là việc chuyên khoa sẽ giúp, không phải lỗi của chị.",
+     "Ngưng ibuprofen; đau gối vai uống paracetamol 500 mg, không quá 4 lần một ngày (QĐ 361/2014); tạm nghỉ bóng chuyền.",
+     "Tái khám trong 3–7 ngày (bác sĩ chọn mốc này, tài liệu không nêu), mang kết quả xét nghiệm."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị gái đưa chị Lý lên bệnh viện tỉnh ngay trưa đó. Kali 3,2 mmol/L (thấp nhẹ), creatinin 102 µmol/L (tăng nhẹ), β-hCG âm tính, TSH bình thường, chị được bù kali đường uống, ngưng ibuprofen; một tuần sau điện giải và creatinin về bình thường. Chuyên khoa xác nhận ăn vô độ tâm thần, trị liệu CBT-ED khoảng 20 buổi; chị đề nghị huấn luyện viên thôi đùa chuyện cân nặng. Trong thời gian điều trị chị chuyển sang làm điều phối tại bãi. Hơn một năm sau không còn cơn ăn mất kiểm soát hay nôn, kinh đều, cân 56 kg, vẫn chơi bóng chuyền; việc lái xe tải trở lại do khám sức khỏe lái xe quyết định theo quy định. Bài học: hôm đầu không cần truyền dịch, cần một câu hỏi tử tế và một ống máu.",
+ "nhieu": [
+  "Đòi truyền dịch: dễ chiều theo cho xong, nhưng chai dịch không đo được kali và không chạm tới bệnh.",
+  "Chơi bóng chuyền, đau gối vai: dễ giải thích mệt, chuột rút bằng 'tập nặng, mất nước'.",
+  "Rát thượng vị và ibuprofen: dễ dừng ở 'viêm dạ dày do thuốc', bỏ qua vì sao hay nôn.",
+  "Chị nói năng nhanh nhẹn, cân nặng bình thường: dễ nghĩ 'không thể rối loạn ăn uống'."
+ ],
+ "bai_hoc_bien": [
+  "Không có xét nghiệm: sinh hiệu tư thế, điện tim, MEED giúp định mức nguy hiểm, nhưng không thay kali; chuyển khi phải biết.",
+  "Đòi truyền dịch: trả lời bằng lý lẽ cụ thể và phương án thay (uống, xét nghiệm), không cãi, không chiều.",
+  "Nghề lái xe tải: choáng tư thế là vấn đề an toàn ngay hôm nay, cần nói thẳng và có giấy nghỉ đúng sự thật.",
+  "Xin giấy nghỉ ốm: đó là lý do thật, khai thác bằng câu hỏi về công việc và mong đợi.",
+  "NSAID tự mua sau chơi thể thao: hỏi liều, thời điểm; ở người mất dịch là nguy cơ thận, dạ dày.",
+  "Cân nặng bình thường, nhanh nhẹn và còn chơi thể thao tốt không loại trừ rối loạn ăn uống."
+ ],
+ "diem_nho": [
+  "SCOFF ≥ 2: nghĩ đến rối loạn ăn uống, rồi đánh giá đầy đủ; SCOFF không phải chẩn đoán.",
+  "Ăn vô độ: cơn ăn mất kiểm soát + bù trừ, cân nặng có thể bình thường (ICD-11 6B81).",
+  "Nôn bù trừ: đo điện giải, xét điện tim; bù đường uống trừ khi nặng (NICE NG69 1.10.1–1.10.4).",
+  "Một đỏ hoặc hai cam (MEED) là nguy cơ cao; chỉ số bình thường không loại trừ nguy cơ.",
+  "Hỏi thẳng ý nghĩ tự hại; chuyển chuyên khoa rối loạn ăn uống sớm.",
+  "Không truyền dịch, không khuyên ăn kiêng, không cấp giấy khống."
+ ],
+ "nguon": [
+  "NICE NG69 2017 (cập nhật 2020) – Eating disorders: recognition and treatment: 1.1.1, 1.1.3, 1.2.5, 1.2.6, 1.2.8, 1.2.9, 1.2.10, 1.4.7, 1.5.2–1.5.5, 1.5.11, 1.8.16, 1.10.1–1.10.4, 1.10.6, 1.10.8, 1.11.1–1.11.5",
+  "WHO ICD-11 CDDR 2024 – 6B80, 6B81, 6B82",
+  "Bộ Y tế – Thông tư mã hóa bệnh ICD-10 2026, phụ lục: F50.2",
+  "Bộ Y tế – QĐ 2058/QĐ-BYT 2020, Bài 26 Chán ăn tâm thần (mục 3.2, 4.3)",
+  "Morgan JF và cs. The SCOFF questionnaire, BMJ 1999;319:1467",
+  "USPSTF 2022 – Screening for Eating Disorders, JAMA 2022;327:1061",
+  "APA 2023 – Practice Guideline for Eating Disorders, khuyến cáo 13 (ghi theo sổ mâu thuẫn; chưa mở lại được nguồn)",
+  "Bộ Y tế – QĐ 3879/QĐ-BYT 2014, cường giáp; ATA 2016 – Hyperthyroidism",
+  "VNAGE 2024 – đồng thuận khó tiêu chức năng (Bảng 4, dấu báo động); ACG 2022 GERD (khuyến cáo 8)",
+  "Bộ Y tế – QĐ 361/QĐ-BYT 2014, Phụ lục thuốc giảm đau, Phụ lục NSAID mục 3.3",
+  "KDIGO 2024 CKD – Bảng 31 (thuốc độc thận)",
+  "Nguồn bổ sung tự tìm: Royal College of Psychiatrists, MEED CR233 – https://www.rcpsych.ac.uk/docs/default-source/improving-care/better-mh-policy/college-reports/college-report-cr233-medical-emergencies-in-eating-disorders-(meed)-guidance.pdf",
+  "Nguồn bổ sung tự tìm: Thông tư 25/2025/TT-BYT – https://vbpl.vn/TW/Lists/vbpq/Attachments/179729/25_2025_TT-BYT_639240.doc",
+  "Nguồn bổ sung tự tìm: Thông tư 36/2024/TT-BYT, Phụ lục I – https://vbpl.vn/TW/Lists/vbpq/Attachments/171712/36_2024_TT-BYT_m_622478.doc"
+ ],
+ "ghi_chu_bien_tap": [
+  "02/01/2027: ca viết mới (bản 1). Đã đọc: NICE NG69 (toàn bộ phần khuyến cáo), ICD-11 CDDR TL-0571 mục feeding and eating disorders, QĐ 2058 TL-0443 bài 26, SCOFF TL-0601, USPSTF TL-0586, QĐ 3879 TL-0039, ATA TL-0324 [B2], VNAGE TL-0178, QĐ 361 TL-0286 phụ lục, KDIGO TL-0308 Bảng 31, ACG TL-0212.",
+  "Tệp TL-0583 (APA 2023) trong kho trùng nội dung TL-0586 (USPSTF); trang APA không mở được, khuyến cáo 13 lấy theo sổ mâu thuẫn (TT-0364). QĐ 2058 không có bài ăn vô độ.",
+  "Không có trong tài liệu đã tải: mốc tái khám, số ngày giấy nghỉ, mốc xét nghiệm trong ngày, mốc lái xe khi choáng tư thế, thời gian PPI cho tình huống này, lượng oresol. Các mốc này là phán đoán của biên tập."
+ ]
+}
