@@ -1,0 +1,959 @@
+{
+ "ma_ca": "TK-0405",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_benh_than_kinh_ngoai_bien",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Bệnh thần kinh ngoại biên (ĐTĐ/rượu)",
+  "chan_doan_phai_loai_tru": [
+   "Thiếu B12",
+   "Chèn ép rễ"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Bảo vệ",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Phan Văn Lợi",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Bảo vệ ca đêm kho hàng",
+  "can_nang": 64,
+  "chieu_cao": 164,
+  "xung_ho": "Xưng 'tôi', gọi 'bác sĩ'",
+  "tinh_cach": "Ít lời, cộc, đã nản vì đi nhiều nơi; chịu nghe khi được giải thích thẳng và được hỏi tới chuyện công việc",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: đem ba kết luận khác nhau, nghi ngờ lời bác sĩ, gạt chuyện bàn chân sang một bên",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99572",
+   "toc": "#8d8a86",
+   "kieuToc": "ngan",
+   "ao": "#3d5a80",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Hai bàn chân tê rát, mất ngủ; đã khám ba nơi chưa đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ không có kỹ thuật viên: không làm được xét nghiệm máu, X-quang, siêu âm. Điều dưỡng Linh đo được sinh hiệu, đường máu và ketone mao mạch, que nước tiểu, điện tim."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối thứ Bảy, ngoài giờ",
+   "tiep_don": "Ông Lợi, 66 tuổi, bảo vệ ca đêm. Đái tháo đường típ 2 đang uống metformin, tăng huyết áp đang uống amlodipin. Đến lúc 19 giờ 30 thứ Bảy, ngoài giờ, không có kỹ thuật viên. Than hai bàn chân tê rát, mất ngủ; đã khám ba nơi chưa đỡ.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Tối nay ông vẫn đi tuần 12 giờ trên bàn chân trái đang viêm mà gần như không biết đau. Charcot hoạt động không được bất động dễ tiến tới gãy, trật khớp, biến dạng, rồi loét, nhiễm trùng, thậm chí đoạn chi (IWGDF 2023 Charcot, khuyến cáo 5). Đường máu hơn 19 mmol/L chưa được xử trí, thêm thuốc ngủ và rượu ở người đang đi loạng choạng thì dễ té ngã, gãy xương (AGS Beers 2023 Bảng 2).",
+    "theo_doi": "Để ông nằm chờ đến sáng có kỹ thuật viên thì cùng lắm thêm một phim thường. Phim bình thường vẫn không loại trừ được Charcot và còn phải chụp cộng hưởng từ (IWGDF 2023 Charcot, khuyến cáo 8). Ông mất thêm một đêm chưa bó bột, chưa điều trị đường huyết, trong khi ca trực đang chờ.",
+    "cap_cuu": "Ông tỉnh, sinh hiệu ổn, không sốt, ketone máu 0,4 mmol/L: chưa có dấu hiệu đe dọa tính mạng. Đẩy đi kiểu cấp cứu mà không giấy tờ, không bất động, không nói rõ nghi Charcot thì dễ chỉ được xử trí cơn đau rồi cho về, vẫn đi trên bàn chân đó."
+   },
+   "loi_mo": "Bác sĩ cho tôi thuốc gì hết tê với ngủ được đi. Tôi đi ba chỗ rồi, uống cả vốc thuốc mà có đỡ gì đâu, nói thiệt tôi hết tin rồi.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "148/86",
+    "nhiet": 37.0,
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hai bàn chân tê, rát như bỏng, đêm nặng hơn, nằm xuống là không ngủ được. Đi ba nơi mà không đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Nơi thứ nhất: phòng mạch gần nhà nói gút, cho colchicin và meloxicam. Nơi thứ hai (6 tuần trước): phòng khám đa khoa thử acid uric 452 µmol/L, chụp X-quang bàn chân trái ghi 'chưa thấy gãy', X-quang thắt lưng 'thoái hóa L4–L5', nói gút kèm chèn ép rễ, cho thuốc đau và vitamin 3B (uống 2 tuần, đã hết). Nơi thứ ba: nói 'tê thấp', cho thuốc gói không rõ thành phần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba chẩn đoán cũ đều chưa giải thích được bàn chân"
+    },
+    {
+     "id": "te_dac_diem",
+     "noi_dung": "Tê rát cả hai bàn chân lên tới cổ chân, hai bên như nhau, khoảng một năm nay; bàn tay bình thường; đi như đạp trên bông, trời tối hay loạng choạng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đối xứng, phụ thuộc chiều dài"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 8 tuần trước, tan ca đêm ăn ốc xào, uống 2 lon bia ở quán vỉa hè trước cổng kho; sáng dậy bàn chân trái sưng ấm. Đêm đó đi phân lỏng một lần. Ông tin là gút do ăn ốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc khởi phát người bệnh tự gán nguyên nhân"
+    },
+    {
+     "id": "va_cham",
+     "noi_dung": "Hai hôm trước bữa ốc, đi tuần ban đêm hụt chân xuống rãnh thoát nước, lật bàn chân trái. Không đau gì nên quên luôn, vẫn đi hết ca.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi té, hụt chân, trẹo chân, va đập khi đi tuần trước lúc chân sưng",
+     "k": 1,
+     "y": "Chấn thương nhỏ không đau trên bàn chân mất cảm giác"
+    },
+    {
+     "id": "chan_trai",
+     "noi_dung": "Bàn chân trái sưng, ấm từ đó tới nay, đau rất ít, giày bảo hộ chật nên xỏ dép đi tuần. Mỗi ca vẫn đi bộ như thường.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi bàn chân có sưng, nóng, đỏ, giày còn vừa không, hoặc đề nghị cởi dép tất xem cả hai chân",
+     "k": 1,
+     "y": "Sưng nóng một bên kéo dài"
+    },
+    {
+     "id": "cortico",
+     "noi_dung": "Khoảng 5 tuần nay tự mua ở tiệm thuốc viên nhỏ màu hồng, vỉ ghi prednisolon 5 mg, mỗi ngày 3 viên (sáng 2, chiều 1), chưa ngưng ngày nào. Còn mấy viên meloxicam, thỉnh thoảng uống thêm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi thuốc tự mua, thuốc giảm đau đang dùng, hoặc đề nghị đem hết thuốc ra xem",
+     "k": 1,
+     "y": "Corticoid tự mua hơn 4 tuần, kèm NSAID"
+    },
+    {
+     "id": "dtd",
+     "noi_dung": "Đái tháo đường típ 2 chín năm, metformin 850 mg ngày 2 viên; tăng huyết áp, amlodipin 5 mg. Hơn một năm chưa xét nghiệm lại. Chưa bao giờ được khám bàn chân hay thử vitamin B12.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nền bệnh, chưa tầm soát biến chứng"
+    },
+    {
+     "id": "tang_duong",
+     "noi_dung": "Khoảng một tháng nay khát, uống nhiều, đêm đi tiểu 3–4 lần, sụt chừng 2 kg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tăng glucose máu"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Sáng tan ca uống 3 ly nhỏ rượu trắng (mỗi ly chừng 30 mL) cho dễ ngủ, khoảng 15 năm nay; có hôm nghỉ uống cũng không run, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu khoảng 3 đơn vị mỗi ngày"
+    },
+    {
+     "id": "b12",
+     "noi_dung": "Ăn uống bình thường, không ăn chay, chưa mổ dạ dày, không uống thuốc dạ dày lâu ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà nguy cơ thiếu B12 ngoài metformin, colchicin"
+    },
+    {
+     "id": "re",
+     "noi_dung": "Lưng mỏi khi ngồi lâu, không lan xuống chân, chân không yếu, tiểu tiện tự chủ, không tê vùng ngồi yên xe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu chèn ép rễ, đuôi ngựa"
+    },
+    {
+     "id": "am",
+     "noi_dung": "Không sốt, bàn chân không trầy xước, không đau bắp chân, ngón chân cái không đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà nhiễm trùng, huyết khối, gút điển hình"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Không đau thượng vị, không đi phân đen.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "An toàn khi đang uống corticoid và NSAID"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Bảo vệ kho hàng, ca đêm 12 giờ, mỗi giờ đi tuần một vòng, mang giày bảo hộ mũi cứng. Tối nay 22 giờ vào ca, đang thiếu người thay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tải trọng lên bàn chân và rào cản nghỉ việc"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ban ngày chỉ ngủ được 2–3 giờ: chân rát, phải dậy đi tiểu, xóm trọ ồn. Trước uống rượu là ngủ, nay hết tác dụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ có nhiều nguyên nhân đang sửa được"
+    },
+    {
+     "id": "phuong_tien",
+     "noi_dung": "Tự chạy xe máy tới. Con trai tên Huy ở cách đây 3 km, có xe, gọi là qua chở đi bệnh viện tỉnh được (cách chừng 25 km).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phương tiện chuyển tuyến không tì chân"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Thiệt ra tôi tới xin thuốc ngủ. Tuần rồi ngủ gật trong ca, bị lập biên bản, thêm lần nữa là mất việc. Cái chân thì gút, từ từ nó hết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi ông mong gì nhất, sao tối nay lại tới, hoặc lắng nghe chuyện công việc",
+     "k": 1,
+     "y": "Lý do thật: xin thuốc ngủ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời mạch lạc, vẻ mệt vì thiếu ngủ. Mặt tròn đầy, da mỏng, vài mảng bầm ở hai cẳng tay. Môi hơi khô. Cân 64 kg, cao 164 cm (BMI 23,8).",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Bàn chân và cổ chân TRÁI sưng, ấm hơn rõ, da hơi đỏ, da lành. Nhiệt kế hồng ngoại ở cùng một điểm mu giữa bàn chân: trái 34,1 °C, phải 31,0 °C (chênh 3,1 °C). Gan chân, kẽ ngón không loét, không vết đâm. Bắp chân hai bên mềm, không đau, chu vi bằng nhau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Monofilament 10 g: mất cảm giác cả 3 vị trí ở mỗi bàn chân (đúng dưới 2/3 lần). Rung âm thoa 128 Hz giảm ở ngón cái hai bên; cảm giác kim nhọn giảm kiểu mang vớ tới giữa cẳng chân; phản xạ gân gót mất hai bên, gân gối còn. Sức cơ 5/5. Cảm giác quanh hậu môn – yên ngựa bình thường. Romberg hơi chao.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân và chày sau bắt rõ, đều hai bên; đầu ngón hồng, ấm.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Cổ chân – giữa bàn chân trái phù nề, ấn đau rất ít; khớp bàn–ngón cái hai bên không sưng đau. Thắt lưng hơi cứng, Lasègue âm tính hai bên.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không loét, không nứt kẽ; da bàn chân khô, chai mỏng ở đầu các xương đốt bàn. Không ban, không hạt tophi.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 148/86 mmHg; đứng 3 phút 140/84 mmHg, không choáng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p; T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang đều hai bên, không ran.",
+     "k": 0,
+     "hien": "Thở 18 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang đều, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn thượng vị không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "19,4 mmol/L (ăn cơm cách đây 2,5 giờ).",
+     "ab": 1,
+     "n": "Đường máu mao mạch cao kèm khát, tiểu nhiều: đủ một tiêu chí chuyển tuyến (QĐ 5904/2019, bài Đái tháo đường, Bước 4A, tiêu chí 4)."
+    },
+    "ketone_mm": {
+     "v": "u",
+     "r": "0,4 mmol/L.",
+     "n": "Để biết có toan ceton đi kèm hay không trước khi quyết mức độ khẩn."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose 3+, ketone âm tính, protein âm tính, bạch cầu âm tính, nitrit âm tính.",
+     "ab": 1
+    },
+    "abi": {
+     "v": "a",
+     "r": "ABI phải 1,08; trái 1,05.",
+     "n": "Mạch rõ; đo thêm để ghi vào giấy chuyển."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 90 l/p, không rối loạn nhịp, không thay đổi ST–T."
+    },
+    "xq_khop": {
+     "v": "e",
+     "r": "(Nếu ở nơi chụp được) Phù mô mềm bàn–cổ chân trái, chưa thấy gãy hay trật khớp rõ.",
+     "n": "Làm ở tuyến trên ngay tối nay (IWGDF 2023 Charcot, khuyến cáo 6); phim bình thường không loại trừ (khuyến cáo 8)."
+    },
+    "b12": {
+     "v": "u",
+     "r": "(Tuyến trên) Lấy máu trước khi bù vitamin B12.",
+     "n": "NICE NG239 mục 1.2.5, 1.3.4: có triệu chứng thần kinh và dùng metformin, colchicin."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Tuyến trên).",
+     "n": "Cần độ lọc cầu thận để chỉnh liều pregabalin (QĐ 3510/2025 mục 3.3.3.1)."
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "(Tuyến trên).",
+     "n": "Đánh giá kiểm soát đường huyết khi vào viện."
+    },
+    "acid_uric": {
+     "v": "n",
+     "r": "Đã làm 6 tuần trước: 452 µmol/L.",
+     "n": "Không giải thích được bàn chân sưng ấm 8 tuần mà đau rất ít; làm lại không đổi xử trí tối nay (NICE NG219 mục 1.1.2, 1.1.7)."
+    },
+    "xq_cot_song": {
+     "v": "n",
+     "r": "Đã chụp 6 tuần trước: thoái hóa L4–L5.",
+     "n": "Không trả lời câu hỏi bàn chân trái; khám không có dấu hiệu rễ."
+    },
+    "mri_cot_song": {
+     "v": "n",
+     "r": "Không làm được tại đây.",
+     "n": "Bệnh cảnh đối xứng, không yếu cơ: cộng hưởng từ cột sống hiếm khi cần (ADA 2026 mục 12)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "(Tuyến trên) CRP 14 mg/L.",
+     "n": "IWGDF 2023 Charcot, khuyến cáo 10: không dùng CRP, máu lắng, bạch cầu để chẩn đoán hay loại trừ Charcot."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Đang uống prednisolon liều trên sinh lý: không xét nghiệm suy thượng thận thường quy (ESE/ES 2024 R2.4)."
+    },
+    "dich_khop": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Bệnh cảnh không giống gút cấp; chọc dịch chỉ khi tuyến trên còn nghi gút (NICE NG219 mục 1.1.8)."
+    },
+    "doppler_tm_chi": {
+     "v": "a",
+     "r": "(Tuyến trên, nếu còn nghi huyết khối).",
+     "n": "Huyết khối tĩnh mạch sâu là chẩn đoán cần loại trừ (IWGDF 2023 Charcot, lý luận khuyến cáo 5)."
+    },
+    "mri_co_ban_chan": {
+     "v": "u",
+     "r": "(Tuyến trên) Phù tủy xương vùng giữa bàn chân trái, gãy dưới sụn nhỏ; không áp xe, không viêm xương.",
+     "n": "Phim thường bình thường không loại trừ được Charcot: cần cộng hưởng từ ở tuyến trên (IWGDF 2023 Charcot, khuyến cáo 8)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh đa dây thần kinh ngoại biên do đái tháo đường típ 2 (rượu góp phần), mất cảm giác bảo vệ, nghi bàn chân Charcot hoạt động bên trái (da lành); kèm tăng đường huyết có triệu chứng, dùng prednisolon kéo dài nguy cơ suy thượng thận",
+     "ok": 1,
+     "n": "Tê rát đối xứng, mất monofilament và phản xạ gót; một bàn chân sưng ấm chênh 3,1 °C, da lành, đau ít, sau hụt chân (IWGDF 2023 Charcot, khuyến cáo 1)."
+    },
+    {
+     "t": "Cơn gút cấp bàn chân trái do ăn ốc, uống bia",
+     "n": "Khởi phát qua đêm có thể gợi gút giữa bàn chân (NICE NG219 mục 1.1.2), nhưng sưng kéo dài 8 tuần, đau rất ít, sau hụt chân trên bàn chân mất cảm giác thì phải nghĩ Charcot trước. Acid uric 452 µmol/L chỉ dùng để xác nhận khi bệnh cảnh hợp (mục 1.1.7)."
+    },
+    {
+     "t": "Bệnh thần kinh do thiếu vitamin B12",
+     "n": "Phải loại trừ: metformin 9 năm, có uống colchicin, uống rượu (NICE NG239 Box 2; QĐ 3510/2025 mục 3.2.4). Chưa có xét nghiệm tối nay; không giải thích được bàn chân sưng ấm một bên."
+    },
+    {
+     "t": "Chèn ép rễ thắt lưng do thoái hóa L4–L5",
+     "n": "Phải loại trừ: tê đối xứng kiểu mang vớ, không đau lan, Lasègue âm, sức cơ 5/5, không triệu chứng đuôi ngựa; thoái hóa trên phim là phát hiện đi kèm (ADA 2026 mục 12: chỉ khảo sát thêm khi không điển hình)."
+    },
+    {
+     "t": "Viêm mô tế bào hoặc viêm xương bàn chân trái",
+     "n": "Da lành, không vết thương, không sốt nên ít khả năng, nhưng tuyến trên vẫn phải loại trừ (IWGDF 2023 Charcot, lý luận khuyến cáo 5)."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sâu chân trái",
+     "n": "Bắp chân mềm, chu vi bằng nhau; vẫn là chẩn đoán cần loại trừ trước khi kết luận Charcot (IWGDF 2023 Charcot, lý luận khuyến cáo 5)."
+    },
+    {
+     "t": "Mất ngủ không thực tổn đơn thuần",
+     "n": "Đang có đau rát, tiểu đêm do đường máu cao, rượu, corticoid và làm ca đêm; chưa thể coi là mất ngủ đơn thuần."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến ngay tối nay đến bệnh viện đa khoa tỉnh (nội tiết, X-quang và cộng hưởng từ, chăm sóc bàn chân), có giấy chuyển đầy đủ và gọi báo trước",
+     "v": "c",
+     "n": "Bàn chân ấm, sưng, đỏ ở người có bệnh thần kinh: chụp X-quang, không tì, chuyển khẩn (ADA 2026 mục 12); tê giảm cảm giác chân kèm triệu chứng tăng glucose máu là tiêu chí chuyển tuyến (QĐ 5904/2019, Bước 4A, tiêu chí 4–5)."
+    },
+    {
+     "t": "Bất động giảm tải chân trái trước khi đi: nẹp bột cao đến gối, không chống chân trái, xe lăn hoặc hai nạng, con trai chở (không tự chạy xe), nghỉ ca đêm nay",
+     "v": "c",
+     "n": "IWGDF 2023 Charcot, khuyến cáo 5, 19, 20: bất động, giảm tải cao đến gối ngay khi nghi, trong lúc chờ xác chẩn; ADA 2026 mục 12: hoàn toàn không chịu lực."
+    },
+    {
+     "t": "Không ngừng đột ngột prednisolon, không tăng liều; ghi rõ liều, thời gian dùng vào giấy chuyển để bệnh viện giảm dần; dặn dấu hiệu suy thượng thận",
+     "v": "c",
+     "n": "Dùng hơn 3–4 tuần, trên 4–6 mg/ngày, có dạng Cushing: coi như có suy thượng thận do thuốc (ESE/ES 2024 R2.2, R2.10); dùng dưới 3–4 tuần mới ngưng ngay được (R2.1)."
+    },
+    {
+     "t": "Ngưng meloxicam, colchicin và thuốc gói không rõ thành phần",
+     "v": "c",
+     "n": "Người cao tuổi, tăng huyết áp: tránh NSAID nếu có thể (QĐ 361/2014, phụ lục NSAID); NSAID cùng corticoid tăng nguy cơ xuất huyết tiêu hóa trên (JSGE 2026); gút chưa được xác nhận (NICE NG219 mục 1.1.8)."
+    },
+    {
+     "t": "Chưa kê thuốc ngủ tối nay; xử trí đau, đường huyết trước; nếu còn mất ngủ thì ưu tiên liệu pháp nhận thức – hành vi, thuốc (nếu thật cần) chỉ đợt ngắn không quá 4 tuần sau khi bàn lợi hại",
+     "v": "c",
+     "n": "European Insomnia Guideline 2023: CBT-I đầu tay, thuốc ≤ 4 tuần; AGS Beers 2023 Bảng 2: tránh benzodiazepin và Z-drug ở người cao tuổi; QĐ 2058/2020 Bài 27: hạn chế lạm dụng thuốc giải lo âu gây nghiện."
+    },
+    {
+     "t": "Giải thích rõ: chưa chắc là gút, bàn chân mất cảm giác nên ít đau vẫn có thể đang tổn thương xương khớp; đi tiếp dễ biến dạng, loét; bàn cách báo công ty và tìm người trực thay",
+     "v": "c",
+     "n": "IWGDF 2023 Charcot (lý luận khuyến cáo 5): đau có thể không có hoặc nhẹ; không điều trị nguy cơ gãy, trật, biến dạng, loét, nhiễm trùng, mất chi."
+    },
+    {
+     "t": "Dặn ngưng dùng rượu để ngủ; bỏ hẳn, hoặc nếu còn uống thì không quá 1–2 đơn vị mỗi ngày",
+     "v": "c",
+     "n": "QĐ 5481/2020: không quá 1–2 đơn vị (1 đơn vị = 30 mL rượu mạnh); QĐ 3510/2025 mục 3.2.4 và ADA 2026 mục 12 coi rượu là nguyên nhân bệnh thần kinh cần loại bỏ. Hai cách đều chấp nhận."
+    },
+    {
+     "t": "Khởi trị insulin tại phòng khám trước khi chuyển",
+     "v": "a",
+     "n": "Có triệu chứng và đường máu ≥ 16,7 mmol/L là lúc thường khởi insulin (ADA 2026 mục 9); người bệnh tới bệnh viện ngay tối nay nên để nơi có xét nghiệm, theo dõi khởi trị."
+    },
+    {
+     "t": "Giữ metformin, amlodipin; chưa chỉnh thuốc huyết áp tối nay",
+     "v": "a",
+     "n": "HA 148/86 mmHg, không triệu chứng cấp; bệnh viện chỉnh sau (mục tiêu < 140/90 theo QĐ 5481/2020 Bảng 5 hoặc < 130/80 theo ADA 2026 Table 13.2)."
+    },
+    {
+     "t": "Khởi thuốc đau thần kinh liều thấp (pregabalin 25 mg tối, hoặc gabapentin, duloxetin)",
+     "v": "a",
+     "n": "Bậc 1: gabapentinoid, SNRI (ADA 2026 KC 12.22); 25 mg là mức thấp nhất trong bảng pregabalin theo độ lọc (QĐ 3510/2025 mục 3.3.3.1). Người sắp chuyển ngay, chưa có độ lọc cầu thận: để bệnh viện khởi cũng được."
+    },
+    {
+     "t": "Kê amitriptylin tối để vừa giảm đau vừa dễ ngủ",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: tránh chống trầm cảm ba vòng ở người cao tuổi (kháng cholinergic, an thần, té ngã)."
+    },
+    {
+     "t": "Thêm benfotiamine hoặc alpha-lipoic acid",
+     "v": "a",
+     "n": "QĐ 3510/2025 mục 3.3.2; không phải việc khẩn tối nay."
+    },
+    {
+     "t": "Paracetamol 500 mg khi đau",
+     "v": "a",
+     "n": "Dưới 3 g/ngày ở người cao tuổi (QĐ 361/2014) hoặc dưới 4 g/ngày (AHA/ACC 2025)."
+    },
+    {
+     "t": "Kê thêm colchicin, NSAID cho 'cơn gút' rồi hẹn 2 tuần",
+     "v": "w",
+     "n": "Bỏ sót bàn chân Charcot; NSAID chồng corticoid ở người cao tuổi (QĐ 361/2014; JSGE 2026)."
+    },
+    {
+     "t": "Kê diazepam hoặc zolpidem để ngủ ban ngày rồi cho đi làm",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2, 3: tăng té ngã, gãy xương, tai nạn xe ở người cao tuổi."
+    },
+    {
+     "t": "Cho mang giày rộng hoặc băng cổ chân thấp để tối nay vẫn đi tuần",
+     "v": "w",
+     "n": "IWGDF 2023 Charcot, khuyến cáo 18: dụng cụ dưới cổ chân không đủ bất động, giảm tải."
+    },
+    {
+     "t": "Kê kháng sinh vì nghĩ viêm mô tế bào, hẹn 48 giờ",
+     "v": "w",
+     "n": "Không sốt, da lành; làm chậm việc bất động bàn chân nghi Charcot (IWGDF 2023 Charcot, khuyến cáo 5)."
+    },
+    {
+     "t": "Bảo ngừng prednisolon ngay từ hôm nay",
+     "v": "h",
+     "n": "Nguy cơ suy thượng thận cấp sau 5 tuần dùng, có dạng Cushing (ESE/ES 2024 R2.2, R2.10)."
+    },
+    {
+     "t": "Tiêm hoặc tăng corticoid cho bàn chân sưng",
+     "v": "h",
+     "n": "Không dùng methylprednisolon điều trị Charcot hoạt động (IWGDF 2023 Charcot, khuyến cáo 21); làm đường máu cao thêm (ESE/ES 2024 Bảng 5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh đa dây thần kinh ngoại biên đối xứng do đái tháo đường típ 2, rượu góp phần",
+     "Mất cảm giác bảo vệ hai bàn chân",
+     "Nghi bàn chân Charcot hoạt động bên trái, da lành, sau chấn thương nhỏ không đau",
+     "Tăng đường huyết có triệu chứng",
+     "Prednisolon tự mua 5 tuần, có dạng Cushing: nguy cơ suy thượng thận do thuốc",
+     "Còn phải loại trừ: thiếu B12, chèn ép rễ, nhiễm trùng, huyết khối, gút"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: tách hai chuyện đang bị gộp. Tê rát đối xứng một năm là bệnh đa dây thần kinh; bàn chân trái sưng ấm 8 tuần là chuyện mới (bệnh đa dây thần kinh phụ thuộc chiều dài: QĐ 3510/2025 mục 3). Bữa ốc là mốc người bệnh tự gán; hụt chân hai hôm trước mới là điều cần hỏi ra.",
+     "Khám: cởi giày tất cả hai chân. Khám cảm giác bằng monofilament cùng ít nhất một test khác (ADA 2026 KC 12.24) hoặc một công cụ sàng lọc (QĐ 3510/2025 mục 3.2.2); so nhiệt độ hai bàn chân, bắt mạch.",
+     "Charcot hoạt động phải nghĩ tới khi người đái tháo đường có bệnh thần kinh, da lành mà bàn chân ấm, phù hoặc đỏ hơn bên kia (IWGDF 2023 Charcot, khuyến cáo 1). Đau có thể không có hoặc nhẹ. Chênh nhiệt độ nhạy nhưng không đặc hiệu, không tự nó xác chẩn (IWGDF 2023).",
+     "Phim 'chưa thấy gãy' 6 tuần trước không loại trừ: X-quang thường có thể bình thường, phải chụp cộng hưởng từ (IWGDF 2023 Charcot, khuyến cáo 8).",
+     "Bệnh thần kinh do đái tháo đường là chẩn đoán loại trừ (ADA 2026 mục 12): rà rượu, thiếu B12 (metformin, colchicin), suy giáp, suy thận (QĐ 3510/2025 mục 3.2.4). Không đau lan, không yếu, Lasègue âm nên không theo hướng chèn ép rễ; đừng để phim thoái hóa dẫn đường.",
+     "Từng khám 3 nơi: hỏi từng nơi đã nghĩ gì, đã làm gì, đem giấy và thuốc ra; không làm lại acid uric, X-quang lưng cho có."
+    ],
+    "phan_tich_xu_tri": [
+     "Vì sao chuyển tối nay: nghi Charcot hoạt động cần X-quang, cộng hưởng từ và bó bột, phòng khám ngoài giờ không làm được (IWGDF 2023 Charcot, khuyến cáo 5, 6, 8, 16); đường máu cao có triệu chứng (QĐ 5904/2019, Bước 4A).",
+     "Trước khi đi: bất động cao đến gối, không chịu lực, gọi Huy chở; đo lại sinh hiệu, đường máu; không cho thuốc làm buồn ngủ; không để người bệnh tự chạy xe.",
+     "Giấy chuyển và cuộc gọi: lý do (bàn chân trái sưng ấm 8 tuần, chênh 3,1 °C, sau hụt chân, nghi Charcot hoạt động), nền đái tháo đường, glucose 19,4, ketone 0,4, prednisolon 15 mg/ngày khoảng 5 tuần, meloxicam, colchicin, thuốc gói, metformin, vitamin 3B đã uống, rượu, kết quả 3 nơi, đã bất động gì (các số liệu lấy từ ca; mẫu giấy chuyển không có trong tài liệu đã tải).",
+     "Cảnh báo người nhận: có thể đã ức chế trục thượng thận; nôn, tiêu chảy, tụt huyết áp phải nghĩ cơn suy thượng thận và dùng glucocorticoid đường tiêm (ESE/ES 2024 R3.1, R3.2).",
+     "Xin thuốc ngủ là lý do thật: ghi nhận nỗi lo mất việc, hứa xem lại giấc ngủ sau khi hết đau và đường máu ổn, đề nghị giấy nghỉ hợp lệ khi bệnh viện xác chẩn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Prednisolon (đang tự uống)",
+      "ham_luong": "5 mg",
+      "lieu": "Giữ 2 viên sáng, 1 viên chiều",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Đến khi bệnh viện đánh giá và lập lịch giảm",
+      "ghi_chu": "Không ngừng đột ngột, không tăng (ESE/ES 2024 R2.2, R2.10)."
+     },
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "850 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trong hoặc sau bữa ăn",
+      "so_ngay": "Chờ bệnh viện quyết",
+      "ghi_chu": "Đang dùng, không đổi tối nay."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Đang dùng, giữ nguyên."
+     },
+     {
+      "thuoc": "Meloxicam, colchicin, thuốc gói (NGƯNG)",
+      "ham_luong": "Theo vỉ đang có",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ tối nay",
+      "so_ngay": "Ngưng hẳn",
+      "ghi_chu": "Tránh NSAID ở người cao tuổi, tăng huyết áp (QĐ 361/2014); đem theo cả túi thuốc cho bệnh viện."
+     },
+     {
+      "thuoc": "Paracetamol (khi đau)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần khi đau, chia 2–4 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Đến khi được khám ở bệnh viện",
+      "ghi_chu": "Tổng dưới 3 g/ngày (QĐ 361/2014) hoặc dưới 4 g/ngày (AHA/ACC 2025); mức 3 g thận trọng hơn."
+     }
+    ],
+    "dan_do": [
+     "Từ giờ không đứng, không đi trên chân trái; không tháo nẹp; Huy chở đi ngay, không tự chạy xe máy.",
+     "Đem theo toàn bộ thuốc (cả vỉ prednisolon, thuốc gói), giấy xét nghiệm và phim của ba nơi.",
+     "Tối nay không đi trực, không uống rượu; báo công ty, sẽ có giấy khi bệnh viện khám xong.",
+     "Không tự ngưng viên hồng. Nôn, tiêu chảy, lả đi, choáng khi ngồi dậy, lơ mơ: đi cấp cứu ngay và nói đang uống prednisolon (ESE/ES 2024 R3.2).",
+     "Chân đỏ lan, sốt, đau tăng nhiều, bắp chân căng đau hoặc khó thở: báo cấp cứu ngay."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 7 tháng",
+   "tiep_don": "Tối thứ Bảy, 7 tháng sau. Ông mang giấy của bệnh viện tỉnh: Charcot bàn chân trái hoạt động giai đoạn sớm (X-quang chưa gãy; cộng hưởng từ phù tủy xương, gãy dưới sụn nhỏ vùng giữa bàn chân), không phải gút; bó bột tiếp xúc toàn phần rồi ủng không tháo được, khoảng 5 tháng; lui bệnh 6 tuần trước, đã cấp giày – lót đặt làm. HbA1c 9,8% lúc vào viện, 7,1% cách đây 3 tuần; B12 410 ng/L. Đang tiêm insulin glargine 14 UI tối, metformin, amlodipin, atorvastatin 20 mg, pregabalin 50 mg tối, benfotiamine 150 mg × 2. Prednisolon đã giảm dần, ngưng 3 tháng; cortisol 8 giờ sáng 11 µg/dL.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi đi chụp lại cộng hưởng từ khi chân không sưng, không chênh nhiệt độ thì ông mất thêm tiền và một ngày ngủ bù, cách chăm sóc không đổi. Đánh giá lui bệnh đã dựa trên nhiệt độ, phù và hình ảnh (IWGDF 2023 Charcot, khuyến cáo 13).",
+    "nhap_vien": "Cho nằm viện một người đã lui bệnh, không loét, đường máu gần đạt chỉ làm ông mất thu nhập và thêm lo. Điều ông cần là giày đúng, theo dõi bàn chân tại nhà và lịch hẹn."
+   },
+   "loi_mo": "Chân hết sưng, hết rát rồi bác sĩ, ngủ cũng được. Bác sĩ ghi cho tôi cái giấy khỏi hẳn để đi làm lại. Mà đôi giày kỳ cục kia bỏ được chưa, mấy thứ thuốc này uống tới chừng nào?",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "134/78",
+    "nhiet": 36.6,
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Hết đau rát khoảng 3 tháng, chân trái hết sưng; muốn xin giấy đi làm ca đêm lại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám"
+    },
+    {
+     "id": "hien_tai",
+     "noi_dung": "Còn tê bì nhẹ, đi trong tối vẫn hơi chao, không đau; ban ngày ngủ 6–7 giờ, không cần thuốc, không cần rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết triệu chứng đau, còn triệu chứng mất cảm giác"
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Đã trực thử hai đêm bằng giày bảo hộ cũ, vì giày đặt làm nóng bí, đồng nghiệp trêu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi đang mang giày gì lúc đi tuần, mang giày đặt làm bao nhiêu giờ mỗi ngày",
+     "k": 1,
+     "y": "Giày không phù hợp, nguy cơ loét và tái hoạt động"
+    },
+    {
+     "id": "do_nhiet",
+     "noi_dung": "Hai tuần nay bỏ đo nhiệt độ bàn chân vì thấy hết sưng rồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bỏ tự theo dõi"
+    },
+    {
+     "id": "vet",
+     "noi_dung": "Chân phải không sưng nóng; chưa thấy phồng rộp hay vết loét, nhưng ít khi soi gan chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự khám chân chưa đủ"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Chưa lần nào run, vã mồ hôi, đói lả. Đường sáng đo ở nhà 6–7 mmol/L. Đêm trực hay bỏ bữa phụ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ hạ đường huyết khi tiêm insulin và làm đêm"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Từ khi nằm viện gần như bỏ, thỉnh thoảng một ly đám tiệc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rượu đã giảm"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống, tiêm đều. Muốn bỏ pregabalin vì hết đau, sợ uống nhiều hại thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Câu hỏi khi nào ngưng thuốc"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Công ty chỉ giữ người có giấy đủ sức khỏe. Tôi sợ ghi 'còn bệnh' là mất việc, nên mới xin ghi khỏi hẳn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi vì sao cần giấy, lo nhất điều gì",
+     "k": 1,
+     "y": "Lo mất việc sau khi khỏi"
+    }
+   ],
+   "kham": {
+    "chi_duoi": {
+     "a": "Hai bàn chân không sưng, không đỏ. Mu giữa bàn chân: trái 31,4 °C, phải 31,0 °C (chênh 0,4 °C). Vòm chân hai bên giữ được, không thấy biến dạng. Mép trong bàn chân trái có mảng đỏ kèm chai mới chỗ giày bảo hộ cạ, da còn lành.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Monofilament 10 g vẫn mất cả 3 vị trí ở mỗi bàn chân; rung 128 Hz giảm; phản xạ gót mất; sức cơ 5/5.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân, chày sau rõ hai bên.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Cổ chân, giữa bàn chân trái vận động tốt, không đau, không lỏng khớp.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, vui hơn. Mặt hết tròn, hết mảng bầm. Cân 65 kg.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p; T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "6,8 mmol/L (trước ăn tối).",
+     "n": "Người tiêm insulin, làm ca đêm: đo để đối chiếu sổ đường (QĐ 5481/2020, Phần 10)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose âm tính, ketone âm tính, protein âm tính."
+    },
+    "hba1c": {
+     "v": "n",
+     "r": "Cách đây 3 tuần: 7,1%.",
+     "n": "Chưa cần làm lại; hàng quý khi vừa đổi điều trị (QĐ 5481/2020)."
+    },
+    "xq_khop": {
+     "v": "n",
+     "r": "Không cần.",
+     "n": "Lui bệnh vừa được xác nhận, xương đã liền; sưng, nóng trở lại thì đi khám ngay rồi mới tính chụp lại (IWGDF 2023 Practical)."
+    },
+    "b12": {
+     "v": "n",
+     "r": "Trong đợt nằm viện: 410 ng/L.",
+     "n": "Trên 350 ng/L ít khả năng thiếu (NICE NG239, bảng ngưỡng); theo dõi định kỳ."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Đã có: 11 µg/dL.",
+     "n": "Trên 10 µg/dL là trục đã hồi phục (ESE/ES 2024 R2.7)."
+    },
+    "acid_uric": {
+     "v": "n",
+     "r": "Không cần.",
+     "n": "Bệnh viện đã loại gút."
+    },
+    "mri_co_ban_chan": {
+     "v": "n",
+     "r": "Không cần làm lại.",
+     "n": "Lui bệnh vừa được bệnh viện xác nhận, không có dấu hiệu viêm mới (IWGDF 2023 Charcot, khuyến cáo 13)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Charcot bàn chân trái đã lui bệnh, còn bệnh đa dây thần kinh đái tháo đường mất cảm giác bảo vệ (nay hết đau); có vùng tiền loét do giày không phù hợp, nguy cơ tái hoạt động; đái tháo đường cải thiện, đã ngưng corticoid, trục thượng thận hồi phục",
+     "ok": 1,
+     "n": "Hết sưng, chênh 0,4 °C, đã liền trên hình ảnh (IWGDF 2023: định nghĩa lui bệnh); monofilament vẫn mất."
+    },
+    {
+     "t": "Đã khỏi hoàn toàn, không cần theo dõi bàn chân",
+     "n": "Hết đau và hết sưng không phải hết bệnh thần kinh; Charcot có thể tái hoạt động (IWGDF 2023 Charcot)."
+    },
+    {
+     "t": "Charcot bàn chân trái tái hoạt động",
+     "n": "Không sưng, không đỏ, chênh 0,4 °C: chưa có bằng chứng."
+    },
+    {
+     "t": "Nhiễm trùng, loét bàn chân trái",
+     "n": "Da còn lành, không sốt; mảng đỏ đúng chỗ giày cạ, cần bỏ lực ép và xem lại."
+    },
+    {
+     "t": "Suy thượng thận sau ngưng corticoid",
+     "n": "Cortisol sáng 11 µg/dL, không mệt lả, không tụt huyết áp (ESE/ES 2024 R2.7)."
+    },
+    {
+     "t": "Bệnh thần kinh do thiếu vitamin B12",
+     "n": "B12 410 ng/L, ít khả năng (NICE NG239); vẫn theo dõi vì còn dùng metformin."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Mang giày và lót đặt làm mọi lúc, kể cả khi đi tuần; không quay lại giày bảo hộ cũ; cần bảo hộ thì đặt giày bảo hộ theo khuôn chân",
+     "v": "c",
+     "n": "IWGDF 2023 Charcot, khuyến cáo 25: giày, lót nâng đỡ đúng hình dạng chân để phòng tái hoạt động; có chai, đỏ là dấu tải lực bất thường cần giày trị liệu (IWGDF 2023 Practical, mục 3.4)."
+    },
+    {
+     "t": "Soi hai bàn chân và đo nhiệt độ mỗi ngày; chênh trên 2,2 °C hai ngày liền, hoặc sưng, đỏ, phồng rộp thì giảm đi lại và đến khám ngay",
+     "v": "c",
+     "n": "IWGDF 2023 Prevention, khuyến cáo 7; QĐ 3510/2025 mục 3.5: kiểm tra chân hằng ngày, báo ngay khi sưng, nóng, loét."
+    },
+    {
+     "t": "Đi làm lại có điều kiện: tăng dần quãng đi, xen kẽ ngồi trực, mang giày đúng; giấy ghi đúng tình trạng và điều kiện, không ghi 'khỏi hẳn'",
+     "v": "c",
+     "n": "IWGDF 2023 Practical: sau lui bệnh tăng tải từ từ vì nguy cơ tái hoạt động; còn mất cảm giác bảo vệ (ADA 2026 mục 12)."
+    },
+    {
+     "t": "Hẹn khám bàn chân tại chuyên khoa 3–6 tháng/lần, đến ngay khi có dấu hiệu",
+     "v": "c",
+     "n": "ADA 2026 mục 12: xếp bàn chân Charcot vào biến dạng cần chuyên khoa theo dõi; Table 12.1: mất cảm giác kèm biến dạng 3–6 tháng, chỉ mất cảm giác 6–12 tháng. IWGDF 2023 không đưa Charcot vào bảng phân tầng."
+    },
+    {
+     "t": "Giữ kiểm soát đường huyết với mục tiêu cá thể hóa; chuẩn bị bữa phụ và đường cho ca đêm, đo khi nghi hạ đường, dưới 3,9 mmol/L hoặc có triệu chứng thì uống 10–15 g glucose",
+     "v": "c",
+     "n": "Mục tiêu HbA1c < 7,5% (QĐ 5481/2020 Bảng 5) hoặc < 7% (ADA 2026 KC 6.3a), nới khi suy yếu (KC 6.5); xử trí hạ đường huyết theo QĐ 5904/2019."
+    },
+    {
+     "t": "Pregabalin: hoặc tiếp tục liều thấp và xét lại mỗi lần khám, hoặc giảm dần trong ít nhất 1 tuần rồi ngưng nếu vẫn hết đau",
+     "v": "c",
+     "n": "NICE CG173 mục 1.1.6–1.1.7: xét nhu cầu định kỳ, giảm từ từ khi ngưng; QĐ 3510/2025 mục 3.3.3.1: không ngừng đột ngột."
+    },
+    {
+     "t": "Tiếp tục không dùng rượu để ngủ; bỏ hẳn hoặc không quá 1–2 đơn vị mỗi ngày",
+     "v": "a",
+     "n": "Không quá 1–2 đơn vị (QĐ 5481/2020) hoặc bỏ hẳn (QĐ 3510/2025 mục 3.2.4; ADA 2026 mục 12)."
+    },
+    {
+     "t": "Xét chỉnh thuốc huyết áp ở lần khám nội tiết nếu còn trên đích",
+     "v": "a",
+     "n": "HA 134/78 mmHg: đạt < 140/90 (QĐ 5481/2020 Bảng 5), chưa đạt < 130/80 (ADA 2026 Table 13.2)."
+    },
+    {
+     "t": "Tiếp tục benfotiamine",
+     "v": "a",
+     "n": "QĐ 3510/2025 mục 3.3.2.2: liều 300–450 mg/ngày, có thể dùng cả trong bệnh thần kinh do rượu."
+    },
+    {
+     "t": "Xét nghiệm B12 hằng năm khi còn metformin",
+     "v": "a",
+     "n": "ADA 2026 mục 13 (dùng trên 4 năm) và Bảng 4.1 (trên 5 năm): ông đã 9 năm, cả hai đều áp dụng."
+    },
+    {
+     "t": "Giữ vệ sinh giấc ngủ, dùng CBT-I nếu mất ngủ trở lại, không cần thuốc ngủ",
+     "v": "a",
+     "n": "European Insomnia Guideline 2023: CBT-I là điều trị đầu tay."
+    },
+    {
+     "t": "Đồng ý bỏ giày đặt làm, đi giày bảo hộ cũ và thôi theo dõi chân",
+     "v": "h",
+     "n": "Giày không phù hợp, đi chân trần là nguyên nhân lớn gây chấn thương, loét ở người mất cảm giác bảo vệ (IWGDF 2023 Practical, mục 3.4)."
+    },
+    {
+     "t": "Ngưng pregabalin ngay từ tối nay",
+     "v": "w",
+     "n": "Thuốc chống co giật không được ngừng đột ngột (QĐ 3510/2025 mục 3.3.3.1)."
+    },
+    {
+     "t": "Gửi lên tỉnh chụp lại cộng hưởng từ dù không có dấu hiệu viêm",
+     "v": "w",
+     "n": "Lui bệnh vừa được kết luận trên cả nhiệt độ, phù và hình ảnh (IWGDF 2023 Charcot, khuyến cáo 13); không có dấu hiệu mới thì không có lý do chụp lại."
+    },
+    {
+     "t": "Cấp giấy ghi 'khỏi hẳn, làm việc không hạn chế'",
+     "v": "w",
+     "n": "Sai tình trạng: còn mất cảm giác bảo vệ, nguy cơ tái hoạt động (IWGDF 2023 Charcot)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Charcot bàn chân trái đã lui bệnh",
+     "Bệnh đa dây thần kinh đái tháo đường còn mất cảm giác bảo vệ, hết đau",
+     "Mảng đỏ, chai tiền loét do giày bảo hộ cũ, nguy cơ tái hoạt động",
+     "Đái tháo đường cải thiện (HbA1c 7,1%)",
+     "Đã ngưng corticoid, trục thượng thận hồi phục"
+    ],
+    "phan_tich_chan_doan": [
+     "Lui bệnh là hết dấu hiệu viêm lâm sàng và liền xương trên phim (IWGDF 2023 Charcot, định nghĩa); cần xét cả nhiệt độ, phù, hình ảnh, không có ngưỡng tuyệt đối (khuyến cáo 13).",
+     "'Đỡ hoàn toàn' ở đây là hết đau rát, hết sưng. Bệnh thần kinh không khỏi: monofilament vẫn mất. Cần nói rõ hai ý này cho người bệnh.",
+     "Hỏi giày lúc đi tuần và cởi giày khám: mảng đỏ mới là cảnh báo sớm nhất."
+    ],
+    "phan_tich_xu_tri": [
+     "Khi nào coi là ổn: không sưng đỏ, chênh nhiệt độ nhỏ, hình ảnh đã liền (bệnh viện xác nhận); khi nào làm lại phim: sưng, nóng trở lại thì bất động ngay và chuyển lại đội bàn chân (IWGDF 2023 Charcot, khuyến cáo 5).",
+     "Thuốc dùng tới bao giờ: corticoid đã xong; pregabalin ngưng được nếu hết đau, giảm dần; insulin do đơn vị nội tiết chỉnh theo đường máu, HbA1c; metformin, amlodipin dài hạn. Thời gian duy trì thuốc đau sau khi hết đau: không có trong tài liệu đã tải.",
+     "Xin giấy đi làm: ghi trung thực kèm điều kiện (giày đúng, ngồi nghỉ, tái khám); đó cũng là cách giữ việc lâu nhất."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Insulin glargine",
+      "ham_luong": "100 UI/mL",
+      "lieu": "14 UI/lần",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Buổi tối, cùng giờ",
+      "so_ngay": "Đến lần tái khám nội tiết",
+      "ghi_chu": "Giữ nguyên theo đơn bệnh viện, không đổi; đêm trực mang theo đường (QĐ 5904/2019)."
+     },
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "850 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trong hoặc sau bữa ăn",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "Đang dùng, không đổi."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "Đang dùng, giữ nguyên; HA 134/78 mmHg, đích < 140/90 (QĐ 5481/2020) hoặc < 130/80 (ADA 2026 Table 13.2)."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "Giữ theo đơn bệnh viện (cường độ vừa, ADA 2026 KC 10.18); có thêm yếu tố nguy cơ thì 40 mg cường độ cao cũng là lựa chọn (KC 10.20), bàn ở lần khám nội tiết."
+     },
+     {
+      "thuoc": "Pregabalin",
+      "ham_luong": "25 mg",
+      "lieu": "Giảm còn 1 viên tối trong 7 ngày rồi ngưng nếu vẫn không đau",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "7 ngày",
+      "ghi_chu": "Giảm dần ít nhất 1 tuần (QĐ 3510/2025 mục 3.3.3.1); bước giảm cụ thể không có trong tài liệu đã tải. Cách khác: giữ 50 mg tối, xét lại lần sau (NICE CG173 mục 1.1.6)."
+     },
+     {
+      "thuoc": "Benfotiamine",
+      "ham_luong": "150 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Đến lần tái khám",
+      "ghi_chu": "300 mg/ngày (QĐ 3510/2025 mục 3.3.2.2)."
+     }
+    ],
+    "dan_do": [
+     "Giày đặt làm mang mọi lúc, cả trong nhà; không đi chân trần, dép mỏng; trước khi xỏ giày sờ bên trong (QĐ 3510/2025 mục 3.5).",
+     "Mỗi ngày soi gan chân bằng gương, đo nhiệt độ hai chân, ghi sổ; chênh trên 2,2 °C hai ngày liền thì giảm đi lại, đến khám (IWGDF 2023 Prevention, khuyến cáo 7).",
+     "Chân sưng, nóng, đỏ lại dù không đau: ngừng đi, đến ngay.",
+     "Đêm trực ăn bữa phụ, mang viên đường; run, vã mồ hôi, đói lả thì đo, uống đường ngay (QĐ 5904/2019). Đo đường trước ăn sáng và trước ăn tối (QĐ 5481/2020, Phần 10).",
+     "Mệt lả, chán ăn, choáng, nôn trong năm tới: đi khám và báo từng dùng prednisolon.",
+     "Tái khám bàn chân sau 3 tháng, nội tiết theo hẹn (ADA 2026 Table 12.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Được bất động và chuyển ngay tối đó, ông Lợi được xác định Charcot giai đoạn sớm khi phim thường chưa thấy gãy, cùng đái tháo đường mất kiểm soát và nguy cơ suy thượng thận do prednisolon. Sau bó bột, 7 tháng bàn chân lui bệnh, không loét, không biến dạng, đi làm lại với giày đặt làm. Nếu tối đó cầm thuốc gút và thuốc ngủ về đi tuần tiếp, bàn chân có nguy cơ gãy, sụp vòm, loét.",
+ "nhieu": [
+  "Bữa ốc xào và bia vỉa hè trước hôm chân sưng, một lần đi phân lỏng",
+  "Acid uric 452 µmol/L",
+  "X-quang thắt lưng thoái hóa L4–L5",
+  "X-quang bàn chân trái 'chưa thấy gãy' 6 tuần trước"
+ ],
+ "bai_hoc_bien": [
+  "Đáp án là chuyển tuyến: bàn chân ấm, sưng một bên, da lành ở người đái tháo đường có bệnh thần kinh là Charcot cho tới khi chứng minh ngược lại; bất động trước, chuyển sau.",
+  "Từng khám 3 nơi: nghe lại từng chẩn đoán, xem thuốc, không lặp xét nghiệm đã trả lời; lấy lại lòng tin bằng cách khám chân thật kỹ.",
+  "Ngoài giờ: quyết bằng lâm sàng, que thử và nhiệt kế; không chờ phim.",
+  "Corticoid tự mua: đường máu cao, ức chế thượng thận, không được cắt đột ngột.",
+  "Lý do thật là thuốc ngủ: giải quyết nỗi lo mất việc, không kê vội.",
+  "Đỡ hoàn toàn: hết triệu chứng không có nghĩa hết mất cảm giác bảo vệ."
+ ],
+ "diem_nho": [
+  "Ít đau không loại trừ tổn thương nặng ở bàn chân mất cảm giác.",
+  "X-quang bình thường không loại trừ Charcot: cần cộng hưởng từ.",
+  "Nghi Charcot: bất động cao đến gối ngay.",
+  "Hỏi corticoid tự mua trước khi cho hay cắt thuốc."
+ ],
+ "nguon": [
+  "IWGDF 2023 – Charcot guideline (khuyến cáo 1, 5, 6, 8, 10, 13, 16, 18–21, 25; định nghĩa; lý luận), Prevention guideline (khuyến cáo 7, bảng phân tầng), Practical guidelines (mục 3.4, Charcot) – kho tltk-10000-ca",
+  "TL-0446 · ADA Standards of Care in Diabetes 2026, mục 12 (Neuropathy, Foot Care; KC 12.17–12.24; Table 12.1)",
+  "TL-0296 · ADA Standards of Care in Diabetes 2026 – mục 6 (KC 6.3a, 6.5), 9 (insulin), 13 và Bảng 4.1 (B12)",
+  "TL-0279 · QĐ 3510/QĐ-BYT 2025 – bệnh thần kinh đái tháo đường: mục 3.2.2, 3.2.4, 3.3.2, 3.3.3.1, 3.5; Phụ lục 01",
+  "TL-0284 · QĐ 5904/QĐ-BYT 2019 – bài Đái tháo đường, Bước 4A; xử lý hạ glucose máu",
+  "TL-0031 · QĐ 5481/QĐ-BYT 2020 – ĐTĐ típ 2: Bảng 5, đồ uống có cồn, theo dõi HbA1c",
+  "TL-0063 · ESE/Endocrine Society 2024 – suy thượng thận do glucocorticoid: R2.1–2.4, R2.7, R2.10, R3.1–3.2, Bảng 5",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014 – bệnh cơ xương khớp, phụ lục dùng NSAID",
+  "TL-0190 · JSGE 2026 – loét dạ dày tá tràng (NSAID và corticoid)",
+  "TL-0022 · AGS Beers Criteria 2023, Bảng 2, 3",
+  "TL-0464 · The European Insomnia Guideline 2023",
+  "TL-0443 · QĐ 2058/QĐ-BYT 2020 – Bài 27 Mất ngủ không thực tổn",
+  "TL-0462 · NICE NG239 (vitamin B12)",
+  "NICE NG219 (gút) và NICE CG173 (đau thần kinh) – kho tltk-10000-ca",
+  "TL-0297 · AHA/ACC 2025 tăng huyết áp (giới hạn paracetamol)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 02/01/2027.",
+  "Đã đọc: IWGDF 2023 (Charcot, Prevention, Practical), ADA 2026 mục 12 và các đoạn mục 4, 6, 9, 13; QĐ 3510/2025; QĐ 5904/2019; QĐ 5481/2020; ESE/ES 2024; NICE NG239, NG219, CG173; AGS Beers 2023; European Insomnia Guideline 2023; QĐ 2058/2020; QĐ 361/2014; JSGE 2026.",
+  "Thiếu tài liệu: thời gian duy trì thuốc đau thần kinh sau khi hết đau; bước giảm liều pregabalin; tương tác rượu – pregabalin; tiêu chuẩn cấp giấy đủ sức khỏe đi làm sau Charcot.",
+  "Suy rộng cần biết: IWGDF 2023 không xếp Charcot vào bảng phân tầng nguy cơ loét; lịch 3–6 tháng lấy theo ADA 2026 Table 12.1 (coi Charcot là biến dạng).",
+  "Diễn tiến, số đo nhiệt độ, kết quả tuyến trên là dữ liệu mô phỏng."
+ ]
+}
