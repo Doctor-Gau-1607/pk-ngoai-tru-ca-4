@@ -1,0 +1,531 @@
+{
+ "ma_ca": "TK-0388",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "TK_dong_kinh_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Thần kinh - tiền đình - giấc ngủ",
+  "chan_doan_dich": "Động kinh (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "Ngất",
+   "TIA",
+   "Hạ đường huyết"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Hướng dẫn viên du lịch",
+  "yeu_to_khoi_phat": "Sau stress công việc",
+  "thuoc_dang_dung": "Thuốc dị ứng tự mua",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Trọng Nghĩa",
+  "tuoi": 29,
+  "gioi": "Nam",
+  "nghe": "Hướng dẫn viên du lịch nội địa (tuyến Tây Nguyên và biển đảo)",
+  "can_nang": 68,
+  "chieu_cao": 172,
+  "xung_ho": "Bác sĩ gọi là ‘anh’. Anh Nghĩa xưng ‘em’, gọi bác sĩ là ‘bác sĩ’.",
+  "tinh_cach": "Hoạt ngôn, vui vẻ, kể chuyện liền mạch như đang thuyết minh, khéo lái sang chuyện khác khi chạm chỗ khó nói. Đang mùa tour, sợ mất việc, sợ công ty biết chuyện sức khỏe.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi chung ‘trước giờ có bệnh gì không’ thì đáp chắc nịch ‘em khỏe re’ rồi kể chuyện đoàn khách. Chỉ nói chấn thương đầu cũ và cơn lúc ngủ khi bác sĩ hỏi đúng chi tiết, giải thích vì sao cần biết, hứa giữ kín và không trách. Không bịa, nhưng không tự khai.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c68f66",
+   "toc": "#1f1812",
+   "kieuToc": "ngan",
+   "ao": "#2f8f83",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Mệt, đầu óc lơ mơ; hôm kia đang thuyết minh thì bị ‘đứng hình’",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám không có X-quang, CT, MRI, nội soi và không có máy điện não. Làm được xét nghiệm, đường huyết mao mạch, điện tim, siêu âm. Bệnh viện tỉnh có khoa nội thần kinh, điện não, MRI."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 29 tuổi, hướng dẫn viên du lịch, tự đi khám sáng thứ Bảy 02/01 vì mấy ngày nay mệt, đầu óc lơ mơ; anh nói hôm kia đang làm việc thì bị ‘đứng hình’ một lúc. Điều dưỡng Linh đo: mạch 84 l/p, huyết áp 122/78 mmHg, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 98%. Tỉnh, tự đi vào, nói chuyện trôi chảy.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho anh Nghĩa về, dặn ăn đủ, ngủ đủ, một tuần sau khám lại. Sáng mai anh theo đoàn ra đảo, kèm khách lặn và vẫn chạy xe máy đón khách; một đợt mất đáp ứng hai phút lúc đó đủ gây đuối nước hoặc tai nạn (NICE NG217 Box 1; WHO mhGAP 2023). Không điện não, MRI, không bác sĩ thần kinh, trong khi nguy cơ có cơn tiếp cao nhất trong 2 năm đầu, và tổn thương não cũ làm nguy cơ đó tăng thêm (AAN/AES 2015, số liệu sau cơn đầu).",
+    "theo_doi": "Giữ anh lại vài giờ, truyền chai dịch, thấy tỉnh táo thì cho về. Anh vốn đã tỉnh, thần kinh bình thường nên ngồi theo dõi không thêm được gì, phòng khám không có điện não, MRI. Anh ra về tin rằng truyền là khỏi, mai vẫn đi đảo, và mốc điện não sớm cùng hẹn chuyên khoa trong 2 tuần bị bỏ lỡ (NICE NG217 mục 1.1.1, 1.2.7).",
+    "nhap_vien": "Nhập anh vào khoa nội bệnh viện huyện nằm theo dõi vài ngày. Anh không có cơn kéo dài hay cơn chùm, không dấu thần kinh khu trú (NICE NG217 mục 7.1.1, 7.2.1), nên nằm viện không thay được khám chuyên khoa, điện não và MRI. Anh tốn tiền, sợ công ty biết, dễ xin về ngang và không quay lại.",
+    "cap_cuu": "Gọi 115 chuyển anh đi cấp cứu. Đợt gần nhất đã cách hai ngày, anh tỉnh, sinh hiệu ổn, khám thần kinh bình thường; cấp cứu dành cho cơn từ 5 phút hoặc từ 3 cơn trong 24 giờ (NICE NG217 mục 7.1.1, 7.2.1). Anh hoảng, tốn kém, và về nhà từ phòng cấp cứu vẫn cần lịch khám thần kinh mà có khi không ai hẹn."
+   },
+   "loi_mo": "Chào bác sĩ! Mấy bữa nay em đuối quá, đầu cứ lâng lâng, hôm kia đang cầm mic trên xe thì tự nhiên đứng hình luôn. Chắc mùa này chạy đoàn nhiều quá, căng thẳng rồi tụt đường thôi. Bác sĩ coi giùm em lẹ lẹ nghen, em còn nhiều việc lắm.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "122/78",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, lâng lâng mấy ngày. Chiều thứ Năm 31/12, đang thuyết minh trên xe thì ‘đứng hình’ một lúc. Anh tự cho là do chạy đoàn liên tục, căng thẳng, tụt đường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám: một đợt thoáng qua khi đang làm việc"
+    },
+    {
+     "id": "con_tren_xe",
+     "noi_dung": "Khoảng 15 giờ, cơm trưa ăn đủ lúc 12 giờ. Đang đứng đầu xe vịn ghế thuyết minh thì trong bụng cồn cào dâng lên ngực, thấy khúc đèo quen quen như đã gặp rồi, rồi ‘mất đoạn’. Lúc nhận ra thì đã ngồi ghế đầu, chị phụ tour hỏi, em nghe mà nói không ra chữ một hồi. Không té, không đau ngực, không tim đập thình thịch, không xây xẩm tối mắt trước đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mô tả trước – trong – sau cơn: cảm giác dâng từ bụng, quen quen, mất đoạn, khó nói"
+    },
+    {
+     "id": "chung_kien",
+     "noi_dung": "Anh gọi chị Thảo (phụ tour) rồi bật loa. Chị kể: ‘Ảnh đang nói thì ngừng ngang, lặp “cái đèo… cái đèo…” rồi nói mấy tiếng không ra nghĩa, miệng chép chép, tay phải cứ xoắn dây mic, bàn tay cứng lại. Mắt vẫn mở mà kêu không trả lời, chừng một hai phút. Em đỡ ảnh ngồi xuống, năm bảy phút sau còn ngơ ngơ, hỏi đi hỏi lại “mình nói tới đâu rồi”. Không giật tay chân.’",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ có khi bác sĩ hỏi ai chứng kiến, xin gọi điện cho người đi cùng, hoặc hỏi người ngoài thấy anh lúc đó thế nào.",
+     "k": 1,
+     "y": "Lời người chứng kiến: mất đáp ứng, rối loạn ngôn ngữ, chép miệng, cử động tự động, lú lẫn sau cơn"
+    },
+    {
+     "id": "con_dang_len",
+     "noi_dung": "Khoảng 8 tháng nay, mỗi tháng 2–3 lần, tự nhiên cồn cào từ bụng dâng lên, thấy cảnh trước mắt quen như đã sống qua, chừng 20–30 giây rồi hết, vẫn nghe và trả lời được. Lần nào cũng y như nhau, hay gặp đợt ngủ ít. Anh tưởng đau dạ dày do stress.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi bác sĩ hỏi trước đây có lần nào thoáng qua tương tự, cảm giác dâng từ bụng, quen quen, mùi lạ; hỏi chung ‘có bệnh gì không’ thì đáp ‘không’.",
+     "k": 1,
+     "y": "Các cơn nhỏ còn ý thức, lặp lại giống hệt nhau, đã có nhiều tháng"
+    },
+    {
+     "id": "ctsn",
+     "noi_dung": "Ba năm trước té xe máy đổ đèo, bất tỉnh chừng 20 phút, nằm bệnh viện tỉnh một tuần; bác sĩ nói phim cắt lớp có ‘dập não vùng thái dương bên trái’, không phải mổ. Anh không khai khi vào công ty.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi thẳng chấn thương đầu, tai nạn xe, từng bất tỉnh, hoặc hỏi về vết sẹo trên đầu, và nói rõ chuyện này giúp chẩn đoán, không đem nói với công ty.",
+     "k": 1,
+     "y": "Tiền sử chấn thương sọ não có tổn thương não (yếu tố nguy cơ chính)"
+    },
+    {
+     "id": "con_dem",
+     "noi_dung": "Hồi tháng 8, ở khách sạn Đà Lạt, gần sáng anh Phúc ở cùng phòng thấy Nghĩa cứng người rồi giật cả tay chân chừng 2 phút, sùi bọt, sau đó ngủ li bì. Dậy thì đau cạnh lưỡi, người ê ẩm, không nhớ gì.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể đã từng co giật, cắn lưỡi, thức dậy ê ẩm, hay ai nói anh giật lúc ngủ; kèm trấn an rằng không phán xét và việc này liên quan an toàn của anh và khách.",
+     "k": 1,
+     "y": "Một cơn co cứng–co giật trong giấc ngủ, đã giấu"
+    },
+    {
+     "id": "truyen_dich_cu",
+     "noi_dung": "Sáng đó anh Phúc chở ra một phòng mạch tư. Nơi đó nói ‘tụt đường, suy nhược’, truyền chai đường với vitamin; không thử đường máu, không đo điện tim, không hỏi người thấy cơn. Chiều anh vẫn dẫn đoàn đi thác, tuần sau còn bơi biển Nha Trang, không sao. Từ đó anh tin truyền dịch là khỏi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi sau cơn đó đã khám ở đâu, được làm gì, hoặc vì sao anh nghĩ truyền dịch sẽ giúp.",
+     "k": 1,
+     "y": "Cơn cũ bị xử trí qua loa, tiếp tục hoạt động nguy hiểm mà may chưa sao"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Từ giữa tháng 12 dẫn ba đoàn liền, mỗi đêm ngủ 4–5 tiếng vì soạn lịch và trả lời khách; công ty nhận một đơn phàn nàn, anh căng thẳng nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thiếu ngủ và căng thẳng công việc trước cơn"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Tối tiếp khách thỉnh thoảng 2–3 lon bia, không uống mỗi ngày, mấy hôm nay không phải đột ngột bỏ rượu. Uống 2–3 lon nước tăng lực mỗi ngày cho tỉnh. Không thuốc lắc, không ma túy, không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu bia, chất kích thích, loại cơn do cai rượu"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hai tuần nay ngồi xe máy lạnh hắt hơi, sổ mũi, ngứa mũi, tự mua thuốc dị ứng ở nhà thuốc (chlorpheniramin 4 mg), uống ngày 2–3 viên, có đêm uống 2 viên cho dễ ngủ. Không thuốc nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc dị ứng tự mua: kháng histamin thế hệ 1"
+    },
+    {
+     "id": "ngat_am",
+     "noi_dung": "Chưa bao giờ xỉu khi đứng dậy, đứng lâu, đau, sợ hay khi gắng sức; không đánh trống ngực, không đau ngực. Nhà không ai chết đột ngột khi còn trẻ, không ai bị bệnh tim hay động kinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có đặc điểm gợi ý ngất"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không yếu tê tay chân, không méo miệng, không nhìn đôi; ngoài những đợt đó nói năng bình thường. Không sốt, không đau đầu dữ dội, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu thần kinh khu trú kéo dài, không dấu nhiễm khuẩn hay tăng áp nội sọ"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn thất thường khi chạy đoàn, có hôm bỏ bữa sáng. Không tiểu đường, không dùng thuốc hay tiêm gì làm hạ đường. Hôm trên xe đã ăn trưa đủ, trước đó không đói run, không vã mồ hôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đối chiếu hạ đường huyết: liên quan bữa ăn, thuốc hạ đường"
+    },
+    {
+     "id": "lai_xe",
+     "noi_dung": "Ngày nào cũng chạy xe máy đón khách; đang học bằng ô tô hạng B, tính tháng sau thi để nhận tour tự lái. Sáng mai dẫn đoàn đi đảo ba ngày, có tiết mục lặn ngắm san hô do anh kèm khách.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Việc làm và hoạt động nguy hiểm nếu lên cơn"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Thật ra anh muốn bác sĩ truyền một chai dịch, chai đạm như hồi tháng 8 để sáng mai đi đảo cho khỏe. Sợ nói ra bệnh thì công ty cắt tour, mất thu nhập mùa cao điểm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Khi bác sĩ hỏi hôm nay anh mong muốn điều gì, lo nhất điều gì, hay vì sao phải khám gấp.",
+     "k": 1,
+     "y": "Lý do thật: muốn được truyền dịch để đi tour, sợ mất việc"
+    },
+    {
+     "id": "doan_khach",
+     "noi_dung": "Anh kể dài chuyện đoàn khách kêu khách sạn xa biển, sếp dọa trừ thưởng, chuyện thức tới hai giờ đổi vé tàu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mắt có quầng thâm, da niêm hồng. Niêm mạc miệng ẩm. Nặng 68 kg, cao 172 cm. Không phù, không vết bầm mới.",
+     "k": 0,
+     "hien": "Tỉnh, hơi phờ, quầng mắt thâm. 68 kg, 172 cm."
+    },
+    "dau_mat_co": {
+     "a": "Vùng thái dương–đỉnh trái, sau chân tóc, có sẹo cũ dài khoảng 4 cm đã liền, không đau, không lõm xương. Cổ mềm, tuyến giáp không to. Sẹo là manh mối để hỏi chấn thương đầu.",
+     "k": 1,
+     "hien": "Trên đầu bên trái, sau chân tóc, có một sẹo cũ khoảng 4 cm, liền tốt. Cổ mềm."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đủ; nói trôi chảy, gọi tên đồ vật và lặp câu đúng. Dây thần kinh sọ bình thường, sức cơ 5/5 bốn chi, phản xạ gân xương đều, Babinski âm tính, cảm giác, tiểu não, dáng đi bình thường. Không dấu màng não. Ngoài cơn khám bình thường: chẩn đoán dựa vào lời kể của anh và người chứng kiến.",
+     "k": 1,
+     "hien": "Tỉnh, nói rõ, gọi tên đồ vật đúng. Không liệt mặt, sức cơ đều, dáng đi bình thường."
+    },
+    "rang_ham_mat": {
+     "a": "Lưỡi và niêm mạc miệng hiện không có vết cắn hay loét. Không có vết mới không loại cơn đã qua nhiều tháng.",
+     "k": 0,
+     "hien": "Lưỡi, niêm mạc miệng không loét."
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 122/78 mmHg, mạch 80; đứng 1 phút 120/80, mạch 90; đứng 3 phút 120/78, mạch 88. Không hạ huyết áp tư thế, không triệu chứng.",
+     "k": 1,
+     "hien": "Nằm 122/78, đứng 3 phút 120/78, không choáng."
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay đều hai bên, không âm thổi động mạch cảnh.",
+     "k": 0,
+     "hien": "Mạch đều hai bên."
+    },
+    "mat": {
+     "a": "Đồng tử đều, phản xạ ánh sáng tốt, thị trường đối chiếu bình thường, không rung giật nhãn cầu.",
+     "k": 0,
+     "hien": "Đồng tử đều, phản xạ tốt."
+    },
+    "day_mat": {
+     "a": "Gai thị bờ rõ, không phù, không xuất huyết.",
+     "k": 0,
+     "hien": "Gai thị bờ rõ."
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi nhợt, cuốn dưới phù nhẹ, dịch trong, hợp viêm mũi dị ứng. Họng không đỏ.",
+     "k": 0,
+     "hien": "Niêm mạc mũi nhợt, hơi phù, dịch trong."
+    },
+    "tam_than": {
+     "a": "Khí sắc lo lắng, mệt, ngủ ít; không loạn thần, không ý nghĩ tự hại. Lo nhất là mất việc và bị đoàn thấy lúc ‘đứng hình’ lần nữa. NICE NG217 mục 1.1.4: rối loạn tâm thần, dùng rượu là yếu tố sửa được cần rà khi đánh giá nguy cơ cơn tiếp.",
+     "k": 0,
+     "hien": "Lo lắng, nói nhanh, né khi hỏi chuyện cũ."
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "6,0 mmol/L (khoảng 1 giờ sau ăn sáng)",
+     "n": "NICE NG217 mục 1.2.3: hạ đường huyết có thể gây cơn co giật. Glucose < 3,9 mmol/L mới bắt đầu là hạ glucose máu (QĐ 3879/2014, Hạ glucose máu). Số đo lúc không có cơn không chứng minh được đường lúc lên cơn bình thường; nếu còn cơn, đo ngay trong cơn."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 82 l/p, trục bình thường, PR 150 ms, QRS 90 ms, QTc 410 ms; không sóng delta, không block, không biến đổi ST–T.",
+     "n": "NICE NG217 mục 1.2.2: điện tim 12 chuyển đạo sau cơn nghi động kinh để tìm bệnh tim bắt chước; cũng là một phần đánh giá ban đầu khi nghi ngất (ESC 2018, initial evaluation)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 140 · K 4,1 · Cl 103 mmol/L",
+     "bang": {
+      "na": 140,
+      "k": 4.1,
+      "cl": 103
+     },
+     "n": "NICE NG217 mục 1.2.3 (rối loạn chuyển hóa); QĐ 2058/2020 bài 35 mục 2."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,6 mmol/L · Creatinin 82 µmol/L · eGFR > 90 mL/ph/1,73m²",
+     "n": "QĐ 2058/2020 bài 35 mục 3.1.4b: huyết học, chức năng gan, thận; có sẵn số nền cho chuyên khoa trước khi chọn thuốc."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 148 g/L · BC 7,2 G/L · TC 255 G/L",
+     "n": "QĐ 2058/2020 bài 35 mục 3.1.4b."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 28 · ALT 31 U/L",
+     "n": "QĐ 2058/2020 bài 35 mục 3.1.4b."
+    },
+    "canxi": {
+     "v": "a",
+     "r": "Canxi toàn phần 2,34 mmol/L",
+     "n": "QĐ 2058/2020 bài 35 mục 3.2 nêu co giật do hạ canxi trong chẩn đoán phân biệt."
+    },
+    "ma_tuy_nt": {
+     "v": "a",
+     "r": "Âm tính các chất.",
+     "n": "Tùy chọn; chỉ làm khi anh đồng ý, sau khi đã hỏi thẳng về chất kích thích."
+    },
+    "dien_nao": {
+     "v": "u",
+     "r": "Phòng khám không có máy điện não. Ghi tại khoa nội thần kinh bệnh viện tỉnh khi chuyển.",
+     "n": "NICE NG217 mục 1.2.5–1.2.7: điện não thức càng sớm càng tốt (lý tưởng trong 72 giờ sau cơn, viết cho sau cơn đầu); mục 1.2.6: không dùng điện não để loại trừ động kinh."
+    },
+    "mri_so_nao": {
+     "v": "e",
+     "r": "Phải làm ở tuyến có máy.",
+     "n": "NICE NG217 mục 1.3.1: người được chẩn đoán động kinh cần MRI (trừ vài hội chứng), trong 6 tuần kể từ khi chỉ định; ở đây càng cần vì có tổn thương não cũ. Phòng khám không có: ghi vào giấy chuyển."
+    },
+    "doppler_canh": {
+     "v": "n",
+     "n": "29 tuổi, không yếu tố nguy cơ mạch máu, đợt nào cũng giống nhau, có cử động tự động: không phải bệnh cảnh để siêu âm cảnh ở đây."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Động kinh cục bộ (cơn còn ý thức và cơn suy giảm ý thức, từng có cơn co cứng–co giật khi ngủ), nghi sau chấn thương sọ não cũ – theo dõi, chờ điện não và MRI",
+     "ok": 1,
+     "n": "Nhiều đợt giống hệt nhau suốt 8 tháng, một cơn co giật cách đây 5 tháng, không có yếu tố cấp tính gây cơn: đủ ≥ 2 cơn không do yếu tố khởi phát cách > 24 giờ (ILAE 2014 Bảng 2 mục 1; QĐ 2058/2020 bài 35 mục 1). ‘Theo dõi’ vì cần chuyên khoa xác nhận bằng bệnh sử, điện não, MRI."
+    },
+    {
+     "t": "Ngất (phản xạ, tư thế hoặc do tim)",
+     "n": "Không tiền triệu choáng, tối mắt; có cảm giác dâng bụng, quen quen, chép miệng, lú lẫn nhiều phút, không té; huyết áp nằm–đứng và điện tim bình thường (ESC 2018 Bảng 10; mục initial evaluation)."
+    },
+    {
+     "t": "Cơn thiếu máu não thoáng qua (TIA)",
+     "n": "TIA là rối loạn thần kinh cấp, tạm thời do thiếu máu một vùng não (QĐ 5331/2020, Đột quỵ thoáng qua), thường không mất ý thức (ESC 2018 mục 8.1.3). Ở đây người trẻ, đợt lặp lại y hệt nhiều tháng, có chép miệng, xoắn dây, quen quen. Nói khó thoáng qua vẫn đáng ngại: nếu nói khó, yếu liệt kéo dài hoặc khác kiểu cũ thì cấp cứu."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Cơn xảy ra 3 giờ sau bữa trưa đủ, không đái tháo đường, không thuốc hạ đường, đường mao mạch 6,0 mmol/L. Nhãn ‘tụt đường’ hồi tháng 8 chưa từng được đo (QĐ 3879/2014: chẩn đoán phải dựa xét nghiệm; QĐ 2058/2020 bài 35 mục 3.2)."
+    },
+    {
+     "t": "Cơn hoảng sợ hoặc phản ứng stress",
+     "n": "Stress có thật nhưng không giải thích được lời kể người chứng kiến, cơn co giật khi ngủ, cắn cạnh lưỡi."
+    },
+    {
+     "t": "Cơn co giật phân ly (căn nguyên tâm lý)",
+     "n": "QĐ 2058/2020 bài 35 mục 3.2: cơn phân ly không mất ý thức, thường kéo dài, không định hình. Ở đây cơn ngắn, định hình, mất nhớ, có cơn lúc đang ngủ."
+    },
+    {
+     "t": "Cơn co giật triệu chứng cấp do rượu, chất kích thích hoặc rối loạn chuyển hóa",
+     "n": "Không bỏ rượu đột ngột, điện giải và đường bình thường (QĐ 2058/2020 bài 35 mục 1 loại các cơn do nguyên nhân cấp tính khỏi định nghĩa). Các đợt dâng bụng có từ 8 tháng nay, trước khi dùng thuốc dị ứng."
+    },
+    {
+     "t": "Buồn ngủ, lơ mơ do thuốc dị ứng (chlorpheniramin)",
+     "n": "Giải thích được mệt, lâng lâng (chlorphenamine gây buồn ngủ, giảm tâm thần vận động), không giải thích được cơn định hình và cơn co giật."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khám chuyên khoa nội thần kinh bệnh viện tỉnh: gọi đặt lịch ngay hôm nay, khám trong vòng 2 tuần (càng sớm càng tốt); giấy chuyển ghi mô tả cơn, lời người chứng kiến, chấn thương sọ não cũ, cơn tháng 8, thuốc đang dùng, đường huyết, điện tim",
+     "v": "c",
+     "n": "NICE NG217 mục 1.1.1: nghi cơn động kinh đầu thì chuyển khẩn, hẹn trong 2 tuần, tới bác sĩ có chuyên môn chẩn đoán động kinh; điện não càng sớm càng tốt (mục 1.2.7), MRI (mục 1.3.1). QĐ 2058/2020 bài 35 mục tiên lượng: điều trị đúng chuyên khoa thì tiên lượng tốt."
+    },
+    {
+     "t": "Hỏi theo cấu trúc trước – trong – sau cơn, gọi điện cho người chứng kiến, hỏi lại không phán xét về chấn thương đầu và cơn lúc ngủ; đề nghị quay video nếu còn cơn",
+     "v": "c",
+     "n": "NICE NG217 mục 1.2.1: bệnh sử chi tiết, dùng lời người chứng kiến và video. ESC 2018 initial evaluation: hỏi người chứng kiến trực tiếp hoặc qua điện thoại."
+    },
+    {
+     "t": "Đo đường huyết mao mạch và điện tim 12 chuyển đạo tại phòng khám",
+     "v": "c",
+     "n": "NICE NG217 mục 1.2.2, 1.2.3."
+    },
+    {
+     "t": "Nói rõ với anh: nghi động kinh chứ chưa phải ‘tụt đường’; truyền dịch, truyền đạm không chữa và không ngừa cơn; bệnh điều trị được; thông tin chỉ chia sẻ khi anh đồng ý",
+     "v": "c",
+     "n": "NICE NG217 mục 2.1.11, Box 1: để người bệnh nêu mối lo (việc làm, lái xe). Trả lời đúng lý do thật (muốn truyền dịch) để anh không đi truyền chỗ khác. QĐ 2058/2020 bài 35 mục tiên lượng."
+    },
+    {
+     "t": "Dặn an toàn từ hôm nay cho đến khi chuyên khoa đánh giá: không tự chạy xe máy, lái ô tô; không bơi, lặn, leo cao; tắm vòi sen; không dẫn đoàn đảo ngày mai, hoặc chỉ làm phần việc trên bờ, có người đi cùng biết sơ cứu",
+     "v": "c",
+     "n": "NICE NG217 Box 1 (hoạt động cần điều chỉnh hoặc tránh, lái xe, việc làm). WHO mhGAP 2023, EPI: thận trọng để nếu lên cơn thì ít gây chấn thương cho mình và người khác; tắm vòi sen. TT 36/2024/TT-BYT: hạng A, B còn cơn trong 24 tháng không đủ sức khỏe lái xe."
+    },
+    {
+     "t": "Dặn sơ cứu cho người đi cùng và khi nào gọi 115: cơn co giật từ 5 phút, ≥ 3 cơn trong 24 giờ, không tỉnh lại, khó thở, bị thương; yếu liệt, méo miệng, nói khó không hết thì cấp cứu ngay",
+     "v": "c",
+     "n": "NICE NG217 mục 7.1.1, 7.2.1. NHS, What to do if someone has a seizure (nguồn bổ sung). QĐ 5331/2020: dấu FAST."
+    },
+    {
+     "t": "Ngủ đủ, tránh thức khuya, hạn chế rượu bia, không dùng chất kích thích; lùi lịch tour dày",
+     "v": "c",
+     "n": "WHO mhGAP 2023, EPI: tránh thiếu ngủ, uống quá nhiều rượu và chất kích thích để giảm nguy cơ cơn. NICE NG217 mục 2.1.6: nói về yếu tố làm khởi cơn."
+    },
+    {
+     "t": "Ngừng chlorpheniramin tự mua; nếu còn viêm mũi dị ứng thì dùng kháng histamin thế hệ 2, ví dụ loratadin 10 mg ngày 1 lần",
+     "v": "c",
+     "n": "SmPC chlorphenamine: thận trọng ở người động kinh, gây buồn ngủ (nguồn bổ sung). ARIA-EAACI 2024–2025: khuyến cáo thế hệ 2 hơn thế hệ 1. Liều loratadin: QĐ 3942/2014 Bảng 3."
+    },
+    {
+     "t": "Xét nghiệm nền: điện giải, ure–creatinin, công thức máu, men gan, canxi",
+     "v": "a",
+     "n": "NICE NG217 mục 1.2.3; QĐ 2058/2020 bài 35 mục 3.1.4b. Không được làm chậm việc chuyển."
+    },
+    {
+     "t": "Khởi ngay thuốc chống động kinh đơn trị (levetiracetam hoặc lamotrigin) tại phòng khám trước khi có chuyên khoa",
+     "v": "a",
+     "n": "NICE NG217 mục 4.2.1: khởi trị khi chẩn đoán đã xác định; QĐ 2058/2020 bài 35 mục 4.1: khi chắc loại cơn và hội chứng. Với lịch khám sớm, nên để chuyên khoa khởi; nếu tự khởi phải chắc chẩn đoán và theo dõi được."
+    },
+    {
+     "t": "Truyền dịch, đạm, vitamin theo yêu cầu cho khỏe để mai đi tour",
+     "v": "w",
+     "n": "Không mất nước, ăn uống được, đường bình thường: chỉ định truyền cho bệnh cảnh này không có trong tài liệu đã tải. Tiêm truyền phải sẵn hộp cấp cứu phản vệ (TT 51/2017/TT-BYT Điều 5). Anh sẽ tin đã được chữa."
+    },
+    {
+     "t": "Chẩn đoán TIA, cho aspirin và clopidogrel",
+     "v": "w",
+     "n": "Kháng kết tập tiểu cầu kép của ESO 2021 dành cho TIA không do tim nguy cơ cao; bệnh cảnh này không phải thiếu máu não."
+    },
+    {
+     "t": "Dặn đồng nghiệp khi lên cơn thì nhét thìa, khăn vào miệng và giữ chặt tay chân",
+     "v": "w",
+     "n": "NHS và CDC (nguồn bổ sung): không đặt bất cứ thứ gì vào miệng, không giữ chặt người đang giật."
+    },
+    {
+     "t": "Kết luận ‘suy nhược, tụt đường do stress’, truyền chai đường rồi cho đi đảo dẫn lặn sáng mai, không chuyển chuyên khoa",
+     "v": "h",
+     "n": "Bỏ sót động kinh; cơn dưới nước hoặc khi chạy xe có thể chết người cho anh và khách (NICE NG217 Box 1; WHO mhGAP 2023 EPI)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Động kinh (theo dõi), cơn cục bộ: cơn còn ý thức (cồn cào dâng lên, quen quen) và cơn suy giảm ý thức (ngừng nói, nói vô nghĩa, chép miệng, xoắn dây, tay phải cứng, lú lẫn sau cơn) – ILAE 2025 Bảng 1.",
+     "Một cơn co cứng–co giật khi ngủ hồi tháng 8, nhiều khả năng là cơn cục bộ tiến triển hai bên (chưa ai thấy lúc khởi đầu).",
+     "Nguyên nhân nghi ngờ: tổn thương não cũ do chấn thương sọ não (dập não thái dương trái 3 năm trước), chờ MRI.",
+     "Bối cảnh làm dễ: thiếu ngủ, căng thẳng công việc, bia; đang tự dùng kháng histamin thế hệ 1. Kèm viêm mũi dị ứng.",
+     "Đã rà: ngất (không phù hợp), TIA (ít khả năng), hạ đường huyết (không có bằng chứng)."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm: (1) để anh tả một đợt theo trước – trong – sau, rồi xin gọi người chứng kiến (NICE NG217 mục 1.2.1); (2) hỏi cụ thể các đợt nhỏ trước đây, chuyện lúc ngủ, chấn thương đầu, vì câu hỏi chung chỉ nhận được ‘em khỏe re’; (3) khám đầu, thần kinh, tim, huyết áp nằm–đứng; (4) đường mao mạch, điện tim.",
+     "Vì sao dễ bỏ qua (không điển hình): đợt làm anh đi khám không té, không giật; bề ngoài là ‘đứng hình’ của người thiếu ngủ, hoặc nói khó thoáng qua giống đột quỵ. Lời tự kể chỉ có ‘mất đoạn’, phần quyết định nằm ở người ngồi cạnh.",
+     "Vì sao nghĩ động kinh: đợt nào cũng mở đầu giống hệt (cảm giác dâng từ bụng, quen quen), rồi chép miệng, cử động tay lặp lại, lú lẫn nhiều phút (ESC 2018 Bảng 10: aura thượng vị, déjà vu, tự động hóa kéo dài, quên nhiều phút, cắn cạnh lưỡi nghiêng về cơn động kinh).",
+     "Vì sao gọi là động kinh dù chỉ mới ‘theo dõi’: ít nhất 2 cơn không do yếu tố khởi phát cấp, cách nhau > 24 giờ (ILAE 2014 Bảng 2; QĐ 2058/2020 bài 35 mục 1). Số liệu sau cơn đầu: tổn thương não cũ tăng nguy cơ tái phát (nguy cơ tương đối 2,55), cơn khi ngủ cũng vậy (AAN/AES 2015). QĐ 2058/2020 bài 35 mục 3.1: dựa lâm sàng kết hợp điện não.",
+     "Vì sao không phải TIA: TIA là thiếu sót thần kinh tạm thời do thiếu máu một vùng não (QĐ 5331/2020), thường không mất ý thức (ESC 2018 mục 8.1.3). Đợt ở đây có hiện tượng ‘dương’ (dâng bụng, chép miệng) và lặp y hệt nhiều tháng. Nhiều trường hợp nghi TIA hóa ra là bệnh bắt chước (ESO 2021: tới 60%).",
+     "Vì sao không phải ngất hay hạ đường: không hoàn cảnh, không tiền triệu choáng, huyết áp tư thế và điện tim bình thường; đợt chiều 31/12 sau ăn, không thuốc hạ đường. Chẩn đoán hạ glucose máu phải có số đo (QĐ 3879/2014), và lần tháng 8 không ai đo.",
+     "Stress và thiếu ngủ là thứ anh gán cho mọi chuyện. Nên ghi nhận là yếu tố có thể làm khởi cơn (WHO mhGAP 2023 khuyên tránh thiếu ngủ), không phải lời giải thích thay cho chẩn đoán."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển chuyên khoa thần kinh, hẹn trong 2 tuần (NICE NG217 mục 1.1.1), không phải cấp cứu vì anh tỉnh, không dấu khu trú, đợt gần nhất đã qua 2 ngày. Nếu xếp được thì ghi điện não sớm (mục 1.2.7). Điện não bình thường không loại trừ (mục 1.2.6). MRI (mục 1.3.1) do tuyến trên làm.",
+     "Thuốc chống động kinh để chuyên khoa chọn khi đã xác định loại cơn (QĐ 2058/2020 bài 35 mục 4.1; NICE NG217 mục 4.2.1). Với cơn cục bộ, thuốc đầu tay thường cân nhắc là lamotrigin hoặc levetiracetam (NICE NG217 mục 5.2.1). AAN/AES 2015 ghi nhận: đã có cơn tiếp theo thì nguy cơ thêm cơn rất cao và thường nên khởi thuốc, nên đừng để lịch khám trôi xa.",
+     "Truyền dịch là điều anh muốn nhất và là điều không nên làm: không có chỉ định trong tài liệu đã tải, và lần truyền hồi tháng 8 đã che mất một cơn co giật. Từ chối phải đi kèm việc làm được ngay: đo đường, điện tim, hẹn chuyên khoa, dặn an toàn.",
+     "Đổi thuốc dị ứng: chlorphenamine được ghi thận trọng ở người động kinh, gây buồn ngủ và còn ức chế chuyển hóa phenytoin (SmPC, nguồn bổ sung); kháng histamin thế hệ 2 ít an thần, loratadin không gây buồn ngủ (ARIA-EAACI 2024–2025).",
+     "Lái xe và việc làm: TT 36/2024/TT-BYT quy định động kinh còn cơn trong 24 tháng gần nhất (dù có hay không dùng thuốc) không đủ sức khỏe lái xe hạng A, B; từ hạng C1 trở lên thì ‘động kinh’ nói chung. Bảng nhóm hạng A1, B1 không nêu dòng động kinh, nhưng anh vẫn không nên tự chạy xe khi cơn chưa kiểm soát (WHO mhGAP 2023: tránh gây chấn thương cho mình và người khác)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Loratadin (nếu còn triệu chứng viêm mũi dị ứng)",
+      "ham_luong": "10 mg/viên",
+      "lieu": "1 viên/lần, 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định trong ngày",
+      "so_ngay": "14 ngày, rồi đánh giá lại ở lần khám thần kinh (mốc theo lịch hẹn, không phải mốc của hướng dẫn)",
+      "ghi_chu": "QĐ 3942/QĐ-BYT 2014 Bảng 3: người lớn 10 mg × 1 lần/ngày. Không an thần ở liều thường (ARIA-EAACI 2024–2025)."
+     },
+     {
+      "thuoc": "NGỪNG chlorpheniramin (tự mua)",
+      "ham_luong": "4 mg/viên đang dùng",
+      "lieu": "Không uống nữa",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "SmPC chlorphenamine 4 mg (nguồn bổ sung): thận trọng ở người động kinh; gây buồn ngủ, giảm tâm thần vận động."
+     }
+    ],
+    "dan_do": [
+     "Hôm nay gọi đặt lịch khoa nội thần kinh bệnh viện tỉnh, khám trong vòng 2 tuần (NICE NG217 mục 1.1.1). Mang giấy chuyển, giấy tờ nằm viện và phim cắt lớp cũ nếu còn, đoạn chị Thảo và anh Phúc kể lại.",
+     "Không đi đảo sáng mai, hoặc chỉ làm việc trên bờ với người đi cùng biết sơ cứu. Không tự chạy xe máy, không lái ô tô, chưa thi bằng lúc này; không bơi, lặn, leo cao; tắm vòi sen (NICE NG217 Box 1; WHO mhGAP 2023).",
+     "Ghi sổ cơn: ngày giờ, đêm trước ngủ mấy tiếng, có cảm giác gì trước, kéo dài bao lâu; nhờ người bên cạnh quay video (NICE NG217 mục 1.2.1).",
+     "Dặn người đi cùng khi có cơn co giật: dời vật nguy hiểm, kê mềm dưới đầu, nới cổ áo, bấm giờ, hết giật thì cho nằm nghiêng; không nhét gì vào miệng, không giữ chặt, chưa tỉnh hẳn thì không cho ăn uống (NHS, CDC).",
+     "Gọi 115 ngay khi cơn co giật từ 5 phút, từ 3 cơn trong 24 giờ, không tỉnh lại, khó thở, bị thương hoặc lên cơn dưới nước (NICE NG217 mục 7.1.1, 7.2.1; CDC). Méo miệng, yếu tay, nói khó không hết: nghĩ đột quỵ, gọi cấp cứu ngay (QĐ 5331/2020, FAST).",
+     "Ngủ đủ, không thức trắng soạn tour, hạn chế bia, không dùng chất kích thích (WHO mhGAP 2023).",
+     "Ngừng chlorpheniramin. Không tự đi truyền dịch; nếu mệt hay có cơn mới thì quay lại phòng khám hoặc đến bệnh viện, đừng đợi tới ngày hẹn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Nghĩa ban đầu nài thêm một chai dịch, nghe giải thích thì gọi công ty xin người dẫn thay đoàn đảo. Chín ngày sau, khoa nội thần kinh bệnh viện tỉnh ghi điện não thấy sóng nhọn vùng thái dương trái, MRI có sẹo nhu mô cũ cùng bên; chẩn đoán động kinh cục bộ sau chấn thương sọ não và khởi một thuốc đơn trị. Ba tháng sau không còn cơn mất đáp ứng, thỉnh thoảng còn một đợt dâng bụng; anh tạm chuyển sang điều hành tour tại văn phòng, hoãn thi bằng lái. Nhìn lại: sau cơn co giật tháng 8 anh được truyền chai đường không đo đường huyết, không điện tim, rồi đi thác, bơi biển, chạy xe máy suốt 5 tháng; cơn chiều 31/12 đến khi anh đứng trên xe đang đổ đèo. Không ai bị gì là do may, không phải vì đã xử trí đúng.",
+ "nhieu": [
+  "Stress, thiếu ngủ, bỏ bữa, đoàn khách phàn nàn: nghe rất hợp với ‘suy nhược, tụt đường’ và dễ kết thúc buổi khám ở đó.",
+  "Thuốc dị ứng tự mua làm buồn ngủ, lâng lâng: che một phần triệu chứng, dễ đổ hết cho thuốc.",
+  "Giấu tiền sử: ‘em khỏe re’; chấn thương sọ não và cơn co giật khi ngủ chỉ lộ khi hỏi đúng chi tiết và bảo đảm riêng tư."
+ ],
+ "bai_hoc_bien": [
+  "Thanh niên khỏe, không bệnh mạn: đừng neo vào ‘trẻ nên chắc do mệt’.",
+  "Không điển hình: cơn cục bộ không co giật, biểu hiện là ngừng nói, nói vô nghĩa; phải hỏi người chứng kiến.",
+  "Giấu tiền sử: hỏi lại bằng câu cụ thể, nói vì sao cần biết, không phán xét; vết sẹo trên đầu là cửa vào.",
+  "Không có X-quang (kéo theo không CT, MRI): lâm sàng quyết định chuyển, ghi rõ vào giấy chuyển điều chưa loại được.",
+  "Hướng dẫn viên du lịch: an toàn không chỉ của anh mà của khách, nhất là dưới nước và trên đường đèo.",
+  "Stress công việc: yếu tố làm dễ, không phải chẩn đoán.",
+  "Thuốc dị ứng tự mua: hỏi tên thuốc; kháng histamin thế hệ 1 thận trọng ở người động kinh.",
+  "Muốn truyền dịch: tìm ra mong muốn thật và trả lời nó, không chiều theo.",
+  "Xử trí ẩu mà may: kết cục tốt không hợp thức hóa một chai dịch thay cho chẩn đoán."
+ ],
+ "diem_nho": [
+  "Đợt thoáng qua lặp lại y hệt + cử động tự động + lú lẫn nhiều phút: nghĩ cơn cục bộ, hỏi người chứng kiến.",
+  "≥ 2 cơn không do yếu tố khởi phát cách > 24 giờ đủ định nghĩa động kinh (ILAE 2014 Bảng 2; QĐ 2058/2020 bài 35).",
+  "Nghi động kinh: chuyển chuyên khoa trong 2 tuần, điện não sớm, MRI; điện não bình thường không loại trừ (NICE NG217 mục 1.1.1, 1.2.6, 1.3.1).",
+  "Dặn an toàn cụ thể theo việc làm; lái xe: TT 36/2024 (hạng A, B: còn cơn trong 24 tháng)."
+ ],
+ "nguon": [
+  "BYT – QĐ 2058/QĐ-BYT 2020 (TL-0443) – Bài 35 Động kinh: mục 1, 3.1, 3.1.4, 3.2, 4.1, tiên lượng và biến chứng.",
+  "NICE NG217 2022 (TL-0466) – mục 1.1.1, 1.1.4, 1.2.1–1.2.7, 1.3.1, 2.1.6, 2.1.11 và Box 1, 4.2.1, 5.2.1, 7.1.1, 7.2.1.",
+  "ILAE 2014 (TL-0490) – A practical clinical definition of epilepsy, Bảng 2. ILAE 2025 (TL-0456) – Updated classification of epileptic seizures, Bảng 1.",
+  "AAN/AES 2015 (TL-0488) – Management of an unprovoked first seizure in adults.",
+  "ESC 2018 – Syncope (TL-0090) – initial evaluation, mục 8.1.2, Bảng 10, mục 8.1.3. ESO 2021 – TIA (TL-0081).",
+  "BYT – QĐ 5331/QĐ-BYT 2020 (TL-0030) – Đột quỵ thoáng qua; FAST.",
+  "BYT – QĐ 3879/QĐ-BYT 2014 (TL-0039) – Hạ glucose máu.",
+  "WHO mhGAP guideline 2023 (TL-0573) – Epilepsy and seizures, lưu ý thực hiện.",
+  "BYT – QĐ 3942/QĐ-BYT 2014 (kho tltk-10000-ca) – Kháng histamin H1, Bảng 3. ARIA-EAACI 2024–2025 (TL-0546) – thuốc kháng histamin uống.",
+  "BYT – TT 51/2017/TT-BYT (TL-0014) – Điều 5.",
+  "Nguồn bổ sung tự tìm: SmPC Chlorphenamine 4mg tablets (emc) https://www.medicines.org.uk/emc/product/14298/smpc/print",
+  "Nguồn bổ sung tự tìm: Thông tư 36/2024/TT-BYT (tiêu chuẩn sức khỏe người lái xe), Phụ lục I https://vbpl.vn/TW/Lists/vbpq/Attachments/171712/36_2024_TT-BYT_m_622478.doc",
+  "Nguồn bổ sung tự tìm: NHS – What to do if someone has a seizure https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit ; CDC – First Aid for Seizures https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 02/01/2027, bản 1. 1 lượt; ket_luan chuyen_tuyen (NICE NG217 mục 1.1.1). Giấu tiền sử: chấn thương sọ não và cơn co giật khi ngủ.",
+  "Đã đọc: TL-0443 bài 35, TL-0466, TL-0490, TL-0456, TL-0488, TL-0090, TL-0081, TL-0030, TL-0039, TL-0573, TL-0546, TL-0014, QĐ 3942.",
+  "Thiếu trong tài liệu đã tải: cảnh báo kháng histamin ở người động kinh, sơ cứu cơn cho người lớn, TT 36/2024 (đã bổ sung nguồn tự tìm); chỉ định truyền dịch cho bệnh cảnh này; ảnh hưởng của nước tăng lực lên cơn động kinh; số ngày dùng loratadin."
+ ]
+}
