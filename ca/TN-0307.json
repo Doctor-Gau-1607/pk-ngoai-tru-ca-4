@@ -1,0 +1,995 @@
+{
+ "ma_ca": "TN-0307",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải và nguồn bổ sung (2027-01-02)",
+ "benh": "TN_dai_mau_danh_gia",
+ "so_cai": {
+  "chuyen_khoa": "Tiết niệu - nam khoa",
+  "chan_doan_dich": "Đái máu (đánh giá)",
+  "chan_doan_phai_loai_tru": [
+   "Ung thư bàng quang",
+   "Sỏi",
+   "Viêm cầu thận"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Thợ sơn",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe"
+ },
+ "benh_nhan": {
+  "ten": "Châu Thị Lụa",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Thợ phun sơn đồ gỗ ở xưởng mộc",
+  "can_nang": 54,
+  "chieu_cao": 153,
+  "xung_ho": "Bác sĩ gọi 'chị Lụa'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Chịu khó, ít nói, tính từng đồng; quen tự ra tiệm thuốc. Nói giảm nhẹ chuyện gì sợ ảnh hưởng việc làm. Hợp tác khi được nói rõ phải làm gì, mất mấy buổi, bao giờ có giấy.",
+  "kieu_nhieu": "Đã tự uống thuốc 5 ngày trước khi đến: chỉ nói 'uống thuốc tiệm thấy nhạt rồi', tên thuốc chỉ ra khi được hỏi cụ thể hoặc xin xem vỉ. Vì màu đã nhạt nên nghĩ sắp khỏi, chỉ xin thuốc mạnh hơn.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d6a078",
+   "toc": "#1f1714",
+   "kieuToc": "buoc",
+   "ao": "#8a7560",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đi tiểu ra nước đỏ hồng mấy ngày nay, uống thuốc tiệm chưa dứt",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT (và MRI). Muốn chụp CT hệ tiết niệu phải chuyển bệnh viện tỉnh, cách khoảng 40 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Châu Thị Lụa, 47 tuổi, thợ phun sơn đồ gỗ, đến một mình lúc gần trưa, quần áo còn dính sơn. Chị khai đi tiểu ra nước đỏ hồng mấy ngày nay, mua thuốc ở tiệm uống thấy nhạt bớt, muốn bác sĩ cho thuốc cho dứt. Sinh hiệu: mạch 82 l/p, HA 126/78 mmHg, nhiệt độ 36,8 °C, nhịp thở 16 l/p, SpO₂ 98%, cân nặng 54 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Lụa về với thêm thuốc cầm máu, kháng sinh và lời dặn uống nhiều nước. Nước tiểu có thể trong lại một thời gian nên chị yên tâm đi phun sơn tiếp, trong khi u đường tiết niệu chưa ai tìm: từng đái máu đại thể đã đủ xếp nhóm nguy cơ cao, cần soi bàng quang và hình ảnh cắt lớp (AUA/SUFU 2025, Table 4 và statement 15). Acid tranexamic uống tiếp còn không được khuyến cáo ở người từng huyết khối (QĐ 456/2026, Tranexamic acid).",
+    "theo_doi": "Chị được giữ lại phòng khám nửa ngày chờ nước tiểu bớt đỏ. Mạch, huyết áp ổn, không máu cục nên vài giờ theo dõi không thêm gì; màu nhạt đi cũng không trả lời máu từ đâu ra, vì phòng khám không soi bàng quang và không có CT. Chị mất một buổi công rồi vẫn phải đi tuyến tỉnh.",
+    "nhap_vien": "Chị được cho nằm lại để truyền dịch, tiêm cầm máu. Không có choáng, không thiếu máu, không bí tiểu do máu cục nên không có chỉ định nằm viện; còn thuốc cầm máu acid tranexamic thì chống chỉ định khi đái máu (QĐ 1832/2022, mục 4.5.2). Chị nghỉ việc, tốn tiền, và câu hỏi chính là nguồn chảy máu vẫn chưa được trả lời.",
+    "cap_cuu": "Chị được chuyển cấp cứu vì 'đái máu trên nền thuốc loãng máu'. Chảy máu ở mức nhẹ, huyết động ổn, INR chỉ hơi quá đích nên không cần chất đối kháng hay truyền máu (QĐ 3908/2023, Bảng 33–34). Soi bàng quang và CT không phải việc của phòng cấp cứu, chị vẫn phải được hẹn khoa tiết niệu."
+   },
+   "loi_mo": "Bác sĩ ơi, mấy bữa nay em đi tiểu ra đỏ đỏ. Em mua thuốc ngoài tiệm uống thấy nhạt rồi, mà chưa hết hẳn. Bác sĩ cho em loại nào mạnh hơn chút cho nó trong luôn, em đang cần gấp.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "126/78",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sáu ngày nay đi tiểu ra nước đỏ hồng, uống thuốc tiệm thì nhạt bớt nhưng chưa hết. Xin thuốc cho dứt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đái máu nhìn thấy được, đã tự điều trị"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Sáng đầu tiên nước tiểu đỏ như nước rửa thịt, đỏ suốt từ đầu bãi tới cuối bãi, không có máu cục. Ba ngày đầu đỏ rõ, hai hôm nay ngả hồng nâu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi màu, đỏ lúc nào trong bãi, có máu cục không",
+     "k": 1,
+     "y": "Đái máu đại thể toàn bãi, không máu cục"
+    },
+    {
+     "id": "khong_trieu_chung",
+     "noi_dung": "Không đau hông lưng, không đau quặn, không tiểu buốt, tiểu rắt, không sốt, không bí tiểu. Chưa từng tiểu ra sỏi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đái máu không đau, không triệu chứng kích thích"
+    },
+    {
+     "id": "thuoc_tiem",
+     "noi_dung": "Ngày thứ hai ra tiệm thuốc đầu chợ, người bán đưa hai thứ: 'viên cầm máu' acid tranexamic 500 mg ngày 3 lần, mỗi lần 1 viên, và kháng sinh ciprofloxacin 500 mg ngày 2 lần. Uống được 5 ngày, sáng nay còn uống; trong túi còn vài viên.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đã uống thuốc gì, mấy ngày, hoặc xin xem vỉ thuốc",
+     "k": 1,
+     "y": "Tự uống 5 ngày: thuốc cầm máu (chống chỉ định) và quinolon (che cấy, tăng INR)"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "Từng bị huyết khối tĩnh mạch chân trái hai lần, lần sau cách đây 9 tháng, bác sĩ dặn uống thuốc loãng máu lâu dài. Trước uống rivaroxaban 20 mg phải mua ngoài tốn tiền; bốn tuần trước được đổi sang acenocoumarol theo bảo hiểm, mỗi tối 2 mg (2 viên 1 mg). INR lần thử gần nhất, 18 ngày trước, là 2,4.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bệnh đã mắc, thuốc dùng lâu dài, gần đây có đổi thuốc không",
+     "k": 1,
+     "y": "Kháng đông đang dùng, mới đổi thuốc; lần huyết khối thứ hai"
+    },
+    {
+     "id": "chay_mau_khac",
+     "noi_dung": "Vài hôm nay đánh răng hơi rỉ máu, cẳng tay có mấy vết bầm nhỏ. Không chảy máu cam, không đi cầu phân đen, không nhức đầu dữ dội, không té ngã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy máu nhẹ nơi khác, không dấu nặng"
+    },
+    {
+     "id": "chan",
+     "noi_dung": "Chân trái từ hồi bị huyết khối vẫn to hơn chân phải một chút, đứng lâu thì nặng; không sưng thêm, không đau mới. Không khó thở, không đau ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu huyết khối mới"
+    },
+    {
+     "id": "cau_than",
+     "noi_dung": "Không phù mặt hay phù chân mới, nước tiểu không nổi bọt, không đau họng, không nổi ban, không đau khớp. Chưa ai nói chị bệnh thận hay tăng huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý bệnh cầu thận"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh 27–30 ngày; kỳ gần nhất bắt đầu 19 ngày trước, kéo dài 6 ngày, đã sạch 13 ngày nay. Từ khi uống thuốc loãng máu thấy ra hơi nhiều hơn trước. Có hai con.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đang hành kinh; lượng kinh có tăng nhẹ khi dùng kháng đông"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Phun sơn PU và sơn lót gỗ ở xưởng mộc 18 năm, tự pha dung môi, chỗ phun không có hút gió, chỉ đeo khẩu trang vải.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi nghề, làm với hóa chất gì, bao nhiêu năm",
+     "k": 1,
+     "y": "Tiếp xúc nghề nghiệp: yếu tố nguy cơ ung thư bàng quang"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Không hút thuốc, chồng hút trong nhà; không uống rượu. Nhà không ai ung thư bàng quang hay thận. Chưa từng xạ trị, hóa trị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không hút thuốc chủ động, không tiền sử gia đình"
+    },
+    {
+     "id": "thuc_an",
+     "noi_dung": "Mấy hôm nay không ăn củ dền, thanh long đỏ; không uống thuốc lao.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Loại nước tiểu đỏ do thức ăn, thuốc"
+    },
+    {
+     "id": "giay_suc_khoe",
+     "noi_dung": "Lý do thật: một công ty chế biến gỗ trong khu công nghiệp nhận chị vào làm chính thức, có bảo hiểm xã hội, phải nộp giấy khám sức khỏe trong 10 ngày. Chị biết khám có thử nước tiểu nên muốn nước tiểu trong rồi mới xin giấy, và tính không khai chuyện thuốc loãng máu vì sợ bị loại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao cần gấp, chị lo điều gì, hoặc có cần giấy tờ, khám sức khỏe gì không.",
+     "k": 1,
+     "y": "Động cơ thật: xin giấy khám sức khỏe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, da niêm mạc hồng, không phù, không vàng da. Cao 153 cm, nặng 54 kg.",
+     "k": 1,
+     "hien": "Chị tỉnh, môi hồng, mặt không phù."
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 126/78, mạch 82. Đứng 1 phút: HA 122/78, mạch 88, không chóng mặt.",
+     "k": 0
+    },
+    "da": {
+     "a": "Vài vết bầm 1–2 cm ở hai cẳng tay; không chấm xuất huyết, không mảng xuất huyết, không ban. Bàn tay khô, kẽ móng dính sơn.",
+     "k": 0,
+     "hien": "Cẳng tay có vài vết bầm nhỏ, tay dính sơn."
+    },
+    "rang_ham_mat": {
+     "a": "Lợi rỉ máu nhẹ vài chỗ khi ấn, không khối, không loét.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu hồng nâu nhạt, hơi đục, không máu cục, không nhiều bọt. Nhìn màu không biết được máu từ đâu.",
+     "k": 1,
+     "hien": "Nước tiểu hồng nâu nhạt, không thấy máu cục."
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, hạ vị không đau, không cầu bàng quang.",
+     "k": 1,
+     "hien": "Bụng mềm, ấn không đau."
+    },
+    "tiet_nieu": {
+     "a": "Vỗ hố thắt lưng hai bên không đau, không sờ thấy thận, không cầu bàng quang.",
+     "k": 1,
+     "hien": "Vỗ hông lưng chị không đau."
+    },
+    "phu_khoa": {
+     "a": "Âm hộ, lỗ niệu đạo không tổn thương, không khối. Mỏ vịt: âm đạo, cổ tử cung không chảy máu. Khám hai tay: tử cung không to, hai phần phụ không khối.",
+     "k": 1,
+     "hien": "Không thấy máu trong âm đạo."
+    },
+    "chi_duoi": {
+     "a": "Bắp chân trái to hơn phải 1 cm (như từ sau huyết khối), mềm, không đỏ, không đau. Không phù ấn lõm.",
+     "k": 1,
+     "hien": "Bắp chân trái hơi to hơn phải, mềm, không đau."
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "e",
+     "r": "Soi cặn mẫu giữa bãi: hồng cầu > 50/quang trường lớn, đa số đẳng hình, không trụ hồng cầu; bạch cầu 2–4; không tinh thể.",
+     "ab": 1,
+     "n": "Soi cặn để xác nhận đái máu, không dựa riêng que nhúng (AUA/SUFU 2025, statement 2; KDIGO 2021 mục 1.3). Hồng cầu đẳng hình, không trụ nghiêng về nguồn ngoài cầu thận.",
+     "bang": {
+      "u_sg": 1.018,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Vết (0,15)",
+      "u_glu": "Âm tính",
+      "u_ery": "3+ (200)"
+     }
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Hồng cầu 3+, bạch cầu và nitrit âm, protein vết.",
+     "ab": 1,
+     "n": "Que nhúng chỉ gợi ý, cần soi cặn (AUA/SUFU 2025, statement 2)."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 3,4.",
+     "ab": 1,
+     "n": "Trên đích 2,0–3,0 của huyết khối tĩnh mạch (ESC PE 2019, khuyến cáo dùng kháng vitamin K). Dùng để chỉnh liều, không dùng để giải thích đái máu (AUA/SUFU 2025, statement 4)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Bạch cầu 6,4 G/L · Hb 127 g/L · MCV 87 fL · tiểu cầu 246 G/L.",
+     "ab": 0,
+     "n": "Hb bình thường; chảy máu dưới da, niêm mạc mức nhẹ (QĐ 3908/2023, Bảng 33). Đây là mốc để so về sau.",
+     "bang": {
+      "wbc": 6.4,
+      "neu_pct": 60.0,
+      "neu": 3.84,
+      "lym_pct": 31.0,
+      "lym": 1.98,
+      "mono_pct": 6.0,
+      "mono": 0.38,
+      "eos_pct": 2.5,
+      "eos": 0.16,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.38,
+      "hgb": 127,
+      "hct": 0.38,
+      "mcv": 87.0,
+      "mch": 29.0,
+      "mchc": 334,
+      "rdw": 13.4,
+      "plt": 246
+     }
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,1 mmol/L · Creatinin 68 µmol/L · eGFR 95 mL/ph/1,73m².",
+     "ab": 0,
+     "n": "Chức năng thận bình thường; cần trước chụp thuốc cản quang và để đánh giá bệnh thận (QĐ 2388/2024 mục 3.2.2).",
+     "bang": {
+      "ure": 5.1,
+      "creat": 68,
+      "egfr": 95
+     }
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Hai thận kích thước, chủ mô bình thường, không ứ nước, không thấy sỏi hay khối. Bàng quang 250 mL, thành đều, không thấy khối, không máu cục.",
+     "ab": 0,
+     "n": "Làm được ngay tại chỗ (QĐ 3931/2015, Đái máu mục 2a). Siêu âm bình thường chưa loại được u nhỏ hay sỏi: nhóm nguy cơ cao vẫn cần hình ảnh cắt lớp (AUA/SUFU 2025, statement 15)."
+    },
+    "ct_nieu": {
+     "v": "e",
+     "r": "Phòng khám không có CT; bệnh viện tỉnh chụp được.",
+     "n": "Hình ảnh chuẩn cho nhóm nguy cơ cao nếu không chống chỉ định (AUA/SUFU 2025, statement 15a). Thiếu CT: siêu âm trước, chuyển tuyến để chụp.",
+     "thay_the": "abdus"
+    },
+    "soi_bang_quang": {
+     "v": "u",
+     "r": "Phòng khám không soi được. Khoa tiết niệu bệnh viện tỉnh làm.",
+     "n": "Soi bàng quang ở nhóm nguy cơ cao (AUA/SUFU 2025, statement 15); QĐ 3931/2015 gợi ý soi khi đang đái máu."
+    },
+    "cay_nuoc_tieu": {
+     "v": "a",
+     "r": "Không mọc vi khuẩn (mẫu lấy khi đang uống ciprofloxacin).",
+     "n": "Cấy âm khi đang uống kháng sinh không đáng tin; nitrit, bạch cầu âm và không triệu chứng nên ít nghĩ nhiễm khuẩn."
+    },
+    "upcr": {
+     "v": "a",
+     "r": "Protein/creatinin niệu 0,18 g/g (mẫu đang đái máu, nên làm lại khi hết).",
+     "n": "Tìm bệnh cầu thận khi đái máu có đạm (QĐ 2388/2024 mục 3.2.2)."
+    },
+    "te_bao_nieu": {
+     "v": "a",
+     "r": "Không thấy tế bào ác tính.",
+     "n": "QĐ 3931/2015 mục 2a có nêu tế bào niệu; không thay được soi bàng quang ở nhóm nguy cơ cao."
+    },
+    "xq_bung": {
+     "v": "a",
+     "r": "Không thấy sỏi cản quang.",
+     "n": "QĐ 3931/2015 mục 2a; không thay được CT."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "Hỏi thai trước khi gửi đi chụp; chị đã sạch kinh 13 ngày."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không dấu hiệu huyết khối mới, đang chống đông; không liên quan đái máu."
+    },
+    "doppler_tm_chi": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Chân trái không thay đổi, không đau mới."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu đại thể không đau, toàn bãi, không máu cục, 6 ngày, chưa rõ nguyên nhân, nhóm nguy cơ cao cần đánh giá (soi bàng quang và hình ảnh đường tiết niệu trên); đang dùng acenocoumarol mới đổi, INR 3,4; huyết động ổn, chưa thiếu máu",
+     "ok": 1,
+     "n": "Soi cặn xác nhận hồng cầu. Từng đái máu đại thể là tiêu chí nguy cơ cao (AUA/SUFU 2025, Table 4). Thuốc chống đông không đổi cách đánh giá (statement 4)."
+    },
+    {
+     "t": "Ung thư bàng quang (và đường niệu trên)",
+     "n": "Chưa loại được, phải tìm: đái máu đại thể không đau ở thợ sơn 18 năm. Nghề thợ sơn là yếu tố nguy cơ độc lập (IARC); amin thơm, hydrocarbon thơm đa vòng trong công nghiệp sơn, nhuộm (EAU NMIBC). 'Trước hết phải cảnh giác với khối u' (QĐ 3931/2015, Đái máu mục 2c)."
+    },
+    {
+     "t": "Sỏi thận – niệu quản",
+     "n": "Ít gợi ý: không đau quặn, siêu âm không thấy sỏi. Chưa loại được cho đến khi có hình ảnh cắt lớp."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Ít nghĩ: hồng cầu đẳng hình, không trụ, protein vết, creatinin 68, HA 126/78, không phù. Bệnh cầu thận thường có hồng cầu biến dạng, trụ hồng cầu, và đái máu đại thể do cầu thận không có máu cục (KDIGO 2021 mục 1.3). Đạm niệu cần làm lại khi hết máu."
+    },
+    {
+     "t": "Đái máu chỉ do thuốc chống đông quá liều",
+     "n": "Không được dừng ở đây: đánh giá như người không dùng thuốc, bất kể loại và liều (AUA/SUFU 2025, statement 4). INR 3,4 đo sau 5 ngày ciprofloxacin."
+    },
+    {
+     "t": "Viêm bàng quang",
+     "n": "Ít nghĩ: không tiểu buốt rắt, không sốt, nitrit và bạch cầu âm. Đã uống ciprofloxacin nên cấy không giúp loại trừ."
+    },
+    {
+     "t": "Máu từ đường sinh dục hoặc nước tiểu đỏ không do máu",
+     "n": "Đã sạch kinh 13 ngày, khám không thấy máu; soi có hồng cầu nên không phải do thức ăn, thuốc (QĐ 3931/2015, Đái máu mục 2b)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khoa tiết niệu bệnh viện tỉnh (có CT), hẹn trong khoảng 1 tuần: soi bàng quang và CT hệ tiết niệu nhiều thì; viết giấy ghi INR, thuốc đã uống, kết quả hôm nay",
+     "v": "c",
+     "n": "Nhóm nguy cơ cao: soi bàng quang + hình ảnh cắt lớp đường trên (AUA/SUFU 2025, statement 15, 15a). Có chống chỉ định CT thì cộng hưởng từ đường niệu, rồi chụp ngược dòng kèm hình ảnh không cản quang (15b, 15c). Mốc 1 tuần là ca chọn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xác nhận đái máu bằng tổng phân tích nước tiểu (QĐ 2388/2024) hoặc soi cặn (KDIGO 2021, AUA/SUFU 2025), kèm creatinin, đạm niệu, huyết áp để xét nguồn cầu thận",
+     "v": "c",
+     "n": "QĐ 2388/2024 mục 3.2.2 (sàng lọc bệnh thận): que ≥ 1+ thì đánh giá tiếp, không cần soi. AUA/SUFU 2025 statement 2 và KDIGO 2021 mục 1.3: que dương phải soi cặn. Cầu thận khi hồng cầu biến dạng, trụ hồng cầu, đạm niệu."
+    },
+    {
+     "t": "Ngừng ngay acid tranexamic tự mua",
+     "v": "c",
+     "n": "Đái máu là chống chỉ định (QĐ 1832/2022, mục 4.5.2 và 5.2); không khuyến cáo khi có tiền căn huyết khối (QĐ 456/2026, Tranexamic acid)."
+    },
+    {
+     "t": "Ngừng ciprofloxacin tự mua",
+     "v": "c",
+     "n": "Không có bằng chứng nhiễm khuẩn; quinolon tương tác với kháng vitamin K, phải theo dõi INR kỹ (ESC AF 2024, Hình 9)."
+    },
+    {
+     "t": "Bỏ liều acenocoumarol tối nay rồi dùng lại liều thấp hơn (hoặc hoãn thêm đến khi INR đo lại thấp hơn), thử INR sau 1–3 ngày, báo bác sĩ mạch máu; không ngưng hẳn",
+     "v": "c",
+     "n": "QĐ 3610/2015, Bảng 14.1: INR < 5 nghỉ một liều, dùng lại liều thấp hơn (bảng viết cho warfarin, hàng 'không chảy máu'). QĐ 3908/2023, Bảng 34 và mục 3.2: chảy máu nhẹ thì ngừng thuốc, theo dõi, dùng lại khi đã kiểm soát, tối ưu trong 1 tuần. ESC AF 2024, Hình 11: hoãn đến INR < 2 (viết cho rung nhĩ). Mốc thử 1–3 ngày do ca chọn."
+    },
+    {
+     "t": "Giải thích rõ: đái máu nhìn thấy phải soi bàng quang và chụp cắt lớp dù đang uống thuốc loãng máu, và dù màu đã nhạt",
+     "v": "c",
+     "n": "AUA/SUFU 2025, statement 4; màu nhạt có thể do thuốc cầm máu, không phải đã khỏi."
+    },
+    {
+     "t": "Chưa cấp giấy khám sức khỏe hôm nay; nói rõ cần kết quả tuyến tỉnh, hẹn hoàn thiện và phải khai đúng bệnh, thuốc đang dùng",
+     "v": "c",
+     "n": "Được khám, làm thêm cận lâm sàng trước khi phân loại (TT 32/2023, Điều 36 khoản 5, Điều 38 khoản 3a). Mẫu giấy yêu cầu thử nước tiểu và liệt kê bệnh, thuốc đang dùng (TT 25/2026, Phụ lục XXIV, Mẫu số 03)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay khi có máu cục, không tiểu được, choáng, ngất, đau hông lưng dữ dội, phân đen, nhức đầu dữ dội, chân sưng đau, khó thở, đau ngực",
+     "v": "c",
+     "n": "Dấu hiệu chảy máu nặng, tắc do máu cục, huyết khối tái phát (QĐ 3908/2023, Bảng 33; QĐ 3931/2015, Đái máu mục 3)."
+    },
+    {
+     "t": "Khuyên đeo khẩu trang lọc hơi dung môi, làm nơi thoáng, đeo găng khi pha và phun sơn",
+     "v": "a",
+     "n": "Phơi nhiễm amin thơm, hydrocarbon thơm trong công nghiệp sơn là yếu tố nguy cơ ung thư bàng quang (EAU NMIBC, mục dịch tễ)."
+    },
+    {
+     "t": "Tiêm vitamin K để hạ INR",
+     "v": "w",
+     "n": "INR < 5, chảy máu nhẹ: không dùng (QĐ 3610/2015, Bảng 14.1; QĐ 3908/2023, Bảng 34 chỉ nêu vitamin K cho INR 4,5–8 có chảy máu mức vừa). Làm thuốc chống đông mất tác dụng ở người đã huyết khối hai lần."
+    },
+    {
+     "t": "Kê thêm thuốc cầm máu (Transamin) cho hết đỏ",
+     "v": "h",
+     "n": "QĐ 3931/2015 (Đái máu mục 3) có nêu Transamin, nhưng QĐ 1832/2022 ghi chống chỉ định khi đái máu, QĐ 456/2026 không khuyến cáo khi có tiền căn huyết khối."
+    },
+    {
+     "t": "Cho là do thuốc loãng máu, chỉnh liều rồi theo dõi, không chuyển",
+     "v": "h",
+     "n": "Bỏ sót u đường niệu (AUA/SUFU 2025, statement 4 và 15)."
+    },
+    {
+     "t": "Bảo ngưng hẳn thuốc loãng máu cho hết chảy máu",
+     "v": "h",
+     "n": "Huyết khối tĩnh mạch tái phát lần hai; chảy máu nhẹ không phải lý do ngưng hẳn (QĐ 3908/2023, mục 3.2)."
+    },
+    {
+     "t": "Ký giấy khám sức khỏe 'bình thường', bỏ qua tiền sử huyết khối, thuốc và đái máu vì chị cần gấp",
+     "v": "w",
+     "n": "Người có bệnh phải được ghi nhận và giới thiệu đi khám, điều trị (TT 32/2023, Điều 37 khoản 3b)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu đại thể không đau, toàn bãi, không máu cục, 6 ngày; soi cặn xác nhận, hồng cầu đẳng hình",
+     "Chưa rõ nguyên nhân; nguy cơ ung thư đường niệu nhóm cao (đái máu đại thể), thêm phơi nhiễm nghề sơn",
+     "Đang dùng acenocoumarol, đổi từ rivaroxaban 4 tuần trước; INR 3,4 sau tự uống ciprofloxacin; tiền sử huyết khối tĩnh mạch sâu hai lần",
+     "Tự uống acid tranexamic và ciprofloxacin 5 ngày",
+     "Không cấp cứu: mạch, HA ổn, Hb 127; cần giấy khám sức khỏe đi làm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: (1) đã uống thuốc gì mấy ngày, xem vỉ; (2) màu, đỏ lúc nào trong bãi, máu cục; (3) đau, tiểu buốt, sốt, bí tiểu; (4) bệnh cũ, thuốc dài ngày, mới đổi thuốc, INR gần nhất; (5) chảy máu nơi khác và dấu huyết khối; (6) dấu bệnh cầu thận; (7) kinh nguyệt; (8) nghề, thuốc lá, gia đình, xạ trị; (9) vì sao cần gấp.",
+     "Thứ tự khám: sinh hiệu (đo thêm tư thế đứng), da niêm và chỗ chảy máu, nhìn nước tiểu mới, bụng, hố thắt lưng, phụ khoa để loại máu âm đạo, hai bắp chân.",
+     "Xác nhận trước khi tìm nguyên nhân: nước tiểu đỏ có thể do thức ăn, thuốc, máu kinh (QĐ 3931/2015, Đái máu mục 2b); định nghĩa đái máu vi thể là ≥ 3 hồng cầu/quang trường lớn trên soi (AUA/SUFU 2025, statement 1), không dựa riêng que nhúng (statement 2).",
+     "Cầu thận hay ngoài cầu thận: cầu thận nghĩ tới khi hồng cầu biến dạng, trụ hồng cầu, protein niệu, THA, giảm chức năng thận (KDIGO 2021 mục 1.3; AUA/SUFU 2025 phần bệnh thận). Ở đây hồng cầu đẳng hình, không trụ, protein vết, creatinin 68: ít nghĩ; làm lại đạm niệu khi hết máu.",
+     "Thuốc chống đông: đánh giá y như người không dùng (AUA/SUFU 2025, statement 4). Đái máu bắt đầu trước khi uống kháng sinh; INR hôm nay cao chỉ là thêm một việc phải sửa.",
+     "Phân tầng: từng đái máu đại thể là tiêu chí nguy cơ cao; tuổi của phụ nữ tự nó không xếp nguy cơ cao (AUA/SUFU 2025, Table 4). Thợ sơn là yếu tố nguy cơ ung thư bàng quang, tăng theo số năm làm (IARC).",
+     "Thuốc tự mua làm lệch bệnh cảnh: tranexamic có thể làm màu nhạt đi khiến tưởng sắp khỏi, ciprofloxacin làm cấy mất giá trị và có thể đẩy INR lên (ESC AF 2024, Hình 9)."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc muốn làm nếu đủ phương tiện: soi cặn, creatinin, INR, công thức máu, soi bàng quang, CT hệ tiết niệu nhiều thì. Phòng khám không có CT và không soi được: làm phần có sẵn, siêu âm tại chỗ, rồi chuyển. Siêu âm bình thường không phải lý do hoãn chuyển.",
+     "Không cấp cứu: huyết động ổn, không máu cục, không bí tiểu, Hb bình thường (QĐ 3908/2023, Bảng 33). Chuyển ngoại trú sớm, có giấy ghi đủ.",
+     "Kháng đông: nghỉ một liều rồi giảm liều (QĐ 3610/2015, Bảng 14.1) hoặc hoãn thêm đến khi INR xuống (QĐ 3908/2023, Bảng 34; ESC AF 2024, Hình 11), đều đúng; không dùng vitamin K, không ngưng hẳn. Mức giảm cụ thể cho acenocoumarol không có trong tài liệu đã tải, ca chọn 1,5 mg/ngày.",
+     "Nguồn không thống nhất về thuốc cầm máu: QĐ 3931/2015 nêu Transamin cho đái máu (văn bản cũ, viết chung); QĐ 3908/2023 cho phép cân nhắc Tranxamin ở chảy máu mức vừa do kháng đông, kèm cân nhắc huyết khối; QĐ 1832/2022 ghi chống chỉ định khi đái máu; QĐ 456/2026 không khuyến cáo khi có tiền căn huyết khối. Chị có cả hai điều sau nên không dùng.",
+     "Giấy sức khỏe: nói thẳng là chưa ký được hôm nay và bao giờ ký được. Khai đúng thì chị có giấy dùng được, và người đứng trên ghế phun sơn đang uống thuốc loãng máu được dặn tránh chấn thương."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Acenocoumarol (đang dùng, chỉnh liều)",
+      "ham_luong": "Viên 1 mg",
+      "lieu": "Bỏ liều tối nay; sau đó 1,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, cùng giờ",
+      "so_ngay": "Đến khi có INR mới, rồi theo bác sĩ mạch máu",
+      "ghi_chu": "Đích INR 2,0–3,0 (ESC PE 2019). INR < 5: nghỉ một liều, dùng lại liều thấp hơn (QĐ 3610/2015, Bảng 14.1, viết cho warfarin). Có thể hoãn thêm đến khi INR đo lại thấp hơn (ESC AF 2024, Hình 11). Mức 1,5 mg do ca chọn, không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Acid tranexamic (tự mua)",
+      "ham_luong": "500 mg",
+      "lieu": "Ngưng, không dùng lại",
+      "duong": "Uống",
+      "thoi_diem": "Ngay hôm nay",
+      "so_ngay": "0 ngày",
+      "ghi_chu": "Chống chỉ định khi đái máu (QĐ 1832/2022, mục 4.5.2); tiền căn huyết khối (QĐ 456/2026)."
+     },
+     {
+      "thuoc": "Ciprofloxacin (tự mua)",
+      "ham_luong": "500 mg",
+      "lieu": "Ngưng, mang viên còn lại đến bác sĩ",
+      "duong": "Uống",
+      "thoi_diem": "Ngay hôm nay",
+      "so_ngay": "0 ngày",
+      "ghi_chu": "Không có chỉ định; tương tác với kháng vitamin K (ESC AF 2024, Hình 9: theo dõi INR kỹ)."
+     }
+    ],
+    "dan_do": [
+     "Đi khoa tiết niệu bệnh viện tỉnh trong khoảng 1 tuần, mang giấy chuyển, vỉ thuốc và sổ thuốc loãng máu; đi cả khi nước tiểu đã trong (AUA/SUFU 2025, statement 15).",
+     "Tối nay không uống acenocoumarol; tối mai uống lại 1,5 mg nếu nước tiểu không đỏ thêm (QĐ 3610/2015, Bảng 14.1), đỏ thêm thì đi khám ngay; 1–3 ngày nữa thử INR (mốc do ca chọn).",
+     "Không tự mua thuốc cầm máu, kháng sinh, thuốc giảm đau; thuốc giảm đau kháng viêm nên tránh khi dùng kháng vitamin K (ESC AF 2024, Hình 9).",
+     "Đi cấp cứu ngay khi có máu cục, không tiểu được, choáng, ngất, phân đen, nhức đầu dữ dội, chân sưng đau, khó thở, đau ngực.",
+     "Giấy khám sức khỏe: chưa ký hôm nay; xin công ty lùi hạn, quay lại sau khi có kết quả tỉnh."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Chị Lụa tái khám sau 3 tuần, mang giấy của khoa tiết niệu bệnh viện tỉnh và mẫu giấy khám sức khỏe; công ty cho lùi hạn nộp tới cuối tháng. Chị nói nước tiểu đã hết đỏ nhưng người mệt, xin ký giấy cho xong. Sinh hiệu: mạch 88 l/p, HA 116/74 mmHg, nhiệt độ 36,7 °C, nhịp thở 16 l/p, SpO₂ 99%, cân nặng 53,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị được gửi lại khoa tiết niệu xin soi và chụp CT lần nữa chỉ vì còn hồng cầu. Vừa soi và chụp xong, không đái máu nhìn thấy lại, không triệu chứng tiết niệu mới nên chưa đủ lý do đánh giá lại (AUA/SUFU 2025, statement 25). Chị thêm một lần thủ thuật, tia xạ, thuốc cản quang, còn chuyện đang làm chị mệt thì không ai xem. Gửi khám phụ khoa ngoại trú vẫn nên làm, nhưng nằm trong hướng cho về có hẹn.",
+    "nhap_vien": "Chị được cho nhập viện để truyền máu, truyền sắt. Hb 111 g/L là thiếu máu nhẹ (WHO 2024), mạch và huyết áp ổn, kinh đã sạch; sắt uống được (QĐ 1832/2022, mục 5.1). Chị mất việc thêm mấy ngày và mang nguy cơ của truyền máu không cần thiết.",
+    "cap_cuu": "Chị bị chuyển cấp cứu vì 'mất máu khi đang dùng thuốc loãng máu'. Không còn đang chảy máu, không choáng, Hb giảm dưới 20 g/L so với lần trước nên chưa tới mức xuất huyết nặng (QĐ 3908/2023, Bảng 33). Nơi cấp cứu không giải quyết được việc theo dõi, phụ khoa và giấy tờ.",
+    "theo_doi": "Chị được giữ lại cả buổi để đo mạch, huyết áp. Các số đã ổn từ lúc vào; ngồi chờ không bổ sung sắt, không đưa INR về đích, không tìm ra vì sao kinh ra nhiều. Chị dễ bỏ về trước khi được dặn cách uống thuốc chống đông."
+   },
+   "loi_mo": "Bác sĩ ơi, em soi rồi, chụp rồi, trên tỉnh nói chưa thấy gì. Nước tiểu hết đỏ mà sao giấy còn ghi có máu? Mấy bữa nay em mệt quá, leo ghế phun sơn là hụt hơi. Bác sĩ ký giấy giùm em nghen.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "116/74",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "het_do",
+     "noi_dung": "Nước tiểu hết đỏ khoảng một tuần sau lần khám trước và không đỏ lại. Gần một tuần nay mệt, leo ghế hụt hơi nhẹ, nghỉ thì hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đái máu đại thể đã hết; triệu chứng mới: mệt khi gắng sức"
+    },
+    {
+     "id": "ket_qua",
+     "noi_dung": "Giấy khoa tiết niệu, khám 5 ngày sau lần trước: soi bàng quang ống mềm niêm mạc bình thường, không u, hai lỗ niệu quản phụt nước tiểu trong. CT hệ tiết niệu nhiều thì: không sỏi, không khối ở thận, niệu quản, bàng quang. Soi cặn 15–25 hồng cầu/quang trường, đẳng hình, không trụ, protein âm; cấy không mọc; INR 2,3; creatinin bình thường. Kết luận: chưa thấy nguyên nhân, theo dõi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi xin xem kết quả tuyến trên",
+     "k": 1,
+     "y": "Đánh giá nguy cơ cao đầy đủ, âm tính; hồng cầu còn"
+    },
+    {
+     "id": "kinh_moi",
+     "noi_dung": "Kỳ kinh này bắt đầu 13 ngày trước, kéo dài 10 ngày, mới sạch 3 hôm. Ra gấp đôi mọi khi, có cục nhỏ, ngày nhiều nhất 3 giờ thay băng một lần. Không ra máu giữa hai kỳ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chảy máu nơi khác, kinh nguyệt, hoặc mệt từ khi nào, vì sao",
+     "k": 1,
+     "y": "Triệu chứng mới: rong kinh, cường kinh khi đang dùng kháng đông"
+    },
+    {
+     "id": "uong_cach_ngay",
+     "noi_dung": "Từ mấy ngày kinh ra nhiều, chị tự uống thuốc loãng máu cách ngày cho 'đỡ loãng', đến hôm qua vẫn vậy, chưa nói với ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể uống thuốc loãng máu có đều không, có bỏ hay bớt liều nào.",
+     "k": 1,
+     "y": "Tự giảm thuốc chống đông: nguy cơ huyết khối tái phát"
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "Chân trái không to thêm, không đau; không khó thở lúc nghỉ, không đau ngực, không ho ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu huyết khối tái phát"
+    },
+    {
+     "id": "tiet_nieu2",
+     "noi_dung": "Không tiểu buốt, tiểu rắt, không đau hông lưng, không máu cục, không sốt sau soi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng tiết niệu mới"
+    },
+    {
+     "id": "thuoc2",
+     "noi_dung": "Không mua lại thuốc cầm máu hay kháng sinh. Đau bụng kinh chỉ chườm ấm, định mua ibuprofen nhưng chưa mua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết tự dùng thuốc; còn ý định dùng NSAID"
+    },
+    {
+     "id": "phu_khoa2",
+     "noi_dung": "Từ khi sinh con chưa siêu âm phụ khoa lần nào, chưa ai nói có u xơ. Trước khi dùng thuốc loãng máu kinh 4–5 ngày, vừa phải.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa từng khảo sát tử cung; nền kinh trước đây bình thường"
+    },
+    {
+     "id": "giay2",
+     "noi_dung": "Công ty lùi hạn tới cuối tháng. Chị chịu khai tiền sử huyết khối và thuốc nếu giấy ghi rõ là đã được khám và đang theo dõi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Động cơ đến khám vẫn là giấy sức khỏe"
+    },
+    {
+     "id": "lo_ung_thu",
+     "noi_dung": "Vẫn sợ 'còn máu là còn u chưa ra', muốn được soi lại cho chắc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cần giải thích kế hoạch theo dõi"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm mạc hơi nhạt, không phù. Nặng 53,5 kg.",
+     "k": 1,
+     "hien": "Chị tỉnh, môi và niêm mạc mắt hơi nhạt."
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 116/74, mạch 88. Đứng 1 phút: HA 112/74, mạch 96, không choáng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Vết bầm cũ đã ngả vàng; không chấm xuất huyết hay bầm mới.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu vàng trong, không máu cục.",
+     "k": 1,
+     "hien": "Nước tiểu vàng trong."
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, hạ vị không đau.",
+     "k": 0,
+     "hien": "Bụng mềm, không đau."
+    },
+    "tiet_nieu": {
+     "a": "Vỗ hố thắt lưng hai bên không đau, không cầu bàng quang.",
+     "k": 0,
+     "hien": "Vỗ hông lưng không đau."
+    },
+    "phu_khoa": {
+     "a": "Âm đạo sạch, không máu; cổ tử cung bình thường. Tử cung kích thước gần bình thường, chắc, không đau; hai phần phụ không khối.",
+     "k": 1,
+     "hien": "Đã sạch kinh, cổ tử cung không chảy máu."
+    },
+    "chi_duoi": {
+     "a": "Bắp chân trái to hơn phải 1 cm như cũ, mềm, không đau, không nóng đỏ.",
+     "k": 1,
+     "hien": "Hai bắp chân như lần trước, sờ không đau."
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p, phổi không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "e",
+     "r": "Mẫu giữa bãi, sạch kinh 3 ngày. Soi cặn: 6–8 hồng cầu/quang trường lớn, đẳng hình, không trụ; bạch cầu 1–2.",
+     "ab": 1,
+     "n": "Còn đái máu vi thể (≥ 3 hồng cầu/quang trường, AUA/SUFU 2025, statement 1) nhưng đã giảm so với 15–25 ở tỉnh. Protein âm.",
+     "bang": {
+      "u_sg": 1.015,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ery": "1+ (25)"
+     }
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 111 g/L (lần trước 127) · MCV 82 fL · tiểu cầu 312 G/L.",
+     "ab": 1,
+     "n": "Công thức máu cho mọi phụ nữ rong kinh, cường kinh (NICE NG88 mục 1.2.6). Thiếu máu nhẹ (WHO 2024: nữ không mang thai Hb 110–119).",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 62.0,
+      "neu": 4.22,
+      "lym_pct": 29.0,
+      "lym": 1.97,
+      "mono_pct": 6.0,
+      "mono": 0.41,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.16,
+      "hgb": 111,
+      "hct": 0.34,
+      "mcv": 81.7,
+      "mch": 26.7,
+      "mchc": 326,
+      "rdw": 14.8,
+      "plt": 312
+     }
+    },
+    "ferritin_sat": {
+     "v": "e",
+     "r": "Ferritin 11 ng/mL · sắt huyết thanh giảm · độ bão hòa transferrin 12%.",
+     "ab": 1,
+     "n": "Thiếu sắt: ferritin < 30 ng/mL và/hoặc độ bão hòa < 30% (QĐ 1832/2022, Thiếu máu thiếu sắt mục 4.1)."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 1,6.",
+     "ab": 1,
+     "n": "Dưới đích 2,0–3,0 (ESC PE 2019): phải hỏi cách uống thuốc."
+    },
+    "sa_chau": {
+     "v": "e",
+     "r": "Tử cung kích thước bình thường, một nhân xơ 18 mm thành sau, không lồi vào buồng; niêm mạc 7 mm đều; hai buồng trứng bình thường.",
+     "ab": 1,
+     "n": "Tìm nguyên nhân cấu trúc; nhân xơ dưới 3 cm không làm méo buồng vẫn dùng được vòng levonorgestrel (NICE NG88 mục 1.5.2)."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "Loại thai trước khi xử trí ra máu tử cung ở người còn kinh."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 69 µmol/L.",
+     "ab": 0,
+     "n": "Theo dõi chức năng thận khi còn hồng cầu niệu (QĐ 2388/2024 mục 3.2.2).",
+     "bang": {
+      "creat": 69
+     }
+    },
+    "upcr": {
+     "v": "a",
+     "r": "Protein/creatinin niệu 0,08 g/g.",
+     "n": "Đạm niệu âm khi hết đái máu đại thể, không gợi ý cầu thận (QĐ 2388/2024 mục 3.2.2)."
+    },
+    "soi_bang_quang": {
+     "v": "n",
+     "r": "Đã soi 2 tuần trước, bình thường.",
+     "n": "Không lặp khi chưa có dấu hiệu mới (AUA/SUFU 2025, statement 25)."
+    },
+    "ct_nieu": {
+     "v": "n",
+     "r": "Đã chụp 2 tuần trước, bình thường.",
+     "n": "Không chụp lại."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không xét nghiệm tuyến giáp khi rong kinh không kèm dấu hiệu bệnh giáp (NICE NG88 mục 1.2.10)."
+    },
+    "fsh_lh": {
+     "v": "n",
+     "r": "Không làm.",
+     "n": "Không xét nghiệm nội tiết nữ cho rong kinh (NICE NG88 mục 1.2.9)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái máu vi thể còn lại sau soi bàng quang và CT hệ tiết niệu bình thường (đã từng đái máu đại thể), không bằng chứng bệnh cầu thận; đang hết chậm, cần theo dõi",
+     "ok": 1,
+     "n": "Hồng cầu giảm dần, đẳng hình, không đạm, creatinin bình thường. Đánh giá âm tính không có nghĩa đóng hồ sơ (AUA/SUFU 2025, statement 22, 24, 25)."
+    },
+    {
+     "t": "Rong kinh, cường kinh mới nặng lên khi đang dùng kháng đông; tử cung có nhân xơ 18 mm không lồi buồng, cần phụ khoa đánh giá nội mạc",
+     "ok": 1,
+     "n": "Ra máu tử cung bất thường hay gặp ở người dùng kháng đông và dễ khiến người bệnh bỏ thuốc (AHA/ACC 2026, thuyên tắc phổi, mục 5.1.1). Không được quy hết cho thuốc khi chưa khảo sát tử cung."
+    },
+    {
+     "t": "Thiếu máu thiếu sắt nhẹ do mất máu",
+     "ok": 1,
+     "n": "Hb 127 xuống 111, MCV 87 xuống 82, ferritin 11 (QĐ 1832/2022 mục 4.1)."
+    },
+    {
+     "t": "INR dưới đích do tự uống acenocoumarol cách ngày",
+     "ok": 1,
+     "n": "INR 1,6; đã huyết khối hai lần. Chưa có dấu huyết khối mới."
+    },
+    {
+     "t": "Ung thư bàng quang (và đường niệu trên)",
+     "n": "Ít khả năng lúc này: soi bàng quang và CT bình thường. Mở lại nếu đái máu đại thể, hồng cầu tăng rõ hoặc triệu chứng tiết niệu mới (AUA/SUFU 2025, statement 25)."
+    },
+    {
+     "t": "Sỏi thận – niệu quản",
+     "n": "CT hệ tiết niệu không có sỏi, không đau."
+    },
+    {
+     "t": "Viêm cầu thận",
+     "n": "Hồng cầu đẳng hình, không trụ, protein âm, creatinin và HA bình thường: không có bằng chứng (KDIGO 2021 mục 1.3)."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu sau soi bàng quang",
+     "n": "Không triệu chứng, nitrit và bạch cầu âm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Uống lại acenocoumarol mỗi tối 1,5 mg, không uống cách ngày; thử INR sau 3–5 ngày, đích 2,0–3,0, báo bác sĩ mạch máu",
+     "v": "c",
+     "n": "INR 1,6 dưới đích (ESC PE 2019: 2,0–3,0). Rong kinh xử trí bằng thuốc, đổi chiến lược chống đông, phụ khoa; không bằng cách ngưng kháng đông (AHA/ACC 2026 mục 5.1.1). Mốc 3–5 ngày do ca chọn."
+    },
+    {
+     "t": "Bổ sung sắt uống: sắt sulfat 200 mg (65 mg sắt nguyên tố) ngày 1 viên, hoặc 2 mg sắt/kg/ngày; công thức máu sau 4 tuần",
+     "v": "c",
+     "n": "BSG 2021: 50–100 mg sắt/ngày, xem đáp ứng sau 4 tuần. QĐ 1832/2022 mục 5.2a: 2 mg sắt/kg/ngày (khoảng 108 mg). Mức BSG ít hơn, thận trọng hơn về tác dụng phụ tiêu hóa."
+    },
+    {
+     "t": "Gửi khám phụ khoa trong 1–2 tuần, mang siêu âm, công thức máu, ferritin: đánh giá nội mạc, chọn cách giảm kinh không estrogen, ưu tiên vòng levonorgestrel nếu chị đồng ý",
+     "v": "c",
+     "n": "Vòng levonorgestrel là lựa chọn đầu khi nhân xơ < 3 cm không làm méo buồng (NICE NG88 mục 1.5.2), có ích ở người đang chống đông (US MEC 2024). Soi buồng, sinh thiết do phụ khoa quyết (NG88 mục 1.3.4, 1.3.10). Mốc 1–2 tuần do ca chọn."
+    },
+    {
+     "t": "Cùng bác sĩ mạch máu bàn lại thuốc chống đông (kể cả quay về thuốc uống trực tiếp) theo chảy máu, chi phí, bảo hiểm",
+     "v": "c",
+     "n": "Thuốc uống trực tiếp được khuyến cáo hơn kháng vitamin K cho huyết khối tĩnh mạch (CHEST 2021, khuyến cáo 15 và 24; kháng vitamin K vẫn chấp nhận được); về ra máu tử cung, rivaroxaban cao hơn warfarin, apixaban không khác đáng kể (AHA/ACC 2026 mục 5.1.1)."
+    },
+    {
+     "t": "Theo dõi đái máu: soi cặn lại sau 3 tháng, đo HA, creatinin; sau đó hằng năm hoặc cùng quyết định có lặp lại",
+     "v": "c",
+     "n": "Hằng năm: hồng cầu, đạm niệu, mức lọc cầu thận, HA (QĐ 2388/2024 mục 3.2.2). AUA/SUFU 2025 statement 22, 24: quyết định chung. Mốc 3 tháng do ca chọn."
+    },
+    {
+     "t": "Dặn quay lại ngay khi nước tiểu đỏ trở lại, hồng cầu tăng rõ, hoặc có triệu chứng tiết niệu mới để đánh giá lại",
+     "v": "c",
+     "n": "AUA/SUFU 2025, statement 25."
+    },
+    {
+     "t": "Hoàn thiện giấy khám sức khỏe, ghi đúng: huyết khối tĩnh mạch đang dùng acenocoumarol, đái máu vi thể đã đánh giá và đang theo dõi, thiếu máu đang điều trị; kết luận phân loại theo tiêu chuẩn hiện hành",
+     "v": "c",
+     "n": "Khai bệnh, thuốc, liều (TT 25/2026, Phụ lục XXIV, Mẫu số 03); người có bệnh được tư vấn, giới thiệu điều trị (TT 32/2023, Điều 37 khoản 3b). Tiêu chuẩn phân loại cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn đi cấp cứu khi ra máu âm đạo ồ ạt, choáng, ngất, phân đen, nhức đầu dữ dội, chân sưng đau, khó thở, đau ngực",
+     "v": "c",
+     "n": "Chảy máu nặng hoặc huyết khối tái phát (QĐ 3908/2023, Bảng 33)."
+    },
+    {
+     "t": "Nhắc bảo hộ khi phun sơn và tránh té ngã, va đập khi đang dùng thuốc chống đông",
+     "v": "a",
+     "n": "Phơi nhiễm hóa chất nghề sơn là yếu tố nguy cơ ung thư bàng quang (EAU NMIBC, mục dịch tễ); phòng chảy máu do chấn thương."
+    },
+    {
+     "t": "Chuyển lại tiết niệu xin soi bàng quang và chụp CT lần nữa",
+     "v": "w",
+     "n": "Chưa có dấu hiệu để đánh giá lại (AUA/SUFU 2025, statement 25)."
+    },
+    {
+     "t": "Viên tránh thai kết hợp để cầm kinh",
+     "v": "w",
+     "n": "Nguồn khác nhau: AHA/ACC 2026 mục 5.1.1 cho là có thể cân nhắc khi vẫn chống đông đủ liều; QĐ 1359/2026 ghi chống chỉ định tuyệt đối khi đã hoặc đang huyết khối tĩnh mạch. Chị đang INR chưa ổn và còn cách an toàn hơn."
+    },
+    {
+     "t": "Acid tranexamic cho kỳ kinh sau",
+     "v": "h",
+     "n": "NICE NG88 mục 1.5.3 nêu tranexamic cho rong kinh nói chung; QĐ 456/2026 không khuyến cáo khi có tiền căn huyết khối; QĐ 1832/2022 chống chỉ định khi đái máu. Chị đã huyết khối hai lần và còn hồng cầu niệu."
+    },
+    {
+     "t": "Ibuprofen giảm đau bụng và giảm lượng kinh",
+     "v": "h",
+     "n": "Nên tránh kháng viêm không steroid khi dùng kháng vitamin K vì tăng chảy máu (ESC AF 2024, Hình 9)."
+    },
+    {
+     "t": "Ngưng hoặc tiếp tục uống cách ngày thuốc chống đông cho tới khi hết rong kinh, hết hồng cầu niệu",
+     "v": "h",
+     "n": "Nguy cơ huyết khối tái phát; AHA/ACC 2026 mục 5.1.1 khuyên tìm cách giảm chảy máu thay vì ngưng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái máu vi thể còn lại (6–8 hồng cầu/quang trường) sau soi bàng quang và CT hệ tiết niệu bình thường; đái máu đại thể đã hết; đang hồi phục chậm",
+     "Rong kinh, cường kinh mới khi đang dùng kháng vitamin K; nhân xơ tử cung 18 mm",
+     "Thiếu máu thiếu sắt nhẹ (Hb 111, ferritin 11)",
+     "INR 1,6 do tự uống thuốc cách ngày; tiền sử huyết khối tĩnh mạch sâu hai lần",
+     "Cần giấy khám sức khỏe đi làm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: xem kết quả tuyến trên; nước tiểu còn đỏ không, triệu chứng tiết niệu mới; vì sao mệt; chảy máu nơi khác, kinh nguyệt; uống thuốc loãng máu thế nào; dấu huyết khối; thuốc tự mua.",
+     "Thứ tự khám: sinh hiệu nằm – đứng, da niêm, bụng – hố thắt lưng, phụ khoa, hai bắp chân.",
+     "Triệu chứng mới không phải triệu chứng tiết niệu: mệt đi cùng rong kinh và thiếu máu. Nó không bắt soi lại bàng quang (AUA/SUFU 2025, statement 25) mà bắt xem tử cung và thuốc chống đông.",
+     "Hỏi ngày kinh trước khi đọc nước tiểu: máu kinh lẫn vào cho kết quả giả (QĐ 3931/2015, Đái máu mục 2b). Lúc khoa tiết niệu thử, chị chưa hành kinh; mẫu hôm nay lấy sau sạch kinh 3 ngày, giữa bãi.",
+     "Hồng cầu niệu hết chậm sau đánh giá âm tính: 15–25 xuống 6–8, đẳng hình, không đạm. Quỹ đạo giảm là chấp nhận được; đứng nguyên hay tăng mới phải xem lại (AUA/SUFU 2025, statement 24, 25). Thời gian hết hồng cầu niệu mong đợi không có trong tài liệu đã tải.",
+     "INR thấp bất ngờ thì hỏi cách uống trước khi tăng liều: chị uống cách ngày vì sợ chảy máu."
+    ],
+    "phan_tich_xu_tri": [
+     "Ba việc làm tại chỗ hôm nay: đưa thuốc chống đông về đúng cách, bắt đầu bù sắt, gửi phụ khoa; không việc nào cần nhập viện.",
+     "Chống đông và kinh nhiều giải quyết cùng nhau: giữ chống đông, giảm chảy máu bằng cách không estrogen, cân nhắc đổi thuốc (AHA/ACC 2026 mục 5.1.1; US MEC 2024). Đổi thuốc lần nữa phải có kế hoạch chuyển tiếp của bác sĩ mạch máu.",
+     "Sắt: BSG 2021 (65 mg/ngày, tiếp khoảng 3 tháng sau khi Hb bình thường) và QĐ 1832/2022 (2 mg/kg/ngày, 6–12 tháng; mục 5.1 thêm 3 tháng sau khi Hb bình thường) đều đúng.",
+     "Giấy sức khỏe ghi thật vừa đúng quy định vừa bảo vệ chị: nơi làm biết chị dùng thuốc chống đông để tránh việc dễ té, va đập."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Acenocoumarol (đang dùng)",
+      "ham_luong": "Viên 1 mg",
+      "lieu": "1,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, ngày nào cũng uống",
+      "so_ngay": "Lâu dài; chỉnh theo INR",
+      "ghi_chu": "Đích INR 2,0–3,0 (ESC PE 2019); bác sĩ mạch máu quyết liều và việc đổi thuốc (AHA/ACC 2026 mục 5.1.1)."
+     },
+     {
+      "thuoc": "Sắt sulfat",
+      "ham_luong": "200 mg (65 mg sắt nguyên tố)",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói; khó chịu thì uống cách ngày hoặc sau ăn",
+      "so_ngay": "Tiếp khoảng 3 tháng sau khi Hb bình thường",
+      "ghi_chu": "BSG 2021; hoặc 2 mg sắt/kg/ngày, 6–12 tháng (QĐ 1832/2022 mục 5.2a). Phân sẽ sẫm màu."
+     }
+    ],
+    "dan_do": [
+     "Tối nào cũng uống acenocoumarol 1,5 mg; không tự bớt, không uống bù gấp đôi; 3–5 ngày nữa thử INR (ESC PE 2019: đích 2,0–3,0).",
+     "Khám phụ khoa trong 1–2 tuần (mốc do ca chọn, không có trong tài liệu đã tải); ghi lịch ngày kinh, số băng mỗi ngày.",
+     "Không dùng ibuprofen, thuốc giảm đau kháng viêm, Transamin (ESC AF 2024, Hình 9; QĐ 456/2026).",
+     "Uống sắt đều; thử lại công thức máu sau 4 tuần (BSG 2021), nước tiểu soi cặn sau 3 tháng, không lấy mẫu lúc đang hành kinh (QĐ 3931/2015 mục 2b).",
+     "Đi cấp cứu khi ra máu ồ ạt, choáng, ngất, chân sưng đau, khó thở, đau ngực; quay lại ngay khi nước tiểu đỏ (AUA/SUFU 2025, statement 25)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị uống thuốc đều trở lại, INR về 2,4 sau 5 ngày. Phụ khoa đánh giá nội mạc lành tính, đặt vòng levonorgestrel; kinh ít dần sau vài tháng, Hb 124 g/L sau 3 tháng. Hồng cầu niệu hết chậm hơn chị mong: tháng thứ ba còn 4–6/quang trường, tháng thứ năm mới còn 0–2, không lần nào đỏ lại. Chị nộp giấy khám sức khỏe ghi đúng bệnh và thuốc, vào công ty trễ một tháng, được xếp phun ở buồng có hút gió.",
+ "nhieu": [
+  "Thuốc loãng máu vừa đổi và INR cao: dễ kết luận 'đái máu do thuốc' rồi chỉ chỉnh liều.",
+  "Uống thuốc cầm máu, kháng sinh 5 ngày: nước tiểu nhạt đi, cấy âm, tưởng như viêm đường tiểu đang khỏi.",
+  "Ở lượt 2, 'còn máu trong nước tiểu' và mệt kéo bác sĩ về chuyện u, trong khi thứ mới xuất hiện là rong kinh và tự bớt thuốc chống đông."
+ ],
+ "bai_hoc_bien": [
+  "Đổi thuốc chống đông là mốc phải hỏi: thuốc gì, từ khi nào, INR gần nhất. Nhưng thuốc chống đông không miễn cho người bệnh việc tìm nguồn chảy máu.",
+  "Tự uống thuốc 5 ngày: xin xem vỉ. Một viên 'cầm máu' có thể là chống chỉ định, một đợt kháng sinh có thể đẩy INR và làm cấy vô nghĩa.",
+  "Không có CT: siêu âm giúp một phần, không thay được; chuyển đi có lý do và có giấy.",
+  "Xin giấy khám sức khỏe là động cơ thật: trả lời được 'bao giờ ký, ghi gì' thì người bệnh mới khai thật và đi khám tiếp.",
+  "Triệu chứng mới sau đánh giá: xác định nó thuộc hệ nào trước khi quyết có mở lại đánh giá tiết niệu hay không."
+ ],
+ "diem_nho": [
+  "Đái máu vi thể: ≥ 3 hồng cầu/quang trường lớn trên soi cặn một mẫu lấy đúng; que nhúng dương phải soi lại (AUA/SUFU 2025, statement 1, 2). QĐ 2388/2024 (sàng lọc bệnh thận) cho que ≥ 1+ đánh giá tiếp không cần soi.",
+  "Từng đái máu đại thể là nguy cơ cao: soi bàng quang + CT niệu (AUA/SUFU 2025, Table 4, statement 15).",
+  "Đang dùng chống đông, chống kết tập: đánh giá y hệt (AUA/SUFU 2025, statement 4).",
+  "Gợi ý cầu thận: hồng cầu biến dạng, trụ hồng cầu, đạm niệu, THA, giảm chức năng thận; đái máu do cầu thận không có máu cục (KDIGO 2021 mục 1.3).",
+  "Sau đánh giá âm tính: đái máu đại thể, hồng cầu tăng rõ hoặc triệu chứng tiết niệu mới thì đánh giá lại (AUA/SUFU 2025, statement 25)."
+ ],
+ "nguon": [
+  "AUA/SUFU Microhematuria Guideline 2025 (Barocas DA, et al. J Urol 2025;213(5):547-557) – statement 1, 2, 4, 15, 15a–c, 22, 24, 25, Table 4; nguồn bổ sung tự tìm, đọc trích đoạn: https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/MH%20Unabridged%20FINAL.pdf (PubMed 40013563, doi:10.1097/JU.0000000000004490).",
+  "AAFP 2026, Microhematuria: Updated Guidelines From the AUA – nguồn bổ sung tự tìm: https://www.aafp.org/afp/2026/0800/practice-guidelines-microhematuria",
+  "IARC, Bladder cancer risk in painters: a meta-analysis – nguồn bổ sung tự tìm: https://www.iarc.who.int/news-events/oem-bladder-cancer-risk-in-painters-a-meta-analysis",
+  "EAU Guidelines on Non-muscle-invasive Bladder Cancer, mục dịch tễ – nguồn bổ sung tự tìm: https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/epidemiology-aetiology-and-pathology",
+  "BYT – QĐ 3931/QĐ-BYT 2015, bài Đái máu – TL-0285.",
+  "BYT – QĐ 2388/QĐ-BYT 2024, mục 3.2.2 – TL-0280.",
+  "KDIGO 2021 Glomerular Diseases, mục 1.3 – TL-0680.",
+  "BYT – QĐ 3908/QĐ-BYT 2023, dự phòng huyết khối, chương 10 (Bảng 33, 34) – TL-0126.",
+  "BYT – QĐ 3610/QĐ-BYT 2015, ngộ độc, Bảng 14.1 – TL-0035.",
+  "ESC 2019 Acute Pulmonary Embolism – TL-0089; ESC 2024 Atrial Fibrillation, Hình 9, 11 – TL-0303.",
+  "AHA/ACC 2026 Acute Pulmonary Embolism, mục 5.1.1 – TL-0045; CHEST 2021 VTE – TL-0077.",
+  "BYT – QĐ 1832/QĐ-BYT 2022, bệnh lý huyết học (tranexamic acid; thiếu máu thiếu sắt).",
+  "BYT – QĐ 456/QĐ-BYT 2026, u xơ cơ tử cung – TL-0603; QĐ 1359/QĐ-BYT 2026 (viên tránh thai kết hợp) – TL-0604.",
+  "NICE NG88 2018, Heavy menstrual bleeding – TL-0640; US MEC 2024 – TL-0620.",
+  "BSG 2021 Iron deficiency anaemia in adults – TL-0219; WHO 2024 ngưỡng Hb – TL-0244.",
+  "Thông tư 32/2023/TT-BYT, Điều 36–38 – TL-0669; Thông tư 25/2026/TT-BYT, Phụ lục XXIV Mẫu số 03 – TL-0668."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết: 2027-01-02. Đã đọc: TL-0285 (Đái máu 1–3), TL-0280 (3.2.2), TL-0680 (1.3), TL-0126 (chương 10), TL-0035 (Bảng 14.1), TL-0089, TL-0303 (Hình 9, 11), TL-0045 (5.1.1), TL-0077 (KC 15, 24), TL-0640 (1.2, 1.3, 1.5), TL-0620, TL-0603 (tranexamic), TL-0604, TL-0219, TL-0244, TL-0669 (Điều 36–38), TL-0668 (Mẫu số 03), QĐ 1832/2022; trích đoạn web AUA/SUFU 2025, AAFP 2026, IARC, EAU NMIBC.",
+  "TL-0520 trong kho là bài AUA về nhiễm khuẩn tiết niệu tái phát, không phải AUA/SUFU Microhematuria 2025; bản AUA mới chỉ đọc trích đoạn qua web.",
+  "Do ca chọn, không có trong tài liệu đã tải: liều acenocoumarol giảm còn 1,5 mg, mốc thử INR, mốc chuyển tuyến 1 tuần, mốc soi cặn lại 3 tháng, thời gian hồng cầu niệu hết sau đánh giá âm tính, tiêu chuẩn phân loại sức khỏe.",
+  "Kết quả tuyến trên, phụ khoa và kết cục là hư cấu. Không dùng ảnh da."
+ ]
+}
