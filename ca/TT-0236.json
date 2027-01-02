@@ -1,0 +1,943 @@
+{
+ "ma_ca": "TT-0236",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2027-01-02)",
+ "benh": "TT_roi_loan_thich_ung",
+ "so_cai": {
+  "chuyen_khoa": "Tâm thần cơ bản",
+  "chan_doan_dich": "Rối loạn stress / thích ứng",
+  "chan_doan_phai_loai_tru": [
+   "Trầm cảm",
+   "Lo âu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Tái phát",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Thị Lài",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Nông dân đã nghỉ làm ruộng, còn trồng rau, nuôi gà",
+  "can_nang": 46,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bà', xưng 'con' hoặc 'tôi'. Bà xưng 'tui', gọi 'bác sĩ'. Chị Hạnh gọi bà là 'má', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Hiền, chịu khó, thật thà, quen tự lo. Ngại làm phiền con; coi chuyện trong nhà là chuyện không nên đem kể.",
+  "kieu_nhieu": "Hợp tác tốt: hỏi gì trả lời nấy, làm theo lời dặn. Riêng chuyện hai con thì không tự kể, chỉ nói khi được hỏi về chuyện ở nhà, điều đang lo hoặc điều nghĩ lúc không ngủ.",
+  "nguoi_nha": "Con gái, chị Hạnh, 50 tuổi, bán tạp hóa gần nhà má. Muốn má ở lại; giận anh trai; tin truyền đạm cho mau khỏe.",
+  "ten_nguoi_nha": "Chị Hạnh (con gái)",
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#d6d3cd",
+   "kieuToc": "bui",
+   "ao": "#5c5470",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 5,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d3a079",
+    "toc": "#221a16",
+    "kieuToc": "bui",
+    "ao": "#8a5a44",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, ăn kém sau đợt tiêu chảy; xin truyền dịch",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Huỳnh Thị Lài, 78 tuổi, nông dân đã nghỉ làm ruộng, con gái chở đến vì mệt, ăn kém sau đợt tiêu chảy; xin 'truyền nước cho mau khỏe'. Bà tự đi vào, nói chuyện được. Sinh hiệu: mạch 88 l/p, HA 126/74 mmHg, nhiệt 36,7 °C, nhịp thở 18 l/p, SpO₂ 97%; cân 46 kg, cao 152 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Lài vào khoa Nội để 'truyền cho khỏe' trong khi còn uống được, mạch 88, HA 126/74. Người từ 65 tuổi nằm viện có nguy cơ sảng (NICE CG103, 1.1.1, 1.2.1), lại xa nhà và bầy gà. Bà tốn thêm tiền, và các con càng thấy má yếu tới mức phải nằm viện.",
+    "chuyen_tuyen": "Bà cầm giấy chuyển lên bệnh viện tỉnh chỉ vì 'người già mệt', chưa có dấu hiệu nặng. Bà ngại xa, ngại tốn nên không đi, về nhà lại kêu người đến truyền. Việc cần làm ngay hôm nay (bù nước đường uống, ngưng truyền, hẹn xem lại) bị bỏ lửng.",
+    "theo_doi": "Bà nằm lại phòng khám truyền 'một chai nước, một chai đạm' cho đúng ý. Bà còn uống được nên đây là tiêm truyền không cần thiết, thêm nguy cơ phản vệ (TT 51/2017, Điều 4 khoản 1; QĐ 5642/2015, mục 4.2.3a). Cả nhà càng tin 'mệt thì phải truyền'."
+   },
+   "loi_mo": "Bác sĩ ơi, tui đi tiêu mấy bữa, giờ hết rồi mà người còn bủn rủn, ăn không vô. Bác sĩ truyền cho tui chai nước, chai đạm cho mau khỏe.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "126/74",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Năm ngày trước đi tiêu lỏng, nay hết mà còn mệt, ăn không ngon. Con gái chở ra xin truyền nước.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "tieu_chay",
+     "noi_dung": "Bắt đầu 5 ngày trước: tiêu lỏng nước vàng 4–5 lần/ngày trong hai ngày đầu, rồi thưa dần; hết từ hôm kia, hôm qua đi một lần phân đặc. Không máu, không nhầy, không sốt; đau bụng lâm râm và buồn nôn ngày đầu, không ói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến tiêu chảy"
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "Sau trận mưa lớn, nước giếng đục, lại cúp điện hai ngày, bà múc uống luôn không nấu. Giờ con gái đã nấu nước cho uống. Không ai khác trong nhà bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: nước không sạch"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Sợ uống nhiều lại đi cầu nên mỗi ngày chỉ chừng ba, bốn ly nhỏ; tiểu ít, vàng sậm; khô miệng. Đứng dậy không xây xẩm, không té.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mức mất nước"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Ngày thứ ba và thứ tư của đợt bệnh, chị Mận hàng xóm (trước phụ ở tiệm thuốc tây, không phải y tá) truyền tại nhà hai chai: một chai nước biển, một chai đạm. Không rét run, không nổi mẩn. Mấy năm nay hễ mệt là bà kêu chị Mận truyền.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự truyền dịch tại nhà"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không uống thuốc gì thường ngày; đợt này không kháng sinh, không thuốc cầm tiêu chảy, không thuốc ngủ. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Đau gối khi ngồi lâu, tai hơi lãng. Chưa ai nói bị tim, thận, tiểu đường; đo huyết áp ở trạm bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ba đêm nay trằn trọc, hai giờ sáng là tỉnh. Mấy bữa đầu thức vì đi cầu, nay hết rồi mà vẫn khó ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ còn lại khi đã hết tiêu chảy"
+    },
+    {
+     "id": "truoc",
+     "noi_dung": "Trước đợt này khỏe: tự đi chợ, nấu ăn, trồng rau, nuôi chục con gà, tính tiền bán rau không lộn. Chưa từng buồn kéo dài, không hay lo xa, chưa khám tâm thần. Không rượu, không thuốc lá.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng nền"
+    },
+    {
+     "id": "song",
+     "noi_dung": "Chồng mất sáu năm. Bà ở một mình trong nhà có vườn; con gái (chị Hạnh) ở cách vài trăm mét; con trai (anh Hùng) buôn bán trên thị xã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hoàn cảnh sống"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Ngày thứ ba của đợt bệnh, anh Hùng về, thấy má nằm bẹp, nói 'má ở một mình vầy không được', tính đưa má lên thị xã và bán nhà vườn. Chị Hạnh không chịu, hai anh em cãi ngay đầu giường. Bà nghĩ chắc con nói lúc nóng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Bà coi là chuyện trong nhà nên không tự kể. Kể khi hỏi ở nhà dạo này có chuyện gì, điều gì làm bà lo, hoặc mấy đêm nay nằm nghĩ gì.",
+     "k": 1,
+     "y": "Mâu thuẫn giữa hai con vừa nổ ra"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "'Con Hạnh chở tui đi truyền cho mau khỏe, chớ thằng Hai thấy tui yếu hoài là nó bắt tui đi.'",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi hỏi vì sao muốn truyền, bà hay chị Hạnh mong gì ở lần khám này.",
+     "k": 1,
+     "y": "Lý do thật sự: sợ bị đưa đi vì con cái bất đồng"
+    },
+    {
+     "id": "am",
+     "noi_dung": "Không ho, không khó thở, không đau ngực, không chuột rút, không phù, không nói lẫn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu nguy hiểm"
+    },
+    {
+     "id": "an_toan",
+     "noi_dung": "'Không, tui đâu nghĩ chuyện chết. Còn bầy gà, mấy liếp rau.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có ý nghĩ tự sát"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "'Đừng lấy máu tui, già được bao nhiêu máu. Thử máu tốn tiền, tụi nó lại cãi ai trả.' Nước tiểu, đo điện tim, chích ngón tay thì chịu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm máu"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Gầy: 46 kg, 152 cm (BMI 19,9); sổ người cao tuổi ở trạm ghi 47 kg hai tháng trước. Môi, lưỡi hơi khô, mắt không trũng, tay chân ấm, niêm mạc hồng, không phù. Mu tay, cẳng tay có vài vết kim bầm nhỏ, không sưng đỏ, không đau dọc tĩnh mạch.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 126/74 mmHg, mạch 88; đứng 1 và 3 phút 118/72 mmHg, mạch 94, không choáng. Không hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau, nhu động bình thường, không sờ thấy khối, gan lách không to, không cầu bàng quang.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran (đã truyền dịch tại nhà: chưa thấy dấu ứ dịch).",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch cổ, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh táo; trả lời đúng tuổi, năm sinh, nơi đang ở, năm nay; đọc ngược các tháng đạt; không thay đổi cấp hay dao động.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Gọn gàng, nói rõ, mạch lạc. Khí sắc nhìn chung bình thường, cười khi nhắc bầy gà; ngập ngừng, thoáng buồn khi nhắc hai con. Không hoang tưởng, ảo giác. Định hướng đúng. Hỏi trực tiếp: không có ý nghĩ tự sát.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 88 l/p, không biến đổi ST–T, không thấy sóng U, QTc trong giới hạn.",
+     "n": "Không xâm lấn, bà chịu làm. Tiêu chảy có thể gây hạ kali (QĐ 5642/2015, mục 5); điện tim bình thường không thay được điện giải đồ."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Chích đầu ngón tay: 5,8 mmol/L."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Tỷ trọng 1.025, ceton vết; protein, glucose, hồng cầu, bạch cầu, nitrit âm tính.",
+     "ab": 1,
+     "n": "Nước tiểu cô đặc, hợp với uống ít."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Tỷ trọng 1.025, ceton vết; protein, glucose, hồng cầu, bạch cầu, nitrit âm tính.",
+     "ab": 1
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu.",
+     "n": "Người cao tuổi sau tiêu chảy, có truyền dịch tại nhà: nên đề nghị điện giải (QĐ 5642/2015, mục 3.3), giải thích rồi ghi lại việc từ chối."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu.",
+     "n": "Tìm suy thận kèm mất nước (QĐ 5642/2015, mục 3.3)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu. Bà chỉ chịu chích ngón tay."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "liver": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "hba1c": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "lipid": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "canxi": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "b12": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "folat": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "ferritin_sat": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Bà đã đi phân đặc, chưa lấy mẫu.",
+     "n": "Không sốt, phân không máu, không nhầy, không đau quặn nhiều (IDSA 2017, khuyến cáo 8)."
+    },
+    "cay_phan": {
+     "v": "n",
+     "r": "Không lấy mẫu."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tiêu chảy cấp sau uống nước chưa đun, đã cầm; còn mất nước nhẹ, ăn uống kém; đang tự truyền dịch tại nhà",
+     "ok": 1,
+     "n": "Khát ít, tiểu ít, mạch dưới 100, HA bình thường: mất nước độ I (QĐ 5642/2015, bảng mức độ mất nước). Mất ngủ mới vài đêm, ghi kèm để theo dõi."
+    },
+    {
+     "t": "Tiêu chảy nhiễm khuẩn xâm nhập đang tiến triển",
+     "n": "Không sốt, không máu, không nhầy, đã cầm hai ngày."
+    },
+    {
+     "t": "Bệnh tả",
+     "n": "Tả điển hình đi liên tục rất nhiều lần, phân toàn nước như nước vo gạo, thường không sốt (QĐ 4178/2007, mục II.1a); bà không giống. Thể nhẹ có thể giống tiêu chảy thường (mục II.3b), nhưng trong nhà không ai bị và bệnh đã cầm."
+    },
+    {
+     "t": "Rối loạn stress / thích ứng",
+     "n": "Chuyện nhà mới vài ngày, mất ngủ vài đêm chồng lên bệnh cấp; đáp ứng thoáng qua trong vài ngày thường không đủ để chẩn đoán (CDDR 2024, tr. 353). Phải hỏi lại khi tái khám."
+    },
+    {
+     "t": "Giai đoạn trầm cảm",
+     "n": "Cần ít nhất 5 triệu chứng gần cả ngày, gần như mỗi ngày, từ 2 tuần (CDDR 2024, tr. 212)."
+    },
+    {
+     "t": "Rối loạn lo âu lan tỏa",
+     "n": "Cần lo âu kéo dài ít nhất vài tháng (CDDR 2024, tr. 266)."
+    },
+    {
+     "t": "Sảng",
+     "n": "4AT 0, không thay đổi cấp; từ 4 điểm mới gợi ý sảng (Bellelli 2014)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bù nước đường uống: oresol, thêm canh, cháo; uống từng ngụm, nhiều lần, đến khi hết dấu mất nước",
+     "v": "c",
+     "n": "Mất nước độ I, uống được thì bù đường uống bằng oresol (QĐ 5642/2015, mục 4.2.3a; IDSA 2017, khuyến cáo 39). ACG 2016, khuyến cáo 5: đa số người lớn bù đủ bằng nước, nước trái cây, súp. Cả hai cách đều được miễn đủ dịch."
+    },
+    {
+     "t": "Ngưng truyền dịch, truyền đạm tại nhà; giải thích còn uống được thì không cần truyền, người truyền phải có giấy phép hành nghề",
+     "v": "c",
+     "n": "Chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1); truyền tĩnh mạch khi mất nước từ độ II hoặc không uống được (QĐ 5642/2015, mục 4.2.3a); hành nghề phải có giấy phép (Luật KBCB 15/2023, Điều 19 khoản 1)."
+    },
+    {
+     "t": "Không kê kháng sinh, không thuốc cầm tiêu chảy",
+     "v": "c",
+     "n": "Tiêu chảy đã cầm, không sốt, không máu. IDSA 2017, khuyến cáo 36: không dùng kháng sinh kinh nghiệm cho đa số tiêu chảy nước cấp. QĐ 5642/2015, mục 4.2.1 cho cân nhắc kháng sinh ở người già đang mắc bệnh khi chưa có kết quả vi sinh; ở đây bệnh đã hết."
+    },
+    {
+     "t": "Ăn lại bình thường, chia nhiều bữa nhỏ; chỉ uống nước đun sôi, rửa tay trước ăn và sau đi vệ sinh",
+     "v": "c",
+     "n": "QĐ 5642/2015, mục 6; IDSA 2017, khuyến cáo 45 (ăn lại chế độ ăn thường phù hợp tuổi)."
+    },
+    {
+     "t": "Hỏi chuyện ở nhà, ghi vào hồ sơ việc mất ngủ và hai con bất đồng; hỏi ý nghĩ tự hại",
+     "v": "c",
+     "n": "Người cao tuổi hay biểu lộ căng thẳng bằng mối bận tâm thân thể (CDDR 2024, tr. 353). Hỏi về tự sát không làm tăng nguy cơ (ICOPE 2025, mục 10.4.4)."
+    },
+    {
+     "t": "Dặn giờ ngủ, giờ dậy đều đặn; chưa kê thuốc ngủ",
+     "v": "c",
+     "n": "ICOPE 2025, mục 10.1; AGS Beers 2023, Bảng 2: tránh benzodiazepin và thuốc Z ở người từ 65 tuổi."
+    },
+    {
+     "t": "Tư vấn lợi ích xét nghiệm máu; bà từ chối thì tôn trọng, ghi hồ sơ, xin cam kết bằng văn bản",
+     "v": "c",
+     "n": "Luật KBCB 15/2023, Điều 13 khoản 1 (viết cho từ chối khám, chữa bệnh; áp cho một xét nghiệm là suy rộng)."
+    },
+    {
+     "t": "Dặn bà và chị Hạnh dấu hiệu phải quay lại ngay: tiêu chảy lại nhiều lần, phân máu, sốt, không uống được, tiểu rất ít, choáng ngã, lú lẫn",
+     "v": "c",
+     "n": "Dấu mất nước nặng hơn hoặc nhiễm khuẩn (QĐ 5642/2015, mục 3.1); người già có nguy cơ cao khi mất nước (IDSA 2017, khuyến cáo 5)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần: cân lại, hỏi lại giấc ngủ, ăn uống, chuyện nhà",
+     "v": "c",
+     "n": "Mốc do ca chọn; tài liệu đã tải không quy định lịch tái khám cho tình huống này. Bà 78 tuổi, còn mất ngủ nên không để hẹn mở."
+    },
+    {
+     "t": "Truyền nước, truyền đạm tại phòng khám theo yêu cầu",
+     "v": "w",
+     "n": "TT 51/2017, Điều 4 khoản 1: còn uống được thì không tiêm truyền."
+    },
+    {
+     "t": "Kê ciprofloxacin vì 'uống nước bẩn'",
+     "v": "w",
+     "n": "Không còn tiêu chảy, không sốt, không máu (IDSA 2017, khuyến cáo 36)."
+    },
+    {
+     "t": "Kê diazepam hoặc zolpidem cho dễ ngủ",
+     "v": "w",
+     "n": "AGS Beers 2023, Bảng 2: tránh ở người từ 65 tuổi (sảng, ngã, gãy xương)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tiêu chảy cấp sau uống nước giếng chưa đun, đã cầm 2 ngày",
+     "Mất nước độ I, ăn uống kém",
+     "Tự truyền dịch, đạm tại nhà do người không có giấy phép",
+     "Mất ngủ vài đêm khi hai con bất đồng chuyện nơi ở: theo dõi, chưa đủ để chẩn đoán rối loạn tâm thần",
+     "Từ chối xét nghiệm máu"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi theo thứ tự: tiêu chảy (số lần, tính chất, máu, sốt) → uống được bao nhiêu, tiểu → truyền gì, ai truyền → thuốc → giấc ngủ, chuyện nhà → ý nghĩ tự hại.",
+     "Khám: mức mất nước (môi, mắt, mạch, huyết áp tư thế, tay chân) → bụng → tim phổi vì đã truyền dịch → 4AT, khí sắc.",
+     "Cận lâm sàng làm được: nước tiểu, đường máu ngón tay, điện tim. Máu thì bà từ chối.",
+     "Giả thuyết làm việc hợp lý: mệt sau đợt tiêu chảy, mất nước nhẹ. Đừng đóng hẳn: đã hết đi cầu đêm mà vẫn mất ngủ, lại có chuyện hai con; phải hỏi lại khi hết bệnh cấp và đặt kỳ vọng rõ: hai tuần nữa phải khỏe lên.",
+     "Chưa chẩn đoán rối loạn thích ứng: phản ứng mới vài ngày, chưa tách được khỏi bệnh cấp (CDDR 2024, tr. 353)."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về là đủ: uống được, mạch 88, huyết áp bình thường, không sốt, không máu, có con gái ở gần.",
+     "Khó nhất là yêu cầu truyền: giải thích đường uống thay được, truyền tại nhà bởi người không có phép có rủi ro phản vệ (TT 51/2017); thống nhất với chị Hạnh không gọi chị Mận.",
+     "Từ chối lấy máu: tư vấn một lần rõ ràng, ghi hồ sơ có cam kết (Luật KBCB 15/2023, Điều 13), làm phần không xâm lấn, đề nghị lại.",
+     "Từ 75 tuổi: tài liệu đã tải không có số liệu riêng cho tình huống này; mốc theo dõi là thận trọng lâm sàng, hẹn rõ ngày và dặn rõ dấu hiệu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói bột pha uống",
+      "lieu": "Uống theo nhu cầu, từng ngụm, nhiều lần",
+      "duong": "Uống",
+      "thoi_diem": "Trong ngày",
+      "so_ngay": "Đến khi hết dấu mất nước",
+      "ghi_chu": "Công thức trong QĐ 4178/2007, mục III.2a: NaCl 3,5 g, NaHCO3 2,5 g, KCl 1,5 g, glucose 20 g pha 1 lít nước đun sôi để nguội; gói nhỏ thì pha đúng lượng ghi trên gói. Bù đến khi hết mất nước (IDSA 2017, khuyến cáo 42)."
+     },
+     {
+      "thuoc": "Dịch truyền và đạm truyền tại nhà",
+      "ham_luong": "Không rõ",
+      "lieu": "Ngưng",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng tiếp",
+      "ghi_chu": "Còn uống được thì không tiêm truyền (TT 51/2017, Điều 4 khoản 1)."
+     }
+    ],
+    "dan_do": [
+     "Pha oresol đúng lượng nước, uống từng ngụm; thêm canh, cháo. Nước phải đun sôi.",
+     "Đừng kêu người đến truyền nước, truyền đạm. Mệt thì ra phòng khám.",
+     "Ăn lại cơm, cháo như thường, chia nhiều bữa nhỏ.",
+     "Đi ngủ và dậy đúng giờ; đừng tự mua thuốc ngủ.",
+     "Ra ngay nếu đi cầu lại nhiều lần, có máu, sốt, không uống được, tiểu rất ít, choáng, té hay nói lẫn.",
+     "Hai tuần nữa khám lại cùng chị Hạnh; bà muốn thì mời anh Hùng đi cùng."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Tái khám đúng hẹn, chị Hạnh đưa đến. Bà nói còn yếu hơn bữa trước, xin truyền đạm. Hồ sơ lượt trước có giấy cam kết từ chối lấy máu. Sinh hiệu: mạch 80 l/p, HA 132/78 mmHg, nhiệt 36,5 °C, nhịp thở 18 l/p, SpO₂ 97%; cân 43,8 kg (lượt trước 46 kg).",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà chỉ được viết giấy đi khám tâm thần tỉnh rồi về. Bà sợ mang tiếng 'khùng' nên lần lữa; không ai ngồi lại với hai con nên chuyện bán vườn y nguyên và triệu chứng khó đỡ (CDDR 2024, tr. 352). Gửi chuyên khoa song song thì được, nhưng phòng khám phải giữ việc gỡ stress và hẹn sát.",
+    "nhap_vien": "Bà vào khoa Nội vì 'suy nhược, sụt cân', xa vườn, xa nhang khói cho ông. Người cao tuổi nằm viện có nguy cơ sảng (NICE CG103, 1.1.1, 1.2.1), lại dễ được cho thuốc ngủ ban đêm, loại nên tránh ở tuổi này (AGS Beers 2023, Bảng 2). Ra viện chuyện nhà vẫn đó, còn anh Hùng thêm lý lẽ.",
+    "theo_doi": "Bà nằm phòng khám nửa ngày truyền đạm cho đúng ý, ai cũng yên tâm là 'đã chữa'. Còn uống được thì không có chỉ định truyền (TT 51/2017, Điều 4 khoản 1). Chuyện làm bà mất ngủ không được gỡ, bà về nhà tiếp tục ăn kém, sụt cân."
+   },
+   "loi_mo": "Bác sĩ ơi, tui hết đi cầu lâu rồi mà người còn yếu hơn bữa trước. Chắc đợt đó rút hết sức. Lần này bác sĩ cho tui chai đạm đi.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "132/78",
+    "nhiet": "36,5",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "van_the",
+     "noi_dung": "Bà nghĩ mình còn yếu vì đợt tiêu chảy 'rút hết sức' nên xin truyền đạm.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "lam_theo",
+     "noi_dung": "Uống oresol vài ngày thì hết khô miệng, tiểu bình thường. Không truyền thêm: chị Mận qua, bà nói bác sĩ dặn không cần. Nước uống đều đun sôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã làm đúng kế hoạch lượt trước"
+    },
+    {
+     "id": "tieu_chay2",
+     "noi_dung": "Từ đó phân bình thường, ngày một lần, không máu, không đen, không đau bụng, không sốt, ăn không nghẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chảy đã khỏi hẳn"
+    },
+    {
+     "id": "ngu2",
+     "noi_dung": "Gần hai tuần nay đêm nào cũng hơn mười giờ mới ngủ được, một, hai giờ tỉnh rồi nằm tới sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ nặng hơn"
+    },
+    {
+     "id": "an2",
+     "noi_dung": "Mỗi bữa nửa chén, có bữa chiều bỏ. Chị Hạnh nấu cháo cá thì ăn được hơn. Quần rộng ra.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn kém, sụt cân"
+    },
+    {
+     "id": "nha2",
+     "noi_dung": "Chủ nhật tuần trước anh Hùng dẫn người tới đo vườn, nói giỗ ông xong (tháng sau) là má lên thị xã. Chị Hạnh la, hai anh em giờ không nhìn mặt nhau. Mả ông nhà nằm cuối vườn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi từ lần trước ở nhà có chuyện gì, anh Hùng ra sao. Hỏi 'có buồn không' thì bà chỉ nói 'chút đỉnh'.",
+     "k": 1,
+     "y": "Stress xác định được và còn đang tiếp diễn"
+    },
+    {
+     "id": "nghi",
+     "noi_dung": "Nằm là nghĩ: bán vườn thì ai nhang khói mả ổng; lên lầu nhà nó biết làm gì, quen ai. Nghĩ quanh đi quẩn lại, ban ngày cũng vậy.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi lúc không ngủ bà nghĩ gì, điều gì cứ quanh quẩn trong đầu.",
+     "k": 1,
+     "y": "Bận tâm, nghĩ đi nghĩ lại về stress"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Bỏ tưới rau, nhờ chị Hạnh cho gà ăn; không qua hàng xóm, không đi chùa vì gặp ai cũng hỏi 'nghe bán vườn hả bà'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giảm chức năng, né lời nhắc tới stress"
+    },
+    {
+     "id": "khi_sac",
+     "noi_dung": "Cháu ngoại qua bà vẫn cười, tối vẫn mở cải lương nghe tới hết. Buồn, rưng rưng khi nghĩ tới vườn; lúc khác vẫn bình thường. Không thấy mình vô dụng hay có lỗi, vẫn muốn ở lại giữ vườn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có khí sắc trầm hay mất hứng thú lan tỏa"
+    },
+    {
+     "id": "lo",
+     "noi_dung": "Trước giờ không hay lo; giờ cũng chỉ lo chuyện nhà vườn, chuyện khác không.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo chỉ quanh một việc"
+    },
+    {
+     "id": "an_toan2",
+     "noi_dung": "'Không nghĩ chết chóc gì. Tui còn phải giữ nhang khói cho ổng.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có ý nghĩ tự sát"
+    },
+    {
+     "id": "than2",
+     "noi_dung": "Không đau ngực, khó thở, phù, chuột rút, không sợ lạnh, không táo bón, không khát nhiều, không ngã. Vẫn nhớ ngày giỗ, tính tiền đúng, không nói lẫn. Không uống thuốc gì mới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà bệnh cơ thể, thuốc, nhận thức"
+    },
+    {
+     "id": "tu_choi2",
+     "noi_dung": "'Không lấy máu đâu. Lỡ ra bệnh gì, thằng Hai càng có cớ bắt tui đi.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do từ chối lần hai"
+    },
+    {
+     "id": "mong",
+     "noi_dung": "'Tui muốn ở nhà mình. Bác sĩ nói giùm nó là tui còn lo được.'",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi bà mong gì, muốn chuyện chỗ ở được quyết ra sao.",
+     "k": 1,
+     "y": "Mong muốn thật của bà"
+    },
+    {
+     "id": "con_gai",
+     "noi_dung": "(Chị Hạnh) 'Em không chịu bán, mà ảnh lo cũng thiệt: bữa ngập, má uống nước đục một mình đâu ai hay.'",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "43,8 kg, BMI 19 (lượt trước 46 kg; hai tháng trước đợt bệnh 47 kg). Tỉnh, sạch sẽ. Môi, lưỡi ẩm, niêm mạc hồng, không phù, không vàng da. Vết kim cũ đã mờ.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 132/78 mmHg, mạch 80; đứng 128/76 mmHg, mạch 86, không choáng.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Gọn gàng, hợp tác. Mở đầu chỉ nói yếu, xin truyền; hỏi tới nhà vườn thì rưng rưng, nói liền, cứ quay về chuyện mả ông. Nhắc cháu thì cười. Không chậm chạp, không kích động, không hoang tưởng, ảo giác. Định hướng đúng. Hỏi trực tiếp: không có ý nghĩ tự sát.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm.",
+     "k": 1
+    },
+    "nhan_thuc_moca": {
+     "a": "Bà học hết lớp 2, không làm trọn bản đầy đủ. Nhớ lại đúng 3 từ sau vài phút, kể đúng việc trong tuần, tính tiền thối đúng.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không sờ thấy nhân, không hạch cổ.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Mềm, không đau, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, không run.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "a",
+     "r": "Chích đầu ngón tay: 5,6 mmol/L."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 80 l/p, không khác bản trước."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Tỷ trọng 1.015; các chỉ số âm tính.",
+     "n": "Hết cô đặc: đã bù đủ dịch."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Tỷ trọng 1.015; các chỉ số âm tính."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Bóng tim không to, phổi không tổn thương khu trú.",
+     "n": "Bà chịu chụp. Người cao tuổi sụt cân: chụp là hợp lý, không bắt buộc hôm nay."
+    },
+    "tsh": {
+     "v": "e",
+     "r": "Bà vẫn không cho lấy máu. Không có mẫu.",
+     "n": "Mệt, mất ngủ, sụt cân ở phụ nữ cao tuổi: phải đề nghị lại để loại suy giáp, thiếu máu (ICOPE 2025, mục 10.5.2). Ghi từ chối lần hai."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu.",
+     "n": "ICOPE 2025, mục 10.5.2 (thiếu máu, suy dinh dưỡng)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu.",
+     "n": "Chưa có natri: thêm một lý do thận trọng với thuốc chống trầm cảm (AGS Beers 2023, Bảng 4)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "canxi": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "b12": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "liver": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "hba1c": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "lipid": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "folat": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "ferritin_sat": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu. Không có mẫu."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Phân bình thường từ hai tuần, không lấy mẫu."
+    },
+    "ct_nao": {
+     "n": "Không dấu thần kinh, không lú lẫn.",
+     "v": "n"
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn stress / thích ứng (F43.2; ICD-11 6B43): phản ứng với việc con trai định bán vườn, đưa bà đi và hai con xung đột; kèm mất ngủ, ăn kém, sụt cân",
+     "ok": 1,
+     "n": "Stress xác định được, khởi phát trong 1 tháng; bận tâm, nghĩ đi nghĩ lại; giảm chức năng rõ (CDDR 2024, tr. 352). Tiêu chảy đã khỏi, không giải thích được diễn tiến."
+    },
+    {
+     "t": "Mệt kéo dài sau tiêu chảy, còn mất nước",
+     "n": "Phân bình thường hai tuần, môi ẩm, nước tiểu hết cô đặc, mà ngủ, ăn, cân xấu thêm: giả thuyết lượt trước không còn đứng được."
+    },
+    {
+     "t": "Giai đoạn trầm cảm",
+     "n": "Có mất ngủ, ăn kém, mệt nhưng không có khí sắc trầm hay mất hứng thú gần cả ngày, gần như mỗi ngày (còn cười với cháu, nghe cải lương): thiếu triệu chứng cụm cảm xúc (CDDR 2024, tr. 212)."
+    },
+    {
+     "t": "Rối loạn lo âu lan tỏa",
+     "n": "Lo quanh đúng một việc, mới vài tuần, trước đó không hay lo (CDDR 2024, tr. 266, 270)."
+    },
+    {
+     "t": "Rối loạn điện giải do truyền dịch tại nhà",
+     "n": "Đã ngưng truyền hai tuần, 4AT 0, không chuột rút, không phù, điện tim không đổi. Chưa loại hẳn vì không có điện giải đồ."
+    },
+    {
+     "t": "Sa sút trí tuệ hoặc sảng",
+     "n": "Trí nhớ, định hướng, tính toán còn tốt; 4AT 0."
+    },
+    {
+     "t": "Suy giáp, thiếu máu hoặc bệnh ác tính gây sụt cân",
+     "n": "Khám không gợi ý, nhưng chưa có máu nên chưa loại trừ: đề nghị lại, theo dõi cân."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích cho bà (bà đồng ý thì cả chị Hạnh): tiêu chảy đã khỏi; mệt, mất ngủ, ăn kém giờ đi cùng chuyện nhà vườn, chữa được; truyền đạm không giải quyết",
+     "v": "c",
+     "n": "Giáo dục tâm lý (ICOPE 2025, mục 10.4.1). Triệu chứng thường giảm khi gỡ stress, đủ hỗ trợ, có thêm cách đối phó (CDDR 2024, tr. 352)."
+    },
+    {
+     "t": "Xin phép bà rồi họp gia đình có anh Hùng, chị Hạnh: bà nói mong muốn trước; hoãn bán vườn, bàn cách để bà ở nhà an toàn",
+     "v": "c",
+     "n": "Hỏi và bàn các vấn đề gia đình, nhà ở, tiền bạc đang đè lên người bệnh (ICOPE 2025, mục 10.6.2). Phương án cụ thể (con gái ghé sáng tối, điện thoại, nước lọc) là thiết kế của ca."
+    },
+    {
+     "t": "Lên bậc: can thiệp tâm lý ngắn có cấu trúc (liệu pháp giải quyết vấn đề, kích hoạt hành vi), do người được đào tạo làm hoặc gửi chuyên viên tâm lý",
+     "v": "c",
+     "n": "Chăm sóc bậc thang, chưa đỡ hoặc nặng hơn thì thêm can thiệp (ICOPE 2025, mục 10.4, 10.4.2; viết cho triệu chứng trầm cảm, áp cho 6B43 là suy rộng)."
+    },
+    {
+     "t": "Quản lý stress và giấc ngủ: giờ dậy cố định, thở chậm, ra vườn mỗi sáng, gặp lại một người quen",
+     "v": "c",
+     "n": "ICOPE 2025, mục 10.1, 10.2.1 (vận động, ngủ phục hồi, thời gian với người thân, thư giãn)."
+    },
+    {
+     "t": "Hỏi trực tiếp ý nghĩ tự sát; dặn bà và chị Hạnh dấu hiệu nguy hiểm và nơi gọi",
+     "v": "c",
+     "n": "ICOPE 2025, mục 10.4.4: nguy cơ cận kề thì chuyển ngay chuyên khoa, huy động người thân trông chừng."
+    },
+    {
+     "t": "Dinh dưỡng: thêm bữa nhỏ theo món bà thích, cân mỗi tuần",
+     "v": "c",
+     "n": "Chán ăn hoặc sụt trên 3 kg trong 3 tháng là sàng lọc dinh dưỡng không đạt (ICOPE 2025, Bảng 3.1); suy dinh dưỡng làm nặng triệu chứng khí sắc (mục 10.5.2)."
+    },
+    {
+     "t": "Đề nghị lại xét nghiệm máu, nói rõ điều chưa loại trừ được, ghi từ chối lần hai",
+     "v": "c",
+     "n": "ICOPE 2025, mục 10.5.2; Luật KBCB 15/2023, Điều 13 khoản 1."
+    },
+    {
+     "t": "Chưa kê thuốc hướng thần",
+     "v": "c",
+     "n": "Tài liệu đã tải không có thuốc cho rối loạn thích ứng. Thuốc chống trầm cảm trong mhGAP 2023 (DEP1) dành cho trầm cảm vừa–nặng; benzodiazepin tránh ở người cao tuổi (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Hẹn lại sau 1 tuần (sớm hơn nếu xấu), nêu rõ mốc chuyển chuyên khoa tâm thần",
+     "v": "c",
+     "n": "Nặng hơn nên hẹn sát (mốc 1 tuần do ca chọn). Chuyển khi đủ tiêu chuẩn trầm cảm, loạn thần, sụt cân tiếp; có nguy cơ tự sát cận kề thì chuyển ngay (ICOPE 2025, mục 10.4.4)."
+    },
+    {
+     "t": "Gửi khám chuyên khoa tâm thần không khẩn, song song",
+     "v": "a",
+     "n": "Hợp lý ở người 78 tuổi diễn tiến xấu; chưa có chỉ định khẩn."
+    },
+    {
+     "t": "Nếu bà muốn, giới thiệu trợ giúp xã hội, pháp lý về quyền với nhà vườn",
+     "v": "a",
+     "n": "Dịch vụ xã hội và pháp lý là một phần hỗ trợ người cao tuổi (ICOPE 2025, chương 11)."
+    },
+    {
+     "t": "Truyền đạm, truyền dịch cho 'lấy lại sức'",
+     "v": "w",
+     "n": "Còn uống được, đã hết mất nước (TT 51/2017, Điều 4 khoản 1); củng cố cách hiểu sai về bệnh."
+    },
+    {
+     "t": "Kê sertralin vì 'không đỡ, giống trầm cảm'",
+     "v": "w",
+     "n": "Chưa đủ tiêu chuẩn trầm cảm (CDDR 2024, tr. 212); thuốc chống trầm cảm có thể gây hạ natri, phải theo dõi natri (AGS Beers 2023, Bảng 4) mà bà chưa cho lấy máu."
+    },
+    {
+     "t": "Kê diazepam hoặc zolpidem để ngủ",
+     "v": "w",
+     "n": "AGS Beers 2023, Bảng 2: tránh ở người từ 65 tuổi."
+    },
+    {
+     "t": "Kê amitriptylin liều tối cho ăn được, ngủ được",
+     "v": "w",
+     "n": "AGS Beers 2023, Bảng 2: tránh (kháng cholinergic mạnh, an thần, hạ huyết áp tư thế); mhGAP 2023: tránh thuốc ba vòng ở người cao tuổi."
+    },
+    {
+     "t": "Khuyên bà nghe con lên thị xã cho yên chuyện",
+     "v": "w",
+     "n": "Đẩy mạnh đúng stress đang gây bệnh, gạt nhu cầu, giá trị, sở thích của bà (ICOPE 2025 yêu cầu tôn trọng)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Rối loạn thích ứng (F43.2; ICD-11 6B43), phản ứng với việc con trai định bán vườn, đưa bà lên thị xã và hai con xung đột",
+     "Kèm mất ngủ, ăn kém, sụt 2,2 kg trong 2 tuần (3,2 kg so với trước đợt bệnh), bỏ sinh hoạt",
+     "Tiêu chảy cấp đã khỏi, hết mất nước",
+     "Chưa đủ tiêu chuẩn trầm cảm, lo âu lan tỏa; không sảng, không gợi ý sa sút trí tuệ",
+     "Chưa loại trừ bệnh tuyến giáp, thiếu máu, rối loạn điện giải vì từ chối lấy máu"
+    ],
+    "phan_tich_chan_doan": [
+     "Mốc buộc mở lại hồ sơ: lần tái khám, tiêu chảy đã hết hai tuần, đã bù dịch, không truyền thêm, mà ngủ, ăn, cân, sinh hoạt đều xấu hơn. 'Mệt sau tiêu chảy' lẽ ra phải đỡ dần.",
+     "Bẫy: bà vẫn gọi tên cũ (yếu do tiêu chảy) và xin cách cũ (truyền). Nghe theo là neo vào giả thuyết đầu.",
+     "Rà lại từng cửa: bệnh cơ thể (khám, nước tiểu, đường ngón tay; máu bị từ chối) → thuốc, truyền dịch → sảng, nhận thức → trầm cảm, lo âu → stress và hoàn cảnh.",
+     "Đủ các mảnh của 6B43: stress xác định được, khởi phát trong 1 tháng; bận tâm dai dẳng; không thích ứng nổi, giảm chức năng (CDDR 2024, tr. 352). Người cao tuổi hay biểu lộ bằng lo sức khỏe, than thân thể (tr. 353): 'xin đạm' là kiểu đó.",
+     "Trầm cảm: đếm lại, không suy từ mất ngủ, sụt cân; nếu đủ tiêu chuẩn thì chẩn đoán trầm cảm dù có sự kiện khởi phát (CDDR 2024, tr. 254). Bà không qua hàng xóm là né lời hỏi về vườn (tr. 352), không phải mất hứng thú."
+    ],
+    "phan_tich_xu_tri": [
+     "Nặng hơn thì nâng mức chăm sóc: từ theo dõi sang can thiệp tâm lý có cấu trúc, họp gia đình, hẹn sát, mốc chuyển rõ (ICOPE 2025, mục 10.4).",
+     "Gỡ stress là việc chính: đặt mong muốn của bà và nỗi lo an toàn của anh Hùng cạnh nhau, chia thành việc làm được.",
+     "Thuốc ngủ: QĐ 2058/2020 Bài 27 mục 4.3 có liệt kê cho mất ngủ không thực tổn, nhưng chẩn đoán đó cần mất ngủ ít nhất 1 tháng (mục 3.1.1), bà mới hơn 2 tuần và có stress giải thích; AGS Beers 2023, Bảng 2 tránh benzodiazepin, thuốc Z từ 65 tuổi.",
+     "Từ chối máu lần hai: nói thẳng điều chưa loại trừ, đưa phương án thay (cân hàng tuần, khám lại, điện tim, nước tiểu) và đề nghị lại.",
+     "Từ 75 tuổi: tài liệu đã tải không có khuyến cáo điều trị rối loạn thích ứng riêng cho tuổi này; phần lớn là suy rộng từ chăm sóc triệu chứng trầm cảm ở người cao tuổi."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Bà không yếu vì còn bệnh đường ruột. Chuyện nhà vườn làm bà mất ngủ, ăn không vô; chuyện này gỡ được.",
+     "Sáng dậy đúng giờ, đừng ngủ bù dài; tối trước khi ngủ tập thở chậm.",
+     "Mỗi sáng ra vườn tưới rau, cho gà ăn; tuần này qua chơi một nhà quen.",
+     "Ăn bữa nhỏ nhiều lần, món bà thích; cân mỗi tuần, ghi lại.",
+     "Không truyền đạm, không uống thuốc ngủ mua ngoài.",
+     "Chị Hạnh đưa má đến ngay nếu má nói chán sống, bỏ ăn, nằm cả ngày, nói lẫn hay té ngã.",
+     "Tuần sau khám lại, mời anh Hùng đi cùng; gặp cán bộ tâm lý theo hẹn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh Hùng đến buổi hẹn, chịu hoãn bán vườn; chị Hạnh ghé sáng tối. Bà gặp cán bộ tâm lý nhiều buổi, sáu tuần sau ngủ khá hơn, ăn hết chén, 45,2 kg, lại ra vườn. Bốn tháng sau, dịp Tết, anh Hùng nhắc lại chuyện bán; chừng mười ngày sau bà lại mất ngủ, ăn kém và kêu chị Mận truyền. Khám lại: tái phát khi stress quay lại, chưa đủ tiêu chuẩn trầm cảm. Lần này bà chịu lấy máu, TSH, natri, công thức máu bình thường; gia đình thỏa thuận bằng giấy về chỗ ở của bà, bà đỡ dần.",
+ "nhieu": [
+  "Nước giếng đục và đợt tiêu chảy: có thật, đã khỏi; đến lượt 2 thành cái cớ che stress.",
+  "Chai đạm truyền tại nhà và niềm tin 'mệt thì phải truyền' của cả nhà.",
+  "Mất ngủ ban đầu dễ đổ cho đi cầu đêm: hết đi cầu mà vẫn thức."
+ ],
+ "bai_hoc_bien": [
+  "Mở lại chẩn đoán: đặt sẵn kỳ vọng cho lần tái khám (bao lâu phải đỡ thế nào); diễn tiến trái kỳ vọng thì hỏi lại bệnh sử từ đầu.",
+  "Người bệnh hợp tác vẫn không tự kể chuyện nhà: phải hỏi.",
+  "Từ chối xét nghiệm: tư vấn, ghi hồ sơ, cam kết, làm phần không xâm lấn, đề nghị lại; không ghi là 'đã loại trừ'.",
+  "Tái phát: stress quay lại thì triệu chứng quay lại; kế hoạch phải tính trước các dịp dễ bùng (giỗ, Tết).",
+  "Từ 75 tuổi: bằng chứng là suy rộng, phải nói rõ và theo dõi sát hơn."
+ ],
+ "diem_nho": [
+  "6B43: stress xác định được, thường khởi phát trong 1 tháng; bận tâm; không thích ứng gây suy giảm đáng kể; hết stress và hậu quả thì triệu chứng hết trong 6 tháng (CDDR 2024, tr. 352).",
+  "Đủ tiêu chuẩn trầm cảm thì chẩn đoán trầm cảm, dù có sự kiện khởi phát (CDDR 2024, tr. 254).",
+  "Lo âu lan tỏa: lo nhiều mặt đời sống, kéo dài ít nhất vài tháng (CDDR 2024, tr. 266).",
+  "Người cao tuổi hay biểu lộ stress bằng than thân thể, lo sức khỏe (CDDR 2024, tr. 353).",
+  "Còn uống được thì bù đường uống; chỉ tiêm truyền khi không dùng được đường khác (TT 51/2017, Điều 4; QĐ 5642/2015, mục 4.2.3a)."
+ ],
+ "nguon": [
+  "WHO – ICD-11 Clinical descriptions and diagnostic requirements (CDDR) – 2024 – TL-0571 – 6B43 (tr. 352–353); giai đoạn trầm cảm (tr. 212–213); ranh giới với rối loạn thích ứng (tr. 254, 270); 6B00 (tr. 266).",
+  "WHO – Integrated care for older people (ICOPE), ấn bản 2 – 2025 – TL-0016 – Bảng 3.1; mục 10.1–10.6; chương 11.",
+  "WHO – mhGAP guideline – 2023 – TL-0573 – DEP1.",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2, Bảng 4.",
+  "BYT – QĐ 5642/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm, Bệnh tiêu chảy do vi khuẩn – TL-0038 – mục 3–6.",
+  "BYT – QĐ 4178/QĐ-BYT 2007, Chẩn đoán và điều trị bệnh tả – TL-0176 – mục II.1a, II.3b, III.2a.",
+  "IDSA – Infectious Diarrhea Guideline – 2017 – TL-0230 – khuyến cáo 5, 8, 36, 39, 42, 45.",
+  "ACG – Acute Diarrheal Infections in Adults – 2016 – TL-0233 – khuyến cáo 5.",
+  "BYT – TT 51/2017/TT-BYT, phòng và xử trí phản vệ – TL-0014 – Điều 4 khoản 1.",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 – TL-0007 – Điều 13 khoản 1, Điều 19 khoản 1.",
+  "NICE CG103 – Delirium – 2010, cập nhật 2023 – TL-0108 – 1.1.1, 1.2.1.",
+  "Bellelli G và cộng sự – Validation of the 4AT – Age Ageing 2014 – TL-0597.",
+  "BYT – TT 06/2026/TT-BYT, mã hóa ICD-10 – TL-0001 – F43.2.",
+  "BYT – QĐ 2058/QĐ-BYT 2020, một số rối loạn tâm thần thường gặp (kho cũ) – Bài 27 mục 3.1.1, 4.3."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2027-01-02. Đã mở đúng đoạn: TL-0571, TL-0016, TL-0573, TL-0022, TL-0038, TL-0176, TL-0230, TL-0233, TL-0014, TL-0007, TL-0108, TL-0597, TL-0001; QĐ 2058/2020 Bài 27.",
+  "Thiếu trong tài liệu đã tải: điều trị riêng cho rối loạn thích ứng (nhất là từ 75 tuổi); lịch tái khám cho tình huống này (mốc 2 tuần, 1 tuần do ca chọn); lượng oresol tính theo ml cho người cao tuổi.",
+  "Không ảnh da (không thuộc yêu cầu); âm tim, phổi bình thường."
+ ]
+}

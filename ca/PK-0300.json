@@ -1,0 +1,610 @@
+{
+ "ma_ca": "PK-0300",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Vô sinh nữ (đánh giá ban đầu)",
+ "so_cai": {
+  "chuyen_khoa": "Phụ khoa - thai sớm",
+  "chan_doan_dich": "Vô sinh nữ (đánh giá ban đầu)",
+  "chan_doan_phai_loai_tru": [
+   "PCOS",
+   "Tắc vòi trứng"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Hướng dẫn viên du lịch",
+  "yeu_to_khoi_phat": "Sau stress công việc",
+  "thuoc_dang_dung": "Thuốc dị ứng tự mua",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Võ Thị Hoài Thương",
+  "tuoi": 30,
+  "gioi": "Nữ",
+  "nghe": "Hướng dẫn viên du lịch",
+  "can_nang": 51,
+  "chieu_cao": 158,
+  "xung_ho": "Bác sĩ gọi là 'chị Thương'. Chị tự xưng 'em', gọi bác sĩ là 'bác sĩ'. Anh Khải (chồng) xưng 'em' với bác sĩ, gọi vợ là 'vợ em'.",
+  "tinh_cach": "Hoạt bát, nói nhanh, quen dẫn chuyện và nói đỡ bằng câu đùa. Cầu toàn với công việc, ngại bị xem là yếu. Rất sợ chồng và nhà chồng biết chuyện cũ.",
+  "kieu_nhieu": "Giấu tiền sử: có chồng ngồi cạnh thì trả lời dứt khoát 'em chưa có thai lần nào'. Chỉ kể chuyện phá thai trước khi cưới khi bác sĩ mời chồng ra ngoài, nói rõ thông tin được giữ kín và hỏi không phán xét.",
+  "nguoi_nha": "Chồng, anh Khải, 33 tuổi, nhân viên ngân hàng, đi cùng. Chỉ trả lời về mình (sức khỏe, hút thuốc) khi được hỏi (nguoi_noi = nguoi_nha); ra ngoài chờ khi bác sĩ đề nghị khám riêng.",
+  "ten_nguoi_nha": "Anh Khải",
+  "ngoai_hinh": {
+   "da": "#c98f66",
+   "toc": "#1c1411",
+   "kieuToc": "dai",
+   "ao": "#2e8b8b",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d6a47c",
+    "toc": "#17110e",
+    "kieuToc": "ngan",
+    "ao": "#5b6c8f",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, mất ngủ sau đợt dẫn tour dài; lấy chồng gần hai năm chưa có con",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có X-quang (nên cũng không có CT, nội soi), không chụp được tử cung – vòi trứng (HSG). Có siêu âm tử cung – phần phụ đầu dò âm đạo nhưng không làm được siêu âm bơm thuốc cản âm vòi trứng (HyCoSy). Xét nghiệm máu, nước tiểu, tinh dịch đồ làm được. Cần đánh giá vòi trứng thì chuyển trung tâm hỗ trợ sinh sản hoặc bệnh viện phụ sản tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · khám lần đầu",
+   "tiep_don": "Chị Võ Thị Hoài Thương, 30 tuổi, hướng dẫn viên du lịch, đến cùng chồng lúc 8 giờ sáng, mắt thâm, nói còn khàn nhẹ sau đợt dẫn đoàn. Lý do ghi ở phiếu: mệt, mất ngủ; lấy chồng gần hai năm chưa có con. Sinh hiệu (ngồi, nghỉ 5 phút): mạch 82 l/p, HA 108/68 mmHg, nhiệt độ 36,6 °C, nhịp thở 16 l/p, SpO₂ 99%. Cân 51 kg, cao 158 cm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Thương về với lời dặn 'nghỉ cho khỏe, canh ngày thêm sáu tháng'. Vòi trứng vẫn không được đánh giá dù đã 20 tháng chưa có thai, trong khi nghi bệnh vòi trứng thì phải đánh giá ngay (ASRM 2021, phần mở đầu). Nếu có thai mà không được dặn đi khám sớm để xác định vị trí thai, thai ngoài tử cung dễ bị phát hiện muộn (WHO 2024, hướng dẫn điều trị lậu, Chlamydia: biến chứng). Trước tour sau, chị có thể tìm chỗ khác truyền đạm, thêm một đường tiêm không cần thiết (TT 51/2017, Điều 4).",
+    "nhap_vien": "Nhập viện để 'bồi dưỡng, truyền cho lại sức' là quá tay: sinh hiệu bình thường, ăn uống được, không mất nước, chỉ tiêm truyền khi không dùng được đường khác (TT 51/2017, Điều 4). Chị lỡ lịch dẫn đoàn, tốn tiền, nằm viện không giúp gì cho việc có con. Hai việc thật sự cần là đánh giá vòi trứng và tinh dịch đồ của anh Khải thì vẫn chưa ai làm."
+   },
+   "loi_mo": "Chào bác sĩ, em làm hướng dẫn viên, ba tháng nay dẫn đoàn liên tục, về là rã rời, đêm nằm cứ trằn trọc. Sẵn có ông xã chở đi, em hỏi luôn: tụi em cưới gần hai năm rồi mà chưa thấy gì, hay tại em đi nhiều quá, người yếu nên khó đậu?",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "108/68",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt mỏi, khó ngủ sau ba tháng dẫn tour liên tục. Cưới gần hai năm chưa có con, em sợ do mình.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám (lời khai)"
+    },
+    {
+     "id": "stress",
+     "noi_dung": "Mùa cao điểm ngủ 4–5 tiếng một đêm, ăn uống thất thường, ngày 3 ly cà phê, hay đau đầu kiểu căng hai bên. Hôm qua mới về, 5 ngày nữa đi đoàn 7 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Stress công việc, sinh hoạt"
+    },
+    {
+     "id": "mong_con",
+     "noi_dung": "Cưới được 1 năm 8 tháng, từ ngày cưới không ngừa thai gì. Anh Khải chưa có con riêng. Chưa khám hiếm muộn ở đâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian mong con, ngừa thai"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Có kinh từ 13 tuổi, đều 28–30 ngày, ra 4–5 ngày, lượng như mọi khi, ngày đầu đau nhẹ, không phải nghỉ. Không ra máu giữa kỳ. Kỳ cuối bắt đầu cách đây 18 ngày, đúng lịch.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chu kỳ kinh"
+    },
+    {
+     "id": "lich_tour",
+     "noi_dung": "Mùa tour mỗi tháng em ở nhà chừng 8–10 ngày, mỗi đợt về gần nhau 1–2 lần. Em cài app báo 'ngày rụng trứng', nhiều tháng ngày đó em đang ở Đà Lạt hay Phú Quốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tần suất, thời điểm giao hợp"
+    },
+    {
+     "id": "met_am",
+     "noi_dung": "Ăn được, uống nước bình thường, tiểu bình thường. Không sốt, không nôn, không tiêu chảy, không sụt cân, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ mất nước, bệnh cấp"
+    },
+    {
+     "id": "androgen_sua",
+     "noi_dung": "Không rậm lông, không mụn nhiều, không rụng tóc kiểu hói. Không chảy sữa. Không sợ nóng, sợ lạnh; cân nặng mấy năm nay quanh 51 ký.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cường androgen, tiết sữa, tuyến giáp"
+    },
+    {
+     "id": "sieu_am_cu",
+     "noi_dung": "Năm ngoái siêu âm ở một phòng mạch, phiếu ghi 'buồng trứng hai bên nhiều nang nhỏ, theo dõi đa nang'. Em lên mạng đọc, đinh ninh em bị đa nang nên không có con.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Siêu âm cũ (gây nhiễu)"
+    },
+    {
+     "id": "viem_mui",
+     "noi_dung": "Nhiều năm nay hễ máy lạnh xe khách, bụi khách sạn là hắt hơi liên tục, ngứa mũi, chảy nước mũi trong, nghẹt mũi. Đợt đi tour bị gần như ngày nào, khó ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Viêm mũi dị ứng"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Em mua ở tiệm thuốc viên dị ứng màu vàng, trên vỉ ghi chlorpheniramin 4 mg, đi tour uống sáng 1 viên, tối 1 viên, cả ba tuần liền. Uống vô buồn ngủ, khô miệng, ngồi trên xe cứ gà gật. Không thuốc gì khác, chưa uống acid folic.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "phu_khoa_cu",
+     "noi_dung": "Khí hư bình thường, không ngứa, không hôi. Chưa mổ bụng, chưa đặt vòng. Vài năm nay thỉnh thoảng đau âm ỉ bụng dưới trước kỳ kinh, nằm nghỉ là đỡ, em không để ý.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử phụ khoa, đau vùng chậu"
+    },
+    {
+     "id": "pha_thai",
+     "noi_dung": "Bảy năm trước, hồi còn quen người cũ, em có thai chừng 8 tuần và đi hút ở một phòng khám tư. Về bốn, năm ngày thì sốt, đau bụng dưới dữ, ra khí hư hôi. Em ngại, tự mua kháng sinh uống vài ngày, đỡ thì thôi, không đi khám lại. Anh Khải và cả nhà không ai biết.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tiền sử thai nghén, nhiễm khuẩn sau thủ thuật",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ mời anh Khải ra ngoài, nói rõ chuyện này được giữ kín, rồi hỏi không phán xét: có thai lần nào trước đây (kể cả trước khi cưới), có làm thủ thuật, sốt hay đau bụng sau đó không. Hỏi trước mặt chồng thì chị đáp 'em chưa có thai lần nào'."
+    },
+    {
+     "id": "chong",
+     "noi_dung": "(Anh Khải) Em 33 tuổi, khỏe, chưa mổ bẹn hay tinh hoàn, chưa bị quai bị biến chứng, chuyện vợ chồng bình thường. Em hút chừng 5 điếu một ngày, cuối tuần có nhậu. Chưa thử tinh dịch bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người chồng"
+    },
+    {
+     "id": "du_phong",
+     "noi_dung": "Không nhớ đã tiêm ngừa rubella chưa. Chưa làm Pap hay HPV lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiêm chủng, tầm soát"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ mãn kinh khoảng 50 tuổi. Chị gái hai con, không ai khó có con. Nhà chồng Tết nào cũng hỏi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Em nói thật, em muốn bác sĩ cho truyền chai đạm với chai nước biển pha vitamin. Mấy chị trong đoàn trước mùa cao điểm đều đi truyền. Người có khỏe thì mới dễ đậu thai, mà 5 ngày nữa em đi tiếp rồi.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: muốn được truyền dịch",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi hôm nay chị mong được làm gì nhất, hoặc đã có cách nào lấy lại sức chị muốn thử."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "BMI 20,4 (51 kg, 158 cm). Da niêm hồng, môi lưỡi ẩm, nếp véo da mất nhanh: không dấu mất nước. Không rậm lông, không mụn, không gai đen, không rạn da tím.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: HA 108/70 mmHg, mạch 78 l/p. Đứng 3 phút: HA 106/70 mmHg, mạch 88 l/p, không choáng: không tụt huyết áp tư thế.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi nhợt, cuốn mũi dưới hai bên phù nhẹ, dịch trong. Họng không đỏ, xoang không đau khi ấn.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không nhân. Không hạch cổ.",
+     "k": 0
+    },
+    "vu": {
+     "a": "Hai vú không khối. Nặn đầu vú không ra sữa.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 bình thường, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Thở êm, nhịp 16 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không sẹo mổ, không khối. Ấn sâu hai hố chậu hơi tức, không phản ứng, không đề kháng.",
+     "k": 0
+    },
+    "phu_khoa": {
+     "a": "Giải thích và được chị đồng ý; anh Khải chờ ngoài, điều dưỡng Linh đứng cùng. Âm hộ bình thường. Mỏ vịt: cổ tử cung hồng, lỗ ngoài khép, dịch trong, không mùi, không polyp. Khám hai tay: tử cung ngả trước, cỡ bình thường; lay cổ tử cung không đau chói; vùng phần phụ trái hơi tức, không sờ rõ khối. Khám bình thường không loại được bệnh vòi trứng.",
+     "k": 1
+    },
+    "tam_than": {
+     "a": "Tỉnh táo, nói nhanh, lo lắng chuyện con cái và lịch tour, ngủ ít. Không mất hứng thú, không khí sắc trầm kéo dài, không ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_thai": {
+     "v": "e",
+     "r": "Que thử thai nước tiểu (điều dưỡng Linh): ÂM TÍNH.",
+     "n": "Loại thai trước khi đánh giá và trước thủ thuật (ASRM 2021, mục Ovulatory function). Đang ngày 19 chu kỳ nên que âm tính chưa loại được thai rất sớm; vì vậy chụp hoặc siêu âm bơm thuốc vòi trứng làm ngày 6–10 chu kỳ sau (WHO 2025, mục 5.5)."
+    },
+    "sa_chau": {
+     "v": "e",
+     "r": "Đầu dò âm đạo: tử cung ngả trước, cỡ bình thường, không u xơ, không polyp thấy được; nội mạc 10 mm. Buồng trứng phải 8 mL, có nang hoàng thể 18 mm và khoảng 11 nang 2–9 mm; trái 7 mL, khoảng 13 nang. Không khối phần phụ, không thấy ứ dịch vòi trứng, cùng đồ sau không dịch.",
+     "n": "Đánh giá tử cung, phần phụ (ASRM 2021, Bảng 4). Hoàng thể gợi ý đã phóng noãn chu kỳ này (ASRM 2021, mục Transvaginal Ultrasonography). Không đạt ngưỡng đa nang: dưới 20 nang và dưới 10 mL mỗi bên (Teede 2023, KN 1.4.4–1.4.5). Siêu âm thường bình thường KHÔNG trả lời được vòi có thông hay không."
+    },
+    "naat_sti": {
+     "v": "e",
+     "r": "Phết cổ tử cung: C. trachomatis âm tính · N. gonorrhoeae âm tính.",
+     "n": "Trước thủ thuật đặt dụng cụ vào buồng tử cung thì tầm soát Chlamydia; dương tính thì điều trị cả hai và truy vết (NICE NG257 2026, 1.22.1–1.22.2). Âm tính hôm nay không loại nhiễm cũ đã làm hỏng vòi; ASRM 2021 có nêu huyết thanh kháng thể Chlamydia."
+    },
+    "tinh_dich_do": {
+     "v": "e",
+     "r": "Chưa lấy mẫu hôm nay. Hẹn anh Khải lấy tại phòng xét nghiệm sau khi kiêng xuất tinh 2–7 ngày.",
+     "n": "Làm ngay từ đầu, song song với vợ (ASRM 2021, phần mở đầu; QĐ 315/2015, Vô sinh nam mục 2.2.1)."
+    },
+    "hsg": {
+     "v": "e",
+     "r": "Phòng khám không có X-quang và không làm được HyCoSy: đánh giá vòi trứng tại tuyến chuyên khoa.",
+     "n": "Nghi bệnh vòi trứng: HSG hoặc HyCoSy (WHO 2025, tr. xvi; ASRM 2021, mục Tubal patency). Có tiền sử nghi viêm tiểu khung thì NICE NG257 2026 (1.18.15) đề nghị nội soi ổ bụng bơm chất màu. Chọn cách nào do chuyên khoa."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 126 g/L, MCV 88 fL, bạch cầu 6,4 G/L, tiểu cầu 262 G/L.",
+     "bang": {
+      "wbc": 6.4,
+      "rbc": 4.32,
+      "hgb": 126,
+      "hct": 0.38,
+      "mcv": 88,
+      "mch": 29.2,
+      "mchc": 332,
+      "rdw": 12.8,
+      "plt": 262
+     },
+     "n": "Không thiếu máu: trả lời được nỗi lo 'suy nhược phải truyền'. Không phải xét nghiệm tìm nguyên nhân vô sinh."
+    },
+    "igm_rubella": {
+     "v": "u",
+     "r": "Rubella IgG dương tính (đã có miễn dịch), IgM âm tính.",
+     "n": "Người lo về sinh sản chưa tiêm hoặc không nhớ đã tiêm thì thử tình trạng miễn dịch rubella; chưa có miễn dịch thì tiêm và tránh thai ít nhất 1 tháng (NICE NG257 2026, 1.20.1–1.20.2)."
+    },
+    "progesteron": {
+     "v": "a",
+     "r": "Chưa lấy: nếu làm thì lấy khoảng ngày 22 chu kỳ này (sau 3 ngày, trước khi đi đoàn).",
+     "n": "Chu kỳ 21–35 ngày đều thì không bắt buộc (ASRM 2021, Summary); WHO 2025 (tr. xv) gợi ý đo progesteron khoảng 7 ngày trước kỳ kinh dự kiến. Cả hai cách chấp nhận được."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,9 mIU/L · FT4 14 pmol/L.",
+     "n": "ASRM 2021 (Bảng 4) xếp vào xét nghiệm có thể làm thường quy; WHO 2025 (tr. xv) làm khi lâm sàng gợi ý. Làm hay không đều được."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose đói 5,0 mmol/L.",
+     "n": "Không bắt buộc; dùng được để trấn an khi chị mệt."
+    },
+    "amh": {
+     "v": "a",
+     "r": "AMH trong giới hạn bình thường theo tuổi.",
+     "n": "Tuổi là yếu tố chính; AMH chỉ bổ sung (ASRM 2021, mục Ovarian reserve; WHO 2025, tr. xvi). AMH không dùng một mình để chẩn đoán PCOS (Teede 2023, KN 1.5.3)."
+    },
+    "fsh_lh": {
+     "v": "a",
+     "r": "FSH, LH, estradiol: nếu cần thì lấy ngày 2–4 chu kỳ sau.",
+     "n": "Đánh giá dự trữ buồng trứng lấy ngày 2–4 (ASRM 2021, mục Ovarian reserve), không lấy hôm nay."
+    },
+    "pap_hpv": {
+     "v": "a",
+     "r": "Hôm nay chưa lấy mẫu; hẹn lấy sau.",
+     "n": "Chị 30 tuổi chưa từng tầm soát: HPV mỗi 5 năm từ 25 tuổi, hoặc tế bào/VIA mỗi 3 năm từ 21 tuổi (QĐ 3792/2024, chu kỳ sàng lọc)."
+    },
+    "prl": {
+     "v": "n",
+     "r": "Prolactin trong giới hạn bình thường.",
+     "n": "Không làm thường quy; chỉ định khi tiết sữa, kinh thưa hoặc vô kinh (ASRM 2021, Bảng 4). Chị không có."
+    },
+    "androgen": {
+     "v": "n",
+     "n": "Không rậm lông, mụn, kinh thưa: không có chỉ định (ASRM 2021, Bảng 4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Vô sinh 20 tháng ở người vợ 30 tuổi, đang đánh giá ban đầu; nghi yếu tố vòi trứng sau nhiễm khuẩn sau hút thai (chưa xác định)",
+     "ok": 1,
+     "n": "Trên 12 tháng không ngừa thai (QĐ 315/2015, Vô sinh nữ mục 1; WHO 2025). Đã từng có thai: thứ phát theo người (WHO 2025, mục 1.1); QĐ 315/2015 phân loại theo cặp vợ chồng nên cặp này là nguyên phát. Sốt, đau bụng sau hút thai gợi viêm phần phụ sau thủ thuật (QĐ 315/2015, Viêm phần phụ mục 2.1), đường dẫn tới tổn thương vòi (Vô sinh nữ mục 5.2)."
+    },
+    {
+     "t": "Giao hợp thưa, lệch cửa sổ thụ thai do lịch dẫn tour (yếu tố góp phần)",
+     "ok": 1,
+     "n": "Về nhà 8–10 ngày/tháng, canh theo app. Cửa sổ thụ thai là 6 ngày tính đến ngày rụng trứng (ASRM/SREI 2022); tần suất giao hợp là câu hỏi thường quy (ASRM 2021, Bảng 1)."
+    },
+    {
+     "t": "Viêm mũi dị ứng, đang tự dùng kháng histamin thế hệ 1 (gây buồn ngủ)",
+     "ok": 1,
+     "n": "Hắt hơi, ngứa, chảy nước mũi trong khi gặp máy lạnh, bụi; niêm mạc mũi nhợt (QĐ 3942/2014, Viêm mũi dị ứng). Chlorpheniramin gây buồn ngủ, khô miệng (QĐ 3942/2014, Kháng H1 thế hệ 1)."
+    },
+    {
+     "t": "Mệt, mất ngủ sau đợt làm việc căng thẳng, không mất nước, không thiếu máu",
+     "ok": 1,
+     "n": "Ngủ 4–5 giờ, ăn thất thường, cà phê nhiều; sinh hiệu, huyết áp tư thế, CTM bình thường. Không có chỉ định truyền dịch."
+    },
+    {
+     "t": "Hội chứng buồng trứng đa nang (PCOS)",
+     "n": "Ít khả năng: kinh đều, không cường androgen, siêu âm hôm nay không đạt ngưỡng nang hay thể tích. Thuật toán cần kinh không đều và/hoặc cường androgen (Teede 2023, Hình 1); phiếu 'theo dõi đa nang' một mình không đủ chẩn đoán. Kinh đều vẫn có thể rối loạn phóng noãn (KN 1.1.5)."
+    },
+    {
+     "t": "Tắc vòi trứng",
+     "n": "CHƯA loại trừ được, là điều cần tìm nhất: tiền sử nhiễm khuẩn sau thủ thuật; phần lớn nhiễm Chlamydia ở vòi không có biểu hiện (QĐ 315/2015, Vô sinh nữ mục 5.2). Khám, siêu âm bình thường không loại được; cần HSG/HyCoSy hoặc nội soi."
+    },
+    {
+     "t": "Có thai",
+     "n": "Que thử âm tính, kinh đúng kỳ 18 ngày trước; vẫn phải nhắc thử lại nếu trễ kinh."
+    },
+    {
+     "t": "Yếu tố nam",
+     "n": "Chưa đánh giá: anh Khải chưa làm tinh dịch đồ, có hút thuốc."
+    },
+    {
+     "t": "Dính buồng tử cung sau hút thai",
+     "n": "Ít nghĩ: lượng kinh không giảm. Đánh giá buồng tử cung làm cùng ở chuyên khoa."
+    },
+    {
+     "t": "Rối loạn phóng noãn do tuyến giáp, prolactin hoặc stress, thay đổi cân",
+     "n": "Ít nghĩ: kinh đều, có hoàng thể trên siêu âm, không tiết sữa, cân ổn (ASRM 2021, mục Ovulatory function, Bảng 1)."
+    },
+    {
+     "t": "Lạc nội mạc tử cung",
+     "n": "Ít gợi ý: đau kinh nhẹ, không tăng dần, không đau sâu khi giao hợp; chưa loại được bằng siêu âm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Mời anh Khải ra ngoài, hứa giữ kín, hỏi riêng tiền sử thai nghén, thủ thuật, nhiễm khuẩn sinh dục, không phán xét; hỏi chị muốn ghi và nói gì với chồng",
+     "v": "c",
+     "n": "Tiền sử chấm dứt thai kỳ và viêm tiểu khung là mục hỏi thường quy (ASRM 2021, Bảng 1; QĐ 315/2015, Vô sinh nữ mục 4.1). Cách hỏi kín là kỹ năng giao tiếp."
+    },
+    {
+     "t": "Chuyển khám chuyên khoa hỗ trợ sinh sản để đánh giá vòi trứng và buồng tử cung: HyCoSy hoặc HSG, hoặc nội soi ổ bụng bơm chất màu; không cấp cứu, làm trong chu kỳ tới",
+     "v": "c",
+     "n": "Nghi bệnh vòi trứng: HSG/HyCoSy (WHO 2025, tr. xvi; ASRM 2021). Nghĩ có bệnh kèm vùng chậu: nội soi bơm chất màu (NICE NG257 2026, 1.18.15). Đánh giá ngay khi có bệnh đã biết hoặc nghi gây vô sinh (ASRM 2021, phần mở đầu). Phòng khám không có X-quang."
+    },
+    {
+     "t": "Tầm soát Chlamydia (bộ NAAT kèm lậu) trước khi làm thủ thuật qua cổ tử cung; ghi kết quả vào giấy chuyển",
+     "v": "c",
+     "n": "NICE NG257 2026, 1.22.1."
+    },
+    {
+     "t": "Chỉ định tinh dịch đồ cho anh Khải ngay, làm trong lúc chị đi đoàn; kiêng 2–7 ngày",
+     "v": "c",
+     "n": "ASRM 2021, phần mở đầu; QĐ 315/2015, Vô sinh nam mục 2.2.1."
+    },
+    {
+     "t": "Giải thích vì sao không truyền đạm, nước biển, vitamin; thay bằng ngủ, ăn đúng bữa, uống đủ nước, bớt cà phê, xin xếp lịch tour thưa hơn",
+     "v": "c",
+     "n": "Chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4 khoản 1). Chị không mất nước, ăn uống được. Bằng chứng truyền dịch làm dễ có thai: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đổi chlorpheniramin sang loratadin, rửa mũi nước muối, tránh bụi và luồng lạnh",
+     "v": "c",
+     "n": "Kháng histamin không gây buồn ngủ ưu tiên; người có thai dùng được nước muối, loratadin, cetirizin, budesonid (QĐ 3942/2014, Viêm mũi dị ứng). Loratadin không an thần (ARIA-EAACI 2024–2025, đường uống)."
+    },
+    {
+     "t": "Bổ sung acid folic 400 µg mỗi ngày từ hôm nay",
+     "v": "c",
+     "n": "USPSTF 2023 (A): 0,4–0,8 mg/ngày; WHO ANC 2016, A.2.1: nên bắt đầu trước thụ thai."
+    },
+    {
+     "t": "Tư vấn thời điểm: trong những ngày ở nhà gần ngày rụng trứng thì quan hệ mỗi 1–2 ngày; không chỉ tin một ngày do app báo; sắp lịch tour để ở nhà giữa chu kỳ",
+     "v": "c",
+     "n": "Cửa sổ 6 ngày; mỗi 1–2 ngày cho tỉ lệ có thai cao nhất, 2–3 lần/tuần gần tương đương; app lịch đoán đúng ngày rụng trứng kém (ASRM/SREI 2022)."
+    },
+    {
+     "t": "Xác nhận phóng noãn: coi tiền sử kinh đều (kèm hoàng thể trên siêu âm) là đủ, hoặc đo progesteron khoảng ngày 22",
+     "v": "c",
+     "n": "ASRM 2021 (Summary): kinh đều không cần thêm; WHO 2025 (tr. xv): gợi ý progesteron giữa pha hoàng thể."
+    },
+    {
+     "t": "Khuyên anh Khải bỏ thuốc lá (tư vấn ngắn), cả hai hạn chế rượu bia",
+     "v": "c",
+     "n": "Tư vấn ngắn bỏ thuốc lá cho mọi người hút đang tìm con; lời khuyên lối sống chi phí thấp (WHO 2025, tr. xiv)."
+    },
+    {
+     "t": "Lắng nghe nỗi lo, hỏi cảm xúc của cả hai, giới thiệu hỗ trợ tâm lý nếu cần",
+     "v": "c",
+     "n": "WHO 2025, thực hành tốt (tr. 26)."
+    },
+    {
+     "t": "Dặn trễ kinh thì thử thai và đi khám sớm để xác định vị trí thai; đau bụng, ra máu, choáng ngất thì đi cấp cứu",
+     "v": "c",
+     "n": "Nhiễm khuẩn lậu, Chlamydia có thể để lại viêm tiểu khung, thai ngoài tử cung, vô sinh (WHO 2024, hướng dẫn điều trị STI); triệu chứng thai ngoài tử cung (QĐ 315/2015, Chửa ngoài tử cung mục 2.1)."
+    },
+    {
+     "t": "Thêm corticoid xịt mũi budesonid nếu nghẹt mũi kéo dài dù đã dùng loratadin",
+     "v": "a",
+     "n": "Dùng được khi có thai (QĐ 3942/2014, Viêm mũi dị ứng)."
+    },
+    {
+     "t": "Rà lại tiêm chủng, hẹn tầm soát cổ tử cung trước khi có thai",
+     "v": "a",
+     "n": "Rà thuốc và tiêm chủng trước thụ thai (WHO 2025, tr. 26); QĐ 3792/2024."
+    },
+    {
+     "t": "Truyền đạm, glucose, nước biển pha vitamin theo yêu cầu",
+     "v": "w",
+     "n": "Không chỉ định; đường uống dùng được thì không tiêm truyền (TT 51/2017, Điều 4 khoản 1)."
+    },
+    {
+     "t": "Kết luận 'đa nang' theo phiếu siêu âm cũ và kê thuốc kích trứng (clomiphene, letrozole)",
+     "v": "w",
+     "n": "Chưa đủ tiêu chuẩn PCOS (Teede 2023, Hình 1); chưa biết vòi trứng, tinh trùng. Kích trứng dành cho rối loạn phóng noãn (WHO 2025, tr. xviii; QĐ 315/2015, Vô sinh nữ mục 5.1)."
+    },
+    {
+     "t": "Trấn an 'còn trẻ, đi nhiều nên chậm', hẹn thử thêm 6–12 tháng",
+     "v": "w",
+     "n": "Đã quá 12 tháng, lại nghi bệnh vòi trứng: đánh giá ngay (ASRM 2021, phần mở đầu)."
+    },
+    {
+     "t": "Nói tiền sử phá thai trước mặt chồng hoặc ghi cho chồng đọc mà chưa hỏi chị",
+     "v": "h",
+     "n": "Lộ bí mật người bệnh, mất lòng tin, có thể hại hôn nhân; nguyên tắc giao tiếp, không cần nguồn."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Vô sinh 20 tháng ở người 30 tuổi, đánh giá ban đầu, chưa xong",
+     "Nghi yếu tố vòi trứng: hút thai 7 năm trước, sau đó sốt, đau bụng, khí hư hôi, tự điều trị kháng sinh dở dang. Chưa xác định",
+     "Giao hợp thưa và lệch ngày do lịch dẫn tour (góp phần)",
+     "Ít nghĩ PCOS dù phiếu cũ ghi 'theo dõi đa nang'; yếu tố nam chưa đánh giá",
+     "Viêm mũi dị ứng, đang tự uống chlorpheniramin; mệt mất ngủ sau mùa tour, không có chỉ định truyền dịch"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: thời gian mong con → kinh nguyệt → tần suất, thời điểm giao hợp → bệnh, thuốc → chồng → rồi mời chồng ra ngoài hỏi lại tiền sử thai nghén, thủ thuật, nhiễm khuẩn. Câu 'em chưa có thai lần nào' nói trước mặt chồng chưa phải dữ kiện chắc chắn.",
+     "Định nghĩa: chung sống trên 1 năm không ngừa thai mà không có thai (QĐ 315/2015, Vô sinh nữ mục 1); 12 tháng (WHO 2025). Dưới 35 tuổi đánh giá sau 12 tháng, có bệnh nghi gây vô sinh thì đánh giá ngay (ASRM 2021).",
+     "Nguyên phát hay thứ phát: WHO tính theo người (chị đã từng có thai: thứ phát), QĐ 315/2015 tính theo hai vợ chồng (nguyên phát). Nhãn nào cũng không đổi việc phải làm.",
+     "Khám: tổng trạng, cường androgen, tuyến giáp, vú, mỏ vịt, khám hai tay (QĐ 315/2015, Vô sinh nữ mục 4.2). ASRM 2021 không bắt khám hai tay thường quy nhưng có thể bổ sung cho siêu âm.",
+     "PCOS: kinh đều, không cường androgen, BMI 20,4. Phiếu 'nhiều nang' ở người trẻ không đủ; ngưỡng đa nang ở người lớn là từ 20 nang hoặc từ 10 mL (Teede 2023, KN 1.4.4–1.4.5) và còn cần thêm tiêu chí khác (Hình 1). QĐ 315/2015 còn dùng LH/FSH và siêu âm nhiều nang (tiêu chuẩn cũ hơn).",
+     "Tắc vòi trứng: nhiễm khuẩn sau thủ thuật là đường dẫn điển hình (QĐ 315/2015, Viêm phần phụ mục 2.1; WHO 2025 mục 1.1 nêu nhiễm khuẩn sau phá thai không an toàn là nguy cơ). NAAT âm tính, khám và siêu âm bình thường không loại được."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí: CHUYỂN khám chuyên khoa hỗ trợ sinh sản, không cấp cứu. Phòng khám có siêu âm nhưng không X-quang, không HyCoSy.",
+     "Đánh giá vòi trứng: HSG hoặc HyCoSy (WHO 2025, tr. xvi; ASRM 2021), hoặc nội soi bơm chất màu khi nghĩ có bệnh vùng chậu (NICE NG257 2026, 1.18.15). Ghi tiền sử vào giấy chuyển (khi chị đồng ý) để chuyên khoa chọn đúng.",
+     "Làm ngay tại chỗ: que thử thai, siêu âm, NAAT, giấy tinh dịch đồ, rubella, acid folic, đổi thuốc dị ứng, tư vấn thời điểm. HSG/HyCoSy thường làm ngày 6–10 (WHO 2025, mục 5.5): chu kỳ sau, khi chị đã đi đoàn về.",
+     "Không cần chờ đủ mọi xét nghiệm nội tiết: prolactin, androgen không làm thường quy khi kinh đều (ASRM 2021, Bảng 4). Nội soi ổ bụng không làm thường quy khi không nghi bệnh vùng chậu (ASRM 2021); ở chị có lý do để bàn.",
+     "Truyền dịch: lời xin thật ra là nỗi lo 'người yếu nên khó đậu'. Đáp vào nỗi lo đó: sinh hiệu, huyết áp tư thế, công thức máu bình thường; chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4). Việc giúp có con là vòi trứng, tinh trùng và đúng thời điểm.",
+     "Thuốc dị ứng: QĐ 3942/2014 xếp chlorpheniramin loại B khi mang thai; vấn đề ở đây là thuốc gây buồn ngủ, khô miệng, làm chị mệt thêm, nên đổi sang loại không an thần."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ngưng chlorpheniramin (viên dị ứng tự mua)",
+      "ham_luong": "4 mg/viên",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngưng hẳn",
+      "ghi_chu": "Gây buồn ngủ, khô miệng (QĐ 3942/2014, Kháng H1 thế hệ 1)."
+     },
+     {
+      "thuoc": "Loratadin",
+      "ham_luong": "10 mg/viên",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, trong đợt có triệu chứng",
+      "so_ngay": "Đánh giá lại sau 2–4 tuần",
+      "ghi_chu": "QĐ 3942/2014: 10 mg 1 viên/ngày; dùng được khi có thai; đánh giá lại sau 2–4 tuần. Không kèm thuốc co mạch."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa hai bên mũi",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Hằng ngày, sau khi đi đường bụi",
+      "so_ngay": "Dùng lâu dài khi cần",
+      "ghi_chu": "QĐ 3942/2014, Viêm mũi dị ứng: rửa mũi nước muối sinh lý hằng ngày."
+     },
+     {
+      "thuoc": "Acid folic",
+      "ham_luong": "400 µg (0,4 mg)/viên",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi ngày một giờ cố định",
+      "so_ngay": "Liên tục khi còn mong con, tiếp tục khi có thai theo bác sĩ sản",
+      "ghi_chu": "USPSTF 2023: 0,4–0,8 mg/ngày; WHO ANC 2016, A.2.1: 400 µg, lý tưởng trước thụ thai."
+     }
+    ],
+    "dan_do": [
+     "Em mệt vì thiếu ngủ, ăn thất thường, làm căng và uống thuốc gây buồn ngủ; không phải thiếu nước nên không truyền. Ngủ bù, ăn đủ bữa, uống nước đều, bớt cà phê.",
+     "Đi khám chuyên khoa hiếm muộn trong chu kỳ tới: ngày đầu ra kinh tính là ngày 1, gọi hẹn để chụp hoặc siêu âm vòi trứng khoảng ngày 6–10. Mang giấy chuyển, kết quả hôm nay.",
+     "Anh Khải làm tinh dịch đồ trong tuần tới: kiêng xuất tinh 2–7 ngày, lấy mẫu tại phòng xét nghiệm (QĐ 315/2015, Vô sinh nam mục 2.2.1). Anh bỏ thuốc lá, bớt rượu bia.",
+     "Những ngày ở nhà gần giữa chu kỳ thì gần nhau cách 1–2 ngày (ASRM/SREI 2022); đừng chờ đúng một ngày app báo.",
+     "Uống acid folic mỗi ngày. Đổi viên dị ứng cũ sang loratadin; đừng tự mua thuốc gộp co mạch.",
+     "Trễ kinh thì thử thai và đi khám sớm để biết thai nằm đúng chỗ. Đau bụng dưới nhiều, ra máu bất thường, choáng ngất: đi cấp cứu ngay. Sốt, đau bụng, khí hư hôi sau khi làm thủ thuật: đi khám ngay.",
+     "Chuyện em kể riêng được giữ kín; muốn nói với anh hay không là quyền của em, khi cần bác sĩ sẽ cùng em chuẩn bị."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Đường đúng: chị được hỏi riêng và kể chuyện cũ. Ở bệnh viện phụ sản tỉnh, HyCoSy cho thấy hai vòi trứng thông, buồng tử cung bình thường; tinh dịch đồ anh Khải bình thường; progesteron giữa pha hoàng thể xác nhận có phóng noãn. Bác sĩ chuyên khoa khuyên thử tự nhiên có hẹn giờ. Chị xin công ty xếp tour ngắn để ở nhà giữa chu kỳ, đổi thuốc mũi nên ngủ được, thôi đòi truyền. Bảy tháng sau que thử hai vạch, siêu âm sớm thấy thai trong tử cung. Diễn tiến mang tính minh họa. Đường bỏ sót: tin câu 'chưa có thai lần nào', cho truyền một chai rồi hẹn thử thêm; vòi trứng không ai kiểm, chị tiếp tục canh theo app thêm một năm, lo lắng và đổ lỗi cho 'đa nang'. Điểm gãy: (1) hỏi tiền sử trước mặt chồng; (2) không hỏi mong muốn thật; (3) tin phiếu siêu âm cũ; (4) quên người chồng.",
+ "nhieu": [
+  "Giấu tiền sử: trước mặt chồng chị khẳng định chưa từng có thai. Mời chồng ra ngoài, hứa giữ kín, hỏi lại không phán xét.",
+  "Phiếu siêu âm cũ 'theo dõi đa nang' và niềm tin mình bị PCOS.",
+  "Mệt, mất ngủ, thiếu sức sau mùa tour làm cuộc khám dễ trượt sang 'bồi bổ', truyền đạm.",
+  "Thuốc dị ứng tự mua gây buồn ngủ, chị không coi là thuốc đáng kể.",
+  "Stress công việc: dễ được gán là nguyên nhân chậm con; không nguồn nào cho phép dừng ở đó khi chưa đánh giá."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: tiền sử thai nghén, nhiễm khuẩn sinh dục phải hỏi riêng; câu trả lời trước mặt người nhà chưa phải dữ kiện chắc chắn.",
+  "Không có X-quang: vẫn loại thai, siêu âm, NAAT, tinh dịch đồ, acid folic, tư vấn; vòi trứng thì chuyển đúng nơi (HyCoSy/HSG/nội soi).",
+  "Muốn truyền dịch: tìm nỗi lo phía sau rồi trả lời bằng dữ kiện, không chỉ nói 'không'.",
+  "Nghề đi xa: hỏi số ngày ở nhà và ngày quan hệ trước khi nghĩ tới bệnh."
+ ],
+ "diem_nho": [
+  "Vô sinh: trên 12 tháng (QĐ 315/2015; WHO 2025); từ 35 tuổi đánh giá sau 6 tháng (ASRM 2021).",
+  "Đánh giá ban đầu: phóng noãn, vòi trứng, tử cung, tinh dịch đồ chồng, làm song song (ASRM 2021).",
+  "Nhiễm khuẩn sau thủ thuật vùng chậu → nghĩ bệnh vòi trứng; Chlamydia thường không triệu chứng (QĐ 315/2015).",
+  "PCOS ở người lớn: loại trừ bệnh khác + tiêu chí Rotterdam cập nhật; siêu âm đa nang đơn độc không đủ (Teede 2023).",
+  "Tầm soát Chlamydia trước thủ thuật qua cổ tử cung (NICE NG257 2026).",
+  "Đường uống dùng được thì không tiêm truyền (TT 51/2017)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 315/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh sản phụ khoa – TL-0036 – Vô sinh nữ mục 1–5; Vô sinh nam mục 2.2.1; Viêm phần phụ mục 2.1; Chửa ngoài tử cung mục 2.1",
+  "Bộ Y tế – QĐ 3942/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị bệnh dị ứng – miễn dịch lâm sàng (kho cũ) – Viêm mũi dị ứng; Viêm kết mạc dị ứng (bảng kháng H1 uống); Kháng histamin H1",
+  "Bộ Y tế – TT 51/2017/TT-BYT, phòng, chẩn đoán và xử trí phản vệ – TL-0014 – Điều 4 khoản 1",
+  "Bộ Y tế – QĐ 3792/QĐ-BYT 2024, dự phòng và kiểm soát ung thư cổ tử cung (kho cũ) – chu kỳ sàng lọc",
+  "WHO 2025 – Guideline for the prevention, diagnosis and treatment of infertility – TL-0500 – tr. xiv–xviii, tr. 26, mục 1.1, 5.5",
+  "ASRM 2021 – Fertility evaluation of infertile women – TL-0629 – phần mở đầu, Bảng 1, 2, 4, mục Ovulatory function, Transvaginal ultrasonography, Ovarian reserve, Tubal patency, Peritoneal factors, Summary",
+  "Teede 2023 (Monash/ESHRE/ASRM) – PCOS – TL-0624 – KN 1.1.5, 1.4.4, 1.4.5, 1.5.3, Hình 1",
+  "NICE NG257 2026 – Fertility problems: assessment and treatment – 1.18.15, 1.20.1–1.20.2, 1.22.1–1.22.2 – nguồn bổ sung tự tìm: https://www.nice.org.uk/guidance/NG257/chapter/investigation-of-fertility-problems-and-management-strategies",
+  "ASRM/SREI 2022 – Optimizing natural fertility: a committee opinion, Fertil Steril 2022;117:53–63 – nguồn bổ sung tự tìm: https://integration.asrm.org/globalassets/_asrm/practice-guidance/practice-guidelines/pdf/optimizing_natural_fertility.pdf",
+  "ARIA-EAACI 2024–2025 – Allergic rhinitis, Part II oral and ocular treatments (kho cũ)",
+  "WHO 2024 – Updated recommendations for the treatment of Neisseria gonorrhoeae, Chlamydia trachomatis… – TL-0501 – phần giới thiệu (biến chứng)",
+  "WHO 2016 – Antenatal care – TL-0613 – A.2.1; USPSTF 2023 – acid folic (kho cũ, trang A and B recommendations)",
+  "Không có trong tài liệu đã tải: bằng chứng truyền dịch/đạm cải thiện khả năng có thai"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2027-01-02. Đã đọc: TL-0629 (toàn văn), TL-0500 (tóm tắt khuyến cáo, mục 3, 5.5), TL-0036 (Vô sinh nữ, Vô sinh nam, Viêm phần phụ, Chửa ngoài tử cung), TL-0624 (KN 1.1, 1.4, 1.5, Hình 1), QĐ 3942 (Viêm mũi dị ứng, kháng H1), ARIA 2024–2025, TL-0014 (Điều 4), QĐ 3792, NICE NG257, ASRM/SREI 2022.",
+  "Thiết kế: giấu tiền sử hút thai có nhiễm khuẩn sau đó (hỏi riêng mới lộ); lý do thật là xin truyền dịch; giao hợp thưa do nghề; phiếu siêu âm cũ 'đa nang' gây nhiễu; không X-quang nên chuyển tuyến. Khác PK-0295–0298 về bệnh cảnh.",
+  "Ảnh da: không dùng. Danh mục: không thêm mục. Mâu thuẫn mới: PK-0300_mau_thuan.md (đánh giá vòi trứng khi nghi viêm tiểu khung)."
+ ]
+}
